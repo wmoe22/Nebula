@@ -1,0 +1,47 @@
+[
+  {
+    "target_file": "content/U5/U5_L01.json",
+    "target_field": "grammar[1].common_mistakes[0].why",
+    "old_value": "「います / あります」 နှင့် တွဲသော နေရာပြအမှုန်မှာ အမြဲ 「に」 ဖြစ်သည်။",
+    "new_value": "「います / あります」 နှင့် တွဲသော နေရာပြဝိဘတ်မှာ အမြဲ 「に」 ဖြစ်သည်။",
+    "reason": "Standardizes particle terminology from အမှုန် to ဝိဘတ် per PHASE_1_2_SCHEMA_AND_STYLE_LOCK.md.",
+    "severity": "MINOR",
+    "confidence": "high"
+  },
+  {
+    "target_file": "content/U5/U5_L02.json",
+    "target_field": "grammar[1].memory_hook",
+    "old_value": "ပစ္စည်း + 「の」 + နေရာ (上・下・中・となり) + 「に」။",
+    "new_value": "ပစ္စည်း + 「の」 + နေရာ (上(うえ)・下(した)・中(なか)・となり) + 「に」။",
+    "reason": "Adds furigana to taught kanji 上, 下, 中 in memory_hook.",
+    "severity": "MINOR",
+    "confidence": "high"
+  },
+  {
+    "target_file": "content/U5/U5_L03.json",
+    "target_field": "grammar[1].explanation_my",
+    "old_value": "ဂျပန်စာတွင် အရေအတွက် (一つ・二つ စသည်) ကို နာမ်+「を/が」 ၏ နောက်၊ ကြိယာ (買います・あります စသည်) ၏ ရှေ့တွင် ထားရသည်။ အရေအတွက်နှင့် ကြိယာကြားတွင် အမှုန် (を・が) မထည့်ရပါ။ (ဥပမာ 「りんごを 四(よっ)つ 買(か)いました」)။",
+    "new_value": "ဂျပန်စာတွင် အရေအတွက် (一つ・二つ စသည်) ကို နာမ်+「を/が」 ၏ နောက်၊ ကြိယာ (買います・あります စသည်) ၏ ရှေ့တွင် ထားရသည်။ အရေအတွက်နှင့် ကြိယာကြားတွင် ဝိဘတ် (を・が) မထည့်ရပါ။ (ဥပမာ 「りんごを 四(よっ)つ 買(か)いました」)။",
+    "reason": "Standardizes particle terminology from အမှုန် to ဝိဘတ်.",
+    "severity": "MINOR",
+    "confidence": "high"
+  },
+  {
+    "target_file": "content/U5/U5_L04.json",
+    "target_field": "grammar[0].memory_hook",
+    "old_value": "h-ရေတွက်ပုံ (本・匹・杯) → ၁・၆・၈・၁၀ (p) / ၃ (b)။",
+    "new_value": "h-ရေတွက်ပုံ (本(ほん)・ひき・はい) → ၁・၆・၈・၁၀ (p) / ၃ (b)။",
+    "reason": "Replaces untaught bare kanji 匹, 杯 with kana and adds furigana to 本 in memory_hook.",
+    "severity": "MINOR",
+    "confidence": "high"
+  },
+  {
+    "target_file": "content/U5/U5_L05.json",
+    "target_field": "grammar[1].memory_hook",
+    "old_value": "ယေဘုယျအရေအတွက် = いくつ ｜ ရေတွက်ပုံအတိအကျ = 何〜 ｜ အကြမ်းဖျင်းကြာချိန် = どのくらい။",
+    "new_value": "ယေဘုယျအရေအတွက် = いくつ ｜ ရေတွက်ပုံအတိအကျ = 何(なん)〜 ｜ အကြမ်းဖျင်းကြာချိန် = どのくらい။",
+    "reason": "Adds furigana to 何 in memory_hook.",
+    "severity": "MINOR",
+    "confidence": "high"
+  }
+]

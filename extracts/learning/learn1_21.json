@@ -1,0 +1,579 @@
+{
+  "book": "learn1",
+  "lesson": 21,
+  "source_chunks": [
+    "batch11.md"
+  ],
+  "function": "Share personal judgments, report speech directly or indirectly, invite agreement, and specify where events happen.",
+  "grammar": [
+    {
+      "pattern": "Plain Form と 思います",
+      "use": "Expresses a speaker's belief or guess by quoting a plain-form clause with と, keeping だ on nouns and な-adjectives.",
+      "tag": "expressing_opinion_to_omoimasu",
+      "prerequisites": [
+        "polite_vs_plain_form_paradigm"
+      ],
+      "common_confusions": [
+        "Negating 思います instead of putting the negative inside the quoted clause",
+        "Dropping だ after a noun or な-adjective before と"
+      ]
+    },
+    {
+      "pattern": "「Direct Quote」/ Plain Form と 言いました",
+      "use": "Reports what someone said either verbatim in quotation marks or indirectly via a plain clause followed by と.",
+      "tag": "direct_and_indirect_quotation_to_iimashita",
+      "prerequisites": [
+        "polite_vs_plain_form_paradigm"
+      ],
+      "common_confusions": [
+        "Leaving polite ます or です inside an indirect quote",
+        "Omitting だ before と on indirect noun or な-adjective quotes"
+      ]
+    },
+    {
+      "pattern": "V / い-Adj（Plain Form）/ な-Adj / Noun でしょう？",
+      "use": "Checks for listener agreement with a rising-then-falling pitch contour, omitting だ on nouns and な-adjectives.",
+      "tag": "seeking_confirmation_deshou",
+      "prerequisites": [
+        "polite_vs_plain_form_paradigm"
+      ],
+      "common_confusions": [
+        "Inserting だ before でしょう？ on noun or な-adjective predicates",
+        "Using flat falling pitch like a guess instead of confirmation intonation"
+      ]
+    },
+    {
+      "pattern": "Noun1（place）で Noun2（event）が あります",
+      "use": "Identifies the venue where a scheduled event, gathering, or incident occurs using で rather than static に.",
+      "tag": "event_location_particle_de",
+      "prerequisites": [
+        "existence_ni_arimasu"
+      ],
+      "common_confusions": [
+        "Using に for event venues by analogy with static objects",
+        "Confusing event あります with possession あります"
+      ]
+    },
+    {
+      "pattern": "Noun でも V",
+      "use": "Proposes an example option casually without excluding other choices.",
+      "tag": "representative_suggestion_demo",
+      "prerequisites": [
+        "invitation_masenka"
+      ],
+      "common_confusions": [
+        "Using を instead of でも when making an open-ended offer",
+        "Interpreting でも here as the sentence-initial conjunction meaning however"
+      ]
+    },
+    {
+      "pattern": "Vない と……",
+      "use": "Conveys an urgent personal duty in everyday speech by trailing off after the negative conditional と.",
+      "tag": "colloquial_obligation_naito",
+      "prerequisites": [
+        "obligation_nakereba_narimasen"
+      ],
+      "common_confusions": [
+        "Using Vないと…… in formal written reports instead of 〜なければなりません",
+        "Attaching と to the dictionary form instead of the ない stem"
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "ja": "思います",
+      "reading": "おもいます",
+      "my": "ထင်သည်၊ ယူဆသည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "言います",
+      "reading": "いいます",
+      "my": "ပြောသည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "勝ちます",
+      "reading": "かちます",
+      "my": "အနိုင်ရသည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "負けます",
+      "reading": "まけます",
+      "my": "ရှုံးနိမ့်သည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "あります［お祭りが〜］",
+      "reading": "あります［おまつりが〜］",
+      "my": "[ပွဲတော်] ရှိသည် (ကျင်းပသည်)",
+      "pos": "verb"
+    },
+    {
+      "ja": "役に立ちます",
+      "reading": "やくにたちます",
+      "my": "အသုံးဝင်သည်၊ အကျိုးပြုသည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "動きます",
+      "reading": "うごきます",
+      "my": "လှုပ်ရှားသည်၊ အလုပ်လုပ်သည် (စက်ပစ္စည်း)",
+      "pos": "verb"
+    },
+    {
+      "ja": "やめます［会社を〜］",
+      "reading": "やめます［かいしゃを〜］",
+      "my": "[ကုမ္ပဏီ/အလုပ်] ထွက်သည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "気をつけます",
+      "reading": "きをつけます",
+      "my": "သတိထားသည်၊ ဂရုစိုက်သည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "留学します",
+      "reading": "りゅうがくします",
+      "my": "နိုင်ငံခြားတွင် ပညာတော်သင်သွားသည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "無駄［な］",
+      "reading": "むだ［な］",
+      "my": "အလဟဿဖြစ်သော၊ ဖြုန်းတီးသော",
+      "pos": "adj"
+    },
+    {
+      "ja": "不便［な］",
+      "reading": "ふべん［な］",
+      "my": "အဆင်မပြေသော",
+      "pos": "adj"
+    },
+    {
+      "ja": "すごい",
+      "reading": "すごい",
+      "my": "အံ့ဩဖွယ်ကောင်းသော၊ မိုက်သော",
+      "pos": "adj"
+    },
+    {
+      "ja": "本当",
+      "reading": "ほんとう",
+      "my": "အမှန်တရား၊ တကယ်",
+      "pos": "noun"
+    },
+    {
+      "ja": "うそ",
+      "reading": "うそ",
+      "my": "မုသား၊ အလိမ်အညာ",
+      "pos": "noun"
+    },
+    {
+      "ja": "自動車",
+      "reading": "じどうしゃ",
+      "my": "မော်တော်ကား",
+      "pos": "noun"
+    },
+    {
+      "ja": "交通",
+      "reading": "こうつう",
+      "my": "လမ်းပန်းဆက်သွယ်ရေး၊ ယာဉ်အသွားအလာ",
+      "pos": "noun"
+    },
+    {
+      "ja": "物価",
+      "reading": "ぶっか",
+      "my": "ကုန်ဈေးနှုန်း",
+      "pos": "noun"
+    },
+    {
+      "ja": "放送",
+      "reading": "ほうそう",
+      "my": "အသံလွှင့်ခြင်း၊ ရုပ်သံထုတ်လွှင့်ခြင်း",
+      "pos": "noun"
+    },
+    {
+      "ja": "ニュース",
+      "reading": "ニュース",
+      "my": "သတင်း",
+      "pos": "noun"
+    },
+    {
+      "ja": "アニメ",
+      "reading": "アニメ",
+      "my": "ကာတွန်းရုပ်ရှင် (Anime)",
+      "pos": "noun"
+    },
+    {
+      "ja": "マンガ",
+      "reading": "マンガ",
+      "my": "ကာတွန်းစာအုပ် (Manga)",
+      "pos": "noun"
+    },
+    {
+      "ja": "デザイン",
+      "reading": "デザイン",
+      "my": "ဒီဇိုင်း",
+      "pos": "noun"
+    },
+    {
+      "ja": "夢",
+      "reading": "ゆめ",
+      "my": "အိပ်မက်",
+      "pos": "noun"
+    },
+    {
+      "ja": "天才",
+      "reading": "てんさい",
+      "my": "ပါရမီရှင်",
+      "pos": "noun"
+    },
+    {
+      "ja": "試合",
+      "reading": "しあい",
+      "my": "ပြိုင်ပွဲ (အားကစား)",
+      "pos": "noun"
+    },
+    {
+      "ja": "意見",
+      "reading": "いけん",
+      "my": "ထင်မြင်ချက်၊ သဘောထား",
+      "pos": "noun"
+    },
+    {
+      "ja": "話",
+      "reading": "はなし",
+      "my": "စကား၊ ပုံပြင်၊ အကြောင်းအရာ",
+      "pos": "noun"
+    },
+    {
+      "ja": "地球",
+      "reading": "ちきゅう",
+      "my": "ကမ္ဘာမြေကြီး",
+      "pos": "noun"
+    },
+    {
+      "ja": "月",
+      "reading": "つき",
+      "my": "လ (ကောင်းကင်ရှိလ)",
+      "pos": "noun"
+    },
+    {
+      "ja": "最近",
+      "reading": "さいきん",
+      "my": "မကြာသေးမီက၊ အခုတလော",
+      "pos": "noun"
+    },
+    {
+      "ja": "たぶん",
+      "reading": "たぶん",
+      "my": "ဖြစ်နိုင်ခြေရှိသည်၊ ဘာမဆိုဖြစ်နိုင်သည် (ခန့်မှန်းခြေ)",
+      "pos": "other"
+    },
+    {
+      "ja": "きっと",
+      "reading": "きっと",
+      "my": "သေချာပေါက်၊ ကျိန်းသေ",
+      "pos": "other"
+    },
+    {
+      "ja": "本当に",
+      "reading": "ほんとうに",
+      "my": "တကယ်ကို",
+      "pos": "other"
+    },
+    {
+      "ja": "そんなに",
+      "reading": "そんなに",
+      "my": "အဲဒီလောက်ကြီး (မ〜ဘူး)",
+      "pos": "other"
+    },
+    {
+      "ja": "〜について",
+      "reading": "〜について",
+      "my": "〜နှင့်ပတ်သက်၍",
+      "pos": "other"
+    },
+    {
+      "ja": "しかたがありません",
+      "reading": "しかたがありません",
+      "my": "မတတ်နိုင်ဘူးပေါ့",
+      "pos": "other"
+    },
+    {
+      "ja": "しばらくですね",
+      "reading": "しばらくですね",
+      "my": "မတွေ့တာကြာပြီနော်",
+      "pos": "other"
+    },
+    {
+      "ja": "〜でも飲みませんか",
+      "reading": "〜でものみませんか",
+      "my": "〜လောက် သောက်ကြမလား",
+      "pos": "other"
+    },
+    {
+      "ja": "見ないと……",
+      "reading": "みないと……",
+      "my": "မကြည့်လို့ မဖြစ်တော့ဘူး... (ကြည့်ရဦးမယ်)",
+      "pos": "other"
+    },
+    {
+      "ja": "もちろん",
+      "reading": "もちろん",
+      "my": "ဒါပေါ့၊ သေချာတာပေါ့",
+      "pos": "other"
+    }
+  ],
+  "kanji": [
+    {
+      "char": "思",
+      "readings": [
+        "おも"
+      ]
+    },
+    {
+      "char": "言",
+      "readings": [
+        "い"
+      ]
+    },
+    {
+      "char": "勝",
+      "readings": [
+        "か"
+      ]
+    },
+    {
+      "char": "負",
+      "readings": [
+        "ま"
+      ]
+    },
+    {
+      "char": "役",
+      "readings": [
+        "やく"
+      ]
+    },
+    {
+      "char": "立",
+      "readings": [
+        "た"
+      ]
+    },
+    {
+      "char": "動",
+      "readings": [
+        "うご",
+        "どう"
+      ]
+    },
+    {
+      "char": "気",
+      "readings": [
+        "き"
+      ]
+    },
+    {
+      "char": "留",
+      "readings": [
+        "りゅう"
+      ]
+    },
+    {
+      "char": "学",
+      "readings": [
+        "がく"
+      ]
+    },
+    {
+      "char": "無",
+      "readings": [
+        "む"
+      ]
+    },
+    {
+      "char": "駄",
+      "readings": [
+        "だ"
+      ]
+    },
+    {
+      "char": "不",
+      "readings": [
+        "ふ"
+      ]
+    },
+    {
+      "char": "便",
+      "readings": [
+        "べん"
+      ]
+    },
+    {
+      "char": "本",
+      "readings": [
+        "ほん"
+      ]
+    },
+    {
+      "char": "当",
+      "readings": [
+        "とう"
+      ]
+    },
+    {
+      "char": "自",
+      "readings": [
+        "じ"
+      ]
+    },
+    {
+      "char": "車",
+      "readings": [
+        "しゃ"
+      ]
+    },
+    {
+      "char": "交",
+      "readings": [
+        "こう"
+      ]
+    },
+    {
+      "char": "通",
+      "readings": [
+        "つう"
+      ]
+    },
+    {
+      "char": "放",
+      "readings": [
+        "ほう"
+      ]
+    },
+    {
+      "char": "送",
+      "readings": [
+        "そう"
+      ]
+    },
+    {
+      "char": "夢",
+      "readings": [
+        "ゆめ"
+      ]
+    },
+    {
+      "char": "天",
+      "readings": [
+        "てん"
+      ]
+    },
+    {
+      "char": "才",
+      "readings": [
+        "さい"
+      ]
+    },
+    {
+      "char": "試",
+      "readings": [
+        "し"
+      ]
+    },
+    {
+      "char": "合",
+      "readings": [
+        "あい"
+      ]
+    },
+    {
+      "char": "意",
+      "readings": [
+        "い"
+      ]
+    },
+    {
+      "char": "見",
+      "readings": [
+        "けん"
+      ]
+    },
+    {
+      "char": "話",
+      "readings": [
+        "はなし"
+      ]
+    },
+    {
+      "char": "地",
+      "readings": [
+        "ち"
+      ]
+    },
+    {
+      "char": "球",
+      "readings": [
+        "きゅう"
+      ]
+    },
+    {
+      "char": "月",
+      "readings": [
+        "つき"
+      ]
+    },
+    {
+      "char": "最",
+      "readings": [
+        "さい"
+      ]
+    },
+    {
+      "char": "近",
+      "readings": [
+        "きん"
+      ]
+    }
+  ],
+  "burmese_terms": [
+    {
+      "concept": "Expressing opinion/conjecture (〜と思います)",
+      "term_my": "ထင်မြင်ချက်ပြ「〜と思います」"
+    },
+    {
+      "concept": "Direct and indirect quotation (〜と言いました)",
+      "term_my": "တိုက်ရိုက်နှင့်သွယ်ဝိုက်ကိုးကားခြင်း「〜と言いました」"
+    },
+    {
+      "concept": "Seeking confirmation (〜でしょう？)",
+      "term_my": "သဘောတူညီမှုတောင်းခံခြင်း「〜でしょう？」"
+    },
+    {
+      "concept": "Event-location particle で",
+      "term_my": "ဖြစ်ရပ်/ပွဲကျင်းပရာနေရာပြ「で」"
+    },
+    {
+      "concept": "Open suggestion particle でも",
+      "term_my": "အကြံပြုနမူနာပြ「〜でも」"
+    }
+  ],
+  "teaching_approach": "The lesson puts Lesson 20 plain forms to immediate use inside embedded opinion and speech clauses. It contrasts だ retention before と against だ omission before でしょう？, and pairs modal adverbs with sentence-level negative placement.",
+  "burmese_difficulty_notes": [
+    "Retaining だ before と in opinion and quote clauses while omitting it before でしょう？",
+    "Placing negation inside the embedded clause rather than on 思います for negative opinions",
+    "Choosing で for event venues instead of static existence particle に",
+    "Pairing そんなに with a negative verb or adjective predicate"
+  ],
+  "beyond_n5": [
+    "direct_and_indirect_quotation_to_iimashita",
+    "seeking_confirmation_deshou",
+    "colloquial_obligation_naito"
+  ],
+  "confidence": "high",
+  "notes": "Cleanly structured lesson with 6 grammar points, 41 vocabulary items, and 35 unique kanji."
+}

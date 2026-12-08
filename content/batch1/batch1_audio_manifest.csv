@@ -1,0 +1,13 @@
+audio_filename,unit,lesson,question_num,speaker_gender,speech_rate,japanese_script,burmese_context
+u01_l04_q01.mp3,1,4,1,female,0.9,初めまして。私はリンです。ミャンマーから来ました。よろしくお願いします。,Unit 1 self-introduction stating Myanmar origin
+u01_l04_q02.mp3,1,4,2,male,0.9,あの方は佐藤さんです。さくら病院の医者です。,Unit 1 introducing Sato as a doctor at Sakura Hospital
+u01_l04_q03.mp3,1,4,3,dialogue_mf,0.9,田中さんは学生ですか。いいえ、学生じゃありません。会社員です。,Unit 1 Q&A clarifying Tanaka is a company employee
+u01_l04_q04.mp3,1,4,4,female,0.9,ミンスーさんは学生です。スースーさんも学生です。,Unit 1 inclusive particle mo for two students
+u01_l04_q05.mp3,1,4,5,dialogue_mf,0.9,ヤンさんは何歳ですか。23歳です。,Unit 1 asking and answering Yan's age
+u01_l04_q06.mp3,1,4,6,male,0.9,あの方はどなたですか。山田さんです。東京大学の研究者です。,Unit 1 polite introduction of Yamada as a researcher
+u02_l04_q01.mp3,2,4,1,female,0.9,これは何ですか。それは辞書です。,Unit 2 identifying a dictionary
+u02_l04_q02.mp3,2,4,2,dialogue_mf,0.9,この傘はだれのですか。スースーさんのです。,Unit 2 asking ownership of an umbrella
+u02_l04_q03.mp3,2,4,3,dialogue_mf,0.9,それは鉛筆ですか。いいえ、違います。ボールペンです。,Unit 2 denying pencil and clarifying ballpoint pen
+u02_l04_q04.mp3,2,4,4,dialogue_mf,0.9,この本はカメラの本ですか、コンピューターの本ですか。コンピューターの本です。,Unit 2 alternative question about book topic
+u02_l04_q05.mp3,2,4,5,female,0.9,あのう、これ、ミャンマーのお土産です。どうぞ。どうもありがとうございます。,Unit 2 offering a Myanmar souvenir politely
+u02_l04_q06.mp3,2,4,6,dialogue_mf,0.9,あの車は日本の車ですか。はい、そうです。そうですか。,Unit 2 confirming car origin with falling-intonation sou desu ka

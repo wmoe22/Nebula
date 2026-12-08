@@ -1,0 +1,614 @@
+{
+  "book": "learn1",
+  "lesson": 10,
+  "source_chunks": [
+    "batch5.md"
+  ],
+  "function": "Report whether living beings or inanimate things exist, pinpoint their locations using relative position nouns, and give non-exhaustive lists with や.",
+  "grammar": [
+    {
+      "pattern": "Noun が います / あります",
+      "use": "Expresses that a person or animal exists with います, or an object, plant, or place exists with あります.",
+      "tag": "existence_verbs_imasu_arimasu",
+      "prerequisites": [
+        "stative_verbs_arimasu_wakarimasu_ga"
+      ],
+      "common_confusions": [
+        "Using あります for people or pets",
+        "Using います for plants, trees, or buildings"
+      ]
+    },
+    {
+      "pattern": "Noun1（place）に Noun2 が います / あります",
+      "use": "Introduces what exists at a given place by marking the place with に and the entity with が.",
+      "tag": "existence_location_particle_ni",
+      "prerequisites": [
+        "existence_verbs_imasu_arimasu"
+      ],
+      "common_confusions": [
+        "Marking the static location of existence with で instead of に"
+      ]
+    },
+    {
+      "pattern": "Noun1 は Noun2（place）に います / あります",
+      "use": "States the whereabouts of an already-identified entity by fronting it as the は topic.",
+      "tag": "topicalized_subject_location_wa_ni",
+      "prerequisites": [
+        "existence_location_particle_ni"
+      ],
+      "common_confusions": [
+        "Substituting です for います or あります after a location phrase",
+        "Keeping が on a known topic when answering a どこ question"
+      ]
+    },
+    {
+      "pattern": "Noun1 の Noun2（position）",
+      "use": "Builds a relative location phrase by linking a reference object to a spatial noun with の.",
+      "tag": "spatial_position_nouns_with_no",
+      "prerequisites": [
+        "noun_modifier_no_affiliation"
+      ],
+      "common_confusions": [
+        "Reversing the reference noun and the spatial word around の",
+        "Using 隣 between unrelated categories instead of 近く or 横"
+      ]
+    },
+    {
+      "pattern": "Noun1 や Noun2［など］",
+      "use": "Names sample items from a larger group without claiming the list is complete.",
+      "tag": "non_exhaustive_listing_particle_ya",
+      "prerequisites": [
+        "noun_copula_affirmative"
+      ],
+      "common_confusions": [
+        "Using exhaustive と when only a few examples are meant"
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "ja": "います",
+      "reading": "います",
+      "my": "ရှိသည် (သက်ရှိ-လူ/တိရစ္ဆာန်)",
+      "pos": "verb"
+    },
+    {
+      "ja": "あります",
+      "reading": "あります",
+      "my": "ရှိသည် (သက်မဲ့-ပစ္စည်း/အပင်/နေရာ)",
+      "pos": "verb"
+    },
+    {
+      "ja": "いろいろ［な］",
+      "reading": "いろいろ［な］",
+      "my": "အမျိုးမျိုးသော",
+      "pos": "adj"
+    },
+    {
+      "ja": "男の人",
+      "reading": "おとこのひと",
+      "my": "ယောက်ျား၊ အမျိုးသား",
+      "pos": "noun"
+    },
+    {
+      "ja": "女の人",
+      "reading": "おんなのひと",
+      "my": "မိန်းမ၊ အမျိုးသမီး",
+      "pos": "noun"
+    },
+    {
+      "ja": "男の子",
+      "reading": "おとこのこ",
+      "my": "ယောက်ျားလေး",
+      "pos": "noun"
+    },
+    {
+      "ja": "女の子",
+      "reading": "おんなのこ",
+      "my": "မိန်းကလေး",
+      "pos": "noun"
+    },
+    {
+      "ja": "犬",
+      "reading": "いぬ",
+      "my": "ခွေး",
+      "pos": "noun"
+    },
+    {
+      "ja": "猫",
+      "reading": "ねこ",
+      "my": "ကြောင်",
+      "pos": "noun"
+    },
+    {
+      "ja": "木",
+      "reading": "き",
+      "my": "သစ်ပင်",
+      "pos": "noun"
+    },
+    {
+      "ja": "物",
+      "reading": "もの",
+      "my": "ပစ္စည်း၊ အရာဝတ္ထု",
+      "pos": "noun"
+    },
+    {
+      "ja": "フィルム",
+      "reading": "フィルム",
+      "my": "ဖလင်လိပ်",
+      "pos": "noun"
+    },
+    {
+      "ja": "電池",
+      "reading": "でんち",
+      "my": "ဓာတ်ခဲ",
+      "pos": "noun"
+    },
+    {
+      "ja": "箱",
+      "reading": "はこ",
+      "my": "သေတ္တာ၊ ဘူး",
+      "pos": "noun"
+    },
+    {
+      "ja": "スイッチ",
+      "reading": "スイッチ",
+      "my": "ခလုတ်",
+      "pos": "noun"
+    },
+    {
+      "ja": "冷蔵庫",
+      "reading": "れいぞうこ",
+      "my": "ရေခဲသေတ္တာ",
+      "pos": "noun"
+    },
+    {
+      "ja": "テーブル",
+      "reading": "テーブル",
+      "my": "စားပွဲ",
+      "pos": "noun"
+    },
+    {
+      "ja": "ベッド",
+      "reading": "ベッド",
+      "my": "ခုတင်၊ အိပ်ရာ",
+      "pos": "noun"
+    },
+    {
+      "ja": "棚",
+      "reading": "たな",
+      "my": "စင် (စာအုပ်စင် စသည်)",
+      "pos": "noun"
+    },
+    {
+      "ja": "ドア",
+      "reading": "ドア",
+      "my": "တံခါး",
+      "pos": "noun"
+    },
+    {
+      "ja": "窓",
+      "reading": "まど",
+      "my": "ပြတင်းပေါက်",
+      "pos": "noun"
+    },
+    {
+      "ja": "ポスト",
+      "reading": "ポスト",
+      "my": "စာတိုက်ပုံး",
+      "pos": "noun"
+    },
+    {
+      "ja": "ビル",
+      "reading": "ビル",
+      "my": "အဆောက်အအုံ",
+      "pos": "noun"
+    },
+    {
+      "ja": "公園",
+      "reading": "こうえん",
+      "my": "ပန်းခြံ",
+      "pos": "noun"
+    },
+    {
+      "ja": "喫茶店",
+      "reading": "きっさてん",
+      "my": "ကော်ဖီဆိုင်၊ လက်ဖက်ရည်ဆိုင်",
+      "pos": "noun"
+    },
+    {
+      "ja": "本屋",
+      "reading": "ほんや",
+      "my": "စာအုပ်ဆိုင်",
+      "pos": "noun"
+    },
+    {
+      "ja": "〜屋",
+      "reading": "〜や",
+      "my": "〜ဆိုင်",
+      "pos": "other"
+    },
+    {
+      "ja": "乗り場",
+      "reading": "のりば",
+      "my": "ယာဉ်စီးရန်နေရာ (ဂိတ်)",
+      "pos": "noun"
+    },
+    {
+      "ja": "県",
+      "reading": "けん",
+      "my": "ခရိုင်၊ ပြည်နယ်",
+      "pos": "noun"
+    },
+    {
+      "ja": "上",
+      "reading": "うえ",
+      "my": "အပေါ်",
+      "pos": "noun"
+    },
+    {
+      "ja": "下",
+      "reading": "した",
+      "my": "အောက်",
+      "pos": "noun"
+    },
+    {
+      "ja": "前",
+      "reading": "まえ",
+      "my": "အရှေ့",
+      "pos": "noun"
+    },
+    {
+      "ja": "うしろ",
+      "reading": "うしろ",
+      "my": "အနောက်",
+      "pos": "noun"
+    },
+    {
+      "ja": "右",
+      "reading": "みぎ",
+      "my": "ညာဘက်",
+      "pos": "noun"
+    },
+    {
+      "ja": "左",
+      "reading": "ひだり",
+      "my": "ဘယ်ဘက်",
+      "pos": "noun"
+    },
+    {
+      "ja": "中",
+      "reading": "なか",
+      "my": "အထဲ၊ အတွင်း",
+      "pos": "noun"
+    },
+    {
+      "ja": "外",
+      "reading": "そと",
+      "my": "အပြင်",
+      "pos": "noun"
+    },
+    {
+      "ja": "隣",
+      "reading": "となり",
+      "my": "ဘေးချင်းကပ်လျက်",
+      "pos": "noun"
+    },
+    {
+      "ja": "近く",
+      "reading": "ちかく",
+      "my": "အနီးအနား",
+      "pos": "noun"
+    },
+    {
+      "ja": "間",
+      "reading": "あいだ",
+      "my": "အကြား၊ ကြားထဲ",
+      "pos": "noun"
+    },
+    {
+      "ja": "〜や〜［など］",
+      "reading": "〜や〜［など］",
+      "my": "〜နှင့်〜 [စသည်ဖြင့်]",
+      "pos": "other"
+    },
+    {
+      "ja": "いちばん〜",
+      "reading": "いちばん〜",
+      "my": "အ〜ဆုံး",
+      "pos": "other"
+    },
+    {
+      "ja": "〜段目",
+      "reading": "〜だんめ",
+      "my": "〜ဆင့်မြောက်",
+      "pos": "counter"
+    },
+    {
+      "ja": "［どうも］すみません",
+      "reading": "［どうも］すみません",
+      "my": "ကျေးဇူးတင်ပါတယ် (အကူအညီရယူသည့်အခါသုံး)",
+      "pos": "other"
+    },
+    {
+      "ja": "チリソース",
+      "reading": "チリソース",
+      "my": "ငရုတ်ဆီ",
+      "pos": "noun"
+    },
+    {
+      "ja": "奥",
+      "reading": "おく",
+      "my": "အတွင်းဘက်ပိုင်း",
+      "pos": "noun"
+    },
+    {
+      "ja": "スパイス・コーナー",
+      "reading": "スパイス・コーナー",
+      "my": "ဟင်းခတ်အမွှေးအကြိုင်ကောင်တာ",
+      "pos": "noun"
+    }
+  ],
+  "kanji": [
+    {
+      "char": "男",
+      "readings": [
+        "おとこ"
+      ]
+    },
+    {
+      "char": "女",
+      "readings": [
+        "おんな"
+      ]
+    },
+    {
+      "char": "子",
+      "readings": [
+        "こ"
+      ]
+    },
+    {
+      "char": "犬",
+      "readings": [
+        "いぬ"
+      ]
+    },
+    {
+      "char": "猫",
+      "readings": [
+        "ねこ"
+      ]
+    },
+    {
+      "char": "木",
+      "readings": [
+        "き"
+      ]
+    },
+    {
+      "char": "物",
+      "readings": [
+        "もの"
+      ]
+    },
+    {
+      "char": "電",
+      "readings": [
+        "でん"
+      ]
+    },
+    {
+      "char": "池",
+      "readings": [
+        "ち"
+      ]
+    },
+    {
+      "char": "箱",
+      "readings": [
+        "はこ"
+      ]
+    },
+    {
+      "char": "冷",
+      "readings": [
+        "れい"
+      ]
+    },
+    {
+      "char": "蔵",
+      "readings": [
+        "ぞう"
+      ]
+    },
+    {
+      "char": "庫",
+      "readings": [
+        "こ"
+      ]
+    },
+    {
+      "char": "棚",
+      "readings": [
+        "たな"
+      ]
+    },
+    {
+      "char": "窓",
+      "readings": [
+        "まど"
+      ]
+    },
+    {
+      "char": "公",
+      "readings": [
+        "こう"
+      ]
+    },
+    {
+      "char": "園",
+      "readings": [
+        "えん"
+      ]
+    },
+    {
+      "char": "喫",
+      "readings": [
+        "きっ"
+      ]
+    },
+    {
+      "char": "茶",
+      "readings": [
+        "さ"
+      ]
+    },
+    {
+      "char": "店",
+      "readings": [
+        "てん"
+      ]
+    },
+    {
+      "char": "本",
+      "readings": [
+        "ほん"
+      ]
+    },
+    {
+      "char": "屋",
+      "readings": [
+        "や"
+      ]
+    },
+    {
+      "char": "乗",
+      "readings": [
+        "の"
+      ]
+    },
+    {
+      "char": "場",
+      "readings": [
+        "ば"
+      ]
+    },
+    {
+      "char": "県",
+      "readings": [
+        "けん"
+      ]
+    },
+    {
+      "char": "上",
+      "readings": [
+        "うえ"
+      ]
+    },
+    {
+      "char": "下",
+      "readings": [
+        "した"
+      ]
+    },
+    {
+      "char": "前",
+      "readings": [
+        "まえ"
+      ]
+    },
+    {
+      "char": "右",
+      "readings": [
+        "みぎ"
+      ]
+    },
+    {
+      "char": "左",
+      "readings": [
+        "ひだり"
+      ]
+    },
+    {
+      "char": "中",
+      "readings": [
+        "なか"
+      ]
+    },
+    {
+      "char": "外",
+      "readings": [
+        "そと"
+      ]
+    },
+    {
+      "char": "隣",
+      "readings": [
+        "となり"
+      ]
+    },
+    {
+      "char": "近",
+      "readings": [
+        "ちか"
+      ]
+    },
+    {
+      "char": "間",
+      "readings": [
+        "あいだ"
+      ]
+    },
+    {
+      "char": "段",
+      "readings": [
+        "だん"
+      ]
+    },
+    {
+      "char": "目",
+      "readings": [
+        "め"
+      ]
+    },
+    {
+      "char": "奥",
+      "readings": [
+        "おく"
+      ]
+    }
+  ],
+  "burmese_terms": [
+    {
+      "concept": "Existence verbs います (animate) and あります (inanimate)",
+      "term_my": "တည်ရှိမှုပြကြိယာ「います・あります」"
+    },
+    {
+      "concept": "Location-of-existence particle に",
+      "term_my": "တည်ရှိရာနေရာပြဝိဘတ်「に」"
+    },
+    {
+      "concept": "Spatial position nouns (上, 下, 前, etc.)",
+      "term_my": "တည်နေရာပြနာမ်များ"
+    },
+    {
+      "concept": "Non-exhaustive listing particles や〜など",
+      "term_my": "နမူနာဖော်ပြစကားဆက်「や〜など」"
+    },
+    {
+      "concept": "Superlative marker いちばん",
+      "term_my": "အနှိုင်းမဲ့အဆင့်ပြ「いちばん」"
+    }
+  ],
+  "teaching_approach": "The lesson pairs the animate-inanimate verb split with a topic-focus contrast between introducing new items and locating known ones. Spatial nouns and sample listing build practical navigation and room-description skills.",
+  "burmese_difficulty_notes": [
+    "Separating います for humans and animals from あります for objects and plants, since Burmese uses ရှိသည် for all of them",
+    "Choosing static location に with います/あります instead of action location で",
+    "Swapping particle order between に〜が (introducing what is there) and は〜に (locating a known item)",
+    "Restricting 隣 to matching item types, such as building next to building"
+  ],
+  "beyond_n5": [],
+  "confidence": "high",
+  "notes": "Cleanly structured lesson with 5 grammar points, 47 vocabulary items, and 38 kanji."
+}

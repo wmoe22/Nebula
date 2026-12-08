@@ -1,0 +1,215 @@
+[
+  {
+    "id": "U0",
+    "order": 0,
+    "title_ja": "ひらがな・カタカナ",
+    "title_en": "Script-First Foundation: Hiragana & Katakana",
+    "title_my_draft": "အခြေခံ ဟိရာဂါနနှင့် ခါတာခါန စာလုံးများ",
+    "can_do_goal": "Read and distinguish all basic Hiragana, Katakana, voiced sounds, contracted syllables, geminates, and long vowels.",
+    "prerequisites": [],
+    "lesson_ids": [
+      "U0_L01",
+      "U0_L02",
+      "U0_L03",
+      "U0_L04",
+      "U0_L05",
+      "U0_L06"
+    ]
+  },
+  {
+    "id": "U1",
+    "order": 1,
+    "title_ja": "はじめまして・自己紹介",
+    "title_en": "Introducing Yourself & Basic Identity",
+    "title_my_draft": "မိတ်ဆက်ခြင်းနှင့် မိမိအကြောင်း ပြောဆိုခြင်း",
+    "can_do_goal": "Introduce yourself, state names, nationalities, and roles, and ask simple yes/no identity questions.",
+    "prerequisites": [
+      "U0"
+    ],
+    "lesson_ids": [
+      "U1_L01",
+      "U1_L02",
+      "U1_L03",
+      "U1_L04"
+    ]
+  },
+  {
+    "id": "U2",
+    "order": 2,
+    "title_ja": "これ・ここ・数と買い物",
+    "title_en": "Pointing Out Things, Places, Numbers & Shopping",
+    "title_my_draft": "အရာဝတ္ထုများ၊ နေရာများ ညွှန်ပြခြင်း၊ ဂဏန်းများနှင့် ဈေးဝယ်ခြင်း",
+    "can_do_goal": "Point to objects and places, count 1 to 10,000, ask prices, and complete simple purchases.",
+    "prerequisites": [
+      "U1"
+    ],
+    "lesson_ids": [
+      "U2_L01",
+      "U2_L02",
+      "U2_L03",
+      "U2_L04",
+      "U2_L05",
+      "U2_L06",
+      "U2_L07"
+    ]
+  },
+  {
+    "id": "U3",
+    "order": 3,
+    "title_ja": "時間・カレンダー・毎日の動詞",
+    "title_en": "Time, Calendar & Daily Polite Verbs",
+    "title_my_draft": "အချိန်၊ ပြက္ခဒိန်နှင့် နေ့စဉ်ကြိယာများ",
+    "can_do_goal": "Tell time, name months and days, and describe daily routines using polite verb tenses and motion particles.",
+    "prerequisites": [
+      "U2"
+    ],
+    "lesson_ids": [
+      "U3_L01",
+      "U3_L02",
+      "U3_L03",
+      "U3_L04",
+      "U3_L05",
+      "U3_L06"
+    ]
+  },
+  {
+    "id": "U4",
+    "order": 4,
+    "title_ja": "日々の行動・誘い・やりもらい",
+    "title_en": "Everyday Actions, Invitations & Giving/Receiving",
+    "title_my_draft": "နေ့စဉ်လှုပ်ရှားမှု၊ ဖိတ်ခေါ်ခြင်းနှင့် ပေးကမ်းလက်ခံခြင်း",
+    "can_do_goal": "Talk about daily activities, invite others politely, and describe giving and receiving.",
+    "prerequisites": [
+      "U3"
+    ],
+    "lesson_ids": [
+      "U4_L01",
+      "U4_L02",
+      "U4_L03",
+      "U4_L04",
+      "U4_L05",
+      "U4_L06"
+    ]
+  },
+  {
+    "id": "U5",
+    "order": 5,
+    "title_ja": "存在・位置・数え方",
+    "title_en": "Existence, Spatial Positions & Counters",
+    "title_my_draft": "တည်ရှိမှု၊ နေရာအနေအထားနှင့် အရေအတွက် ရေတွက်ပုံများ",
+    "can_do_goal": "Describe where people and objects exist, use spatial nouns, and count items with N5 counters.",
+    "prerequisites": [
+      "U4"
+    ],
+    "lesson_ids": [
+      "U5_L01",
+      "U5_L02",
+      "U5_L03",
+      "U5_L04",
+      "U5_L05",
+      "U5_L06"
+    ]
+  },
+  {
+    "id": "U6",
+    "order": 6,
+    "title_ja": "形容詞・好き嫌い・比較・理由",
+    "title_en": "Adjectives, Preferences, Comparisons & Reasons",
+    "title_my_draft": "နာမဝိသေသနများ၊ နှစ်သက်မှု၊ နှိုင်းယှဉ်မှုနှင့် အကြောင်းပြချက်",
+    "can_do_goal": "Describe people and places with い/な adjectives, express preferences and reasons, and compare things.",
+    "prerequisites": [
+      "U5"
+    ],
+    "lesson_ids": [
+      "U6_L01",
+      "U6_L02",
+      "U6_L03",
+      "U6_L04",
+      "U6_L05",
+      "U6_L06",
+      "U6_L07",
+      "U6_L08"
+    ]
+  },
+  {
+    "id": "U7",
+    "order": 7,
+    "title_ja": "願望・て形・お願いと許可",
+    "title_en": "Desires, Verb て-Form, Requests & Permissions",
+    "title_my_draft": "ဆန္ဒပြောဆိုခြင်း၊ ကြိယာ て ပုံစံ၊ တောင်းဆိုမှုနှင့် ခွင့်ပြုချက်",
+    "can_do_goal": "Express wants, master Verb て-form groups, make polite requests, and ask or refuse permission.",
+    "prerequisites": [
+      "U6"
+    ],
+    "lesson_ids": [
+      "U7_L01",
+      "U7_L02",
+      "U7_L03",
+      "U7_L04",
+      "U7_L05",
+      "U7_L06",
+      "U7_L07",
+      "U7_L08"
+    ]
+  },
+  {
+    "id": "U8",
+    "order": 8,
+    "title_ja": "ない形・義務・辞書形",
+    "title_en": "Verb ない-Form, Obligations & Dictionary Form",
+    "title_my_draft": "ကြိယာ ない ပုံစံ၊ တာဝန်ဝတ္တရားနှင့် အဘိဓာန်ပုံစံ",
+    "can_do_goal": "Form Verb ない-form and dictionary form, express negative requests, obligations, abilities, and hobbies.",
+    "prerequisites": [
+      "U7"
+    ],
+    "lesson_ids": [
+      "U8_L01",
+      "U8_L02",
+      "U8_L03",
+      "U8_L04",
+      "U8_L05",
+      "U8_L06",
+      "U8_L07"
+    ]
+  },
+  {
+    "id": "U9",
+    "order": 9,
+    "title_ja": "た形・経験・普通形・変化",
+    "title_en": "Verb た-Form, Experiences, Plain Forms & Change",
+    "title_my_draft": "ကြိယာ た ပုံစံ၊ အတွေ့အကြုံ၊ ရိုးရိုးပုံစံနှင့် ပြောင်းလဲမှု",
+    "can_do_goal": "Use た-form for experiences and sample actions, convert between polite and plain forms, and state opinions and changes.",
+    "prerequisites": [
+      "U8"
+    ],
+    "lesson_ids": [
+      "U9_L01",
+      "U9_L02",
+      "U9_L03",
+      "U9_L04",
+      "U9_L05",
+      "U9_L06",
+      "U9_L07"
+    ]
+  },
+  {
+    "id": "U10",
+    "order": 10,
+    "title_ja": "発展表現とJLPT N5対策",
+    "title_en": "N5-to-N4 Bridge & JLPT N5 Exam Readiness",
+    "title_my_draft": "တိုးချဲ့သဒ္ဒါနှင့် JLPT N5 စာမေးပွဲပြင်ဆင်ခြင်း",
+    "can_do_goal": "Connect clauses with 〜んです, 〜ので, 〜とき, 〜たら, 〜ても, favor verbs, and complete JLPT N5 reading/listening checks.",
+    "prerequisites": [
+      "U9"
+    ],
+    "lesson_ids": [
+      "U10_L01",
+      "U10_L02",
+      "U10_L03",
+      "U10_L04",
+      "U10_L05",
+      "U10_L06",
+      "U10_L07"
+    ]
+  }
+]

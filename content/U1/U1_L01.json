@@ -1,0 +1,313 @@
+{
+  "unit_id": "U1",
+  "lesson_id": "U1_L01",
+  "title_ja": "わたしは〜です",
+  "title_my": "ကျွန်တော်/ကျွန်မသည် 〜 ဖြစ်ပါသည်",
+  "can_do": {
+    "en": "State your name, nationality, and occupation politely using Noun1 は Noun2 です.",
+    "my": "Noun1 は Noun2 です ကိုသုံး၍ မိမိ၏ နာမည်၊ နိုင်ငံသားနှင့် အလုပ်အကိုင်ကို ယဉ်ကျေးစွာ မိတ်ဆက်ပြောဆိုနိုင်မည်။"
+  },
+  "vocab": [
+    {
+      "theme": "Occupations & Roles",
+      "ja": "学生",
+      "kanji": "学生",
+      "reading": "がくせい",
+      "my": "ကျောင်းသား/ကျောင်းသူ",
+      "pos": "noun",
+      "example": {
+        "ja": "アウンさんは 学生(がくせい)です。",
+        "reading": "アウンさんは がくせいです。",
+        "my": "အောင်က ကျောင်းသားပါ။"
+      },
+      "confidence": "high"
+    },
+    {
+      "theme": "Occupations & Roles",
+      "ja": "会社員",
+      "kanji": "会社員",
+      "reading": "かいしゃいん",
+      "my": "ကုမ္ပဏီဝန်ထမ်း",
+      "pos": "noun",
+      "example": {
+        "ja": "ケンさんは 会社(かいしゃ)いんです。",
+        "reading": "ケンさんは かいしゃいんです。",
+        "my": "ကန်က ကုမ္ပဏီဝန်ထမ်းပါ။"
+      },
+      "confidence": "high",
+      "review_note": "Kanji 員 is not in U1_L01.kanji, so example writes 会社(かいしゃ)いん."
+    },
+    {
+      "theme": "Occupations & Roles",
+      "ja": "銀行員",
+      "kanji": "銀行員",
+      "reading": "ぎんこういん",
+      "my": "ဘဏ်ဝန်ထမ်း",
+      "pos": "noun",
+      "example": {
+        "ja": "スウさんは 銀行(ぎんこう)いんです。",
+        "reading": "スウさんは ぎんこういんです。",
+        "my": "စုက ဘဏ်ဝန်ထမ်းပါ။"
+      },
+      "confidence": "high",
+      "review_note": "Kanji 員 is not in U1_L01.kanji, so example writes 銀行(ぎんこう)いん."
+    },
+    {
+      "theme": "Occupations & Roles",
+      "ja": "医者",
+      "kanji": "医者",
+      "reading": "いしゃ",
+      "my": "ဆရာဝန်",
+      "pos": "noun",
+      "example": {
+        "ja": "たなかさんは いしゃです。",
+        "reading": "たなかさんは いしゃです。",
+        "my": "တာနာကာက ဆရာဝန်ပါ။"
+      },
+      "confidence": "high",
+      "review_note": "Kanji 医 and 者 are not in U1_L01.kanji, so example uses hiragana いしゃ."
+    },
+    {
+      "theme": "Country & Nationality",
+      "ja": "日本",
+      "kanji": "日本",
+      "reading": "にほん",
+      "my": "ဂျပန်",
+      "pos": "noun",
+      "example": {
+        "ja": "日本(にほん)は あさです。",
+        "reading": "にほんは あさです。",
+        "my": "ဂျပန်မှာ မနက်ခင်းပါ။"
+      },
+      "confidence": "high"
+    },
+    {
+      "theme": "Country & Nationality",
+      "ja": "にほんじん",
+      "kanji": null,
+      "reading": "にほんじん",
+      "my": "ဂျပန်လူမျိုး",
+      "pos": "noun",
+      "example": {
+        "ja": "さとうさんは にほんじんです。",
+        "reading": "さとうさんは にほんじんです。",
+        "my": "ဆာတိုက ဂျပန်လူမျိုးပါ။"
+      },
+      "confidence": "high"
+    },
+    {
+      "theme": "Addressing People & Pronouns",
+      "ja": "あなた",
+      "kanji": null,
+      "reading": "あなた",
+      "my": "သင်၊ ခင်ဗျား၊ ရှင်",
+      "pos": "noun",
+      "example": {
+        "ja": "あなたは せんせいです。",
+        "reading": "あなたは せんせいです。",
+        "my": "သင်က ဆရာပါ။"
+      },
+      "confidence": "medium",
+      "review_note": "In natural Japanese, あなた is rarely used when the listener's name is known; noted in grammar explanation."
+    },
+    {
+      "theme": "Addressing People & Pronouns",
+      "ja": "あの人（あの方）",
+      "kanji": "あの人（あの方）",
+      "reading": "あのひと（あのかた）",
+      "my": "ဟိုလူ (ဟိုပုဂ္ဂိုလ်)",
+      "pos": "noun",
+      "example": {
+        "ja": "あの 人(ひと)は ぎんこういんです。",
+        "reading": "あの ひとは ぎんこういんです。",
+        "my": "ဟိုလူက ဘဏ်ဝန်ထမ်းပါ။"
+      },
+      "confidence": "high",
+      "review_note": "Kanji 方 is not in U1_L01.kanji; example uses あの 人(ひと)."
+    },
+    {
+      "theme": "Addressing People & Pronouns",
+      "ja": "〜さん",
+      "kanji": null,
+      "reading": "〜さん",
+      "my": "ဦး〜၊ ဒေါ်〜၊ ကို〜၊ မ〜 (ယဉ်ကျေးမှုခေါ်ဝေါ်ပုံ)",
+      "pos": "other",
+      "example": {
+        "ja": "リンさんは 学生(がくせい)です。",
+        "reading": "リンさんは がくせいです。",
+        "my": "လင်းက ကျောင်းသူပါ။"
+      },
+      "confidence": "high"
+    },
+    {
+      "theme": "Addressing People & Pronouns",
+      "ja": "〜ちゃん",
+      "kanji": null,
+      "reading": "〜ちゃん",
+      "my": "မောင်〜၊ မ〜 (ကလေးခေါ်)",
+      "pos": "other",
+      "example": {
+        "ja": "ハナちゃんは げんきです。",
+        "reading": "ハナちゃんは げんきです。",
+        "my": "ဟာနလေးက ကျန်းမာရွှင်လန်းပါတယ်။"
+      },
+      "confidence": "high"
+    },
+    {
+      "theme": "Greetings",
+      "ja": "初めまして",
+      "kanji": "初めまして",
+      "reading": "はじめまして",
+      "my": "တွေ့ရတာဝမ်းသာပါတယ်",
+      "pos": "other",
+      "example": {
+        "ja": "はじめまして。わたしは アウンです。",
+        "reading": "はじめまして。わたしは アウンです。",
+        "my": "တွေ့ရတာ ဝမ်းသာပါတယ်။ ကျွန်တော်က အောင်ပါ။"
+      },
+      "confidence": "high",
+      "review_note": "Kanji 初 is not in U1_L01.kanji, so example uses hiragana はじめまして."
+    }
+  ],
+  "grammar": [
+    {
+      "tag": "noun_copula_affirmative",
+      "pattern": "Noun1 は Noun2 です",
+      "explanation_my": "「Noun1 は Noun2 です」 သည် 「Noun1 သည် Noun2 ဖြစ်ပါသည်」 ဟု အဓိပ္ပာယ်ရပြီး ယဉ်ကျေးသော ဝါကျပုံစံဖြစ်သည်။ ဝါကျတည်ဆောက်ပုံသည် မြန်မာစကားနှင့် အစီအစဉ်တူသည် (Topic + ဖြစ်ပါတယ်)။ 「は」 ကို 「ha」 ဟု မဖတ်ဘဲ 「wa」 ဟု ဖတ်ရသည်။ မိမိအကြောင်း ပြောနေကြောင်း သိသာနေလျှင် 「わたしは」 ကို ချန်ထား၍ ပြောလေ့ရှိသည်။ ထို့အပြင် 「せんせい」 ကို သူတစ်ပါးအား ခေါ်ဝေါ်ရာတွင် သုံးပြီး မိမိ၏ အလုပ်အကိုင်ကို ပြောရာတွင် နောက်သင်ခန်းစာ၌ 「教師」 ကို သုံးကြောင်း မှတ်ထားပါ။",
+      "examples": [
+        {
+          "ja": "わたしは ケンです。",
+          "reading": "わたしは ケンです。",
+          "my": "ကျွန်တော်က ကန်ပါ။"
+        },
+        {
+          "ja": "ともだちは 学生(がくせい)です。",
+          "reading": "ともだちは がくせいです。",
+          "my": "သူငယ်ချင်းက ကျောင်းသားပါ။"
+        },
+        {
+          "ja": "おかあさんは いしゃです。",
+          "reading": "おかあさんは いしゃです。",
+          "my": "အမေက ဆရာဝန်ပါ။"
+        },
+        {
+          "ja": "おとうさんは 会社(かいしゃ)いんです。",
+          "reading": "おとうさんは かいしゃいんです。",
+          "my": "အဖေက ကုမ္ပဏီဝန်ထမ်းပါ။"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "わたし ha 学生(がくせい)です。",
+          "right": "わたし wa 学生(がくせい)です。",
+          "why": "အကြောင်းအရာပြ ဝိဘတ် 「は」 ကို အမြဲ 「wa」 ဟု ဖတ်ရသည်။"
+        },
+        {
+          "wrong": "わたしは 学生(がくせい)だ。(ယဉ်ကျေးသောစကားပြောတွင်)",
+          "right": "わたしは 学生(がくせい)です。",
+          "why": "စတင်မိတ်ဆက်ချိန်နှင့် ယဉ်ကျေးသော စကားပြောတွင် 「だ」 အစား 「です」 ကို သုံးရသည်။"
+        },
+        {
+          "wrong": "わたしは アウンです。わたしは 学生(がくせい)です。わたしは …",
+          "right": "アウンです。学生(がくせい)です。",
+          "why": "မိမိအကြောင်း ပြောနေကြောင်း ထင်ရှားလျှင် 「わたしは」 ကို ထပ်ခါတလဲလဲ မသုံးဘဲ ချန်ထားနိုင်သည်။"
+        }
+      ],
+      "memory_hook": "မြန်မာလို 「…က …ပါ」 (A は B です) ဟု ဝါကျအစီအစဉ်အတိုင်း တွဲမှတ်ပါ။",
+      "confidence": "high"
+    },
+    {
+      "tag": "honorific_suffixes_san_chan",
+      "pattern": "〜さん / 〜ちゃん",
+      "explanation_my": "「〜さん」 သည် လူကြီး၊ မိတ်ဆွေ၊ လုပ်ဖော်ကိုင်ဖက်များ၏ နာမည်နောက်တွင် ထည့်ခေါ်သော ယဉ်ကျေးမှုစကားလုံး (မြန်မာလို ကို/မ/ဦး/ဒေါ်) ဖြစ်သည်။ မြန်မာဘာသာတွင် နာမည်ရှေ့၌ ထားသော်လည်း ဂျပန်တွင် နာမည်နောက်၌သာ ထားရသည်။ 「〜ちゃん」 ကို ကလေးငယ်များ၊ အိမ်မွေးတိရစ္ဆာန်များ သို့မဟုတ် အလွန်ရင်းနှီးသော မိန်းကလေးသူငယ်ချင်းများကို ချစ်စနိုးခေါ်ရာတွင် သုံးသည်။ အရေးကြီးဆုံးမှာ မိမိနာမည်နောက်တွင် 「〜さん」 ကို ဘယ်တော့မှ မထည့်ရပါ။",
+      "examples": [
+        {
+          "ja": "メイさんは 会社(かいしゃ)いんです。",
+          "reading": "メイさんは かいしゃいんです。",
+          "my": "မမေက ကုမ္ပဏီဝန်ထမ်းပါ။"
+        },
+        {
+          "ja": "たなかさんは せんせいです。",
+          "reading": "たなかさんは せんせいです。",
+          "my": "မစ္စတာ/မစ္စ တာနာကာက ဆရာပါ။"
+        },
+        {
+          "ja": "ユイちゃんは げんきです。",
+          "reading": "ユイちゃんは げんきです。",
+          "my": "ယုအိလေးက ကျန်းမာပါတယ်။"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "わたしは アウンさんです。",
+          "right": "わたしは アウンです。",
+          "why": "「〜さん」 သည် သူတစ်ပါးကို ရိုသေလေးစားရန် သုံးခြင်းဖြစ်၍ မိမိနာမည်နောက်တွင် မထည့်ရပါ။"
+        },
+        {
+          "wrong": "せんせいちゃん (ဆရာ/လူကြီးကို ちゃん ဖြင့်ခေါ်ခြင်း)",
+          "right": "たなかさん / せんせい",
+          "why": "「〜ちゃん」 ကို ကလေးငယ်များအတွက်သာ သုံးပြီး လူကြီးနှင့် ဆရာများကို မခေါ်ရပါ။"
+        }
+      ],
+      "memory_hook": "မြန်မာလို 「ကို/မ + နာမည်」 ဖြစ်သော်လည်း ဂျပန်လို 「နာမည် + さん」 ဟု နောက်မှထည့်သည်။",
+      "confidence": "high"
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Satou",
+      "ja": "はじめまして。さとうです。",
+      "reading": "はじめまして。さとうです。",
+      "my": "တွေ့ရတာ ဝမ်းသာပါတယ်။ ဆာတိုပါ။"
+    },
+    {
+      "speaker": "Aung",
+      "ja": "はじめまして。アウンです。わたしは 学生(がくせい)です。",
+      "reading": "はじめまして。アウンです。わたしは がくせいです。",
+      "my": "တွေ့ရတာ ဝမ်းသာပါတယ်။ အောင်ပါ။ ကျွန်တော်က ကျောင်းသားပါ။"
+    },
+    {
+      "speaker": "Satou",
+      "ja": "わたしは 日本人(にほんじん)です。",
+      "reading": "わたしは にほんじんです。",
+      "my": "ကျွန်မက ဂျပန်လူမျိုးပါ။"
+    },
+    {
+      "speaker": "Aung",
+      "ja": "あの 人(ひと)は たなかさんです。たなかさんは 会社(かいしゃ)いんです。",
+      "reading": "あの ひとは たなかさんです。たなかさんは かいしゃいんです。",
+      "my": "ဟိုလူက တာနာကာပါ။ တာနာကာက ကုမ္ပဏီဝန်ထမ်းပါ။"
+    }
+  ],
+  "exam_note": "JLPT N5 တွင် 「は」 ဝိဘတ်ကို 「wa」 ဟု ဖတ်ခြင်းနှင့် မိမိနာမည်၌ 「〜さん」 မထည့်ရခြင်းတို့ကို အခြေခံစာဖတ်/နားထောင်မှုတွင် စစ်ဆေးလေ့ရှိသည်။",
+  "review_hooks": {
+    "grammar_tags": [],
+    "vocab": [
+      "わたし",
+      "おとうさん",
+      "おかあさん",
+      "ともだち",
+      "せんせい",
+      "げんき",
+      "あさ",
+      "は(wa)"
+    ],
+    "note": "Revisits U0 pronouns, family terms, せんせい, and particle は(wa) inside full Noun1 は Noun2 です sentences."
+  },
+  "quality": {
+    "overall_confidence": "high",
+    "assumptions": [
+      "U1_L01.kanji teaches 学, 生, 会, 社, 銀, 行, 日, 本, 人 (9 kanji). Vocab headwords 会社員, 銀行員, 医者, 初めまして, and あの方 contain kanji not yet in U1_L01.kanji (員, 医, 者, 初, 方), so all sentences write those parts in kana.",
+      "Question particle か and negative じゃありません are deferred to U1_L02 per curriculum order."
+    ],
+    "uncertain_items": [
+      "Usage note for あなた: learners should avoid overusing あなた in direct address."
+    ],
+    "for_japanese_speaker": [
+      "Verify that '日本(にほん)は あさです。' and the 4-line self-introduction dialogue sound natural."
+    ],
+    "for_burmese_reader": [
+      "Review Burmese explanations comparing は〜です and 〜さん/〜ちゃん with Burmese word order."
+    ]
+  }
+}

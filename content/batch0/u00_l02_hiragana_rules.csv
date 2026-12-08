@@ -1,0 +1,11 @@
+type,skill,grammar_tag,prompt_ja,prompt_my,options,correct_answer,explanation_my,audio_path,status
+multiple_choice,grammar,hiragana_dakuten,が・ぎ・ぐ・げ・ご,か တန်းတွင် အစက်နှစ်စက် (゛) ထည့်လျှင် မည်သည့်အသံ ဖြစ်သွားသနည်း။,ga gi gu ge go|ka ki ku ke ko|za ji zu ze zo|ba bi bu be bo,ga gi gu ge go,か(k) တွင် dakuten (゛) ထည့်လျှင် g အသံ (ga gi gu ge go) ဖြစ်သွားသည်။,,draft
+multiple_choice,grammar,hiragana_handakuten,ぱ・ぴ・ぷ・ぺ・ぽ,は တန်းတွင် စက်ဝိုင်းလေး (゜) ထည့်လျှင် မည်သည့်အသံ ဖြစ်သွားသနည်း။,pa pi pu pe po|ba bi bu be bo|ha hi fu he ho|da di du de do,pa pi pu pe po,は တန်းတွင် handakuten (゜) ထည့်လျှင် p အသံ (pa pi pu pe po) ဖြစ်သွားသည်။,,draft
+multiple_choice,grammar,hiragana_sokuon,きって,စာလုံးသေး っ (促音) ပါသော きって ကို မည်သို့ ဖတ်မည်နည်း။,kitte|kite|kitsute|kitee,kitte,っ သည် နောက်ဗျည်း t ကို နှစ်ဆင့်ထွက်စေသောကြောင့် kitte ဟု ဖတ်ရသည်။,,draft
+multiple_choice,grammar,hiragana_long_vowel,おはようございます,おはようございます တွင် おう ကို မည်သို့ အသံထွက်သနည်း။,အို (အသံရှည် o-o)|အိုအု (o-u)|အု (u)|အော (aw),အို (အသံရှည် o-o),お တန်းနောက်တွင် う လိုက်လျှင် အို အသံရှည်အဖြစ် ဆွဲဖတ်ရသည်။,,draft
+multiple_choice,grammar,hiragana_long_vowel,せんせい,せんせい တွင် えい ကို မည်သို့ အသံထွက်သနည်း။,အဲ/အေ (အသံရှည် e-e)|အေအိ (e-i)|အိ (i)|အာ (a),အဲ/အေ (အသံရှည် e-e),え တန်းနောက်တွင် い လိုက်လျှင် အသံရှည် (sensee) အဖြစ် ဆွဲဖတ်လေ့ရှိသည်။,,draft
+multiple_choice,grammar,hiragana_yoon,しゃしん,ပေါင်းစပ်သံ しゃ ပါသော しゃしん ၏ ဖတ်နည်းကို ရွေးပါ။,shashin|shiyashin|sashin|chashin,shashin,し + や(သေး) = sha ဖြစ်သောကြောင့် shashin (ဓာတ်ပုံ) ဟု ဖတ်သည်။,,draft
+multiple_choice,grammar,hiragana_yoon,おちゃ,ပေါင်းစပ်သံ ちゃ ပါသော おちゃ ၏ ဖတ်နည်းကို ရွေးပါ။,ocha|ochiya|osha|ota,ocha,ち + や(သေး) = cha ဖြစ်သောကြောင့် ocha (လက်ဖက်ရည်) ဟု ဖတ်သည်။,,draft
+fill_in_blank,grammar,particle_pronunciation_wa,わたし ___ がくせい です。,ဝိဘတ်အဖြစ် သုံးသောအခါ 'wa' ဟု အသံထွက်သည့် စာလုံးကို ဖြည့်ပါ။,は|わ|を|へ,は,Topic ဝိဘတ်ကို わ ဖြင့် မရေးဘဲ は ဖြင့် ရေးပြီး 'wa' ဟု ဖတ်ရသည်။,,draft
+fill_in_blank,grammar,particle_pronunciation_o,ほん ___ よみます。,Object ဝိဘတ်အဖြစ် သုံးသောအခါ 'o' ဟု အသံထွက်သည့် စာလုံးကို ဖြည့်ပါ။,を|お|は|へ,を,Object ဝိဘတ်ကို お ဖြင့် မရေးဘဲ を ဖြင့် ရေးပြီး 'o' ဟု ဖတ်ရသည်။,,draft
+fill_in_blank,grammar,particle_pronunciation_e,にほん ___ いきます。,ဦးတည်ရာ ဝိဘတ်အဖြစ် သုံးသောအခါ 'e' ဟု အသံထွက်သည့် စာလုံးကို ဖြည့်ပါ။,へ|え|は|を,へ,ဦးတည်ရာ ဝိဘတ်ကို え ဖြင့် မရေးဘဲ へ ဖြင့် ရေးပြီး 'e' ဟု ဖတ်ရသည်။,,draft

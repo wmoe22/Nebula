@@ -1,0 +1,309 @@
+{
+  "unit_id": "U4",
+  "lesson_id": "U4_L04",
+  "title_ja": "はしで食べます・日本語で",
+  "title_my": "ကိရိယာ/ဘာသာစကားပြ「で」",
+  "can_do": {
+    "en": "State tools and languages used for an action with で.",
+    "my": "လုပ်ဆောင်ချက်တစ်ခုတွင် အသုံးပြုသော ကိရိယာနှင့် ဘာသာစကားကို 「で」 ဖြင့် ပြောဆိုနိုင်ပြီး 「〜語で 何ですか」 ဟု မေးနိုင်မည်။"
+  },
+  "vocab": [
+    {
+      "theme": "Tools & Utensils",
+      "ja": "はし",
+      "kanji": null,
+      "reading": "はし",
+      "my": "တူ",
+      "pos": "noun",
+      "example": {
+        "ja": "わたしは はしで ごはんを 食(た)べます。",
+        "reading": "わたしは はしで ごはんを たべます。",
+        "my": "ကျွန်တော် တူနဲ့ ထမင်းစားပါတယ်။"
+      },
+      "confidence": "high"
+    },
+    {
+      "theme": "Tools & Utensils",
+      "ja": "スプーン",
+      "kanji": null,
+      "reading": "スプーン",
+      "my": "ဇွန်း",
+      "pos": "noun",
+      "example": {
+        "ja": "スプーンで くだものを 食(た)べます。",
+        "reading": "スプーンで くだものを たべます。",
+        "my": "ဇွန်းနဲ့ သစ်သီးစားပါတယ်။"
+      },
+      "confidence": "high"
+    },
+    {
+      "theme": "Tools & Utensils",
+      "ja": "ナイフ",
+      "kanji": null,
+      "reading": "ナイフ",
+      "my": "ဓား",
+      "pos": "noun",
+      "example": {
+        "ja": "ナイフと フォークで さかなを 食(た)べます。",
+        "reading": "ナイフと フォークで さかなを たべます。",
+        "my": "ဓားနဲ့ ခက်ရင်းသုံးပြီး ငါးစားပါတယ်။"
+      },
+      "confidence": "high"
+    },
+    {
+      "theme": "Tools & Utensils",
+      "ja": "フォーク",
+      "kanji": null,
+      "reading": "フォーク",
+      "my": "ခက်ရင်း",
+      "pos": "noun",
+      "example": {
+        "ja": "フォークで たまごを 食(た)べますか。",
+        "reading": "フォークで たまごを たべますか。",
+        "my": "ခက်ရင်းနဲ့ ကြက်ဥစားသလား။"
+      },
+      "confidence": "high"
+    },
+    {
+      "theme": "Tools & Utensils",
+      "ja": "はさみ",
+      "kanji": null,
+      "reading": "はさみ",
+      "my": "ကတ်ကြေး",
+      "pos": "noun",
+      "example": {
+        "ja": "これは わたしの はさみじゃありません。",
+        "reading": "これは わたしの はさみじゃありません。",
+        "my": "ဒါက ကျွန်တော့် ကတ်ကြေး မဟုတ်ပါဘူး။"
+      },
+      "confidence": "high"
+    },
+    {
+      "theme": "Mail & Gifts",
+      "ja": "エアメール（航空便）",
+      "kanji": "エアメール（航空便）",
+      "reading": "エアメール（こうくうびん）",
+      "my": "လေကြောင်းစာပို့",
+      "pos": "noun",
+      "example": {
+        "ja": "これは エアメールの きってです。",
+        "reading": "これは エアメールの きってです。",
+        "my": "ဒါက လေကြောင်းစာပို့ တံဆိပ်ခေါင်းပါ။"
+      },
+      "confidence": "high",
+      "review_note": "Kanji 航 and 便 are not in cumulative U0-U4_L04 kanji, so example uses katakana エアメール."
+    },
+    {
+      "theme": "Mail & Gifts",
+      "ja": "プレゼント",
+      "kanji": null,
+      "reading": "プレゼント",
+      "my": "လက်ဆောင်",
+      "pos": "noun",
+      "example": {
+        "ja": "デパートで プレゼントを 買(か)いました。",
+        "reading": "デパートで プレゼントを かいました。",
+        "my": "ကုန်တိုက်မှာ လက်ဆောင် ဝယ်ခဲ့ပါတယ်။"
+      },
+      "confidence": "high"
+    },
+    {
+      "theme": "Floors & Numbers",
+      "ja": "地下",
+      "kanji": "地下",
+      "reading": "ちか",
+      "my": "မြေအောက်",
+      "pos": "noun",
+      "example": {
+        "ja": "食(しょく)どうは ちか一(いっ)かいです。",
+        "reading": "しょくどうは ちかいっかいです。",
+        "my": "ထမင်းစားဆောင်က မြေအောက် ၁ ထပ်မှာပါ။"
+      },
+      "confidence": "high",
+      "review_note": "Kanji 地 and 階 are not in cumulative U0-U4_L04 kanji, so example writes ちか一(いっ)かい."
+    },
+    {
+      "theme": "Floors & Numbers",
+      "ja": "〜階",
+      "kanji": "〜階",
+      "reading": "〜かい（〜がい）",
+      "my": "〜ထပ်",
+      "pos": "counter",
+      "example": {
+        "ja": "くつの うりばは 三(さん)がいです。",
+        "reading": "くつの うりばは さんがいです。",
+        "my": "ဖိနပ်အရောင်းကောင်တာက ၃ ထပ်မှာပါ။"
+      },
+      "confidence": "high",
+      "review_note": "Kanji 階 is not in cumulative U0-U4_L04 kanji."
+    },
+    {
+      "theme": "Floors & Numbers",
+      "ja": "万",
+      "kanji": "万",
+      "reading": "まん",
+      "my": "တစ်သောင်း၊ သောင်း",
+      "pos": "noun",
+      "example": {
+        "ja": "その パソコンは 十万(じゅうまん)円(えん)です。",
+        "reading": "その パソコンは じゅうまんえんです。",
+        "my": "အဲဒီကွန်ပျူတာက ၁၀၀,၀၀၀ ယန်းပါ။"
+      },
+      "confidence": "high"
+    },
+    {
+      "theme": "Conversational Connectors",
+      "ja": "じゃ",
+      "kanji": null,
+      "reading": "じゃ",
+      "my": "ကဲ၊ ဒါဖြင့်",
+      "pos": "other",
+      "example": {
+        "ja": "じゃ、うちへ 帰(かえ)りましょう。",
+        "reading": "じゃ、うちへ かえりましょう。",
+        "my": "ကဲ၊ ဒါဖြင့် အိမ်ပြန်ကြစို့။"
+      },
+      "confidence": "high"
+    }
+  ],
+  "grammar": [
+    {
+      "tag": "means_tool_language_particle_de",
+      "pattern": "Tool / Language で Verb",
+      "explanation_my": "「で」 ကို ယာဉ်နှင့် နေရာအပြင် အလုပ်တစ်ခုလုပ်ရာ၌ အသုံးပြုသော ကိရိယာ (တူ၊ ဇွန်း၊ ဘောပင်) နှင့် ဘာသာစကား (ဂျပန်စာ၊ အင်္ဂလိပ်စာ) နောက်တွင်လည်း 「…ဖြင့် / …နဲ့」 ဟု သုံးသည်။ ဥပမာ 「えんぴつで 書(か)きます」 (ခဲတံနဲ့ ရေးတယ်)၊ 「日本語(にほんご)で 話(はな)します / 書(か)きます」 (ဂျပန်လို ရေးတယ်) ဖြစ်သည်။",
+      "examples": [
+        {
+          "ja": "アウンさんは ボールペンで てがみを 書(か)きました。",
+          "reading": "アウンさんは ボールペンで てがみを かきました。",
+          "my": "အောင်က ဘောပင်နဲ့ စာရေးခဲ့ပါတယ်။"
+        },
+        {
+          "ja": "日本語(にほんご)で メモを 書(か)きましょう。",
+          "reading": "にほんごで メモを かきましょう。",
+          "my": "ဂျပန်လို မှတ်စု ရေးကြစို့။"
+        },
+        {
+          "ja": "ケンさんは はしで ごはんを 食(た)べません。",
+          "reading": "ケンさんは はしで ごはんを たべません。",
+          "my": "ကန်က တူနဲ့ ထမင်းမစားပါဘူး။"
+        },
+        {
+          "ja": "何(なん)で しゃしんを とりましたか。",
+          "reading": "なんで しゃしんを とりましたか。",
+          "my": "ဘာနဲ့ ဓာတ်ပုံရိုက်ခဲ့သလဲ။"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "はしを ごはんを 食(た)べます。(ကိရိယာတွင် を သုံးခြင်း)",
+          "right": "はしで ごはんを 食(た)べます。",
+          "why": "အသုံးပြုသော ကိရိယာကို 「を」 မသုံးဘဲ 「で」 ဖြင့် ပြရမည်။"
+        }
+      ],
+      "memory_hook": "ကိရိယာ / ဘာသာစကား + 「で」 + Verb။",
+      "confidence": "high"
+    },
+    {
+      "tag": "asking_word_in_another_language",
+      "pattern": "「Word」 は Language で 何(なん)ですか",
+      "explanation_my": "စကားလုံးတစ်ခုကို အခြားဘာသာစကားဖြင့် မည်သို့ခေါ်ကြောင်း မေးလိုလျှင် 「「Word」 は Language で 何(なん)ですか。」 ဟု သုံးရသည်။ ဥပမာ 「「ありがとう」は えい語(ご)で 何(なん)ですか。」 (「ありがとう」 ကို အင်္ဂလိပ်လို ဘယ်လိုခေါ်လဲ) ဖြစ်သည်။ 「です」 ရှေ့ဖြစ်၍ 「何」 ကို 「なん」 ဟု ဖတ်ရသည်။",
+      "examples": [
+        {
+          "ja": "「ありがとう」は えい語(ご)で 何(なん)ですか。",
+          "reading": "「ありがとう」は えいごで なんですか。",
+          "my": "「ありがとう」 ကို အင်္ဂလိပ်လို ဘယ်လိုခေါ်လဲ။"
+        },
+        {
+          "ja": "「Pen」は 日本語(にほんご)で 何(なん)ですか。",
+          "reading": "「Pen」は にほんごで なんですか。",
+          "my": "「Pen」 ကို ဂျပန်လို ဘယ်လိုခေါ်လဲ။"
+        },
+        {
+          "ja": "「さかな」は タイ語(ご)で 何(なん)ですか。",
+          "reading": "「さかな」は タイごで なんですか。",
+          "my": "「さかな」 ကို ထိုင်းလို ဘယ်လိုခေါ်လဲ။"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "「ありがとう」は えい語(ご)で なにですか。",
+          "right": "「ありがとう」は えい語(ご)で 何(なん)ですか。",
+          "why": "「です」 ရှေ့တွင် 「何」 ကို 「なに」 ဟု မဖတ်ဘဲ 「なん」 ဟု ဖတ်ရသည်။"
+        }
+      ],
+      "memory_hook": "「စကားလုံး」 は ဘာသာစကား で 何(なん)ですか。",
+      "confidence": "high"
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Hlaing",
+      "ja": "さとうさん、「Spoon」は 日本語(にほんご)で 何(なん)ですか。",
+      "reading": "さとうさん、「Spoon」は にほんごで なんですか。",
+      "my": "ဆာတို၊ 「Spoon」 ကို ဂျပန်လို ဘယ်လိုခေါ်လဲ။"
+    },
+    {
+      "speaker": "Sato",
+      "ja": "「スプーン」ですよ。",
+      "reading": "「スプーン」ですよ。",
+      "my": "「スプーン」 လို့ ခေါ်ပါတယ်။"
+    },
+    {
+      "speaker": "Hlaing",
+      "ja": "ありがとう ございます。わたしは スプーンで ごはんを 食(た)べます。",
+      "reading": "ありがとう ございます。わたしは スプーンで ごはんを たべます。",
+      "my": "ကျေးဇူးတင်ပါတယ်။ ကျွန်မက ဇွန်းနဲ့ ထမင်းစားပါတယ်။"
+    },
+    {
+      "speaker": "Sato",
+      "ja": "そうですか。わたしは いつも はしで 食(た)べますよ。",
+      "reading": "そうですか。わたしは いつも はしで たべますよ。",
+      "my": "ဟုတ်လား။ ကျွန်မကတော့ အမြဲတမ်း တူနဲ့ စားပါတယ်။"
+    }
+  ],
+  "exam_note": "JLPT N5 တွင် 「〜で (ကိရိယာ / ဘာသာစကား)」 နှင့် 「「〜」は 〜語で 何ですか」 ပုံစံများကို သဒ္ဒါနှင့် နားထောင်မှုတွင် မကြာခဏ မေးလေ့ရှိသည်။",
+  "review_hooks": {
+    "grammar_tags": [
+      "action_location_particle_de",
+      "direct_object_particle_o",
+      "positive_proposal_mashou",
+      "numbers_basic"
+    ],
+    "vocab": [
+      "ごはん",
+      "果物",
+      "魚",
+      "卵",
+      "手紙",
+      "ボールペン",
+      "メモ",
+      "しゃしん",
+      "デパート",
+      "食堂",
+      "売り場",
+      "靴",
+      "パソコン",
+      "切手",
+      "日本語",
+      "英語",
+      "タイ",
+      "〜語",
+      "何",
+      "いつも"
+    ],
+    "note": "Revisits U0-U4_L03 tools, food, floors, and languages with instrumental で."
+  },
+  "quality": {
+    "overall_confidence": "high",
+    "assumptions": [
+      "U4_L04.kanji adds 空, 万 (cumulative 71 kanji). Untaught kanji 航, 便, 階, 地 are written in kana."
+    ],
+    "uncertain_items": [],
+    "for_japanese_speaker": [
+      "Verify naturalness of the 4-line utensil/language dialogue."
+    ],
+    "for_burmese_reader": [
+      "Review Burmese explanations for instrumental で and 「Word」は Language で 何ですか."
+    ]
+  }
+}

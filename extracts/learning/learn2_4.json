@@ -1,0 +1,605 @@
+{
+  "book": "learn2",
+  "lesson": 4,
+  "source_chunks": [
+    "batch2.md"
+  ],
+  "function": "Express where things and living beings are located, give relative spatial directions, narrate past states and actions, and state durations or companions.",
+  "grammar": [
+    {
+      "pattern": "Xがあります／います",
+      "use": "Indicates existence or possession using あります for things or events and います for people or animals.",
+      "tag": "existence_arimasu_imasu",
+      "prerequisites": [
+        "particles_o_de_ni_e"
+      ],
+      "common_confusions": [
+        "Using あります for pets or family members instead of います",
+        "Marking the existing item with を instead of が"
+      ]
+    },
+    {
+      "pattern": "XはYの[Location]です",
+      "use": "Locates item X relative to reference Y via の plus a spatial noun such as 上 or 隣.",
+      "tag": "spatial_location_nouns",
+      "prerequisites": [
+        "particle_no_modification",
+        "existence_arimasu_imasu"
+      ],
+      "common_confusions": [
+        "Using 隣 for unlike objects instead of よこ",
+        "Keeping に instead of switching to で when an action happens at the spot"
+      ]
+    },
+    {
+      "pattern": "〜でした／〜じゃなかったです",
+      "use": "Puts noun predicates into past affirmative or past negative polite form.",
+      "tag": "copula_past_deshita",
+      "prerequisites": [
+        "copula_wa_desu_affirmative",
+        "copula_ja_nai_desu_negative"
+      ],
+      "common_confusions": [
+        "Negating past nouns with 〜でしたじゃないです",
+        "Forgetting でした after じゃありません in formal past negation"
+      ]
+    },
+    {
+      "pattern": "Verb 〜ました／〜ませんでした",
+      "use": "Forms polite past affirmative and negative verbs uniformly across all three verb classes.",
+      "tag": "verb_past_polite_mashita",
+      "prerequisites": [
+        "verb_conjugation_present_polite"
+      ],
+      "common_confusions": [
+        "Saying 〜ますでした instead of 〜ました",
+        "Using 〜なかったです with polite verb stems"
+      ]
+    },
+    {
+      "pattern": "Particle も with Other Particles",
+      "use": "Replaces は, が, and を directly while stacking after に or で as にも and でも.",
+      "tag": "particle_mo_combining",
+      "prerequisites": [
+        "particle_mo_also",
+        "particles_o_de_ni_e"
+      ],
+      "common_confusions": [
+        "Dropping に or で before も",
+        "Writing がも or をも instead of letting も replace them"
+      ]
+    },
+    {
+      "pattern": "〜時間 + 半／ぐらい",
+      "use": "States time spans without a particle, appending 半 for half hours and ぐらい for approximate length.",
+      "tag": "time_duration_jikan",
+      "prerequisites": [
+        "time_references_particle_ni"
+      ],
+      "common_confusions": [
+        "Adding に after duration phrases like 一時間",
+        "Confusing 〜ごろ (point in time) with 〜ぐらい (duration)"
+      ]
+    },
+    {
+      "pattern": "たくさん (Quantifier Placement)",
+      "use": "Places たくさん either before the noun with の or directly after を or が.",
+      "tag": "quantifier_takusan_placement",
+      "prerequisites": [
+        "particles_o_de_ni_e"
+      ],
+      "common_confusions": [
+        "Inserting を between たくさん and the verb when it floats after the object"
+      ]
+    },
+    {
+      "pattern": "Particle と (Listing & Accompaniment)",
+      "use": "Joins two nouns exhaustively or marks a companion who performs an action alongside the subject.",
+      "tag": "particle_to_and_with",
+      "prerequisites": [
+        "verb_conjugation_present_polite"
+      ],
+      "common_confusions": [
+        "Using と to connect two separate clauses instead of nouns"
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "ja": "ゲーム",
+      "reading": "ゲーム",
+      "my": "ဂိမ်း",
+      "pos": "noun"
+    },
+    {
+      "ja": "アルバイト",
+      "reading": "アルバイト",
+      "my": "အချိန်ပိုင်းအလုပ် (စကားပြောတွင် バイト)",
+      "pos": "noun"
+    },
+    {
+      "ja": "買い物",
+      "reading": "かいもの",
+      "my": "ဈေးဝယ်ခြင်း",
+      "pos": "noun"
+    },
+    {
+      "ja": "クラス",
+      "reading": "クラス",
+      "my": "အတန်း",
+      "pos": "noun"
+    },
+    {
+      "ja": "犬",
+      "reading": "いぬ",
+      "my": "ခွေး",
+      "pos": "noun"
+    },
+    {
+      "ja": "猫",
+      "reading": "ねこ",
+      "my": "ကြောင်",
+      "pos": "noun"
+    },
+    {
+      "ja": "人",
+      "reading": "ひと",
+      "my": "လူ",
+      "pos": "noun"
+    },
+    {
+      "ja": "子供",
+      "reading": "こども",
+      "my": "ကလေး",
+      "pos": "noun"
+    },
+    {
+      "ja": "あなた",
+      "reading": "あなた",
+      "my": "ရှင် / ခင်ဗျား / နင်",
+      "pos": "noun"
+    },
+    {
+      "ja": "いす",
+      "reading": "いす",
+      "my": "ကုလားထိုင်",
+      "pos": "noun"
+    },
+    {
+      "ja": "机",
+      "reading": "つくえ",
+      "my": "စာရေးစားပွဲ",
+      "pos": "noun"
+    },
+    {
+      "ja": "写真",
+      "reading": "しゃしん",
+      "my": "ဓာတ်ပုံ",
+      "pos": "noun"
+    },
+    {
+      "ja": "花",
+      "reading": "はな",
+      "my": "ပန်း",
+      "pos": "noun"
+    },
+    {
+      "ja": "レポート",
+      "reading": "レポート",
+      "my": "အစီရင်ခံစာ / စာတမ်း",
+      "pos": "noun"
+    },
+    {
+      "ja": "ご飯",
+      "reading": "ごはん",
+      "my": "ထမင်း / အစားအစာ",
+      "pos": "noun"
+    },
+    {
+      "ja": "パン",
+      "reading": "パン",
+      "my": "ပေါင်မုန့်",
+      "pos": "noun"
+    },
+    {
+      "ja": "お寺",
+      "reading": "おてら",
+      "my": "ဘုရားကျောင်း / ဘုန်းကြီးကျောင်း",
+      "pos": "noun"
+    },
+    {
+      "ja": "公園",
+      "reading": "こうえん",
+      "my": "ပန်းခြံ",
+      "pos": "noun"
+    },
+    {
+      "ja": "スーパー",
+      "reading": "スーパー",
+      "my": "စူပါမားကတ်",
+      "pos": "noun"
+    },
+    {
+      "ja": "バス停",
+      "reading": "バスてい",
+      "my": "ဘတ်စ်ကားမှတ်တိုင်",
+      "pos": "noun"
+    },
+    {
+      "ja": "病院",
+      "reading": "びょういん",
+      "my": "ဆေးရုံ",
+      "pos": "noun"
+    },
+    {
+      "ja": "ホテル",
+      "reading": "ホテル",
+      "my": "ဟိုတယ်",
+      "pos": "noun"
+    },
+    {
+      "ja": "本屋",
+      "reading": "ほんや",
+      "my": "စာအုပ်ဆိုင်",
+      "pos": "noun"
+    },
+    {
+      "ja": "町",
+      "reading": "まち",
+      "my": "မြို့",
+      "pos": "noun"
+    },
+    {
+      "ja": "レストラン",
+      "reading": "レストラン",
+      "my": "စားသောက်ဆိုင်",
+      "pos": "noun"
+    },
+    {
+      "ja": "昨日",
+      "reading": "きのう",
+      "my": "မနေ့က",
+      "pos": "noun"
+    },
+    {
+      "ja": "〜時間",
+      "reading": "〜じかん",
+      "my": "〜နာရီကြာ (အချိန်အတိုင်းအတာ)",
+      "pos": "counter"
+    },
+    {
+      "ja": "一時間",
+      "reading": "いちじかん",
+      "my": "တစ်နာရီကြာ",
+      "pos": "noun"
+    },
+    {
+      "ja": "先週",
+      "reading": "せんしゅう",
+      "my": "ပြီးခဲ့တဲ့အပတ်",
+      "pos": "noun"
+    },
+    {
+      "ja": "時",
+      "reading": "とき",
+      "my": "〜တဲ့အချိန်",
+      "pos": "noun"
+    },
+    {
+      "ja": "月曜日",
+      "reading": "げつようび",
+      "my": "တနင်္လာနေ့",
+      "pos": "noun"
+    },
+    {
+      "ja": "火曜日",
+      "reading": "かようび",
+      "my": "အင်္ဂါနေ့",
+      "pos": "noun"
+    },
+    {
+      "ja": "水曜日",
+      "reading": "すいようび",
+      "my": "ဗုဒ္ဓဟူးနေ့",
+      "pos": "noun"
+    },
+    {
+      "ja": "木曜日",
+      "reading": "もくようび",
+      "my": "ကြာသပတေးနေ့",
+      "pos": "noun"
+    },
+    {
+      "ja": "金曜日",
+      "reading": "きんようび",
+      "my": "သောကြာနေ့",
+      "pos": "noun"
+    },
+    {
+      "ja": "会う",
+      "reading": "あう",
+      "my": "တွေ့ဆုံသည် (လူ \\+ に)",
+      "pos": "verb"
+    },
+    {
+      "ja": "ある",
+      "reading": "ある",
+      "my": "ရှိသည် (သက်မဲ့အရာဝတ္ထု)",
+      "pos": "verb"
+    },
+    {
+      "ja": "買う",
+      "reading": "かう",
+      "my": "ဝယ်သည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "書く",
+      "reading": "かく",
+      "my": "ရေးသည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "撮る",
+      "reading": "とる",
+      "my": "ဓာတ်ပုံရိုက်သည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "待つ",
+      "reading": "まつ",
+      "my": "စောင့်သည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "わかる",
+      "reading": "わかる",
+      "my": "နားလည်သည် (〜が)",
+      "pos": "verb"
+    },
+    {
+      "ja": "いる",
+      "reading": "いる",
+      "my": "ရှိသည် (သက်ရှိလူ/တိရစ္ဆာန်)",
+      "pos": "verb"
+    },
+    {
+      "ja": "〜ぐらい",
+      "reading": "〜ぐらい",
+      "my": "〜လောက် (အရေအတွက်/ကြာချိန်ခန့်မှန်း)",
+      "pos": "other"
+    },
+    {
+      "ja": "ごめんなさい",
+      "reading": "ごめんなさい",
+      "my": "တောင်းပန်ပါတယ်",
+      "pos": "other"
+    },
+    {
+      "ja": "それから",
+      "reading": "それから",
+      "my": "ပြီးတော့ / အဲဒီနောက်",
+      "pos": "other"
+    },
+    {
+      "ja": "だから",
+      "reading": "だから",
+      "my": "ဒါကြောင့်မို့လို့",
+      "pos": "other"
+    },
+    {
+      "ja": "たくさん",
+      "reading": "たくさん",
+      "my": "အများကြီး",
+      "pos": "other"
+    },
+    {
+      "ja": "〜と",
+      "reading": "〜と",
+      "my": "〜နှင့် (အတူတကွ / နှင့်)",
+      "pos": "particle"
+    },
+    {
+      "ja": "どうして",
+      "reading": "どうして",
+      "my": "ဘာဖြစ်လို့လဲ",
+      "pos": "other"
+    },
+    {
+      "ja": "一人で",
+      "reading": "ひとりで",
+      "my": "တစ်ယောက်တည်း",
+      "pos": "other"
+    },
+    {
+      "ja": "もしもし",
+      "reading": "もしもし",
+      "my": "ဟယ်လို (ဖုန်းပြောရာတွင်သုံး)",
+      "pos": "other"
+    },
+    {
+      "ja": "右",
+      "reading": "みぎ",
+      "my": "ညာဘက်",
+      "pos": "noun"
+    },
+    {
+      "ja": "左",
+      "reading": "ひだり",
+      "my": "ဘယ်ဘက်",
+      "pos": "noun"
+    },
+    {
+      "ja": "前",
+      "reading": "まえ",
+      "my": "အရှေ့",
+      "pos": "noun"
+    },
+    {
+      "ja": "後ろ",
+      "reading": "うしろ",
+      "my": "အနောက်",
+      "pos": "noun"
+    },
+    {
+      "ja": "中",
+      "reading": "なか",
+      "my": "အထဲ",
+      "pos": "noun"
+    },
+    {
+      "ja": "上",
+      "reading": "うえ",
+      "my": "အပေါ်",
+      "pos": "noun"
+    },
+    {
+      "ja": "下",
+      "reading": "した",
+      "my": "အောက်",
+      "pos": "noun"
+    },
+    {
+      "ja": "近く",
+      "reading": "ちかく",
+      "my": "အနီးအနား",
+      "pos": "noun"
+    },
+    {
+      "ja": "隣",
+      "reading": "となり",
+      "my": "ဘေးချင်းကပ်လျက်",
+      "pos": "noun"
+    },
+    {
+      "ja": "間",
+      "reading": "あいだ",
+      "my": "အကြား (A と B の間)",
+      "pos": "noun"
+    }
+  ],
+  "kanji": [
+    {
+      "char": "日",
+      "readings": [
+        "にち",
+        "ひ"
+      ]
+    },
+    {
+      "char": "本",
+      "readings": [
+        "ほん"
+      ]
+    },
+    {
+      "char": "人",
+      "readings": [
+        "じん",
+        "ひと"
+      ]
+    },
+    {
+      "char": "月",
+      "readings": [
+        "げつ",
+        "つき"
+      ]
+    },
+    {
+      "char": "火",
+      "readings": [
+        "か"
+      ]
+    },
+    {
+      "char": "水",
+      "readings": [
+        "すい",
+        "みず"
+      ]
+    },
+    {
+      "char": "木",
+      "readings": [
+        "もく"
+      ]
+    },
+    {
+      "char": "金",
+      "readings": [
+        "きん"
+      ]
+    },
+    {
+      "char": "土",
+      "readings": [
+        "ど"
+      ]
+    },
+    {
+      "char": "曜",
+      "readings": [
+        "よう"
+      ]
+    },
+    {
+      "char": "上",
+      "readings": [
+        "うえ"
+      ]
+    },
+    {
+      "char": "下",
+      "readings": [
+        "した"
+      ]
+    },
+    {
+      "char": "中",
+      "readings": [
+        "なか"
+      ]
+    },
+    {
+      "char": "半",
+      "readings": [
+        "はん"
+      ]
+    }
+  ],
+  "burmese_terms": [
+    {
+      "concept": "存在動詞 (そんざいどうし) / Existence Verb (ある／いる)",
+      "term_my": "တည်ရှိမှုပြကြိယာ"
+    },
+    {
+      "concept": "位置名詞 (いちめいし) / Location Noun",
+      "term_my": "နေရာညွှန်းနာမ်"
+    },
+    {
+      "concept": "過去形 (かこけい) / Past Tense",
+      "term_my": "အတိတ်ကာလ"
+    },
+    {
+      "concept": "期間表現 (きかんひょうげん) / Duration Expression",
+      "term_my": "အချိန်ကြာမြင့်မှုပြစကားလုံး"
+    },
+    {
+      "concept": "共同の格助詞「と」 / Comitative Particle と",
+      "term_my": "အတူပြုလုပ်ခြင်းပြဝါစင်္ဂ"
+    }
+  ],
+  "teaching_approach": "Pairs existential verbs and spatial nouns to anchor physical scenes before extending both copula and verb predicates into polite past tense and duration phrases.",
+  "burmese_difficulty_notes": [
+    "Splitting existence between あります (things) and います (animate beings) where Burmese uses ရှိတယ် for all",
+    "Switching from に to で after spatial nouns whenever an event or action happens at that spot",
+    "Using ないです instead of the ungrammatical あらないです as the plain negative of ある",
+    "Applying 隣 only to matching categories like two buildings or two people, using よこ otherwise",
+    "Retaining に and で before も while letting も replace は, が, and を",
+    "Separating 〜ごろ for clock points from 〜ぐらい for durations and quantities"
+  ],
+  "beyond_n5": [],
+  "confidence": "high",
+  "notes": "Cleanly structured lesson with 8 grammar points, 62 vocabulary items, 14 kanji, and 5 Burmese grammatical terms."
+}

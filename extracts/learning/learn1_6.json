@@ -1,0 +1,640 @@
+{
+  "book": "learn1",
+  "lesson": 6,
+  "source_chunks": [
+    "batch3.md"
+  ],
+  "function": "Describe daily transitive actions, specify where activities occur, ask what someone does, and extend or accept invitations.",
+  "grammar": [
+    {
+      "pattern": "Noun を V（transitive）",
+      "use": "Marks the target noun receiving a transitive verb's action using を, pronounced o.",
+      "tag": "direct_object_particle_o",
+      "prerequisites": [
+        "polite_verb_conjugation_masu_tenses"
+      ],
+      "common_confusions": [
+        "Pronouncing object marker を as wo instead of o",
+        "Using を with 会います instead of に"
+      ]
+    },
+    {
+      "pattern": "Noun を します",
+      "use": "Pairs activity nouns like sports, parties, or homework with します to express performing them.",
+      "tag": "noun_plus_shimasu_activities",
+      "prerequisites": [
+        "direct_object_particle_o"
+      ],
+      "common_confusions": [
+        "Omitting を when beginners treat Noun を します as a single compound",
+        "Using します with nouns that require specific verbs like 読みます"
+      ]
+    },
+    {
+      "pattern": "何 を しますか",
+      "use": "Asks what activity someone does, selecting なに before を and なん before t/d/n initials or counters.",
+      "tag": "interrogative_nani_o_shimasuka",
+      "prerequisites": [
+        "noun_plus_shimasu_activities"
+      ],
+      "common_confusions": [
+        "Saying なんをしますか instead of なにをしますか",
+        "Using なに before です instead of なん"
+      ]
+    },
+    {
+      "pattern": "Noun（place）で V",
+      "use": "Designates the venue where an action happens using で, distinct from destinations marked by へ.",
+      "tag": "action_location_particle_de",
+      "prerequisites": [
+        "direct_object_particle_o"
+      ],
+      "common_confusions": [
+        "Using へ or に instead of で for the site of an activity",
+        "Confusing transport で with location で"
+      ]
+    },
+    {
+      "pattern": "Vませんか",
+      "use": "Extends a courteous invitation that lets the listener accept or decline comfortably.",
+      "tag": "polite_invitation_masenka",
+      "prerequisites": [
+        "polite_verb_conjugation_masu_tenses"
+      ],
+      "common_confusions": [
+        "Interpreting Vませんか literally as a negative past/present question",
+        "Forgetting rising question intonation"
+      ]
+    },
+    {
+      "pattern": "Vましょう",
+      "use": "Suggests joint action or accepts a 〜ませんか invitation enthusiastically.",
+      "tag": "positive_proposal_mashou",
+      "prerequisites": [
+        "polite_invitation_masenka"
+      ],
+      "common_confusions": [
+        "Using 〜ましょう when asking a stranger politely instead of 〜ませんか",
+        "Replying はい、します instead of ええ、〜ましょう to an invitation"
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "ja": "食べます",
+      "reading": "たべます",
+      "my": "စားသည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "飲みます",
+      "reading": "のみます",
+      "my": "သောက်သည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "吸います［たばこを〜］",
+      "reading": "すいます［たばこを〜］",
+      "my": "ဆေးလိပ်သောက်သည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "見ます",
+      "reading": "みます",
+      "my": "ကြည့်သည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "聞きます",
+      "reading": "ききます",
+      "my": "နားထောင်သည်၊ ကြားသည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "読みます",
+      "reading": "よみます",
+      "my": "ဖတ်သည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "書きます",
+      "reading": "かきます",
+      "my": "ရေးသည်၊ ပုံဆွဲသည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "買います",
+      "reading": "かいます",
+      "my": "ဝယ်သည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "撮ります［写真を〜］",
+      "reading": "とります［しゃしんを〜］",
+      "my": "ဓာတ်ပုံရိုက်သည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "します",
+      "reading": "します",
+      "my": "လုပ်သည်၊ ပြုလုပ်သည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "会います［友達に〜］",
+      "reading": "あいます［ともだちに〜］",
+      "my": "သူငယ်ချင်းနှင့် တွေ့ဆုံသည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "ごはん",
+      "reading": "ごはん",
+      "my": "ထမင်း၊ အစားအစာ",
+      "pos": "noun"
+    },
+    {
+      "ja": "朝ごはん",
+      "reading": "あさごはん",
+      "my": "မနက်စာ",
+      "pos": "noun"
+    },
+    {
+      "ja": "昼ごはん",
+      "reading": "ひるごはん",
+      "my": "နေ့လယ်စာ",
+      "pos": "noun"
+    },
+    {
+      "ja": "晩ごはん",
+      "reading": "ばんごはん",
+      "my": "ညစာ",
+      "pos": "noun"
+    },
+    {
+      "ja": "パン",
+      "reading": "パン",
+      "my": "ပေါင်မုန့်",
+      "pos": "noun"
+    },
+    {
+      "ja": "卵",
+      "reading": "たまご",
+      "my": "ကြက်ဥ၊ ဘဲဥ",
+      "pos": "noun"
+    },
+    {
+      "ja": "肉",
+      "reading": "にく",
+      "my": "အသား",
+      "pos": "noun"
+    },
+    {
+      "ja": "魚",
+      "reading": "さかな",
+      "my": "ငါး",
+      "pos": "noun"
+    },
+    {
+      "ja": "野菜",
+      "reading": "やさい",
+      "my": "ဟင်းသီးဟင်းရွက်",
+      "pos": "noun"
+    },
+    {
+      "ja": "果物",
+      "reading": "くだもの",
+      "my": "သစ်သီးဝလံ",
+      "pos": "noun"
+    },
+    {
+      "ja": "水",
+      "reading": "みず",
+      "my": "ရေ",
+      "pos": "noun"
+    },
+    {
+      "ja": "お茶",
+      "reading": "おちゃ",
+      "my": "လက်ဖက်ရည်ကြမ်း၊ ရေနွေးကြမ်း",
+      "pos": "noun"
+    },
+    {
+      "ja": "紅茶",
+      "reading": "こうちゃ",
+      "my": "လက်ဖက်ရည် (အနက်)",
+      "pos": "noun"
+    },
+    {
+      "ja": "牛乳（ミルク）",
+      "reading": "ぎゅうにゅう（ミルク）",
+      "my": "နွားနို့",
+      "pos": "noun"
+    },
+    {
+      "ja": "ジュース",
+      "reading": "ジュース",
+      "my": "ဖျော်ရည်",
+      "pos": "noun"
+    },
+    {
+      "ja": "ビール",
+      "reading": "ビール",
+      "my": "ဘီယာ",
+      "pos": "noun"
+    },
+    {
+      "ja": "［お］酒",
+      "reading": "［お］さけ",
+      "my": "အရက်၊ ဂျပန်ဆာကေး",
+      "pos": "noun"
+    },
+    {
+      "ja": "ビデオ",
+      "reading": "ビデオ",
+      "my": "ဗီဒီယို",
+      "pos": "noun"
+    },
+    {
+      "ja": "映画",
+      "reading": "えいが",
+      "my": "ရုပ်ရှင်",
+      "pos": "noun"
+    },
+    {
+      "ja": "CD",
+      "reading": "シーディー",
+      "my": "စီဒီ",
+      "pos": "noun"
+    },
+    {
+      "ja": "手紙",
+      "reading": "てがみ",
+      "my": "စာ (ပေးစာ)",
+      "pos": "noun"
+    },
+    {
+      "ja": "レポート",
+      "reading": "レポート",
+      "my": "အစီရင်ခံစာ",
+      "pos": "noun"
+    },
+    {
+      "ja": "写真",
+      "reading": "しゃしん",
+      "my": "ဓာတ်ပုံ",
+      "pos": "noun"
+    },
+    {
+      "ja": "店",
+      "reading": "みせ",
+      "my": "ဆိုင်",
+      "pos": "noun"
+    },
+    {
+      "ja": "レストラン",
+      "reading": "レストラン",
+      "my": "စားသောက်ဆိုင်",
+      "pos": "noun"
+    },
+    {
+      "ja": "庭",
+      "reading": "にわ",
+      "my": "ဥယျာဉ်၊ ခြံဝင်း",
+      "pos": "noun"
+    },
+    {
+      "ja": "宿題",
+      "reading": "しゅくだい",
+      "my": "အိမ်စာ",
+      "pos": "noun"
+    },
+    {
+      "ja": "テニス",
+      "reading": "テニス",
+      "my": "တင်းနစ်",
+      "pos": "noun"
+    },
+    {
+      "ja": "サッカー",
+      "reading": "サッカー",
+      "my": "ဘောလုံး (ကစားနည်း)",
+      "pos": "noun"
+    },
+    {
+      "ja": "［お］花見",
+      "reading": "［お］はなみ",
+      "my": "ချယ်ရီပန်းကြည့်ပွဲ",
+      "pos": "noun"
+    },
+    {
+      "ja": "何",
+      "reading": "なに",
+      "my": "ဘာ",
+      "pos": "noun"
+    },
+    {
+      "ja": "一緒に",
+      "reading": "いっしょに",
+      "my": "အတူတကွ",
+      "pos": "other"
+    },
+    {
+      "ja": "ちょっと",
+      "reading": "ちょっと",
+      "my": "ခဏလောက်၊ နည်းနည်း",
+      "pos": "other"
+    },
+    {
+      "ja": "いつも",
+      "reading": "いつも",
+      "my": "အမြဲတမ်း",
+      "pos": "other"
+    },
+    {
+      "ja": "時々",
+      "reading": "ときどき",
+      "my": "တစ်ခါတစ်ရံ",
+      "pos": "other"
+    },
+    {
+      "ja": "それから",
+      "reading": "それから",
+      "my": "ပြီးတော့၊ အဲဒီနောက်",
+      "pos": "other"
+    },
+    {
+      "ja": "ええ",
+      "reading": "ええ",
+      "my": "အင်း၊ ဟုတ်ကဲ့ (はい ထက်ပိုရင်းနှီး)",
+      "pos": "other"
+    },
+    {
+      "ja": "いいですね",
+      "reading": "いいですね",
+      "my": "ကောင်းသားပဲနော်",
+      "pos": "other"
+    },
+    {
+      "ja": "わかりました",
+      "reading": "わかりました",
+      "my": "နားလည်ပါပြီ",
+      "pos": "verb"
+    },
+    {
+      "ja": "何ですか",
+      "reading": "なんですか",
+      "my": "ဘာများလဲခင်ဗျာ/ရှင်",
+      "pos": "other"
+    },
+    {
+      "ja": "じゃ、また［あした］",
+      "reading": "じゃ、また［あした］",
+      "my": "ဒါဆို [မနက်ဖြန်] မှတွေ့မယ်နော်",
+      "pos": "other"
+    }
+  ],
+  "kanji": [
+    {
+      "char": "食",
+      "readings": [
+        "た"
+      ]
+    },
+    {
+      "char": "飲",
+      "readings": [
+        "の"
+      ]
+    },
+    {
+      "char": "吸",
+      "readings": [
+        "す"
+      ]
+    },
+    {
+      "char": "見",
+      "readings": [
+        "み"
+      ]
+    },
+    {
+      "char": "聞",
+      "readings": [
+        "き"
+      ]
+    },
+    {
+      "char": "読",
+      "readings": [
+        "よ"
+      ]
+    },
+    {
+      "char": "書",
+      "readings": [
+        "か"
+      ]
+    },
+    {
+      "char": "買",
+      "readings": [
+        "か"
+      ]
+    },
+    {
+      "char": "撮",
+      "readings": [
+        "と"
+      ]
+    },
+    {
+      "char": "会",
+      "readings": [
+        "あ"
+      ]
+    },
+    {
+      "char": "卵",
+      "readings": [
+        "たまご"
+      ]
+    },
+    {
+      "char": "肉",
+      "readings": [
+        "にく"
+      ]
+    },
+    {
+      "char": "魚",
+      "readings": [
+        "さかな"
+      ]
+    },
+    {
+      "char": "野",
+      "readings": [
+        "や"
+      ]
+    },
+    {
+      "char": "菜",
+      "readings": [
+        "さい"
+      ]
+    },
+    {
+      "char": "果",
+      "readings": [
+        "くだ"
+      ]
+    },
+    {
+      "char": "物",
+      "readings": [
+        "もの"
+      ]
+    },
+    {
+      "char": "水",
+      "readings": [
+        "みず"
+      ]
+    },
+    {
+      "char": "茶",
+      "readings": [
+        "ちゃ"
+      ]
+    },
+    {
+      "char": "紅",
+      "readings": [
+        "こう"
+      ]
+    },
+    {
+      "char": "牛",
+      "readings": [
+        "ぎゅう"
+      ]
+    },
+    {
+      "char": "乳",
+      "readings": [
+        "にゅう"
+      ]
+    },
+    {
+      "char": "酒",
+      "readings": [
+        "さけ"
+      ]
+    },
+    {
+      "char": "手",
+      "readings": [
+        "て"
+      ]
+    },
+    {
+      "char": "紙",
+      "readings": [
+        "がみ"
+      ]
+    },
+    {
+      "char": "写",
+      "readings": [
+        "しゃ"
+      ]
+    },
+    {
+      "char": "真",
+      "readings": [
+        "しん"
+      ]
+    },
+    {
+      "char": "店",
+      "readings": [
+        "みせ"
+      ]
+    },
+    {
+      "char": "庭",
+      "readings": [
+        "にわ"
+      ]
+    },
+    {
+      "char": "宿",
+      "readings": [
+        "しゅく"
+      ]
+    },
+    {
+      "char": "題",
+      "readings": [
+        "だい"
+      ]
+    },
+    {
+      "char": "花",
+      "readings": [
+        "はな"
+      ]
+    },
+    {
+      "char": "一",
+      "readings": [
+        "いっ"
+      ]
+    },
+    {
+      "char": "緒",
+      "readings": [
+        "しょ"
+      ]
+    },
+    {
+      "char": "時",
+      "readings": [
+        "とき"
+      ]
+    }
+  ],
+  "burmese_terms": [
+    {
+      "concept": "Direct object particle を",
+      "term_my": "ကံပုဒ်ပြဝိဘတ်「を」"
+    },
+    {
+      "concept": "Action-location particle で",
+      "term_my": "ပြုလုပ်ရာနေရာပြဝိဘတ်「で」"
+    },
+    {
+      "concept": "Polite invitation (〜ませんか)",
+      "term_my": "ဖိတ်ခေါ်ခြင်း「〜ませんか」"
+    },
+    {
+      "concept": "Proposal / suggestion (〜ましょう)",
+      "term_my": "တိုက်တွန်းခြင်း「〜ましょう」"
+    },
+    {
+      "concept": "Phonological rules for なに vs. なん",
+      "term_my": "「なに」နှင့်「なん」ခွဲခြားသုံးစွဲပုံ"
+    }
+  ],
+  "teaching_approach": "The lesson introduces direct-object marking with を alongside action-venue marking with で, linking します to everyday activity nouns. Phonological triggers for なん versus なに are taught explicitly before pairing 〜ませんか invitations with 〜ましょう acceptances.",
+  "burmese_difficulty_notes": [
+    "Pronouncing the particle を as o and reserving it exclusively for object marking",
+    "Selecting なん before t, d, or n consonants and counters while keeping なに before を",
+    "Marking the person met with に for 会います rather than defaulting to object particle を",
+    "Distinguishing polite, low-pressure 〜ませんか invitations from direct 〜ましょう proposals"
+  ],
+  "beyond_n5": [],
+  "confidence": "high",
+  "notes": "Cleanly structured lesson with 6 grammar points, 52 vocabulary items, and 35 kanji."
+}

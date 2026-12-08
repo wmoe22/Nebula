@@ -1,0 +1,318 @@
+{
+  "unit_id": "U1",
+  "lesson_id": "U1_L04",
+  "title_ja": "語順と〜ね・〜よ",
+  "title_my": "ဂျပန်ဝါကျတည်ဆောက်ပုံနှင့် 〜ね / 〜よ",
+  "can_do": {
+    "en": "Reinforce SOV word order and use sentence-final particles ね and よ naturally.",
+    "my": "ဂျပန်ဝါကျအစီအစဉ် (SOV) ကို နားလည်သဘောပေါက်ပြီး ဝါကျအဆုံးသတ်စကားလုံး 「ね」 နှင့် 「よ」 ကို သဘာဝကျကျ သုံးတတ်မည်။"
+  },
+  "vocab": [
+    {
+      "theme": "Nouns & Languages",
+      "ja": "名前",
+      "kanji": "名前",
+      "reading": "なまえ",
+      "my": "နာမည်",
+      "pos": "noun",
+      "example": {
+        "ja": "わたしの 名前(なまえ)は カイです。",
+        "reading": "わたしの なまえは カイです。",
+        "my": "ကျွန်တော့်နာမည်က ခိုင်ပါ။"
+      },
+      "confidence": "high"
+    },
+    {
+      "theme": "Nouns & Languages",
+      "ja": "[お]国",
+      "kanji": "[お]国",
+      "reading": "[お]くに",
+      "my": "နိုင်ငံ / ဇာတိမြေ",
+      "pos": "noun",
+      "example": {
+        "ja": "お国(くに)は タイですか。",
+        "reading": "おくには タイですか。",
+        "my": "ဇာတိမြေက ထိုင်းနိုင်ငံလား။"
+      },
+      "confidence": "high"
+    },
+    {
+      "theme": "Nouns & Languages",
+      "ja": "会社",
+      "kanji": "会社",
+      "reading": "かいしゃ",
+      "my": "ကုမ္ပဏီ",
+      "pos": "noun",
+      "example": {
+        "ja": "わたしは 日本(にほん)の 会社(かいしゃ)の 社(しゃ)いんです。",
+        "reading": "わたしは にほんの かいしゃの しゃいんです。",
+        "my": "ကျွန်တော်က ဂျပန်ကုမ္ပဏီက ဝန်ထမ်းပါ။"
+      },
+      "confidence": "high"
+    },
+    {
+      "theme": "Nouns & Languages",
+      "ja": "日本語",
+      "kanji": "日本語",
+      "reading": "にほんご",
+      "my": "ဂျပန်စာ",
+      "pos": "noun",
+      "example": {
+        "ja": "さとうさんは 日本語(にほんご)の せんせいです。",
+        "reading": "さとうさんは にほんごの せんせいです。",
+        "my": "ဆာတိုက ဂျပန်စာဆရာမပါ။"
+      },
+      "confidence": "high"
+    },
+    {
+      "theme": "Nouns & Languages",
+      "ja": "英語",
+      "kanji": "英語",
+      "reading": "えいご",
+      "my": "အင်္ဂလိပ်စာ",
+      "pos": "noun",
+      "example": {
+        "ja": "トムさんは えい語(ご)の きょうしです。",
+        "reading": "トムさんは えいごの きょうしです。",
+        "my": "တွမ်က အင်္ဂလိပ်စာ ကျောင်းဆရာပါ။"
+      },
+      "confidence": "high",
+      "review_note": "Kanji 英 is not in U1_L01-L04 kanji, so example writes えい語(ご)."
+    },
+    {
+      "theme": "Countries",
+      "ja": "インド",
+      "kanji": null,
+      "reading": "インド",
+      "my": "အိန္ဒိယ",
+      "pos": "noun",
+      "example": {
+        "ja": "ラジュさんは インドから 来(き)ました。",
+        "reading": "ラジュさんは インドから きました。",
+        "my": "ရာဂျူးက အိန္ဒိယက လာပါတယ်။"
+      },
+      "confidence": "high"
+    },
+    {
+      "theme": "Countries",
+      "ja": "インドネシア",
+      "kanji": null,
+      "reading": "インドネシア",
+      "my": "အင်ဒိုနီးရှား",
+      "pos": "noun",
+      "example": {
+        "ja": "アユさんは インドネシア人(じん)です。",
+        "reading": "アユさんは インドネシアじんです。",
+        "my": "အာယုက အင်ဒိုနီးရှားလူမျိုးပါ။"
+      },
+      "confidence": "high"
+    },
+    {
+      "theme": "Expressions & Responses",
+      "ja": "そう",
+      "kanji": null,
+      "reading": "そう",
+      "my": "အဲဒီလို",
+      "pos": "other",
+      "example": {
+        "ja": "はい、そうです。",
+        "reading": "はい、そうです。",
+        "my": "ဟုတ်ကဲ့၊ အဲဒီလိုပါပဲ။"
+      },
+      "confidence": "high"
+    },
+    {
+      "theme": "Expressions & Responses",
+      "ja": "わかりました",
+      "kanji": null,
+      "reading": "わかりました",
+      "my": "နားလည်ပါပြီ",
+      "pos": "verb",
+      "example": {
+        "ja": "はい、わかりました。",
+        "reading": "はい、わかりました。",
+        "my": "ဟုတ်ကဲ့၊ နားလည်ပါပြီ။"
+      },
+      "confidence": "high"
+    },
+    {
+      "theme": "Expressions & Responses",
+      "ja": "[どうも] ありがとう [ございます]",
+      "kanji": null,
+      "reading": "どうもありがとうございます",
+      "my": "ကျေးဇူးတင်ပါတယ်",
+      "pos": "other",
+      "example": {
+        "ja": "どうも ありがとう ございます。",
+        "reading": "どうも ありがとう ございます。",
+        "my": "ကျေးဇူးအများကြီး တင်ပါတယ်။"
+      },
+      "confidence": "high"
+    },
+    {
+      "theme": "Expressions & Responses",
+      "ja": "こちらは〜さんです",
+      "kanji": null,
+      "reading": "こちらは〜さんです",
+      "my": "ဒီဘက်က 〜 ပါ",
+      "pos": "other",
+      "example": {
+        "ja": "こちらは リンさんです。",
+        "reading": "こちらは リンさんです。",
+        "my": "ဒီဘက်က မလင်းပါ။"
+      },
+      "confidence": "high"
+    }
+  ],
+  "grammar": [
+    {
+      "tag": "japanese_word_order_sov",
+      "pattern": "SOV Word Order (Topic は … Predicate です / Verb)",
+      "explanation_my": "ဂျပန်ဝါကျတည်ဆောက်ပုံသည် အင်္ဂလိပ် (SVO) နှင့် မတူဘဲ မြန်မာစကားကဲ့သို့ SOV (Subject - Object - Verb/Predicate) ဖြစ်သည်။ အဓိကကြိယာ သို့မဟုတ် 「です / じゃありません」 သည် အမြဲ ဝါကျအဆုံး၌သာ နေရာယူသည်။ ဝိဘတ် (は, の, も, か) များသည် မိမိတွဲဆက်သော နာမ်၏ နောက်မှသာ လိုက်ရသည်။",
+      "examples": [
+        {
+          "ja": "わたしは インドの 学生(がくせい)です。",
+          "reading": "わたしは インドの がくせいです。",
+          "my": "ကျွန်တော်က အိန္ဒိယက ကျောင်းသားပါ။"
+        },
+        {
+          "ja": "スウさんは 銀行(ぎんこう)の 社(しゃ)いんじゃありません。",
+          "reading": "スウさんは ぎんこうの しゃいんじゃありません。",
+          "my": "စုက ဘဏ်ဝန်ထမ်း မဟုတ်ပါဘူး။"
+        },
+        {
+          "ja": "あなたは 日本語(にほんご)の せんせいですか。",
+          "reading": "あなたは にほんごの せんせいですか。",
+          "my": "သင်က ဂျပန်စာဆရာလား။"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "わたしは です 学生(がくせい)。",
+          "right": "わたしは 学生(がくせい)です。",
+          "why": "「です」 သည် အင်္ဂလိပ် 'is/am' ကဲ့သို့ အလယ်မှာ မနေဘဲ အမြဲ ဝါကျအဆုံး၌သာ နေရသည်။"
+        },
+        {
+          "wrong": "わたしは 学生(がくせい)の 大学(だいがく)です。",
+          "right": "わたしは 大学(だいがく)の 学生(がくせい)です。",
+          "why": "အထူးပြုပုဒ် (大学) က အမြဲ ရှေ့မှလာပြီး အဓိကနာမ် (学生) က နောက်မှလာရသည်။"
+        }
+      ],
+      "memory_hook": "မြန်မာစာလိုပဲ ကြိယာ/ဖြစ်ပါတယ် (です) ကို အမြဲ ဝါကျအဆုံးမှာ ထားပါ။",
+      "confidence": "high"
+    },
+    {
+      "tag": "sentence_final_particles_ne_yo",
+      "pattern": "〜ね ／ 〜よ",
+      "explanation_my": "ဝါကျအဆုံး (「です」 နောက်) တွင် 「ね」 သို့မဟုတ် 「よ」 ထည့်၍ စကားပြောသူ၏ ခံစားချက်ကို ဖော်ပြနိုင်သည်။ 「ね」 သည် တစ်ဖက်သားနှင့် သဘောတူညီမှု ယူခြင်း သို့မဟုတ် အတည်ပြုခြင်း (မြန်မာလို 「…နော်」) ဖြစ်သည်။ 「よ」 သည် တစ်ဖက်သား မသိသေးသော အချက်အလက်အသစ်ကို အသိပေးခြင်း သို့မဟုတ် ပြင်ဆင်ပြောဆိုခြင်း ဖြစ်သည်။",
+      "examples": [
+        {
+          "ja": "ケンさんは 大学生(だいがくせい)ですね。",
+          "reading": "ケンさんは だいがくせいですね。",
+          "my": "ကန်က တက္ကသိုလ်ကျောင်းသားနော်။"
+        },
+        {
+          "ja": "さとうさんは えい語(ご)の せんせいですよ。",
+          "reading": "さとうさんは えいごの せんせいですよ。",
+          "my": "ဆာတိုက အင်္ဂလိပ်စာဆရာမပါနော် (အသိပေးခြင်း)။"
+        },
+        {
+          "ja": "お国(くに)は インドネシアですね。",
+          "reading": "おくには インドネシアですね。",
+          "my": "ဇာတိမြေက အင်ဒိုနီးရှားနော်။"
+        },
+        {
+          "ja": "わたしは 会社(かいしゃ)いんじゃありませんよ。",
+          "reading": "わたしは かいしゃいんじゃありませんよ。",
+          "my": "ကျွန်တော်က ကုမ္ပဏီဝန်ထမ်း မဟုတ်ပါဘူးဗျ။"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "わたしは ケンですよ。(ပထမဆုံးအကြိမ် ရိုးရိုးမိတ်ဆက်ချိန်တွင်)",
+          "right": "わたしは ケンです。",
+          "why": "မိမိနာမည်ကို ရိုးရိုးမိတ်ဆက်ရုံသက်သက်တွင် 「よ」 ထည့်လျှင် အပြောအဆို ပြင်းထန်သလို ဖြစ်တတ်သည်။"
+        },
+        {
+          "wrong": "いいえ、ちがいます/じゃありませんね。(တစ်ဖက်သားကို ပြင်ပေးချိန်တွင်)",
+          "right": "いいえ、〜じゃありませんよ。",
+          "why": "တစ်ဖက်သား မသိသေးသော အမှန်ကို အသိပေးရာတွင် 「ね」 အစား 「よ」 ကို သုံးရသည်။"
+        }
+      ],
+      "memory_hook": "「ね」 = သဘောတူညီမှုတောင်း (နော်)၊ 「よ」 = သတင်းအသစ် အသိပေး။",
+      "confidence": "high"
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Yuki",
+      "ja": "こちらは アユさんです。インドネシアから 来(き)ました。",
+      "reading": "こちらは アユさんです。インドネシアから きました。",
+      "my": "ဒီဘက်က အာယုပါ။ အင်ဒိုနီးရှားက လာပါတယ်။"
+    },
+    {
+      "speaker": "Raju",
+      "ja": "はじめまして。ラジュです。アユさんも 大学生(だいがくせい)ですね。",
+      "reading": "はじめまして。ラジュです。アユさんも だいがくせいですね。",
+      "my": "တွေ့ရတာ ဝမ်းသာပါတယ်။ ရာဂျူးပါ။ အာယုလည်း တက္ကသိုလ်ကျောင်းသူနော်။"
+    },
+    {
+      "speaker": "Ayu",
+      "ja": "はい、そうです。ラジュさんは インド人(じん)ですか。",
+      "reading": "はい、そうです。ラジュさんは インドじんですか。",
+      "my": "ဟုတ်ကဲ့၊ ဟုတ်ပါတယ်။ ရာဂျူးက အိန္ဒိယလူမျိုးလား။"
+    },
+    {
+      "speaker": "Raju",
+      "ja": "はい、インドの 大学(だいがく)の けんきゅうしゃですよ。",
+      "reading": "はい、インドの だいがくの けんきゅうしゃですよ。",
+      "my": "ဟုတ်ကဲ့၊ အိန္ဒိယတက္ကသိုလ်က သုတေသနပညာရှင်ပါ။"
+    },
+    {
+      "speaker": "Ayu",
+      "ja": "わかりました。よろしく おねがいします。",
+      "reading": "わかりました。よろしく おねがいします。",
+      "my": "နားလည်ပါပြီ။ ခင်မင်ရင်းနှီးစွာ ဆက်ဆံပါရစေ။"
+    }
+  ],
+  "exam_note": "JLPT N5 နားထောင်မှုအပိုင်းတွင် 「〜ね」 နှင့် 「〜よ」 ၏ လေသံနှင့် ရည်ရွယ်ချက် (အတည်ပြုခြင်း vs အသိပေးခြင်း) ကို ခွဲခြားနားထောင်ရလေ့ရှိသည်။",
+  "review_hooks": {
+    "grammar_tags": [
+      "noun_copula_affirmative",
+      "noun_copula_negative",
+      "question_particle_ka",
+      "inclusive_particle_mo",
+      "noun_modifier_no_affiliation",
+      "honorific_suffixes_san_chan"
+    ],
+    "vocab": [
+      "学生",
+      "大学生",
+      "会社員",
+      "銀行員",
+      "日本",
+      "タイ",
+      "〜から来ました",
+      "研究者",
+      "教師",
+      "せんせい",
+      "初めまして",
+      "どうぞよろしくお願いします"
+    ],
+    "note": "Synthesizes all U1 grammar and vocabulary in SOV order with ね and よ."
+  },
+  "quality": {
+    "overall_confidence": "high",
+    "assumptions": [
+      "U1_L04.kanji adds 語 (total 19 kanji). Untaught kanji 英 in 英語 is written in kana as えい語(ご).",
+      "Although master_grammar.csv lists particles_o_de_ni_e as a prerequisite for japanese_word_order_sov, U1_L04 demonstrates SOV/predicate-final order using U1 copula sentences and fixed verb expressions (わかりました, 来ました) ahead of U3-U4 verb lessons."
+    ],
+    "uncertain_items": [],
+    "for_japanese_speaker": [
+      "Verify naturalness of 'ね' and 'よ' usage in the 5-line dialogue."
+    ],
+    "for_burmese_reader": [
+      "Review Burmese explanations for SOV order and ね vs よ."
+    ]
+  }
+}

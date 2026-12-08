@@ -1,0 +1,512 @@
+{
+  "book": "learn2",
+  "lesson": 8,
+  "source_chunks": [
+    "batch4.md"
+  ],
+  "function": "Shift between polite and casual registers, report opinions and hearsay, ask others to refrain from an action, and treat verb phrases as subjects.",
+  "grammar": [
+    {
+      "pattern": "Plain Non-Past Predicates (Dictionary / 〜ない / 〜だ / 〜じゃない)",
+      "use": "Provides the uninflected casual forms of verbs, adjectives, and nouns needed for informal talk and embedded clauses.",
+      "tag": "short_forms_present_plain",
+      "prerequisites": [
+        "verb_masu_form",
+        "adjectives_present",
+        "noun_copula_affirmative"
+      ],
+      "common_confusions": [
+        "Changing u-ending verbs to あない instead of わない (e.g. 買わない)",
+        "Negating ある as あらない instead of ない"
+      ]
+    },
+    {
+      "pattern": "Casual Questions and Statements",
+      "use": "Conducts relaxed conversations with peers by using plain forms, omitting だ, and signaling questions through rising pitch.",
+      "tag": "short_forms_informal_speech",
+      "prerequisites": [
+        "short_forms_present_plain"
+      ],
+      "common_confusions": [
+        "Keeping sentence-final か in casual questions instead of using intonation",
+        "Using だ before a question pitch rise on nouns"
+      ]
+    },
+    {
+      "pattern": "Short-Form Clause + と思います",
+      "use": "Conveys personal beliefs or predictions by embedding a plain-form statement before と思います.",
+      "tag": "quoted_thought_to_omoimasu",
+      "prerequisites": [
+        "short_forms_present_plain"
+      ],
+      "common_confusions": [
+        "Dropping だ on nominal or na-adjective predicates right before と",
+        "Placing polite ます forms inside the quoted clause"
+      ]
+    },
+    {
+      "pattern": "Short-Form Clause + と言っていました",
+      "use": "Relays another person's remarks or messages by placing their statement in plain form before と言っていました.",
+      "tag": "quoted_hearsay_to_itte_imashita",
+      "prerequisites": [
+        "short_forms_present_plain"
+      ],
+      "common_confusions": [
+        "Omitting だ on nominal or na-adjective predicates before と",
+        "Using 言います instead of 言っていました when reporting past remarks"
+      ]
+    },
+    {
+      "pattern": "Verb ない-form + でください",
+      "use": "Issues a courteous prohibition by appending でください to a verb's plain negative stem.",
+      "tag": "negative_request_naide_kudasai",
+      "prerequisites": [
+        "short_forms_present_plain",
+        "te_form_kudasai"
+      ],
+      "common_confusions": [
+        "Using ませんでください instead of 〜ないでください",
+        "Attaching でください to the affirmative dictionary form"
+      ]
+    },
+    {
+      "pattern": "Verb (dictionary form) + のが好きです／上手です",
+      "use": "Nominalizes an action clause with の so it can pair with predicates of liking or ability.",
+      "tag": "nominalizer_no_verb_phrases",
+      "prerequisites": [
+        "short_forms_present_plain"
+      ],
+      "common_confusions": [
+        "Forgetting の between the verb and が好きです",
+        "Using を instead of が before 好きです or 上手です"
+      ]
+    },
+    {
+      "pattern": "Interrogative + が + Verb",
+      "use": "Marks question words functioning as subjects and the newly supplied answers with が rather than は.",
+      "tag": "subject_particle_ga_interrogatives",
+      "prerequisites": [
+        "question_particle_ka"
+      ],
+      "common_confusions": [
+        "Attaching は to subject question words such as だれは",
+        "Using は in the direct reply identifying the unknown subject"
+      ]
+    },
+    {
+      "pattern": "何か / 何も",
+      "use": "Pairs 何か with questions and positive clauses for unspecified items while restricting 何も to negative predicates.",
+      "tag": "indefinite_pronouns_nanika_nanimo",
+      "prerequisites": [
+        "question_particle_ka"
+      ],
+      "common_confusions": [
+        "Using 何か alongside negated verbs to mean nothing",
+        "Inserting を unnecessarily after 何か or 何も"
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "ja": "あさって",
+      "reading": "あさって",
+      "my": "သန်ဘက်ခါ",
+      "pos": "noun"
+    },
+    {
+      "ja": "雨",
+      "reading": "あめ",
+      "my": "မိုး",
+      "pos": "noun"
+    },
+    {
+      "ja": "会社員",
+      "reading": "かいしゃいん",
+      "my": "ကုမ္ပဏီဝန်ထမ်း",
+      "pos": "noun"
+    },
+    {
+      "ja": "カメラ",
+      "reading": "カメラ",
+      "my": "ကင်မရာ",
+      "pos": "noun"
+    },
+    {
+      "ja": "カラオケ",
+      "reading": "カラオケ",
+      "my": "ကာရာအိုကေ",
+      "pos": "noun"
+    },
+    {
+      "ja": "空気",
+      "reading": "くうき",
+      "my": "လေ / ပတ်ဝန်းကျင်အခြေအနေ",
+      "pos": "noun"
+    },
+    {
+      "ja": "今朝",
+      "reading": "けさ",
+      "my": "ဒီမနက်",
+      "pos": "noun"
+    },
+    {
+      "ja": "黒板",
+      "reading": "こくばん",
+      "my": "ကျောက်သင်ပုန်း",
+      "pos": "noun"
+    },
+    {
+      "ja": "今月",
+      "reading": "こんげつ",
+      "my": "ဒီလ",
+      "pos": "noun"
+    },
+    {
+      "ja": "仕事",
+      "reading": "しごと",
+      "my": "အလုပ်",
+      "pos": "noun"
+    },
+    {
+      "ja": "大学生",
+      "reading": "だいがくせい",
+      "my": "တက္ကသိုလ်ကျောင်းသား",
+      "pos": "noun"
+    },
+    {
+      "ja": "天気予報",
+      "reading": "てんきよほう",
+      "my": "မိုးလေဝသခန့်မှန်းချက်",
+      "pos": "noun"
+    },
+    {
+      "ja": "所",
+      "reading": "ところ",
+      "my": "နေရာ",
+      "pos": "noun"
+    },
+    {
+      "ja": "トマト",
+      "reading": "トマト",
+      "my": "ခရမ်းချဉ်သီး",
+      "pos": "noun"
+    },
+    {
+      "ja": "夏",
+      "reading": "なつ",
+      "my": "နွေရာသီ",
+      "pos": "noun"
+    },
+    {
+      "ja": "何か",
+      "reading": "なにか",
+      "my": "တစ်ခုခု",
+      "pos": "noun"
+    },
+    {
+      "ja": "パーティー",
+      "reading": "パーティー",
+      "my": "ပါတီပွဲ",
+      "pos": "noun"
+    },
+    {
+      "ja": "バーベキュー",
+      "reading": "バーベキュー",
+      "my": "အသားကင်ပွဲ (ဘာဘီကျူး)",
+      "pos": "noun"
+    },
+    {
+      "ja": "はし",
+      "reading": "はし",
+      "my": "တူ (စားသောက်ရာတွင်သုံး)",
+      "pos": "noun"
+    },
+    {
+      "ja": "冬",
+      "reading": "ふゆ",
+      "my": "ဆောင်းရာသီ",
+      "pos": "noun"
+    },
+    {
+      "ja": "ホームステイ",
+      "reading": "ホームステイ",
+      "my": "အိမ်ရှင်မိသားစုနှင့်အတူနေထိုင်ခြင်း",
+      "pos": "noun"
+    },
+    {
+      "ja": "毎週",
+      "reading": "まいしゅう",
+      "my": "အပတ်တိုင်း",
+      "pos": "noun"
+    },
+    {
+      "ja": "来月",
+      "reading": "らいげつ",
+      "my": "နောက်လ",
+      "pos": "noun"
+    },
+    {
+      "ja": "上手（な）",
+      "reading": "じょうず（な）",
+      "my": "ကျွမ်းကျင်သော / တော်သော",
+      "pos": "adj"
+    },
+    {
+      "ja": "下手（な）",
+      "reading": "へた（な）",
+      "my": "ညံ့သော / မကျွမ်းကျင်သော",
+      "pos": "adj"
+    },
+    {
+      "ja": "有名（な）",
+      "reading": "ゆうめい（な）",
+      "my": "နာမည်ကြီးသော",
+      "pos": "adj"
+    },
+    {
+      "ja": "雨が降る",
+      "reading": "あめがふる",
+      "my": "မိုးရွာသည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "洗う",
+      "reading": "あらう",
+      "my": "ဆေးကြောသည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "言う",
+      "reading": "いう",
+      "my": "ပြောသည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "いる",
+      "reading": "いる",
+      "my": "လိုအပ်သည် (〜が)",
+      "pos": "verb"
+    },
+    {
+      "ja": "遅くなる",
+      "reading": "おそくなる",
+      "my": "နောက်ကျသည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "思う",
+      "reading": "おもう",
+      "my": "ထင်သည် / ယူဆသည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "切る",
+      "reading": "きる",
+      "my": "ဖြတ်သည် / လှီးသည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "作る",
+      "reading": "つくる",
+      "my": "ပြုလုပ်သည် / ချက်ပြုတ်သည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "持っていく",
+      "reading": "もっていく",
+      "my": "ယူဆောင်သွားသည် (အရာဝတ္ထု \\+ を)",
+      "pos": "verb"
+    },
+    {
+      "ja": "じろじろ見る",
+      "reading": "じろじろみる",
+      "my": "စူးစိုက်ကြည့်သည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "始める",
+      "reading": "はじめる",
+      "my": "စတင်သည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "運転する",
+      "reading": "うんてんする",
+      "my": "ကားမောင်းသည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "洗濯する",
+      "reading": "せんたくする",
+      "my": "အဝတ်လျှော်သည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "掃除する",
+      "reading": "そうじする",
+      "my": "သန့်ရှင်းရေးလုပ်သည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "料理する",
+      "reading": "りょうりする",
+      "my": "ဟင်းချက်သည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "ううん",
+      "reading": "ううん",
+      "my": "ဟင့်အင်း (ရင်းနှီးသူချင်းသုံး)",
+      "pos": "other"
+    },
+    {
+      "ja": "うん",
+      "reading": "うん",
+      "my": "အင်း (ရင်းနှီးသူချင်းသုံး)",
+      "pos": "other"
+    },
+    {
+      "ja": "乾杯",
+      "reading": "かんぱい",
+      "my": "ချီးယားစ် (ခွက်ချင်းတိုက်ဆုတောင်းခြင်း)",
+      "pos": "other"
+    },
+    {
+      "ja": "残念（ですね）",
+      "reading": "ざんねん（ですね）",
+      "my": "နှမြောစရာပဲနော် / စိတ်မကောင်းစရာပဲ",
+      "pos": "other"
+    },
+    {
+      "ja": "まだ",
+      "reading": "まだ",
+      "my": "မ〜သေးပါ (အငြင်းနှင့်တွဲသုံး) / သေးတယ်",
+      "pos": "other"
+    },
+    {
+      "ja": "みんなで",
+      "reading": "みんなで",
+      "my": "အားလုံးအတူတကွ",
+      "pos": "other"
+    }
+  ],
+  "kanji": [
+    {
+      "char": "員",
+      "readings": [
+        "いん"
+      ]
+    },
+    {
+      "char": "新",
+      "readings": [
+        "あたらしい"
+      ]
+    },
+    {
+      "char": "聞",
+      "readings": [
+        "きく"
+      ]
+    },
+    {
+      "char": "作",
+      "readings": [
+        "つくる"
+      ]
+    },
+    {
+      "char": "仕",
+      "readings": [
+        "し"
+      ]
+    },
+    {
+      "char": "事",
+      "readings": [
+        "ごと／こと"
+      ]
+    },
+    {
+      "char": "電",
+      "readings": [
+        "でん"
+      ]
+    },
+    {
+      "char": "車",
+      "readings": [
+        "くるま"
+      ]
+    },
+    {
+      "char": "休",
+      "readings": [
+        "やすむ"
+      ]
+    },
+    {
+      "char": "言",
+      "readings": [
+        "いう"
+      ]
+    },
+    {
+      "char": "読",
+      "readings": [
+        "よむ"
+      ]
+    },
+    {
+      "char": "思",
+      "readings": [
+        "おもう"
+      ]
+    },
+    {
+      "char": "次",
+      "readings": [
+        "つぎ"
+      ]
+    },
+    {
+      "char": "何",
+      "readings": [
+        "なに／なん"
+      ]
+    }
+  ],
+  "burmese_terms": [
+    {
+      "concept": "普通形 (ふつうけい)",
+      "term_my": "ရိုးရိုးပုံစံ / အတိုကောက်ပုံစံ (Plain / Short Form)"
+    },
+    {
+      "concept": "タメ口／インフォーマルな話し方",
+      "term_my": "ရင်းနှီးသောစကားပြောပုံစံ (Casual Speech Style)"
+    },
+    {
+      "concept": "引用の格助詞「と」",
+      "term_my": "ကိုးကားပြောဆိုခြင်းဝါစင်္ဂ (Quotative Particle と)"
+    },
+    {
+      "concept": "否定の依頼「〜ないでください」",
+      "term_my": "တားမြစ်တောင်းဆိုခြင်းပုံစံ (Negative Request 〜ないでください)"
+    },
+    {
+      "concept": "準体助詞「の」",
+      "term_my": "နာမ်ပြုဝါစင်္ဂ (Nominalizer の)"
+    }
+  ],
+  "teaching_approach": "This chapter pivots from polite speech to plain non-past forms, showing that the same short forms drive both casual conversation and embedded clauses. Learners practice quoting thoughts, reporting speech, making negative requests, and nominalizing actions with の.",
+  "burmese_difficulty_notes": [
+    "Forming irregular plain negatives accurately, especially わない for u-ending verbs, ない for ある, and こない for 来る",
+    "Retaining だ on nominal and na-adjective predicates before と even though だ disappears in casual sentence endings",
+    "Distinguishing the u-verb いる (to need, taking が) from the ru-verb いる (to exist)",
+    "Applying 上手です only to others while describing one's own ability modestly",
+    "Mapping Japanese nominalizer の directly onto Burmese တာ for verb phrases"
+  ],
+  "beyond_n5": [],
+  "confidence": "high",
+  "notes": "Lesson 8 extracted with 8 grammar points, 47 vocabulary items, 14 kanji, and 5 Burmese terms."
+}

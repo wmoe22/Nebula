@@ -1,0 +1,298 @@
+{
+  "unit_id": "U2",
+  "lesson_id": "U2_L05",
+  "title_ja": "数（１〜１０,０００）",
+  "title_my": "အခြေခံဂဏန်းများ (၁ မှ ၁၀,၀၀၀)",
+  "can_do": {
+    "en": "Read and count numbers from 1 to 10,000 including irregular hundred/thousand sound shifts.",
+    "my": "၁ မှ ၁၀,၀၀၀ အထိ ဂျပန်ဂဏန်းများနှင့် ရာ/ထောင် အသံပြောင်းလဲမှုများကို မှန်ကန်စွာ ဖတ်ရှုရေတွက်နိုင်မည်။"
+  },
+  "vocab": [
+    {
+      "theme": "Placeholders & Counters",
+      "ja": "一人で",
+      "kanji": "一人で",
+      "reading": "ひとりで",
+      "my": "တစ်ယောက်တည်း",
+      "pos": "other",
+      "example": {
+        "ja": "わたしは 一人(ひとり)で 電話(でんわ)します。",
+        "reading": "わたしは ひとりで でんわします。",
+        "my": "ကျွန်တော် တစ်ယောက်တည်း ဖုန်းဆက်ပါမယ်။"
+      },
+      "confidence": "high"
+    },
+    {
+      "theme": "Calendar Days (2nd–10th)",
+      "ja": "二日",
+      "kanji": "二日",
+      "reading": "ふつか",
+      "my": "၂ ရက်နေ့ / ၂ ရက်",
+      "pos": "noun",
+      "example": {
+        "ja": "きょうは 二日(ふつか)です。",
+        "reading": "きょうは ふつかです。",
+        "my": "ဒီနေ့က ၂ ရက်နေ့ပါ။"
+      },
+      "confidence": "high"
+    },
+    {
+      "theme": "Calendar Days (2nd–10th)",
+      "ja": "三日",
+      "kanji": "三日",
+      "reading": "みっか",
+      "my": "၃ ရက်နေ့ / ၃ ရက်",
+      "pos": "noun",
+      "example": {
+        "ja": "パーティーは 三日(みっか)ですか。",
+        "reading": "パーティーは みっかですか。",
+        "my": "ပါတီပွဲက ၃ ရက်နေ့လား။"
+      },
+      "confidence": "high"
+    },
+    {
+      "theme": "Calendar Days (2nd–10th)",
+      "ja": "四日",
+      "kanji": "四日",
+      "reading": "よっか",
+      "my": "၄ ရက်နေ့ / ၄ ရက်",
+      "pos": "noun",
+      "example": {
+        "ja": "四日(よっか)は サッカーです。",
+        "reading": "よっかは サッカーです。",
+        "my": "၄ ရက်နေ့က ဘောလုံးပွဲပါ။"
+      },
+      "confidence": "medium",
+      "review_note": "休み (holiday) is not yet taught, so 'not school' is used."
+    },
+    {
+      "theme": "Calendar Days (2nd–10th)",
+      "ja": "五日",
+      "kanji": "五日",
+      "reading": "いつか",
+      "my": "၅ ရက်နေ့ / ၅ ရက်",
+      "pos": "noun",
+      "example": {
+        "ja": "五日(いつか)は ともだちの パーティーです。",
+        "reading": "いつかは ともだちの パーティーです。",
+        "my": "၅ ရက်နေ့က သူငယ်ချင်းရဲ့ ပါတီပွဲပါ။"
+      },
+      "confidence": "high"
+    },
+    {
+      "theme": "Calendar Days (2nd–10th)",
+      "ja": "六日",
+      "kanji": "六日",
+      "reading": "むいか",
+      "my": "၆ ရက်နေ့ / ၆ ရက်",
+      "pos": "noun",
+      "example": {
+        "ja": "六日(むいか)は えいがですか。",
+        "reading": "むいかは えいがですか。",
+        "my": "၆ ရက်နေ့က ရုပ်ရှင်လား။"
+      },
+      "confidence": "high"
+    },
+    {
+      "theme": "Calendar Days (2nd–10th)",
+      "ja": "七日",
+      "kanji": "七日",
+      "reading": "なのか",
+      "my": "၇ ရက်နေ့ / ၇ ရက်",
+      "pos": "noun",
+      "example": {
+        "ja": "七日(なのか)は 病院(びょういん)です。",
+        "reading": "なのかは びょういんです。",
+        "my": "၇ ရက်နေ့က ဆေးရုံပါ။"
+      },
+      "confidence": "high"
+    },
+    {
+      "theme": "Calendar Days (2nd–10th)",
+      "ja": "八日",
+      "kanji": "八日",
+      "reading": "ようか",
+      "my": "၈ ရက်နေ့ / ၈ ရက်",
+      "pos": "noun",
+      "example": {
+        "ja": "八日(ようか)は ホテルですよ。",
+        "reading": "ようかは ホテルですよ。",
+        "my": "၈ ရက်နေ့က ဟိုတယ်ပါဗျ။"
+      },
+      "confidence": "high"
+    },
+    {
+      "theme": "Calendar Days (2nd–10th)",
+      "ja": "九日",
+      "kanji": "九日",
+      "reading": "ここのか",
+      "my": "၉ ရက်နေ့ / ၉ ရက်",
+      "pos": "noun",
+      "example": {
+        "ja": "九日(ここのか)は 大学(だいがく)の クラスです。",
+        "reading": "ここのかは だいがくの クラスです。",
+        "my": "၉ ရက်နေ့က တက္ကသိုလ်အတန်းပါ။"
+      },
+      "confidence": "high"
+    },
+    {
+      "theme": "Calendar Days (2nd–10th)",
+      "ja": "十日",
+      "kanji": "十日",
+      "reading": "とおか",
+      "my": "၁၀ ရက်နေ့ / ၁၀ ရက်",
+      "pos": "noun",
+      "example": {
+        "ja": "十日(とおか)も 会(かい)ぎしつですか。",
+        "reading": "とおかも かいぎしつですか。",
+        "my": "၁၀ ရက်နေ့လည်း အစည်းအဝေးခန်းလား။"
+      },
+      "confidence": "high"
+    },
+    {
+      "theme": "Hundreds & Thousands",
+      "ja": "百",
+      "kanji": "百",
+      "reading": "ひゃく",
+      "my": "တစ်ရာ၊ ရာ",
+      "pos": "noun",
+      "example": {
+        "ja": "この えんぴつは 百(ひゃく)えんです。",
+        "reading": "この えんぴつは ひゃくえんです。",
+        "my": "ဒီခဲတံက ၁၀၀ ယန်းပါ။"
+      },
+      "confidence": "high"
+    },
+    {
+      "theme": "Hundreds & Thousands",
+      "ja": "千",
+      "kanji": "千",
+      "reading": "せん",
+      "my": "တစ်ထောင်၊ ထောင်",
+      "pos": "noun",
+      "example": {
+        "ja": "あの ノートは 千(せん)えんです。",
+        "reading": "あの ノートは せんえんです。",
+        "my": "ဟိုမှတ်စုစာအုပ်က ၁,၀၀၀ ယန်းပါ။"
+      },
+      "confidence": "high"
+    }
+  ],
+  "grammar": [
+    {
+      "tag": "numbers_basic",
+      "pattern": "１〜１０,０００ (一・十・百・千・万)",
+      "explanation_my": "၁ မှ ၁၀ အထိမှာ 一(いち)၊ 二(に)၊ 三(さん)၊ 四(よん/し)၊ 五(ご)၊ 六(ろく)၊ 七(なな/しち)၊ 八(はち)၊ 九(きゅう/く)၊ 十(じゅう) ဖြစ်သည်။ ရာ (百) နှင့် ထောင် (千) တွင် အသံပြောင်းလဲမှုများကို အထူးမှတ်ရမည် — 三百(さんびゃく) (၃၀၀)၊ 六百(ろっぴゃく) (၆၀၀)၊ 八百(はっぴゃく) (၈၀၀) နှင့် 三千(さんぜん) (၃,၀၀၀)၊ 八千(はっせん) (၈,၀၀၀) ဖြစ်သည်။ ၁၀,၀၀၀ ကို မြန်မာလို 「တစ်သောင်း」 ဟု သီးခြားခေါ်သကဲ့သို့ ဂျပန်တွင်လည်း 「いちまん (一万)」 ဟု သီးခြားခေါ်သည်။",
+      "examples": [
+        {
+          "ja": "アウンさんは 二十(にじゅう)五(ご)さいです。",
+          "reading": "アウンさんは にじゅうごさいです。",
+          "my": "အောင်က အသက် ၂၅ နှစ်ပါ။"
+        },
+        {
+          "ja": "この ボールペンは 三百(さんびゃく)えんです。",
+          "reading": "この ボールペンは さんびゃくえんです。",
+          "my": "ဒီဘောပင်က ၃၀၀ ယန်းပါ။"
+        },
+        {
+          "ja": "その じ書(しょ)は 三千(さんぜん)えんですか。",
+          "reading": "その じしょは さんぜんえんですか。",
+          "my": "အဲဒီအဘိဓာန်က ၃,၀၀၀ ယန်းလား။"
+        },
+        {
+          "ja": "あの パソコンは 一(いち)まんえんです。",
+          "reading": "あの パソコンは いちまんえんです。",
+          "my": "ဟိုကွန်ပျူတာက ၁၀,၀၀၀ ယန်းပါ။"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "さんひゃく (၃၀၀) / ろくひゃく (၆၀၀) / はちひゃく (၈၀၀)",
+          "right": "さんびゃく (၃၀၀) / ろっぴゃく (၆၀၀) / はっぴゃく (၈၀၀)",
+          "why": "「百」 သည် ၃၊ ၆၊ ၈ နောက်တွင် びゃく/ぴゃく ဟု အသံပြောင်းသည်။"
+        },
+        {
+          "wrong": "さんせん (၃,၀၀၀) / はちせん (၈,၀၀၀)",
+          "right": "さんぜん (၃,၀၀၀) / はっせん (၈,၀၀၀)",
+          "why": "「千」 သည် ၃ နောက်တွင် ぜん နှင့် ၈ နောက်တွင် っせん ဟု အသံပြောင်းသည်။"
+        },
+        {
+          "wrong": "じゅうせん (၁၀,၀၀၀ ကို ထောင်ဆယ်လုံးဟု ဖတ်ခြင်း)",
+          "right": "いちまん",
+          "why": "ဂျပန်တွင် ၁၀,၀၀၀ ကို 「まん」 (တစ်သောင်း) ဟု သီးခြားရေတွက်သည်။"
+        }
+      ],
+      "memory_hook": "ရာ (百) ၃၊ ၆၊ ၈ နဲ့ ထောင် (千) ၃၊ ၈ ကို အသံပြောင်းအဖြစ် တွဲမှတ်ပါ။",
+      "confidence": "high"
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Thaw",
+      "ja": "こばやしさん、きょうは 五日(いつか)ですか。",
+      "reading": "こばやしさん、きょうは いつかですか。",
+      "my": "ကိုဘာယာရှိ၊ ဒီနေ့က ၅ ရက်နေ့လား။"
+    },
+    {
+      "speaker": "Kobayashi",
+      "ja": "いいえ、四日(よっか)ですよ。",
+      "reading": "いいえ、よっかですよ。",
+      "my": "ဟင့်အင်း၊ ၄ ရက်နေ့ပါ။"
+    },
+    {
+      "speaker": "Thaw",
+      "ja": "そうですか。この 時(と)けいは 三千(さんぜん)えんですか。",
+      "reading": "そうですか。この とけいは さんぜんえんですか。",
+      "my": "ဟုတ်လား။ ဒီနာရီက ၃,၀၀၀ ယန်းလား။"
+    },
+    {
+      "speaker": "Kobayashi",
+      "ja": "はい、三千(さんぜん)五百(ごひゃく)えんです。",
+      "reading": "はい、さんぜんごひゃくえんです。",
+      "my": "ဟုတ်ကဲ့၊ ၃,၅၀၀ ယန်းပါ။"
+    }
+  ],
+  "exam_note": "JLPT N5 နားထောင်မှုနှင့် စာဖတ်မှုတွင် 「三百(さんびゃく)」「六百(ろっぴゃく)」「八百(はっぴゃく)」「三千(さんぜん)」「八千(はっせん)」 တို့၏ အသံထွက်နှင့် 「二日(ふつか)〜十日(とおか)」 အထူးဖတ်နည်းများ အမြဲပါဝင်သည်။",
+  "review_hooks": {
+    "grammar_tags": [
+      "noun_copula_affirmative",
+      "noun_copula_negative",
+      "question_particle_ka",
+      "inclusive_particle_mo"
+    ],
+    "vocab": [
+      "きょう",
+      "パーティー",
+      "えいが",
+      "病院",
+      "ホテル",
+      "大学",
+      "クラス",
+      "会議室",
+      "鉛筆",
+      "ノート",
+      "ボールペン",
+      "辞書",
+      "パソコン",
+      "時計",
+      "〜歳"
+    ],
+    "note": "Revisits U0-U2_L04 nouns inside number, price, age, and date sentences."
+  },
+  "quality": {
+    "overall_confidence": "high",
+    "assumptions": [
+      "U2_L05.kanji adds 一, 二, 三, 四, 五, 六, 七, 八, 九, 十, 百, 千 (cumulative 42 kanji). Kanji 万 and 円 are not yet taught, so まん and えん are written in kana.",
+      "U2_L05.vocab in lessons.json assigns 二日〜十日 and 一人で alongside 百 and 千; basic numbers 1-10,000 are taught in the numbers_basic grammar block."
+    ],
+    "uncertain_items": [
+      "Sentence '四日(よっか)は がっこうじゃありません。' substitutes for 'holiday' since 休み is not yet taught."
+    ],
+    "for_japanese_speaker": [
+      "Verify naturalness of the 4-line date/price dialogue."
+    ],
+    "for_burmese_reader": [
+      "Review Burmese explanations for irregular hundred/thousand sound shifts and 一万."
+    ]
+  }
+}

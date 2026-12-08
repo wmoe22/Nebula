@@ -1,0 +1,527 @@
+{
+  "book": "learn2",
+  "lesson": 5,
+  "source_chunks": [
+    "batch3.md"
+  ],
+  "function": "Evaluate things and events across present and past tenses with adjectives, modify nouns, express likes or dislikes, propose plans, and count flat items.",
+  "grammar": [
+    {
+      "pattern": "Adjectives (Present: い-adj / な-adj)",
+      "use": "Conjugates polite present adjectives by changing い to くないです on i-adjectives and adding じゃないです to na-adjectives.",
+      "tag": "adjectives_present_polite",
+      "prerequisites": [
+        "copula_wa_desu_affirmative",
+        "copula_ja_nai_desu_negative"
+      ],
+      "common_confusions": [
+        "Conjugating na-adjectives ending in い like きれい as i-adjectives",
+        "Negating いい as いくないです instead of よくないです"
+      ]
+    },
+    {
+      "pattern": "Adjectives (Past: 〜かったです / 〜でした)",
+      "use": "Marks past tense inside the stem on i-adjectives (〜かったです / 〜くなかったです) and on the copula for na-adjectives.",
+      "tag": "adjectives_past_polite",
+      "prerequisites": [
+        "adjectives_present_polite",
+        "copula_past_deshita"
+      ],
+      "common_confusions": [
+        "Adding でした after an i-adjective dictionary form like 高いでした",
+        "Negating past i-adjectives with 〜くないでした instead of 〜くなかったです"
+      ]
+    },
+    {
+      "pattern": "Adjectives (Noun Modification)",
+      "use": "Places i-adjectives directly before a noun while inserting な between a na-adjective stem and its noun.",
+      "tag": "adjectives_noun_modification",
+      "prerequisites": [
+        "adjectives_present_polite"
+      ],
+      "common_confusions": [
+        "Omitting な after na-adjectives before a noun",
+        "Adding な after an i-adjective before a noun"
+      ]
+    },
+    {
+      "pattern": "好き(な)／きらい(な)",
+      "use": "States likes and dislikes using na-adjectives where が marks the liked or disliked thing.",
+      "tag": "predicates_suki_kirai",
+      "prerequisites": [
+        "adjectives_present_polite"
+      ],
+      "common_confusions": [
+        "Marking the liked object with を instead of が",
+        "Treating 好き as a verb rather than a na-adjective"
+      ]
+    },
+    {
+      "pattern": "〜ましょう／〜ましょうか",
+      "use": "Proposes shared activities with 〜ましょう or offers to do something for someone with 〜ましょうか.",
+      "tag": "volitional_polite_mashou",
+      "prerequisites": [
+        "verb_conjugation_present_polite"
+      ],
+      "common_confusions": [
+        "Confusing 〜ませんか (asking if the listener wants to) with 〜ましょう (let's do it)"
+      ]
+    },
+    {
+      "pattern": "〜枚 (Counter for Flat Objects)",
+      "use": "Counts thin flat items like paper, tickets, and shirts by placing Number + 枚 after the object particle.",
+      "tag": "counter_mai_flat_objects",
+      "prerequisites": [
+        "particles_o_de_ni_e"
+      ],
+      "common_confusions": [
+        "Placing を after the counter instead of after the counted noun"
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "ja": "海",
+      "reading": "うみ",
+      "my": "ပင်လယ်",
+      "pos": "noun"
+    },
+    {
+      "ja": "切手",
+      "reading": "きって",
+      "my": "တံဆိပ်ခေါင်း",
+      "pos": "noun"
+    },
+    {
+      "ja": "切符",
+      "reading": "きっぷ",
+      "my": "လက်မှတ်",
+      "pos": "noun"
+    },
+    {
+      "ja": "サーフィン",
+      "reading": "サーフィン",
+      "my": "ရေလွှာလှိုင်းစီးခြင်း",
+      "pos": "noun"
+    },
+    {
+      "ja": "宿題",
+      "reading": "しゅくだい",
+      "my": "အိမ်စာ",
+      "pos": "noun"
+    },
+    {
+      "ja": "食べ物",
+      "reading": "たべもの",
+      "my": "အစားအသောက်",
+      "pos": "noun"
+    },
+    {
+      "ja": "誕生日",
+      "reading": "たんじょうび",
+      "my": "မွေးနေ့",
+      "pos": "noun"
+    },
+    {
+      "ja": "テスト",
+      "reading": "テスト",
+      "my": "စာမေးပွဲ",
+      "pos": "noun"
+    },
+    {
+      "ja": "天気",
+      "reading": "てんき",
+      "my": "ရာသီဥတု",
+      "pos": "noun"
+    },
+    {
+      "ja": "飲み物",
+      "reading": "のみもの",
+      "my": "သောက်စရာ",
+      "pos": "noun"
+    },
+    {
+      "ja": "葉書",
+      "reading": "はがき",
+      "my": "ပို့စကတ်",
+      "pos": "noun"
+    },
+    {
+      "ja": "バス",
+      "reading": "バス",
+      "my": "ဘတ်စ်ကား",
+      "pos": "noun"
+    },
+    {
+      "ja": "飛行機",
+      "reading": "ひこうき",
+      "my": "လေယာဉ်ပျံ",
+      "pos": "noun"
+    },
+    {
+      "ja": "部屋",
+      "reading": "へや",
+      "my": "အခန်း",
+      "pos": "noun"
+    },
+    {
+      "ja": "僕",
+      "reading": "ぼく",
+      "my": "ကျွန်တော် (ယောက်ျားလေးသုံး)",
+      "pos": "noun"
+    },
+    {
+      "ja": "休み",
+      "reading": "やすみ",
+      "my": "အားလပ်ရက် / အနားယူခြင်း",
+      "pos": "noun"
+    },
+    {
+      "ja": "旅行",
+      "reading": "りょこう",
+      "my": "ခရီးသွားခြင်း",
+      "pos": "noun"
+    },
+    {
+      "ja": "新しい",
+      "reading": "あたらしい",
+      "my": "အသစ်ဖြစ်သော",
+      "pos": "adj"
+    },
+    {
+      "ja": "暑い",
+      "reading": "あつい",
+      "my": "ပူအိုက်သော (ရာသီဥတု)",
+      "pos": "adj"
+    },
+    {
+      "ja": "熱い",
+      "reading": "あつい",
+      "my": "ပူသော (အထိအတွေ့/အရည်)",
+      "pos": "adj"
+    },
+    {
+      "ja": "忙しい",
+      "reading": "いそがしい",
+      "my": "အလုပ်များသော",
+      "pos": "adj"
+    },
+    {
+      "ja": "大きい",
+      "reading": "おおきい",
+      "my": "ကြီးသော",
+      "pos": "adj"
+    },
+    {
+      "ja": "面白い",
+      "reading": "おもしろい",
+      "my": "စိတ်ဝင်စားစရာကောင်းသော / ရယ်စရာကောင်းသော",
+      "pos": "adj"
+    },
+    {
+      "ja": "かっこいい",
+      "reading": "かっこいい",
+      "my": "စတိုင်ကျသော / ချောမောသော",
+      "pos": "adj"
+    },
+    {
+      "ja": "怖い",
+      "reading": "こわい",
+      "my": "ကြောက်စရာကောင်းသော",
+      "pos": "adj"
+    },
+    {
+      "ja": "寒い",
+      "reading": "さむい",
+      "my": "အေးသော (ရာသီဥတု)",
+      "pos": "adj"
+    },
+    {
+      "ja": "楽しい",
+      "reading": "たのしい",
+      "my": "ပျော်စရာကောင်းသော",
+      "pos": "adj"
+    },
+    {
+      "ja": "小さい",
+      "reading": "ちいさい",
+      "my": "သေးငယ်သော",
+      "pos": "adj"
+    },
+    {
+      "ja": "つまらない",
+      "reading": "つまらない",
+      "my": "ပျင်းစရာကောင်းသော",
+      "pos": "adj"
+    },
+    {
+      "ja": "古い",
+      "reading": "ふるい",
+      "my": "ဟောင်းနွမ်းသော",
+      "pos": "adj"
+    },
+    {
+      "ja": "難しい",
+      "reading": "むずかしい",
+      "my": "ခက်ခဲသော",
+      "pos": "adj"
+    },
+    {
+      "ja": "やさしい",
+      "reading": "やさしい",
+      "my": "လွယ်ကူသော / ကြင်နာတတ်သော",
+      "pos": "adj"
+    },
+    {
+      "ja": "安い",
+      "reading": "やすい",
+      "my": "ဈေးပေါသော",
+      "pos": "adj"
+    },
+    {
+      "ja": "嫌い（な）",
+      "reading": "きらい（な）",
+      "my": "မကြိုက်သော / မုန်းသော",
+      "pos": "adj"
+    },
+    {
+      "ja": "きれい（な）",
+      "reading": "きれい（な）",
+      "my": "လှပသော / သန့်ရှင်းသော",
+      "pos": "adj"
+    },
+    {
+      "ja": "元気（な）",
+      "reading": "げんき（な）",
+      "my": "ကျန်းမာရွှင်လန်းသော",
+      "pos": "adj"
+    },
+    {
+      "ja": "静か（な）",
+      "reading": "しずか（な）",
+      "my": "တိတ်ဆိတ်သော",
+      "pos": "adj"
+    },
+    {
+      "ja": "好き（な）",
+      "reading": "すき（な）",
+      "my": "ကြိုက်နှစ်သက်သော",
+      "pos": "adj"
+    },
+    {
+      "ja": "大嫌い（な）",
+      "reading": "だいきらい（な）",
+      "my": "အလွန်မုန်းသော",
+      "pos": "adj"
+    },
+    {
+      "ja": "大好き（な）",
+      "reading": "だいすき（な）",
+      "my": "အလွန်ကြိုက်နှစ်သက်သော",
+      "pos": "adj"
+    },
+    {
+      "ja": "にぎやか（な）",
+      "reading": "にぎやか（な）",
+      "my": "စည်ကားသော",
+      "pos": "adj"
+    },
+    {
+      "ja": "暇（な）",
+      "reading": "ひま（な）",
+      "my": "အားလပ်သော",
+      "pos": "adj"
+    },
+    {
+      "ja": "泳ぐ",
+      "reading": "およぐ",
+      "my": "ရေကူးသည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "聞く",
+      "reading": "きく",
+      "my": "မေးသည် (〜に)",
+      "pos": "verb"
+    },
+    {
+      "ja": "乗る",
+      "reading": "のる",
+      "my": "စီးသည် (ယာဉ် \\+ に)",
+      "pos": "verb"
+    },
+    {
+      "ja": "やる",
+      "reading": "やる",
+      "my": "လုပ်သည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "出かける",
+      "reading": "でかける",
+      "my": "အပြင်ထွက်သည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "一緒に",
+      "reading": "いっしょに",
+      "my": "အတူတကွ",
+      "pos": "other"
+    },
+    {
+      "ja": "すごく",
+      "reading": "すごく",
+      "my": "အရမ်း / အလွန်",
+      "pos": "other"
+    },
+    {
+      "ja": "大丈夫",
+      "reading": "だいじょうぶ",
+      "my": "အဆင်ပြေပါတယ် / ကိစ္စမရှိပါဘူး",
+      "pos": "other"
+    },
+    {
+      "ja": "とても",
+      "reading": "とても",
+      "my": "အလွန်",
+      "pos": "other"
+    },
+    {
+      "ja": "どんな",
+      "reading": "どんな",
+      "my": "ဘယ်လိုမျိုး〜လဲ",
+      "pos": "other"
+    },
+    {
+      "ja": "〜枚",
+      "reading": "〜まい",
+      "my": "〜ချပ် / 〜ရွက် (အပြားရေတွက်ပစ္စည်း)",
+      "pos": "counter"
+    },
+    {
+      "ja": "〜まで",
+      "reading": "〜まで",
+      "my": "〜အထိ",
+      "pos": "particle"
+    }
+  ],
+  "kanji": [
+    {
+      "char": "山",
+      "readings": [
+        "やま"
+      ]
+    },
+    {
+      "char": "川",
+      "readings": [
+        "かわ"
+      ]
+    },
+    {
+      "char": "元",
+      "readings": [
+        "げん"
+      ]
+    },
+    {
+      "char": "気",
+      "readings": [
+        "き"
+      ]
+    },
+    {
+      "char": "天",
+      "readings": [
+        "てん"
+      ]
+    },
+    {
+      "char": "私",
+      "readings": [
+        "わたし"
+      ]
+    },
+    {
+      "char": "今",
+      "readings": [
+        "いま"
+      ]
+    },
+    {
+      "char": "田",
+      "readings": [
+        "た"
+      ]
+    },
+    {
+      "char": "女",
+      "readings": [
+        "おんな"
+      ]
+    },
+    {
+      "char": "男",
+      "readings": [
+        "おとこ"
+      ]
+    },
+    {
+      "char": "見",
+      "readings": [
+        "みる"
+      ]
+    },
+    {
+      "char": "行",
+      "readings": [
+        "いく"
+      ]
+    },
+    {
+      "char": "食",
+      "readings": [
+        "たべる"
+      ]
+    },
+    {
+      "char": "飲",
+      "readings": [
+        "のむ"
+      ]
+    }
+  ],
+  "burmese_terms": [
+    {
+      "concept": "い形容詞 (いけいようし) / I-Adjective",
+      "term_my": "い-နာမဝိသေသန"
+    },
+    {
+      "concept": "な形容詞 (なけいようし) / Na-Adjective",
+      "term_my": "な-နာမဝိသေသန"
+    },
+    {
+      "concept": "連体修飾形 (れんたいしゅうしょくけい) / Noun-Modifying Form",
+      "term_my": "နာမ်အထူးပြုပုံစံ"
+    },
+    {
+      "concept": "対象を表す格助詞「が」 / Object of Affect Particle が",
+      "term_my": "နှစ်သက်မှုပြဝါစင်္ဂ"
+    },
+    {
+      "concept": "勧誘形「〜ましょう」 / Hortative Form",
+      "term_my": "တိုက်တွန်းခြင်းပုံစံ"
+    }
+  ],
+  "teaching_approach": "Contrasts i-adjective stem inflection with na-adjective copula inflection across present, past, and noun-modifying frames before applying na-adjectives to personal preferences.",
+  "burmese_difficulty_notes": [
+    "Remembering that きれい and きらい are na-adjectives despite ending in い",
+    "Switching いい and かっこいい to the よ- stem in all negative and past forms",
+    "Marking the liked item with が after 好き and きらい instead of を",
+    "Separating tense inflection inside i-adjectives from Burmese verb-like adjectives that take တယ် or မ...ဘူး",
+    "Using に for the vehicle on 乗る and the person asked on 聞く"
+  ],
+  "beyond_n5": [],
+  "confidence": "high",
+  "notes": "Cleanly structured lesson with 6 grammar points, 54 vocabulary items, 14 kanji, and 5 Burmese grammatical terms."
+}

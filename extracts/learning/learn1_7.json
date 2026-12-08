@@ -1,0 +1,500 @@
+{
+  "book": "learn1",
+  "lesson": 7,
+  "source_chunks": [
+    "batch4.md"
+  ],
+  "function": "Name tools and languages used for tasks, express giving and receiving relationships, ask translations, and confirm completion.",
+  "grammar": [
+    {
+      "pattern": "Noun（tool / means / language）で V",
+      "use": "Specifies the utensil, device, method, or language applied to carry out a verb.",
+      "tag": "means_tool_language_particle_de",
+      "prerequisites": [
+        "direct_object_particle_o",
+        "means_of_transport_particle_de"
+      ],
+      "common_confusions": [
+        "Using に instead of で for tools or languages",
+        "Confusing language で with topic は in translation questions"
+      ]
+    },
+    {
+      "pattern": "「Word / Sentence」は 〜語で 何ですか",
+      "use": "Queries the equivalent of a given expression in a target language.",
+      "tag": "asking_word_in_another_language",
+      "prerequisites": [
+        "means_tool_language_particle_de",
+        "question_particle_ka"
+      ],
+      "common_confusions": [
+        "Placing を instead of は after the quoted expression",
+        "Saying なにですか instead of なんですか"
+      ]
+    },
+    {
+      "pattern": "Noun（person）に あげます / 貸します / 教えます / かけます",
+      "use": "Marks the person receiving an outward transfer with に, switching to から if the target is an institution.",
+      "tag": "giving_verbs_recipient_particle_ni",
+      "prerequisites": [
+        "direct_object_particle_o"
+      ],
+      "common_confusions": [
+        "Using あげます when someone gives an item to the speaker (私)",
+        "Marking the object with に instead of を"
+      ]
+    },
+    {
+      "pattern": "Noun（person / organization）に（から）もらいます / 借ります / 習います",
+      "use": "Identifies the giver of an inward transfer via に or から, mandating から for institutions like banks or schools.",
+      "tag": "receiving_verbs_source_particle_ni_kara",
+      "prerequisites": [
+        "giving_verbs_recipient_particle_ni"
+      ],
+      "common_confusions": [
+        "Using に when receiving money or items from an institution like a bank",
+        "Swapping 貸します (lend) and 借ります (borrow)"
+      ]
+    },
+    {
+      "pattern": "もう Vました",
+      "use": "States that a task is already finished, answered affirmatively with もう or negatively with まだです.",
+      "tag": "completive_adverb_mou_mashita",
+      "prerequisites": [
+        "polite_verb_conjugation_masu_tenses"
+      ],
+      "common_confusions": [
+        "Answering いいえ、もう〜ませんでした instead of いいえ、まだです",
+        "Using non-past Vます after もう"
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "ja": "切ります",
+      "reading": "きります",
+      "my": "ဖြတ်သည်၊ လှီးသည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "送ります",
+      "reading": "おくります",
+      "my": "ပို့သည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "あげます",
+      "reading": "あげます",
+      "my": "ပေးသည် (သူတစ်ပါးအား)",
+      "pos": "verb"
+    },
+    {
+      "ja": "もらいます",
+      "reading": "もらいます",
+      "my": "ရရှိသည်၊ လက်ခံရရှိသည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "貸します",
+      "reading": "かします",
+      "my": "ငှားသည် (သူတစ်ပါးအား)",
+      "pos": "verb"
+    },
+    {
+      "ja": "借ります",
+      "reading": "かります",
+      "my": "ငှားသည် (သူတစ်ပါးထံမှ)",
+      "pos": "verb"
+    },
+    {
+      "ja": "教えます",
+      "reading": "おしえます",
+      "my": "သင်ပေးသည်၊ ပြောပြသည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "習います",
+      "reading": "ならいます",
+      "my": "သင်ယူသည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "かけます［電話を〜］",
+      "reading": "かけます［でんわを〜］",
+      "my": "ဖုန်းဆက်သည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "手",
+      "reading": "て",
+      "my": "လက်",
+      "pos": "noun"
+    },
+    {
+      "ja": "はし",
+      "reading": "はし",
+      "my": "တူ",
+      "pos": "noun"
+    },
+    {
+      "ja": "スプーン",
+      "reading": "スプーン",
+      "my": "ဇွန်း",
+      "pos": "noun"
+    },
+    {
+      "ja": "ナイフ",
+      "reading": "ナイフ",
+      "my": "ဓား",
+      "pos": "noun"
+    },
+    {
+      "ja": "フォーク",
+      "reading": "フォーク",
+      "my": "ခက်ရင်း",
+      "pos": "noun"
+    },
+    {
+      "ja": "はさみ",
+      "reading": "はさみ",
+      "my": "ကတ်ကြေး",
+      "pos": "noun"
+    },
+    {
+      "ja": "ファクス",
+      "reading": "ファクス",
+      "my": "ဖက်စ်",
+      "pos": "noun"
+    },
+    {
+      "ja": "ワープロ",
+      "reading": "ワープロ",
+      "my": "စာစီစက်",
+      "pos": "noun"
+    },
+    {
+      "ja": "パソコン",
+      "reading": "パソコン",
+      "my": "တစ်ကိုယ်ရေသုံးကွန်ပျူတာ (PC)",
+      "pos": "noun"
+    },
+    {
+      "ja": "パンチ",
+      "reading": "パンチ",
+      "my": "စာရွက်ဖောက်စက်",
+      "pos": "noun"
+    },
+    {
+      "ja": "ホッチキス",
+      "reading": "ホッチキス",
+      "my": "စာရွက်ချုပ်စက် (စတက်ပလာ)",
+      "pos": "noun"
+    },
+    {
+      "ja": "セロテープ",
+      "reading": "セロテープ",
+      "my": "တိပ်ပြား (ဆယ်လိုတိပ်)",
+      "pos": "noun"
+    },
+    {
+      "ja": "消しゴム",
+      "reading": "けしゴム",
+      "my": "ခဲဖျက်",
+      "pos": "noun"
+    },
+    {
+      "ja": "紙",
+      "reading": "かみ",
+      "my": "စက္ကူ",
+      "pos": "noun"
+    },
+    {
+      "ja": "花",
+      "reading": "はな",
+      "my": "ပန်း",
+      "pos": "noun"
+    },
+    {
+      "ja": "シャツ",
+      "reading": "シャツ",
+      "my": "ရှပ်အင်္ကျီ",
+      "pos": "noun"
+    },
+    {
+      "ja": "プレゼント",
+      "reading": "プレゼント",
+      "my": "လက်ဆောင်",
+      "pos": "noun"
+    },
+    {
+      "ja": "荷物",
+      "reading": "にもつ",
+      "my": "အထုပ်အပိုး၊ ပစ္စည်း",
+      "pos": "noun"
+    },
+    {
+      "ja": "お金",
+      "reading": "おかね",
+      "my": "ပိုက်ဆံ၊ ငွေ",
+      "pos": "noun"
+    },
+    {
+      "ja": "切符",
+      "reading": "きっぷ",
+      "my": "လက်မှတ် (ရထား၊ ဘတ်စ်ကား)",
+      "pos": "noun"
+    },
+    {
+      "ja": "クリスマス",
+      "reading": "クリスマス",
+      "my": "ခရစ္စမတ်",
+      "pos": "noun"
+    },
+    {
+      "ja": "父",
+      "reading": "ちち",
+      "my": "ကျွန်တော့်/ကျွန်မ၏ အဖေ",
+      "pos": "noun"
+    },
+    {
+      "ja": "母",
+      "reading": "はは",
+      "my": "ကျွန်တော့်/ကျွန်မ၏ အမေ",
+      "pos": "noun"
+    },
+    {
+      "ja": "お父さん",
+      "reading": "おとうさん",
+      "my": "(သူတစ်ပါး၏) အဖေ၊ အဖေ (ခေါ်ဝေါ်ရာတွင်သုံး)",
+      "pos": "noun"
+    },
+    {
+      "ja": "お母さん",
+      "reading": "おかあさん",
+      "my": "(သူတစ်ပါး၏) အမေ၊ အမေ (ခေါ်ဝေါ်ရာတွင်သုံး)",
+      "pos": "noun"
+    },
+    {
+      "ja": "もう",
+      "reading": "もう",
+      "my": "ပြီးပြီ၊ ပြီးသွားပြီ",
+      "pos": "other"
+    },
+    {
+      "ja": "まだ",
+      "reading": "まだ",
+      "my": "မပြီးသေးဘူး၊ မလုပ်ရသေးဘူး",
+      "pos": "other"
+    },
+    {
+      "ja": "これから",
+      "reading": "これから",
+      "my": "အခုကစပြီး၊ နောက်ပိုင်း",
+      "pos": "other"
+    },
+    {
+      "ja": "［〜、］すてきですね",
+      "reading": "［〜、］すてきですね",
+      "my": "[〜က] လှလိုက်တာနော်၊ သိပ်ကောင်းတာပဲနော်",
+      "pos": "other"
+    },
+    {
+      "ja": "ごめんください",
+      "reading": "ごめんください",
+      "my": "အိမ်ရှင်တို့ (အိမ်လည်သွားရာတွင် ခွင့်တောင်းနှုတ်ဆက်စကား)",
+      "pos": "other"
+    },
+    {
+      "ja": "いらっしゃい",
+      "reading": "いらっしゃい",
+      "my": "ကြွပါ၊ ဝင်ပါ (အိမ်ရှင်မှ ကြိုဆိုနှုတ်ဆက်စကား)",
+      "pos": "other"
+    },
+    {
+      "ja": "どうぞお上がりください",
+      "reading": "どうぞおあがりください",
+      "my": "အိမ်ထဲသို့ ကြွပါခင်ဗျာ/ရှင်",
+      "pos": "other"
+    },
+    {
+      "ja": "失礼します",
+      "reading": "しつれいします",
+      "my": "ခွင့်ပြုပါ (အိမ်ထဲဝင်ချိန်/ပြန်ချိန်သုံး)",
+      "pos": "other"
+    },
+    {
+      "ja": "［〜は］いかがですか",
+      "reading": "［〜は］いかがですか",
+      "my": "[〜ကို] သုံးဆောင်ပါဦးလား",
+      "pos": "other"
+    },
+    {
+      "ja": "いただきます",
+      "reading": "いただきます",
+      "my": "စားပါတော့မယ် / သောက်ပါတော့မယ်",
+      "pos": "other"
+    },
+    {
+      "ja": "ごちそうさま［でした］",
+      "reading": "ごちそうさま［でした］",
+      "my": "စားကောင်းပါတယ် / ကျေးဇူးတင်ပါတယ် (စားပြီးနောက်သုံး)",
+      "pos": "other"
+    }
+  ],
+  "kanji": [
+    {
+      "char": "切",
+      "readings": [
+        "き"
+      ]
+    },
+    {
+      "char": "送",
+      "readings": [
+        "おく"
+      ]
+    },
+    {
+      "char": "貸",
+      "readings": [
+        "か"
+      ]
+    },
+    {
+      "char": "借",
+      "readings": [
+        "か"
+      ]
+    },
+    {
+      "char": "教",
+      "readings": [
+        "おし"
+      ]
+    },
+    {
+      "char": "習",
+      "readings": [
+        "なら"
+      ]
+    },
+    {
+      "char": "手",
+      "readings": [
+        "て"
+      ]
+    },
+    {
+      "char": "消",
+      "readings": [
+        "け"
+      ]
+    },
+    {
+      "char": "紙",
+      "readings": [
+        "かみ"
+      ]
+    },
+    {
+      "char": "花",
+      "readings": [
+        "はな"
+      ]
+    },
+    {
+      "char": "荷",
+      "readings": [
+        "に"
+      ]
+    },
+    {
+      "char": "物",
+      "readings": [
+        "もつ"
+      ]
+    },
+    {
+      "char": "金",
+      "readings": [
+        "かね"
+      ]
+    },
+    {
+      "char": "切",
+      "readings": [
+        "きっ"
+      ]
+    },
+    {
+      "char": "符",
+      "readings": [
+        "ぷ"
+      ]
+    },
+    {
+      "char": "父",
+      "readings": [
+        "ちち",
+        "とう"
+      ]
+    },
+    {
+      "char": "母",
+      "readings": [
+        "はは",
+        "かあ"
+      ]
+    },
+    {
+      "char": "上",
+      "readings": [
+        "あ"
+      ]
+    },
+    {
+      "char": "失",
+      "readings": [
+        "しつ"
+      ]
+    },
+    {
+      "char": "礼",
+      "readings": [
+        "れい"
+      ]
+    }
+  ],
+  "burmese_terms": [
+    {
+      "concept": "Instrument/means/language particle で",
+      "term_my": "ကိရိယာ/နည်းလမ်းပြဝိဘတ်「で」"
+    },
+    {
+      "concept": "Giving verbs (あげます, 貸します, 教えます)",
+      "term_my": "ပေးခြင်းကြိယာများ"
+    },
+    {
+      "concept": "Receiving verbs (もらいます, 借ります, 習います)",
+      "term_my": "လက်ခံရယူခြင်းကြိယာများ"
+    },
+    {
+      "concept": "Completive adverb もう",
+      "term_my": "ပြီးစီးမှုပြကြိယာဝိသေသန「もう」"
+    },
+    {
+      "concept": "In-group vs. out-group family terms",
+      "term_my": "မိသားစုအခေါ်အဝေါ် (မိမိ vs သူတစ်ပါး)"
+    }
+  ],
+  "teaching_approach": "This lesson extends で from transport to tools and languages, then structures directional giving and receiving verb pairs around speaker perspective. In-group versus out-group family terms and もう/まだ completion replies are taught alongside home-visiting etiquette.",
+  "burmese_difficulty_notes": [
+    "Avoiding あげます for inward gifts toward the speaker, since 私 cannot be its に-marked target",
+    "Using から rather than に when borrowing or receiving from an organization",
+    "Separating humble 父/母 for outsiders from respectful お父さん/お母さん for others' parents",
+    "Replying いいえ、まだです to negative もう questions instead of いいえ、もう〜ませんでした"
+  ],
+  "beyond_n5": [],
+  "confidence": "high",
+  "notes": "Cleanly structured lesson with 5 grammar points, 45 vocabulary items, and 20 kanji."
+}

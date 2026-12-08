@@ -1,0 +1,349 @@
+{
+  "book": "learn1",
+  "lesson": 25,
+  "source_chunks": [
+    "batch13.md"
+  ],
+  "function": "State hypothetical and sequential conditions with 〜たら, express concessive contrasts with 〜ても, and pair もし and いくら.",
+  "grammar": [
+    {
+      "pattern": "Plain Past Form（〜た / 〜かった / 〜だった）+ ら、〜",
+      "use": "Adds ら to any plain past verb, adjective, or noun predicate to convey an if-condition or future trigger.",
+      "tag": "conditional_tara_hypothetical_and_temporal",
+      "prerequisites": [
+        "polite_vs_plain_form_paradigm"
+      ],
+      "common_confusions": [
+        "Attaching ら to plain non-past verb stems instead of the plain past form",
+        "Putting the main verb in past tense for a future hypothesis"
+      ]
+    },
+    {
+      "pattern": "Vた ら、〜",
+      "use": "Indicates that a subsequent action, request, invitation, or wish will follow once a future event finishes.",
+      "tag": "temporal_tara_after_completion",
+      "prerequisites": [
+        "conditional_tara_hypothetical_and_temporal"
+      ],
+      "common_confusions": [
+        "Restricting 〜たら against requests like 〜と instead of allowing volitional endings",
+        "Using V辞書形 とき when the action must finish first"
+      ]
+    },
+    {
+      "pattern": "Vて も / い-Adj（〜くて）も / な-Adj（〜で）も / Noun でも、〜",
+      "use": "Appends も to て-forms across all four predicate types to state that a result holds despite a condition.",
+      "tag": "concessive_temo_even_if",
+      "prerequisites": [
+        "verb_te_form",
+        "adjective_te_form"
+      ],
+      "common_confusions": [
+        "Attaching も to the dictionary form instead of the て-form",
+        "Using 〜ても without dropping the final い on い-adjectives before くて"
+      ]
+    },
+    {
+      "pattern": "もし / いくら",
+      "use": "Signals a hypothetical premise ahead of 〜たら with もし, or emphasizes extreme degree ahead of 〜ても with いくら.",
+      "tag": "reinforcing_adverbs_moshi_ikura",
+      "prerequisites": [
+        "conditional_tara_hypothetical_and_temporal",
+        "concessive_temo_even_if"
+      ],
+      "common_confusions": [
+        "Pairing もし with 〜ても instead of 〜たら",
+        "Using いくら without a matching 〜ても clause"
+      ]
+    },
+    {
+      "pattern": "Noun が Adjective / V",
+      "use": "Marks the subject of embedded 〜たら or 〜ても clauses with が instead of topic は.",
+      "tag": "subordinate_subject_ga_in_tara_temo",
+      "prerequisites": [
+        "conditional_tara_hypothetical_and_temporal",
+        "concessive_temo_even_if"
+      ],
+      "common_confusions": [
+        "Placing は on the subject inside 〜たら or 〜ても clauses"
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "ja": "考えます",
+      "reading": "かんがえます",
+      "my": "စဉ်းစားသည်၊ တွေးတောသည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "着きます［駅に〜］",
+      "reading": "つきます［えきに〜］",
+      "my": "[ဘူတာရုံသို့] ရောက်ရှိသည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "留学します",
+      "reading": "りゅうがくします",
+      "my": "နိုင်ငံခြားတွင် ပညာတော်သင်သွားသည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "取ります［年を〜］",
+      "reading": "とります［としを〜］",
+      "my": "[အသက်] ကြီးလာသည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "田舎",
+      "reading": "いなか",
+      "my": "ကျေးလက်ဒေသ၊ တောရွာ",
+      "pos": "noun"
+    },
+    {
+      "ja": "大使館",
+      "reading": "たいしかん",
+      "my": "သံရုံး",
+      "pos": "noun"
+    },
+    {
+      "ja": "グループ",
+      "reading": "グループ",
+      "my": "အဖွဲ့၊ အုပ်စု",
+      "pos": "noun"
+    },
+    {
+      "ja": "チャンス",
+      "reading": "チャンス",
+      "my": "အခွင့်အရေး",
+      "pos": "noun"
+    },
+    {
+      "ja": "億",
+      "reading": "おく",
+      "my": "သန်းတစ်ရာ (၁၀၀,၀၀၀,၀၀၀)",
+      "pos": "counter"
+    },
+    {
+      "ja": "もし［〜たら］",
+      "reading": "もし［〜たら］",
+      "my": "အကယ်၍ [〜မယ်ဆိုရင်]",
+      "pos": "other"
+    },
+    {
+      "ja": "いくら［〜ても］",
+      "reading": "いくら［〜ても］",
+      "my": "ဘယ်လောက်ပဲ [〜ပါစေ]",
+      "pos": "other"
+    },
+    {
+      "ja": "転勤",
+      "reading": "てんきん",
+      "my": "အလုပ်နေရာပြောင်းရွှေ့ခြင်း",
+      "pos": "noun"
+    },
+    {
+      "ja": "こと",
+      "reading": "こと",
+      "my": "ကိစ္စ၊ အကြောင်းအရာ",
+      "pos": "noun"
+    },
+    {
+      "ja": "いっぱい飲みましょう",
+      "reading": "いっぱいのみましょう",
+      "my": "တစ်ခွက်လောက် သောက်ကြရအောင်",
+      "pos": "other"
+    },
+    {
+      "ja": "［いろいろ］お世話になりました",
+      "reading": "［いろいろ］おせわになりました",
+      "my": "[အမျိုးမျိုး] ကူညီစောင့်ရှောက်ပေးခဲ့တဲ့အတွက် ကျေးဇူးအများကြီးတင်ပါတယ်",
+      "pos": "other"
+    },
+    {
+      "ja": "頑張ります",
+      "reading": "がんばります",
+      "my": "ကြိုးစားပါမယ်",
+      "pos": "verb"
+    },
+    {
+      "ja": "どうぞお元気で",
+      "reading": "どうぞおげんきで",
+      "my": "ကျန်းကျန်းမာမာရှိပါစေနော် (ခွဲခွာနှုတ်ဆက်စကား)",
+      "pos": "other"
+    }
+  ],
+  "kanji": [
+    {
+      "char": "考",
+      "readings": [
+        "かんが"
+      ]
+    },
+    {
+      "char": "着",
+      "readings": [
+        "つ"
+      ]
+    },
+    {
+      "char": "留",
+      "readings": [
+        "りゅう"
+      ]
+    },
+    {
+      "char": "学",
+      "readings": [
+        "がく"
+      ]
+    },
+    {
+      "char": "取",
+      "readings": [
+        "と"
+      ]
+    },
+    {
+      "char": "年",
+      "readings": [
+        "とし"
+      ]
+    },
+    {
+      "char": "田",
+      "readings": [
+        "い"
+      ]
+    },
+    {
+      "char": "舎",
+      "readings": [
+        "なか"
+      ]
+    },
+    {
+      "char": "大",
+      "readings": [
+        "たい"
+      ]
+    },
+    {
+      "char": "使",
+      "readings": [
+        "し"
+      ]
+    },
+    {
+      "char": "館",
+      "readings": [
+        "かん"
+      ]
+    },
+    {
+      "char": "億",
+      "readings": [
+        "おく"
+      ]
+    },
+    {
+      "char": "転",
+      "readings": [
+        "てん"
+      ]
+    },
+    {
+      "char": "勤",
+      "readings": [
+        "きん"
+      ]
+    },
+    {
+      "char": "一",
+      "readings": [
+        "いっ"
+      ]
+    },
+    {
+      "char": "杯",
+      "readings": [
+        "ぱい"
+      ]
+    },
+    {
+      "char": "飲",
+      "readings": [
+        "の"
+      ]
+    },
+    {
+      "char": "世",
+      "readings": [
+        "せ"
+      ]
+    },
+    {
+      "char": "話",
+      "readings": [
+        "わ"
+      ]
+    },
+    {
+      "char": "頑",
+      "readings": [
+        "がん"
+      ]
+    },
+    {
+      "char": "張",
+      "readings": [
+        "ば"
+      ]
+    },
+    {
+      "char": "元",
+      "readings": [
+        "げん"
+      ]
+    },
+    {
+      "char": "気",
+      "readings": [
+        "き"
+      ]
+    }
+  ],
+  "burmese_terms": [
+    {
+      "concept": "Conditional / future temporal clause 〜たら (\"if / when \\~\")",
+      "term_my": "အခြေအနေပြဝါကျ「〜たら」"
+    },
+    {
+      "concept": "Concessive clause 〜ても (\"even if / even though \\~\")",
+      "term_my": "ဆန့်ကျင်ဘက်အခြေအနေပြ「〜ても」"
+    },
+    {
+      "concept": "Comparison between automatic 〜と and flexible 〜たら",
+      "term_my": "「〜と」(သင်ခန်းစာ ၂၃) နှင့်「〜たら」(သင်ခန်းစာ ၂၅) ခြားနားချက်"
+    },
+    {
+      "concept": "Reinforcing adverbs もし and いくら",
+      "term_my": "အားဖြည့်ကြိယာဝိသေသန「もし・いくら」"
+    }
+  ],
+  "teaching_approach": "The lesson derives 〜たら directly from Lesson 20 plain past stems and contrasts its broad main-clause freedom with Lesson 23 automatic 〜と. It then pairs 〜ても concessive clauses with もし and いくら as reinforcing frame markers.",
+  "burmese_difficulty_notes": [
+    "Forming 〜たら from plain past stems even when referring to future events",
+    "Distinguishing flexible 〜たら (which allows requests and wishes) from restricted 〜と",
+    "Keeping the main-clause verb non-past after a future hypothetical 〜たら condition",
+    "Marking arrival destinations with に after 着きます"
+  ],
+  "beyond_n5": [
+    "conditional_tara_hypothetical_and_temporal",
+    "temporal_tara_after_completion",
+    "concessive_temo_even_if",
+    "reinforcing_adverbs_moshi_ikura"
+  ],
+  "confidence": "high",
+  "notes": "Cleanly structured lesson with 5 grammar points, 17 vocabulary items, and 23 kanji."
+}

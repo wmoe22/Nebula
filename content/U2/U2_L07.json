@@ -1,0 +1,316 @@
+{
+  "unit_id": "U2",
+  "lesson_id": "U2_L07",
+  "title_ja": "〜ですか、〜ですか・お〜",
+  "title_my": "ရွေးချယ်မေးခွန်းနှင့် ယဉ်ကျေးသော お〜",
+  "can_do": {
+    "en": "Ask either-or questions and use polite お-prefixes in shopping conversations.",
+    "my": "「〜ですか、〜ですか」 ဖြင့် ရွေးချယ်မေးခွန်းများ မေးမြန်းနိုင်ပြီး ဈေးဝယ်စကားပြောတွင် ယဉ်ကျေးသော 「お〜」 ကို သုံးတတ်မည်။"
+  },
+  "vocab": [
+    {
+      "theme": "Polite Prefix お〜 Words",
+      "ja": "お酒",
+      "kanji": "お酒",
+      "reading": "おさけ",
+      "my": "အရက် / ဂျပန်ဆာကေး",
+      "pos": "noun",
+      "example": {
+        "ja": "これは おさけですか。",
+        "reading": "これは おさけですか。",
+        "my": "ဒါက ဆာကေး (အရက်) လား။"
+      },
+      "confidence": "high",
+      "review_note": "Kanji 酒 is not in cumulative U0-U2_L07 kanji, so example uses hiragana おさけ."
+    },
+    {
+      "theme": "Polite Prefix お〜 Words",
+      "ja": "お茶",
+      "kanji": "お茶",
+      "reading": "おちゃ",
+      "my": "လက်ဖက်ရည်ကြမ်း၊ ရေနွေးကြမ်း",
+      "pos": "noun",
+      "example": {
+        "ja": "おちゃを ください。",
+        "reading": "おちゃを ください。",
+        "my": "ရေနွေးကြမ်း ပေးပါ။"
+      },
+      "confidence": "high",
+      "review_note": "Kanji 茶 is not in cumulative U0-U2_L07 kanji, so example uses hiragana おちゃ."
+    },
+    {
+      "theme": "Shopping & Conversational Expressions",
+      "ja": "すみません",
+      "kanji": null,
+      "reading": "すみません",
+      "my": "တစ်ဆိတ်လောက် (တစ်စုံတစ်ဦးကိုခေါ်ရာတွင်သုံး)",
+      "pos": "other",
+      "example": {
+        "ja": "すみません、トイレは どこですか。",
+        "reading": "すみません、トイレは どこですか。",
+        "my": "တစ်ဆိတ်လောက်၊ အိမ်သာက ဘယ်မှာလဲ။"
+      },
+      "confidence": "high"
+    },
+    {
+      "theme": "Shopping & Conversational Expressions",
+      "ja": "いらっしゃいませ",
+      "kanji": null,
+      "reading": "いらっしゃいませ",
+      "my": "ကြိုဆိုပါတယ် (ဆိုင်ရှင်နှုတ်ခွန်းဆက်)",
+      "pos": "other",
+      "example": {
+        "ja": "いらっしゃいませ。どうぞ。",
+        "reading": "いらっしゃいませ。どうぞ。",
+        "my": "ကြိုဆိုပါတယ်ရှင်။ ကြွပါ။"
+      },
+      "confidence": "high"
+    },
+    {
+      "theme": "Shopping & Conversational Expressions",
+      "ja": "どうも",
+      "kanji": null,
+      "reading": "どうも",
+      "my": "ကျေးဇူးတင်ပါတယ်",
+      "pos": "other",
+      "example": {
+        "ja": "どうも、ありがとう ございます。",
+        "reading": "どうも、ありがとう ございます。",
+        "my": "ကျေးဇူးအများကြီး တင်ပါတယ်။"
+      },
+      "confidence": "high"
+    },
+    {
+      "theme": "Shopping & Conversational Expressions",
+      "ja": "じゃあ",
+      "kanji": null,
+      "reading": "じゃあ",
+      "my": "ဒါဆိုရင်",
+      "pos": "other",
+      "example": {
+        "ja": "じゃあ、この ノートを ください。",
+        "reading": "じゃあ、この ノートを ください。",
+        "my": "ဒါဆို ဒီမှတ်စုစာအုပ်ကို ပေးပါ။"
+      },
+      "confidence": "high"
+    },
+    {
+      "theme": "Shopping & Conversational Expressions",
+      "ja": "どうぞ",
+      "kanji": null,
+      "reading": "どうぞ",
+      "my": "ယူပါ၊ လက်ခံပါ",
+      "pos": "other",
+      "example": {
+        "ja": "はい、おちゃです。どうぞ。",
+        "reading": "はい、おちゃです。どうぞ。",
+        "my": "ဟုတ်ကဲ့၊ ရေနွေးကြမ်းပါ။ သုံးဆောင်ပါ။"
+      },
+      "confidence": "high"
+    },
+    {
+      "theme": "Interjections & Suffixes",
+      "ja": "あのう",
+      "kanji": null,
+      "reading": "あのう",
+      "my": "ဟိုလေ... / အဲဒါက...",
+      "pos": "other",
+      "example": {
+        "ja": "あのう、お名前(なまえ)は？",
+        "reading": "あのう、おなまえは？",
+        "my": "ဟိုလေ... နာမည်ဘယ်လိုခေါ်ပါသလဲ။"
+      },
+      "confidence": "high"
+    },
+    {
+      "theme": "Interjections & Suffixes",
+      "ja": "えっ",
+      "kanji": null,
+      "reading": "えっ",
+      "my": "ဟင် (မထင်မှတ်ထားသောအရာကိုကြားရသည့်အခါ)",
+      "pos": "other",
+      "example": {
+        "ja": "えっ、三千(さんぜん)円(えん)ですか。",
+        "reading": "えっ、さんぜんえんですか。",
+        "my": "ဟင်၊ ၃,၀၀၀ ယန်းလား။"
+      },
+      "confidence": "high"
+    },
+    {
+      "theme": "Interjections & Suffixes",
+      "ja": "〜語",
+      "kanji": "〜語",
+      "reading": "〜ご",
+      "my": "〜ဘာသာ",
+      "pos": "other",
+      "example": {
+        "ja": "これは タイ語(ご)の 新聞(しんぶん)です。",
+        "reading": "これは タイごの しんぶんです。",
+        "my": "ဒါက ထိုင်းဘာသာ သတင်းစာပါ။"
+      },
+      "confidence": "high"
+    },
+    {
+      "theme": "Interjections & Suffixes",
+      "ja": "何",
+      "kanji": "何",
+      "reading": "なん",
+      "my": "ဘာ၊ ဘယ်ဟာ",
+      "pos": "noun",
+      "example": {
+        "ja": "それは 何(なん)の ざっしですか。",
+        "reading": "それは なんの ざっしですか。",
+        "my": "အဲဒါက ဘာအကြောင်း မဂ္ဂဇင်းလဲ။"
+      },
+      "confidence": "high"
+    }
+  ],
+  "grammar": [
+    {
+      "tag": "alternative_questions_ka_ka",
+      "pattern": "Sentence1 か、Sentence2 か",
+      "explanation_my": "ရွေးချယ်စရာ နှစ်ခုထဲမှ တစ်ခုကို မေးလိုလျှင် 「〜ですか、〜ですか。」 ဟု တွဲသုံးရသည်။ (ဥပမာ 「これは コーヒーですか、おちゃですか。」 = ဒါက ကော်ဖီလား၊ ရေနွေးကြမ်းလား)။ ဤမေးခွန်းကို ဖြေရာတွင် 「はい / いいえ」 ဖြင့် မဖြေဘဲ မိမိရွေးချယ်သော အရာ (ဥပမာ 「おちゃです。」) ကို တိုက်ရိုက်ပြော၍ ဖြေရသည်။",
+      "examples": [
+        {
+          "ja": "それは ボールペンですか、シャープペンシルですか。",
+          "reading": "それは ボールペンですか、シャープペンシルですか。",
+          "my": "အဲဒါက ဘောပင်လား၊ ခဲဆံဘောပင်လား။"
+        },
+        {
+          "ja": "きょうは 四日(よっか)ですか、五日(いつか)ですか。",
+          "reading": "きょうは よっかですか、いつかですか。",
+          "my": "ဒီနေ့က ၄ ရက်နေ့လား၊ ၅ ရက်နေ့လား။"
+        },
+        {
+          "ja": "この ワインは 日本(にほん)のですか、ドイツのですか。",
+          "reading": "この ワインは にほんのですか、ドイツのですか。",
+          "my": "ဒီဝိုင်က ဂျပန်ထုတ်လား၊ ဂျာမနီထုတ်လား။"
+        },
+        {
+          "ja": "その 本(ほん)は 日本語(にほんご)ですか、えい語(ご)ですか。",
+          "reading": "その ほんは にほんごですか、えいごですか。",
+          "my": "အဲဒီစာအုပ်က ဂျပန်စာလား၊ အင်္ဂလိပ်စာလား။"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "はい、おちゃです。(「コーヒーですか、おちゃですか」 ဟူသော မေးခွန်းကို ဖြေရာတွင်)",
+          "right": "おちゃです。",
+          "why": "ရွေးချယ်မေးခွန်းတွင် 「はい / いいえ」 မထည့်ဘဲ ရွေးချယ်သော စကားလုံးကိုသာ ဖြေရသည်။"
+        },
+        {
+          "wrong": "これは コーヒー、おちゃですか。(ပထမ 「か」 ကို ချန်ထားခြင်း)",
+          "right": "これは コーヒーですか、おちゃですか。",
+          "why": "ပထမရွေးချယ်စရာ နောက်တွင်လည်း 「か」 ကို ထည့်ရမည်။"
+        }
+      ],
+      "memory_hook": "A ですか、B ですか → ဖြေရင် 「はい/いいえ」 မပါဘဲ A です (သို့) B です ဟု ဖြေပါ။",
+      "confidence": "high"
+    },
+    {
+      "tag": "honorific_prefix_o",
+      "pattern": "お + Noun",
+      "explanation_my": "ဂျပန်စကားတွင် ယဉ်ကျေးမှု သို့မဟုတ် ရိုသေလေးစားမှု ပြလိုသော နာမ်အချို့ရှေ့တွင် 「お」 ကို ထည့်သုံးလေ့ရှိသည်။ ဥပမာ 「お名前(なまえ)」 (နာမည်)၊ 「お国(くに)」 (နိုင်ငံ)၊ 「おみやげ」 (လက်ဆောင်)၊ 「おさけ」 (ဆာကေး)၊ 「おちゃ」 (ရေနွေးကြမ်း) တို့ ဖြစ်သည်။ သို့သော် နာမ်တိုင်းရှေ့တွင် 「お」 ထည့်၍ မရဘဲ (ဥပမာ カタカナ စကားလုံးများရှေ့တွင် မထည့်ရပါ) သတ်မှတ်ထားသော စကားလုံးများကိုသာ တွဲမှတ်ရမည်။",
+      "examples": [
+        {
+          "ja": "おみやげは どれですか。",
+          "reading": "おみやげは どれですか。",
+          "my": "အပြန်လက်ဆောင်က ဘယ်ဟာလဲ။"
+        },
+        {
+          "ja": "お国(くに)は ドイツですか、イギリスですか。",
+          "reading": "おくには ドイツですか、イギリスですか。",
+          "my": "ဇာတိနိုင်ငံက ဂျာမနီလား၊ အင်္ဂလန်လား။"
+        },
+        {
+          "ja": "お名前(なまえ)は さとうさんですね。",
+          "reading": "おなまえは さとうさんですね。",
+          "my": "နာမည်က ဆာတိုနော်။"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "おコーヒー / おカメラ (Katakana စကားလုံးရှေ့တွင် お ထည့်ခြင်း)",
+          "right": "コーヒー / カメラ",
+          "why": "「お」 ကို နိုင်ငံခြားမွေးစားစကားလုံး (Katakana) များရှေ့တွင် ယေဘုယျအားဖြင့် မထည့်ရပါ။"
+        }
+      ],
+      "memory_hook": "「お名前(なまえ)・お国(くに)・おちゃ・おさけ・おみやげ・おてあらい」 တို့ကို 「お」 တွဲစကားလုံးများအဖြစ် မှတ်ထားပါ။",
+      "confidence": "high"
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Mori",
+      "ja": "いらっしゃいませ。",
+      "reading": "いらっしゃいませ。",
+      "my": "ကြိုဆိုပါတယ်ခင်ဗျ။"
+    },
+    {
+      "speaker": "Hnin",
+      "ja": "すみません、この おみやげは おちゃですか、おさけですか。",
+      "reading": "すみません、この おみやげは おちゃですか、おさけですか。",
+      "my": "တစ်ဆိတ်လောက်၊ ဒီအပြန်လက်ဆောင်က ရေနွေးကြမ်းလား၊ ဆာကေးလား။"
+    },
+    {
+      "speaker": "Mori",
+      "ja": "おちゃですよ。八百(はっぴゃく)円(えん)です。",
+      "reading": "おちゃですよ。はっぴゃくえんです。",
+      "my": "ရေနွေးကြမ်းပါ။ ၈၀၀ ယန်းပါ။"
+    },
+    {
+      "speaker": "Hnin",
+      "ja": "じゃあ、これを ください。",
+      "reading": "じゃあ、これを ください。",
+      "my": "ဒါဆို ဒါကို ပေးပါ။"
+    },
+    {
+      "speaker": "Mori",
+      "ja": "はい、どうぞ。どうも ありがとう ございます。",
+      "reading": "はい、どうぞ。どうも ありがとう ございます。",
+      "my": "ဟုတ်ကဲ့၊ ရော့ပါခင်ဗျ။ ကျေးဇူးအများကြီး တင်ပါတယ်။"
+    }
+  ],
+  "exam_note": "JLPT N5 တွင် 「〜ですか、〜ですか」 မေးခွန်းကို 「はい/いいえ」 မပါဘဲ ဖြေရခြင်းနှင့် ဈေးဆိုင်သုံး 「いらっしゃいませ / 〜をください / どうぞ」 တို့ကို နားထောင်မှုတွင် မကြာခဏ မေးလေ့ရှိသည်။",
+  "review_hooks": {
+    "grammar_tags": [
+      "price_question_ikura_desu_ka",
+      "noun_modifier_no_origin_brand",
+      "numbers_basic",
+      "question_particle_ka"
+    ],
+    "vocab": [
+      "お名前は",
+      "[お]国",
+      "[お]土産",
+      "トイレ（おてあらい）",
+      "ボールペン",
+      "シャープペンシル",
+      "ワイン",
+      "ドイツ",
+      "イギリス",
+      "タイ",
+      "日本語",
+      "英語",
+      "新聞",
+      "ノート",
+      "百",
+      "千",
+      "〜円"
+    ],
+    "note": "Culminates U2 by combining shopping expressions, alternative questions, お〜 prefixes, and numbers."
+  },
+  "quality": {
+    "overall_confidence": "high",
+    "assumptions": [
+      "U2_L07.kanji adds 0 kanji (cumulative 45 kanji). Untaught kanji 酒 and 茶 are written in kana as おさけ and おちゃ."
+    ],
+    "uncertain_items": [],
+    "for_japanese_speaker": [
+      "Verify naturalness of the 5-line souvenir shop dialogue."
+    ],
+    "for_burmese_reader": [
+      "Review Burmese explanations for alternative questions (〜ですか、〜ですか) and お〜 prefixes."
+    ]
+  }
+}

@@ -1,0 +1,316 @@
+{
+  "unit_id": "U5",
+  "lesson_id": "U5_L01",
+  "title_ja": "います・あります",
+  "title_my": "သက်ရှိ「います」နှင့် သက်မဲ့「あります」",
+  "can_do": {
+    "en": "Distinguish います (animate) from あります (inanimate) and state locations with に.",
+    "my": "သက်ရှိ (います) နှင့် သက်မဲ့ (あります) ကို ခွဲခြားသုံးနိုင်ပြီး တည်ရှိရာနေရာကို 「に」 ဖြင့် ပြောဆိုနိုင်မည်။"
+  },
+  "vocab": [
+    {
+      "theme": "Verbs & Requests",
+      "ja": "あります",
+      "kanji": null,
+      "reading": "あります",
+      "my": "ရှိသည် (သက်မဲ့အရာဝတ္ထု)",
+      "pos": "verb",
+      "example": {
+        "ja": "つくえの うえに 本(ほん)が あります。",
+        "reading": "つくえの うえに ほんが あります。",
+        "my": "စားပွဲပေါ်မှာ စာအုပ်ရှိပါတယ်။"
+      },
+      "confidence": "high"
+    },
+    {
+      "theme": "Verbs & Requests",
+      "ja": "会います［友達に〜］",
+      "kanji": "会います［友達に〜］",
+      "reading": "あいます［ともだちに〜］",
+      "my": "သူငယ်ချင်းနှင့် တွေ့ဆုံသည်",
+      "pos": "verb",
+      "example": {
+        "ja": "きのう、駅(えき)で 友(とも)だちに 会(あ)いました。",
+        "reading": "きのう、えきで ともだちに あいました。",
+        "my": "မနေ့က ဘူတာရုံမှာ သူငယ်ချင်းနဲ့ တွေ့ခဲ့ပါတယ်။"
+      },
+      "confidence": "high",
+      "review_note": "Kanji 達 is not in cumulative U0-U5_L01 kanji, so example writes 友(とも)だち."
+    },
+    {
+      "theme": "Verbs & Requests",
+      "ja": "[〜を] ください",
+      "kanji": null,
+      "reading": "[〜を] ください",
+      "my": "（〜ကို）ပေးပါ",
+      "pos": "other",
+      "example": {
+        "ja": "すみません、みずを ください。",
+        "reading": "すみません、みずを ください。",
+        "my": "တစ်ဆိတ်လောက်၊ ရေပေးပါ။"
+      },
+      "confidence": "high"
+    },
+    {
+      "theme": "People & Nature",
+      "ja": "男の人",
+      "kanji": "男の人",
+      "reading": "おとこのひと",
+      "my": "ယောက်ျား၊ အမျိုးသား",
+      "pos": "noun",
+      "example": {
+        "ja": "ロビーに 男(おとこ)の人(ひと)が います。",
+        "reading": "ロビーに おとこのひとが います。",
+        "my": "နားနေခန်းမှာ အမျိုးသားတစ်ဦး ရှိပါတယ်။"
+      },
+      "confidence": "high"
+    },
+    {
+      "theme": "People & Nature",
+      "ja": "女の人",
+      "kanji": "女の人",
+      "reading": "おんなのひと",
+      "my": "မိန်းမ၊ အမျိုးသမီး",
+      "pos": "noun",
+      "example": {
+        "ja": "うけつけに 女(おんな)の人(ひと)が います。",
+        "reading": "うけつけに おんなのひとが います。",
+        "my": "ဧည့်ကြိုကောင်တာမှာ အမျိုးသမီးတစ်ဦး ရှိပါတယ်။"
+      },
+      "confidence": "high"
+    },
+    {
+      "theme": "People & Nature",
+      "ja": "子ども",
+      "kanji": "子ども",
+      "reading": "こども",
+      "my": "ကလေး၊ သားသမီး",
+      "pos": "noun",
+      "example": {
+        "ja": "こうえんに 子(こ)どもが いますか。",
+        "reading": "こうえんに こどもが いますか。",
+        "my": "ပန်းခြံမှာ ကလေးတွေ ရှိသလား။"
+      },
+      "confidence": "high"
+    },
+    {
+      "theme": "People & Nature",
+      "ja": "木",
+      "kanji": "木",
+      "reading": "き",
+      "my": "သစ်ပင်",
+      "pos": "noun",
+      "example": {
+        "ja": "がっこうに 木(き)が あります。",
+        "reading": "がっこうに きが あります。",
+        "my": "ကျောင်းမှာ သစ်ပင်ရှိပါတယ်။"
+      },
+      "confidence": "high"
+    },
+    {
+      "theme": "Places & Countries",
+      "ja": "公園",
+      "kanji": "公園",
+      "reading": "こうえん",
+      "my": "ပန်းခြံ",
+      "pos": "noun",
+      "example": {
+        "ja": "こうえんに いぬが います。",
+        "reading": "こうえんに いぬが います。",
+        "my": "ပန်းခြံမှာ ခွေးလေးရှိပါတယ်။"
+      },
+      "confidence": "high",
+      "review_note": "Kanji 公 and 園 are not in cumulative U0-U5_L01 kanji, so example uses hiragana こうえん."
+    },
+    {
+      "theme": "Places & Countries",
+      "ja": "喫茶店",
+      "kanji": "喫茶店",
+      "reading": "きっさてん",
+      "my": "ကော်ဖီဆိုင်၊ လက်ဖက်ရည်ဆိုင်",
+      "pos": "noun",
+      "example": {
+        "ja": "あそこに きっさてんが ありますよ。",
+        "reading": "あそこに きっさてんが ありますよ。",
+        "my": "ဟိုနေရာမှာ ကော်ဖီဆိုင် ရှိပါတယ်။"
+      },
+      "confidence": "high",
+      "review_note": "Kanji 喫 and 茶 are not in cumulative U0-U5_L01 kanji, so example uses hiragana きっさてん."
+    },
+    {
+      "theme": "Places & Countries",
+      "ja": "イタリア",
+      "kanji": null,
+      "reading": "イタリア",
+      "my": "အီတလီ",
+      "pos": "noun",
+      "example": {
+        "ja": "イタリアの ワインを 買(か)いました。",
+        "reading": "イタリアの ワインを かいました。",
+        "my": "အီတလီဝိုင် ဝယ်ခဲ့ပါတယ်။"
+      },
+      "confidence": "high"
+    },
+    {
+      "theme": "Places & Countries",
+      "ja": "スイス",
+      "kanji": null,
+      "reading": "スイス",
+      "my": "ဆွစ်ဇလန်",
+      "pos": "noun",
+      "example": {
+        "ja": "スイスから てがみが 来(き)ました。",
+        "reading": "スイスから てがみが きました。",
+        "my": "ဆွစ်ဇလန်ကနေ စာရောက်လာပါတယ်။"
+      },
+      "confidence": "high"
+    }
+  ],
+  "grammar": [
+    {
+      "tag": "existence_verbs_imasu_arimasu",
+      "pattern": "Animate が います ／ Inanimate が あります",
+      "explanation_my": "မြန်မာစကားတွင် 「ရှိတယ်」 ဟု တစ်လုံးတည်းသာ ရှိသော်လည်း ဂျပန်စကားတွင် သက်ရှိ (လူ၊ တိရစ္ဆာန်) ရှိကြောင်း ပြောလျှင် 「います」 ကိုသုံးပြီး သက်မဲ့ (ပစ္စည်း၊ အပင်၊ အဆောက်အအုံ၊ ပွဲ) ရှိကြောင်း ပြောလျှင် 「あります」 ကို သုံးရသည်။ ရှိသောအရာ/လူ နောက်တွင် 「を」 မသုံးဘဲ 「が」 ကို ထည့်ရသည်။",
+      "examples": [
+        {
+          "ja": "きっさてんに さとうさんが います。",
+          "reading": "きっさてんに さとうさんが います。",
+          "my": "ကော်ဖီဆိုင်မှာ ဆာတို ရှိပါတယ်။"
+        },
+        {
+          "ja": "へやに ねこは いません。",
+          "reading": "へやに ねこは いません。",
+          "my": "အခန်းထဲမှာ ကြောင်မရှိပါဘူး။"
+        },
+        {
+          "ja": "かばんに お金(かね)が あります。",
+          "reading": "かばんに おかねが あります。",
+          "my": "အိတ်ထဲမှာ ပိုက်ဆံရှိပါတယ်။"
+        },
+        {
+          "ja": "きょう、しけんは ありません。",
+          "reading": "きょう、しけんは ありません。",
+          "my": "ဒီနေ့ စာမေးပွဲ မရှိပါဘူး။"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "こうえんに ねこが あります。(သက်ရှိတွင် あります သုံးခြင်း)",
+          "right": "こうえんに ねこが います。",
+          "why": "လူနှင့် တိရစ္ဆာန် (သက်ရှိ) အတွက် အမြဲ 「います」 ကိုသာ သုံးရသည်။"
+        },
+        {
+          "wrong": "へやに テレビを あります。",
+          "right": "へやに テレビが あります。",
+          "why": "「います / あります」 ရှေ့တွင် 「を」 မသုံးဘဲ 「が」 ကို သုံးရသည်။"
+        }
+      ],
+      "memory_hook": "သက်ရှိ (လူ/တိရစ္ဆာန်) = 「います」 ｜ သက်မဲ့/အပင်/ပွဲ = 「あります」။",
+      "confidence": "high"
+    },
+    {
+      "tag": "existence_location_particle_ni",
+      "pattern": "Place に Noun が います / あります",
+      "explanation_my": "လူ သို့မဟုတ် ပစ္စည်း တည်ရှိနေသော နေရာကို ပြလိုလျှင် နေရာနောက်၌ 「に」 (…မှာ/…တွင်) ထည့်ရသည်။ 「Place に Noun が います / あります」 (…မှာ …ရှိတယ်) ပုံစံဖြစ်သည်။ အလုပ်လုပ်ရာနေရာ 「で」 နှင့် မရောထွေးရပါ (「います / あります」 နှင့်ဆိုလျှင် အမြဲ 「に」 သာ သုံးရသည်)။",
+      "examples": [
+        {
+          "ja": "じむしょに たなかさんが いますか。",
+          "reading": "じむしょに たなかさんが いますか。",
+          "my": "ရုံးခန်းမှာ တာနာကာ ရှိသလား။"
+        },
+        {
+          "ja": "駅(えき)に じどうはんばいきが あります。",
+          "reading": "えきに じどうはんばいきが あります。",
+          "my": "ဘူတာရုံမှာ အလိုအလျောက်ဈေးရောင်းစက် ရှိပါတယ်။"
+        },
+        {
+          "ja": "大学(だいがく)に 食(しょく)どうが あります。",
+          "reading": "だいがくに しょくどうが あります。",
+          "my": "တက္ကသိုလ်မှာ ထမင်းစားဆောင် ရှိပါတယ်။"
+        },
+        {
+          "ja": "日本(にほん)に 友(とも)だちが います。",
+          "reading": "にほんに ともだちが います。",
+          "my": "ဂျပန်မှာ သူငယ်ချင်း ရှိပါတယ်။"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "きょうしつで せんせいが います。(တည်ရှိရာနေရာတွင် で သုံးခြင်း)",
+          "right": "きょうしつに せんせいが います。",
+          "why": "「います / あります」 နှင့် တွဲသော နေရာပြဝိဘတ်မှာ အမြဲ 「に」 ဖြစ်သည်။"
+        }
+      ],
+      "memory_hook": "တည်ရှိရာနေရာ + 「に」 + います / あります။",
+      "confidence": "high"
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Hla",
+      "ja": "すみません、ここに じどうはんばいきが ありますか。",
+      "reading": "すみません、ここに じどうはんばいきが ありますか。",
+      "my": "တစ်ဆိတ်လောက်၊ ဒီနေရာမှာ အလိုအလျောက်ဈေးရောင်းစက် ရှိသလား။"
+    },
+    {
+      "speaker": "Yamamoto",
+      "ja": "いいえ、ここには ありません。ロビーに ありますよ。",
+      "reading": "いいえ、ここには ありません。ロビーに ありますよ。",
+      "my": "ဟင့်အင်း၊ ဒီမှာတော့ မရှိပါဘူး။ နားနေခန်းမှာ ရှိပါတယ်။"
+    },
+    {
+      "speaker": "Hla",
+      "ja": "わかりました。あ、さとうさんも ロビーに いますか。",
+      "reading": "わかりました。あ、さとうさんも ロビーに いますか。",
+      "my": "နားလည်ပါပြီ။ အော်၊ ဆာတိုလည်း နားနေခန်းမှာ ရှိသလား။"
+    },
+    {
+      "speaker": "Yamamoto",
+      "ja": "いいえ、さとうさんは きっさてんに いますよ。",
+      "reading": "いいえ、さとうさんは きっさてんに いますよ。",
+      "my": "ဟင့်အင်း၊ ဆာတိုက ကော်ဖီဆိုင်မှာ ရှိပါတယ်။"
+    }
+  ],
+  "exam_note": "JLPT N5 တွင် 「います vs あります」 ခွဲခြားမှုနှင့် 「Place に Noun が います/あります」 တွင် 「に」 နှင့် 「で」 ရွေးချယ်မှုကို အမြဲမေးလေ့ရှိသည်။",
+  "review_hooks": {
+    "grammar_tags": [
+      "action_location_particle_de",
+      "direct_object_particle_o",
+      "noun_modifier_no_content_possession"
+    ],
+    "vocab": [
+      "机",
+      "うえ",
+      "本",
+      "駅",
+      "水",
+      "ロビー",
+      "受付",
+      "いぬ",
+      "ねこ",
+      "ワイン",
+      "てがみ",
+      "お金",
+      "試験",
+      "自動販売機",
+      "食堂",
+      "大学",
+      "日本"
+    ],
+    "note": "Revisits U0-U4 nouns and spatial/place words inside に〜があります/います existence sentences."
+  },
+  "quality": {
+    "overall_confidence": "high",
+    "assumptions": [
+      "U5_L01.kanji adds 友, 男, 子 (cumulative 76 kanji). Untaught kanji 達, 公, 園, 喫, 茶 are written in kana.",
+      "Note: U5_L01.vocab in lessons.json omits います as a standalone entry while teaching existence_verbs_imasu_arimasu; います is explicitly taught in grammar and examples."
+    ],
+    "uncertain_items": [],
+    "for_japanese_speaker": [
+      "Verify naturalness of the 4-line vending machine / friend location dialogue."
+    ],
+    "for_burmese_reader": [
+      "Review Burmese explanations for います vs あります and Place に vs Place で."
+    ]
+  }
+}

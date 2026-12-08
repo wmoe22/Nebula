@@ -1,0 +1,490 @@
+{
+  "book": "learn1",
+  "lesson": 1,
+  "source_chunks": [
+    "batch1.md"
+  ],
+  "function": "Introduce oneself, state names, nationalities, jobs, and ages, and ask basic identity questions politely.",
+  "grammar": [
+    {
+      "pattern": "Noun1 は Noun2 です",
+      "use": "Equates a topic noun with a predicate noun in polite present/future speech.",
+      "tag": "noun_copula_affirmative",
+      "prerequisites": [],
+      "common_confusions": [
+        "Pronouncing topic marker は as ha instead of wa",
+        "Using だ instead of です in polite speech"
+      ]
+    },
+    {
+      "pattern": "Noun1 は Noun2 じゃ（では）ありません",
+      "use": "Negates a polite noun predicate, with じゃありません for speech and ではありません for formal contexts.",
+      "tag": "noun_copula_negative",
+      "prerequisites": [
+        "noun_copula_affirmative"
+      ],
+      "common_confusions": [
+        "Pronouncing は in では as ha instead of wa",
+        "Mixing spoken じゃありません and formal ではありません registers"
+      ]
+    },
+    {
+      "pattern": "Sentence か",
+      "use": "Forms polite closed or wh-question by adding sentence-final か without changing word order.",
+      "tag": "question_particle_ka",
+      "prerequisites": [
+        "noun_copula_affirmative"
+      ],
+      "common_confusions": [
+        "Reordering words like English questions instead of keeping SOV order",
+        "Omitting rising intonation on か"
+      ]
+    },
+    {
+      "pattern": "Noun も",
+      "use": "Marks a noun as also sharing the same predicate, replacing は.",
+      "tag": "inclusive_particle_mo",
+      "prerequisites": [
+        "noun_copula_affirmative"
+      ],
+      "common_confusions": [
+        "Stacking も after は as はも instead of replacing は"
+      ]
+    },
+    {
+      "pattern": "Noun1 の Noun2",
+      "use": "Links two nouns so the first noun specifies the organization, group, or affiliation of the second.",
+      "tag": "noun_modifier_no_affiliation",
+      "prerequisites": [
+        "noun_copula_affirmative"
+      ],
+      "common_confusions": [
+        "Reversing modifier and head noun order"
+      ]
+    },
+    {
+      "pattern": "〜さん / 〜ちゃん",
+      "use": "Attaches polite or affectionate name suffixes to others while omitting them from one's own name.",
+      "tag": "honorific_suffixes_san_chan",
+      "prerequisites": [],
+      "common_confusions": [
+        "Adding 〜さん to one's personal name",
+        "Using 〜ちゃん for adults"
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "ja": "私",
+      "reading": "わたし",
+      "my": "ကျွန်ုပ်၊ ကျွန်တော်/ကျွန်မ",
+      "pos": "noun"
+    },
+    {
+      "ja": "あなた",
+      "reading": "あなた",
+      "my": "သင်၊ ခင်ဗျား၊ ရှင်",
+      "pos": "noun"
+    },
+    {
+      "ja": "あの人（あの方）",
+      "reading": "あのひと（あのかた）",
+      "my": "ဟိုလူ (ဟိုပုဂ္ဂိုလ်)",
+      "pos": "noun"
+    },
+    {
+      "ja": "〜さん",
+      "reading": "〜さん",
+      "my": "ဦး〜၊ ဒေါ်〜",
+      "pos": "other"
+    },
+    {
+      "ja": "〜ちゃん",
+      "reading": "〜ちゃん",
+      "my": "မောင်〜၊ မ〜 (ကလေးခေါ်)",
+      "pos": "other"
+    },
+    {
+      "ja": "〜人",
+      "reading": "〜じん",
+      "my": "〜လူမျိုး",
+      "pos": "other"
+    },
+    {
+      "ja": "先生",
+      "reading": "せんせい",
+      "my": "ဆရာ/ဆရာမ",
+      "pos": "noun"
+    },
+    {
+      "ja": "教師",
+      "reading": "きょうし",
+      "my": "ကျောင်းဆရာ",
+      "pos": "noun"
+    },
+    {
+      "ja": "学生",
+      "reading": "がくせい",
+      "my": "ကျောင်းသား/ကျောင်းသူ",
+      "pos": "noun"
+    },
+    {
+      "ja": "会社員",
+      "reading": "かいしゃいん",
+      "my": "ကုမ္ပဏီဝန်ထမ်း",
+      "pos": "noun"
+    },
+    {
+      "ja": "社員",
+      "reading": "しゃいん",
+      "my": "ဝန်ထမ်း",
+      "pos": "noun"
+    },
+    {
+      "ja": "銀行員",
+      "reading": "ぎんこういん",
+      "my": "ဘဏ်ဝန်ထမ်း",
+      "pos": "noun"
+    },
+    {
+      "ja": "医者",
+      "reading": "いしゃ",
+      "my": "ဆရာဝန်",
+      "pos": "noun"
+    },
+    {
+      "ja": "研究者",
+      "reading": "けんきゅうしゃ",
+      "my": "သုတေသနပညာရှင်",
+      "pos": "noun"
+    },
+    {
+      "ja": "大学",
+      "reading": "だいがく",
+      "my": "တက္ကသိုလ်",
+      "pos": "noun"
+    },
+    {
+      "ja": "病院",
+      "reading": "びょういん",
+      "my": "ဆေးရုံ",
+      "pos": "noun"
+    },
+    {
+      "ja": "だれ（どなた）",
+      "reading": "だれ（どなた）",
+      "my": "ဘယ်သူ (ဘယ်ပုဂ္ဂိုလ်)",
+      "pos": "noun"
+    },
+    {
+      "ja": "〜歳",
+      "reading": "〜さい",
+      "my": "〜နှစ် (အသက်)",
+      "pos": "counter"
+    },
+    {
+      "ja": "何歳（おいくつ）",
+      "reading": "なんさい（おいくつ）",
+      "my": "အသက်ဘယ်နှနှစ်",
+      "pos": "other"
+    },
+    {
+      "ja": "はい",
+      "reading": "はい",
+      "my": "ဟုတ်ကဲ့",
+      "pos": "other"
+    },
+    {
+      "ja": "いいえ",
+      "reading": "いいえ",
+      "my": "ဟင့်အင်း",
+      "pos": "other"
+    },
+    {
+      "ja": "初めまして",
+      "reading": "はじめまして",
+      "my": "တွေ့ရတာဝမ်းသာပါတယ်",
+      "pos": "other"
+    },
+    {
+      "ja": "〜から来ました",
+      "reading": "〜からきました",
+      "my": "〜က လာပါတယ်",
+      "pos": "other"
+    },
+    {
+      "ja": "どうぞよろしくお願いします",
+      "reading": "どうぞよろしくおねがいします",
+      "my": "ခင်မင်ရင်းနှီးစွာ ဆက်ဆံပါရစေ",
+      "pos": "other"
+    },
+    {
+      "ja": "失礼ですが",
+      "reading": "しつれいですが",
+      "my": "တစ်ဆိတ်လောက်",
+      "pos": "other"
+    },
+    {
+      "ja": "お名前は",
+      "reading": "おなまえは",
+      "my": "နာမည်ဘယ်လိုခေါ်ပါသလဲ",
+      "pos": "other"
+    },
+    {
+      "ja": "こちらは〜さんです",
+      "reading": "こちらは〜さんです",
+      "my": "ဒီဘက်က 〜 ပါ",
+      "pos": "other"
+    },
+    {
+      "ja": "アメリカ",
+      "reading": "アメリカ",
+      "my": "အမေရိက",
+      "pos": "noun"
+    },
+    {
+      "ja": "イギリス",
+      "reading": "イギリス",
+      "my": "အင်္ဂလန်",
+      "pos": "noun"
+    },
+    {
+      "ja": "インド",
+      "reading": "インド",
+      "my": "အိန္ဒိယ",
+      "pos": "noun"
+    },
+    {
+      "ja": "インドネシア",
+      "reading": "インドネシア",
+      "my": "အင်ဒိုနီးရှား",
+      "pos": "noun"
+    },
+    {
+      "ja": "韓国",
+      "reading": "かんこく",
+      "my": "ကိုရီးယား",
+      "pos": "noun"
+    },
+    {
+      "ja": "タイ",
+      "reading": "タイ",
+      "my": "ထိုင်း",
+      "pos": "noun"
+    },
+    {
+      "ja": "中国",
+      "reading": "ちゅうごく",
+      "my": "တရုတ်",
+      "pos": "noun"
+    },
+    {
+      "ja": "ドイツ",
+      "reading": "ドイツ",
+      "my": "ဂျာမနီ",
+      "pos": "noun"
+    },
+    {
+      "ja": "日本",
+      "reading": "にほん",
+      "my": "ဂျပန်",
+      "pos": "noun"
+    },
+    {
+      "ja": "ブラジル",
+      "reading": "ブラジル",
+      "my": "ဘရာဇီး",
+      "pos": "noun"
+    }
+  ],
+  "kanji": [
+    {
+      "char": "私",
+      "readings": [
+        "わたし"
+      ]
+    },
+    {
+      "char": "人",
+      "readings": [
+        "じん",
+        "ひと"
+      ]
+    },
+    {
+      "char": "先",
+      "readings": [
+        "せん"
+      ]
+    },
+    {
+      "char": "生",
+      "readings": [
+        "せい"
+      ]
+    },
+    {
+      "char": "教",
+      "readings": [
+        "きょう"
+      ]
+    },
+    {
+      "char": "師",
+      "readings": [
+        "し"
+      ]
+    },
+    {
+      "char": "学",
+      "readings": [
+        "がく"
+      ]
+    },
+    {
+      "char": "会",
+      "readings": [
+        "かい"
+      ]
+    },
+    {
+      "char": "社",
+      "readings": [
+        "しゃ"
+      ]
+    },
+    {
+      "char": "員",
+      "readings": [
+        "いん"
+      ]
+    },
+    {
+      "char": "銀",
+      "readings": [
+        "ぎん"
+      ]
+    },
+    {
+      "char": "行",
+      "readings": [
+        "こう"
+      ]
+    },
+    {
+      "char": "医",
+      "readings": [
+        "い"
+      ]
+    },
+    {
+      "char": "者",
+      "readings": [
+        "しゃ"
+      ]
+    },
+    {
+      "char": "研",
+      "readings": [
+        "けん"
+      ]
+    },
+    {
+      "char": "究",
+      "readings": [
+        "きゅう"
+      ]
+    },
+    {
+      "char": "大",
+      "readings": [
+        "だい"
+      ]
+    },
+    {
+      "char": "病",
+      "readings": [
+        "びょう"
+      ]
+    },
+    {
+      "char": "院",
+      "readings": [
+        "いん"
+      ]
+    },
+    {
+      "char": "歳",
+      "readings": [
+        "さい"
+      ]
+    },
+    {
+      "char": "何",
+      "readings": [
+        "なん"
+      ]
+    },
+    {
+      "char": "国",
+      "readings": [
+        "くに",
+        "こく"
+      ]
+    },
+    {
+      "char": "本",
+      "readings": [
+        "ほん"
+      ]
+    }
+  ],
+  "burmese_terms": [
+    {
+      "concept": "Particle",
+      "term_my": "ဝိဘတ်"
+    },
+    {
+      "concept": "Topic",
+      "term_my": "အဓိကအကြောင်းအရာ"
+    },
+    {
+      "concept": "Subject",
+      "term_my": "ကတ္တားပုဒ်"
+    },
+    {
+      "concept": "Predicate",
+      "term_my": "ဝါစက"
+    },
+    {
+      "concept": "Noun",
+      "term_my": "နာမ်"
+    },
+    {
+      "concept": "Interrogative",
+      "term_my": "အမေးစကားလုံး"
+    },
+    {
+      "concept": "Negative sentence",
+      "term_my": "အငြင်းဝါကျ"
+    },
+    {
+      "concept": "Polite form",
+      "term_my": "ယဉ်ကျေးသောပုံစံ"
+    },
+    {
+      "concept": "Intonation",
+      "term_my": "အသံအတက်အကျ"
+    }
+  ],
+  "teaching_approach": "The lesson introduces polite noun equations first, then builds negation, yes-no questions, and the inclusive particle on the same clause frame. It pairs postpositional particle placement with Burmese grammar parallels before introducing social register rules for names and job titles.",
+  "burmese_difficulty_notes": [
+    "Reading は as wa in topic and では positions instead of ha",
+    "Distinguishing 先生 (used for others) from 教師 (used for oneself) since Burmese uses ဆရာ/ဆရာမ for both",
+    "Avoiding overuse of あなた when the listener's name or title is known",
+    "Omitting 〜さん when stating one's own name"
+  ],
+  "beyond_n5": [],
+  "confidence": "high",
+  "notes": "Cleanly structured lesson with 6 grammar points, 37 vocabulary items, and 23 kanji."
+}

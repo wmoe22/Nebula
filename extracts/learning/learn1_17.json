@@ -1,0 +1,572 @@
+{
+  "book": "learn1",
+  "lesson": 17,
+  "source_chunks": [
+    "batch9.md"
+  ],
+  "function": "Derive the plain negative nai-form, request someone not to act, state obligations or lack of necessity, topicalize direct objects, and set strict completion deadlines.",
+  "grammar": [
+    {
+      "pattern": "Verb ない-form (Groups I, II, III)",
+      "use": "Builds the plain negative stem by shifting Group I i-endings to a-row sounds plus ない, attaching ない to Group II stems, and memorizing irregulars.",
+      "tag": "verb_nai_form_conjugation",
+      "prerequisites": [
+        "verb_groups_and_te_form_conjugation"
+      ],
+      "common_confusions": [
+        "Changing standalone い to あ instead of わ in verbs like 買います",
+        "Conjugating あります as あらない instead of ない"
+      ]
+    },
+    {
+      "pattern": "Vない で ください",
+      "use": "Politely asks or instructs the listener to refrain from doing an action.",
+      "tag": "negative_request_naide_kudasai",
+      "prerequisites": [
+        "verb_nai_form_conjugation",
+        "polite_request_te_kudasai"
+      ],
+      "common_confusions": [
+        "Replacing ないでください with ませんでください",
+        "Omitting で between Vない and ください"
+      ]
+    },
+    {
+      "pattern": "Vない（〜い → 〜ければ）なりません",
+      "use": "States an obligation, rule, or requirement that the subject must fulfill.",
+      "tag": "obligation_nakereba_narimasen",
+      "prerequisites": [
+        "verb_nai_form_conjugation"
+      ],
+      "common_confusions": [
+        "Keeping the final い before ければなりません",
+        "Using なりません negated to answer a must-question in the negative"
+      ]
+    },
+    {
+      "pattern": "Vない（〜い → 〜くても）いいです",
+      "use": "Indicates that an action is optional and need not be carried out.",
+      "tag": "lack_of_necessity_nakutemo_ii_desu",
+      "prerequisites": [
+        "verb_nai_form_conjugation"
+      ],
+      "common_confusions": [
+        "Confusing 〜なくてもいいです (not required) with 〜てはいけません (forbidden)"
+      ]
+    },
+    {
+      "pattern": "Noun（object）は 〜",
+      "use": "Swaps を for は to bring a direct object forward as the sentence topic or point of contrast.",
+      "tag": "object_topicalization_wa",
+      "prerequisites": [
+        "noun_copula_affirmative"
+      ],
+      "common_confusions": [
+        "Writing をは together instead of letting は replace を"
+      ]
+    },
+    {
+      "pattern": "Noun（time）までに Verb",
+      "use": "Marks a strict deadline for completing a one-time task.",
+      "tag": "deadline_particle_madeni",
+      "prerequisites": [],
+      "common_confusions": [
+        "Using continuous まで instead of までに for one-time submission or return deadlines"
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "ja": "覚えます",
+      "reading": "おぼえます",
+      "my": "မှတ်မိသည်၊ အလွတ်ကျက်သည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "忘れます",
+      "reading": "わすれます",
+      "my": "မေ့လျော့သည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "なくします",
+      "reading": "なくします",
+      "my": "ပျောက်ဆုံးသည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "出します［レポートを〜］",
+      "reading": "だします［レポートを〜］",
+      "my": "[အစီရင်ခံစာ] တင်သွင်းသည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "払います",
+      "reading": "はらいます",
+      "my": "ပေးချေသည် (ငွေ)",
+      "pos": "verb"
+    },
+    {
+      "ja": "返します",
+      "reading": "かえします",
+      "my": "ပြန်ပေးသည် (ပစ္စည်း/ငွေ)",
+      "pos": "verb"
+    },
+    {
+      "ja": "出かけます",
+      "reading": "でかけます",
+      "my": "အပြင်ထွက်သည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "脱ぎます",
+      "reading": "ぬぎます",
+      "my": "ချွတ်သည် (အဝတ်အစား/ဖိနပ်)",
+      "pos": "verb"
+    },
+    {
+      "ja": "持って行きます",
+      "reading": "もっていきます",
+      "my": "ယူသွားသည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "持って来ます",
+      "reading": "もってきます",
+      "my": "ယူလာသည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "心配します",
+      "reading": "しんぱいします",
+      "my": "စိတ်ပူသည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "残業します",
+      "reading": "ざんぎょうします",
+      "my": "အချိန်ပိုဆင်းသည် (အလုပ်)",
+      "pos": "verb"
+    },
+    {
+      "ja": "出張します",
+      "reading": "しゅっちょうします",
+      "my": "ခရီးထွက်သည် (အလုပ်ကိစ္စဖြင့်)",
+      "pos": "verb"
+    },
+    {
+      "ja": "飲みます［薬を〜］",
+      "reading": "のみます［くすりを〜］",
+      "my": "[ဆေး] သောက်သည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "入ります［お風呂に〜］",
+      "reading": "はいります［おふろに〜］",
+      "my": "[ရေချိုးကန်ထဲ] ဝင်သည် (ရေချိုးသည်)",
+      "pos": "verb"
+    },
+    {
+      "ja": "大切［な］",
+      "reading": "たいせつ［な］",
+      "my": "အရေးကြီးသော၊ တန်ဖိုးရှိသော",
+      "pos": "adj"
+    },
+    {
+      "ja": "大丈夫［な］",
+      "reading": "だいじょうぶ［な］",
+      "my": "အဆင်ပြေသော၊ စိတ်ချရသော",
+      "pos": "adj"
+    },
+    {
+      "ja": "危ない",
+      "reading": "あぶない",
+      "my": "အန္တရာယ်ရှိသော",
+      "pos": "adj"
+    },
+    {
+      "ja": "問題",
+      "reading": "もんだい",
+      "my": "ပြဿနာ၊ မေးခွန်း",
+      "pos": "noun"
+    },
+    {
+      "ja": "答え",
+      "reading": "こたえ",
+      "my": "အဖြေ",
+      "pos": "noun"
+    },
+    {
+      "ja": "禁煙",
+      "reading": "きんえん",
+      "my": "ဆေးလိပ်မသောက်ရ",
+      "pos": "noun"
+    },
+    {
+      "ja": "［健康］保険証",
+      "reading": "［けんこう］ほけんしょう",
+      "my": "[ကျန်းမာရေး] အာမခံကတ်ပြား",
+      "pos": "noun"
+    },
+    {
+      "ja": "かぜ",
+      "reading": "かぜ",
+      "my": "အအေးမိခြင်း",
+      "pos": "noun"
+    },
+    {
+      "ja": "熱",
+      "reading": "ねつ",
+      "my": "အဖျား (ကိုယ်ပူခြင်း)",
+      "pos": "noun"
+    },
+    {
+      "ja": "病気",
+      "reading": "びょうき",
+      "my": "ရောဂါ၊ ဖျားနာခြင်း",
+      "pos": "noun"
+    },
+    {
+      "ja": "薬",
+      "reading": "くすり",
+      "my": "ဆေးဝါး",
+      "pos": "noun"
+    },
+    {
+      "ja": "［お］ふろ",
+      "reading": "［お］ふろ",
+      "my": "ရေချိုးခန်း၊ ရေချိုးကန်",
+      "pos": "noun"
+    },
+    {
+      "ja": "上着",
+      "reading": "うわぎ",
+      "my": "အပေါ်ဝတ်အင်္ကျီ",
+      "pos": "noun"
+    },
+    {
+      "ja": "下着",
+      "reading": "したぎ",
+      "my": "အတွင်းခံအဝတ်အစား",
+      "pos": "noun"
+    },
+    {
+      "ja": "先生",
+      "reading": "せんせい",
+      "my": "ဆရာဝန် (ဆေးရုံတွင် ဆရာဝန်ကိုခေါ်ဝေါ်ရာ၌သုံး)",
+      "pos": "noun"
+    },
+    {
+      "ja": "２、３日",
+      "reading": "に、さんにち",
+      "my": "နှစ်ရက်သုံးရက်",
+      "pos": "counter"
+    },
+    {
+      "ja": "２、３〜",
+      "reading": "に、さん〜",
+      "my": "နှစ်ခုသုံးခု〜",
+      "pos": "counter"
+    },
+    {
+      "ja": "〜までに",
+      "reading": "〜までに",
+      "my": "〜မတိုင်ခင်အထိ (နောက်ဆုံးသတ်မှတ်ချိန်)",
+      "pos": "particle"
+    },
+    {
+      "ja": "ですから",
+      "reading": "ですから",
+      "my": "ဒါကြောင့်မို့လို့",
+      "pos": "other"
+    },
+    {
+      "ja": "どうしましたか",
+      "reading": "どうしましたか",
+      "my": "ဘာဖြစ်လို့လဲခင်ဗျာ/ရှင် (နေမကောင်းဖြစ်သူကိုမေးမြန်းစကား)",
+      "pos": "other"
+    },
+    {
+      "ja": "［〜が］痛いです",
+      "reading": "［〜が］いたいです",
+      "my": "[〜က] နာကျင်ပါတယ် / ကိုက်ပါတယ်",
+      "pos": "other"
+    },
+    {
+      "ja": "のど",
+      "reading": "のど",
+      "my": "လည်ချောင်း",
+      "pos": "noun"
+    },
+    {
+      "ja": "お大事に",
+      "reading": "おだいじに",
+      "my": "ကျန်းမာရေးဂရုစိုက်ပါနော် (နေမကောင်းသူကိုနှုတ်ဆက်စကား)",
+      "pos": "other"
+    }
+  ],
+  "kanji": [
+    {
+      "char": "覚",
+      "readings": [
+        "おぼ"
+      ]
+    },
+    {
+      "char": "忘",
+      "readings": [
+        "わす"
+      ]
+    },
+    {
+      "char": "出",
+      "readings": [
+        "だ",
+        "で"
+      ]
+    },
+    {
+      "char": "払",
+      "readings": [
+        "はら"
+      ]
+    },
+    {
+      "char": "返",
+      "readings": [
+        "かえ"
+      ]
+    },
+    {
+      "char": "脱",
+      "readings": [
+        "ぬ"
+      ]
+    },
+    {
+      "char": "持",
+      "readings": [
+        "も"
+      ]
+    },
+    {
+      "char": "行",
+      "readings": [
+        "い"
+      ]
+    },
+    {
+      "char": "来",
+      "readings": [
+        "き"
+      ]
+    },
+    {
+      "char": "心",
+      "readings": [
+        "しん"
+      ]
+    },
+    {
+      "char": "配",
+      "readings": [
+        "ぱい"
+      ]
+    },
+    {
+      "char": "残",
+      "readings": [
+        "ざん"
+      ]
+    },
+    {
+      "char": "業",
+      "readings": [
+        "ぎょう"
+      ]
+    },
+    {
+      "char": "張",
+      "readings": [
+        "ちょう"
+      ]
+    },
+    {
+      "char": "飲",
+      "readings": [
+        "の"
+      ]
+    },
+    {
+      "char": "薬",
+      "readings": [
+        "くすり"
+      ]
+    },
+    {
+      "char": "大",
+      "readings": [
+        "たい",
+        "だい"
+      ]
+    },
+    {
+      "char": "切",
+      "readings": [
+        "せつ"
+      ]
+    },
+    {
+      "char": "丈",
+      "readings": [
+        "じょう"
+      ]
+    },
+    {
+      "char": "夫",
+      "readings": [
+        "ぶ"
+      ]
+    },
+    {
+      "char": "危",
+      "readings": [
+        "あぶ"
+      ]
+    },
+    {
+      "char": "問",
+      "readings": [
+        "もん"
+      ]
+    },
+    {
+      "char": "題",
+      "readings": [
+        "だい"
+      ]
+    },
+    {
+      "char": "答",
+      "readings": [
+        "こた"
+      ]
+    },
+    {
+      "char": "禁",
+      "readings": [
+        "きん"
+      ]
+    },
+    {
+      "char": "煙",
+      "readings": [
+        "えん"
+      ]
+    },
+    {
+      "char": "健",
+      "readings": [
+        "けん"
+      ]
+    },
+    {
+      "char": "康",
+      "readings": [
+        "こう"
+      ]
+    },
+    {
+      "char": "保",
+      "readings": [
+        "ほ"
+      ]
+    },
+    {
+      "char": "険",
+      "readings": [
+        "けん"
+      ]
+    },
+    {
+      "char": "証",
+      "readings": [
+        "しょう"
+      ]
+    },
+    {
+      "char": "熱",
+      "readings": [
+        "ねつ"
+      ]
+    },
+    {
+      "char": "病",
+      "readings": [
+        "びょう"
+      ]
+    },
+    {
+      "char": "気",
+      "readings": [
+        "き"
+      ]
+    },
+    {
+      "char": "上",
+      "readings": [
+        "うわ"
+      ]
+    },
+    {
+      "char": "着",
+      "readings": [
+        "ぎ"
+      ]
+    },
+    {
+      "char": "下",
+      "readings": [
+        "した"
+      ]
+    },
+    {
+      "char": "痛",
+      "readings": [
+        "いた"
+      ]
+    }
+  ],
+  "burmese_terms": [
+    {
+      "concept": "Plain negative ない-form",
+      "term_my": "ないပုံစံ (ない-form)"
+    },
+    {
+      "concept": "Negative request (〜ないでください)",
+      "term_my": "တားမြစ်တောင်းဆိုခြင်း「〜ないでください」"
+    },
+    {
+      "concept": "Obligation (〜なければなりません)",
+      "term_my": "မဖြစ်မနေလုပ်ဆောင်ရန်ပြ「〜なければなりません」"
+    },
+    {
+      "concept": "Lack of obligation (〜なくてもいいです)",
+      "term_my": "မလုပ်လည်းရကြောင်းပြ「〜なくてもいいです」"
+    },
+    {
+      "concept": "Deadline particle 〜までに",
+      "term_my": "နောက်ဆုံးသတ်မှတ်ချိန်ပြ「〜までに」"
+    }
+  ],
+  "teaching_approach": "The lesson introduces the nai-form as a single morphological foundation and immediately builds negative requests, obligations, and exemptions on top of it, anchored in medical clinic scenarios.",
+  "burmese_difficulty_notes": [
+    "Shifting standalone い stems like 買います to わ before ない instead of あ",
+    "Using irregular ない as the plain negative of あります rather than あらない",
+    "Answering 〜なければなりませんか negatively with いいえ、〜なくてもいいです instead of a prohibition",
+    "Separating continuous まで (until) from deadline までに (by) in time expressions"
+  ],
+  "beyond_n5": [],
+  "confidence": "high",
+  "notes": "Cleanly structured lesson with 6 grammar points, 38 vocabulary items, and 38 kanji."
+}

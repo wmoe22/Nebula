@@ -1,0 +1,402 @@
+{
+  "unit_id": "U0",
+  "lesson_id": "U0_L01",
+  "title_ja": "ひらがな１（あ行〜な行）",
+  "title_my": "ဟိရာဂါန အခြေခံ (あ မှ な အတန်း)",
+  "can_do": {
+    "en": "Recognize and read the first 25 Hiragana characters (a-row through na-row) in kana-only words.",
+    "my": "ဟိရာဂါန အခြေခံ စာလုံး ၂၅ လုံး (あ တန်းမှ な တန်းအထိ) ကို ဖတ်ရှုခွဲခြားနိုင်မည်။"
+  },
+  "vocab": [
+    {
+      "theme": "Living Things & Nature",
+      "ja": "いぬ",
+      "kanji": null,
+      "reading": "いぬ",
+      "my": "ခွေး",
+      "pos": "noun",
+      "example": {
+        "ja": "いぬ、ねこ。",
+        "reading": "いぬ、ねこ。",
+        "my": "ခွေးနဲ့ ကြောင်။"
+      },
+      "confidence": "high"
+    },
+    {
+      "theme": "Living Things & Nature",
+      "ja": "ねこ",
+      "kanji": null,
+      "reading": "ねこ",
+      "my": "ကြောင်",
+      "pos": "noun",
+      "example": {
+        "ja": "いいえ、ねこ。",
+        "reading": "いいえ、ねこ。",
+        "my": "ဟင့်အင်း၊ ကြောင်ပါ။"
+      },
+      "confidence": "high"
+    },
+    {
+      "theme": "Living Things & Nature",
+      "ja": "あさ",
+      "kanji": null,
+      "reading": "あさ",
+      "my": "မနက်",
+      "pos": "noun",
+      "example": {
+        "ja": "あさ！",
+        "reading": "あさ！",
+        "my": "မနက်ခင်းပါ။"
+      },
+      "confidence": "high"
+    },
+    {
+      "theme": "Living Things & Nature",
+      "ja": "あい",
+      "kanji": null,
+      "reading": "あい",
+      "my": "ချစ်ခြင်းမေတ္တာ",
+      "pos": "noun",
+      "example": {
+        "ja": "あい。",
+        "reading": "あい。",
+        "my": "ချစ်ခြင်းမေတ္တာ။"
+      },
+      "confidence": "medium",
+      "review_note": "lessons.json had empty 'my' field; added Burmese meaning 'ချစ်ခြင်းမေတ္တာ' for native Burmese reader check."
+    },
+    {
+      "theme": "Food & Everyday Objects",
+      "ja": "すし",
+      "kanji": null,
+      "reading": "すし",
+      "my": "ဆူရှီ",
+      "pos": "noun",
+      "example": {
+        "ja": "すし！",
+        "reading": "すし！",
+        "my": "ဆူရှီပါ။"
+      },
+      "confidence": "medium",
+      "review_note": "lessons.json had empty 'my' field; added Burmese transliteration 'ဆူရှီ' for native Burmese reader check."
+    },
+    {
+      "theme": "Food & Everyday Objects",
+      "ja": "にく",
+      "kanji": null,
+      "reading": "にく",
+      "my": "အသား",
+      "pos": "noun",
+      "example": {
+        "ja": "にく、すし。",
+        "reading": "にく、すし。",
+        "my": "အသားနဲ့ ဆူရှီ။"
+      },
+      "confidence": "high"
+    },
+    {
+      "theme": "Food & Everyday Objects",
+      "ja": "いす",
+      "kanji": null,
+      "reading": "いす",
+      "my": "ထိုင်ခုံ",
+      "pos": "noun",
+      "example": {
+        "ja": "あおい いす。",
+        "reading": "あおい いす。",
+        "my": "အပြာရောင် ထိုင်ခုံ။"
+      },
+      "confidence": "high"
+    },
+    {
+      "theme": "Food & Everyday Objects",
+      "ja": "かさ",
+      "kanji": null,
+      "reading": "かさ",
+      "my": "ထီး",
+      "pos": "noun",
+      "example": {
+        "ja": "あおい かさ。",
+        "reading": "あおい かさ。",
+        "my": "အပြာရောင် ထီး။"
+      },
+      "confidence": "high"
+    },
+    {
+      "theme": "Position, Color & Response",
+      "ja": "うえ",
+      "kanji": null,
+      "reading": "うえ",
+      "my": "အပေါ်",
+      "pos": "noun",
+      "example": {
+        "ja": "うえ？",
+        "reading": "うえ？",
+        "my": "အပေါ်မှာလား။"
+      },
+      "confidence": "high"
+    },
+    {
+      "theme": "Position, Color & Response",
+      "ja": "あおい",
+      "kanji": null,
+      "reading": "あおい",
+      "my": "အပြာရောင်ဖြစ်သော",
+      "pos": "adj",
+      "example": {
+        "ja": "あおい いぬ。",
+        "reading": "あおい いぬ。",
+        "my": "အပြာရောင် ခွေးလေး။"
+      },
+      "confidence": "medium",
+      "review_note": "Minimal phrase without particles due to U0_L01 script-only constraints; check naturalness."
+    },
+    {
+      "theme": "Position, Color & Response",
+      "ja": "いいえ",
+      "kanji": null,
+      "reading": "いいえ",
+      "my": "ဟင့်အင်း",
+      "pos": "other",
+      "example": {
+        "ja": "いいえ、いぬ。",
+        "reading": "いいえ、いぬ。",
+        "my": "ဟင့်အင်း၊ ခွေးပါ။"
+      },
+      "confidence": "high"
+    }
+  ],
+  "grammar": [],
+  "script_points": [
+    {
+      "target": "あいうえお",
+      "pattern": "あ (a) ・ い (i) ・ う (u) ・ え (e) ・ お (o)",
+      "explanation_my": "ဂျပန်ဘာသာတွင် အခြေခံသရ (၅) လုံးသာရှိပြီး မြန်မာသရများထက် တိုတောင်းပြတ်သားသည်။ မြန်မာစကားလို အသံအနိမ့်အမြင့် (tone) မရှိဘဲ အသံညီညီထွက်ရသည်။ 「う」 သည် မြန်မာ 「ဥ/ဦး」 ကဲ့သို့ နှုတ်ခမ်းကို အပြည့်မစုဘဲ နှုတ်ခမ်းကို ဖြေလျှော့၍ ထွက်ရသည်။",
+      "examples": [
+        {
+          "ja": "あい",
+          "reading": "あい",
+          "my": "ချစ်ခြင်းမေတ္တာ"
+        },
+        {
+          "ja": "うえ",
+          "reading": "うえ",
+          "my": "အပေါ်"
+        },
+        {
+          "ja": "あおい",
+          "reading": "あおい",
+          "my": "အပြာရောင်ဖြစ်သော"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "「う」 ကို နှုတ်ခမ်းစုပြီး 「အူ」 ဟု ဆွဲဖတ်ခြင်း",
+          "right": "နှုတ်ခမ်းကို ဖြေလျှော့ပြီး တိုတိုပြတ်ပြတ် 「အု」 ဟု ဖတ်ခြင်း",
+          "why": "ဂျပန် 「う」 သည် နှုတ်ခမ်းမစုဘဲ တိုတောင်းသောကြောင့် ဆွဲဖတ်လျှင် သရရှည် 「うう」 နှင့် ရောထွေးနိုင်သည်။"
+        },
+        {
+          "wrong": "「あ」 နှင့် 「お」 ကို စာလုံးပုံစံ မှားဖတ်ခြင်း",
+          "right": "「あ」 တွင် အောက်ခြေစက်ဝိုင်းပုံပါပြီး 「お」 တွင် ညာဘက်အပေါ်၌ အစက် (dot) ပါသည်ကို ခွဲခြားဖတ်ခြင်း",
+          "why": "စာလုံးနှစ်လုံး၏ မျဉ်းကွေးပုံစံ ဆင်တူသဖြင့် အစက်နှင့် အလယ်မျဉ်းကို ကြည့်၍ ခွဲခြားရမည်။"
+        }
+      ],
+      "memory_hook": "「い」 သည် တိုင်နှစ်တိုင်ယှဉ်ထားသလို 'ii' ဟု မှတ်ပါ။",
+      "confidence": "high"
+    },
+    {
+      "target": "かきくけこ",
+      "pattern": "か (ka) ・ き (ki) ・ く (ku) ・ け (ke) ・ こ (ko)",
+      "explanation_my": "「あいうえお」 သရ (၅) လုံးရှေ့တွင် 「k」 အသံထည့်ထားခြင်းဖြစ်သည်။ မြန်မာ 「က」 ထက် လေသံအနည်းငယ်ပိုပါသော်လည်း 「ခ」 လောက် လေမပြင်းရပါ။",
+      "examples": [
+        {
+          "ja": "かさ",
+          "reading": "かさ",
+          "my": "ထီး"
+        },
+        {
+          "ja": "ねこ",
+          "reading": "ねこ",
+          "my": "ကြောင်"
+        },
+        {
+          "ja": "にく",
+          "reading": "にく",
+          "my": "အသား"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "「か」 ကို မြန်မာ 「ခ」 လို လေအပြင်းကြီးဖြင့် 「ခါ」 ဟု ဖတ်ခြင်း",
+          "right": "「က」 နှင့် 「ခ」 ကြား လေသံပျော့ပျော့ဖြင့် 「က/ခ」 ဟု တိုတိုဖတ်ခြင်း",
+          "why": "စကားလုံးအလယ်တွင် 「か」 သည် 「က」 အသံနှင့် ပိုနီးစပ်ပြီး လေပြင်းလွန်းလျှင် သဘာဝမကျပါ။"
+        }
+      ],
+      "memory_hook": "「く」 သည် ငှက်နှုတ်သီးလေး (cuckoo beak) နှင့်တူ၍ 'ku' ဟု မှတ်ပါ။",
+      "confidence": "high"
+    },
+    {
+      "target": "さしすせそ",
+      "pattern": "さ (sa) ・ し (shi) ・ す (su) ・ せ (se) ・ そ (so)",
+      "explanation_my": "「s」 အသံတန်းဖြစ်သော်လည်း 「し」 သည် 「si」 မဟုတ်ဘဲ 「shi」 (ရှိ/ရှ) ဟု ထွက်ရသည်ကို အထူးသတိပြုပါ။ 「す」 သည် စကားလုံးအဆုံးတွင် 「စု」 ဟု အသံတိုးတိုး တိုတိုထွက်လေ့ရှိသည်။",
+      "examples": [
+        {
+          "ja": "あさ",
+          "reading": "あさ",
+          "my": "မနက်"
+        },
+        {
+          "ja": "すし",
+          "reading": "すし",
+          "my": "ဆူရှီ"
+        },
+        {
+          "ja": "いす",
+          "reading": "いす",
+          "my": "ထိုင်ခုံ"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "「し」 ကို 「စိ」 ဟု ဖတ်ခြင်း",
+          "right": "「ရှိ」 (shi) ဟု ဖတ်ခြင်း",
+          "why": "မြန်မာစာတွင် s+i ကို စိ ဟု တွဲတတ်သော်လည်း ဂျပန် 「し」 သည် အမြဲ 「shi」 ဖြစ်သည်။"
+        },
+        {
+          "wrong": "「さ」 နှင့် 「き」 ကို ရောထွေးခြင်း",
+          "right": "「さ」 တွင် အပေါ်ကန့်လန့်မျဉ်း (၁) ကြောင်းသာပါပြီး 「き」 တွင် (၂) ကြောင်းပါသည်ကို ခွဲခြားခြင်း",
+          "why": "ပုံစံတူသဖြင့် ကန့်လန့်မျဉ်း အရေအတွက်ကို စစ်ဆေးပါ။"
+        }
+      ],
+      "memory_hook": "「し」 သည် ငါးမျှားချိတ် (fishing hook) ပုံစံ 'shi' ဟု မှတ်ပါ။",
+      "confidence": "high"
+    },
+    {
+      "target": "たちつてと",
+      "pattern": "た (ta) ・ ち (chi) ・ つ (tsu) ・ て (te) ・ と (to)",
+      "explanation_my": "「t」 အသံတန်းတွင် ခြွင်းချက်နှစ်လုံးပါသည်။ 「ち」 သည် 「ti」 မဟုတ်ဘဲ 「chi」 (ချိ) ဖြစ်ပြီး 「つ」 သည် 「tu」 မဟုတ်ဘဲ 「tsu」 ဖြစ်သည်။ မြန်မာစာတွင် 「ts」 အသံတိုက်ရိုက်မရှိသဖြင့် 「တ」 နှင့် 「စု」 ကို ပေါင်းစပ်၍ 「တစု」 ဟု တစ်သံတည်း ထွက်ရမည်။ 「つ」 ထွက်ရာတွင် လျှာထိပ်ကို အပေါ်သွားဖုံးနောက်တွင် ထား၍ လေထုတ်ပါ။",
+      "examples": [
+        {
+          "ja": "たこ",
+          "reading": "たこ",
+          "my": "ရေဘဝဲ (စာဖတ်လေ့ကျင့်ရန် စကားလုံး)",
+          "script_drill_only": true
+        },
+        {
+          "ja": "くち",
+          "reading": "くち",
+          "my": "ပါးစပ် (စာဖတ်လေ့ကျင့်ရန် စကားလုံး)",
+          "script_drill_only": true
+        },
+        {
+          "ja": "くつ",
+          "reading": "くつ",
+          "my": "ဖိနပ် (စာဖတ်လေ့ကျင့်ရန် စကားလုံး)",
+          "script_drill_only": true
+        },
+        {
+          "ja": "そと",
+          "reading": "そと",
+          "my": "အပြင် (စာဖတ်လေ့ကျင့်ရန် စကားလုံး)",
+          "script_drill_only": true
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "「つ」 ကို 「တု」 သို့မဟုတ် ရိုးရိုး 「စု」 ဟု ဖတ်ခြင်း",
+          "right": "t နှင့် s ကို ပေါင်း၍ 「tsu」 ဟု တစ်သံတည်း ဖတ်ခြင်း",
+          "why": "မြန်မာဘာသာတွင် 「ts」 အတွဲသံ မရှိသဖြင့် 「t」 အသံပျောက်ပြီး 「す (su)」 နှင့် ရောထွေးတတ်သည်။"
+        },
+        {
+          "wrong": "「ち」 ကို 「တိ」 ဟု ဖတ်ခြင်း",
+          "right": "「ချိ」 (chi) ဟု ဖတ်ခြင်း",
+          "why": "ဂျပန် 「た行」 တွင် 「ti」 အသံမရှိဘဲ 「chi」 ဖြစ်သည်။"
+        }
+      ],
+      "memory_hook": "「つ」 သည် ပင်လယ်လှိုင်း (tsunami) ပုံစံ 'tsu' ဟု မှတ်ပါ။",
+      "confidence": "high"
+    },
+    {
+      "target": "なにぬねの",
+      "pattern": "な (na) ・ に (ni) ・ ぬ (nu) ・ ね (ne) ・ の (no)",
+      "explanation_my": "「n」 အသံတန်းဖြစ်ပြီး မြန်မာ 「န」 အသံနှင့် တူညီသောကြောင့် အသံထွက်ရန် လွယ်ကူသည်။ သို့သော် 「ぬ」 နှင့် 「ね」 သည် အဆုံးသတ်အကွင်းပုံစံ ဆင်တူသဖြင့် စာလုံးပုံစံကို ဂရုစိုက်ခွဲခြားရမည်။",
+      "examples": [
+        {
+          "ja": "いぬ",
+          "reading": "いぬ",
+          "my": "ခွေး"
+        },
+        {
+          "ja": "ねこ",
+          "reading": "ねこ",
+          "my": "ကြောင်"
+        },
+        {
+          "ja": "にく",
+          "reading": "にく",
+          "my": "အသား"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "「ぬ」 နှင့် 「ね」 ကို မှားဖတ်ခြင်း",
+          "right": "「ぬ」 သည် ဘယ်ဘက်မျဉ်းကွေးနှင့် ညာဘက်မျဉ်းတို့ ကြက်ခြေခတ်ပုံ ဖြတ်သွားပြီး 「ね」 သည် ဘယ်ဘက်၌ ဒေါင်လိုက်မျဉ်းဖြောင့်တစ်ကြောင်း ပါသည်ကို ခွဲခြားခြင်း",
+          "why": "စာလုံးနှစ်လုံးလုံး ညာဘက်တွင် အကွင်းလေးပါသဖြင့် ဘယ်ဘက်အစကို ကြည့်၍ ခွဲရမည်။"
+        }
+      ],
+      "memory_hook": "「の」 သည် 'No' (တားမြစ်) ဆိုင်းဘုတ်ပုံစံ ဝိုင်းဝိုင်းလေး 'no' ဟု မှတ်ပါ။",
+      "confidence": "high"
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "May",
+      "ja": "あおい かさ？",
+      "reading": "あおい かさ？",
+      "my": "အပြာရောင် ထီးလား။"
+    },
+    {
+      "speaker": "Khant",
+      "ja": "いいえ、あおい いす。",
+      "reading": "いいえ、あおい いす。",
+      "my": "ဟင့်အင်း၊ အပြာရောင် ထိုင်ခုံပါ။"
+    },
+    {
+      "speaker": "May",
+      "ja": "ねこ？",
+      "reading": "ねこ？",
+      "my": "ကြောင်လား။"
+    },
+    {
+      "speaker": "Khant",
+      "ja": "いいえ、いぬ！",
+      "reading": "いいえ、いぬ！",
+      "my": "ဟင့်အင်း၊ ခွေးလေး။"
+    }
+  ],
+  "exam_note": "JLPT N5 စာမေးပွဲတွင် ရိုမာဂျီ (Romaji) လုံးဝမပါဘဲ ဟိရာဂါန/ခါတာခါနနှင့် ခန်းဂျီးများဖြင့်သာ မေးမြန်းသောကြောင့် 「あ/お」「さ/き」「ぬ/ね」 ကဲ့သို့ ပုံစံတူစာလုံးများကို တိကျစွာ ဖတ်နိုင်ရန် လိုအပ်သည်။",
+  "review_hooks": {
+    "grammar_tags": [],
+    "vocab": [],
+    "note": "First lesson of U0; no earlier lessons to revisit."
+  },
+  "quality": {
+    "overall_confidence": "medium",
+    "assumptions": [
+      "U0_L01 has grammar_tags: [] and kanji: [] in lessons.json, so grammar is empty and script_targets are taught in script_points.",
+      "Because no particles or copula are taught in U0_L01, examples and dialogue use natural short noun/adjective phrases strictly within the 11 allowed words and 25 allowed Hiragana.",
+      "Per user approval, script_points[].examples for たちつてと uses decodable kana-only phonetic drill words (たこ, くち, くつ, そと) composed strictly of the 25 taught characters."
+    ],
+    "uncertain_items": [
+      "Filled missing Burmese meanings in lessons.json for 'あい' (ချစ်ခြင်းမေတ္တာ) and 'すし' (ဆူရှီ).",
+      "Naturalness of particle-less minimal phrases like 'あおい かさ、いす、うえ。' and 'いぬ、うえ。'."
+    ],
+    "for_japanese_speaker": [
+      "Verify whether the particle-less minimal utterances in vocab examples and dialogue sound acceptable as beginner pointing/naming speech."
+    ],
+    "for_burmese_reader": [
+      "Confirm Burmese meanings for 'あい' (ချစ်ခြင်းမေတ္တာ) and 'すし' (ဆူရှီ).",
+      "Review Burmese pronunciation explanations for 'う', 'し', 'ち', and 'つ' for clarity and natural tone."
+    ]
+  }
+}

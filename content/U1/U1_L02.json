@@ -1,0 +1,328 @@
+{
+  "unit_id": "U1",
+  "lesson_id": "U1_L02",
+  "title_ja": "〜じゃありません・〜ですか",
+  "title_my": "အငြင်းဝါကျနှင့် အမေးဝါကျများ",
+  "can_do": {
+    "en": "Negate noun statements and ask polite yes/no or who-questions without changing word order.",
+    "my": "Noun ဝါကျများကို အငြင်းပုံစံဖြင့် ပြောဆိုနိုင်ပြီး ဝါကျအစီအစဉ်မပြောင်းဘဲ ဟုတ်/မဟုတ် မေးခွန်းနှင့် ဘယ်သူလဲ မေးခွန်းများ မေးမြန်းနိုင်မည်။"
+  },
+  "vocab": [
+    {
+      "theme": "Occupations & Institutions",
+      "ja": "教師",
+      "kanji": "教師",
+      "reading": "きょうし",
+      "my": "ကျောင်းဆရာ",
+      "pos": "noun",
+      "example": {
+        "ja": "わたしは きょうしです。",
+        "reading": "わたしは きょうしです。",
+        "my": "ကျွန်တော်က ကျောင်းဆရာပါ။"
+      },
+      "confidence": "high",
+      "review_note": "Kanji 教 and 師 are not in U1_L01-L02 kanji, so example uses hiragana きょうし."
+    },
+    {
+      "theme": "Occupations & Institutions",
+      "ja": "研究者",
+      "kanji": "研究者",
+      "reading": "けんきゅうしゃ",
+      "my": "သုတေသနပညာရှင်",
+      "pos": "noun",
+      "example": {
+        "ja": "メイさんは けんきゅうしゃです。",
+        "reading": "メイさんは けんきゅうしゃです。",
+        "my": "မမေက သုတေသနပညာရှင်ပါ။"
+      },
+      "confidence": "high",
+      "review_note": "Kanji 研, 究, 者 are not in U1_L01-L02 kanji, so example uses hiragana けんきゅうしゃ."
+    },
+    {
+      "theme": "Occupations & Institutions",
+      "ja": "社員",
+      "kanji": "社員",
+      "reading": "しゃいん",
+      "my": "ဝန်ထမ်း",
+      "pos": "noun",
+      "example": {
+        "ja": "ケンさんは 社(しゃ)いんじゃありません。",
+        "reading": "ケンさんは しゃいんじゃありません。",
+        "my": "ကန်က ဝန်ထမ်း မဟုတ်ပါဘူး။"
+      },
+      "confidence": "high",
+      "review_note": "Kanji 員 is not in U1_L01-L02 kanji, so example writes 社(しゃ)いん."
+    },
+    {
+      "theme": "Occupations & Institutions",
+      "ja": "大学",
+      "kanji": "大学",
+      "reading": "だいがく",
+      "my": "တက္ကသိုလ်",
+      "pos": "noun",
+      "example": {
+        "ja": "大学(だいがく)は がっこうです。",
+        "reading": "だいがくは がっこうです。",
+        "my": "တက္ကသိုလ်က ကျောင်းတစ်မျိုးပါ။"
+      },
+      "confidence": "medium",
+      "review_note": "Simple definitional sentence using U0-U1_L02 vocabulary only."
+    },
+    {
+      "theme": "Occupations & Institutions",
+      "ja": "〜人",
+      "kanji": "〜人",
+      "reading": "〜じん",
+      "my": "〜လူမျိုး",
+      "pos": "other",
+      "example": {
+        "ja": "さとうさんは 日本人(にほんじん)ですか。",
+        "reading": "さとうさんは にほんじんですか。",
+        "my": "ဆာတိုက ဂျပန်လူမျိုးလား။"
+      },
+      "confidence": "high"
+    },
+    {
+      "theme": "Questions & Responses",
+      "ja": "だれ（どなた）",
+      "kanji": null,
+      "reading": "だれ（どなた）",
+      "my": "ဘယ်သူလဲ",
+      "pos": "noun",
+      "example": {
+        "ja": "あの 人(ひと)は だれですか。",
+        "reading": "あの ひとは だれですか。",
+        "my": "ဟိုလူက ဘယ်သူလဲ။"
+      },
+      "confidence": "high"
+    },
+    {
+      "theme": "Questions & Responses",
+      "ja": "はい",
+      "kanji": null,
+      "reading": "はい",
+      "my": "ဟုတ်ကဲ့",
+      "pos": "other",
+      "example": {
+        "ja": "はい、わたしは 学生(がくせい)です。",
+        "reading": "はい、わたしは がくせいです。",
+        "my": "ဟုတ်ကဲ့၊ ကျွန်တော်က ကျောင်းသားပါ။"
+      },
+      "confidence": "high"
+    },
+    {
+      "theme": "Questions & Responses",
+      "ja": "いいえ、けっこうです",
+      "kanji": null,
+      "reading": "いいえ、けっこうです",
+      "my": "ဟင့်အင်း၊ တော်ပါပြီ (ယဉ်ကျေးစွာငြင်းပယ်စကား)",
+      "pos": "other",
+      "example": {
+        "ja": "いいえ、けっこうです。",
+        "reading": "いいえ、けっこうです。",
+        "my": "ဟင့်အင်း၊ တော်ပါပြီ။"
+      },
+      "confidence": "medium",
+      "review_note": "In real conversation, いいえ、けっこうです usually replies to an offer like コーヒーは いかがですか (not yet taught)."
+    },
+    {
+      "theme": "Polite Greetings & Introductions",
+      "ja": "失礼ですが",
+      "kanji": "失礼ですが",
+      "reading": "しつれいですが",
+      "my": "တစ်ဆိတ်လောက်",
+      "pos": "other",
+      "example": {
+        "ja": "しつれいですが、さとうさんですか。",
+        "reading": "しつれいですが、さとうさんですか。",
+        "my": "တစ်ဆိတ်လောက်၊ ဆာတိုလားခင်ဗျ။"
+      },
+      "confidence": "high",
+      "review_note": "Kanji 失 and 礼 are not in U1_L01-L02 kanji, so example uses hiragana しつれいですが."
+    },
+    {
+      "theme": "Polite Greetings & Introductions",
+      "ja": "お名前は",
+      "kanji": "お名前は",
+      "reading": "おなまえは",
+      "my": "နာမည်ဘယ်လိုခေါ်ပါသလဲ",
+      "pos": "other",
+      "example": {
+        "ja": "しつれいですが、お名前(なまえ)は？",
+        "reading": "しつれいですが、おなまえは？",
+        "my": "တစ်ဆိတ်လောက်၊ နာမည်ဘယ်လိုခေါ်ပါသလဲ။"
+      },
+      "confidence": "high"
+    },
+    {
+      "theme": "Polite Greetings & Introductions",
+      "ja": "どうぞよろしくお願いします",
+      "kanji": null,
+      "reading": "どうぞよろしくおねがいします",
+      "my": "ခင်မင်ရင်းနှီးစွာ ဆက်ဆံပါရစေ",
+      "pos": "other",
+      "example": {
+        "ja": "はじめまして。どうぞ よろしく おねがいします。",
+        "reading": "はじめまして。どうぞ よろしく おねがいします。",
+        "my": "တွေ့ရတာ ဝမ်းသာပါတယ်။ ခင်မင်ရင်းနှီးစွာ ဆက်ဆံပါရစေ။"
+      },
+      "confidence": "high"
+    }
+  ],
+  "grammar": [
+    {
+      "tag": "noun_copula_negative",
+      "pattern": "Noun1 は Noun2 じゃ（では）ありません",
+      "explanation_my": "「〜です」 ၏ အငြင်းပုံစံမှာ 「〜じゃありません」 (စကားပြော) သို့မဟုတ် 「〜ではありません」 (စာရေး/တရားဝင်) ဖြစ်ပြီး 「〜မဟုတ်ပါဘူး」 ဟု အဓိပ္ပာယ်ရသည်။ 「では」 ကို 「dewa」 ဟု ဖတ်ရမည် (deha မဟုတ်ပါ)။ မိမိ၏ အလုပ်အကိုင်ကို ပြောရာတွင် 「せんせい」 အစား 「きょうし (教師)」 ကို သုံးရသည်ကို သတိပြုပါ။",
+      "examples": [
+        {
+          "ja": "わたしは 銀行(ぎんこう)いんじゃありません。",
+          "reading": "わたしは ぎんこういんじゃありません。",
+          "my": "ကျွန်တော်က ဘဏ်ဝန်ထမ်း မဟုတ်ပါဘူး။"
+        },
+        {
+          "ja": "たなかさんは いしゃじゃありません。",
+          "reading": "たなかさんは いしゃじゃありません。",
+          "my": "တာနာကာက ဆရာဝန် မဟုတ်ပါဘူး။"
+        },
+        {
+          "ja": "あの 人(ひと)は きょうしじゃありません。",
+          "reading": "あの ひとは きょうしじゃありません。",
+          "my": "ဟိုလူက ကျောင်းဆရာ မဟုတ်ပါဘူး။"
+        },
+        {
+          "ja": "わたしは 日本人(にほんじん)ではありません。",
+          "reading": "わたしは にほんじんではありません。",
+          "my": "ကျွန်တော်က ဂျပန်လူမျိုး မဟုတ်ပါ။"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "わたしは 学生(がくせい)では (deha) ありません。",
+          "right": "わたしは 学生(がくせい)では (dewa) ありません。",
+          "why": "「では」 ထဲမှ 「は」 သည် ဝိဘတ်ဖြစ်၍ 「wa」 ဟု ဖတ်ရသည်။"
+        },
+        {
+          "wrong": "じゃありません နှင့် ではありません ကို ဝါကျတစ်ခုတည်းတွင် ရောသုံးခြင်း",
+          "right": "စကားပြောတွင် じゃありません၊ တရားဝင်/စာရေးတွင် ではありません ဟု တစ်သမတ်တည်း သုံးခြင်း",
+          "why": "စကားပြောအဆင့်အတန်း (register) ကို တူညီအောင် ထိန်းသိမ်းရမည်။"
+        }
+      ],
+      "memory_hook": "「です」 → 「じゃありません」 (စကားပြော) / 「ではありません」 (တရားဝင်)။",
+      "confidence": "high"
+    },
+    {
+      "tag": "question_particle_ka",
+      "pattern": "Sentence か",
+      "explanation_my": "ယဉ်ကျေးသော ဝါကျအဆုံးတွင် 「か」 ထည့်လိုက်ရုံဖြင့် အမေးဝါကျ ဖြစ်သွားသည်။ အင်္ဂလိပ်စာကဲ့သို့ စကားလုံးအစီအစဉ် ပြောင်းစရာမလိုဘဲ မြန်မာစာ 「…လား / …လဲ」 ကဲ့သို့ ဝါကျအဆုံး၌သာ ထည့်ရသည်။ အသံနေအသံထားကို အဆုံးတွင် မြှင့်၍ ဖတ်ရသည်။ ဂျပန်စာအရေးအသားတွင် 「か」 ပါပြီးသားဖြစ်၍ မေးခွန်းသင်္ကေတ (?) ထည့်ရန် မလိုပါ။",
+      "examples": [
+        {
+          "ja": "アウンさんは 学生(がくせい)ですか。",
+          "reading": "アウンさんは がくせいですか。",
+          "my": "အောင်က ကျောင်းသားလား။"
+        },
+        {
+          "ja": "スウさんは 会社(かいしゃ)いんですか。",
+          "reading": "スウさんは かいしゃいんですか。",
+          "my": "စုက ကုမ္ပဏီဝန်ထမ်းလား။"
+        },
+        {
+          "ja": "あの 人(ひと)は せんせいですか。",
+          "reading": "あの ひとは せんせいですか。",
+          "my": "ဟိုလူက ဆရာလား။"
+        },
+        {
+          "ja": "あの 人(ひと)は どなたですか。",
+          "reading": "あの ひとは どなたですか。",
+          "my": "ဟိုပုဂ္ဂိုလ်က ဘယ်သူပါလဲ။"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "ですか。あなたは 学生(がくせい)？ (အင်္ဂလိပ်စာလို ဝါကျရှေ့ပို့ခြင်း)",
+          "right": "あなたは 学生(がくせい)ですか。",
+          "why": "ဂျပန်ဘာသာတွင် မေးခွန်းစကားလုံးနှင့် 「か」 ကြောင့် ဝါကျအစီအစဉ် မပြောင်းပါ။"
+        },
+        {
+          "wrong": "だれの… / だれは せんせいですか。(စကားလုံးနေရာမှားခြင်း)",
+          "right": "あの 人(ひと)は だれですか。",
+          "why": "「だれ」 ကဲ့သို့ မေးခွန်းစကားလုံးကို ဝါကျရှေ့သို့ ရွှေ့ရန်မလိုဘဲ မူလနေရာ၌သာ ထားရသည်။"
+        },
+        {
+          "wrong": "学生(がくせい)ですか？ (တရားဝင်စာရေးရာတွင် ? ထည့်ခြင်း)",
+          "right": "学生(がくせい)ですか。",
+          "why": "「か」 ကိုယ်တိုင်က အမေးသင်္ကေတ ဖြစ်သောကြောင့် 「。」 ဖြင့်သာ အဆုံးသတ်လေ့ရှိသည်။"
+        }
+      ],
+      "memory_hook": "ဝါကျအစီအစဉ် မပြောင်းဘဲ အဆုံးမှာ 「か」 (လား/လဲ) ထည့်ရုံသာ။",
+      "confidence": "high"
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Hla",
+      "ja": "しつれいですが、やまださんですか。",
+      "reading": "しつれいですが、やまださんですか。",
+      "my": "တစ်ဆိတ်လောက်၊ ယာမာဒါလားခင်ဗျ။"
+    },
+    {
+      "speaker": "Yamada",
+      "ja": "はい、やまだです。お名前(なまえ)は？",
+      "reading": "はい、やまだです。おなまえは？",
+      "my": "ဟုတ်ကဲ့၊ ယာမာဒါပါ။ နာမည်ဘယ်လိုခေါ်ပါသလဲ။"
+    },
+    {
+      "speaker": "Hla",
+      "ja": "わたしは フラです。学生(がくせい)です。やまださんは 会社(かいしゃ)いんですか。",
+      "reading": "わたしは フラです。がくせいです。やまださんは かいしゃいんですか。",
+      "my": "ကျွန်တော်က ဖလာပါ။ ကျောင်းသားပါ။ ယာမာဒါက ကုမ္ပဏီဝန်ထမ်းလား။"
+    },
+    {
+      "speaker": "Yamada",
+      "ja": "いいえ、会社(かいしゃ)いんじゃありません。けんきゅうしゃです。",
+      "reading": "いいえ、かいしゃいんじゃありません。けんきゅうしゃです。",
+      "my": "ဟင့်အင်း၊ ကုမ္ပဏီဝန်ထမ်း မဟုတ်ပါဘူး။ သုတေသနပညာရှင်ပါ။"
+    },
+    {
+      "speaker": "Hla",
+      "ja": "どうぞ よろしく おねがいします。",
+      "reading": "どうぞ よろしく おねがいします。",
+      "my": "ခင်မင်ရင်းနှီးစွာ ဆက်ဆံပါရစေ။"
+    }
+  ],
+  "exam_note": "JLPT N5 တွင် 「〜じゃありません」 နှင့် 「〜ではありません」 ကို ရွေးချယ်ဖြေဆိုရခြင်းနှင့် 「はい / いいえ」 ဖြင့် ဖြေရသော မေးခွန်းများ (「ですか」) မကြာခဏ ပါဝင်သည်။",
+  "review_hooks": {
+    "grammar_tags": [
+      "noun_copula_affirmative",
+      "honorific_suffixes_san_chan"
+    ],
+    "vocab": [
+      "わたし",
+      "学生",
+      "会社員",
+      "銀行員",
+      "医者",
+      "にほんじん",
+      "あの人（あの方）",
+      "初めまして",
+      "コーヒー"
+    ],
+    "note": "Revisits U1_L01 affirmative copula and 〜さん inside negative and question forms."
+  },
+  "quality": {
+    "overall_confidence": "high",
+    "assumptions": [
+      "U1_L02.kanji adds 名, 前, 大 (total 12 kanji). Vocab headwords 教師, 研究者, 失礼ですが, and 社員 contain untaught kanji (教, 師, 研, 究, 失, 礼, 員), so sentences write those parts in kana.",
+      "しつれいですが is taught as a fixed polite phrase; particle が as a conjunction is not taught until U6."
+    ],
+    "uncertain_items": [
+      "Context for いいえ、けっこうです is simplified without an offer question such as コーヒーは いかがですか."
+    ],
+    "for_japanese_speaker": [
+      "Verify naturalness of '大学(だいがく)は がっこうです。' and the 5-line dialogue."
+    ],
+    "for_burmese_reader": [
+      "Review Burmese explanations for じゃありません vs ではありません and 教師 vs 先生."
+    ]
+  }
+}

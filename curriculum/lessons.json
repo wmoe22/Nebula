@@ -1,0 +1,7541 @@
+[
+  {
+    "id": "U0_L01",
+    "unit": "U0",
+    "title_ja": "ひらがな１（あ行〜な行）",
+    "title_my_draft": "ဟိရာဂါန အခြေခံ (あ မှ な အတန်း)",
+    "grammar_tags": [],
+    "vocab": [
+      {
+        "ja": "あい",
+        "reading": "あい",
+        "my": "",
+        "pos": "noun"
+      },
+      {
+        "ja": "いいえ",
+        "reading": "いいえ",
+        "my": "ဟင့်အင်း",
+        "pos": "other"
+      },
+      {
+        "ja": "うえ",
+        "reading": "うえ",
+        "my": "အပေါ်",
+        "pos": "noun"
+      },
+      {
+        "ja": "あさ",
+        "reading": "あさ",
+        "my": "မနက်",
+        "pos": "noun"
+      },
+      {
+        "ja": "いぬ",
+        "reading": "いぬ",
+        "my": "ခွေး",
+        "pos": "noun"
+      },
+      {
+        "ja": "ねこ",
+        "reading": "ねこ",
+        "my": "ကြောင်",
+        "pos": "noun"
+      },
+      {
+        "ja": "にく",
+        "reading": "にく",
+        "my": "အသား",
+        "pos": "noun"
+      },
+      {
+        "ja": "すし",
+        "reading": "すし",
+        "my": "",
+        "pos": "noun"
+      },
+      {
+        "ja": "あおい",
+        "reading": "あおい",
+        "my": "အပြာရောင်ဖြစ်သော",
+        "pos": "adj"
+      },
+      {
+        "ja": "いす",
+        "reading": "いす",
+        "my": "ထိုင်ခုံ",
+        "pos": "noun"
+      },
+      {
+        "ja": "かさ",
+        "reading": "かさ",
+        "my": "ထီး",
+        "pos": "noun"
+      }
+    ],
+    "kanji": [],
+    "can_do_goal": "Recognize and read the first 25 Hiragana characters (a-row through na-row) in kana-only words.",
+    "estimated_minutes": 5,
+    "lesson_template": [
+      "burmese_sound_contrast",
+      "character_recognition",
+      "audio_discrimination",
+      "word_reading_match",
+      "mixed_review",
+      "mini_quiz"
+    ],
+    "question_blueprint_ids": [
+      "bp_U0_L01_char_rec",
+      "bp_U0_L01_audio",
+      "bp_U0_L01_read",
+      "bp_U0_L01_quiz"
+    ],
+    "script_targets": [
+      "あいうえお",
+      "かきくけこ",
+      "さしすせそ",
+      "たちつてと",
+      "なにぬねの"
+    ]
+  },
+  {
+    "id": "U0_L02",
+    "unit": "U0",
+    "title_ja": "ひらがな２（は行〜ん）",
+    "title_my_draft": "ဟိရာဂါန အခြေခံ (は မှ ん အတန်း)",
+    "grammar_tags": [],
+    "vocab": [
+      {
+        "ja": "はな",
+        "reading": "はな",
+        "my": "ပန်း",
+        "pos": "noun"
+      },
+      {
+        "ja": "ほん",
+        "reading": "ほん",
+        "my": "စာအုပ်",
+        "pos": "noun"
+      },
+      {
+        "ja": "やま",
+        "reading": "やま",
+        "my": "တောင်",
+        "pos": "noun"
+      },
+      {
+        "ja": "ゆき",
+        "reading": "ゆき",
+        "my": "နှင်း",
+        "pos": "noun"
+      },
+      {
+        "ja": "わたし",
+        "reading": "わたし",
+        "my": "ကျွန်ုပ်၊ ကျွန်တော်/ကျွန်မ",
+        "pos": "noun"
+      },
+      {
+        "ja": "はは",
+        "reading": "はは",
+        "my": "အမေ (မိမိအမေ)",
+        "pos": "noun"
+      },
+      {
+        "ja": "もり",
+        "reading": "もり",
+        "my": "",
+        "pos": "noun"
+      },
+      {
+        "ja": "くるま",
+        "reading": "くるま",
+        "my": "ကား",
+        "pos": "noun"
+      },
+      {
+        "ja": "さくら",
+        "reading": "さくら",
+        "my": "ချယ်ရီပန်း",
+        "pos": "noun"
+      },
+      {
+        "ja": "ひる",
+        "reading": "ひる",
+        "my": "နေ့၊ နေ့လယ်",
+        "pos": "noun"
+      }
+    ],
+    "kanji": [],
+    "can_do_goal": "Read the remaining 21 basic Hiragana characters (ha-row through n) in kana-only words.",
+    "estimated_minutes": 5,
+    "lesson_template": [
+      "burmese_sound_contrast",
+      "character_recognition",
+      "audio_discrimination",
+      "word_reading_match",
+      "mixed_review",
+      "mini_quiz"
+    ],
+    "question_blueprint_ids": [
+      "bp_U0_L02_char_rec",
+      "bp_U0_L02_audio",
+      "bp_U0_L02_read",
+      "bp_U0_L02_quiz"
+    ],
+    "script_targets": [
+      "はひふへほ",
+      "まみむめも",
+      "やゆよ",
+      "らりるれろ",
+      "わをん"
+    ]
+  },
+  {
+    "id": "U0_L03",
+    "unit": "U0",
+    "title_ja": "濁音・半濁音",
+    "title_my_draft": "အသံပြင်း (゛) နှင့် တစ်ဝက်အသံပြင်း (゜)",
+    "grammar_tags": [],
+    "vocab": [
+      {
+        "ja": "みず",
+        "reading": "みず",
+        "my": "ရေ",
+        "pos": "noun"
+      },
+      {
+        "ja": "ごはん",
+        "reading": "ごはん",
+        "my": "ထမင်း၊ အစားအစာ",
+        "pos": "noun"
+      },
+      {
+        "ja": "かばん",
+        "reading": "かばん",
+        "my": "အိတ်",
+        "pos": "noun"
+      },
+      {
+        "ja": "でんわ",
+        "reading": "でんわ",
+        "my": "တယ်လီဖုန်း",
+        "pos": "noun"
+      },
+      {
+        "ja": "ともだち",
+        "reading": "ともだち",
+        "my": "သူငယ်ချင်း",
+        "pos": "noun"
+      },
+      {
+        "ja": "りんご",
+        "reading": "りんご",
+        "my": "ပန်းသီး",
+        "pos": "noun"
+      },
+      {
+        "ja": "えいが",
+        "reading": "えいが",
+        "my": "ရုပ်ရှင်",
+        "pos": "noun"
+      },
+      {
+        "ja": "てがみ",
+        "reading": "てがみ",
+        "my": "စာ (ပေးစာ)",
+        "pos": "noun"
+      },
+      {
+        "ja": "げんき",
+        "reading": "げんき",
+        "my": "",
+        "pos": "noun"
+      },
+      {
+        "ja": "ばんごう",
+        "reading": "ばんごう",
+        "my": "နံပါတ်",
+        "pos": "noun"
+      }
+    ],
+    "kanji": [],
+    "can_do_goal": "Distinguish voiced dakuten and handakuten syllables from unvoiced Hiragana.",
+    "estimated_minutes": 5,
+    "lesson_template": [
+      "burmese_sound_contrast",
+      "character_recognition",
+      "audio_discrimination",
+      "word_reading_match",
+      "mixed_review",
+      "mini_quiz"
+    ],
+    "question_blueprint_ids": [
+      "bp_U0_L03_char_rec",
+      "bp_U0_L03_audio",
+      "bp_U0_L03_read",
+      "bp_U0_L03_quiz"
+    ],
+    "script_targets": [
+      "がぎぐげご",
+      "ざじずぜぞ",
+      "だぢづでど",
+      "ばびぶべぼ",
+      "ぱぴぷぺぽ"
+    ]
+  },
+  {
+    "id": "U0_L04",
+    "unit": "U0",
+    "title_ja": "拗音・促音・長音・助詞",
+    "title_my_draft": "ပေါင်းစပ်သံ၊ အသံရပ်၊ သရရှည်နှင့် အမှုန်အသံထွက်",
+    "grammar_tags": [],
+    "vocab": [
+      {
+        "ja": "きょう",
+        "reading": "きょう",
+        "my": "ဒီနေ့",
+        "pos": "noun"
+      },
+      {
+        "ja": "きょねん",
+        "reading": "きょねん",
+        "my": "မနှစ်က",
+        "pos": "noun"
+      },
+      {
+        "ja": "しゃしん",
+        "reading": "しゃしん",
+        "my": "ဓာတ်ပုံ",
+        "pos": "noun"
+      },
+      {
+        "ja": "びょういん",
+        "reading": "びょういん",
+        "my": "ဆေးရုံ",
+        "pos": "noun"
+      },
+      {
+        "ja": "きって",
+        "reading": "きって",
+        "my": "တံဆိပ်ခေါင်း",
+        "pos": "noun"
+      },
+      {
+        "ja": "ざっし",
+        "reading": "ざっし",
+        "my": "မဂ္ဂဇင်း",
+        "pos": "noun"
+      },
+      {
+        "ja": "がっこう",
+        "reading": "がっこう",
+        "my": "ကျောင်း",
+        "pos": "noun"
+      },
+      {
+        "ja": "おとうさん",
+        "reading": "おとうさん",
+        "my": "(သူတစ်ပါး၏) အဖေ၊ အဖေ (ခေါ်ဝေါ်ရာတွင်သုံး)",
+        "pos": "noun"
+      },
+      {
+        "ja": "おかあさん",
+        "reading": "おかあさん",
+        "my": "(သူတစ်ပါး၏) အမေ၊ အမေ (ခေါ်ဝေါ်ရာတွင်သုံး)",
+        "pos": "noun"
+      },
+      {
+        "ja": "せんせい",
+        "reading": "せんせい",
+        "my": "ဆရာ/ဆရာမ / ဆရာဝန် (ဆေးရုံတွင် ဆရာဝန်ကိုခေါ်ဝေါ်ရာ၌သုံး)",
+        "pos": "noun"
+      }
+    ],
+    "kanji": [],
+    "can_do_goal": "Decode contracted yoon, double consonant small tsu, long vowels, and particle readings (wa, o, e).",
+    "estimated_minutes": 5,
+    "lesson_template": [
+      "burmese_sound_contrast",
+      "character_recognition",
+      "audio_discrimination",
+      "word_reading_match",
+      "mixed_review",
+      "mini_quiz"
+    ],
+    "question_blueprint_ids": [
+      "bp_U0_L04_char_rec",
+      "bp_U0_L04_audio",
+      "bp_U0_L04_read",
+      "bp_U0_L04_quiz"
+    ],
+    "script_targets": [
+      "きゃきゅきょ",
+      "しゃしゅしょ",
+      "ちゃちゅちょ",
+      "っ",
+      "長音",
+      "は(wa)・を(o)・へ(e)"
+    ]
+  },
+  {
+    "id": "U0_L05",
+    "unit": "U0",
+    "title_ja": "カタカナ１（基本46文字）",
+    "title_my_draft": "ခါတာခါန အခြေခံ (၄၆ လုံး)",
+    "grammar_tags": [],
+    "vocab": [
+      {
+        "ja": "カメラ",
+        "reading": "カメラ",
+        "my": "ကင်မရာ",
+        "pos": "noun"
+      },
+      {
+        "ja": "コーヒー",
+        "reading": "コーヒー",
+        "my": "ကော်ဖီ",
+        "pos": "noun"
+      },
+      {
+        "ja": "ホテル",
+        "reading": "ホテル",
+        "my": "ဟိုတယ်",
+        "pos": "noun"
+      },
+      {
+        "ja": "レストラン",
+        "reading": "レストラン",
+        "my": "စားသောက်ဆိုင်",
+        "pos": "noun"
+      },
+      {
+        "ja": "クラス",
+        "reading": "クラス",
+        "my": "အတန်း",
+        "pos": "noun"
+      },
+      {
+        "ja": "シャツ",
+        "reading": "シャツ",
+        "my": "ရှပ်အင်္ကျီ",
+        "pos": "noun"
+      },
+      {
+        "ja": "ネクタイ",
+        "reading": "ネクタイ",
+        "my": "နက်ကတိုင်",
+        "pos": "noun"
+      },
+      {
+        "ja": "トイレ（おてあらい）",
+        "reading": "トイレ（おてあらい）",
+        "my": "အိမ်သာ (သန့်စင်ခန်း)",
+        "pos": "noun"
+      },
+      {
+        "ja": "メモ",
+        "reading": "メモ",
+        "my": "",
+        "pos": "noun"
+      },
+      {
+        "ja": "ノート",
+        "reading": "ノート",
+        "my": "မှတ်စုစာအုပ်",
+        "pos": "noun"
+      }
+    ],
+    "kanji": [],
+    "can_do_goal": "Read basic Katakana characters and prolonged sound mark in common loanwords.",
+    "estimated_minutes": 5,
+    "lesson_template": [
+      "burmese_sound_contrast",
+      "character_recognition",
+      "audio_discrimination",
+      "word_reading_match",
+      "mixed_review",
+      "mini_quiz"
+    ],
+    "question_blueprint_ids": [
+      "bp_U0_L05_char_rec",
+      "bp_U0_L05_audio",
+      "bp_U0_L05_read",
+      "bp_U0_L05_quiz"
+    ],
+    "script_targets": [
+      "アイウエオ",
+      "カキクケコ",
+      "サシスセソ",
+      "タチツテト",
+      "ナニヌネノ",
+      "ハヒフヘホ",
+      "マミムメモ",
+      "ヤユヨ",
+      "ラリルレロ",
+      "ワヲン"
+    ]
+  },
+  {
+    "id": "U0_L06",
+    "unit": "U0",
+    "title_ja": "カタカナ２（濁音・拗音・識別チェック）",
+    "title_my_draft": "ခါတာခါန အသံပြင်းနှင့် ဆင်တူစာလုံး ခွဲခြားခြင်း",
+    "grammar_tags": [],
+    "vocab": [
+      {
+        "ja": "テレビ",
+        "reading": "テレビ",
+        "my": "ရုပ်မြင်သံကြား၊ တီဗီ",
+        "pos": "noun"
+      },
+      {
+        "ja": "パソコン",
+        "reading": "パソコン",
+        "my": "ကိုယ်ပိုင်ကွန်ပျူတာ",
+        "pos": "noun"
+      },
+      {
+        "ja": "バス",
+        "reading": "バス",
+        "my": "ဘတ်စ်ကား",
+        "pos": "noun"
+      },
+      {
+        "ja": "タクシー",
+        "reading": "タクシー",
+        "my": "တက္ကစီ",
+        "pos": "noun"
+      },
+      {
+        "ja": "パン",
+        "reading": "パン",
+        "my": "ပေါင်မုန့်",
+        "pos": "noun"
+      },
+      {
+        "ja": "ジュース",
+        "reading": "ジュース",
+        "my": "ဖျော်ရည်",
+        "pos": "noun"
+      },
+      {
+        "ja": "サッカー",
+        "reading": "サッカー",
+        "my": "ဘောလုံးအားကစား",
+        "pos": "noun"
+      },
+      {
+        "ja": "スポーツ",
+        "reading": "スポーツ",
+        "my": "အားကစား",
+        "pos": "noun"
+      },
+      {
+        "ja": "ベッド",
+        "reading": "ベッド",
+        "my": "ခုတင်၊ အိပ်ရာ",
+        "pos": "noun"
+      },
+      {
+        "ja": "パーティー",
+        "reading": "パーティー",
+        "my": "ပါတီပွဲ",
+        "pos": "noun"
+      }
+    ],
+    "kanji": [],
+    "can_do_goal": "Read voiced/contracted Katakana and pass the confusable kana checkpoint.",
+    "estimated_minutes": 5,
+    "lesson_template": [
+      "burmese_sound_contrast",
+      "character_recognition",
+      "audio_discrimination",
+      "word_reading_match",
+      "mixed_review",
+      "mini_quiz"
+    ],
+    "question_blueprint_ids": [
+      "bp_U0_L06_char_rec",
+      "bp_U0_L06_audio",
+      "bp_U0_L06_read",
+      "bp_U0_L06_quiz",
+      "bp_U0_L06_reading_notice",
+      "bp_U0_L06_listening_cue"
+    ],
+    "script_targets": [
+      "ガ〜ポ",
+      "キャ〜ピョ",
+      "シ/ツ",
+      "ソ/ン",
+      "し/ち/つ"
+    ],
+    "checkpoint": "CP1_KANA"
+  },
+  {
+    "id": "U1_L01",
+    "unit": "U1",
+    "title_ja": "わたしは〜です",
+    "title_my_draft": "ကျွန်တော်/ကျွန်မသည် 〜 ဖြစ်ပါသည်",
+    "grammar_tags": [
+      "noun_copula_affirmative",
+      "honorific_suffixes_san_chan"
+    ],
+    "vocab": [
+      {
+        "ja": "学生",
+        "reading": "がくせい",
+        "my": "ကျောင်းသား/ကျောင်းသူ",
+        "pos": "noun"
+      },
+      {
+        "ja": "会社員",
+        "reading": "かいしゃいん",
+        "my": "ကုမ္ပဏီဝန်ထမ်း",
+        "pos": "noun"
+      },
+      {
+        "ja": "銀行員",
+        "reading": "ぎんこういん",
+        "my": "ဘဏ်ဝန်ထမ်း",
+        "pos": "noun"
+      },
+      {
+        "ja": "医者",
+        "reading": "いしゃ",
+        "my": "ဆရာဝန်",
+        "pos": "noun"
+      },
+      {
+        "ja": "日本",
+        "reading": "にほん",
+        "my": "ဂျပန်",
+        "pos": "noun"
+      },
+      {
+        "ja": "にほんじん",
+        "reading": "にほんじん",
+        "my": "ဂျပန်လူမျိုး",
+        "pos": "noun"
+      },
+      {
+        "ja": "〜さん",
+        "reading": "〜さん",
+        "my": "ဦး〜၊ ဒေါ်〜၊ ကို〜၊ မ〜 (ယဉ်ကျေးမှုခေါ်ဝေါ်ပုံ)",
+        "pos": "other"
+      },
+      {
+        "ja": "初めまして",
+        "reading": "はじめまして",
+        "my": "တွေ့ရတာဝမ်းသာပါတယ်",
+        "pos": "other"
+      },
+      {
+        "ja": "あなた",
+        "reading": "あなた",
+        "my": "သင်၊ ခင်ဗျား၊ ရှင်",
+        "pos": "noun"
+      },
+      {
+        "ja": "あの人（あの方）",
+        "reading": "あのひと（あのかた）",
+        "my": "ဟိုလူ (ဟိုပုဂ္ဂိုလ်)",
+        "pos": "noun"
+      },
+      {
+        "ja": "〜ちゃん",
+        "reading": "〜ちゃん",
+        "my": "မောင်〜၊ မ〜 (ကလေးခေါ်)",
+        "pos": "other"
+      }
+    ],
+    "kanji": [
+      {
+        "char": "学",
+        "readings": [
+          "がく"
+        ]
+      },
+      {
+        "char": "生",
+        "readings": [
+          "せい",
+          "じょう",
+          "い",
+          "う"
+        ]
+      },
+      {
+        "char": "会",
+        "readings": [
+          "かい",
+          "あ",
+          "あう"
+        ]
+      },
+      {
+        "char": "社",
+        "readings": [
+          "しゃ",
+          "じゃ"
+        ]
+      },
+      {
+        "char": "銀",
+        "readings": [
+          "ぎん"
+        ]
+      },
+      {
+        "char": "行",
+        "readings": [
+          "こう",
+          "い",
+          "いく"
+        ]
+      },
+      {
+        "char": "日",
+        "readings": [
+          "にち",
+          "び",
+          "か",
+          "にっ",
+          "ひ"
+        ]
+      },
+      {
+        "char": "本",
+        "readings": [
+          "ほん"
+        ]
+      },
+      {
+        "char": "人",
+        "readings": [
+          "じん",
+          "ひと",
+          "にん",
+          "り"
+        ]
+      }
+    ],
+    "can_do_goal": "State your name, nationality, and occupation politely using Noun1 は Noun2 です.",
+    "estimated_minutes": 4,
+    "lesson_template": [
+      "short_burmese_contrast",
+      "recognition",
+      "fill_in",
+      "production_reorder",
+      "mixed_review",
+      "mini_quiz"
+    ],
+    "question_blueprint_ids": [
+      "bp_U1_L01_rec",
+      "bp_U1_L01_fill",
+      "bp_U1_L01_prod",
+      "bp_U1_L01_quiz"
+    ]
+  },
+  {
+    "id": "U1_L02",
+    "unit": "U1",
+    "title_ja": "〜じゃありません・〜ですか",
+    "title_my_draft": "အငြင်းဝါကျနှင့် အမေးဝါကျများ",
+    "grammar_tags": [
+      "noun_copula_negative",
+      "question_particle_ka"
+    ],
+    "vocab": [
+      {
+        "ja": "教師",
+        "reading": "きょうし",
+        "my": "ကျောင်းဆရာ",
+        "pos": "noun"
+      },
+      {
+        "ja": "研究者",
+        "reading": "けんきゅうしゃ",
+        "my": "သုတေသနပညာရှင်",
+        "pos": "noun"
+      },
+      {
+        "ja": "はい",
+        "reading": "はい",
+        "my": "ဟုတ်ကဲ့",
+        "pos": "other"
+      },
+      {
+        "ja": "いいえ、けっこうです",
+        "reading": "いいえ、けっこうです",
+        "my": "ဟင့်အင်း၊ တော်ပါပြီ (ယဉ်ကျေးစွာငြင်းပယ်စကား)",
+        "pos": "other"
+      },
+      {
+        "ja": "だれ（どなた）",
+        "reading": "だれ（どなた）",
+        "my": "ဘယ်သူလဲ",
+        "pos": "noun"
+      },
+      {
+        "ja": "お名前は",
+        "reading": "おなまえは",
+        "my": "နာမည်ဘယ်လိုခေါ်ပါသလဲ",
+        "pos": "other"
+      },
+      {
+        "ja": "失礼ですが",
+        "reading": "しつれいですが",
+        "my": "တစ်ဆိတ်လောက်",
+        "pos": "other"
+      },
+      {
+        "ja": "どうぞよろしくお願いします",
+        "reading": "どうぞよろしくおねがいします",
+        "my": "ခင်မင်ရင်းနှီးစွာ ဆက်ဆံပါရစေ",
+        "pos": "other"
+      },
+      {
+        "ja": "〜人",
+        "reading": "〜じん",
+        "my": "〜လူမျိုး",
+        "pos": "other"
+      },
+      {
+        "ja": "社員",
+        "reading": "しゃいん",
+        "my": "ဝန်ထမ်း",
+        "pos": "noun"
+      },
+      {
+        "ja": "大学",
+        "reading": "だいがく",
+        "my": "တက္ကသိုလ်",
+        "pos": "noun"
+      }
+    ],
+    "kanji": [
+      {
+        "char": "名",
+        "readings": [
+          "めい",
+          "な"
+        ]
+      },
+      {
+        "char": "前",
+        "readings": [
+          "ぜん",
+          "まえ",
+          "ぜん／まえ"
+        ]
+      },
+      {
+        "char": "大",
+        "readings": [
+          "だい",
+          "おお",
+          "たい"
+        ]
+      }
+    ],
+    "can_do_goal": "Negate noun statements and ask polite yes/no or who-questions without changing word order.",
+    "estimated_minutes": 4,
+    "lesson_template": [
+      "short_burmese_contrast",
+      "recognition",
+      "fill_in",
+      "production_reorder",
+      "mixed_review",
+      "mini_quiz"
+    ],
+    "question_blueprint_ids": [
+      "bp_U1_L02_rec",
+      "bp_U1_L02_fill",
+      "bp_U1_L02_prod",
+      "bp_U1_L02_quiz"
+    ]
+  },
+  {
+    "id": "U1_L03",
+    "unit": "U1",
+    "title_ja": "〜も・〜の〜",
+    "title_my_draft": "「လည်း」နှင့် ပိုင်ဆိုင်/သက်ဆိုင်မှုပြ「の」",
+    "grammar_tags": [
+      "inclusive_particle_mo",
+      "noun_modifier_no_affiliation"
+    ],
+    "vocab": [
+      {
+        "ja": "大学生",
+        "reading": "だいがくせい",
+        "my": "တက္ကသိုလ်ကျောင်းသား",
+        "pos": "noun"
+      },
+      {
+        "ja": "市民病院",
+        "reading": "しみんびょういん",
+        "my": "ပြည်သူ့ဆေးရုံ",
+        "pos": "noun"
+      },
+      {
+        "ja": "ともだち",
+        "reading": "ともだち",
+        "my": "သူငယ်ချင်း",
+        "pos": "noun"
+      },
+      {
+        "ja": "アメリカ",
+        "reading": "アメリカ",
+        "my": "အမေရိက",
+        "pos": "noun"
+      },
+      {
+        "ja": "イギリス",
+        "reading": "イギリス",
+        "my": "အင်္ဂလန်",
+        "pos": "noun"
+      },
+      {
+        "ja": "韓国",
+        "reading": "かんこく",
+        "my": "ကိုရီးယား",
+        "pos": "noun"
+      },
+      {
+        "ja": "中国",
+        "reading": "ちゅうごく",
+        "my": "တရုတ်",
+        "pos": "noun"
+      },
+      {
+        "ja": "タイ",
+        "reading": "タイ",
+        "my": "ထိုင်း",
+        "pos": "noun"
+      },
+      {
+        "ja": "〜歳",
+        "reading": "〜さい",
+        "my": "〜နှစ် (အသက်)",
+        "pos": "counter"
+      },
+      {
+        "ja": "何歳（おいくつ）",
+        "reading": "なんさい（おいくつ）",
+        "my": "အသက်ဘယ်နှနှစ်",
+        "pos": "other"
+      },
+      {
+        "ja": "〜から来ました",
+        "reading": "〜からきました",
+        "my": "〜က လာပါတယ်",
+        "pos": "other"
+      }
+    ],
+    "kanji": [
+      {
+        "char": "病",
+        "readings": [
+          "びょう"
+        ]
+      },
+      {
+        "char": "院",
+        "readings": [
+          "いん"
+        ]
+      },
+      {
+        "char": "国",
+        "readings": [
+          "くに",
+          "こく"
+        ]
+      },
+      {
+        "char": "中",
+        "readings": [
+          "なか"
+        ]
+      },
+      {
+        "char": "何",
+        "readings": [
+          "なん",
+          "なに／なん"
+        ]
+      },
+      {
+        "char": "来",
+        "readings": [
+          "く",
+          "き",
+          "らい",
+          "くる"
+        ]
+      }
+    ],
+    "can_do_goal": "Include yourself or others with も and state institutional affiliation with の.",
+    "estimated_minutes": 4,
+    "lesson_template": [
+      "short_burmese_contrast",
+      "recognition",
+      "fill_in",
+      "production_reorder",
+      "mixed_review",
+      "mini_quiz"
+    ],
+    "question_blueprint_ids": [
+      "bp_U1_L03_rec",
+      "bp_U1_L03_fill",
+      "bp_U1_L03_prod",
+      "bp_U1_L03_quiz"
+    ]
+  },
+  {
+    "id": "U1_L04",
+    "unit": "U1",
+    "title_ja": "語順と〜ね・〜よ",
+    "title_my_draft": "ဂျပန်ဝါကျတည်ဆောက်ပုံနှင့် 〜ね / 〜よ",
+    "grammar_tags": [
+      "japanese_word_order_sov",
+      "sentence_final_particles_ne_yo"
+    ],
+    "vocab": [
+      {
+        "ja": "名前",
+        "reading": "なまえ",
+        "my": "နာမည်",
+        "pos": "noun"
+      },
+      {
+        "ja": "[お]国",
+        "reading": "[お]くに",
+        "my": "နိုင်ငံ / ဇာတိမြေ",
+        "pos": "noun"
+      },
+      {
+        "ja": "会社",
+        "reading": "かいしゃ",
+        "my": "ကုမ္ပဏီ",
+        "pos": "noun"
+      },
+      {
+        "ja": "日本語",
+        "reading": "にほんご",
+        "my": "ဂျပန်စာ",
+        "pos": "noun"
+      },
+      {
+        "ja": "英語",
+        "reading": "えいご",
+        "my": "အင်္ဂလိပ်စာ",
+        "pos": "noun"
+      },
+      {
+        "ja": "そう",
+        "reading": "そう",
+        "my": "အဲဒီလို",
+        "pos": "other"
+      },
+      {
+        "ja": "わかりました",
+        "reading": "わかりました",
+        "my": "နားလည်ပါပြီ",
+        "pos": "verb"
+      },
+      {
+        "ja": "[どうも] ありがとう [ございます]",
+        "reading": "どうもありがとうございます",
+        "my": "ကျေးဇူးတင်ပါတယ်",
+        "pos": "other"
+      },
+      {
+        "ja": "こちらは〜さんです",
+        "reading": "こちらは〜さんです",
+        "my": "ဒီဘက်က 〜 ပါ",
+        "pos": "other"
+      },
+      {
+        "ja": "インド",
+        "reading": "インド",
+        "my": "အိန္ဒိယ",
+        "pos": "noun"
+      },
+      {
+        "ja": "インドネシア",
+        "reading": "インドネシア",
+        "my": "အင်ဒိုနီးရှား",
+        "pos": "noun"
+      }
+    ],
+    "kanji": [
+      {
+        "char": "語",
+        "readings": [
+          "ご"
+        ]
+      }
+    ],
+    "can_do_goal": "Reinforce SOV word order and use sentence-final particles ね and よ naturally.",
+    "estimated_minutes": 4,
+    "lesson_template": [
+      "short_burmese_contrast",
+      "recognition",
+      "fill_in",
+      "production_reorder",
+      "mixed_review",
+      "mini_quiz"
+    ],
+    "question_blueprint_ids": [
+      "bp_U1_L04_rec",
+      "bp_U1_L04_fill",
+      "bp_U1_L04_prod",
+      "bp_U1_L04_quiz"
+    ]
+  },
+  {
+    "id": "U2_L01",
+    "unit": "U2",
+    "title_ja": "これ・それ・あれ",
+    "title_my_draft": "ဒါ၊ အဲဒါ၊ ဟိုဟာ ညွှန်ပြနာမ်စားများ",
+    "grammar_tags": [
+      "demonstrative_pronouns_kore_sore_are",
+      "affirming_denying_noun_predicates"
+    ],
+    "vocab": [
+      {
+        "ja": "これ",
+        "reading": "これ",
+        "my": "ဒီဟာ (ပြောသူအနီး)",
+        "pos": "noun"
+      },
+      {
+        "ja": "それ",
+        "reading": "それ",
+        "my": "အဲဒါ (နာသူအနီးရှိအရာ)",
+        "pos": "noun"
+      },
+      {
+        "ja": "あれ",
+        "reading": "あれ",
+        "my": "ဟိုဟာ (နှစ်ဦးစလုံးနှင့်ဝေး)",
+        "pos": "noun"
+      },
+      {
+        "ja": "どれ",
+        "reading": "どれ",
+        "my": "ဘယ်ဟာလဲ",
+        "pos": "noun"
+      },
+      {
+        "ja": "本屋",
+        "reading": "ほんや",
+        "my": "စာအုပ်ဆိုင်",
+        "pos": "noun"
+      },
+      {
+        "ja": "辞書",
+        "reading": "じしょ",
+        "my": "အဘိဓာန်",
+        "pos": "noun"
+      },
+      {
+        "ja": "時計",
+        "reading": "とけい",
+        "my": "နာရီ",
+        "pos": "noun"
+      },
+      {
+        "ja": "ドイツ",
+        "reading": "ドイツ",
+        "my": "ဂျာမနီ",
+        "pos": "noun"
+      },
+      {
+        "ja": "ブラジル",
+        "reading": "ブラジル",
+        "my": "ဘရာဇီး",
+        "pos": "noun"
+      },
+      {
+        "ja": "この〜",
+        "reading": "この〜",
+        "my": "ဒီ〜",
+        "pos": "other"
+      },
+      {
+        "ja": "その〜",
+        "reading": "その〜",
+        "my": "အဲဒီ〜",
+        "pos": "other"
+      }
+    ],
+    "kanji": [
+      {
+        "char": "屋",
+        "readings": [
+          "や"
+        ]
+      },
+      {
+        "char": "書",
+        "readings": [
+          "しょ",
+          "か",
+          "かき",
+          "かく"
+        ]
+      },
+      {
+        "char": "時",
+        "readings": [
+          "と",
+          "じ",
+          "とき"
+        ]
+      }
+    ],
+    "can_do_goal": "Identify everyday objects near the speaker, listener, or away from both.",
+    "estimated_minutes": 4,
+    "lesson_template": [
+      "short_burmese_contrast",
+      "recognition",
+      "fill_in",
+      "production_reorder",
+      "mixed_review",
+      "mini_quiz"
+    ],
+    "question_blueprint_ids": [
+      "bp_U2_L01_rec",
+      "bp_U2_L01_fill",
+      "bp_U2_L01_prod",
+      "bp_U2_L01_quiz"
+    ]
+  },
+  {
+    "id": "U2_L02",
+    "unit": "U2",
+    "title_ja": "この〜・だれの〜",
+    "title_my_draft": "ဒီ/အဲဒီ/ဟို 〜 နှင့် ဘယ်သူ့ပစ္စည်းလဲ မေးခြင်း",
+    "grammar_tags": [
+      "demonstrative_determiners_kono_sono_ano",
+      "noun_modifier_no_content_possession"
+    ],
+    "vocab": [
+      {
+        "ja": "この間",
+        "reading": "このあいだ",
+        "my": "ဟိုတလောက",
+        "pos": "noun"
+      },
+      {
+        "ja": "あの〜",
+        "reading": "あの〜",
+        "my": "ဟို〜",
+        "pos": "other"
+      },
+      {
+        "ja": "どの〜",
+        "reading": "どの〜",
+        "my": "ဘယ်〜လဲ",
+        "pos": "other"
+      },
+      {
+        "ja": "鉛筆",
+        "reading": "えんぴつ",
+        "my": "ခဲတံ",
+        "pos": "noun"
+      },
+      {
+        "ja": "ボールペン",
+        "reading": "ボールペン",
+        "my": "ဘောပင်",
+        "pos": "noun"
+      },
+      {
+        "ja": "新聞",
+        "reading": "しんぶん",
+        "my": "သတင်းစာ",
+        "pos": "noun"
+      },
+      {
+        "ja": "手帳",
+        "reading": "てちょう",
+        "my": "အိတ်ဆောင်မှတ်စု",
+        "pos": "noun"
+      },
+      {
+        "ja": "名刺",
+        "reading": "めいし",
+        "my": "လိပ်စာကတ်",
+        "pos": "noun"
+      },
+      {
+        "ja": "カード",
+        "reading": "カード",
+        "my": "(ခရက်ဒစ်) ကတ်",
+        "pos": "noun"
+      },
+      {
+        "ja": "シャープペンシル",
+        "reading": "シャープペンシル",
+        "my": "ခဲဆံဘောပင်",
+        "pos": "noun"
+      },
+      {
+        "ja": "かぎ",
+        "reading": "かぎ",
+        "my": "သော့",
+        "pos": "noun"
+      }
+    ],
+    "kanji": [
+      {
+        "char": "間",
+        "readings": [
+          "かん",
+          "あいだ",
+          "かん／あいだ"
+        ]
+      },
+      {
+        "char": "新",
+        "readings": [
+          "しん",
+          "あたら",
+          "あたらしい"
+        ]
+      },
+      {
+        "char": "聞",
+        "readings": [
+          "ぶん",
+          "き",
+          "きく"
+        ]
+      },
+      {
+        "char": "手",
+        "readings": [
+          "て"
+        ]
+      }
+    ],
+    "can_do_goal": "Modify nouns with この/その/あの/どの and ask or state who owns an item.",
+    "estimated_minutes": 4,
+    "lesson_template": [
+      "short_burmese_contrast",
+      "recognition",
+      "fill_in",
+      "production_reorder",
+      "mixed_review",
+      "mini_quiz"
+    ],
+    "question_blueprint_ids": [
+      "bp_U2_L02_rec",
+      "bp_U2_L02_fill",
+      "bp_U2_L02_prod",
+      "bp_U2_L02_quiz"
+    ]
+  },
+  {
+    "id": "U2_L03",
+    "unit": "U2",
+    "title_ja": "ここ・そこ・あそこ",
+    "title_my_draft": "ဒီနေရာ၊ အဲဒီနေရာ၊ ဟိုနေရာ",
+    "grammar_tags": [
+      "demonstrative_places_koko_soko_asoko",
+      "location_copula_noun_wa_place_desu"
+    ],
+    "vocab": [
+      {
+        "ja": "ここ",
+        "reading": "ここ",
+        "my": "ဒီနေရာ",
+        "pos": "noun"
+      },
+      {
+        "ja": "そこ",
+        "reading": "そこ",
+        "my": "အဲဒီနေရာ",
+        "pos": "noun"
+      },
+      {
+        "ja": "あそこ",
+        "reading": "あそこ",
+        "my": "ဟိုနေရာ",
+        "pos": "noun"
+      },
+      {
+        "ja": "教室",
+        "reading": "きょうしつ",
+        "my": "စာသင်ခန်း",
+        "pos": "noun"
+      },
+      {
+        "ja": "食堂",
+        "reading": "しょくどう",
+        "my": "ထမင်းစားဆောင် / ကန်တင်း",
+        "pos": "noun"
+      },
+      {
+        "ja": "事務所",
+        "reading": "じむしょ",
+        "my": "ရုံးခန်း",
+        "pos": "noun"
+      },
+      {
+        "ja": "会議室",
+        "reading": "かいぎしつ",
+        "my": "အစည်းအဝေးခန်း",
+        "pos": "noun"
+      },
+      {
+        "ja": "受付",
+        "reading": "うけつけ",
+        "my": "ဧည့်ကြိုကောင်တာ",
+        "pos": "noun"
+      },
+      {
+        "ja": "ロビー",
+        "reading": "ロビー",
+        "my": "နားနေခန်း",
+        "pos": "noun"
+      },
+      {
+        "ja": "部屋",
+        "reading": "へや",
+        "my": "အခန်း",
+        "pos": "noun"
+      }
+    ],
+    "kanji": [
+      {
+        "char": "食",
+        "readings": [
+          "しょく",
+          "た",
+          "たべる"
+        ]
+      },
+      {
+        "char": "部",
+        "readings": [
+          "へ",
+          "ぶ"
+        ]
+      }
+    ],
+    "can_do_goal": "State where people, rooms, and facilities are located.",
+    "estimated_minutes": 4,
+    "lesson_template": [
+      "short_burmese_contrast",
+      "recognition",
+      "fill_in",
+      "production_reorder",
+      "mixed_review",
+      "mini_quiz"
+    ],
+    "question_blueprint_ids": [
+      "bp_U2_L03_rec",
+      "bp_U2_L03_fill",
+      "bp_U2_L03_prod",
+      "bp_U2_L03_quiz"
+    ]
+  },
+  {
+    "id": "U2_L04",
+    "unit": "U2",
+    "title_ja": "どこ・どちら・だれの",
+    "title_my_draft": "ဘယ်နေရာ/ဘယ်ဘက်နှင့် ပိုင်ဆိုင်မှုမေးခွန်း",
+    "grammar_tags": [
+      "interrogative_place_doko_dochira",
+      "question_word_dare_no"
+    ],
+    "vocab": [
+      {
+        "ja": "どこ",
+        "reading": "どこ",
+        "my": "ဘယ်နေရာ",
+        "pos": "noun"
+      },
+      {
+        "ja": "こちらこそ [どうぞ] よろしく",
+        "reading": "こちらこそどうぞよろしく",
+        "my": "ကျွန်တော့်/ကျွန်မဘက်ကလည်း ရင်းရင်းနှီးနှီးရှိချင်ပါတယ်",
+        "pos": "other"
+      },
+      {
+        "ja": "そちら",
+        "reading": "そちら",
+        "my": "အဲဒီဘက် (`そこ` ၏ယဉ်ကျေးသောအသုံး)",
+        "pos": "noun"
+      },
+      {
+        "ja": "あちら",
+        "reading": "あちら",
+        "my": "ဟိုဘက် (`あそこ` ၏ယဉ်ကျေးသောအသုံး)",
+        "pos": "noun"
+      },
+      {
+        "ja": "どちら",
+        "reading": "どちら",
+        "my": "ဘယ်ဘက်လဲ / ဘယ်တစ်ခုလဲ",
+        "pos": "noun"
+      },
+      {
+        "ja": "階段",
+        "reading": "かいだん",
+        "my": "လှေကား",
+        "pos": "noun"
+      },
+      {
+        "ja": "エレベーター",
+        "reading": "エレベーター",
+        "my": "ဓာတ်လှေကား",
+        "pos": "noun"
+      },
+      {
+        "ja": "自動販売機",
+        "reading": "じどうはんばいき",
+        "my": "အလိုအလျောက်ဈေးရောင်းစက်",
+        "pos": "noun"
+      },
+      {
+        "ja": "電話します",
+        "reading": "でんわします",
+        "my": "ဖုန်းဆက်သည်",
+        "pos": "verb"
+      },
+      {
+        "ja": "CD",
+        "reading": "シーディー",
+        "my": "စီဒီ",
+        "pos": "noun"
+      },
+      {
+        "ja": "ラジオ",
+        "reading": "ラジオ",
+        "my": "ရေဒီယို",
+        "pos": "noun"
+      }
+    ],
+    "kanji": [
+      {
+        "char": "電",
+        "readings": [
+          "でん"
+        ]
+      },
+      {
+        "char": "話",
+        "readings": [
+          "わ",
+          "はな",
+          "はなし",
+          "はなす／はなし"
+        ]
+      }
+    ],
+    "can_do_goal": "Ask polite location questions with どこ/どちら and ownership questions with だれの.",
+    "estimated_minutes": 4,
+    "lesson_template": [
+      "short_burmese_contrast",
+      "recognition",
+      "fill_in",
+      "production_reorder",
+      "mixed_review",
+      "mini_quiz"
+    ],
+    "question_blueprint_ids": [
+      "bp_U2_L04_rec",
+      "bp_U2_L04_fill",
+      "bp_U2_L04_prod",
+      "bp_U2_L04_quiz"
+    ]
+  },
+  {
+    "id": "U2_L05",
+    "unit": "U2",
+    "title_ja": "数（１〜１０,０００）",
+    "title_my_draft": "အခြေခံဂဏန်းများ (၁ မှ ၁၀,၀၀၀)",
+    "grammar_tags": [
+      "numbers_basic"
+    ],
+    "vocab": [
+      {
+        "ja": "一人で",
+        "reading": "ひとりで",
+        "my": "တစ်ယောက်တည်း",
+        "pos": "other"
+      },
+      {
+        "ja": "二日",
+        "reading": "ふつか",
+        "my": "၂ ရက်နေ့ / ၂ ရက်",
+        "pos": "noun"
+      },
+      {
+        "ja": "三日",
+        "reading": "みっか",
+        "my": "၃ ရက်နေ့ / ၃ ရက်",
+        "pos": "noun"
+      },
+      {
+        "ja": "四日",
+        "reading": "よっか",
+        "my": "၄ ရက်နေ့ / ၄ ရက်",
+        "pos": "noun"
+      },
+      {
+        "ja": "五日",
+        "reading": "いつか",
+        "my": "၅ ရက်နေ့ / ၅ ရက်",
+        "pos": "noun"
+      },
+      {
+        "ja": "六日",
+        "reading": "むいか",
+        "my": "၆ ရက်နေ့ / ၆ ရက်",
+        "pos": "noun"
+      },
+      {
+        "ja": "七日",
+        "reading": "なのか",
+        "my": "၇ ရက်နေ့ / ၇ ရက်",
+        "pos": "noun"
+      },
+      {
+        "ja": "八日",
+        "reading": "ようか",
+        "my": "၈ ရက်နေ့ / ၈ ရက်",
+        "pos": "noun"
+      },
+      {
+        "ja": "九日",
+        "reading": "ここのか",
+        "my": "၉ ရက်နေ့ / ၉ ရက်",
+        "pos": "noun"
+      },
+      {
+        "ja": "十日",
+        "reading": "とおか",
+        "my": "၁၀ ရက်နေ့ / ၁၀ ရက်",
+        "pos": "noun"
+      },
+      {
+        "ja": "百",
+        "reading": "ひゃく",
+        "my": "တစ်ရာ၊ ရာ",
+        "pos": "noun"
+      },
+      {
+        "ja": "千",
+        "reading": "せん",
+        "my": "တစ်ထောင်၊ ထောင်",
+        "pos": "noun"
+      }
+    ],
+    "kanji": [
+      {
+        "char": "一",
+        "readings": [
+          "ひと",
+          "いち",
+          "いっ"
+        ]
+      },
+      {
+        "char": "二",
+        "readings": [
+          "ふた",
+          "に"
+        ]
+      },
+      {
+        "char": "三",
+        "readings": [
+          "みっ",
+          "さん"
+        ]
+      },
+      {
+        "char": "四",
+        "readings": [
+          "よっ",
+          "よん",
+          "し"
+        ]
+      },
+      {
+        "char": "五",
+        "readings": [
+          "いつ",
+          "ご"
+        ]
+      },
+      {
+        "char": "六",
+        "readings": [
+          "むっ",
+          "ろく"
+        ]
+      },
+      {
+        "char": "七",
+        "readings": [
+          "なな",
+          "しち"
+        ]
+      },
+      {
+        "char": "八",
+        "readings": [
+          "やっ",
+          "はち"
+        ]
+      },
+      {
+        "char": "九",
+        "readings": [
+          "ここの",
+          "きゅう",
+          "く"
+        ]
+      },
+      {
+        "char": "十",
+        "readings": [
+          "とお",
+          "じゅう"
+        ]
+      },
+      {
+        "char": "百",
+        "readings": [
+          "ひゃく"
+        ]
+      },
+      {
+        "char": "千",
+        "readings": [
+          "せん"
+        ]
+      }
+    ],
+    "can_do_goal": "Read and count numbers from 1 to 10,000 including irregular hundred/thousand sound shifts.",
+    "estimated_minutes": 5,
+    "lesson_template": [
+      "short_burmese_contrast",
+      "recognition",
+      "fill_in",
+      "production_reorder",
+      "mixed_review",
+      "mini_quiz"
+    ],
+    "question_blueprint_ids": [
+      "bp_U2_L05_rec",
+      "bp_U2_L05_fill",
+      "bp_U2_L05_prod",
+      "bp_U2_L05_quiz"
+    ]
+  },
+  {
+    "id": "U2_L06",
+    "unit": "U2",
+    "title_ja": "いくらですか・〜をください",
+    "title_my_draft": "ဈေးနှုန်းမေးခြင်းနှင့် ပစ္စည်းဝယ်ခြင်း",
+    "grammar_tags": [
+      "price_question_ikura_desu_ka",
+      "noun_modifier_no_origin_brand"
+    ],
+    "vocab": [
+      {
+        "ja": "いくら",
+        "reading": "いくら",
+        "my": "ဘယ်လောက်လဲ (ဈေးနှုန်း)",
+        "pos": "noun"
+      },
+      {
+        "ja": "〜円",
+        "reading": "〜えん",
+        "my": "〜ယန်း",
+        "pos": "counter"
+      },
+      {
+        "ja": "デパート",
+        "reading": "デパート",
+        "my": "ကုန်တိုက်",
+        "pos": "noun"
+      },
+      {
+        "ja": "靴",
+        "reading": "くつ",
+        "my": "ဖိနပ်",
+        "pos": "noun"
+      },
+      {
+        "ja": "ワイン",
+        "reading": "ワイン",
+        "my": "ဝိုင်အရက်",
+        "pos": "noun"
+      },
+      {
+        "ja": "地図",
+        "reading": "ちず",
+        "my": "မြေပုံ",
+        "pos": "noun"
+      },
+      {
+        "ja": "[〜を] 見せてください",
+        "reading": "[〜を] みせてください",
+        "my": "[〜ကို] ပြပေးပါ",
+        "pos": "other"
+      },
+      {
+        "ja": "コンピューター",
+        "reading": "コンピューター",
+        "my": "ကွန်ပျူတာ",
+        "pos": "noun"
+      },
+      {
+        "ja": "机",
+        "reading": "つくえ",
+        "my": "စာရေးစားပွဲ",
+        "pos": "noun"
+      },
+      {
+        "ja": "チョコレート",
+        "reading": "チョコレート",
+        "my": "ချော့ကလက်",
+        "pos": "noun"
+      },
+      {
+        "ja": "[お]土産",
+        "reading": "[お]みやげ",
+        "my": "အပြန်လက်ဆောင်၊ အမှတ်တရလက်ဆောင်",
+        "pos": "noun"
+      }
+    ],
+    "kanji": [
+      {
+        "char": "円",
+        "readings": [
+          "えん"
+        ]
+      },
+      {
+        "char": "見",
+        "readings": [
+          "み",
+          "けん",
+          "みる"
+        ]
+      },
+      {
+        "char": "土",
+        "readings": [
+          "みや",
+          "ど"
+        ]
+      }
+    ],
+    "can_do_goal": "Ask prices with いくらですか, state product origins, and buy an item with 〜をください.",
+    "estimated_minutes": 5,
+    "lesson_template": [
+      "short_burmese_contrast",
+      "recognition",
+      "fill_in",
+      "production_reorder",
+      "mixed_review",
+      "mini_quiz"
+    ],
+    "question_blueprint_ids": [
+      "bp_U2_L06_rec",
+      "bp_U2_L06_fill",
+      "bp_U2_L06_prod",
+      "bp_U2_L06_quiz"
+    ]
+  },
+  {
+    "id": "U2_L07",
+    "unit": "U2",
+    "title_ja": "〜ですか、〜ですか・お〜",
+    "title_my_draft": "ရွေးချယ်မေးခွန်းနှင့် ယဉ်ကျေးသော お〜",
+    "grammar_tags": [
+      "alternative_questions_ka_ka",
+      "honorific_prefix_o"
+    ],
+    "vocab": [
+      {
+        "ja": "お酒",
+        "reading": "おさけ",
+        "my": "အရက် / ဂျပန်ဆာကေး",
+        "pos": "noun"
+      },
+      {
+        "ja": "お茶",
+        "reading": "おちゃ",
+        "my": "လက်ဖက်ရည်ကြမ်း၊ ရေနွေးကြမ်း",
+        "pos": "noun"
+      },
+      {
+        "ja": "すみません",
+        "reading": "すみません",
+        "my": "တစ်ဆိတ်လောက် (တစ်စုံတစ်ဦးကိုခေါ်ရာတွင်သုံး)",
+        "pos": "other"
+      },
+      {
+        "ja": "いらっしゃいませ",
+        "reading": "いらっしゃいませ",
+        "my": "ကြိုဆိုပါတယ် (ဆိုင်ရှင်နှုတ်ခွန်းဆက်)",
+        "pos": "other"
+      },
+      {
+        "ja": "どうも",
+        "reading": "どうも",
+        "my": "ကျေးဇူးတင်ပါတယ်",
+        "pos": "other"
+      },
+      {
+        "ja": "じゃあ",
+        "reading": "じゃあ",
+        "my": "ဒါဆိုရင်",
+        "pos": "other"
+      },
+      {
+        "ja": "〜語",
+        "reading": "〜ご",
+        "my": "〜ဘာသာ",
+        "pos": "other"
+      },
+      {
+        "ja": "何",
+        "reading": "なん",
+        "my": "ဘာ၊ ဘယ်ဟာ",
+        "pos": "noun"
+      },
+      {
+        "ja": "あのう",
+        "reading": "あのう",
+        "my": "ဟိုလေ... / အဲဒါက...",
+        "pos": "other"
+      },
+      {
+        "ja": "えっ",
+        "reading": "えっ",
+        "my": "ဟင် (မထင်မှတ်ထားသောအရာကိုကြားရသည့်အခါ)",
+        "pos": "other"
+      },
+      {
+        "ja": "どうぞ",
+        "reading": "どうぞ",
+        "my": "ယူပါ၊ လက်ခံပါ",
+        "pos": "other"
+      }
+    ],
+    "kanji": [],
+    "can_do_goal": "Ask either-or questions and use polite お-prefixes in shopping conversations.",
+    "estimated_minutes": 4,
+    "lesson_template": [
+      "short_burmese_contrast",
+      "recognition",
+      "fill_in",
+      "production_reorder",
+      "mixed_review",
+      "mini_quiz"
+    ],
+    "question_blueprint_ids": [
+      "bp_U2_L07_rec",
+      "bp_U2_L07_fill",
+      "bp_U2_L07_prod",
+      "bp_U2_L07_quiz"
+    ]
+  },
+  {
+    "id": "U3_L01",
+    "unit": "U3",
+    "title_ja": "いま何時ですか・から〜まで",
+    "title_my_draft": "အခု ဘယ်နှနာရီရှိပြီလဲ (〜から〜まで)",
+    "grammar_tags": [
+      "telling_time_ima_ji_fun_desu",
+      "range_particles_kara_made"
+    ],
+    "vocab": [
+      {
+        "ja": "今",
+        "reading": "いま",
+        "my": "ယခု",
+        "pos": "noun"
+      },
+      {
+        "ja": "何時",
+        "reading": "なんじ",
+        "my": "ဘယ်နှနာရီ",
+        "pos": "other"
+      },
+      {
+        "ja": "〜分",
+        "reading": "〜ふん（〜ぷん）",
+        "my": "〜မိနစ်",
+        "pos": "counter"
+      },
+      {
+        "ja": "半",
+        "reading": "はん",
+        "my": "ခွဲ၊ တစ်ဝက်",
+        "pos": "noun"
+      },
+      {
+        "ja": "午前",
+        "reading": "ごぜん",
+        "my": "နံနက်ပိုင်း (AM)",
+        "pos": "noun"
+      },
+      {
+        "ja": "午後",
+        "reading": "ごご",
+        "my": "မွန်းလွဲပိုင်း (PM)",
+        "pos": "noun"
+      },
+      {
+        "ja": "毎朝",
+        "reading": "まいあさ",
+        "my": "မနက်တိုင်း",
+        "pos": "noun"
+      },
+      {
+        "ja": "昼休み",
+        "reading": "ひるやすみ",
+        "my": "နေ့ခင်းနားချိန်",
+        "pos": "noun"
+      },
+      {
+        "ja": "晩（夜）",
+        "reading": "ばん（よる）",
+        "my": "ည",
+        "pos": "noun"
+      },
+      {
+        "ja": "夜",
+        "reading": "よる",
+        "my": "ည",
+        "pos": "noun"
+      }
+    ],
+    "kanji": [
+      {
+        "char": "今",
+        "readings": [
+          "いま",
+          "こん"
+        ]
+      },
+      {
+        "char": "分",
+        "readings": [
+          "ふん",
+          "ぷん",
+          "ぶん",
+          "わかる"
+        ]
+      },
+      {
+        "char": "半",
+        "readings": [
+          "はん"
+        ]
+      },
+      {
+        "char": "午",
+        "readings": [
+          "ご"
+        ]
+      },
+      {
+        "char": "後",
+        "readings": [
+          "ご",
+          "ご／うしろ"
+        ]
+      },
+      {
+        "char": "毎",
+        "readings": [
+          "まい"
+        ]
+      },
+      {
+        "char": "休",
+        "readings": [
+          "やす",
+          "やすむ"
+        ]
+      }
+    ],
+    "can_do_goal": "Tell hours and minutes and state opening or working hours with から〜まで.",
+    "estimated_minutes": 5,
+    "lesson_template": [
+      "short_burmese_contrast",
+      "recognition",
+      "fill_in",
+      "production_reorder",
+      "mixed_review",
+      "mini_quiz"
+    ],
+    "question_blueprint_ids": [
+      "bp_U3_L01_rec",
+      "bp_U3_L01_fill",
+      "bp_U3_L01_prod",
+      "bp_U3_L01_quiz"
+    ]
+  },
+  {
+    "id": "U3_L02",
+    "unit": "U3",
+    "title_ja": "月と曜日・〜と〜",
+    "title_my_draft": "လအမည်များ၊ နေ့ရက်များနှင့်「〜と〜」",
+    "grammar_tags": [
+      "months_and_dates_gatsu_nichi",
+      "noun_conjunction_particle_to"
+    ],
+    "vocab": [
+      {
+        "ja": "一月",
+        "reading": "いちがつ",
+        "my": "ဇန်နဝါရီလ (၁ လပိုင်း)",
+        "pos": "noun"
+      },
+      {
+        "ja": "二月",
+        "reading": "にがつ",
+        "my": "ဖေဖော်ဝါရီလ (၂ လပိုင်း)",
+        "pos": "noun"
+      },
+      {
+        "ja": "三月",
+        "reading": "さんがつ",
+        "my": "မတ်လ (၃ လပိုင်း)",
+        "pos": "noun"
+      },
+      {
+        "ja": "四月",
+        "reading": "しがつ",
+        "my": "ဧပြီလ (၄ လပိုင်း)",
+        "pos": "noun"
+      },
+      {
+        "ja": "五月",
+        "reading": "ごがつ",
+        "my": "မေလ (၅ လပိုင်း)",
+        "pos": "noun"
+      },
+      {
+        "ja": "六月",
+        "reading": "ろくがつ",
+        "my": "ဇွန်လ (၆ လပိုင်း)",
+        "pos": "noun"
+      },
+      {
+        "ja": "七月",
+        "reading": "しちがつ",
+        "my": "ဇူလိုင်လ (၇ လပိုင်း)",
+        "pos": "noun"
+      },
+      {
+        "ja": "八月",
+        "reading": "はちがつ",
+        "my": "ဩဂုတ်လ (၈ လပိုင်း)",
+        "pos": "noun"
+      },
+      {
+        "ja": "九月",
+        "reading": "くがつ",
+        "my": "စက်တင်ဘာလ (၉ လပိုင်း)",
+        "pos": "noun"
+      },
+      {
+        "ja": "十月",
+        "reading": "じゅうがつ",
+        "my": "အောက်တိုဘာလ (၁၀ လပိုင်း)",
+        "pos": "noun"
+      },
+      {
+        "ja": "十一月",
+        "reading": "じゅういちがつ",
+        "my": "နိုဝင်ဘာလ (၁၁ လပိုင်း)",
+        "pos": "noun"
+      },
+      {
+        "ja": "十二月",
+        "reading": "じゅうにがつ",
+        "my": "ဒီဇင်ဘာလ (၁၂ လပိုင်း)",
+        "pos": "noun"
+      }
+    ],
+    "kanji": [
+      {
+        "char": "月",
+        "readings": [
+          "げつ",
+          "がつ",
+          "つき"
+        ]
+      }
+    ],
+    "can_do_goal": "Name all 12 months and join nouns with と.",
+    "estimated_minutes": 5,
+    "lesson_template": [
+      "short_burmese_contrast",
+      "recognition",
+      "fill_in",
+      "production_reorder",
+      "mixed_review",
+      "mini_quiz"
+    ],
+    "question_blueprint_ids": [
+      "bp_U3_L02_rec",
+      "bp_U3_L02_fill",
+      "bp_U3_L02_prod",
+      "bp_U3_L02_quiz"
+    ]
+  },
+  {
+    "id": "U3_L03",
+    "unit": "U3",
+    "title_ja": "動詞のます形（現在・過去・否定）",
+    "title_my_draft": "ကြိယာ ます ပုံစံ ၄ မျိုး",
+    "grammar_tags": [
+      "polite_verb_conjugation_masu_tenses"
+    ],
+    "vocab": [
+      {
+        "ja": "起きます",
+        "reading": "おきます",
+        "my": "အိပ်ရာထသည်",
+        "pos": "verb"
+      },
+      {
+        "ja": "寝ます",
+        "reading": "ねます",
+        "my": "အိပ်သည်",
+        "pos": "verb"
+      },
+      {
+        "ja": "働きます",
+        "reading": "はたらきます",
+        "my": "အလုပ်လုပ်သည်",
+        "pos": "verb"
+      },
+      {
+        "ja": "休みます",
+        "reading": "やすみます",
+        "my": "အနားယူသည်၊ အားလပ်ရက်ယူသည် / [ကုမ္ပဏီ/အလုပ်] နားသည်၊ ခွင့်ယူသည်",
+        "pos": "verb"
+      },
+      {
+        "ja": "勉強します",
+        "reading": "べんきょうします",
+        "my": "လေ့လာသည်၊ ဆည်းပူးသည်",
+        "pos": "verb"
+      },
+      {
+        "ja": "終わります",
+        "reading": "おわります",
+        "my": "ပြီးဆုံးသည်",
+        "pos": "verb"
+      },
+      {
+        "ja": "毎日",
+        "reading": "まいにち",
+        "my": "နေ့တိုင်း",
+        "pos": "noun"
+      },
+      {
+        "ja": "けさ",
+        "reading": "けさ",
+        "my": "ဒီနေ့မနက်",
+        "pos": "noun"
+      },
+      {
+        "ja": "きのう",
+        "reading": "きのう",
+        "my": "မနေ့က",
+        "pos": "noun"
+      },
+      {
+        "ja": "あした",
+        "reading": "あした",
+        "my": "မနက်ဖြန်",
+        "pos": "noun"
+      }
+    ],
+    "kanji": [],
+    "can_do_goal": "Conjugate polite verbs across non-past, negative, past, and past-negative.",
+    "estimated_minutes": 6,
+    "lesson_template": [
+      "short_burmese_contrast",
+      "recognition",
+      "fill_in",
+      "production_reorder",
+      "mixed_review",
+      "mini_quiz"
+    ],
+    "question_blueprint_ids": [
+      "bp_U3_L03_rec",
+      "bp_U3_L03_fill",
+      "bp_U3_L03_prod",
+      "bp_U3_L03_quiz"
+    ]
+  },
+  {
+    "id": "U3_L04",
+    "unit": "U3",
+    "title_ja": "時間のに・いつ",
+    "title_my_draft": "အချိန်ပြ「に」နှင့်「いつ」",
+    "grammar_tags": [
+      "time_particle_ni_with_verbs",
+      "interrogative_time_itsu"
+    ],
+    "vocab": [
+      {
+        "ja": "いつ",
+        "reading": "いつ",
+        "my": "ဘယ်တော့လဲ",
+        "pos": "noun"
+      },
+      {
+        "ja": "月曜日",
+        "reading": "げつようび",
+        "my": "တနင်္လာနေ့",
+        "pos": "noun"
+      },
+      {
+        "ja": "火曜日",
+        "reading": "かようび",
+        "my": "အင်္ဂါနေ့",
+        "pos": "noun"
+      },
+      {
+        "ja": "水曜日",
+        "reading": "すいようび",
+        "my": "ဗုဒ္ဓဟူးနေ့",
+        "pos": "noun"
+      },
+      {
+        "ja": "木曜日",
+        "reading": "もくようび",
+        "my": "ကြာသပတေးနေ့",
+        "pos": "noun"
+      },
+      {
+        "ja": "金曜日",
+        "reading": "きんようび",
+        "my": "သောကြာနေ့",
+        "pos": "noun"
+      },
+      {
+        "ja": "土曜日",
+        "reading": "どようび",
+        "my": "စနေနေ့",
+        "pos": "noun"
+      },
+      {
+        "ja": "日曜日",
+        "reading": "にちようび",
+        "my": "တနင်္ဂနွေနေ့",
+        "pos": "noun"
+      },
+      {
+        "ja": "誕生日",
+        "reading": "たんじょうび",
+        "my": "မွေးနေ့",
+        "pos": "noun"
+      },
+      {
+        "ja": "試験",
+        "reading": "しけん",
+        "my": "စာမေးပွဲ",
+        "pos": "noun"
+      }
+    ],
+    "kanji": [
+      {
+        "char": "火",
+        "readings": [
+          "か"
+        ]
+      },
+      {
+        "char": "水",
+        "readings": [
+          "すい",
+          "みず"
+        ]
+      },
+      {
+        "char": "木",
+        "readings": [
+          "もく",
+          "き"
+        ]
+      },
+      {
+        "char": "金",
+        "readings": [
+          "きん",
+          "かね"
+        ]
+      }
+    ],
+    "can_do_goal": "Mark specific times with に and ask when events occur using いつ.",
+    "estimated_minutes": 4,
+    "lesson_template": [
+      "short_burmese_contrast",
+      "recognition",
+      "fill_in",
+      "production_reorder",
+      "mixed_review",
+      "mini_quiz"
+    ],
+    "question_blueprint_ids": [
+      "bp_U3_L04_rec",
+      "bp_U3_L04_fill",
+      "bp_U3_L04_prod",
+      "bp_U3_L04_quiz"
+    ]
+  },
+  {
+    "id": "U3_L05",
+    "unit": "U3",
+    "title_ja": "行きます・来ます・帰ります",
+    "title_my_draft": "သွားလာခြင်း「へ」နှင့် ယာဉ်「で」",
+    "grammar_tags": [
+      "destination_particle_e_motion_verbs",
+      "means_of_transport_particle_de"
+    ],
+    "vocab": [
+      {
+        "ja": "行きます",
+        "reading": "いきます",
+        "my": "သွားသည်",
+        "pos": "verb"
+      },
+      {
+        "ja": "来ます",
+        "reading": "きます",
+        "my": "လာသည်",
+        "pos": "verb"
+      },
+      {
+        "ja": "帰ります",
+        "reading": "かえります",
+        "my": "ပြန်သည်",
+        "pos": "verb"
+      },
+      {
+        "ja": "スーパー",
+        "reading": "スーパー",
+        "my": "စူပါမားကတ်",
+        "pos": "noun"
+      },
+      {
+        "ja": "駅",
+        "reading": "えき",
+        "my": "ဘူတာရုံ",
+        "pos": "noun"
+      },
+      {
+        "ja": "電車",
+        "reading": "でんしゃ",
+        "my": "ရထား",
+        "pos": "noun"
+      },
+      {
+        "ja": "バス停",
+        "reading": "バスてい",
+        "my": "ဘတ်စ်ကားမှတ်တိုင်",
+        "pos": "noun"
+      },
+      {
+        "ja": "地下鉄",
+        "reading": "ちかてつ",
+        "my": "မြေအောက်ရထား",
+        "pos": "noun"
+      },
+      {
+        "ja": "歩いて",
+        "reading": "あるいて",
+        "my": "လမ်းလျှောက်ပြီး",
+        "pos": "other"
+      },
+      {
+        "ja": "そうですか",
+        "reading": "そうですか",
+        "my": "ဟုတ်လား / အဲဒီလိုလား",
+        "pos": "other"
+      },
+      {
+        "ja": "違います",
+        "reading": "ちがいます",
+        "my": "မဟုတ်ဘူး၊ မှားပါတယ်",
+        "pos": "verb"
+      }
+    ],
+    "kanji": [
+      {
+        "char": "帰",
+        "readings": [
+          "かえ",
+          "かえる"
+        ]
+      },
+      {
+        "char": "駅",
+        "readings": [
+          "えき"
+        ]
+      },
+      {
+        "char": "車",
+        "readings": [
+          "くるま",
+          "しゃ"
+        ]
+      },
+      {
+        "char": "下",
+        "readings": [
+          "か",
+          "へ",
+          "した"
+        ]
+      }
+    ],
+    "can_do_goal": "State destinations with へ and means of transport with で.",
+    "estimated_minutes": 5,
+    "lesson_template": [
+      "short_burmese_contrast",
+      "recognition",
+      "fill_in",
+      "production_reorder",
+      "mixed_review",
+      "mini_quiz"
+    ],
+    "question_blueprint_ids": [
+      "bp_U3_L05_rec",
+      "bp_U3_L05_fill",
+      "bp_U3_L05_prod",
+      "bp_U3_L05_quiz"
+    ]
+  },
+  {
+    "id": "U3_L06",
+    "unit": "U3",
+    "title_ja": "だれと・何も／どこへも",
+    "title_my_draft": "အဖော်「と」နှင့် လုံးဝငြင်းဆိုမှု「〜も」",
+    "grammar_tags": [
+      "companion_particle_to",
+      "interrogative_plus_mo_total_negation"
+    ],
+    "vocab": [
+      {
+        "ja": "家族",
+        "reading": "かぞく",
+        "my": "မိသားစု",
+        "pos": "noun"
+      },
+      {
+        "ja": "一人",
+        "reading": "ひとり",
+        "my": "တစ်ယောက်",
+        "pos": "counter"
+      },
+      {
+        "ja": "彼女",
+        "reading": "かのじょ",
+        "my": "ရည်းစား (မိန်းကလေး) / သူမ",
+        "pos": "noun"
+      },
+      {
+        "ja": "彼",
+        "reading": "かれ",
+        "my": "ရည်းစား (ယောက်ျားလေး) / သူ",
+        "pos": "noun"
+      },
+      {
+        "ja": "先週",
+        "reading": "せんしゅう",
+        "my": "ပြီးခဲ့တဲ့အပတ်",
+        "pos": "noun"
+      },
+      {
+        "ja": "今週",
+        "reading": "こんしゅう",
+        "my": "ဒီအပတ်",
+        "pos": "noun"
+      },
+      {
+        "ja": "来週",
+        "reading": "らいしゅう",
+        "my": "နောက်အပတ်",
+        "pos": "noun"
+      },
+      {
+        "ja": "先月",
+        "reading": "せんげつ",
+        "my": "ပြီးခဲ့တဲ့လ",
+        "pos": "noun"
+      },
+      {
+        "ja": "今月",
+        "reading": "こんげつ",
+        "my": "ဒီလ",
+        "pos": "noun"
+      },
+      {
+        "ja": "来月",
+        "reading": "らいげつ",
+        "my": "နောက်လ",
+        "pos": "noun"
+      }
+    ],
+    "kanji": [
+      {
+        "char": "家",
+        "readings": [
+          "か",
+          "や",
+          "いえ"
+        ]
+      },
+      {
+        "char": "女",
+        "readings": [
+          "じょ",
+          "おんな"
+        ]
+      },
+      {
+        "char": "先",
+        "readings": [
+          "せん"
+        ]
+      },
+      {
+        "char": "週",
+        "readings": [
+          "しゅう"
+        ]
+      }
+    ],
+    "can_do_goal": "State who you do things with (と) and express nowhere/nothing/no one (〜も + negative).",
+    "estimated_minutes": 4,
+    "lesson_template": [
+      "short_burmese_contrast",
+      "recognition",
+      "fill_in",
+      "production_reorder",
+      "mixed_review",
+      "mini_quiz"
+    ],
+    "question_blueprint_ids": [
+      "bp_U3_L06_rec",
+      "bp_U3_L06_fill",
+      "bp_U3_L06_prod",
+      "bp_U3_L06_quiz",
+      "bp_U3_L06_reading_notice",
+      "bp_U3_L06_listening_cue"
+    ],
+    "checkpoint": "CP2_FOUNDATIONS"
+  },
+  {
+    "id": "U4_L01",
+    "unit": "U4",
+    "title_ja": "〜を食べます・〜をします",
+    "title_my_draft": "တိုက်ရိုက်ခံပုဒ်「を」နှင့်「〜をします」",
+    "grammar_tags": [
+      "direct_object_particle_o",
+      "noun_plus_shimasu_activities"
+    ],
+    "vocab": [
+      {
+        "ja": "食べます",
+        "reading": "たべます",
+        "my": "စားသည်",
+        "pos": "verb"
+      },
+      {
+        "ja": "飲みます",
+        "reading": "のみます",
+        "my": "သောက်သည် / [ဆေး] သောက်သည်",
+        "pos": "verb"
+      },
+      {
+        "ja": "吸います［たばこを〜］",
+        "reading": "すいます［たばこを〜］",
+        "my": "ဆေးလိပ်သောက်သည်",
+        "pos": "verb"
+      },
+      {
+        "ja": "見ます",
+        "reading": "みます",
+        "my": "ကြည့်သည်",
+        "pos": "verb"
+      },
+      {
+        "ja": "聞きます",
+        "reading": "ききます",
+        "my": "နားထောင်သည်၊ ကြားသည် / [ဆရာ့ကို] မေးမြန်းသည်",
+        "pos": "verb"
+      },
+      {
+        "ja": "読みます",
+        "reading": "よみます",
+        "my": "ဖတ်သည်",
+        "pos": "verb"
+      },
+      {
+        "ja": "書きます",
+        "reading": "かきます",
+        "my": "ရေးသည်၊ ပုံဆွဲသည်",
+        "pos": "verb"
+      },
+      {
+        "ja": "買います",
+        "reading": "かいます",
+        "my": "ဝယ်သည်",
+        "pos": "verb"
+      },
+      {
+        "ja": "撮ります［写真を〜］",
+        "reading": "とります［しゃしんを〜］",
+        "my": "ဓာတ်ပုံရိုက်သည်",
+        "pos": "verb"
+      },
+      {
+        "ja": "します",
+        "reading": "します",
+        "my": "လုပ်သည်၊ ပြုလုပ်သည်",
+        "pos": "verb"
+      }
+    ],
+    "kanji": [
+      {
+        "char": "飲",
+        "readings": [
+          "の",
+          "のむ"
+        ]
+      },
+      {
+        "char": "読",
+        "readings": [
+          "よ",
+          "よむ"
+        ]
+      },
+      {
+        "char": "買",
+        "readings": [
+          "か",
+          "かい",
+          "かう"
+        ]
+      }
+    ],
+    "can_do_goal": "Use を with transitive verbs and combine nouns with します for activities.",
+    "estimated_minutes": 5,
+    "lesson_template": [
+      "short_burmese_contrast",
+      "recognition",
+      "fill_in",
+      "production_reorder",
+      "mixed_review",
+      "mini_quiz"
+    ],
+    "question_blueprint_ids": [
+      "bp_U4_L01_rec",
+      "bp_U4_L01_fill",
+      "bp_U4_L01_prod",
+      "bp_U4_L01_quiz"
+    ]
+  },
+  {
+    "id": "U4_L02",
+    "unit": "U4",
+    "title_ja": "何をして・どこで",
+    "title_my_draft": "「何をしますか」နှင့် ပြုလုပ်ရာနေရာ「で」",
+    "grammar_tags": [
+      "interrogative_nani_o_shimasuka",
+      "action_location_particle_de"
+    ],
+    "vocab": [
+      {
+        "ja": "何階",
+        "reading": "なんがい",
+        "my": "ဘယ်နှထပ်၊ ဘယ်အထပ်",
+        "pos": "other"
+      },
+      {
+        "ja": "朝ごはん",
+        "reading": "あさごはん",
+        "my": "မနက်စာ",
+        "pos": "noun"
+      },
+      {
+        "ja": "パンチ",
+        "reading": "パンチ",
+        "my": "စာရွက်ဖောက်စက်",
+        "pos": "noun"
+      },
+      {
+        "ja": "魚",
+        "reading": "さかな",
+        "my": "ငါး",
+        "pos": "noun"
+      },
+      {
+        "ja": "野菜",
+        "reading": "やさい",
+        "my": "ဟင်းသီးဟင်းရွက်",
+        "pos": "noun"
+      },
+      {
+        "ja": "果物",
+        "reading": "くだもの",
+        "my": "သစ်သီးဝလံ",
+        "pos": "noun"
+      },
+      {
+        "ja": "牛乳（ミルク）",
+        "reading": "ぎゅうにゅう（ミルク）",
+        "my": "နွားနို့",
+        "pos": "noun"
+      },
+      {
+        "ja": "卵",
+        "reading": "たまご",
+        "my": "ကြက်ဥ၊ ဘဲဥ",
+        "pos": "noun"
+      },
+      {
+        "ja": "あ",
+        "reading": "あ",
+        "my": "အယ် (ရုတ်တရက်သတိပြုမိသည့်အခါ)",
+        "pos": "other"
+      },
+      {
+        "ja": "これからお世話になります",
+        "reading": "これからおせわになります",
+        "my": "အခုချိန်ကစပြီး အကူအညီရယူပါရစေ",
+        "pos": "other"
+      },
+      {
+        "ja": "こちら",
+        "reading": "こちら",
+        "my": "ဒီဘက် / ဒီပုဂ္ဂိုလ် (ယဉ်ကျေးသောအသုံး)",
+        "pos": "noun"
+      }
+    ],
+    "kanji": [],
+    "can_do_goal": "Ask what someone does with 何をしますか and mark action locations with で.",
+    "estimated_minutes": 4,
+    "lesson_template": [
+      "short_burmese_contrast",
+      "recognition",
+      "fill_in",
+      "production_reorder",
+      "mixed_review",
+      "mini_quiz"
+    ],
+    "question_blueprint_ids": [
+      "bp_U4_L02_rec",
+      "bp_U4_L02_fill",
+      "bp_U4_L02_prod",
+      "bp_U4_L02_quiz"
+    ]
+  },
+  {
+    "id": "U4_L03",
+    "unit": "U4",
+    "title_ja": "〜ませんか・〜ましょう",
+    "title_my_draft": "ဖိတ်ခေါ်ခြင်း「〜ませんか」နှင့် အတူလုပ်ရန်「〜ましょう」",
+    "grammar_tags": [
+      "polite_invitation_masenka",
+      "positive_proposal_mashou"
+    ],
+    "vocab": [
+      {
+        "ja": "一緒に",
+        "reading": "いっしょに",
+        "my": "အတူတကွ",
+        "pos": "other"
+      },
+      {
+        "ja": "ちょっと",
+        "reading": "ちょっと",
+        "my": "ခဏလောက်၊ နည်းနည်း",
+        "pos": "other"
+      },
+      {
+        "ja": "いつも",
+        "reading": "いつも",
+        "my": "အမြဲတမ်း",
+        "pos": "other"
+      },
+      {
+        "ja": "時々",
+        "reading": "ときどき",
+        "my": "တစ်ခါတစ်ရံ",
+        "pos": "other"
+      },
+      {
+        "ja": "それから",
+        "reading": "それから",
+        "my": "ပြီးတော့၊ အဲဒီနောက်",
+        "pos": "other"
+      },
+      {
+        "ja": "ええ",
+        "reading": "ええ",
+        "my": "ဟုတ်ကဲ့ / အင်း",
+        "pos": "other"
+      },
+      {
+        "ja": "いいですね",
+        "reading": "いいですね",
+        "my": "ကောင်းသားပဲနော်",
+        "pos": "other"
+      },
+      {
+        "ja": "店",
+        "reading": "みせ",
+        "my": "ဆိုင်",
+        "pos": "noun"
+      },
+      {
+        "ja": "エスカレーター",
+        "reading": "エスカレーター",
+        "my": "ရွေ့လျားစက်လှေကား",
+        "pos": "noun"
+      },
+      {
+        "ja": "うち",
+        "reading": "うち",
+        "my": "အိမ်",
+        "pos": "noun"
+      },
+      {
+        "ja": "売り場",
+        "reading": "うりば",
+        "my": "အရောင်း (ပစ္စည်းထားသော) နေရာ",
+        "pos": "noun"
+      }
+    ],
+    "kanji": [
+      {
+        "char": "店",
+        "readings": [
+          "みせ",
+          "てん"
+        ]
+      }
+    ],
+    "can_do_goal": "Invite someone politely with 〜ませんか and agree or propose with 〜ましょう.",
+    "estimated_minutes": 4,
+    "lesson_template": [
+      "short_burmese_contrast",
+      "recognition",
+      "fill_in",
+      "production_reorder",
+      "mixed_review",
+      "mini_quiz"
+    ],
+    "question_blueprint_ids": [
+      "bp_U4_L03_rec",
+      "bp_U4_L03_fill",
+      "bp_U4_L03_prod",
+      "bp_U4_L03_quiz"
+    ]
+  },
+  {
+    "id": "U4_L04",
+    "unit": "U4",
+    "title_ja": "はしで食べます・日本語で",
+    "title_my_draft": "ကိရိယာ/ဘာသာစကားပြ「で」",
+    "grammar_tags": [
+      "means_tool_language_particle_de",
+      "asking_word_in_another_language"
+    ],
+    "vocab": [
+      {
+        "ja": "はし",
+        "reading": "はし",
+        "my": "တူ",
+        "pos": "noun"
+      },
+      {
+        "ja": "スプーン",
+        "reading": "スプーン",
+        "my": "ဇွန်း",
+        "pos": "noun"
+      },
+      {
+        "ja": "ナイフ",
+        "reading": "ナイフ",
+        "my": "ဓား",
+        "pos": "noun"
+      },
+      {
+        "ja": "フォーク",
+        "reading": "フォーク",
+        "my": "ခက်ရင်း",
+        "pos": "noun"
+      },
+      {
+        "ja": "はさみ",
+        "reading": "はさみ",
+        "my": "ကတ်ကြေး",
+        "pos": "noun"
+      },
+      {
+        "ja": "エアメール（航空便）",
+        "reading": "エアメール（こうくうびん）",
+        "my": "လေကြောင်းစာပို့",
+        "pos": "noun"
+      },
+      {
+        "ja": "プレゼント",
+        "reading": "プレゼント",
+        "my": "လက်ဆောင်",
+        "pos": "noun"
+      },
+      {
+        "ja": "地下",
+        "reading": "ちか",
+        "my": "မြေအောက်",
+        "pos": "noun"
+      },
+      {
+        "ja": "〜階",
+        "reading": "〜かい（〜がい）",
+        "my": "〜ထပ်",
+        "pos": "counter"
+      },
+      {
+        "ja": "万",
+        "reading": "まん",
+        "my": "တစ်သောင်း၊ သောင်း",
+        "pos": "noun"
+      },
+      {
+        "ja": "じゃ",
+        "reading": "じゃ",
+        "my": "ကဲ၊ ဒါဖြင့်",
+        "pos": "other"
+      }
+    ],
+    "kanji": [
+      {
+        "char": "空",
+        "readings": [
+          "くう"
+        ]
+      },
+      {
+        "char": "万",
+        "readings": [
+          "まん"
+        ]
+      }
+    ],
+    "can_do_goal": "State tools and languages used for an action with で.",
+    "estimated_minutes": 4,
+    "lesson_template": [
+      "short_burmese_contrast",
+      "recognition",
+      "fill_in",
+      "production_reorder",
+      "mixed_review",
+      "mini_quiz"
+    ],
+    "question_blueprint_ids": [
+      "bp_U4_L04_rec",
+      "bp_U4_L04_fill",
+      "bp_U4_L04_prod",
+      "bp_U4_L04_quiz"
+    ]
+  },
+  {
+    "id": "U4_L05",
+    "unit": "U4",
+    "title_ja": "あげます・もらいます",
+    "title_my_draft": "ပေးခြင်း「あげます」နှင့် လက်ခံခြင်း「もらいます」",
+    "grammar_tags": [
+      "giving_verbs_recipient_particle_ni",
+      "receiving_verbs_source_particle_ni_kara"
+    ],
+    "vocab": [
+      {
+        "ja": "あげます",
+        "reading": "あげます",
+        "my": "ပေးသည် (သူတစ်ပါးအား)",
+        "pos": "verb"
+      },
+      {
+        "ja": "もらいます",
+        "reading": "もらいます",
+        "my": "ရရှိသည်၊ လက်ခံရရှိသည်",
+        "pos": "verb"
+      },
+      {
+        "ja": "貸します",
+        "reading": "かします",
+        "my": "ငှားသည် (သူတစ်ပါးအား)",
+        "pos": "verb"
+      },
+      {
+        "ja": "借ります",
+        "reading": "かります",
+        "my": "ငှားသည် (သူတစ်ပါးထံမှ)",
+        "pos": "verb"
+      },
+      {
+        "ja": "教えます",
+        "reading": "おしえます",
+        "my": "သင်ပေးသည်၊ ပြောပြသည် / [လိပ်စာ] ပြောပြသည်",
+        "pos": "verb"
+      },
+      {
+        "ja": "習います",
+        "reading": "ならいます",
+        "my": "သင်ယူသည်",
+        "pos": "verb"
+      },
+      {
+        "ja": "かけます［電話を〜］",
+        "reading": "かけます［でんわを〜］",
+        "my": "ဖုန်းဆက်သည် / [မျက်မှန်] တပ်သည်",
+        "pos": "verb"
+      },
+      {
+        "ja": "生け花",
+        "reading": "いけばな",
+        "my": "ဂျပန်ပန်းအလှပြင်ပညာ",
+        "pos": "noun"
+      },
+      {
+        "ja": "お金",
+        "reading": "おかね",
+        "my": "ပိုက်ဆံ၊ ငွေ",
+        "pos": "noun"
+      },
+      {
+        "ja": "切符",
+        "reading": "きっぷ",
+        "my": "လက်မှတ်",
+        "pos": "noun"
+      }
+    ],
+    "kanji": [
+      {
+        "char": "花",
+        "readings": [
+          "はな",
+          "ばな"
+        ]
+      }
+    ],
+    "can_do_goal": "Express giving to others with に and receiving from others with に or から.",
+    "estimated_minutes": 5,
+    "lesson_template": [
+      "short_burmese_contrast",
+      "recognition",
+      "fill_in",
+      "production_reorder",
+      "mixed_review",
+      "mini_quiz"
+    ],
+    "question_blueprint_ids": [
+      "bp_U4_L05_rec",
+      "bp_U4_L05_fill",
+      "bp_U4_L05_prod",
+      "bp_U4_L05_quiz"
+    ]
+  },
+  {
+    "id": "U4_L06",
+    "unit": "U4",
+    "title_ja": "もう〜ました・頻度副詞",
+    "title_my_draft": "「もう〜ました」နှင့် ကြိမ်နှုန်းကြိယာဝိသေသနများ",
+    "grammar_tags": [
+      "completive_adverb_mou_mashita",
+      "frequency_adverbs_polarity"
+    ],
+    "vocab": [
+      {
+        "ja": "もう",
+        "reading": "もう",
+        "my": "ပြီးပြီ / အခုပဲ",
+        "pos": "other"
+      },
+      {
+        "ja": "まだ",
+        "reading": "まだ",
+        "my": "မပြီးသေးဘူး၊ မလုပ်ရသေးဘူး",
+        "pos": "other"
+      },
+      {
+        "ja": "これから",
+        "reading": "これから",
+        "my": "အခုကစပြီး၊ နောက်ပိုင်း",
+        "pos": "other"
+      },
+      {
+        "ja": "よく",
+        "reading": "よく",
+        "my": "ကောင်းကောင်း၊ မကြာခဏ",
+        "pos": "other"
+      },
+      {
+        "ja": "だいたい",
+        "reading": "だいたい",
+        "my": "အကြမ်းဖျင်း၊ အတော်အသင့်",
+        "pos": "other"
+      },
+      {
+        "ja": "少し",
+        "reading": "すこし",
+        "my": "နည်းနည်း",
+        "pos": "other"
+      },
+      {
+        "ja": "あまり",
+        "reading": "あまり",
+        "my": "သိပ်ပြီး (မ〜ဘူး)",
+        "pos": "other"
+      },
+      {
+        "ja": "全然",
+        "reading": "ぜんぜん",
+        "my": "လုံးဝ (မ〜ဘူး)",
+        "pos": "other"
+      },
+      {
+        "ja": "昼ごはん",
+        "reading": "ひるごはん",
+        "my": "နေ့လယ်စာ",
+        "pos": "noun"
+      },
+      {
+        "ja": "宿題",
+        "reading": "しゅくだい",
+        "my": "အိမ်စာ",
+        "pos": "noun"
+      }
+    ],
+    "kanji": [
+      {
+        "char": "少",
+        "readings": [
+          "すこ",
+          "すく",
+          "しょう",
+          "すこし"
+        ]
+      }
+    ],
+    "can_do_goal": "Confirm completed actions with もう and use frequency adverbs accurately.",
+    "estimated_minutes": 4,
+    "lesson_template": [
+      "short_burmese_contrast",
+      "recognition",
+      "fill_in",
+      "production_reorder",
+      "mixed_review",
+      "mini_quiz"
+    ],
+    "question_blueprint_ids": [
+      "bp_U4_L06_rec",
+      "bp_U4_L06_fill",
+      "bp_U4_L06_prod",
+      "bp_U4_L06_quiz"
+    ]
+  },
+  {
+    "id": "U5_L01",
+    "unit": "U5",
+    "title_ja": "います・あります",
+    "title_my_draft": "သက်ရှိ「います」နှင့် သက်မဲ့「あります」",
+    "grammar_tags": [
+      "existence_verbs_imasu_arimasu",
+      "existence_location_particle_ni"
+    ],
+    "vocab": [
+      {
+        "ja": "会います［友達に〜］",
+        "reading": "あいます［ともだちに〜］",
+        "my": "သူငယ်ချင်းနှင့် တွေ့ဆုံသည်",
+        "pos": "verb"
+      },
+      {
+        "ja": "あります",
+        "reading": "あります",
+        "my": "ရှိသည် (သက်မဲ့အရာဝတ္ထု)",
+        "pos": "verb"
+      },
+      {
+        "ja": "男の人",
+        "reading": "おとこのひと",
+        "my": "ယောက်ျား၊ အမျိုးသား",
+        "pos": "noun"
+      },
+      {
+        "ja": "女の人",
+        "reading": "おんなのひと",
+        "my": "မိန်းမ၊ အမျိုးသမီး",
+        "pos": "noun"
+      },
+      {
+        "ja": "子ども",
+        "reading": "こども",
+        "my": "ကလေး၊ သားသမီး",
+        "pos": "noun"
+      },
+      {
+        "ja": "木",
+        "reading": "き",
+        "my": "သစ်ပင်",
+        "pos": "noun"
+      },
+      {
+        "ja": "公園",
+        "reading": "こうえん",
+        "my": "ပန်းခြံ",
+        "pos": "noun"
+      },
+      {
+        "ja": "喫茶店",
+        "reading": "きっさてん",
+        "my": "ကော်ဖီဆိုင်၊ လက်ဖက်ရည်ဆိုင်",
+        "pos": "noun"
+      },
+      {
+        "ja": "[〜を] ください",
+        "reading": "[〜を] ください",
+        "my": "（〜ကို）ပေးပါ",
+        "pos": "other"
+      },
+      {
+        "ja": "イタリア",
+        "reading": "イタリア",
+        "my": "အီတလီ",
+        "pos": "noun"
+      },
+      {
+        "ja": "スイス",
+        "reading": "スイス",
+        "my": "ဆွစ်ဇလန်",
+        "pos": "noun"
+      }
+    ],
+    "kanji": [
+      {
+        "char": "友",
+        "readings": [
+          "とも"
+        ]
+      },
+      {
+        "char": "男",
+        "readings": [
+          "おとこ"
+        ]
+      },
+      {
+        "char": "子",
+        "readings": [
+          "こ",
+          "し"
+        ]
+      }
+    ],
+    "can_do_goal": "Distinguish います (animate) from あります (inanimate) and state locations with に.",
+    "estimated_minutes": 5,
+    "lesson_template": [
+      "short_burmese_contrast",
+      "recognition",
+      "fill_in",
+      "production_reorder",
+      "mixed_review",
+      "mini_quiz"
+    ],
+    "question_blueprint_ids": [
+      "bp_U5_L01_rec",
+      "bp_U5_L01_fill",
+      "bp_U5_L01_prod",
+      "bp_U5_L01_quiz"
+    ]
+  },
+  {
+    "id": "U5_L02",
+    "unit": "U5",
+    "title_ja": "〜は〜に・上・下・中・隣",
+    "title_my_draft": "အပေါ်၊ အောက်၊ အတွင်း၊ ဘေး နေရာပြနာမ်များ",
+    "grammar_tags": [
+      "topicalized_subject_location_wa_ni",
+      "spatial_position_nouns_with_no"
+    ],
+    "vocab": [
+      {
+        "ja": "どうぞお上がりください",
+        "reading": "どうぞおあがりください",
+        "my": "အိမ်ထဲသို့ ကြွပါခင်ဗျာ/ရှင်",
+        "pos": "other"
+      },
+      {
+        "ja": "下手［な］",
+        "reading": "へた［な］",
+        "my": "ညံ့သော၊ မကျွမ်းကျင်သော",
+        "pos": "adj"
+      },
+      {
+        "ja": "前",
+        "reading": "まえ",
+        "my": "အရှေ့",
+        "pos": "noun"
+      },
+      {
+        "ja": "後ろ",
+        "reading": "うしろ",
+        "my": "အနောက်",
+        "pos": "noun"
+      },
+      {
+        "ja": "右",
+        "reading": "みぎ",
+        "my": "ညာဘက်",
+        "pos": "noun"
+      },
+      {
+        "ja": "左",
+        "reading": "ひだり",
+        "my": "ဘယ်ဘက်",
+        "pos": "noun"
+      },
+      {
+        "ja": "中",
+        "reading": "なか",
+        "my": "အထဲ",
+        "pos": "noun"
+      },
+      {
+        "ja": "外",
+        "reading": "そと",
+        "my": "အပြင်",
+        "pos": "noun"
+      },
+      {
+        "ja": "隣",
+        "reading": "となり",
+        "my": "ဘေးချင်းကပ်လျက်",
+        "pos": "noun"
+      },
+      {
+        "ja": "近く",
+        "reading": "ちかく",
+        "my": "အနီးအနား",
+        "pos": "noun"
+      }
+    ],
+    "kanji": [
+      {
+        "char": "上",
+        "readings": [
+          "あ",
+          "じょう",
+          "うえ",
+          "うわ"
+        ]
+      },
+      {
+        "char": "右",
+        "readings": [
+          "みぎ"
+        ]
+      },
+      {
+        "char": "左",
+        "readings": [
+          "ひだり"
+        ]
+      },
+      {
+        "char": "外",
+        "readings": [
+          "そと",
+          "がい"
+        ]
+      }
+    ],
+    "can_do_goal": "Describe relative spatial positions using Noun1 の Noun2.",
+    "estimated_minutes": 5,
+    "lesson_template": [
+      "short_burmese_contrast",
+      "recognition",
+      "fill_in",
+      "production_reorder",
+      "mixed_review",
+      "mini_quiz"
+    ],
+    "question_blueprint_ids": [
+      "bp_U5_L02_rec",
+      "bp_U5_L02_fill",
+      "bp_U5_L02_prod",
+      "bp_U5_L02_quiz"
+    ]
+  },
+  {
+    "id": "U5_L03",
+    "unit": "U5",
+    "title_ja": "〜や〜など・数量詞の位置",
+    "title_my_draft": "ဥပမာပြ「や〜など」နှင့် အရေအတွက်ထားသိုပုံ",
+    "grammar_tags": [
+      "non_exhaustive_listing_particle_ya",
+      "quantifier_placement_before_verb"
+    ],
+    "vocab": [
+      {
+        "ja": "一つ",
+        "reading": "ひとつ",
+        "my": "တစ်ခု",
+        "pos": "counter"
+      },
+      {
+        "ja": "二つ",
+        "reading": "ふたつ",
+        "my": "နှစ်ခု",
+        "pos": "counter"
+      },
+      {
+        "ja": "三つ",
+        "reading": "みっつ",
+        "my": "သုံးခု",
+        "pos": "counter"
+      },
+      {
+        "ja": "四つ",
+        "reading": "よっつ",
+        "my": "လေးခု",
+        "pos": "counter"
+      },
+      {
+        "ja": "五つ",
+        "reading": "いつつ",
+        "my": "ငါးခု",
+        "pos": "counter"
+      },
+      {
+        "ja": "六つ",
+        "reading": "むっつ",
+        "my": "ခြောက်ခု",
+        "pos": "counter"
+      },
+      {
+        "ja": "七つ",
+        "reading": "ななつ",
+        "my": "ခုနစ်ခု",
+        "pos": "counter"
+      },
+      {
+        "ja": "八つ",
+        "reading": "やっつ",
+        "my": "ရှစ်ခု",
+        "pos": "counter"
+      },
+      {
+        "ja": "九つ",
+        "reading": "ここのつ",
+        "my": "ကိုးခု",
+        "pos": "counter"
+      },
+      {
+        "ja": "十",
+        "reading": "とお",
+        "my": "ဆယ်ခု",
+        "pos": "counter"
+      }
+    ],
+    "kanji": [],
+    "can_do_goal": "List sample items with や〜など and place native counters before verbs.",
+    "estimated_minutes": 5,
+    "lesson_template": [
+      "short_burmese_contrast",
+      "recognition",
+      "fill_in",
+      "production_reorder",
+      "mixed_review",
+      "mini_quiz"
+    ],
+    "question_blueprint_ids": [
+      "bp_U5_L03_rec",
+      "bp_U5_L03_fill",
+      "bp_U5_L03_prod",
+      "bp_U5_L03_quiz"
+    ]
+  },
+  {
+    "id": "U5_L04",
+    "unit": "U5",
+    "title_ja": "〜本・〜冊・〜匹・〜杯・〜人",
+    "title_my_draft": "N5 အဓိက အရေအတွက်ရေတွက်ပုံများ",
+    "grammar_tags": [
+      "counters_hon_satsu_hiki_hai",
+      "counter_nin_people"
+    ],
+    "vocab": [
+      {
+        "ja": "〜本",
+        "reading": "〜ほん",
+        "my": "〜ချောင်း (ရှည်လျားသောအရာရေတွက်ပုံ)",
+        "pos": "counter"
+      },
+      {
+        "ja": "〜冊",
+        "reading": "〜さつ",
+        "my": "〜အုပ် (စာအုပ်ရေတွက်ပုံ)",
+        "pos": "counter"
+      },
+      {
+        "ja": "〜匹",
+        "reading": "〜ひき",
+        "my": "〜ကောင် (တိရစ္ဆာန်ငယ်ရေတွက်ပုံ)",
+        "pos": "counter"
+      },
+      {
+        "ja": "〜杯",
+        "reading": "〜はい",
+        "my": "〜ခွက် (ခွက်/ပန်းကန်လုံးရေတွက်ပုံ)",
+        "pos": "counter"
+      },
+      {
+        "ja": "二人",
+        "reading": "ふたり",
+        "my": "နှစ်ယောက်",
+        "pos": "counter"
+      },
+      {
+        "ja": "〜人",
+        "reading": "〜にん",
+        "my": "〜ယောက်",
+        "pos": "counter"
+      },
+      {
+        "ja": "〜台",
+        "reading": "〜だい",
+        "my": "〜စီး / 〜လုံး (စက်ပစ္စည်း၊ ယာဉ်)",
+        "pos": "counter"
+      },
+      {
+        "ja": "フランス",
+        "reading": "フランス",
+        "my": "ပြင်သစ်",
+        "pos": "noun"
+      },
+      {
+        "ja": "ジャカルタ",
+        "reading": "ジャカルタ",
+        "my": "ဂျာကာတာ",
+        "pos": "noun"
+      },
+      {
+        "ja": "バンコク",
+        "reading": "バンコク",
+        "my": "ဘန်ကောက်",
+        "pos": "noun"
+      },
+      {
+        "ja": "ベルリン",
+        "reading": "ベルリン",
+        "my": "ဘာလင်",
+        "pos": "noun"
+      }
+    ],
+    "kanji": [],
+    "can_do_goal": "Use core N5 counters (本, 冊, 匹, 杯, 人) with their sound-change rules.",
+    "estimated_minutes": 5,
+    "lesson_template": [
+      "short_burmese_contrast",
+      "recognition",
+      "fill_in",
+      "production_reorder",
+      "mixed_review",
+      "mini_quiz"
+    ],
+    "question_blueprint_ids": [
+      "bp_U5_L04_rec",
+      "bp_U5_L04_fill",
+      "bp_U5_L04_prod",
+      "bp_U5_L04_quiz"
+    ]
+  },
+  {
+    "id": "U5_L05",
+    "unit": "U5",
+    "title_ja": "〜枚・いくつ・どのくらい",
+    "title_my_draft": "အပြား「〜枚」နှင့် အရေအတွက်မေးခွန်းများ",
+    "grammar_tags": [
+      "counter_mai_flat_objects",
+      "interrogatives_of_quantity"
+    ],
+    "vocab": [
+      {
+        "ja": "〜枚",
+        "reading": "〜まい",
+        "my": "〜ချပ် / 〜ရွက် (ပါးလွှာသောအရာ)",
+        "pos": "counter"
+      },
+      {
+        "ja": "〜回",
+        "reading": "〜かい",
+        "my": "〜ကြိမ် / 〜ခါ",
+        "pos": "counter"
+      },
+      {
+        "ja": "いくつ",
+        "reading": "いくつ",
+        "my": "ဘယ်နှခုလဲ (အသက်မေးရာတွင်လည်းသုံး)",
+        "pos": "other"
+      },
+      {
+        "ja": "はがき",
+        "reading": "はがき",
+        "my": "ပို့စကတ်",
+        "pos": "noun"
+      },
+      {
+        "ja": "封筒",
+        "reading": "ふうとう",
+        "my": "စာအိတ်",
+        "pos": "noun"
+      },
+      {
+        "ja": "荷物",
+        "reading": "にもつ",
+        "my": "အထုပ်အပိုး၊ ပစ္စည်း",
+        "pos": "noun"
+      },
+      {
+        "ja": "飛行機",
+        "reading": "ひこうき",
+        "my": "လေယာဉ်ပျံ",
+        "pos": "noun"
+      },
+      {
+        "ja": "新大阪",
+        "reading": "しんおおさか",
+        "my": "ရှင်းအိုဆာကာ",
+        "pos": "noun"
+      },
+      {
+        "ja": "銀行",
+        "reading": "ぎんこう",
+        "my": "ဘဏ်",
+        "pos": "noun"
+      },
+      {
+        "ja": "郵便局",
+        "reading": "ゆうびんきょく",
+        "my": "စာတိုက်",
+        "pos": "noun"
+      },
+      {
+        "ja": "図書館",
+        "reading": "としょかん",
+        "my": "စာကြည့်တိုက်",
+        "pos": "noun"
+      }
+    ],
+    "kanji": [],
+    "can_do_goal": "Count flat items with 枚 and ask quantity questions.",
+    "estimated_minutes": 4,
+    "lesson_template": [
+      "short_burmese_contrast",
+      "recognition",
+      "fill_in",
+      "production_reorder",
+      "mixed_review",
+      "mini_quiz"
+    ],
+    "question_blueprint_ids": [
+      "bp_U5_L05_rec",
+      "bp_U5_L05_fill",
+      "bp_U5_L05_prod",
+      "bp_U5_L05_quiz"
+    ]
+  },
+  {
+    "id": "U5_L06",
+    "unit": "U5",
+    "title_ja": "期間・頻度・だけ・たくさん",
+    "title_my_draft": "ကြာချိန်「かかります」၊「だけ」နှင့်「たくさん」",
+    "grammar_tags": [
+      "duration_expressions_and_kakarimasu",
+      "frequency_per_time_period_particle_ni"
+    ],
+    "vocab": [
+      {
+        "ja": "〜週間",
+        "reading": "〜しゅうかん",
+        "my": "〜ပတ်ကြာ",
+        "pos": "counter"
+      },
+      {
+        "ja": "〜か月",
+        "reading": "〜かげつ",
+        "my": "〜လကြာ",
+        "pos": "counter"
+      },
+      {
+        "ja": "〜年",
+        "reading": "〜ねん",
+        "my": "〜နှစ်",
+        "pos": "counter"
+      },
+      {
+        "ja": "かかります",
+        "reading": "かかります",
+        "my": "(အချိန်/ငွေ) ကုန်ကျသည်၊ ကြာသည်",
+        "pos": "verb"
+      },
+      {
+        "ja": "〜だけ",
+        "reading": "〜だけ",
+        "my": "〜ပဲ / 〜သာလျှင်",
+        "pos": "other"
+      },
+      {
+        "ja": "たくさん",
+        "reading": "たくさん",
+        "my": "အများကြီး",
+        "pos": "other"
+      },
+      {
+        "ja": "全部で",
+        "reading": "ぜんぶで",
+        "my": "အားလုံးပေါင်း",
+        "pos": "other"
+      },
+      {
+        "ja": "みんな",
+        "reading": "みんな",
+        "my": "အားလုံး",
+        "pos": "noun"
+      },
+      {
+        "ja": "美術館",
+        "reading": "びじゅつかん",
+        "my": "အနုပညာပြတိုက်",
+        "pos": "noun"
+      },
+      {
+        "ja": "〜時",
+        "reading": "〜じ",
+        "my": "〜နာရီ",
+        "pos": "counter"
+      },
+      {
+        "ja": "何分",
+        "reading": "なんぷん",
+        "my": "ဘယ်နှမိနစ်",
+        "pos": "other"
+      }
+    ],
+    "kanji": [
+      {
+        "char": "年",
+        "readings": [
+          "ねん",
+          "とし",
+          "ねん／とし"
+        ]
+      }
+    ],
+    "can_do_goal": "State duration with かかります and frequency per period with に.",
+    "estimated_minutes": 5,
+    "lesson_template": [
+      "short_burmese_contrast",
+      "recognition",
+      "fill_in",
+      "production_reorder",
+      "mixed_review",
+      "mini_quiz"
+    ],
+    "question_blueprint_ids": [
+      "bp_U5_L06_rec",
+      "bp_U5_L06_fill",
+      "bp_U5_L06_prod",
+      "bp_U5_L06_quiz"
+    ]
+  },
+  {
+    "id": "U6_L01",
+    "unit": "U6",
+    "title_ja": "い形容詞・な形容詞",
+    "title_my_draft": "い နှင့် な နာမဝိသေသနများ",
+    "grammar_tags": [
+      "adjective_predicates_i_and_na",
+      "attributive_adjective_noun_modification"
+    ],
+    "vocab": [
+      {
+        "ja": "大きい",
+        "reading": "おおきい",
+        "my": "ကြီးသော",
+        "pos": "adj"
+      },
+      {
+        "ja": "小さい",
+        "reading": "ちいさい",
+        "my": "သေးသော",
+        "pos": "adj"
+      },
+      {
+        "ja": "新しい",
+        "reading": "あたらしい",
+        "my": "အသစ်ဖြစ်သော",
+        "pos": "adj"
+      },
+      {
+        "ja": "古い",
+        "reading": "ふるい",
+        "my": "ဟောင်းနွမ်းသော",
+        "pos": "adj"
+      },
+      {
+        "ja": "いい（よい）",
+        "reading": "いい（よい）",
+        "my": "ကောင်းသော",
+        "pos": "adj"
+      },
+      {
+        "ja": "悪い",
+        "reading": "わるい",
+        "my": "ဆိုးသော၊ မကောင်းသော",
+        "pos": "adj"
+      },
+      {
+        "ja": "きれい［な］",
+        "reading": "きれい［な］",
+        "my": "လှပသော၊ သန့်ရှင်းသော",
+        "pos": "adj"
+      },
+      {
+        "ja": "静か［な］",
+        "reading": "しずか［な］",
+        "my": "တိတ်ဆိတ်သော",
+        "pos": "adj"
+      },
+      {
+        "ja": "にぎやか［な］",
+        "reading": "にぎやか［な］",
+        "my": "စည်ကားသော",
+        "pos": "adj"
+      },
+      {
+        "ja": "有名［な］",
+        "reading": "ゆうめい［な］",
+        "my": "နာမည်ကြီးသော",
+        "pos": "adj"
+      }
+    ],
+    "kanji": [
+      {
+        "char": "小",
+        "readings": [
+          "ちい",
+          "ちいさい"
+        ]
+      },
+      {
+        "char": "古",
+        "readings": [
+          "ふる",
+          "ふるい"
+        ]
+      }
+    ],
+    "can_do_goal": "Use い and な adjectives in predicates and before nouns.",
+    "estimated_minutes": 5,
+    "lesson_template": [
+      "short_burmese_contrast",
+      "recognition",
+      "fill_in",
+      "production_reorder",
+      "mixed_review",
+      "mini_quiz"
+    ],
+    "question_blueprint_ids": [
+      "bp_U6_L01_rec",
+      "bp_U6_L01_fill",
+      "bp_U6_L01_prod",
+      "bp_U6_L01_quiz"
+    ]
+  },
+  {
+    "id": "U6_L02",
+    "unit": "U6",
+    "title_ja": "とても・あまり・どうですか",
+    "title_my_draft": "အတိုင်းအတာပြကြိယာဝိသေသနနှင့်「どうですか」",
+    "grammar_tags": [
+      "degree_adverbs_totemo_amari",
+      "asking_impressions_doudesuka"
+    ],
+    "vocab": [
+      {
+        "ja": "とても",
+        "reading": "とても",
+        "my": "အလွန်",
+        "pos": "other"
+      },
+      {
+        "ja": "暑い・熱い",
+        "reading": "あつい",
+        "my": "ပူသော (ရာသီဥတု / အထိအတွေ့)",
+        "pos": "adj"
+      },
+      {
+        "ja": "寒い",
+        "reading": "さむい",
+        "my": "အေးသော (ရာသီဥတု)",
+        "pos": "adj"
+      },
+      {
+        "ja": "高い",
+        "reading": "たかい",
+        "my": "ဈေးကြီးသော၊ မြင့်သော",
+        "pos": "adj"
+      },
+      {
+        "ja": "安い",
+        "reading": "やすい",
+        "my": "ဈေးပေါသော",
+        "pos": "adj"
+      },
+      {
+        "ja": "おいしい",
+        "reading": "おいしい",
+        "my": "အရသာရှိသော",
+        "pos": "adj"
+      },
+      {
+        "ja": "忙しい",
+        "reading": "いそがしい",
+        "my": "အလုပ်များသော",
+        "pos": "adj"
+      },
+      {
+        "ja": "楽しい",
+        "reading": "たのしい",
+        "my": "ပျော်စရာကောင်းသော",
+        "pos": "adj"
+      },
+      {
+        "ja": "おもしろい",
+        "reading": "おもしろい",
+        "my": "စိတ်ဝင်စားဖွယ်ကောင်းသော၊ ရယ်စရာကောင်းသော",
+        "pos": "adj"
+      },
+      {
+        "ja": "おととい",
+        "reading": "おととい",
+        "my": "တစ်နေ့က",
+        "pos": "noun"
+      },
+      {
+        "ja": "あさって",
+        "reading": "あさって",
+        "my": "သန်ဘက်ခါ",
+        "pos": "noun"
+      }
+    ],
+    "kanji": [
+      {
+        "char": "高",
+        "readings": [
+          "たか",
+          "こう",
+          "たかい"
+        ]
+      },
+      {
+        "char": "安",
+        "readings": [
+          "やす"
+        ]
+      }
+    ],
+    "can_do_goal": "Qualify adjectives with とても/あまり and ask for impressions with どうですか.",
+    "estimated_minutes": 4,
+    "lesson_template": [
+      "short_burmese_contrast",
+      "recognition",
+      "fill_in",
+      "production_reorder",
+      "mixed_review",
+      "mini_quiz"
+    ],
+    "question_blueprint_ids": [
+      "bp_U6_L02_rec",
+      "bp_U6_L02_fill",
+      "bp_U6_L02_prod",
+      "bp_U6_L02_quiz"
+    ]
+  },
+  {
+    "id": "U6_L03",
+    "unit": "U6",
+    "title_ja": "どんな〜・〜が、〜",
+    "title_my_draft": "「どんな」နှင့် ဆန့်ကျင်ဘက်「が」",
+    "grammar_tags": [
+      "asking_characteristics_donna_noun",
+      "contrastive_conjunction_ga"
+    ],
+    "vocab": [
+      {
+        "ja": "どんな〜",
+        "reading": "どんな〜",
+        "my": "ဘယ်လို〜မျိုးလဲ",
+        "pos": "other"
+      },
+      {
+        "ja": "親切［な］",
+        "reading": "しんせつ［な］",
+        "my": "ကြင်နာသနားတတ်သော၊ ကူညီတတ်သော",
+        "pos": "adj"
+      },
+      {
+        "ja": "元気［な］",
+        "reading": "げんき［な］",
+        "my": "ကျန်းမာရွှင်လန်းသော",
+        "pos": "adj"
+      },
+      {
+        "ja": "暇［な］",
+        "reading": "ひま［な］",
+        "my": "အားလပ်သော",
+        "pos": "adj"
+      },
+      {
+        "ja": "便利［な］",
+        "reading": "べんり［な］",
+        "my": "အဆင်ပြေလွယ်ကူသော",
+        "pos": "adj"
+      },
+      {
+        "ja": "不便［な］",
+        "reading": "ふべん［な］",
+        "my": "အဆင်မပြေသော",
+        "pos": "adj"
+      },
+      {
+        "ja": "すてき［な］",
+        "reading": "すてき［な］",
+        "my": "သိပ်ကောင်းသော၊ နှစ်လိုဖွယ်ကောင်းသော",
+        "pos": "adj"
+      },
+      {
+        "ja": "町",
+        "reading": "まち",
+        "my": "မြို့",
+        "pos": "noun"
+      },
+      {
+        "ja": "食べ物",
+        "reading": "たべもの",
+        "my": "အစားအသောက်",
+        "pos": "noun"
+      },
+      {
+        "ja": "こんばん",
+        "reading": "こんばん",
+        "my": "ဒီနေ့ည",
+        "pos": "noun"
+      },
+      {
+        "ja": "休み",
+        "reading": "やすみ",
+        "my": "အားလပ်ရက် / အနားယူခြင်း",
+        "pos": "noun"
+      }
+    ],
+    "kanji": [
+      {
+        "char": "気",
+        "readings": [
+          "き"
+        ]
+      }
+    ],
+    "can_do_goal": "Ask what kind of noun with どんな and link contrasting clauses with が.",
+    "estimated_minutes": 4,
+    "lesson_template": [
+      "short_burmese_contrast",
+      "recognition",
+      "fill_in",
+      "production_reorder",
+      "mixed_review",
+      "mini_quiz"
+    ],
+    "question_blueprint_ids": [
+      "bp_U6_L03_rec",
+      "bp_U6_L03_fill",
+      "bp_U6_L03_prod",
+      "bp_U6_L03_quiz"
+    ]
+  },
+  {
+    "id": "U6_L04",
+    "unit": "U6",
+    "title_ja": "形容詞・名詞の過去形",
+    "title_my_draft": "နာမဝိသေသနနှင့် နာမ် အတိတ်ပုံစံ",
+    "grammar_tags": [
+      "past_tense_noun_and_na_adjective",
+      "past_tense_i_adjective"
+    ],
+    "vocab": [
+      {
+        "ja": "いいお天気ですね",
+        "reading": "いいおてんきですね",
+        "my": "ရာသီဥတုသာယာတယ်နော်",
+        "pos": "other"
+      },
+      {
+        "ja": "雨",
+        "reading": "あめ",
+        "my": "မိုး",
+        "pos": "noun"
+      },
+      {
+        "ja": "曇り",
+        "reading": "くもり",
+        "my": "မိုးအုံ့ခြင်း",
+        "pos": "noun"
+      },
+      {
+        "ja": "暖かい・温かい",
+        "reading": "あたたかい",
+        "my": "နွေးထွေးသော (ရာသီဥတု / အထိအတွေ့)",
+        "pos": "adj"
+      },
+      {
+        "ja": "涼しい",
+        "reading": "すずしい",
+        "my": "အေးမြသော",
+        "pos": "adj"
+      },
+      {
+        "ja": "甘い",
+        "reading": "あまい",
+        "my": "ချိုသော",
+        "pos": "adj"
+      },
+      {
+        "ja": "辛い",
+        "reading": "からい",
+        "my": "စပ်သော",
+        "pos": "adj"
+      },
+      {
+        "ja": "重い",
+        "reading": "おもい",
+        "my": "လေးလံသော",
+        "pos": "adj"
+      },
+      {
+        "ja": "会議",
+        "reading": "かいぎ",
+        "my": "အစည်းအဝေး",
+        "pos": "noun"
+      },
+      {
+        "ja": "毎晩",
+        "reading": "まいばん",
+        "my": "ညတိုင်း",
+        "pos": "noun"
+      },
+      {
+        "ja": "何曜日",
+        "reading": "なんようび",
+        "my": "ဘယ်နေ့၊ ဘယ်ရက် (ရက်သတ္တပတ်)",
+        "pos": "other"
+      }
+    ],
+    "kanji": [
+      {
+        "char": "天",
+        "readings": [
+          "てん"
+        ]
+      },
+      {
+        "char": "雨",
+        "readings": [
+          "あめ"
+        ]
+      }
+    ],
+    "can_do_goal": "Form past affirmative and past negative for nouns, な-adjectives, and い-adjectives.",
+    "estimated_minutes": 5,
+    "lesson_template": [
+      "short_burmese_contrast",
+      "recognition",
+      "fill_in",
+      "production_reorder",
+      "mixed_review",
+      "mini_quiz"
+    ],
+    "question_blueprint_ids": [
+      "bp_U6_L04_rec",
+      "bp_U6_L04_fill",
+      "bp_U6_L04_prod",
+      "bp_U6_L04_quiz"
+    ]
+  },
+  {
+    "id": "U6_L05",
+    "unit": "U6",
+    "title_ja": "好き・上手・わかります",
+    "title_my_draft": "နှစ်သက်မှု၊ ကျွမ်းကျင်မှုနှင့် နားလည်မှု「が」",
+    "grammar_tags": [
+      "stative_verbs_arimasu_wakarimasu_ga",
+      "adjectives_of_preference_ability_ga"
+    ],
+    "vocab": [
+      {
+        "ja": "好き［な］",
+        "reading": "すき［な］",
+        "my": "ကြိုက်နှစ်သက်သော",
+        "pos": "adj"
+      },
+      {
+        "ja": "嫌い［な］",
+        "reading": "きらい［な］",
+        "my": "မုန်းသော၊ မကြိုက်သော",
+        "pos": "adj"
+      },
+      {
+        "ja": "上手［な］",
+        "reading": "じょうず［な］",
+        "my": "တော်သော၊ ကျွမ်းကျင်သော",
+        "pos": "adj"
+      },
+      {
+        "ja": "わかります",
+        "reading": "わかります",
+        "my": "နားလည်သည်၊ သိသည်",
+        "pos": "verb"
+      },
+      {
+        "ja": "料理",
+        "reading": "りょうり",
+        "my": "ဟင်းလျာ၊ ချက်ပြုတ်ခြင်း",
+        "pos": "noun"
+      },
+      {
+        "ja": "音楽",
+        "reading": "おんがく",
+        "my": "ဂီတ",
+        "pos": "noun"
+      },
+      {
+        "ja": "歌",
+        "reading": "うた",
+        "my": "သီချင်း",
+        "pos": "noun"
+      },
+      {
+        "ja": "漢字",
+        "reading": "かんじ",
+        "my": "ခန်းဂျိ (တရုတ်စာလုံး)",
+        "pos": "noun"
+      },
+      {
+        "ja": "〜から",
+        "reading": "〜から",
+        "my": "〜က",
+        "pos": "particle"
+      },
+      {
+        "ja": "〜まで",
+        "reading": "〜まで",
+        "my": "〜အထိ",
+        "pos": "particle"
+      },
+      {
+        "ja": "〜と〜",
+        "reading": "〜と〜",
+        "my": "〜နှင့်〜",
+        "pos": "particle"
+      }
+    ],
+    "kanji": [],
+    "can_do_goal": "Mark objects of preference, ability, and possession with が.",
+    "estimated_minutes": 5,
+    "lesson_template": [
+      "short_burmese_contrast",
+      "recognition",
+      "fill_in",
+      "production_reorder",
+      "mixed_review",
+      "mini_quiz"
+    ],
+    "question_blueprint_ids": [
+      "bp_U6_L05_rec",
+      "bp_U6_L05_fill",
+      "bp_U6_L05_prod",
+      "bp_U6_L05_quiz"
+    ]
+  },
+  {
+    "id": "U6_L06",
+    "unit": "U6",
+    "title_ja": "〜から・どうして",
+    "title_my_draft": "အကြောင်းပြချက်「〜から」နှင့်「どうして」",
+    "grammar_tags": [
+      "causal_conjunction_kara",
+      "interrogative_reason_doushite"
+    ],
+    "vocab": [
+      {
+        "ja": "どうして",
+        "reading": "どうして",
+        "my": "ဘာကြောင့်လဲ",
+        "pos": "other"
+      },
+      {
+        "ja": "時間",
+        "reading": "じかん",
+        "my": "အချိန် / 〜နာရီကြာ",
+        "pos": "noun"
+      },
+      {
+        "ja": "用事",
+        "reading": "ようじ",
+        "my": "ကိစ္စ၊ အလုပ်ကိစ္စ",
+        "pos": "noun"
+      },
+      {
+        "ja": "約束",
+        "reading": "やくそく",
+        "my": "ချိန်းဆိုမှု၊ ကတိ",
+        "pos": "noun"
+      },
+      {
+        "ja": "社長",
+        "reading": "しゃちょう",
+        "my": "ကုမ္ပဏီဥက္ကဋ္ဌ",
+        "pos": "noun"
+      },
+      {
+        "ja": "夫／主人",
+        "reading": "おっと／しゅじん",
+        "my": "ကျွန်မ၏ ခင်ပွန်း",
+        "pos": "noun"
+      },
+      {
+        "ja": "妻／家内",
+        "reading": "つま／かない",
+        "my": "ကျွန်တော့် ဇနီး",
+        "pos": "noun"
+      },
+      {
+        "ja": "速い・早い",
+        "reading": "はやい",
+        "my": "မြန်သော / စောသော",
+        "pos": "adj"
+      },
+      {
+        "ja": "遅い",
+        "reading": "おそい",
+        "my": "နှေးသော / နောက်ကျသော",
+        "pos": "adj"
+      },
+      {
+        "ja": "近い",
+        "reading": "ちかい",
+        "my": "နီးသော",
+        "pos": "adj"
+      }
+    ],
+    "kanji": [
+      {
+        "char": "長",
+        "readings": [
+          "なが",
+          "ちょう",
+          "ながい"
+        ]
+      },
+      {
+        "char": "早",
+        "readings": [
+          "はや",
+          "はやい"
+        ]
+      }
+    ],
+    "can_do_goal": "Ask why with どうして and give polite reasons with 〜から.",
+    "estimated_minutes": 4,
+    "lesson_template": [
+      "short_burmese_contrast",
+      "recognition",
+      "fill_in",
+      "production_reorder",
+      "mixed_review",
+      "mini_quiz"
+    ],
+    "question_blueprint_ids": [
+      "bp_U6_L06_rec",
+      "bp_U6_L06_fill",
+      "bp_U6_L06_prod",
+      "bp_U6_L06_quiz"
+    ]
+  },
+  {
+    "id": "U6_L07",
+    "unit": "U6",
+    "title_ja": "〜より・どちらが",
+    "title_my_draft": "နှိုင်းယှဉ်ခြင်း「より」နှင့်「どちらが」",
+    "grammar_tags": [
+      "comparative_yori_than",
+      "binary_choice_question_dochira_ga"
+    ],
+    "vocab": [
+      {
+        "ja": "ずっと",
+        "reading": "ずっと",
+        "my": "အများကြီးပိုပြီး (နှိုင်းယှဉ်ရာတွင်သုံး)",
+        "pos": "other"
+      },
+      {
+        "ja": "夏",
+        "reading": "なつ",
+        "my": "နွေရာသီ",
+        "pos": "noun"
+      },
+      {
+        "ja": "冬",
+        "reading": "ふゆ",
+        "my": "ဆောင်းရာသီ",
+        "pos": "noun"
+      },
+      {
+        "ja": "春",
+        "reading": "はる",
+        "my": "နွေဦးရာသီ",
+        "pos": "noun"
+      },
+      {
+        "ja": "秋",
+        "reading": "あき",
+        "my": "ဆောင်းဦးရာသီ",
+        "pos": "noun"
+      },
+      {
+        "ja": "遠い",
+        "reading": "とおい",
+        "my": "ဝေးသော",
+        "pos": "adj"
+      },
+      {
+        "ja": "広い",
+        "reading": "ひろい",
+        "my": "ကျယ်ဝန်းသော",
+        "pos": "adj"
+      },
+      {
+        "ja": "狭い",
+        "reading": "せまい",
+        "my": "ကျဉ်းမြောင်းသော",
+        "pos": "adj"
+      },
+      {
+        "ja": "強い",
+        "reading": "つよい",
+        "my": "သန်မာသော၊ အားကောင်းသော",
+        "pos": "adj"
+      },
+      {
+        "ja": "弱い",
+        "reading": "よわい",
+        "my": "အားနည်းသော၊ ပျော့ညံ့သော",
+        "pos": "adj"
+      }
+    ],
+    "kanji": [],
+    "can_do_goal": "Compare two items using より and ask two-way preference questions with どちらが.",
+    "estimated_minutes": 4,
+    "lesson_template": [
+      "short_burmese_contrast",
+      "recognition",
+      "fill_in",
+      "production_reorder",
+      "mixed_review",
+      "mini_quiz"
+    ],
+    "question_blueprint_ids": [
+      "bp_U6_L07_rec",
+      "bp_U6_L07_fill",
+      "bp_U6_L07_prod",
+      "bp_U6_L07_quiz"
+    ]
+  },
+  {
+    "id": "U6_L08",
+    "unit": "U6",
+    "title_ja": "いちばん・どれ・〜は〜が",
+    "title_my_draft": "အမြင့်ဆုံး「いちばん」နှင့် ကိုယ်ပိုင်လက္ခဏာ「は〜が」",
+    "grammar_tags": [
+      "superlative_question_ichiban",
+      "topic_wa_attribute_ga_adjective"
+    ],
+    "vocab": [
+      {
+        "ja": "いちばん〜",
+        "reading": "いちばん〜",
+        "my": "အ〜ဆုံး",
+        "pos": "other"
+      },
+      {
+        "ja": "背が高い",
+        "reading": "せがたかい",
+        "my": "အရပ်ရှည်သော",
+        "pos": "other"
+      },
+      {
+        "ja": "髪",
+        "reading": "かみ",
+        "my": "ဆံပင်",
+        "pos": "noun"
+      },
+      {
+        "ja": "〜段目",
+        "reading": "〜だんめ",
+        "my": "〜ဆင့်မြောက်",
+        "pos": "counter"
+      },
+      {
+        "ja": "口",
+        "reading": "くち",
+        "my": "ပါးစပ်",
+        "pos": "noun"
+      },
+      {
+        "ja": "耳",
+        "reading": "みみ",
+        "my": "နားရွက်",
+        "pos": "noun"
+      },
+      {
+        "ja": "手",
+        "reading": "て",
+        "my": "လက်",
+        "pos": "noun"
+      },
+      {
+        "ja": "足",
+        "reading": "あし",
+        "my": "ခြေထောက်",
+        "pos": "noun"
+      },
+      {
+        "ja": "頭がいい",
+        "reading": "あたまがいい",
+        "my": "ဉာဏ်ကောင်းသော",
+        "pos": "other"
+      },
+      {
+        "ja": "大変ですね",
+        "reading": "たいへんですね",
+        "my": "မလွယ်ဘူးနော်၊ ဒုက္ခပဲနော်",
+        "pos": "other"
+      },
+      {
+        "ja": "何番",
+        "reading": "なんばん",
+        "my": "နံပါတ်ဘယ်လောက်",
+        "pos": "other"
+      }
+    ],
+    "kanji": [
+      {
+        "char": "目",
+        "readings": [
+          "め"
+        ]
+      },
+      {
+        "char": "口",
+        "readings": [
+          "くち"
+        ]
+      },
+      {
+        "char": "耳",
+        "readings": [
+          "みみ"
+        ]
+      },
+      {
+        "char": "足",
+        "readings": [
+          "あし"
+        ]
+      }
+    ],
+    "can_do_goal": "Express superlatives with いちばん and describe physical attributes with Noun1 は Noun2 が Adj.",
+    "estimated_minutes": 5,
+    "lesson_template": [
+      "short_burmese_contrast",
+      "recognition",
+      "fill_in",
+      "production_reorder",
+      "mixed_review",
+      "mini_quiz"
+    ],
+    "question_blueprint_ids": [
+      "bp_U6_L08_rec",
+      "bp_U6_L08_fill",
+      "bp_U6_L08_prod",
+      "bp_U6_L08_quiz",
+      "bp_U6_L08_reading_notice",
+      "bp_U6_L08_listening_cue"
+    ],
+    "checkpoint": "CP3_ADJ_COMPARE"
+  },
+  {
+    "id": "U7_L01",
+    "unit": "U7",
+    "title_ja": "〜がほしい・〜たいです",
+    "title_my_draft": "လိုချင်မှု「がほしい」နှင့် လုပ်ချင်မှု「〜たい」",
+    "grammar_tags": [
+      "desire_for_object_noun_ga_hoshii",
+      "desire_for_action_v_tai"
+    ],
+    "vocab": [
+      {
+        "ja": "ほしい",
+        "reading": "ほしい",
+        "my": "လိုချင်သော",
+        "pos": "adj"
+      },
+      {
+        "ja": "自転車",
+        "reading": "じてんしゃ",
+        "my": "စက်ဘီး",
+        "pos": "noun"
+      },
+      {
+        "ja": "ご家族",
+        "reading": "ごかぞく",
+        "my": "(သူတစ်ပါး၏) မိသားစု",
+        "pos": "noun"
+      },
+      {
+        "ja": "旅行",
+        "reading": "りょこう",
+        "my": "ခရီးသွားခြင်း",
+        "pos": "noun"
+      },
+      {
+        "ja": "海",
+        "reading": "うみ",
+        "my": "ပင်လယ်",
+        "pos": "noun"
+      },
+      {
+        "ja": "買い物します",
+        "reading": "かいものします",
+        "my": "ဈေးဝယ်သည်",
+        "pos": "verb"
+      },
+      {
+        "ja": "食事します",
+        "reading": "しょくじします",
+        "my": "ထမင်းစားသည် (အစာစားသည်)",
+        "pos": "verb"
+      },
+      {
+        "ja": "結婚します",
+        "reading": "けっこんします",
+        "my": "လက်ထပ်သည်",
+        "pos": "verb"
+      },
+      {
+        "ja": "船",
+        "reading": "ふね",
+        "my": "သင်္ဘော",
+        "pos": "noun"
+      },
+      {
+        "ja": "新幹線",
+        "reading": "しんかんせん",
+        "my": "ကျည်ဆန်ရထား",
+        "pos": "noun"
+      },
+      {
+        "ja": "人",
+        "reading": "ひと",
+        "my": "လူ",
+        "pos": "noun"
+      }
+    ],
+    "kanji": [],
+    "can_do_goal": "Express wanting objects with がほしい and wanting to do actions with V-たい.",
+    "estimated_minutes": 5,
+    "lesson_template": [
+      "short_burmese_contrast",
+      "recognition",
+      "fill_in",
+      "production_reorder",
+      "mixed_review",
+      "mini_quiz"
+    ],
+    "question_blueprint_ids": [
+      "bp_U7_L01_rec",
+      "bp_U7_L01_fill",
+      "bp_U7_L01_prod",
+      "bp_U7_L01_quiz"
+    ]
+  },
+  {
+    "id": "U7_L02",
+    "unit": "U7",
+    "title_ja": "〜へ行きます（目的のに）・どこか",
+    "title_my_draft": "ရည်ရွယ်ချက်「に」နှင့်「どこか・なにか」",
+    "grammar_tags": [
+      "purpose_of_movement_ni",
+      "indefinite_pronouns_dokoka_nanika"
+    ],
+    "vocab": [
+      {
+        "ja": "遊びます",
+        "reading": "あそびます",
+        "my": "ကစားသည်၊ လည်ပတ်ပျော်ပါးသည်",
+        "pos": "verb"
+      },
+      {
+        "ja": "泳ぎます",
+        "reading": "およぎます",
+        "my": "ရေကူးသည်",
+        "pos": "verb"
+      },
+      {
+        "ja": "迎えます",
+        "reading": "むかえます",
+        "my": "ကြိုဆိုသည် (သွားကြိုသည်)",
+        "pos": "verb"
+      },
+      {
+        "ja": "疲れます",
+        "reading": "つかれます",
+        "my": "ပင်ပန်းသည်",
+        "pos": "verb"
+      },
+      {
+        "ja": "出します［手紙を〜］",
+        "reading": "だします［てがみを〜］",
+        "my": "[စာ] ထည့်သည်",
+        "pos": "verb"
+      },
+      {
+        "ja": "入ります［喫茶店に〜］",
+        "reading": "はいります［きっさてんに〜］",
+        "my": "[ကော်ဖီဆိုင်ထဲ] ဝင်သည်",
+        "pos": "verb"
+      },
+      {
+        "ja": "出ます［喫茶店を〜］",
+        "reading": "でます［きっさてんを〜］",
+        "my": "[ကော်ဖီဆိုင်မှ] ထွက်သည်",
+        "pos": "verb"
+      },
+      {
+        "ja": "どこか",
+        "reading": "どこか",
+        "my": "တစ်နေရာရာ",
+        "pos": "other"
+      },
+      {
+        "ja": "何か",
+        "reading": "なにか",
+        "my": "တစ်ခုခု",
+        "pos": "other"
+      },
+      {
+        "ja": "美術",
+        "reading": "びじゅつ",
+        "my": "အနုပညာ",
+        "pos": "noun"
+      }
+    ],
+    "kanji": [
+      {
+        "char": "出",
+        "readings": [
+          "で",
+          "だ",
+          "でる"
+        ]
+      },
+      {
+        "char": "入",
+        "readings": [
+          "はい",
+          "い",
+          "はいる"
+        ]
+      }
+    ],
+    "can_do_goal": "State the purpose of going/coming with V-stem + に and use どこか/なにか.",
+    "estimated_minutes": 5,
+    "lesson_template": [
+      "short_burmese_contrast",
+      "recognition",
+      "fill_in",
+      "production_reorder",
+      "mixed_review",
+      "mini_quiz"
+    ],
+    "question_blueprint_ids": [
+      "bp_U7_L02_rec",
+      "bp_U7_L02_fill",
+      "bp_U7_L02_prod",
+      "bp_U7_L02_quiz"
+    ]
+  },
+  {
+    "id": "U7_L03",
+    "unit": "U7",
+    "title_ja": "動詞のグループとて形",
+    "title_my_draft": "ကြိယာအုပ်စု ၃ ခုနှင့် て ပုံစံပြောင်းနည်း",
+    "grammar_tags": [
+      "verb_groups_and_te_form_conjugation"
+    ],
+    "vocab": [
+      {
+        "ja": "つけます",
+        "reading": "つけます",
+        "my": "ဖွင့်သည် (မီး၊ လေအေးပေးစက် စသည်)",
+        "pos": "verb"
+      },
+      {
+        "ja": "消します",
+        "reading": "けします",
+        "my": "ပိတ်သည် (မီး၊ လေအေးပေးစက် စသည်)",
+        "pos": "verb"
+      },
+      {
+        "ja": "開けます",
+        "reading": "あけます",
+        "my": "ဖွင့်သည် (တံခါး၊ ပြတင်းပေါက် စသည်)",
+        "pos": "verb"
+      },
+      {
+        "ja": "閉めます",
+        "reading": "しめます",
+        "my": "ပိတ်သည် (တံခါး၊ ပြတင်းပေါက် စသည်)",
+        "pos": "verb"
+      },
+      {
+        "ja": "急ぎます",
+        "reading": "いそぎます",
+        "my": "အလျင်လိုသည်၊ မြန်မြန်လုပ်သည်",
+        "pos": "verb"
+      },
+      {
+        "ja": "待ちます",
+        "reading": "まちます",
+        "my": "စောင့်သည်",
+        "pos": "verb"
+      },
+      {
+        "ja": "止めます",
+        "reading": "とめます",
+        "my": "ရပ်သည် (ကား၊ စက် စသည်)",
+        "pos": "verb"
+      },
+      {
+        "ja": "曲がります［右へ〜］",
+        "reading": "まがります［みぎへ〜］",
+        "my": "[ညာဘက်သို့] ကွေ့သည်",
+        "pos": "verb"
+      },
+      {
+        "ja": "持ちます",
+        "reading": "もちます",
+        "my": "ကိုင်သည်၊ သယ်သည်",
+        "pos": "verb"
+      },
+      {
+        "ja": "取ります",
+        "reading": "とります",
+        "my": "ယူသည်၊ လှမ်းယူသည် / [အသက်] ကြီးလာသည်",
+        "pos": "verb"
+      }
+    ],
+    "kanji": [],
+    "can_do_goal": "Sort verbs into Groups I, II, and III and form the て-form accurately.",
+    "estimated_minutes": 6,
+    "lesson_template": [
+      "short_burmese_contrast",
+      "recognition",
+      "fill_in",
+      "production_reorder",
+      "mixed_review",
+      "mini_quiz"
+    ],
+    "question_blueprint_ids": [
+      "bp_U7_L03_rec",
+      "bp_U7_L03_fill",
+      "bp_U7_L03_prod",
+      "bp_U7_L03_quiz"
+    ]
+  },
+  {
+    "id": "U7_L04",
+    "unit": "U7",
+    "title_ja": "〜てください・〜ましょうか",
+    "title_my_draft": "တောင်းဆိုခြင်း「〜てください」နှင့် ကူညီရန်「〜ましょうか」",
+    "grammar_tags": [
+      "polite_request_te_kudasai",
+      "offering_assistance_mashouka"
+    ],
+    "vocab": [
+      {
+        "ja": "手伝います",
+        "reading": "てつだいます",
+        "my": "ကူညီသည်",
+        "pos": "verb"
+      },
+      {
+        "ja": "呼びます",
+        "reading": "よびます",
+        "my": "ခေါ်သည်",
+        "pos": "verb"
+      },
+      {
+        "ja": "話します",
+        "reading": "はなします",
+        "my": "စကားပြောသည်",
+        "pos": "verb"
+      },
+      {
+        "ja": "見せます",
+        "reading": "みせます",
+        "my": "ပြသည်",
+        "pos": "verb"
+      },
+      {
+        "ja": "始めます",
+        "reading": "はじめます",
+        "my": "စတင်သည်",
+        "pos": "verb"
+      },
+      {
+        "ja": "降ります［雨が〜］",
+        "reading": "ふります［あめが〜］",
+        "my": "[မိုး] ရွာသည်",
+        "pos": "verb"
+      },
+      {
+        "ja": "コピーします",
+        "reading": "コピーします",
+        "my": "မိတ္တူကူးသည်",
+        "pos": "verb"
+      },
+      {
+        "ja": "住所",
+        "reading": "じゅうしょ",
+        "my": "လိပ်စာ",
+        "pos": "noun"
+      },
+      {
+        "ja": "ことし",
+        "reading": "ことし",
+        "my": "ဒီနှစ်",
+        "pos": "noun"
+      },
+      {
+        "ja": "来年",
+        "reading": "らいねん",
+        "my": "နောက်နှစ်",
+        "pos": "noun"
+      },
+      {
+        "ja": "〜月",
+        "reading": "〜がつ",
+        "my": "〜လ",
+        "pos": "counter"
+      }
+    ],
+    "kanji": [],
+    "can_do_goal": "Make polite requests with 〜てください and offer help with 〜ましょうか.",
+    "estimated_minutes": 5,
+    "lesson_template": [
+      "short_burmese_contrast",
+      "recognition",
+      "fill_in",
+      "production_reorder",
+      "mixed_review",
+      "mini_quiz"
+    ],
+    "question_blueprint_ids": [
+      "bp_U7_L04_rec",
+      "bp_U7_L04_fill",
+      "bp_U7_L04_prod",
+      "bp_U7_L04_quiz"
+    ]
+  },
+  {
+    "id": "U7_L05",
+    "unit": "U7",
+    "title_ja": "〜ています（進行・状態）",
+    "title_my_draft": "လုပ်ဆောင်နေဆဲနှင့် အခြေအနေပြ「〜ています」",
+    "grammar_tags": [
+      "present_progressive_te_imasu",
+      "resultant_state_and_habitual_te_imasu"
+    ],
+    "vocab": [
+      {
+        "ja": "住みます",
+        "reading": "すみます",
+        "my": "နေထိုင်သည်",
+        "pos": "verb"
+      },
+      {
+        "ja": "知ります",
+        "reading": "しります",
+        "my": "သိသည်",
+        "pos": "verb"
+      },
+      {
+        "ja": "作ります・造ります",
+        "reading": "つくります",
+        "my": "ပြုလုပ်သည်၊ တည်ဆောက်သည်",
+        "pos": "verb"
+      },
+      {
+        "ja": "売ります",
+        "reading": "うります",
+        "my": "ရောင်းသည်",
+        "pos": "verb"
+      },
+      {
+        "ja": "研究します",
+        "reading": "けんきゅうします",
+        "my": "သုတေသနပြုသည်",
+        "pos": "verb"
+      },
+      {
+        "ja": "独身",
+        "reading": "どくしん",
+        "my": "တစ်ကိုယ်ရေတစ်ကာယ (အိမ်ထောင်မရှိသူ)",
+        "pos": "noun"
+      },
+      {
+        "ja": "製品",
+        "reading": "せいひん",
+        "my": "ထုတ်ကုန်ပစ္စည်း",
+        "pos": "noun"
+      },
+      {
+        "ja": "資料",
+        "reading": "しりょう",
+        "my": "စာရွက်စာတမ်း၊ အချက်အလက်",
+        "pos": "noun"
+      },
+      {
+        "ja": "何月",
+        "reading": "なんがつ",
+        "my": "ဘယ်လ",
+        "pos": "other"
+      },
+      {
+        "ja": "一日",
+        "reading": "ついたち",
+        "my": "၁ ရက်နေ့",
+        "pos": "noun"
+      },
+      {
+        "ja": "十四日",
+        "reading": "じゅうよっか",
+        "my": "၁၄ ရက်နေ့ / ၁၄ ရက်",
+        "pos": "noun"
+      }
+    ],
+    "kanji": [],
+    "can_do_goal": "Describe ongoing actions, habitual work, and resultant states with 〜ています.",
+    "estimated_minutes": 5,
+    "lesson_template": [
+      "short_burmese_contrast",
+      "recognition",
+      "fill_in",
+      "production_reorder",
+      "mixed_review",
+      "mini_quiz"
+    ],
+    "question_blueprint_ids": [
+      "bp_U7_L05_rec",
+      "bp_U7_L05_fill",
+      "bp_U7_L05_prod",
+      "bp_U7_L05_quiz"
+    ]
+  },
+  {
+    "id": "U7_L06",
+    "unit": "U7",
+    "title_ja": "〜てもいいですか・〜てはいけません",
+    "title_my_draft": "ခွင့်တောင်းခြင်း「〜てもいい」နှင့် တားမြစ်ခြင်း「〜てはいけません」",
+    "grammar_tags": [
+      "asking_permission_te_mo_ii_desuka",
+      "prohibition_te_wa_ikemasen"
+    ],
+    "vocab": [
+      {
+        "ja": "座ります",
+        "reading": "すわります",
+        "my": "ထိုင်သည်",
+        "pos": "verb"
+      },
+      {
+        "ja": "立ちます",
+        "reading": "たちます",
+        "my": "မတ်တတ်ရပ်သည်",
+        "pos": "verb"
+      },
+      {
+        "ja": "使います",
+        "reading": "つかいます",
+        "my": "အသုံးပြုသည်",
+        "pos": "verb"
+      },
+      {
+        "ja": "置きます",
+        "reading": "おきます",
+        "my": "ထားသည် (ပစ္စည်းတစ်ခုခုကို)",
+        "pos": "verb"
+      },
+      {
+        "ja": "カタログ",
+        "reading": "カタログ",
+        "my": "ကတ်တလောက် (ပစ္စည်းစာရင်းစာအုပ်)",
+        "pos": "noun"
+      },
+      {
+        "ja": "時刻表",
+        "reading": "じこくひょう",
+        "my": "အချိန်ဇယား (ရထား၊ ဘတ်စ်ကား)",
+        "pos": "noun"
+      },
+      {
+        "ja": "禁煙",
+        "reading": "きんえん",
+        "my": "ဆေးလိပ်မသောက်ရ",
+        "pos": "noun"
+      },
+      {
+        "ja": "駐車場",
+        "reading": "ちゅうしゃじょう",
+        "my": "ကားရပ်နားစခန်း (ပါကင်)",
+        "pos": "noun"
+      },
+      {
+        "ja": "二十日",
+        "reading": "はつか",
+        "my": "၂၀ ရက်နေ့ / ၂၀ ရက်",
+        "pos": "noun"
+      },
+      {
+        "ja": "二十四日",
+        "reading": "にじゅうよっか",
+        "my": "၂၄ ရက်နေ့ / ၂၄ ရက်",
+        "pos": "noun"
+      },
+      {
+        "ja": "〜日",
+        "reading": "〜にち",
+        "my": "〜ရက်နေ့ / 〜ရက်",
+        "pos": "counter"
+      }
+    ],
+    "kanji": [
+      {
+        "char": "立",
+        "readings": [
+          "た",
+          "たつ"
+        ]
+      }
+    ],
+    "can_do_goal": "Ask permission with 〜てもいいですか and state rules/prohibitions with 〜てはいけません.",
+    "estimated_minutes": 5,
+    "lesson_template": [
+      "short_burmese_contrast",
+      "recognition",
+      "fill_in",
+      "production_reorder",
+      "mixed_review",
+      "mini_quiz"
+    ],
+    "question_blueprint_ids": [
+      "bp_U7_L06_rec",
+      "bp_U7_L06_fill",
+      "bp_U7_L06_prod",
+      "bp_U7_L06_quiz"
+    ]
+  },
+  {
+    "id": "U7_L07",
+    "unit": "U7",
+    "title_ja": "〜て、〜・〜てから",
+    "title_my_draft": "လုပ်ဆောင်ချက်အစဉ်လိုက်「〜て」နှင့်「〜てから」",
+    "grammar_tags": [
+      "te_form_verb_chaining",
+      "sequential_precondition_te_kara"
+    ],
+    "vocab": [
+      {
+        "ja": "乗ります［電車に〜］",
+        "reading": "のります［でんしゃに〜］",
+        "my": "[ရထား] စီးသည်",
+        "pos": "verb"
+      },
+      {
+        "ja": "降ります［電車を〜］",
+        "reading": "おります［でんしゃを〜］",
+        "my": "[ရထားပေါ်မှ] ဆင်းသည်",
+        "pos": "verb"
+      },
+      {
+        "ja": "乗り換えます",
+        "reading": "のりかえます",
+        "my": "(ယာဉ်) ပြောင်းစီးသည်",
+        "pos": "verb"
+      },
+      {
+        "ja": "浴びます［シャワーを〜］",
+        "reading": "あびます［シャワーを〜］",
+        "my": "[ရေပန်း] ချိုးသည်",
+        "pos": "verb"
+      },
+      {
+        "ja": "入れます",
+        "reading": "いれます",
+        "my": "ထည့်သည်",
+        "pos": "verb"
+      },
+      {
+        "ja": "思い出します",
+        "reading": "おもいだします",
+        "my": "ပြန်လည်သတိရသည်",
+        "pos": "verb"
+      },
+      {
+        "ja": "シャワー",
+        "reading": "シャワー",
+        "my": "ရေပန်း",
+        "pos": "noun"
+      },
+      {
+        "ja": "何日",
+        "reading": "なんにち",
+        "my": "ဘယ်နှရက်နေ့ / ဘယ်နှရက်",
+        "pos": "other"
+      },
+      {
+        "ja": "普通",
+        "reading": "ふつう",
+        "my": "ရိုးရိုးရထား",
+        "pos": "noun"
+      },
+      {
+        "ja": "急行",
+        "reading": "きゅうこう",
+        "my": "အမြန်ရထား",
+        "pos": "noun"
+      },
+      {
+        "ja": "特急",
+        "reading": "とっきゅう",
+        "my": "အထူးအမြန်ရထား",
+        "pos": "noun"
+      }
+    ],
+    "kanji": [],
+    "can_do_goal": "Chain sequential actions with て-form and express after-doing with 〜てから.",
+    "estimated_minutes": 5,
+    "lesson_template": [
+      "short_burmese_contrast",
+      "recognition",
+      "fill_in",
+      "production_reorder",
+      "mixed_review",
+      "mini_quiz"
+    ],
+    "question_blueprint_ids": [
+      "bp_U7_L07_rec",
+      "bp_U7_L07_fill",
+      "bp_U7_L07_prod",
+      "bp_U7_L07_quiz"
+    ]
+  },
+  {
+    "id": "U7_L08",
+    "unit": "U7",
+    "title_ja": "形容詞・名詞のて形・どうやって",
+    "title_my_draft": "နာမဝိသေသန/နာမ် ဆက်စပ်ပုံနှင့်「どうやって」",
+    "grammar_tags": [
+      "adjective_and_noun_clause_linking",
+      "interrogative_method_douyatte"
+    ],
+    "vocab": [
+      {
+        "ja": "どうやって",
+        "reading": "どうやって",
+        "my": "ဘယ်လိုနည်းလမ်းနဲ့လဲ",
+        "pos": "other"
+      },
+      {
+        "ja": "どのくらい",
+        "reading": "どのくらい",
+        "my": "ဘယ်လောက်ကြာသလဲ / ဘယ်လောက်လဲ",
+        "pos": "other"
+      },
+      {
+        "ja": "若い",
+        "reading": "わかい",
+        "my": "ငယ်ရွယ်သော",
+        "pos": "adj"
+      },
+      {
+        "ja": "長い",
+        "reading": "ながい",
+        "my": "ရှည်သော",
+        "pos": "adj"
+      },
+      {
+        "ja": "短い",
+        "reading": "みじかい",
+        "my": "တိုသော",
+        "pos": "adj"
+      },
+      {
+        "ja": "明るい",
+        "reading": "あかるい",
+        "my": "လင်းထိန်သော၊ သွက်လက်ရွှင်လန်းသော",
+        "pos": "adj"
+      },
+      {
+        "ja": "暗い",
+        "reading": "くらい",
+        "my": "မှောင်မိုက်သော",
+        "pos": "adj"
+      },
+      {
+        "ja": "体",
+        "reading": "からだ",
+        "my": "ခန္ဓာကိုယ်",
+        "pos": "noun"
+      },
+      {
+        "ja": "道",
+        "reading": "みち",
+        "my": "လမ်း",
+        "pos": "noun"
+      },
+      {
+        "ja": "橋",
+        "reading": "はし",
+        "my": "တံတား",
+        "pos": "noun"
+      }
+    ],
+    "kanji": [
+      {
+        "char": "道",
+        "readings": [
+          "みち"
+        ]
+      }
+    ],
+    "can_do_goal": "Join adjective/noun clauses with 〜くて/〜で and ask how to do something with どうやって.",
+    "estimated_minutes": 5,
+    "lesson_template": [
+      "short_burmese_contrast",
+      "recognition",
+      "fill_in",
+      "production_reorder",
+      "mixed_review",
+      "mini_quiz"
+    ],
+    "question_blueprint_ids": [
+      "bp_U7_L08_rec",
+      "bp_U7_L08_fill",
+      "bp_U7_L08_prod",
+      "bp_U7_L08_quiz"
+    ]
+  },
+  {
+    "id": "U8_L01",
+    "unit": "U8",
+    "title_ja": "動詞のない形",
+    "title_my_draft": "ကြိယာ ない ပုံစံပြောင်းနည်း",
+    "grammar_tags": [
+      "verb_nai_form_conjugation"
+    ],
+    "vocab": [
+      {
+        "ja": "覚えます",
+        "reading": "おぼえます",
+        "my": "မှတ်မိသည်၊ အလွတ်ကျက်သည်",
+        "pos": "verb"
+      },
+      {
+        "ja": "忘れます",
+        "reading": "わすれます",
+        "my": "မေ့လျော့သည်",
+        "pos": "verb"
+      },
+      {
+        "ja": "なくします",
+        "reading": "なくします",
+        "my": "ပျောက်ဆုံးသည်",
+        "pos": "verb"
+      },
+      {
+        "ja": "払います",
+        "reading": "はらいます",
+        "my": "ပေးချေသည် (ငွေ)",
+        "pos": "verb"
+      },
+      {
+        "ja": "返します",
+        "reading": "かえします",
+        "my": "ပြန်ပေးသည် (ပစ္စည်း/ငွေ)",
+        "pos": "verb"
+      },
+      {
+        "ja": "出かけます",
+        "reading": "でかけます",
+        "my": "အပြင်ထွက်သည်",
+        "pos": "verb"
+      },
+      {
+        "ja": "脱ぎます",
+        "reading": "ぬぎます",
+        "my": "ချွတ်သည် (အဝတ်အစား/ဖိနပ်)",
+        "pos": "verb"
+      },
+      {
+        "ja": "持って行きます",
+        "reading": "もっていきます",
+        "my": "ယူသွားသည်",
+        "pos": "verb"
+      },
+      {
+        "ja": "心配します",
+        "reading": "しんぱいします",
+        "my": "စိတ်ပူသည်",
+        "pos": "verb"
+      },
+      {
+        "ja": "次の",
+        "reading": "つぎの",
+        "my": "နောက်တစ်ခု၊ နောက်လာမည့်",
+        "pos": "other"
+      },
+      {
+        "ja": "どういたしまして",
+        "reading": "どういたしまして",
+        "my": "ရပါတယ်၊ ကိစ္စမရှိပါဘူး",
+        "pos": "other"
+      }
+    ],
+    "kanji": [],
+    "can_do_goal": "Conjugate Group I, II, and III verbs into plain negative ない-form.",
+    "estimated_minutes": 6,
+    "lesson_template": [
+      "short_burmese_contrast",
+      "recognition",
+      "fill_in",
+      "production_reorder",
+      "mixed_review",
+      "mini_quiz"
+    ],
+    "question_blueprint_ids": [
+      "bp_U8_L01_rec",
+      "bp_U8_L01_fill",
+      "bp_U8_L01_prod",
+      "bp_U8_L01_quiz"
+    ]
+  },
+  {
+    "id": "U8_L02",
+    "unit": "U8",
+    "title_ja": "〜ないでください・〜は（対比）",
+    "title_my_draft": "မလုပ်ပါနဲ့「〜ないでください」",
+    "grammar_tags": [
+      "negative_request_naide_kudasai",
+      "object_topicalization_wa"
+    ],
+    "vocab": [
+      {
+        "ja": "残業します",
+        "reading": "ざんぎょうします",
+        "my": "အချိန်ပိုဆင်းသည် (အလုပ်)",
+        "pos": "verb"
+      },
+      {
+        "ja": "出張します",
+        "reading": "しゅっちょうします",
+        "my": "ခရီးထွက်သည် (အလုပ်ကိစ္စဖြင့်)",
+        "pos": "verb"
+      },
+      {
+        "ja": "パスポート",
+        "reading": "パスポート",
+        "my": "နိုင်ငံကူးလက်မှတ် (ပတ်စ်ပို့)",
+        "pos": "noun"
+      },
+      {
+        "ja": "大切［な］",
+        "reading": "たいせつ［な］",
+        "my": "အရေးကြီးသော၊ တန်ဖိုးရှိသော",
+        "pos": "adj"
+      },
+      {
+        "ja": "大丈夫［な］",
+        "reading": "だいじょうぶ［な］",
+        "my": "အဆင်ပြေသော၊ စိတ်ချရသော",
+        "pos": "adj"
+      },
+      {
+        "ja": "危ない",
+        "reading": "あぶない",
+        "my": "အန္တရာယ်ရှိသော",
+        "pos": "adj"
+      },
+      {
+        "ja": "問題",
+        "reading": "もんだい",
+        "my": "ပြဿနာ၊ မေးခွန်း",
+        "pos": "noun"
+      },
+      {
+        "ja": "〜番線",
+        "reading": "〜ばんせん",
+        "my": "ပလက်ဖောင်းနံပါတ် 〜",
+        "pos": "other"
+      },
+      {
+        "ja": "晩ごはん",
+        "reading": "ばんごはん",
+        "my": "ညစာ",
+        "pos": "noun"
+      },
+      {
+        "ja": "紅茶",
+        "reading": "こうちゃ",
+        "my": "လက်ဖက်ရည် (အနက်)",
+        "pos": "noun"
+      },
+      {
+        "ja": "ビール",
+        "reading": "ビール",
+        "my": "ဘီယာ",
+        "pos": "noun"
+      }
+    ],
+    "kanji": [],
+    "can_do_goal": "Ask someone not to do something with 〜ないでください and topicalize objects with は.",
+    "estimated_minutes": 5,
+    "lesson_template": [
+      "short_burmese_contrast",
+      "recognition",
+      "fill_in",
+      "production_reorder",
+      "mixed_review",
+      "mini_quiz"
+    ],
+    "question_blueprint_ids": [
+      "bp_U8_L02_rec",
+      "bp_U8_L02_fill",
+      "bp_U8_L02_prod",
+      "bp_U8_L02_quiz"
+    ]
+  },
+  {
+    "id": "U8_L03",
+    "unit": "U8",
+    "title_ja": "〜なければなりません・〜なくてもいいです",
+    "title_my_draft": "လုပ်ရမည်「〜なければなりません」နှင့် မလုပ်လည်းရ「〜なくてもいい」",
+    "grammar_tags": [
+      "obligation_nakereba_narimasen",
+      "lack_of_necessity_nakutemo_ii_desu"
+    ],
+    "vocab": [
+      {
+        "ja": "薬",
+        "reading": "くすり",
+        "my": "ဆေး",
+        "pos": "noun"
+      },
+      {
+        "ja": "お風呂",
+        "reading": "おふろ",
+        "my": "ရေချိုးခန်း / ရေစိမ်ကန်",
+        "pos": "noun"
+      },
+      {
+        "ja": "レポート",
+        "reading": "レポート",
+        "my": "အစီရင်ခံစာ",
+        "pos": "noun"
+      },
+      {
+        "ja": "熱",
+        "reading": "ねつ",
+        "my": "အဖျား (ကိုယ်ပူခြင်း)",
+        "pos": "noun"
+      },
+      {
+        "ja": "病気",
+        "reading": "びょうき",
+        "my": "ရောဂါ၊ ဖျားနာခြင်း",
+        "pos": "noun"
+      },
+      {
+        "ja": "かぜ",
+        "reading": "かぜ",
+        "my": "အအေးမိခြင်း",
+        "pos": "noun"
+      },
+      {
+        "ja": "ちょっと〜まで",
+        "reading": "ちょっと〜まで",
+        "my": "ခဏလောက် 〜 အထိ သွားမလို့ပါ",
+        "pos": "other"
+      },
+      {
+        "ja": "〜までに",
+        "reading": "〜までに",
+        "my": "〜မတိုင်ခင်အထိ (နောက်ဆုံးသတ်မှတ်ချိန်)",
+        "pos": "particle"
+      },
+      {
+        "ja": "［お］酒",
+        "reading": "［お］さけ",
+        "my": "အရက်၊ ဂျပန်ဆာကေး",
+        "pos": "noun"
+      },
+      {
+        "ja": "ビデオ",
+        "reading": "ビデオ",
+        "my": "ဗီဒီယို",
+        "pos": "noun"
+      },
+      {
+        "ja": "庭",
+        "reading": "にわ",
+        "my": "ဥယျာဉ်၊ ခြံဝင်း",
+        "pos": "noun"
+      }
+    ],
+    "kanji": [],
+    "can_do_goal": "Express obligation with 〜なければなりません and lack of necessity with 〜なくてもいいです.",
+    "estimated_minutes": 5,
+    "lesson_template": [
+      "short_burmese_contrast",
+      "recognition",
+      "fill_in",
+      "production_reorder",
+      "mixed_review",
+      "mini_quiz"
+    ],
+    "question_blueprint_ids": [
+      "bp_U8_L03_rec",
+      "bp_U8_L03_fill",
+      "bp_U8_L03_prod",
+      "bp_U8_L03_quiz"
+    ]
+  },
+  {
+    "id": "U8_L04",
+    "unit": "U8",
+    "title_ja": "〜までに・知りません",
+    "title_my_draft": "နောက်ဆုံးအချိန်「までに」နှင့်「知りません」",
+    "grammar_tags": [
+      "deadline_particle_madeni",
+      "negation_of_shitte_imasu_shirimasen"
+    ],
+    "vocab": [
+      {
+        "ja": "テニス",
+        "reading": "テニス",
+        "my": "တင်းနစ်",
+        "pos": "noun"
+      },
+      {
+        "ja": "［お］花見",
+        "reading": "［お］はなみ",
+        "my": "ချယ်ရီပန်းကြည့်ပွဲ",
+        "pos": "noun"
+      },
+      {
+        "ja": "何",
+        "reading": "なに",
+        "my": "ဘာ",
+        "pos": "noun"
+      },
+      {
+        "ja": "何ですか",
+        "reading": "なんですか",
+        "my": "ဘာများလဲခင်ဗျာ/ရှင်",
+        "pos": "other"
+      },
+      {
+        "ja": "じゃ、また［あした］",
+        "reading": "じゃ、また［あした］",
+        "my": "ဒါဆို [မနက်ဖြန်] မှတွေ့မယ်နော်",
+        "pos": "other"
+      },
+      {
+        "ja": "切ります",
+        "reading": "きります",
+        "my": "ဖြတ်သည်၊ လှီးသည်",
+        "pos": "verb"
+      },
+      {
+        "ja": "送ります",
+        "reading": "おくります",
+        "my": "ပို့သည် / [လူကို] လိုက်ပို့သည်",
+        "pos": "verb"
+      },
+      {
+        "ja": "ファクス",
+        "reading": "ファクス",
+        "my": "ဖက်စ်",
+        "pos": "noun"
+      },
+      {
+        "ja": "ワープロ",
+        "reading": "ワープロ",
+        "my": "စာစီစက်",
+        "pos": "noun"
+      },
+      {
+        "ja": "ホッチキス",
+        "reading": "ホッチキス",
+        "my": "စာရွက်ချုပ်စက် (စတက်ပလာ)",
+        "pos": "noun"
+      },
+      {
+        "ja": "セロテープ",
+        "reading": "セロテープ",
+        "my": "တိပ်ပြား (ဆယ်လိုတိပ်)",
+        "pos": "noun"
+      }
+    ],
+    "kanji": [],
+    "can_do_goal": "Specify deadlines with までに and negate knowing with 知りません.",
+    "estimated_minutes": 4,
+    "lesson_template": [
+      "short_burmese_contrast",
+      "recognition",
+      "fill_in",
+      "production_reorder",
+      "mixed_review",
+      "mini_quiz"
+    ],
+    "question_blueprint_ids": [
+      "bp_U8_L04_rec",
+      "bp_U8_L04_fill",
+      "bp_U8_L04_prod",
+      "bp_U8_L04_quiz"
+    ]
+  },
+  {
+    "id": "U8_L05",
+    "unit": "U8",
+    "title_ja": "動詞の辞書形・〜まえに",
+    "title_my_draft": "အဘိဓာန်ပုံစံနှင့်「〜まえに」",
+    "grammar_tags": [
+      "verb_dictionary_form_conjugation",
+      "temporal_sequence_mae_ni"
+    ],
+    "vocab": [
+      {
+        "ja": "洗います",
+        "reading": "あらいます",
+        "my": "ဆေးကြောသည်",
+        "pos": "verb"
+      },
+      {
+        "ja": "弾きます",
+        "reading": "ひきます",
+        "my": "တီးခတ်သည် (စန္ဒရား၊ ဂစ်တာ စသည်)",
+        "pos": "verb"
+      },
+      {
+        "ja": "歌います",
+        "reading": "うたいます",
+        "my": "သီချင်းဆိုသည်",
+        "pos": "verb"
+      },
+      {
+        "ja": "集めます",
+        "reading": "あつめます",
+        "my": "စုဆောင်းသည်",
+        "pos": "verb"
+      },
+      {
+        "ja": "捨てます",
+        "reading": "すてます",
+        "my": "လွှင့်ပစ်သည်",
+        "pos": "verb"
+      },
+      {
+        "ja": "換えます",
+        "reading": "かえます",
+        "my": "လဲလှယ်သည်",
+        "pos": "verb"
+      },
+      {
+        "ja": "運転します",
+        "reading": "うんてんします",
+        "my": "ကားမောင်းသည်",
+        "pos": "verb"
+      },
+      {
+        "ja": "予約します",
+        "reading": "よやくします",
+        "my": "ကြိုတင်စာရင်းသွင်းသည် (ဘွတ်ကင်လုပ်သည်)",
+        "pos": "verb"
+      },
+      {
+        "ja": "日記",
+        "reading": "にっき",
+        "my": "နေ့စဉ်မှတ်တမ်း (ဒိုင်ယာရီ)",
+        "pos": "noun"
+      },
+      {
+        "ja": "消しゴム",
+        "reading": "けしゴム",
+        "my": "ခဲဖျက်",
+        "pos": "noun"
+      },
+      {
+        "ja": "紙",
+        "reading": "かみ",
+        "my": "စက္ကူ",
+        "pos": "noun"
+      }
+    ],
+    "kanji": [],
+    "can_do_goal": "Convert verbs to dictionary form and state actions done before another event with 〜まえに.",
+    "estimated_minutes": 5,
+    "lesson_template": [
+      "short_burmese_contrast",
+      "recognition",
+      "fill_in",
+      "production_reorder",
+      "mixed_review",
+      "mini_quiz"
+    ],
+    "question_blueprint_ids": [
+      "bp_U8_L05_rec",
+      "bp_U8_L05_fill",
+      "bp_U8_L05_prod",
+      "bp_U8_L05_quiz"
+    ]
+  },
+  {
+    "id": "U8_L06",
+    "unit": "U8",
+    "title_ja": "〜ことができます・趣味は〜ことです",
+    "title_my_draft": "စွမ်းဆောင်နိုင်မှု「ことができます」နှင့် ဝါသနာ",
+    "grammar_tags": [
+      "expressing_ability_koto_ga_dekimasu",
+      "expressing_hobbies_shumi_wa_koto_desu"
+    ],
+    "vocab": [
+      {
+        "ja": "できます",
+        "reading": "できます",
+        "my": "လုပ်နိုင်သည်၊ တတ်မြောက်သည်",
+        "pos": "verb"
+      },
+      {
+        "ja": "ピアノ",
+        "reading": "ピアノ",
+        "my": "စန္ဒရား",
+        "pos": "noun"
+      },
+      {
+        "ja": "スキー",
+        "reading": "スキー",
+        "my": "နှင်းလျှောစီးခြင်း",
+        "pos": "noun"
+      },
+      {
+        "ja": "料理する",
+        "reading": "りょうりする",
+        "my": "ဟင်းချက်သည်",
+        "pos": "verb"
+      },
+      {
+        "ja": "ドライブ",
+        "reading": "ドライブ",
+        "my": "ကားမောင်းအပျော်ခရီးထွက်ခြင်း",
+        "pos": "noun"
+      },
+      {
+        "ja": "趣味",
+        "reading": "しゅみ",
+        "my": "ဝါသနာ",
+        "pos": "noun"
+      },
+      {
+        "ja": "旅行する",
+        "reading": "りょこうする",
+        "my": "ခရီးသွားသည်",
+        "pos": "verb"
+      },
+      {
+        "ja": "クリスマス",
+        "reading": "クリスマス",
+        "my": "ခရစ္စမတ်",
+        "pos": "noun"
+      },
+      {
+        "ja": "父",
+        "reading": "ちち",
+        "my": "အဖေ (မိမိအဖေ)",
+        "pos": "noun"
+      },
+      {
+        "ja": "［〜、］すてきですね",
+        "reading": "［〜、］すてきですね",
+        "my": "[〜က] လှလိုက်တာနော်၊ သိပ်ကောင်းတာပဲနော်",
+        "pos": "other"
+      },
+      {
+        "ja": "ごめんください",
+        "reading": "ごめんください",
+        "my": "အိမ်ရှင်တို့ (အိမ်လည်သွားရာတွင် ခွင့်တောင်းနှုတ်ဆက်စကား)",
+        "pos": "other"
+      }
+    ],
+    "kanji": [
+      {
+        "char": "父",
+        "readings": [
+          "ちち",
+          "とう"
+        ]
+      }
+    ],
+    "can_do_goal": "State abilities with ことができます and describe hobbies with dictionary-form + こと.",
+    "estimated_minutes": 5,
+    "lesson_template": [
+      "short_burmese_contrast",
+      "recognition",
+      "fill_in",
+      "production_reorder",
+      "mixed_review",
+      "mini_quiz"
+    ],
+    "question_blueprint_ids": [
+      "bp_U8_L06_rec",
+      "bp_U8_L06_fill",
+      "bp_U8_L06_prod",
+      "bp_U8_L06_quiz"
+    ]
+  },
+  {
+    "id": "U8_L07",
+    "unit": "U8",
+    "title_ja": "なかなか〜ない・ぜひ",
+    "title_my_draft": "「なかなか〜ない」နှင့်「ぜひ」",
+    "grammar_tags": [
+      "adverb_nakanaka_with_negative",
+      "adverb_zehi_strong_desire"
+    ],
+    "vocab": [
+      {
+        "ja": "なかなか",
+        "reading": "なかなか",
+        "my": "တော်ရုံနှင့် (မ〜ဘူး)",
+        "pos": "other"
+      },
+      {
+        "ja": "ぜひ",
+        "reading": "ぜひ",
+        "my": "မဖြစ်မနေ၊ ဆက်ဆက်",
+        "pos": "other"
+      },
+      {
+        "ja": "馬",
+        "reading": "うま",
+        "my": "မြင်း",
+        "pos": "noun"
+      },
+      {
+        "ja": "動物",
+        "reading": "どうぶつ",
+        "my": "တိရစ္ဆာန်",
+        "pos": "noun"
+      },
+      {
+        "ja": "国際〜",
+        "reading": "こくさい〜",
+        "my": "နိုင်ငံတကာ〜",
+        "pos": "other"
+      },
+      {
+        "ja": "現金",
+        "reading": "げんきん",
+        "my": "ငွေသား (လက်ငင်းငွေ)",
+        "pos": "noun"
+      },
+      {
+        "ja": "いらっしゃい",
+        "reading": "いらっしゃい",
+        "my": "ကြွပါ၊ ဝင်ပါ (အိမ်ရှင်မှ ကြိုဆိုနှုတ်ဆက်စကား)",
+        "pos": "other"
+      },
+      {
+        "ja": "失礼します",
+        "reading": "しつれいします",
+        "my": "ခွင့်ပြုပါ (အိမ်ထဲဝင်ချိန်/ပြန်ချိန်သုံး)",
+        "pos": "other"
+      },
+      {
+        "ja": "［〜は］いかがですか",
+        "reading": "［〜は］いかがですか",
+        "my": "[〜ကို] သုံးဆောင်ပါဦးလား",
+        "pos": "other"
+      },
+      {
+        "ja": "いただきます",
+        "reading": "いただきます",
+        "my": "စားပါတော့မယ် / သောက်ပါတော့မယ်",
+        "pos": "other"
+      },
+      {
+        "ja": "ごちそうさま［でした］",
+        "reading": "ごちそうさま［でした］",
+        "my": "စားကောင်းပါတယ် / ကျေးဇူးတင်ပါတယ် (စားပြီးနောက်သုံး)",
+        "pos": "other"
+      }
+    ],
+    "kanji": [],
+    "can_do_goal": "Use なかなか with negatives for difficulty and ぜひ for strong wishes.",
+    "estimated_minutes": 4,
+    "lesson_template": [
+      "short_burmese_contrast",
+      "recognition",
+      "fill_in",
+      "production_reorder",
+      "mixed_review",
+      "mini_quiz"
+    ],
+    "question_blueprint_ids": [
+      "bp_U8_L07_rec",
+      "bp_U8_L07_fill",
+      "bp_U8_L07_prod",
+      "bp_U8_L07_quiz"
+    ]
+  },
+  {
+    "id": "U9_L01",
+    "unit": "U9",
+    "title_ja": "動詞のた形",
+    "title_my_draft": "ကြိယာ た ပုံစံပြောင်းနည်း",
+    "grammar_tags": [
+      "verb_ta_form_conjugation"
+    ],
+    "vocab": [
+      {
+        "ja": "登ります［山に〜］",
+        "reading": "のぼります［やまに〜］",
+        "my": "[တောင်] တက်သည်",
+        "pos": "verb"
+      },
+      {
+        "ja": "泊まります［ホテルに〜］",
+        "reading": "とまります［ホテルに〜］",
+        "my": "[ဟိုတယ်မှာ] တည်းခိုသည်",
+        "pos": "verb"
+      },
+      {
+        "ja": "掃除します",
+        "reading": "そうじします",
+        "my": "သန့်ရှင်းရေးလုပ်သည်",
+        "pos": "verb"
+      },
+      {
+        "ja": "洗濯します",
+        "reading": "せんたくします",
+        "my": "အဝတ်လျှော်သည်",
+        "pos": "verb"
+      },
+      {
+        "ja": "練習します",
+        "reading": "れんしゅうします",
+        "my": "လေ့ကျင့်သည်",
+        "pos": "verb"
+      },
+      {
+        "ja": "なります",
+        "reading": "なります",
+        "my": "ဖြစ်လာသည် (အခြေအနေပြောင်းလဲလာသည်)",
+        "pos": "verb"
+      },
+      {
+        "ja": "直します",
+        "reading": "なおします",
+        "my": "ပြင်ဆင်သည်၊ အမှားပြင်သည်",
+        "pos": "verb"
+      },
+      {
+        "ja": "調べます",
+        "reading": "しらべます",
+        "my": "စုံစမ်းစစ်ဆေးသည်၊ ရှာဖွေသည်",
+        "pos": "verb"
+      },
+      {
+        "ja": "修理します",
+        "reading": "しゅうりします",
+        "my": "စက်ပစ္စည်းပြုပြင်သည်",
+        "pos": "verb"
+      },
+      {
+        "ja": "ハンサム［な］",
+        "reading": "ハンサム［な］",
+        "my": "ချောမောခန့်ညားသော",
+        "pos": "adj"
+      },
+      {
+        "ja": "冷たい",
+        "reading": "つめたい",
+        "my": "အေးစက်သော (အထိအတွေ့)",
+        "pos": "adj"
+      }
+    ],
+    "kanji": [
+      {
+        "char": "山",
+        "readings": [
+          "やま"
+        ]
+      }
+    ],
+    "can_do_goal": "Form plain past た-form across all three verb groups from the て-form pattern.",
+    "estimated_minutes": 6,
+    "lesson_template": [
+      "short_burmese_contrast",
+      "recognition",
+      "fill_in",
+      "production_reorder",
+      "mixed_review",
+      "mini_quiz"
+    ],
+    "question_blueprint_ids": [
+      "bp_U9_L01_rec",
+      "bp_U9_L01_fill",
+      "bp_U9_L01_prod",
+      "bp_U9_L01_quiz"
+    ]
+  },
+  {
+    "id": "U9_L02",
+    "unit": "U9",
+    "title_ja": "〜たことがあります・〜たり〜たりします",
+    "title_my_draft": "အတွေ့အကြုံ「〜たことがある」နှင့် ဥပမာပြ「〜たり〜たり」",
+    "grammar_tags": [
+      "past_experience_ta_koto_ga_arimasu",
+      "representative_actions_tari_shimasu"
+    ],
+    "vocab": [
+      {
+        "ja": "温泉",
+        "reading": "おんせん",
+        "my": "ရေပူစမ်း",
+        "pos": "noun"
+      },
+      {
+        "ja": "一度",
+        "reading": "いちど",
+        "my": "တစ်ကြိမ်",
+        "pos": "counter"
+      },
+      {
+        "ja": "いろいろ［な］",
+        "reading": "いろいろ［な］",
+        "my": "အမျိုးမျိုးသော",
+        "pos": "adj"
+      },
+      {
+        "ja": "相撲",
+        "reading": "すもう",
+        "my": "ဆူမိုနပန်း",
+        "pos": "noun"
+      },
+      {
+        "ja": "歌舞伎",
+        "reading": "かぶき",
+        "my": "ခါဘုကိ (ဂျပန်ရိုးရာပြဇာတ်)",
+        "pos": "noun"
+      },
+      {
+        "ja": "着物",
+        "reading": "きもの",
+        "my": "ကီမိုနို (ဂျပန်ရိုးရာဝတ်စုံ)",
+        "pos": "noun"
+      },
+      {
+        "ja": "難しい",
+        "reading": "むずかしい",
+        "my": "ခက်ခဲသော",
+        "pos": "adj"
+      },
+      {
+        "ja": "易しい",
+        "reading": "やさしい",
+        "my": "လွယ်ကူသော",
+        "pos": "adj"
+      },
+      {
+        "ja": "低い",
+        "reading": "ひくい",
+        "my": "နိမ့်သော",
+        "pos": "adj"
+      },
+      {
+        "ja": "白い",
+        "reading": "しろい",
+        "my": "အဖြူရောင်ဖြစ်သော",
+        "pos": "adj"
+      },
+      {
+        "ja": "黒い",
+        "reading": "くろい",
+        "my": "အနက်ရောင်ဖြစ်သော",
+        "pos": "adj"
+      }
+    ],
+    "kanji": [
+      {
+        "char": "白",
+        "readings": [
+          "しろ",
+          "しろい"
+        ]
+      },
+      {
+        "char": "黒",
+        "readings": [
+          "くろ"
+        ]
+      }
+    ],
+    "can_do_goal": "Talk about past experiences with 〜たことがある and representative activities with 〜たり〜たりします.",
+    "estimated_minutes": 5,
+    "lesson_template": [
+      "short_burmese_contrast",
+      "recognition",
+      "fill_in",
+      "production_reorder",
+      "mixed_review",
+      "mini_quiz"
+    ],
+    "question_blueprint_ids": [
+      "bp_U9_L02_rec",
+      "bp_U9_L02_fill",
+      "bp_U9_L02_prod",
+      "bp_U9_L02_quiz"
+    ]
+  },
+  {
+    "id": "U9_L03",
+    "unit": "U9",
+    "title_ja": "普通形（現在・否定）",
+    "title_my_draft": "ရိုးရိုးပုံစံ (ပစ္စုပ္ပန်နှင့် အငြင်း)",
+    "grammar_tags": [
+      "short_forms_present_plain"
+    ],
+    "vocab": [
+      {
+        "ja": "思います",
+        "reading": "おもいます",
+        "my": "ထင်သည်၊ ယူဆသည်",
+        "pos": "verb"
+      },
+      {
+        "ja": "言います",
+        "reading": "いいます",
+        "my": "ပြောသည်",
+        "pos": "verb"
+      },
+      {
+        "ja": "勝ちます",
+        "reading": "かちます",
+        "my": "အနိုင်ရသည်",
+        "pos": "verb"
+      },
+      {
+        "ja": "負けます",
+        "reading": "まけます",
+        "my": "ရှုံးနိမ့်သည်",
+        "pos": "verb"
+      },
+      {
+        "ja": "役に立ちます",
+        "reading": "やくにたちます",
+        "my": "အသုံးဝင်သည်၊ အကျိုးပြုသည်",
+        "pos": "verb"
+      },
+      {
+        "ja": "動きます",
+        "reading": "うごきます",
+        "my": "လှုပ်ရှားသည်၊ အလုပ်လုပ်သည် (စက်ပစ္စည်း)",
+        "pos": "verb"
+      },
+      {
+        "ja": "やめます［会社を〜］",
+        "reading": "やめます［かいしゃを〜］",
+        "my": "[အလုပ်/ကုမ္ပဏီ] ထွက်သည်၊ ရပ်နားသည် / [ကုမ္ပဏီ/အလုပ်] ထွက်သည်",
+        "pos": "verb"
+      },
+      {
+        "ja": "気をつけます",
+        "reading": "きをつけます",
+        "my": "သတိထားသည်၊ ဂရုစိုက်သည် / [ကားကို] သတိထားသည်၊ ဂရုစိုက်သည်",
+        "pos": "verb"
+      },
+      {
+        "ja": "留学します",
+        "reading": "りゅうがくします",
+        "my": "နိုင်ငံခြားတွင် ပညာတော်သင်သွားသည်",
+        "pos": "verb"
+      },
+      {
+        "ja": "赤い",
+        "reading": "あかい",
+        "my": "အနီရောင်ဖြစ်သော",
+        "pos": "adj"
+      },
+      {
+        "ja": "所",
+        "reading": "ところ",
+        "my": "နေရာ",
+        "pos": "noun"
+      }
+    ],
+    "kanji": [
+      {
+        "char": "言",
+        "readings": [
+          "い",
+          "いう"
+        ]
+      },
+      {
+        "char": "赤",
+        "readings": [
+          "あか",
+          "あかい"
+        ]
+      }
+    ],
+    "can_do_goal": "Convert polite present affirmative and negative predicates into plain forms.",
+    "estimated_minutes": 6,
+    "lesson_template": [
+      "short_burmese_contrast",
+      "recognition",
+      "fill_in",
+      "production_reorder",
+      "mixed_review",
+      "mini_quiz"
+    ],
+    "question_blueprint_ids": [
+      "bp_U9_L03_rec",
+      "bp_U9_L03_fill",
+      "bp_U9_L03_prod",
+      "bp_U9_L03_quiz"
+    ]
+  },
+  {
+    "id": "U9_L04",
+    "unit": "U9",
+    "title_ja": "普通形（過去）と丁寧・普通の使い分け",
+    "title_my_draft": "ရိုးရိုးပုံစံ (အတိတ်) နှင့် ယဉ်ကျေး/ရိုးရိုးပုံစံ",
+    "grammar_tags": [
+      "short_forms_past_plain",
+      "polite_vs_plain_form_paradigm"
+    ],
+    "vocab": [
+      {
+        "ja": "本当ですか",
+        "reading": "ほんとうですか",
+        "my": "တကယ်လား",
+        "pos": "other"
+      },
+      {
+        "ja": "うそ",
+        "reading": "うそ",
+        "my": "မုသား၊ အလိမ်အညာ",
+        "pos": "noun"
+      },
+      {
+        "ja": "すごいですね",
+        "reading": "すごいですね",
+        "my": "မိုက်လိုက်တာနော်၊ အံ့ဩစရာပဲနော်",
+        "pos": "other"
+      },
+      {
+        "ja": "うん",
+        "reading": "うん",
+        "my": "အင်း (ရင်းနှီးသောအဖြေစကား)",
+        "pos": "other"
+      },
+      {
+        "ja": "ううん",
+        "reading": "ううん",
+        "my": "ဟင့်အင်း (ရင်းနှီးသူချင်းသုံး)",
+        "pos": "other"
+      },
+      {
+        "ja": "アニメ",
+        "reading": "アニメ",
+        "my": "ကာတွန်းရုပ်ရှင် (Anime)",
+        "pos": "noun"
+      },
+      {
+        "ja": "マンガ",
+        "reading": "マンガ",
+        "my": "ကာတွန်းစာအုပ် (Manga)",
+        "pos": "noun"
+      },
+      {
+        "ja": "ニュース",
+        "reading": "ニュース",
+        "my": "သတင်း",
+        "pos": "noun"
+      },
+      {
+        "ja": "最近",
+        "reading": "さいきん",
+        "my": "မကြာသေးမီက၊ အခုတလော",
+        "pos": "noun"
+      },
+      {
+        "ja": "デザイン",
+        "reading": "デザイン",
+        "my": "ဒီဇိုင်း",
+        "pos": "noun"
+      }
+    ],
+    "kanji": [],
+    "can_do_goal": "Form plain past predicates and switch accurately between polite and plain styles.",
+    "estimated_minutes": 5,
+    "lesson_template": [
+      "short_burmese_contrast",
+      "recognition",
+      "fill_in",
+      "production_reorder",
+      "mixed_review",
+      "mini_quiz"
+    ],
+    "question_blueprint_ids": [
+      "bp_U9_L04_rec",
+      "bp_U9_L04_fill",
+      "bp_U9_L04_prod",
+      "bp_U9_L04_quiz"
+    ]
+  },
+  {
+    "id": "U9_L05",
+    "unit": "U9",
+    "title_ja": "〜と思います・〜と言いました・〜でしょう",
+    "title_my_draft": "ထင်မြင်ချက်「〜と思います」နှင့်「〜でしょう」",
+    "grammar_tags": [
+      "opinion_and_quote_to_omoimasu_iimasu",
+      "seeking_confirmation_deshou"
+    ],
+    "vocab": [
+      {
+        "ja": "たぶん",
+        "reading": "たぶん",
+        "my": "ဖြစ်နိုင်ခြေရှိသည်၊ ဘာမဆိုဖြစ်နိုင်သည် (ခန့်မှန်းခြေ)",
+        "pos": "other"
+      },
+      {
+        "ja": "きっと",
+        "reading": "きっと",
+        "my": "သေချာပေါက်၊ ကျိန်းသေ",
+        "pos": "other"
+      },
+      {
+        "ja": "交通",
+        "reading": "こうつう",
+        "my": "လမ်းပန်းဆက်သွယ်ရေး၊ ယာဉ်အသွားအလာ",
+        "pos": "noun"
+      },
+      {
+        "ja": "物価",
+        "reading": "ぶっか",
+        "my": "ကုန်ဈေးနှုန်း",
+        "pos": "noun"
+      },
+      {
+        "ja": "世界",
+        "reading": "せかい",
+        "my": "ကမ္ဘာ",
+        "pos": "noun"
+      },
+      {
+        "ja": "空港",
+        "reading": "くうこう",
+        "my": "လေဆိပ်",
+        "pos": "noun"
+      },
+      {
+        "ja": "意見",
+        "reading": "いけん",
+        "my": "ထင်မြင်ချက်၊ သဘောထား",
+        "pos": "noun"
+      },
+      {
+        "ja": "話",
+        "reading": "はなし",
+        "my": "စကား၊ ပုံပြင်၊ အကြောင်းအရာ",
+        "pos": "noun"
+      },
+      {
+        "ja": "寮",
+        "reading": "りょう",
+        "my": "အဆောင်",
+        "pos": "noun"
+      },
+      {
+        "ja": "勉強",
+        "reading": "べんきょう",
+        "my": "စာလေ့လာခြင်း",
+        "pos": "noun"
+      },
+      {
+        "ja": "生活",
+        "reading": "せいかつ",
+        "my": "လူနေမှုဘဝ",
+        "pos": "noun"
+      }
+    ],
+    "kanji": [],
+    "can_do_goal": "Express thoughts with 〜と思います, quote speech with 〜と言いました, and seek agreement with 〜でしょう.",
+    "estimated_minutes": 5,
+    "lesson_template": [
+      "short_burmese_contrast",
+      "recognition",
+      "fill_in",
+      "production_reorder",
+      "mixed_review",
+      "mini_quiz"
+    ],
+    "question_blueprint_ids": [
+      "bp_U9_L05_rec",
+      "bp_U9_L05_fill",
+      "bp_U9_L05_prod",
+      "bp_U9_L05_quiz"
+    ]
+  },
+  {
+    "id": "U9_L06",
+    "unit": "U9",
+    "title_ja": "〜なります・〜つもりです",
+    "title_my_draft": "ပြောင်းလဲမှု「なる」နှင့် ရည်ရွယ်ချက်「つもり」",
+    "grammar_tags": [
+      "change_of_state_narimasu",
+      "intention_tsumori_da"
+    ],
+    "vocab": [
+      {
+        "ja": "遅くなる",
+        "reading": "おそくなる",
+        "my": "နောက်ကျသည်",
+        "pos": "verb"
+      },
+      {
+        "ja": "眠い",
+        "reading": "ねむい",
+        "my": "အိပ်ချင်သော",
+        "pos": "adj"
+      },
+      {
+        "ja": "多い［人が〜］",
+        "reading": "おおい［ひとが〜］",
+        "my": "များပြားသော",
+        "pos": "adj"
+      },
+      {
+        "ja": "少ない［人が〜］",
+        "reading": "すくない［ひとが〜］",
+        "my": "[လူ] နည်းသော",
+        "pos": "adj"
+      },
+      {
+        "ja": "子供",
+        "reading": "こども",
+        "my": "ကလေး",
+        "pos": "noun"
+      },
+      {
+        "ja": "調子がいい",
+        "reading": "ちょうしがいい",
+        "my": "အခြေအနေကောင်းသော၊ ကျန်းမာရေးကောင်းသော",
+        "pos": "other"
+      },
+      {
+        "ja": "［お］仕事",
+        "reading": "［お］しごと",
+        "my": "အလုပ်",
+        "pos": "noun"
+      },
+      {
+        "ja": "どう",
+        "reading": "どう",
+        "my": "ဘယ်လိုလဲ",
+        "pos": "other"
+      },
+      {
+        "ja": "そして",
+        "reading": "そして",
+        "my": "ပြီးတော့၊ ထို့အပြင်",
+        "pos": "other"
+      },
+      {
+        "ja": "〜が、〜",
+        "reading": "〜が、〜",
+        "my": "〜ပေမယ့်、〜",
+        "pos": "other"
+      },
+      {
+        "ja": "お元気ですか",
+        "reading": "おげんきですか",
+        "my": "နေကောင်းပါသလား",
+        "pos": "other"
+      }
+    ],
+    "kanji": [
+      {
+        "char": "多",
+        "readings": [
+          "おお"
+        ]
+      }
+    ],
+    "can_do_goal": "Describe changes of state with なる and express future plans with つもり.",
+    "estimated_minutes": 5,
+    "lesson_template": [
+      "short_burmese_contrast",
+      "recognition",
+      "fill_in",
+      "production_reorder",
+      "mixed_review",
+      "mini_quiz"
+    ],
+    "question_blueprint_ids": [
+      "bp_U9_L06_rec",
+      "bp_U9_L06_fill",
+      "bp_U9_L06_prod",
+      "bp_U9_L06_quiz"
+    ]
+  },
+  {
+    "id": "U9_L07",
+    "unit": "U9",
+    "title_ja": "〜すぎる・〜たほうがいいです",
+    "title_my_draft": "လွန်ကဲမှု「すぎる」နှင့် အကြံပေးခြင်း「〜たほうがいい」",
+    "grammar_tags": [
+      "excessive_stem_sugiru",
+      "advice_ta_hou_ga_ii_desu"
+    ],
+    "vocab": [
+      {
+        "ja": "無理［な］",
+        "reading": "むり［な］",
+        "my": "မဖြစ်နိုင်သော၊ အလွန်အကျွံဖြစ်သော",
+        "pos": "adj"
+      },
+      {
+        "ja": "そうですね",
+        "reading": "そうですね",
+        "my": "ဟုတ်တာပေါ့ / အင်း... စဉ်းစားကြည့်ဦးမယ်",
+        "pos": "other"
+      },
+      {
+        "ja": "もう〜ですね",
+        "reading": "もう〜ですね",
+        "my": "〜တောင် ဖြစ်သွားပြီနော်",
+        "pos": "other"
+      },
+      {
+        "ja": "そろそろ失礼します",
+        "reading": "そろそろしつれいします",
+        "my": "ကျွန်တော်/ကျွန်မ ပြန်ခွင့်ပြုပါဦးမယ်",
+        "pos": "other"
+      },
+      {
+        "ja": "またいらっしゃってください",
+        "reading": "またいらっしゃってください",
+        "my": "နောက်လည်း ထပ်လာလည်ပါဦးနော်",
+        "pos": "other"
+      },
+      {
+        "ja": "飲み物",
+        "reading": "のみもの",
+        "my": "သောက်စရာ",
+        "pos": "noun"
+      },
+      {
+        "ja": "野球",
+        "reading": "やきゅう",
+        "my": "ဘေ့စ်ဘောအားကစား",
+        "pos": "noun"
+      },
+      {
+        "ja": "ダンス",
+        "reading": "ダンス",
+        "my": "အက",
+        "pos": "noun"
+      },
+      {
+        "ja": "クラシック",
+        "reading": "クラシック",
+        "my": "ဂန္ထဝင်ဂီတ",
+        "pos": "noun"
+      },
+      {
+        "ja": "ジャズ",
+        "reading": "ジャズ",
+        "my": "ဂျက်ဇ်ဂီတ",
+        "pos": "noun"
+      },
+      {
+        "ja": "コンサート",
+        "reading": "コンサート",
+        "my": "ဂီတဖျော်ဖြေပွဲ",
+        "pos": "noun"
+      }
+    ],
+    "kanji": [],
+    "can_do_goal": "Express excessiveness with V-stem/adj + すぎる and give advice with 〜たほうがいいです.",
+    "estimated_minutes": 5,
+    "lesson_template": [
+      "short_burmese_contrast",
+      "recognition",
+      "fill_in",
+      "production_reorder",
+      "mixed_review",
+      "mini_quiz"
+    ],
+    "question_blueprint_ids": [
+      "bp_U9_L07_rec",
+      "bp_U9_L07_fill",
+      "bp_U9_L07_prod",
+      "bp_U9_L07_quiz"
+    ]
+  },
+  {
+    "id": "U10_L01",
+    "unit": "U10",
+    "title_ja": "〜んです・〜ので",
+    "title_my_draft": "ရှင်းပြချက်「〜んです」နှင့် အကြောင်းပြ「〜ので」",
+    "grammar_tags": [
+      "explanatory_predicate_n_desu",
+      "causal_clause_node_since"
+    ],
+    "vocab": [
+      {
+        "ja": "故障",
+        "reading": "こしょう",
+        "my": "စက်ပျက်ခြင်း၊ ချို့ယွင်းခြင်း",
+        "pos": "noun"
+      },
+      {
+        "ja": "元気がない",
+        "reading": "げんきがない",
+        "my": "စိတ်ဓာတ်ကျနေသော / အားမရှိသော",
+        "pos": "adj"
+      },
+      {
+        "ja": "できるだけ",
+        "reading": "できるだけ",
+        "my": "တတ်နိုင်သမျှ",
+        "pos": "other"
+      },
+      {
+        "ja": "説明します",
+        "reading": "せつめいします",
+        "my": "ရှင်းပြသည်",
+        "pos": "verb"
+      },
+      {
+        "ja": "カラオケ",
+        "reading": "カラオケ",
+        "my": "ကာရာအိုကေ",
+        "pos": "noun"
+      },
+      {
+        "ja": "絵",
+        "reading": "え",
+        "my": "ပန်းချီကား၊ ပုံ",
+        "pos": "noun"
+      },
+      {
+        "ja": "字",
+        "reading": "じ",
+        "my": "စာလုံး၊ အက္ခရာ",
+        "pos": "noun"
+      },
+      {
+        "ja": "ひらがな",
+        "reading": "ひらがな",
+        "my": "ဟိရဂန",
+        "pos": "noun"
+      },
+      {
+        "ja": "カタカナ",
+        "reading": "カタカナ",
+        "my": "ခတခန",
+        "pos": "noun"
+      },
+      {
+        "ja": "ローマ字",
+        "reading": "ローマじ",
+        "my": "ရိုမာဂျီ (အင်္ဂလိပ်အက္ခရာဖြင့်ရေးသောဂျပန်စာ)",
+        "pos": "noun"
+      },
+      {
+        "ja": "細かいお金",
+        "reading": "こまかいおかね",
+        "my": "အကြွေစေ့/ငွေအကြွေ",
+        "pos": "noun"
+      }
+    ],
+    "kanji": [],
+    "can_do_goal": "Give polite explanations with 〜んです and soft reasons with 〜ので.",
+    "estimated_minutes": 5,
+    "lesson_template": [
+      "short_burmese_contrast",
+      "recognition",
+      "fill_in",
+      "production_reorder",
+      "mixed_review",
+      "mini_quiz"
+    ],
+    "question_blueprint_ids": [
+      "bp_U10_L01_rec",
+      "bp_U10_L01_fill",
+      "bp_U10_L01_prod",
+      "bp_U10_L01_quiz"
+    ]
+  },
+  {
+    "id": "U10_L02",
+    "unit": "U10",
+    "title_ja": "名詞修飾・着る動詞",
+    "title_my_draft": "နာမ်ကို အထူးပြုဝါကျများနှင့် အဝတ်အစားဝတ်ဆင်ကြိယာများ",
+    "grammar_tags": [
+      "noun_modification_by_plain_clauses",
+      "clothing_verbs_by_body_part"
+    ],
+    "vocab": [
+      {
+        "ja": "着ます［シャツを〜］",
+        "reading": "きます［シャツを〜］",
+        "my": "[ရှပ်အင်္ကျီ] ဝတ်ဆင်သည် (အပေါ်ပိုင်း)",
+        "pos": "verb"
+      },
+      {
+        "ja": "はきます［靴を〜］",
+        "reading": "はきます［くつを〜］",
+        "my": "[ဖိနပ်/ဘောင်းဘီ] စီးသည်/ဝတ်သည် (အောက်ပိုင်း)",
+        "pos": "verb"
+      },
+      {
+        "ja": "かぶります［帽子を〜］",
+        "reading": "かぶります［ぼうしを〜］",
+        "my": "[ဦးထုပ်] ဆောင်းသည်",
+        "pos": "verb"
+      },
+      {
+        "ja": "帽子",
+        "reading": "ぼうし",
+        "my": "ဦးထုပ်",
+        "pos": "noun"
+      },
+      {
+        "ja": "眼鏡",
+        "reading": "めがね",
+        "my": "မျက်မှန်",
+        "pos": "noun"
+      },
+      {
+        "ja": "セーター",
+        "reading": "セーター",
+        "my": "ဆွယ်တာအင်္ကျီ",
+        "pos": "noun"
+      },
+      {
+        "ja": "コート",
+        "reading": "コート",
+        "my": "ကုတ်အင်္ကျီ",
+        "pos": "noun"
+      },
+      {
+        "ja": "生まれます",
+        "reading": "うまれます",
+        "my": "မွေးဖွားသည်",
+        "pos": "verb"
+      },
+      {
+        "ja": "建物",
+        "reading": "たてもの",
+        "my": "အဆောက်အအုံ",
+        "pos": "noun"
+      },
+      {
+        "ja": "チケット",
+        "reading": "チケット",
+        "my": "လက်မှတ် (ပွဲကြည့်လက်မှတ်)",
+        "pos": "noun"
+      },
+      {
+        "ja": "ご主人",
+        "reading": "ごしゅじん",
+        "my": "(သူတစ်ပါး၏) ခင်ပွန်း",
+        "pos": "noun"
+      }
+    ],
+    "kanji": [],
+    "can_do_goal": "Modify nouns with plain clauses and pair clothing verbs accurately by body part.",
+    "estimated_minutes": 5,
+    "lesson_template": [
+      "short_burmese_contrast",
+      "recognition",
+      "fill_in",
+      "production_reorder",
+      "mixed_review",
+      "mini_quiz"
+    ],
+    "question_blueprint_ids": [
+      "bp_U10_L02_rec",
+      "bp_U10_L02_fill",
+      "bp_U10_L02_prod",
+      "bp_U10_L02_quiz"
+    ]
+  },
+  {
+    "id": "U10_L03",
+    "unit": "U10",
+    "title_ja": "〜とき・〜と",
+    "title_my_draft": "အချိန်ပြ「〜とき」နှင့် သဘာဝအကျိုးဆက်「〜と」",
+    "grammar_tags": [
+      "temporal_clause_toki",
+      "conditional_to_inevitable_result"
+    ],
+    "vocab": [
+      {
+        "ja": "押します",
+        "reading": "おします",
+        "my": "နှိပ်သည်၊ တွန်းသည်",
+        "pos": "verb"
+      },
+      {
+        "ja": "回します",
+        "reading": "まわします",
+        "my": "လှည့်သည် (ခလုတ် စသည်)",
+        "pos": "verb"
+      },
+      {
+        "ja": "引きます",
+        "reading": "ひきます",
+        "my": "ဆွဲသည်",
+        "pos": "verb"
+      },
+      {
+        "ja": "渡ります［橋を〜］",
+        "reading": "わたります［はしを〜］",
+        "my": "[တံတား] ဖြတ်ကူးသည်",
+        "pos": "verb"
+      },
+      {
+        "ja": "音",
+        "reading": "おと",
+        "my": "အသံ",
+        "pos": "noun"
+      },
+      {
+        "ja": "お釣り",
+        "reading": "おつり",
+        "my": "ပြန်အမ်းငွေ",
+        "pos": "noun"
+      },
+      {
+        "ja": "交差点",
+        "reading": "こうさてん",
+        "my": "လမ်းဆုံ၊ မီးပွိုင့်လမ်းဆုံ",
+        "pos": "noun"
+      },
+      {
+        "ja": "奥さん",
+        "reading": "おくさん",
+        "my": "(သူတစ်ပါး၏) ဇနီး",
+        "pos": "noun"
+      },
+      {
+        "ja": "早く／速く",
+        "reading": "はやく",
+        "my": "စောစော / မြန်မြန်",
+        "pos": "other"
+      },
+      {
+        "ja": "残念ですね",
+        "reading": "ざんねんですね",
+        "my": "စိတ်မကောင်းစရာပဲနော်၊ နှမြောစရာပဲနော်",
+        "pos": "other"
+      },
+      {
+        "ja": "もしもし",
+        "reading": "もしもし",
+        "my": "ဟယ်လို (ဖုန်းပြောရာတွင်သုံး)",
+        "pos": "other"
+      }
+    ],
+    "kanji": [],
+    "can_do_goal": "Specify timing with 〜とき and inevitable consequences with 〜と.",
+    "estimated_minutes": 5,
+    "lesson_template": [
+      "short_burmese_contrast",
+      "recognition",
+      "fill_in",
+      "production_reorder",
+      "mixed_review",
+      "mini_quiz"
+    ],
+    "question_blueprint_ids": [
+      "bp_U10_L03_rec",
+      "bp_U10_L03_fill",
+      "bp_U10_L03_prod",
+      "bp_U10_L03_quiz"
+    ]
+  },
+  {
+    "id": "U10_L04",
+    "unit": "U10",
+    "title_ja": "くれます・〜てあげます",
+    "title_my_draft": "「くれます」နှင့် ကူညီပေးခြင်း「〜てあげます」",
+    "grammar_tags": [
+      "giving_to_speaker_kuremasu",
+      "favor_giving_te_agemasu"
+    ],
+    "vocab": [
+      {
+        "ja": "くれます",
+        "reading": "くれます",
+        "my": "ပေးသည် (ကျွန်တော့်/ကျွန်မအား သို့မဟုတ် မိသားစုအား)",
+        "pos": "verb"
+      },
+      {
+        "ja": "連れて行きます",
+        "reading": "つれていきます",
+        "my": "ခေါ်သွားသည် (လူ/တိရစ္ဆာန်)",
+        "pos": "verb"
+      },
+      {
+        "ja": "連れて来ます",
+        "reading": "つれてきます",
+        "my": "ခေါ်လာသည် (လူ/တိရစ္ဆာန်)",
+        "pos": "verb"
+      },
+      {
+        "ja": "紹介します",
+        "reading": "しょうかいします",
+        "my": "မိတ်ဆက်ပေးသည်",
+        "pos": "verb"
+      },
+      {
+        "ja": "案内します",
+        "reading": "あんないします",
+        "my": "လမ်းညွှန်ပေးသည်၊ လိုက်လံပြသသည်",
+        "pos": "verb"
+      },
+      {
+        "ja": "おじいさん／おじいちゃん",
+        "reading": "おじいさん／おじいちゃん",
+        "my": "အဘိုး",
+        "pos": "noun"
+      },
+      {
+        "ja": "おばあさん／おばあちゃん",
+        "reading": "おばあさん／おばあちゃん",
+        "my": "အဘွား",
+        "pos": "noun"
+      },
+      {
+        "ja": "ああ",
+        "reading": "ああ",
+        "my": "အော် (နားလည်သဘောပေါက်သည့်အခါသုံး)",
+        "pos": "other"
+      },
+      {
+        "ja": "だめですか",
+        "reading": "だめですか",
+        "my": "မရဘူးလား၊ အဆင်မပြေဘူးလား",
+        "pos": "other"
+      },
+      {
+        "ja": "また今度お願いします",
+        "reading": "またこんどおねがいします",
+        "my": "နောက်တစ်ခေါက်ကျမှပဲ လုပ်ကြတာပေါ့နော်",
+        "pos": "other"
+      },
+      {
+        "ja": "います",
+        "reading": "います",
+        "my": "ရှိသည် (သက်ရှိ-လူ/တိရစ္ဆာန်)",
+        "pos": "verb"
+      }
+    ],
+    "kanji": [],
+    "can_do_goal": "Express gifts to the speaker with くれます and favors done for others with 〜てあげます.",
+    "estimated_minutes": 5,
+    "lesson_template": [
+      "short_burmese_contrast",
+      "recognition",
+      "fill_in",
+      "production_reorder",
+      "mixed_review",
+      "mini_quiz"
+    ],
+    "question_blueprint_ids": [
+      "bp_U10_L04_rec",
+      "bp_U10_L04_fill",
+      "bp_U10_L04_prod",
+      "bp_U10_L04_quiz"
+    ]
+  },
+  {
+    "id": "U10_L05",
+    "unit": "U10",
+    "title_ja": "〜てもらいます・〜てくれます",
+    "title_my_draft": "အကူအညီရယူခြင်း「〜てもらいます」နှင့်「〜てくれます」",
+    "grammar_tags": [
+      "favor_receiving_te_moraimasu",
+      "favor_done_for_speaker_te_kuremasu"
+    ],
+    "vocab": [
+      {
+        "ja": "ホストファミリー",
+        "reading": "ホストファミリー",
+        "my": "အိမ်ရှင်မိသားစု",
+        "pos": "noun"
+      },
+      {
+        "ja": "引っ越しします",
+        "reading": "ひっこしします",
+        "my": "အိမ်ပြောင်းသည်",
+        "pos": "verb"
+      },
+      {
+        "ja": "男の子",
+        "reading": "おとこのこ",
+        "my": "ယောက်ျားလေး",
+        "pos": "noun"
+      },
+      {
+        "ja": "女の子",
+        "reading": "おんなのこ",
+        "my": "မိန်းကလေး",
+        "pos": "noun"
+      },
+      {
+        "ja": "物",
+        "reading": "もの",
+        "my": "ပစ္စည်း၊ အရာဝတ္ထု",
+        "pos": "noun"
+      },
+      {
+        "ja": "フィルム",
+        "reading": "フィルム",
+        "my": "ဖလင်လိပ်",
+        "pos": "noun"
+      },
+      {
+        "ja": "電池",
+        "reading": "でんち",
+        "my": "ဓာတ်ခဲ",
+        "pos": "noun"
+      },
+      {
+        "ja": "箱",
+        "reading": "はこ",
+        "my": "သေတ္တာ၊ ဘူး",
+        "pos": "noun"
+      },
+      {
+        "ja": "スイッチ",
+        "reading": "スイッチ",
+        "my": "ခလုတ်",
+        "pos": "noun"
+      },
+      {
+        "ja": "冷蔵庫",
+        "reading": "れいぞうこ",
+        "my": "ရေခဲသေတ္တာ",
+        "pos": "noun"
+      },
+      {
+        "ja": "テーブル",
+        "reading": "テーブル",
+        "my": "စားပွဲ",
+        "pos": "noun"
+      }
+    ],
+    "kanji": [],
+    "can_do_goal": "Express receiving favors with 〜てもらいます and favors done for you with 〜てくれます.",
+    "estimated_minutes": 5,
+    "lesson_template": [
+      "short_burmese_contrast",
+      "recognition",
+      "fill_in",
+      "production_reorder",
+      "mixed_review",
+      "mini_quiz"
+    ],
+    "question_blueprint_ids": [
+      "bp_U10_L05_rec",
+      "bp_U10_L05_fill",
+      "bp_U10_L05_prod",
+      "bp_U10_L05_quiz"
+    ]
+  },
+  {
+    "id": "U10_L06",
+    "unit": "U10",
+    "title_ja": "〜たら・〜ても",
+    "title_my_draft": "အခြေအနေ「〜たら」နှင့်「〜ても」",
+    "grammar_tags": [
+      "conditional_tara_hypothetical_and_temporal",
+      "concessive_temo_even_if"
+    ],
+    "vocab": [
+      {
+        "ja": "着きます［駅に〜］",
+        "reading": "つきます［えきに〜］",
+        "my": "[ဘူတာရုံသို့] ရောက်ရှိသည်",
+        "pos": "verb"
+      },
+      {
+        "ja": "考えます",
+        "reading": "かんがえます",
+        "my": "စဉ်းစားသည်၊ တွေးတောသည်",
+        "pos": "verb"
+      },
+      {
+        "ja": "頑張ります",
+        "reading": "がんばります",
+        "my": "ကြိုးစားပါမယ်",
+        "pos": "verb"
+      },
+      {
+        "ja": "それはおもしろいですね",
+        "reading": "それはおもしろいですね",
+        "my": "အဲဒါ စိတ်ဝင်စားစရာကောင်းသားပဲနော်",
+        "pos": "other"
+      },
+      {
+        "ja": "転勤",
+        "reading": "てんきん",
+        "my": "အလုပ်နေရာပြောင်းရွှေ့ခြင်း",
+        "pos": "noun"
+      },
+      {
+        "ja": "田舎",
+        "reading": "いなか",
+        "my": "ကျေးလက်ဒေသ၊ တောရွာ",
+        "pos": "noun"
+      },
+      {
+        "ja": "棚",
+        "reading": "たな",
+        "my": "စင် (စာအုပ်စင် စသည်)",
+        "pos": "noun"
+      },
+      {
+        "ja": "ドア",
+        "reading": "ドア",
+        "my": "တံခါး",
+        "pos": "noun"
+      },
+      {
+        "ja": "窓",
+        "reading": "まど",
+        "my": "ပြတင်းပေါက်",
+        "pos": "noun"
+      },
+      {
+        "ja": "ポスト",
+        "reading": "ポスト",
+        "my": "စာတိုက်ပုံး",
+        "pos": "noun"
+      },
+      {
+        "ja": "ビル",
+        "reading": "ビル",
+        "my": "အဆောက်အအုံ",
+        "pos": "noun"
+      }
+    ],
+    "kanji": [
+      {
+        "char": "田",
+        "readings": [
+          "い",
+          "た"
+        ]
+      }
+    ],
+    "can_do_goal": "Use 〜たら for conditions/after-completion and 〜ても for even-if clauses.",
+    "estimated_minutes": 5,
+    "lesson_template": [
+      "short_burmese_contrast",
+      "recognition",
+      "fill_in",
+      "production_reorder",
+      "mixed_review",
+      "mini_quiz"
+    ],
+    "question_blueprint_ids": [
+      "bp_U10_L06_rec",
+      "bp_U10_L06_fill",
+      "bp_U10_L06_prod",
+      "bp_U10_L06_quiz"
+    ]
+  },
+  {
+    "id": "U10_L07",
+    "unit": "U10",
+    "title_ja": "〜でしょうか・〜でも・N5模擬テスト",
+    "title_my_draft": "JLPT N5 စာဖတ်ခြင်း၊ နားထောင်ခြင်းနှင့် စာမေးပွဲပြင်ဆင်မှု",
+    "grammar_tags": [
+      "conjecture_polite_deshouka",
+      "representative_suggestion_demo"
+    ],
+    "vocab": [
+      {
+        "ja": "天気予報",
+        "reading": "てんきよほう",
+        "my": "မိုးလေဝသခန့်မှန်းချက်",
+        "pos": "noun"
+      },
+      {
+        "ja": "予約",
+        "reading": "よやく",
+        "my": "ကြိုတင်စာရင်းသွင်းခြင်း (ဘွတ်ကင်)",
+        "pos": "noun"
+      },
+      {
+        "ja": "準備",
+        "reading": "じゅんび",
+        "my": "ပြင်ဆင်ခြင်း",
+        "pos": "noun"
+      },
+      {
+        "ja": "〜屋",
+        "reading": "〜や",
+        "my": "〜ဆိုင် / 〜ဆိုင်ရှင်",
+        "pos": "other"
+      },
+      {
+        "ja": "乗り場",
+        "reading": "のりば",
+        "my": "ယာဉ်စီးရန်နေရာ (ဂိတ်)",
+        "pos": "noun"
+      },
+      {
+        "ja": "県",
+        "reading": "けん",
+        "my": "ခရိုင်၊ ပြည်နယ်",
+        "pos": "noun"
+      },
+      {
+        "ja": "下",
+        "reading": "した",
+        "my": "အောက်",
+        "pos": "noun"
+      },
+      {
+        "ja": "うしろ",
+        "reading": "うしろ",
+        "my": "အနောက်",
+        "pos": "noun"
+      },
+      {
+        "ja": "間",
+        "reading": "あいだ",
+        "my": "အကြား၊ ကြားထဲ",
+        "pos": "noun"
+      },
+      {
+        "ja": "〜や〜［など］",
+        "reading": "〜や〜［など］",
+        "my": "〜နှင့်〜 [စသည်ဖြင့်]",
+        "pos": "other"
+      },
+      {
+        "ja": "チリソース",
+        "reading": "チリソース",
+        "my": "ငရုတ်ဆီ",
+        "pos": "noun"
+      }
+    ],
+    "kanji": [],
+    "can_do_goal": "Complete JLPT N5 notice reading, listening particle cues, and mixed exam review.",
+    "estimated_minutes": 6,
+    "lesson_template": [
+      "short_burmese_contrast",
+      "recognition",
+      "fill_in",
+      "production_reorder",
+      "mixed_review",
+      "mini_quiz"
+    ],
+    "question_blueprint_ids": [
+      "bp_U10_L07_rec",
+      "bp_U10_L07_fill",
+      "bp_U10_L07_prod",
+      "bp_U10_L07_quiz",
+      "bp_U10_L07_reading_notice",
+      "bp_U10_L07_listening_cue"
+    ],
+    "checkpoint": "CP4_JLPT_N5_MOCK"
+  }
+]

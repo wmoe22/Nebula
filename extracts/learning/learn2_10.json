@@ -1,0 +1,538 @@
+{
+  "book": "learn2",
+  "lesson": 10,
+  "source_chunks": [
+    "batch5.md"
+  ],
+  "function": "Rank two or more options, substitute の for repeated nouns, declare future plans, describe transitions into new states, and specify travel methods.",
+  "grammar": [
+    {
+      "pattern": "A のほうが B より + Adjective",
+      "use": "Ranks two items against each other, using どちら or casual どっち when asking which option leads.",
+      "tag": "comparative_two_items_houga_yori",
+      "prerequisites": [
+        "adjectives_present"
+      ],
+      "common_confusions": [
+        "Using どれ instead of どちら for a binary choice",
+        "Swapping のほうが and より so the comparison reverses"
+      ]
+    },
+    {
+      "pattern": "Category の中で A がいちばん + Adjective",
+      "use": "Identifies the top member within a set of three or more choices, pairing with question words like 何 or どこ.",
+      "tag": "superlative_three_or_more_ichiban",
+      "prerequisites": [
+        "comparative_two_items_houga_yori"
+      ],
+      "common_confusions": [
+        "Using どちら instead of どれ or だれ in larger groups",
+        "Omitting の中で when naming the comparison group"
+      ]
+    },
+    {
+      "pattern": "Adjective / Noun の",
+      "use": "Substitutes の for a previously stated countable noun to avoid repetition across modifiers or possessors.",
+      "tag": "pronominal_no_one",
+      "prerequisites": [
+        "noun_modifier_no_affiliation",
+        "adjectives_present"
+      ],
+      "common_confusions": [
+        "Doubling の after a possessor noun such as 私のの",
+        "Omitting な between a na-adjective and pronominal の"
+      ]
+    },
+    {
+      "pattern": "Verb (plain non-past) + つもりだ／つもりです",
+      "use": "Announces a settled personal plan or decision to do or avoid an action in the future.",
+      "tag": "intention_tsumori_da",
+      "prerequisites": [
+        "short_forms_present_plain"
+      ],
+      "common_confusions": [
+        "Attaching つもりです to the polite ます-stem instead of plain form",
+        "Using 〜つもりです for another person's unconfirmed plans"
+      ]
+    },
+    {
+      "pattern": "い-adj く / な-adj に / Noun に + なる",
+      "use": "Describes a shift into a new condition or role by pairing adverbial adjective stems or noun+に with なる.",
+      "tag": "change_of_state_adjectives_naru",
+      "prerequisites": [
+        "adjectives_present"
+      ],
+      "common_confusions": [
+        "Attaching に to i-adjectives instead of changing い to く",
+        "Conjugating いい as いくなる instead of よくなる"
+      ]
+    },
+    {
+      "pattern": "どこかに / どこにも",
+      "use": "Uses どこかに for an unspecified destination in positive clauses and どこにも with negative verbs for nowhere.",
+      "tag": "indefinite_places_dokokani_dokonimo",
+      "prerequisites": [
+        "indefinite_pronouns_nanika_nanimo"
+      ],
+      "common_confusions": [
+        "Pairing どこかに alongside negated verbs to mean nowhere",
+        "Dropping も from どこにも in negative sentences"
+      ]
+    },
+    {
+      "pattern": "Noun + で (Means / Medium)",
+      "use": "Indicates the transport mode, tool, or language employed to carry out an activity.",
+      "tag": "particle_de_means_instrument",
+      "prerequisites": [
+        "motion_verbs_particles"
+      ],
+      "common_confusions": [
+        "Attaching で to 歩いて when describing travel on foot",
+        "Using に instead of で for vehicles or utensils"
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "ja": "秋",
+      "reading": "あき",
+      "my": "ဆောင်းဦးရာသီ",
+      "pos": "noun"
+    },
+    {
+      "ja": "医者",
+      "reading": "いしゃ",
+      "my": "ဆရာဝန်",
+      "pos": "noun"
+    },
+    {
+      "ja": "駅",
+      "reading": "えき",
+      "my": "ဘူတာရုံ",
+      "pos": "noun"
+    },
+    {
+      "ja": "お金持ち",
+      "reading": "おかねもち",
+      "my": "သူဌေး / ချမ်းသာသူ",
+      "pos": "noun"
+    },
+    {
+      "ja": "顔",
+      "reading": "かお",
+      "my": "မျက်နှာ",
+      "pos": "noun"
+    },
+    {
+      "ja": "季節",
+      "reading": "きせつ",
+      "my": "ရာသီဥတု (ဥတုလေးပါး)",
+      "pos": "noun"
+    },
+    {
+      "ja": "牛乳",
+      "reading": "ぎゅうにゅう",
+      "my": "နွားနို့",
+      "pos": "noun"
+    },
+    {
+      "ja": "クレジットカード",
+      "reading": "クレジットカード",
+      "my": "ခရက်ဒစ်ကတ် (အကြွေးဝယ်ကတ်)",
+      "pos": "noun"
+    },
+    {
+      "ja": "ケーキ",
+      "reading": "ケーキ",
+      "my": "ကိတ်မုန့်",
+      "pos": "noun"
+    },
+    {
+      "ja": "今年",
+      "reading": "ことし",
+      "my": "ဒီနှစ်",
+      "pos": "noun"
+    },
+    {
+      "ja": "サッカー",
+      "reading": "サッカー",
+      "my": "ဘောလုံးအားကစား",
+      "pos": "noun"
+    },
+    {
+      "ja": "シャツ",
+      "reading": "シャツ",
+      "my": "ရှပ်အင်္ကျီ",
+      "pos": "noun"
+    },
+    {
+      "ja": "生活",
+      "reading": "せいかつ",
+      "my": "လူနေမှုဘဝ / နေထိုင်မှု",
+      "pos": "noun"
+    },
+    {
+      "ja": "世界",
+      "reading": "せかい",
+      "my": "ကမ္ဘာ",
+      "pos": "noun"
+    },
+    {
+      "ja": "地下鉄",
+      "reading": "ちかてつ",
+      "my": "မြေအောက်ရထား",
+      "pos": "noun"
+    },
+    {
+      "ja": "手袋",
+      "reading": "てぶくろ",
+      "my": "လက်အိတ်",
+      "pos": "noun"
+    },
+    {
+      "ja": "床屋",
+      "reading": "とこや",
+      "my": "ဆံပင်ညှပ်ဆိုင်",
+      "pos": "noun"
+    },
+    {
+      "ja": "春",
+      "reading": "はる",
+      "my": "နွေဦးရာသီ",
+      "pos": "noun"
+    },
+    {
+      "ja": "パンツ",
+      "reading": "パンツ",
+      "my": "အတွင်းခံဘောင်းဘီ / ဘောင်းဘီ",
+      "pos": "noun"
+    },
+    {
+      "ja": "美容院",
+      "reading": "びよういん",
+      "my": "အလှပြင်ဆိုင်",
+      "pos": "noun"
+    },
+    {
+      "ja": "便",
+      "reading": "びん",
+      "my": "လေယာဉ်ခရီးစဉ် (Flight)",
+      "pos": "noun"
+    },
+    {
+      "ja": "船",
+      "reading": "ふね",
+      "my": "သင်္ဘော",
+      "pos": "noun"
+    },
+    {
+      "ja": "野球",
+      "reading": "やきゅう",
+      "my": "ဘေ့စ်ဘောအားကစား",
+      "pos": "noun"
+    },
+    {
+      "ja": "有名人",
+      "reading": "ゆうめいじん",
+      "my": "နာမည်ကြီးပုဂ္ဂိုလ်",
+      "pos": "noun"
+    },
+    {
+      "ja": "予約",
+      "reading": "よやく",
+      "my": "ကြိုတင်စာရင်းသွင်းခြင်း (ဘွတ်ကင်)",
+      "pos": "noun"
+    },
+    {
+      "ja": "来学期",
+      "reading": "らいがっき",
+      "my": "နောက်စာသင်နှစ်ဝက်",
+      "pos": "noun"
+    },
+    {
+      "ja": "りんご",
+      "reading": "りんご",
+      "my": "ပန်းသီး",
+      "pos": "noun"
+    },
+    {
+      "ja": "暖かい",
+      "reading": "あたたかい",
+      "my": "နွေးထွေးသော",
+      "pos": "adj"
+    },
+    {
+      "ja": "遅い",
+      "reading": "おそい",
+      "my": "နောက်ကျသော / နှေးသော",
+      "pos": "adj"
+    },
+    {
+      "ja": "涼しい",
+      "reading": "すずしい",
+      "my": "အေးမြသော",
+      "pos": "adj"
+    },
+    {
+      "ja": "冷たい",
+      "reading": "つめたい",
+      "my": "အေးစက်သော (အထိအတွေ့/အရည်)",
+      "pos": "adj"
+    },
+    {
+      "ja": "眠い",
+      "reading": "ねむい",
+      "my": "အိပ်ချင်သော",
+      "pos": "adj"
+    },
+    {
+      "ja": "簡単（な）",
+      "reading": "かんたん（な）",
+      "my": "လွယ်ကူရိုးရှင်းသော",
+      "pos": "adj"
+    },
+    {
+      "ja": "かかる",
+      "reading": "かかる",
+      "my": "အချိန်/ငွေ ကြာမြင့်သည် / ကုန်ကျသည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "泊まる",
+      "reading": "とまる",
+      "my": "တည်းခိုသည် / ညအိပ်သည် (နေရာ \\+ に)",
+      "pos": "verb"
+    },
+    {
+      "ja": "なる",
+      "reading": "なる",
+      "my": "ဖြစ်လာသည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "払う",
+      "reading": "はらう",
+      "my": "ပေးချေသည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "決める",
+      "reading": "きめる",
+      "my": "ဆုံးဖြတ်သည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "旅行する",
+      "reading": "りょこうする",
+      "my": "ခရီးသွားသည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "練習する",
+      "reading": "れんしゅうする",
+      "my": "လေ့ကျင့်သည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "歩いて",
+      "reading": "あるいて",
+      "my": "လမ်းလျှောက်ပြီး",
+      "pos": "other"
+    },
+    {
+      "ja": "一番",
+      "reading": "いちばん",
+      "my": "အများဆုံး / နံပါတ်တစ်",
+      "pos": "other"
+    },
+    {
+      "ja": "〜か月",
+      "reading": "〜かげつ",
+      "my": "〜လကြာ (လအရေအတွက်)",
+      "pos": "counter"
+    },
+    {
+      "ja": "〜後",
+      "reading": "〜ご",
+      "my": "〜ပြီးနောက် (အချိန်ကာလနောက်)",
+      "pos": "other"
+    },
+    {
+      "ja": "このごろ",
+      "reading": "このごろ",
+      "my": "အခုတလော",
+      "pos": "other"
+    },
+    {
+      "ja": "〜週間",
+      "reading": "〜しゅうかん",
+      "my": "〜ပတ်ကြာ (ရက်သတ္တပတ်အရေအတွက်)",
+      "pos": "counter"
+    },
+    {
+      "ja": "どうやって",
+      "reading": "どうやって",
+      "my": "ဘယ်လိုနည်းလမ်းနဲ့လဲ",
+      "pos": "other"
+    },
+    {
+      "ja": "どちら",
+      "reading": "どちら",
+      "my": "ဘယ်ဘက်လဲ / ဘယ်တစ်ခုလဲ (နှစ်ခုအနက်)",
+      "pos": "noun"
+    },
+    {
+      "ja": "どっち",
+      "reading": "どっち",
+      "my": "ဘယ်တစ်ခုလဲ (ရင်းနှီးသူချင်းသုံး)",
+      "pos": "noun"
+    },
+    {
+      "ja": "どのぐらい",
+      "reading": "どのぐらい",
+      "my": "ဘယ်လောက်ကြာလဲ / ဘယ်လောက်လဲ",
+      "pos": "other"
+    },
+    {
+      "ja": "〜年",
+      "reading": "〜ねん",
+      "my": "〜နှစ်",
+      "pos": "counter"
+    },
+    {
+      "ja": "早く",
+      "reading": "はやく",
+      "my": "စောစော / မြန်မြန်",
+      "pos": "other"
+    },
+    {
+      "ja": "パンツ",
+      "reading": "パンツ",
+      "my": "ဘောင်းဘီ",
+      "pos": "noun"
+    }
+  ],
+  "kanji": [
+    {
+      "char": "住",
+      "readings": [
+        "すむ"
+      ]
+    },
+    {
+      "char": "正",
+      "readings": [
+        "しょう"
+      ]
+    },
+    {
+      "char": "年",
+      "readings": [
+        "ねん／とし"
+      ]
+    },
+    {
+      "char": "売",
+      "readings": [
+        "うる"
+      ]
+    },
+    {
+      "char": "買",
+      "readings": [
+        "かう"
+      ]
+    },
+    {
+      "char": "町",
+      "readings": [
+        "まち"
+      ]
+    },
+    {
+      "char": "長",
+      "readings": [
+        "ながい"
+      ]
+    },
+    {
+      "char": "道",
+      "readings": [
+        "みち"
+      ]
+    },
+    {
+      "char": "雪",
+      "readings": [
+        "ゆき"
+      ]
+    },
+    {
+      "char": "立",
+      "readings": [
+        "たつ"
+      ]
+    },
+    {
+      "char": "自",
+      "readings": [
+        "じ"
+      ]
+    },
+    {
+      "char": "夜",
+      "readings": [
+        "よる"
+      ]
+    },
+    {
+      "char": "朝",
+      "readings": [
+        "あさ"
+      ]
+    },
+    {
+      "char": "持",
+      "readings": [
+        "もつ"
+      ]
+    }
+  ],
+  "burmese_terms": [
+    {
+      "concept": "比較表現「〜のほうが〜より」",
+      "term_my": "နှိုင်းယှဉ်ခြင်းပုံစံ (Comparative Structure 〜のほうが〜より)"
+    },
+    {
+      "concept": "最上級表現「〜の中でいちばん」",
+      "term_my": "အသာလွန်ဆုံးပြပုံစံ (Superlative Structure 〜の中でいちばん)"
+    },
+    {
+      "concept": "代名詞の「の」",
+      "term_my": "အစားထိုးနာမ်စား の (Pronominal Replacement の)"
+    },
+    {
+      "concept": "予定・意志「〜つもりだ」",
+      "term_my": "ရည်ရွယ်ချက်ပြပုံစံ (Intention Pattern 〜つもりだ)"
+    },
+    {
+      "concept": "変化を表す「〜なる」",
+      "term_my": "အခြေအနေပြောင်းလဲမှုပြကြိယာ (Inchoative Verb 〜なる)"
+    },
+    {
+      "concept": "手段・方法の格助詞「で」",
+      "term_my": "နည်းလမ်း/ယာဉ်ပြဝါစင်္ဂ (Instrumental Particle で)"
+    }
+  ],
+  "teaching_approach": "Centered on holiday planning, the unit contrasts binary comparisons with multi-item superlatives before introducing pronominal の, future intentions, state transitions with なる, and transport markers.",
+  "burmese_difficulty_notes": [
+    "Selecting どちら for two-way choices and reserving どれ, 何, だれ, or どこ for groups of three or more",
+    "Avoiding redundant double の after possessive nouns such as 私の",
+    "Applying 〜く to i-adjectives versus 〜に to na-adjectives and nouns ahead of なる",
+    "Using 歩いて alone for walking rather than attaching instrumental で",
+    "Separating weather temperature adjectives (暑い, 寒い) from tactile item adjectives (熱い, 冷たい)"
+  ],
+  "beyond_n5": [],
+  "confidence": "high",
+  "notes": "Lesson 10 extracted with 7 grammar points, 53 vocabulary items (including both source entries for パンツ), 14 kanji, and 6 Burmese terms."
+}

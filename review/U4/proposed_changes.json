@@ -1,0 +1,28 @@
+[
+  {
+    "target_file": "content/U4/U4_L01.json",
+    "target_field": "exam_note",
+    "old_value": "JLPT N5 တွင် 「を」 (တိုက်ရိုက်ခံပုဒ်) နှင့် 「へ」 (ဦးတည်ရာ)၊ 「で」 (ယာဉ်) တို့ကို ရွေးချယ်ဖြေဆိုရသော အမှုန် (particle) မေးခွန်းများ အမြဲပါဝင်သည်။",
+    "new_value": "JLPT N5 တွင် 「を」 (တိုက်ရိုက်ခံပုဒ်) နှင့် 「へ」 (ဦးတည်ရာ)၊ 「で」 (ယာဉ်) တို့ကို ရွေးချယ်ဖြေဆိုရသော ဝိဘတ် (particle) မေးခွန်းများ အမြဲပါဝင်သည်။",
+    "reason": "Standardizes particle terminology from အမှုန် to ဝိဘတ် per PHASE_1_2_SCHEMA_AND_STYLE_LOCK.md.",
+    "severity": "MINOR",
+    "confidence": "high"
+  },
+  {
+    "target_file": "content/U4/U4_L04.json",
+    "target_field": "vocab[2].example",
+    "old_value": {
+      "ja": "ナイフで さかなを 食(た)べます。",
+      "reading": "ナイフで さかなを たべます。",
+      "my": "ဓားနဲ့ ငါးကို လှီးစားပါတယ်။"
+    },
+    "new_value": {
+      "ja": "ナイフと フォークで さかなを 食(た)べます。",
+      "reading": "ナイフと フォークで さかなを たべます。",
+      "my": "ဓားနဲ့ ခက်ရင်းသုံးပြီး ငါးစားပါတယ်။"
+    },
+    "reason": "Eating fish with a knife alone is unnatural; pairing ナイフと フォークで sounds natural.",
+    "severity": "MINOR",
+    "confidence": "high"
+  }
+]

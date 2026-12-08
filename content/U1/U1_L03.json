@@ -1,0 +1,320 @@
+{
+  "unit_id": "U1",
+  "lesson_id": "U1_L03",
+  "title_ja": "〜も・〜の〜",
+  "title_my": "「လည်း」နှင့် ပိုင်ဆိုင်/သက်ဆိုင်မှုပြ「の」",
+  "can_do": {
+    "en": "Include yourself or others with も and state institutional affiliation with の.",
+    "my": "「〜も」 (လည်း) ကိုသုံး၍ တူညီကြောင်း ပြောဆိုနိုင်ပြီး 「〜の〜」 ဖြင့် ကျောင်း၊ ကုမ္ပဏီစသည့် သက်ဆိုင်မှုကို ပြောနိုင်မည်။"
+  },
+  "vocab": [
+    {
+      "theme": "Countries & Origin",
+      "ja": "アメリカ",
+      "kanji": null,
+      "reading": "アメリカ",
+      "my": "အမေရိက",
+      "pos": "noun",
+      "example": {
+        "ja": "メアリーさんは アメリカ人(じん)です。",
+        "reading": "メアリーさんは アメリカじんです。",
+        "my": "မေရီက အမေရိကန်လူမျိုးပါ။"
+      },
+      "confidence": "high"
+    },
+    {
+      "theme": "Countries & Origin",
+      "ja": "イギリス",
+      "kanji": null,
+      "reading": "イギリス",
+      "my": "အင်္ဂလန်",
+      "pos": "noun",
+      "example": {
+        "ja": "トムさんは イギリスから 来(き)ました。",
+        "reading": "トムさんは イギリスから きました。",
+        "my": "တွမ်က အင်္ဂလန်က လာပါတယ်။"
+      },
+      "confidence": "high"
+    },
+    {
+      "theme": "Countries & Origin",
+      "ja": "韓国",
+      "kanji": "韓国",
+      "reading": "かんこく",
+      "my": "ကိုရီးယား",
+      "pos": "noun",
+      "example": {
+        "ja": "ミンさんは かんこく人(じん)ですか。",
+        "reading": "ミンさんは かんこくじんですか。",
+        "my": "မင်က ကိုရီးယားလူမျိုးလား။"
+      },
+      "confidence": "high",
+      "review_note": "Kanji 韓 is not in U1_L01-L03 kanji, so example writes かんこく人(じん)."
+    },
+    {
+      "theme": "Countries & Origin",
+      "ja": "中国",
+      "kanji": "中国",
+      "reading": "ちゅうごく",
+      "my": "တရုတ်",
+      "pos": "noun",
+      "example": {
+        "ja": "リンさんは 中国(ちゅうごく)から 来(き)ました。",
+        "reading": "リンさんは ちゅうごくから きました。",
+        "my": "လင်းက တရုတ်နိုင်ငံက လာပါတယ်။"
+      },
+      "confidence": "high"
+    },
+    {
+      "theme": "Countries & Origin",
+      "ja": "タイ",
+      "kanji": null,
+      "reading": "タイ",
+      "my": "ထိုင်း",
+      "pos": "noun",
+      "example": {
+        "ja": "ソムさんは タイ人(じん)です。",
+        "reading": "ソムさんは タイじんです。",
+        "my": "ဆွမ်က ထိုင်းလူမျိုးပါ။"
+      },
+      "confidence": "high"
+    },
+    {
+      "theme": "Countries & Origin",
+      "ja": "〜から来ました",
+      "kanji": "〜から来ました",
+      "reading": "〜からきました",
+      "my": "〜က လာပါတယ်",
+      "pos": "other",
+      "example": {
+        "ja": "わたしは 日本(にほん)から 来(き)ました。",
+        "reading": "わたしは にほんから きました。",
+        "my": "ကျွန်တော်က ဂျပန်က လာပါတယ်။"
+      },
+      "confidence": "high"
+    },
+    {
+      "theme": "People & Affiliation",
+      "ja": "大学生",
+      "kanji": "大学生",
+      "reading": "だいがくせい",
+      "my": "တက္ကသိုလ်ကျောင်းသား",
+      "pos": "noun",
+      "example": {
+        "ja": "ケンさんは 大学生(だいがくせい)です。",
+        "reading": "ケンさんは だいがくせいです。",
+        "my": "ကန်က တက္ကသိုလ်ကျောင်းသားပါ။"
+      },
+      "confidence": "high"
+    },
+    {
+      "theme": "People & Affiliation",
+      "ja": "市民病院",
+      "kanji": "市民病院",
+      "reading": "しみんびょういん",
+      "my": "ပြည်သူ့ဆေးရုံ",
+      "pos": "noun",
+      "example": {
+        "ja": "たなかさんは しみん病院(びょういん)の いしゃです。",
+        "reading": "たなかさんは しみんびょういんの いしゃです。",
+        "my": "တာနာကာက ပြည်သူ့ဆေးရုံက ဆရာဝန်ပါ။"
+      },
+      "confidence": "high",
+      "review_note": "Kanji 市 and 民 are not in U1_L01-L03 kanji, so example writes しみん病院(びょういん)."
+    },
+    {
+      "theme": "People & Affiliation",
+      "ja": "ともだち",
+      "kanji": null,
+      "reading": "ともだち",
+      "my": "သူငယ်ချင်း",
+      "pos": "noun",
+      "example": {
+        "ja": "アウンさんは わたしの ともだちです。",
+        "reading": "アウンさんは わたしの ともだちです。",
+        "my": "အောင်က ကျွန်တော့်သူငယ်ချင်းပါ။"
+      },
+      "confidence": "high"
+    },
+    {
+      "theme": "Age",
+      "ja": "〜歳",
+      "kanji": "〜歳",
+      "reading": "〜さい",
+      "my": "〜နှစ် (အသက်)",
+      "pos": "counter",
+      "example": {
+        "ja": "スウさんは 22さいです。",
+        "reading": "スウさんは にじゅうにさいです。",
+        "my": "စုက အသက် ၂၂ နှစ်ပါ။"
+      },
+      "confidence": "medium",
+      "review_note": "Kanji 歳 is not in U1_L01-L03 kanji, so example uses さい; formal numbers are taught in U2_L05."
+    },
+    {
+      "theme": "Age",
+      "ja": "何歳（おいくつ）",
+      "kanji": "何歳（おいくつ）",
+      "reading": "なんさい（おいくつ）",
+      "my": "အသက်ဘယ်နှနှစ်",
+      "pos": "other",
+      "example": {
+        "ja": "ケンさんは 何(なん)さいですか。",
+        "reading": "ケンさんは なんさいですか。",
+        "my": "ကန်က အသက် ဘယ်နှနှစ်လဲ။"
+      },
+      "confidence": "high"
+    }
+  ],
+  "grammar": [
+    {
+      "tag": "inclusive_particle_mo",
+      "pattern": "Noun も",
+      "explanation_my": "ရှေ့တွင် ပြောခဲ့သော အချက်အလက်နှင့် တူညီကြောင်း ပြောလိုလျှင် 「は」 အစား 「も」 (လည်း) ကို အစားထိုးသုံးရသည်။ ဥပမာ 「わたしは 学生(がくせい)です」 ပြီးနောက် 「わたしも 学生(がくせい)です」 (ကျွန်တော်လည်း ကျောင်းသားပါ) ဟု သုံးသည်။ 「は」 နှင့် 「も」 ကို ဘယ်တော့မှ 「はも」 ဟု တွဲမသုံးရပါ။",
+      "examples": [
+        {
+          "ja": "わたしも 大学生(だいがくせい)です。",
+          "reading": "わたしも だいがくせいです。",
+          "my": "ကျွန်တော်လည်း တက္ကသိုလ်ကျောင်းသားပါ။"
+        },
+        {
+          "ja": "スウさんも 銀行(ぎんこう)いんです。",
+          "reading": "スウさんも ぎんこういんです。",
+          "my": "စုလည်း ဘဏ်ဝန်ထမ်းပါ။"
+        },
+        {
+          "ja": "たなかさんも 日本人(にほんじん)ですか。",
+          "reading": "たなかさんも にほんじんですか。",
+          "my": "တာနာကာလည်း ဂျပန်လူမျိုးလား။"
+        },
+        {
+          "ja": "ともだちも アメリカから 来(き)ました。",
+          "reading": "ともだちも アメリカから きました。",
+          "my": "သူငယ်ချင်းလည်း အမေရိကက လာပါတယ်။"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "わたしはも 学生(がくせい)です。",
+          "right": "わたしも 学生(がくせい)です。",
+          "why": "「も」 သည် 「は」 နေရာတွင် အစားထိုးဝင်ရောက်ခြင်း ဖြစ်၍ 「はも」 ဟု မတွဲရပါ။"
+        }
+      ],
+      "memory_hook": "「も」 (လည်း) ဝင်လာရင် 「は」 ကို ဖယ်ပစ်ရမည်။",
+      "confidence": "high"
+    },
+    {
+      "tag": "noun_modifier_no_affiliation",
+      "pattern": "Noun1 の Noun2",
+      "explanation_my": "နာမ်နှစ်ခုကြားတွင် 「の」 ကို ထည့်၍ ပထမနာမ် (ကျောင်း၊ ကုမ္ပဏီ၊ နိုင်ငံ) နှင့် သက်ဆိုင်သော ဒုတိယနာမ် (ကျောင်းသား၊ ဝန်ထမ်း၊ လူ) ဟု ဖော်ပြသည်။ မြန်မာစာ 「…ရဲ့ … / …က …」 ကဲ့သို့ အထူးပြုသော နာမ် (Noun1) က အမြဲရှေ့မှလာပြီး အဓိကနာမ် (Noun2) က နောက်မှလာသည်။ နာမ်နှစ်ခုကို 「の」 မပါဘဲ တိုက်ရိုက်မတွဲရပါ။",
+      "examples": [
+        {
+          "ja": "アウンさんは 大学(だいがく)の 学生(がくせい)です。",
+          "reading": "アウンさんは だいがくの がくせいです。",
+          "my": "အောင်က တက္ကသိုလ်ကျောင်းသားပါ။"
+        },
+        {
+          "ja": "さとうさんは しみん病院(びょういん)の せんせいです。",
+          "reading": "さとうさんは しみんびょういんの せんせいです。",
+          "my": "ဆာတိုက ပြည်သူ့ဆေးရုံက ဆရာဝန်ပါ။"
+        },
+        {
+          "ja": "メイさんは ホテルの 社(しゃ)いんです。",
+          "reading": "メイさんは ホテルの しゃいんです。",
+          "my": "မမေက ဟိုတယ်ဝန်ထမ်းပါ။"
+        },
+        {
+          "ja": "ケンさんは タイの けんきゅうしゃじゃありません。",
+          "reading": "ケンさんは タイの けんきゅうしゃじゃありません。",
+          "my": "ကန်က ထိုင်းနိုင်ငံက သုတေသနပညာရှင် မဟုတ်ပါဘူး။"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "わたしは 学生(がくせい)の 大学(だいがく)です。",
+          "right": "わたしは 大学(だいがく)の 学生(がくせい)です。",
+          "why": "အဖွဲ့အစည်း/နေရာ (Noun1) ကို ရှေ့မှာထားပြီး ရာထူး/လူ (Noun2) ကို နောက်မှာထားရမည်။"
+        },
+        {
+          "wrong": "わたしは ホテル 社(しゃ)いんです。",
+          "right": "わたしは ホテルの 社(しゃ)いんです。",
+          "why": "သီးခြားနာမ်နှစ်ခုကို ဆက်စပ်ရာတွင် 「の」 ကို မချန်ထားရပါ။"
+        }
+      ],
+      "memory_hook": "Noun1 の Noun2 သည် မြန်မာ 「Noun1 ရဲ့ Noun2」 အတိုင်း ရှေ့နောက်အစီအစဉ် တူညီသည်။",
+      "confidence": "high"
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Aung",
+      "ja": "はじめまして。アウンです。大学(だいがく)の 学生(がくせい)です。",
+      "reading": "はじめまして。アウンです。だいがくの がくせいです。",
+      "my": "တွေ့ရတာ ဝမ်းသာပါတယ်။ အောင်ပါ။ တက္ကသိုလ်ကျောင်းသားပါ။"
+    },
+    {
+      "speaker": "Min",
+      "ja": "はじめまして。ミンです。わたしも 大学生(だいがくせい)です。",
+      "reading": "はじめまして。ミンです。わたしも だいがくせいです。",
+      "my": "တွေ့ရတာ ဝမ်းသာပါတယ်။ မင်ပါ။ ကျွန်တော်လည်း တက္ကသိုလ်ကျောင်းသားပါ။"
+    },
+    {
+      "speaker": "Aung",
+      "ja": "ミンさんは 中国(ちゅうごく)から 来(き)ましたか。",
+      "reading": "ミンさんは ちゅうごくから きましたか。",
+      "my": "မင်က တရုတ်နိုင်ငံက လာတာလား။"
+    },
+    {
+      "speaker": "Min",
+      "ja": "いいえ、かんこくから 来(き)ました。",
+      "reading": "いいえ、かんこくから きました。",
+      "my": "ဟင့်အင်း၊ ကိုရီးယားက လာပါတယ်။"
+    },
+    {
+      "speaker": "Aung",
+      "ja": "あ、わたしは タイから 来(き)ました。どうぞ よろしく おねがいします。",
+      "reading": "あ、わたしは タイから きました。どうぞ よろしく おねがいします。",
+      "my": "အော်၊ ကျွန်တော်က ထိုင်းက လာပါတယ်။ ခင်မင်ရင်းနှီးစွာ ဆက်ဆံပါရစေ။"
+    }
+  ],
+  "exam_note": "JLPT N5 သဒ္ဒါမေးခွန်းတွင် 「は」 နှင့် 「も」 ရွေးချယ်မှုနှင့် 「Noun1 の Noun2」 ၏ အဓိပ္ပာယ်/အစီအစဉ်ကို မကြာခဏ စစ်ဆေးလေ့ရှိသည်။",
+  "review_hooks": {
+    "grammar_tags": [
+      "noun_copula_affirmative",
+      "noun_copula_negative",
+      "question_particle_ka",
+      "honorific_suffixes_san_chan"
+    ],
+    "vocab": [
+      "学生",
+      "銀行員",
+      "医者",
+      "社員",
+      "大学",
+      "日本",
+      "にほんじん",
+      "せんせい",
+      "研究者",
+      "ホテル",
+      "初めまして",
+      "どうぞよろしくお願いします"
+    ],
+    "note": "Revisits U1_L01-L02 occupations, copula forms, and question particle か with も and の."
+  },
+  "quality": {
+    "overall_confidence": "high",
+    "assumptions": [
+      "U1_L03.kanji adds 病, 院, 国, 中, 何, 来 (total 18 kanji). Untaught kanji in 市民病院, 韓国, and 〜歳 (市, 民, 韓, 歳) are written in kana.",
+      "Numbers (e.g., 22 in 22さい) are used ahead of formal number instruction in U2_L05."
+    ],
+    "uncertain_items": [
+      "Age example uses Arabic numeral '22さい' since basic numbers are formally taught in U2_L05."
+    ],
+    "for_japanese_speaker": [
+      "Verify naturalness of the 5-line university introduction dialogue."
+    ],
+    "for_burmese_reader": [
+      "Review Burmese explanations for も replacing は and Noun1 の Noun2 order."
+    ]
+  }
+}

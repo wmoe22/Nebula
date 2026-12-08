@@ -1,0 +1,308 @@
+{
+  "unit_id": "U5",
+  "lesson_id": "U5_L05",
+  "title_ja": "〜枚・いくつ・どのくらい",
+  "title_my": "အပြား「〜枚」နှင့် အရေအတွက်မေးခွန်းများ",
+  "can_do": {
+    "en": "Count flat items with 枚 and ask quantity questions.",
+    "my": "ပါးလွှာသောအရာများကို 「〜枚(まい)」 ဖြင့် ရေတွက်နိုင်ပြီး 「いくつ」「何〜」「どのくらい」 တို့ဖြင့် အရေအတွက် မေးမြန်းနိုင်မည်။"
+  },
+  "vocab": [
+    {
+      "theme": "Counters & Quantity Questions",
+      "ja": "〜枚",
+      "kanji": "〜枚",
+      "reading": "〜まい",
+      "my": "〜ချပ် / 〜ရွက် (ပါးလွှာသောအရာ)",
+      "pos": "counter",
+      "example": {
+        "ja": "わたしは はがきを 五(ご)まい 買(か)いました。",
+        "reading": "わたしは はがきを ごまい かいました。",
+        "my": "ကျွန်တော် ပို့စကတ် ငါးရွက် ဝယ်ခဲ့ပါတယ်။"
+      },
+      "confidence": "high",
+      "review_note": "Kanji 枚 is not in cumulative U0-U5_L05 kanji, so example uses hiragana まい."
+    },
+    {
+      "theme": "Counters & Quantity Questions",
+      "ja": "〜回",
+      "kanji": "〜回",
+      "reading": "〜かい",
+      "my": "〜ကြိမ် / 〜ခါ",
+      "pos": "counter",
+      "example": {
+        "ja": "きのう、友(とも)だちに 二(に)かい 電話(でんわ)を かけました。",
+        "reading": "きのう、ともだちに にかい でんわを かけました。",
+        "my": "မနေ့က သူငယ်ချင်းဆီ နှစ်ခါ ဖုန်းဆက်ခဲ့ပါတယ်။"
+      },
+      "confidence": "high",
+      "review_note": "Kanji 回 is not in cumulative U0-U5_L05 kanji, so example uses hiragana かい."
+    },
+    {
+      "theme": "Counters & Quantity Questions",
+      "ja": "いくつ",
+      "kanji": null,
+      "reading": "いくつ",
+      "my": "ဘယ်နှခုလဲ (အသက်မေးရာတွင်လည်းသုံး)",
+      "pos": "other",
+      "example": {
+        "ja": "つくえの 上(うえ)に りんごが いくつ ありますか。",
+        "reading": "つくえの うえに りんごが いくつ ありますか。",
+        "my": "စားပွဲပေါ်မှာ ပန်းသီး ဘယ်နှလုံး ရှိသလဲ။"
+      },
+      "confidence": "high"
+    },
+    {
+      "theme": "Mail, Luggage & Transport",
+      "ja": "はがき",
+      "kanji": null,
+      "reading": "はがき",
+      "my": "ပို့စကတ်",
+      "pos": "noun",
+      "example": {
+        "ja": "ゆうびんきょくで はがきを 十(じゅう)まい 買(か)いました。",
+        "reading": "ゆうびんきょくで はがきを じゅうまい かいました。",
+        "my": "စာတိုက်မှာ ပို့စကတ် ဆယ်ရွက် ဝယ်ခဲ့ပါတယ်။"
+      },
+      "confidence": "high"
+    },
+    {
+      "theme": "Mail, Luggage & Transport",
+      "ja": "封筒",
+      "kanji": "封筒",
+      "reading": "ふうとう",
+      "my": "စာအိတ်",
+      "pos": "noun",
+      "example": {
+        "ja": "かばんの 中(なか)に ふうとうが 三(さん)まい あります。",
+        "reading": "かばんの なかに ふうとうが さんまい あります。",
+        "my": "အိတ်ထဲမှာ စာအိတ် သုံးအိတ် ရှိပါတယ်။"
+      },
+      "confidence": "high",
+      "review_note": "Kanji 封 and 筒 are not in cumulative U0-U5_L05 kanji, so example uses hiragana ふうとう."
+    },
+    {
+      "theme": "Mail, Luggage & Transport",
+      "ja": "荷物",
+      "kanji": "荷物",
+      "reading": "にもつ",
+      "my": "အထုပ်အပိုး၊ ပစ္စည်း",
+      "pos": "noun",
+      "example": {
+        "ja": "へやに にもつが 二(ふた)つ あります。",
+        "reading": "へやに にもつが ふたつ あります。",
+        "my": "အခန်းထဲမှာ အထုပ်အပိုး နှစ်ထုပ် ရှိပါတယ်။"
+      },
+      "confidence": "high",
+      "review_note": "Kanji 荷 and 物 are not in cumulative U0-U5_L05 kanji, so example uses hiragana にもつ."
+    },
+    {
+      "theme": "Mail, Luggage & Transport",
+      "ja": "飛行機",
+      "kanji": "飛行機",
+      "reading": "ひこうき",
+      "my": "လေယာဉ်ပျံ",
+      "pos": "noun",
+      "example": {
+        "ja": "あした、ひこうきで タイへ 帰(かえ)ります。",
+        "reading": "あした、ひこうきで タイへ かえります。",
+        "my": "မနက်ဖြန် လေယာဉ်နဲ့ ထိုင်းကို ပြန်ပါမယ်။"
+      },
+      "confidence": "high",
+      "review_note": "Kanji 飛, 行(in 飛行機), 機 are avoided; uses hiragana ひこうき."
+    },
+    {
+      "theme": "Places",
+      "ja": "新大阪",
+      "kanji": "新大阪",
+      "reading": "しんおおさか",
+      "my": "ရှင်းအိုဆာကာ",
+      "pos": "noun",
+      "example": {
+        "ja": "電(でん)車(しゃ)で 新(しん)大(おお)さかへ 行(い)きます。",
+        "reading": "でんしゃで しんおおさかへ いきます。",
+        "my": "ရထားနဲ့ ရှင်းအိုဆာကာကို သွားပါမယ်။"
+      },
+      "confidence": "high",
+      "review_note": "Kanji 阪 is not in cumulative U0-U5_L05 kanji, so example writes 新(しん)大(おお)さか."
+    },
+    {
+      "theme": "Places",
+      "ja": "銀行",
+      "kanji": "銀行",
+      "reading": "ぎんこう",
+      "my": "ဘဏ်",
+      "pos": "noun",
+      "example": {
+        "ja": "ゆうびんきょくの となりに 銀行(ぎんこう)が あります。",
+        "reading": "ゆうびんきょくの となりに ぎんこうが あります。",
+        "my": "စာတိုက်ဘေးမှာ ဘဏ်ရှိပါတယ်။"
+      },
+      "confidence": "high"
+    },
+    {
+      "theme": "Places",
+      "ja": "郵便局",
+      "kanji": "郵便局",
+      "reading": "ゆうびんきょく",
+      "my": "စာတိုက်",
+      "pos": "noun",
+      "example": {
+        "ja": "ゆうびんきょくで エアメールの きってを 買(か)いました。",
+        "reading": "ゆうびんきょくで エアメールの きってを かいました。",
+        "my": "စာတိုက်မှာ လေကြောင်းစာပို့ တံဆိပ်ခေါင်း ဝယ်ခဲ့ပါတယ်။"
+      },
+      "confidence": "high",
+      "review_note": "Kanji 郵, 便, 局 are not in cumulative U0-U5_L05 kanji, so example uses hiragana ゆうびんきょく."
+    },
+    {
+      "theme": "Places",
+      "ja": "図書館",
+      "kanji": "図書館",
+      "reading": "としょかん",
+      "my": "စာကြည့်တိုက်",
+      "pos": "noun",
+      "example": {
+        "ja": "きのう、としょかんで 本(ほん)を かりました。",
+        "reading": "きのう、としょかんで ほんを かりました。",
+        "my": "မနေ့က စာကြည့်တိုက်မှာ စာအုပ်ငှားခဲ့ပါတယ်။"
+      },
+      "confidence": "high",
+      "review_note": "Kanji 図 and 館 are not in cumulative U0-U5_L05 kanji, so example uses hiragana としょかん."
+    }
+  ],
+  "grammar": [
+    {
+      "tag": "counter_mai_flat_objects",
+      "pattern": "Number + まい (〜枚)",
+      "explanation_my": "စာရွက်၊ ပို့စကတ်၊ တံဆိပ်ခေါင်း၊ ဓာတ်ပုံ၊ လက်မှတ်၊ ရှပ်အင်္ကျီ၊ စီဒီ စသည့် ပါးလွှာပြားချပ်သော အရာများကို ရေတွက်ရာတွင် 「〜まい」 ကို သုံးသည်။ 「〜まい」 တွင် အသံပြောင်းလဲမှု လုံးဝမရှိပါ (いちまい・にまい・さんまい・よんまい・ごまい…)။",
+      "examples": [
+        {
+          "ja": "きってを 八(はち)まい 買(か)いました。",
+          "reading": "きってを はちまい かいました。",
+          "my": "တံဆိပ်ခေါင်း ရှစ်ခု ဝယ်ခဲ့ပါတယ်။"
+        },
+        {
+          "ja": "シャツを 三(さん)まい 買(か)いましたか。",
+          "reading": "シャツを さんまい かいましたか。",
+          "my": "ရှပ်အင်္ကျီ သုံးထည် ဝယ်ခဲ့သလား။"
+        },
+        {
+          "ja": "しゃしんを 四(よん)まい とりました。",
+          "reading": "しゃしんを よんまい とりました。",
+          "my": "ဓာတ်ပုံ လေးပုံ ရိုက်ခဲ့ပါတယ်။"
+        },
+        {
+          "ja": "きっぷが 二(に)まい あります。",
+          "reading": "きっぷが にまい あります。",
+          "my": "လက်မှတ် နှစ်စောင် ရှိပါတယ်။"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "きってを 二(ふた)つ 買(か)いました。(ပါးလွှာသောအရာတွင် つ သုံးခြင်း)",
+          "right": "きってを 二(に)まい 買(か)いました。",
+          "why": "တံဆိပ်ခေါင်း၊ လက်မှတ်၊ စာရွက်စသည့် ပါးလွှာသောအရာများအတွက် 「〜まい」 ကို သုံးရသည်။"
+        }
+      ],
+      "memory_hook": "ပါးလွှာပြားချပ် = 「〜まい」 (အသံပြောင်း မရှိ)။",
+      "confidence": "high"
+    },
+    {
+      "tag": "interrogatives_of_quantity",
+      "pattern": "いくつ ／ 何(なん) + Counter ／ どのくらい",
+      "explanation_my": "အရေအတွက် မေးမြန်းရာတွင် ပုံစံ (၃) မျိုးရှိသည် — (၁) 「いくつ」 ကို 「一つ〜十」 ဖြင့် ရေတွက်သော အရာဝတ္ထုများ (သို့မဟုတ် ယဉ်ကျေးစွာ အသက်မေးရာတွင်) သုံးသည်။ (၂) 「何(なん) + Counter」 (ဥပမာ 何(なん)まい、何人(なんにん)、何本(なんぼん)) ကို ရေတွက်ပုံအတိအကျဖြင့် မေးရာတွင် သုံးသည်။ (၃) 「どのくらい」 ကို အချိန်ကြာမြင့်မှု သို့မဟုတ် ပမာဏ အကြမ်းဖျင်း မေးရာတွင် သုံးသည်။",
+      "examples": [
+        {
+          "ja": "たまごを いくつ 買(か)いましたか。",
+          "reading": "たまごを いくつ かいましたか。",
+          "my": "ကြက်ဥ ဘယ်နှလုံး ဝယ်ခဲ့သလဲ။"
+        },
+        {
+          "ja": "はがきを 何(なん)まい 書(か)きましたか。",
+          "reading": "はがきを なんまい かきましたか。",
+          "my": "ပို့စကတ် ဘယ်နှရွက် ရေးခဲ့သလဲ။"
+        },
+        {
+          "ja": "バンコクまで どのくらい かかりますか。",
+          "reading": "バンコクまで どのくらい かかりますか。",
+          "my": "ဘန်ကောက်အထိ ဘယ်လောက်ကြာသလဲ။"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "学生(がくせい)が いくつ いますか。(လူကို いくつ ဖြင့်မေးခြင်း)",
+          "right": "学生(がくせい)が 何人(なんにん) いますか。",
+          "why": "လူဦးရေကို 「いくつ」 ဖြင့် မမေးရဘဲ 「何人(なんにん)」 ဖြင့်သာ မေးရသည်။"
+        }
+      ],
+      "memory_hook": "ယေဘုယျအရေအတွက် = いくつ ｜ ရေတွက်ပုံအတိအကျ = 何(なん)〜 ｜ အကြမ်းဖျင်းကြာချိန် = どのくらい။",
+      "confidence": "high"
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Aye",
+      "ja": "すみません、エアメールの きってを ください。",
+      "reading": "すみません、エアメールの きってを ください。",
+      "my": "တစ်ဆိတ်လောက်၊ လေကြောင်းစာပို့ တံဆိပ်ခေါင်း ပေးပါ။"
+    },
+    {
+      "speaker": "Suzuki",
+      "ja": "はい、何(なん)まい ですか。",
+      "reading": "はい、なんまい ですか。",
+      "my": "ဟုတ်ကဲ့၊ ဘယ်နှရွက်ပါလဲ။"
+    },
+    {
+      "speaker": "Aye",
+      "ja": "五(ご)まい ください。それから、ふうとうも 二(に)まい ください。",
+      "reading": "ごまい ください。それから、ふうとうも にまい ください。",
+      "my": "ငါးရွက် ပေးပါ။ ပြီးတော့ စာအိတ်လည်း နှစ်အိတ် ပေးပါ။"
+    },
+    {
+      "speaker": "Suzuki",
+      "ja": "はい、五(ご)まいと 二(に)まいですね。どうぞ。",
+      "reading": "はい、ごまいと にまいですね。どうぞ。",
+      "my": "ဟုတ်ကဲ့၊ ငါးရွက်နဲ့ နှစ်အိတ်နော်။ ရော့ပါ။"
+    }
+  ],
+  "exam_note": "JLPT N5 တွင် 「〜枚(まい)」 နှင့် တွဲသုံးသော ပစ္စည်းများ (きって・はがき・シャツ・きっぷ) နှင့် 「いくつ vs 何人」 မေးခွန်းများ မကြာခဏ ပါဝင်သည်။",
+  "review_hooks": {
+    "grammar_tags": [
+      "quantifier_placement_before_verb",
+      "counters_hon_satsu_hiki_hai",
+      "counter_nin_people",
+      "price_question_ikura_desu_ka"
+    ],
+    "vocab": [
+      "切手",
+      "エアメール（航空便）",
+      "シャツ",
+      "しゃしん",
+      "切符",
+      "りんご",
+      "卵",
+      "電車",
+      "タイ",
+      "本",
+      "借ります",
+      "それから",
+      "どうぞ"
+    ],
+    "note": "Revisits U0-U5_L04 flat items, places, and counters with 〜枚 and quantity interrogatives."
+  },
+  "quality": {
+    "overall_confidence": "high",
+    "assumptions": [
+      "U5_L05.kanji adds 0 kanji (cumulative 80 kanji). Untaught kanji 枚, 回, 封, 筒, 荷, 物, 飛, 機, 阪, 郵, 便, 局, 図, 館 are written in kana.",
+      "Grammar 2 example 3 uses かかります (formally listed in U5_L06)."
+    ],
+    "uncertain_items": [],
+    "for_japanese_speaker": [
+      "Verify naturalness of the 4-line post office dialogue."
+    ],
+    "for_burmese_reader": [
+      "Review Burmese explanations for 〜枚 and quantity interrogatives (いくつ, 何〜, どのくらい)."
+    ]
+  }
+}

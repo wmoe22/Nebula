@@ -1,0 +1,651 @@
+{
+  "book": "learn1",
+  "lesson": 3,
+  "source_chunks": [
+    "batch2.md"
+  ],
+  "function": "Identify where rooms, people, and buildings are located, ask about affiliations and product origins, and inquire about prices.",
+  "grammar": [
+    {
+      "pattern": "ここ / そこ / あそこ / こちら / そちら / あちら",
+      "use": "Designates locations by distance from speaker and listener, with こちら-series forms adding politeness or direction.",
+      "tag": "demonstrative_places_koko_soko_asoko",
+      "prerequisites": [
+        "demonstrative_pronouns_kore_sore_are"
+      ],
+      "common_confusions": [
+        "Applying これ or この instead of ここ for spatial locations",
+        "Misjudging shared-space boundaries between ここ and そこ"
+      ]
+    },
+    {
+      "pattern": "Noun1 は Noun2（place）です",
+      "use": "Identifies the location of a person, item, or facility by equating the topic with a place noun.",
+      "tag": "location_copula_noun_wa_place_desu",
+      "prerequisites": [
+        "noun_copula_affirmative",
+        "demonstrative_places_koko_soko_asoko"
+      ],
+      "common_confusions": [
+        "Putting the place noun in the topic slot instead of the predicate",
+        "Using physical location copula です where an action verb is required later"
+      ]
+    },
+    {
+      "pattern": "どこ / どちら",
+      "use": "Queries physical locations or politely asks the name of an organization, school, or country.",
+      "tag": "interrogative_place_doko_dochira",
+      "prerequisites": [
+        "location_copula_noun_wa_place_desu"
+      ],
+      "common_confusions": [
+        "Asking なんですか instead of どちらですか for someone's company or country",
+        "Using casual どこ in formal introductions"
+      ]
+    },
+    {
+      "pattern": "Noun1 の Noun2 (Origin & Brand)",
+      "use": "Specifies the maker or country behind a product, asked with どこの.",
+      "tag": "noun_modifier_no_origin_brand",
+      "prerequisites": [
+        "noun_modifier_no_content_possession",
+        "interrogative_place_doko_dochira"
+      ],
+      "common_confusions": [
+        "Using なにの instead of どこの to ask about a brand or country of origin",
+        "Reversing the brand and product noun order"
+      ]
+    },
+    {
+      "pattern": "こ / そ / あ / ど Demonstrative System",
+      "use": "Organizes object, modifier, place, and polite directional demonstratives into a unified four-row paradigm.",
+      "tag": "ko_so_a_do_system_overview",
+      "prerequisites": [
+        "demonstrative_pronouns_kore_sore_are",
+        "demonstrative_determiners_kono_sono_ano",
+        "demonstrative_places_koko_soko_asoko"
+      ],
+      "common_confusions": [
+        "Mixing forms across rows, such as pairing あれ with a noun",
+        "Forgetting irregular ど-series stems like どれ vs. どこ"
+      ]
+    },
+    {
+      "pattern": "お〜 (Respectful Prefix)",
+      "use": "Prefixes お onto nouns tied to another person, such as おくに, to express deference.",
+      "tag": "honorific_prefix_o_country",
+      "prerequisites": [
+        "honorific_prefix_o"
+      ],
+      "common_confusions": [
+        "Adding お to one's own country or family items",
+        "Attaching お to non-native loanwords"
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "ja": "ここ",
+      "reading": "ここ",
+      "my": "ဒီနေရာ",
+      "pos": "noun"
+    },
+    {
+      "ja": "そこ",
+      "reading": "そこ",
+      "my": "အဲဒီနေရာ",
+      "pos": "noun"
+    },
+    {
+      "ja": "あそこ",
+      "reading": "あそこ",
+      "my": "ဟိုနေရာ",
+      "pos": "noun"
+    },
+    {
+      "ja": "どこ",
+      "reading": "どこ",
+      "my": "ဘယ်နေရာ",
+      "pos": "noun"
+    },
+    {
+      "ja": "こちら",
+      "reading": "こちら",
+      "my": "ဒီဘက် (`ここ` ၏ယဉ်ကျေးသောအသုံး)",
+      "pos": "noun"
+    },
+    {
+      "ja": "そちら",
+      "reading": "そちら",
+      "my": "အဲဒီဘက် (`そこ` ၏ယဉ်ကျေးသောအသုံး)",
+      "pos": "noun"
+    },
+    {
+      "ja": "あちら",
+      "reading": "あちら",
+      "my": "ဟိုဘက် (`あそこ` ၏ယဉ်ကျေးသောအသုံး)",
+      "pos": "noun"
+    },
+    {
+      "ja": "どちら",
+      "reading": "どちら",
+      "my": "ဘယ်ဘက်/ဘယ် (`どこ` ၏ယဉ်ကျေးသောအသုံး)",
+      "pos": "noun"
+    },
+    {
+      "ja": "教室",
+      "reading": "きょうしつ",
+      "my": "စာသင်ခန်း",
+      "pos": "noun"
+    },
+    {
+      "ja": "食堂",
+      "reading": "しょくどう",
+      "my": "ထမင်းစားဆောင်၊ စားသောက်ဆိုင်၊ ကန်တင်း",
+      "pos": "noun"
+    },
+    {
+      "ja": "事務所",
+      "reading": "じむしょ",
+      "my": "ရုံးခန်း",
+      "pos": "noun"
+    },
+    {
+      "ja": "会議室",
+      "reading": "かいぎしつ",
+      "my": "အစည်းအဝေးခန်း",
+      "pos": "noun"
+    },
+    {
+      "ja": "受付",
+      "reading": "うけつけ",
+      "my": "ဧည့်ကြိုကောင်တာ",
+      "pos": "noun"
+    },
+    {
+      "ja": "ロビー",
+      "reading": "ロビー",
+      "my": "နားနေခန်း",
+      "pos": "noun"
+    },
+    {
+      "ja": "部屋",
+      "reading": "へや",
+      "my": "အခန်း",
+      "pos": "noun"
+    },
+    {
+      "ja": "トイレ（お手洗い）",
+      "reading": "トイレ（おてあらい）",
+      "my": "အိမ်သာ (သန့်စင်ခန်း)",
+      "pos": "noun"
+    },
+    {
+      "ja": "階段",
+      "reading": "かいだん",
+      "my": "လှေကား",
+      "pos": "noun"
+    },
+    {
+      "ja": "エレベーター",
+      "reading": "エレベーター",
+      "my": "ဓာတ်လှေကား",
+      "pos": "noun"
+    },
+    {
+      "ja": "エスカレーター",
+      "reading": "エスカレーター",
+      "my": "ရွေ့လျားစက်လှေကား",
+      "pos": "noun"
+    },
+    {
+      "ja": "自動販売機",
+      "reading": "じどうはんばいき",
+      "my": "အလိုအလျောက်ဈေးရောင်းစက်",
+      "pos": "noun"
+    },
+    {
+      "ja": "電話",
+      "reading": "でんわ",
+      "my": "တယ်လီဖုန်း",
+      "pos": "noun"
+    },
+    {
+      "ja": "[お]国",
+      "reading": "[お]くに",
+      "my": "တိုင်းပြည်၊ နိုင်ငံ",
+      "pos": "noun"
+    },
+    {
+      "ja": "会社",
+      "reading": "かいしゃ",
+      "my": "ကုမ္ပဏီ",
+      "pos": "noun"
+    },
+    {
+      "ja": "うち",
+      "reading": "うち",
+      "my": "အိမ်",
+      "pos": "noun"
+    },
+    {
+      "ja": "靴",
+      "reading": "くつ",
+      "my": "ဖိနပ်",
+      "pos": "noun"
+    },
+    {
+      "ja": "ネクタイ",
+      "reading": "ネクタイ",
+      "my": "နက်ကတိုင်",
+      "pos": "noun"
+    },
+    {
+      "ja": "ワイン",
+      "reading": "ワイン",
+      "my": "ဝိုင်အရက်",
+      "pos": "noun"
+    },
+    {
+      "ja": "売り場",
+      "reading": "うりば",
+      "my": "အရောင်း (ပစ္စည်းထားသော) နေရာ",
+      "pos": "noun"
+    },
+    {
+      "ja": "地下",
+      "reading": "ちか",
+      "my": "မြေအောက်",
+      "pos": "noun"
+    },
+    {
+      "ja": "〜階",
+      "reading": "〜かい（〜がい）",
+      "my": "〜ထပ်",
+      "pos": "counter"
+    },
+    {
+      "ja": "何階",
+      "reading": "なんがい",
+      "my": "ဘယ်နှထပ်၊ ဘယ်အထပ်",
+      "pos": "other"
+    },
+    {
+      "ja": "〜円",
+      "reading": "〜えん",
+      "my": "〜ယန်း",
+      "pos": "counter"
+    },
+    {
+      "ja": "いくら",
+      "reading": "いくら",
+      "my": "ဘယ်လောက် (ငွေကြေးတွင်သာသုံး)",
+      "pos": "noun"
+    },
+    {
+      "ja": "百",
+      "reading": "ひゃく",
+      "my": "တစ်ရာ၊ ရာ",
+      "pos": "noun"
+    },
+    {
+      "ja": "千",
+      "reading": "せん",
+      "my": "တစ်ထောင်၊ ထောင်",
+      "pos": "noun"
+    },
+    {
+      "ja": "万",
+      "reading": "まん",
+      "my": "တစ်သောင်း၊ သောင်း",
+      "pos": "noun"
+    },
+    {
+      "ja": "すみません",
+      "reading": "すみません",
+      "my": "တစ်ဆိတ်လောက် (တစ်စုံတစ်ဦးကိုခေါ်ရာတွင်သုံး)",
+      "pos": "other"
+    },
+    {
+      "ja": "どうも",
+      "reading": "どうも",
+      "my": "ကျေးဇူးပဲ၊ ကျေးဇူးပါ",
+      "pos": "other"
+    },
+    {
+      "ja": "いらっしゃいませ",
+      "reading": "いらっしゃいませ",
+      "my": "ကြိုဆိုပါတယ် (ဆိုင်ဝန်ထမ်းနှုတ်ခွန်းဆက်)",
+      "pos": "other"
+    },
+    {
+      "ja": "[〜を] 見せてください",
+      "reading": "[〜を] みせてください",
+      "my": "[〜ကို] ပြပေးပါ",
+      "pos": "other"
+    },
+    {
+      "ja": "じゃ",
+      "reading": "じゃ",
+      "my": "ကဲ၊ ဒါဖြင့်",
+      "pos": "other"
+    },
+    {
+      "ja": "[〜を] ください",
+      "reading": "[〜を] ください",
+      "my": "[〜ကို] ပေးပါ",
+      "pos": "other"
+    },
+    {
+      "ja": "イタリア",
+      "reading": "イタリア",
+      "my": "အီတလီ",
+      "pos": "noun"
+    },
+    {
+      "ja": "スイス",
+      "reading": "スイス",
+      "my": "ဆွစ်ဇလန်",
+      "pos": "noun"
+    },
+    {
+      "ja": "フランス",
+      "reading": "フランス",
+      "my": "ပြင်သစ်",
+      "pos": "noun"
+    },
+    {
+      "ja": "ジャカルタ",
+      "reading": "ジャカルタ",
+      "my": "ဂျာကာတာ",
+      "pos": "noun"
+    },
+    {
+      "ja": "バンコク",
+      "reading": "バンコク",
+      "my": "ဘန်ကောက်",
+      "pos": "noun"
+    },
+    {
+      "ja": "ベルリン",
+      "reading": "ベルリン",
+      "my": "ဘာလင်",
+      "pos": "noun"
+    },
+    {
+      "ja": "新大阪",
+      "reading": "しんおおさか",
+      "my": "ရှင်းအိုဆာကာ",
+      "pos": "noun"
+    }
+  ],
+  "kanji": [
+    {
+      "char": "教",
+      "readings": [
+        "きょう"
+      ]
+    },
+    {
+      "char": "室",
+      "readings": [
+        "しつ"
+      ]
+    },
+    {
+      "char": "食",
+      "readings": [
+        "しょく"
+      ]
+    },
+    {
+      "char": "堂",
+      "readings": [
+        "どう"
+      ]
+    },
+    {
+      "char": "事",
+      "readings": [
+        "じ"
+      ]
+    },
+    {
+      "char": "務",
+      "readings": [
+        "む"
+      ]
+    },
+    {
+      "char": "所",
+      "readings": [
+        "しょ"
+      ]
+    },
+    {
+      "char": "会",
+      "readings": [
+        "かい"
+      ]
+    },
+    {
+      "char": "議",
+      "readings": [
+        "ぎ"
+      ]
+    },
+    {
+      "char": "受",
+      "readings": [
+        "う"
+      ]
+    },
+    {
+      "char": "付",
+      "readings": [
+        "つけ"
+      ]
+    },
+    {
+      "char": "部",
+      "readings": [
+        "へ"
+      ]
+    },
+    {
+      "char": "屋",
+      "readings": [
+        "や"
+      ]
+    },
+    {
+      "char": "手",
+      "readings": [
+        "て"
+      ]
+    },
+    {
+      "char": "洗",
+      "readings": [
+        "あら"
+      ]
+    },
+    {
+      "char": "階",
+      "readings": [
+        "かい"
+      ]
+    },
+    {
+      "char": "段",
+      "readings": [
+        "だん"
+      ]
+    },
+    {
+      "char": "自",
+      "readings": [
+        "じ"
+      ]
+    },
+    {
+      "char": "動",
+      "readings": [
+        "どう"
+      ]
+    },
+    {
+      "char": "販",
+      "readings": [
+        "はん"
+      ]
+    },
+    {
+      "char": "売",
+      "readings": [
+        "ばい",
+        "う"
+      ]
+    },
+    {
+      "char": "機",
+      "readings": [
+        "き"
+      ]
+    },
+    {
+      "char": "電",
+      "readings": [
+        "でん"
+      ]
+    },
+    {
+      "char": "話",
+      "readings": [
+        "わ"
+      ]
+    },
+    {
+      "char": "国",
+      "readings": [
+        "くに"
+      ]
+    },
+    {
+      "char": "社",
+      "readings": [
+        "しゃ"
+      ]
+    },
+    {
+      "char": "靴",
+      "readings": [
+        "くつ"
+      ]
+    },
+    {
+      "char": "場",
+      "readings": [
+        "ば"
+      ]
+    },
+    {
+      "char": "地",
+      "readings": [
+        "ち"
+      ]
+    },
+    {
+      "char": "下",
+      "readings": [
+        "か"
+      ]
+    },
+    {
+      "char": "何",
+      "readings": [
+        "なん"
+      ]
+    },
+    {
+      "char": "円",
+      "readings": [
+        "えん"
+      ]
+    },
+    {
+      "char": "百",
+      "readings": [
+        "ひゃく"
+      ]
+    },
+    {
+      "char": "千",
+      "readings": [
+        "せん"
+      ]
+    },
+    {
+      "char": "万",
+      "readings": [
+        "まん"
+      ]
+    },
+    {
+      "char": "見",
+      "readings": [
+        "み"
+      ]
+    },
+    {
+      "char": "新",
+      "readings": [
+        "しん"
+      ]
+    },
+    {
+      "char": "大",
+      "readings": [
+        "おお"
+      ]
+    },
+    {
+      "char": "阪",
+      "readings": [
+        "さか"
+      ]
+    }
+  ],
+  "burmese_terms": [
+    {
+      "concept": "Place demonstrative",
+      "term_my": "နေရာကိုညွှန်ပြသောစကားလုံး"
+    },
+    {
+      "concept": "Direction / orientation",
+      "term_my": "ရှေးရှုရာအရပ်"
+    },
+    {
+      "concept": "Demonstrative system table (`ko/so/a/do`)",
+      "term_my": "အညွှန်းစကားလုံးဇယား (こ/そ/あ/ど)"
+    },
+    {
+      "concept": "Prefix",
+      "term_my": "ရှေ့ဆက်စကားလုံး"
+    },
+    {
+      "concept": "Asking prices (`いくら`)",
+      "term_my": "ငွေကြေးမေးမြန်းခြင်း"
+    }
+  ],
+  "teaching_approach": "The lesson maps physical locations onto the familiar copula frame, then unifies Lesson 2 and Lesson 3 demonstratives into a single grid. Shopping dialogues practice large numbers, floor counters, and polite requests for origin and price.",
+  "burmese_difficulty_notes": [
+    "Using どこ or polite どちら instead of なん when inquiring about someone's company, school, or country",
+    "Distinguishing shared-territory ここ from nearby そこ when speaker and listener stand together",
+    "Applying the prefix お only to another person's country or belongings, never one's own",
+    "Converting Japanese ten-thousand (万) units accurately into Burmese numeric groupings"
+  ],
+  "beyond_n5": [],
+  "confidence": "high",
+  "notes": "Cleanly structured lesson with 6 grammar points, 49 vocabulary items, and 39 kanji."
+}

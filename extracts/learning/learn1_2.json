@@ -1,0 +1,568 @@
+{
+  "book": "learn1",
+  "lesson": 2,
+  "source_chunks": [
+    "batch1.md"
+  ],
+  "function": "Point out nearby or distant objects, clarify ownership and content, choose between alternatives, and respond politely.",
+  "grammar": [
+    {
+      "pattern": "これ / それ / あれ",
+      "use": "Identifies an object by its physical distance from the speaker and listener without a following noun.",
+      "tag": "demonstrative_pronouns_kore_sore_are",
+      "prerequisites": [
+        "noun_copula_affirmative"
+      ],
+      "common_confusions": [
+        "Placing a noun directly after これ, それ, or あれ instead of using この, その, or あの",
+        "Mixing up それ (near listener) and あれ (distant from both)"
+      ]
+    },
+    {
+      "pattern": "この Noun / その Noun / あの Noun",
+      "use": "Modifies an explicit noun to indicate spatial proximity to the speaker, listener, or neither.",
+      "tag": "demonstrative_determiners_kono_sono_ano",
+      "prerequisites": [
+        "demonstrative_pronouns_kore_sore_are"
+      ],
+      "common_confusions": [
+        "Using この, その, or あの alone without an attached noun",
+        "Inserting の between この and the modified noun"
+      ]
+    },
+    {
+      "pattern": "そうです / 違います",
+      "use": "Confirms a noun predicate with そうです or rejects it with 違います rather than そうじゃありません.",
+      "tag": "affirming_denying_noun_predicates",
+      "prerequisites": [
+        "noun_copula_affirmative",
+        "question_particle_ka"
+      ],
+      "common_confusions": [
+        "Answering いいえ、そうじゃありません instead of いいえ、違います",
+        "Using そうです to answer verb questions in later lessons"
+      ]
+    },
+    {
+      "pattern": "Sentence1 か、Sentence2 か",
+      "use": "Links two contrasting clauses into an either-or question requiring one option as the reply.",
+      "tag": "alternative_questions_ka_ka",
+      "prerequisites": [
+        "question_particle_ka"
+      ],
+      "common_confusions": [
+        "Replying はい or いいえ instead of naming the chosen option",
+        "Omitting the first か between the two clauses"
+      ]
+    },
+    {
+      "pattern": "Noun1 の Noun2 (Content & Possession)",
+      "use": "Connects two nouns where the first states the subject matter or owner of the second.",
+      "tag": "noun_modifier_no_content_possession",
+      "prerequisites": [
+        "noun_modifier_no_affiliation"
+      ],
+      "common_confusions": [
+        "Swapping the owner and owned noun positions",
+        "Omitting の when expressing content categories like 日本語の本"
+      ]
+    },
+    {
+      "pattern": "Pronominal の (〜のです)",
+      "use": "Substitutes for an omitted inanimate object noun after の when context makes the item clear.",
+      "tag": "nominalizer_no_pronoun_substitute",
+      "prerequisites": [
+        "noun_modifier_no_content_possession"
+      ],
+      "common_confusions": [
+        "Applying pronominal の to people or job roles instead of objects",
+        "Repeating the omitted noun after の anyway"
+      ]
+    },
+    {
+      "pattern": "お〜",
+      "use": "Adds the polite prefix お to select nouns to elevate tone and show courtesy.",
+      "tag": "honorific_prefix_o",
+      "prerequisites": [],
+      "common_confusions": [
+        "Attaching お to loanwords or nouns that do not take it",
+        "Treating おみやげ as a separate lexical item from みやげ"
+      ]
+    },
+    {
+      "pattern": "そうですか",
+      "use": "Acknowledges newly learned information with a downward pitch contour.",
+      "tag": "acknowledgment_sou_desu_ka",
+      "prerequisites": [
+        "affirming_denying_noun_predicates"
+      ],
+      "common_confusions": [
+        "Using rising intonation, which turns acknowledgment into doubt",
+        "Confusing そうですか with そうです"
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "ja": "これ",
+      "reading": "これ",
+      "my": "ဒါ (ပြောသူအနီးရှိအရာ)",
+      "pos": "noun"
+    },
+    {
+      "ja": "それ",
+      "reading": "それ",
+      "my": "အဲဒါ (နာသူအနီးရှိအရာ)",
+      "pos": "noun"
+    },
+    {
+      "ja": "あれ",
+      "reading": "あれ",
+      "my": "ဟိုဟာ (နှစ်ဦးစလုံးနှင့်ဝေးသောအရာ)",
+      "pos": "noun"
+    },
+    {
+      "ja": "この〜",
+      "reading": "この〜",
+      "my": "ဒီ〜",
+      "pos": "other"
+    },
+    {
+      "ja": "その〜",
+      "reading": "その〜",
+      "my": "အဲဒီ〜",
+      "pos": "other"
+    },
+    {
+      "ja": "あの〜",
+      "reading": "あの〜",
+      "my": "ဟို〜",
+      "pos": "other"
+    },
+    {
+      "ja": "本",
+      "reading": "ほん",
+      "my": "စာအုပ်",
+      "pos": "noun"
+    },
+    {
+      "ja": "辞書",
+      "reading": "じしょ",
+      "my": "အဘိဓာန်",
+      "pos": "noun"
+    },
+    {
+      "ja": "雑誌",
+      "reading": "ざっし",
+      "my": "မဂ္ဂဇင်း",
+      "pos": "noun"
+    },
+    {
+      "ja": "新聞",
+      "reading": "しんぶん",
+      "my": "သတင်းစာ",
+      "pos": "noun"
+    },
+    {
+      "ja": "ノート",
+      "reading": "ノート",
+      "my": "ဗလာစာအုပ်၊ မှတ်စုစာအုပ်",
+      "pos": "noun"
+    },
+    {
+      "ja": "手帳",
+      "reading": "てちょう",
+      "my": "အိတ်ဆောင်မှတ်စု",
+      "pos": "noun"
+    },
+    {
+      "ja": "名刺",
+      "reading": "めいし",
+      "my": "လိပ်စာကတ်",
+      "pos": "noun"
+    },
+    {
+      "ja": "カード",
+      "reading": "カード",
+      "my": "(ခရက်ဒစ်) ကတ်",
+      "pos": "noun"
+    },
+    {
+      "ja": "鉛筆",
+      "reading": "えんぴつ",
+      "my": "ခဲတံ",
+      "pos": "noun"
+    },
+    {
+      "ja": "ボールペン",
+      "reading": "ボールペン",
+      "my": "ဘောပင်",
+      "pos": "noun"
+    },
+    {
+      "ja": "シャープペンシル",
+      "reading": "シャープペンシル",
+      "my": "ခဲဆံဘောပင်",
+      "pos": "noun"
+    },
+    {
+      "ja": "かぎ",
+      "reading": "かぎ",
+      "my": "သော့",
+      "pos": "noun"
+    },
+    {
+      "ja": "時計",
+      "reading": "とけい",
+      "my": "နာရီ",
+      "pos": "noun"
+    },
+    {
+      "ja": "傘",
+      "reading": "かさ",
+      "my": "ထီး",
+      "pos": "noun"
+    },
+    {
+      "ja": "かばん",
+      "reading": "かばん",
+      "my": "အိတ်၊ လွယ်အိတ်",
+      "pos": "noun"
+    },
+    {
+      "ja": "CD",
+      "reading": "シーディー",
+      "my": "စီဒီ",
+      "pos": "noun"
+    },
+    {
+      "ja": "テレビ",
+      "reading": "テレビ",
+      "my": "ရုပ်မြင်သံကြား၊ တီဗီ",
+      "pos": "noun"
+    },
+    {
+      "ja": "ラジオ",
+      "reading": "ラジオ",
+      "my": "ရေဒီယို",
+      "pos": "noun"
+    },
+    {
+      "ja": "カメラ",
+      "reading": "カメラ",
+      "my": "ကင်မရာ",
+      "pos": "noun"
+    },
+    {
+      "ja": "コンピューター",
+      "reading": "コンピューター",
+      "my": "ကွန်ပျူတာ",
+      "pos": "noun"
+    },
+    {
+      "ja": "車",
+      "reading": "くるま",
+      "my": "ကား၊ (မော်တော်) ယာဉ်",
+      "pos": "noun"
+    },
+    {
+      "ja": "机",
+      "reading": "つくえ",
+      "my": "စာကြည့်ခုံ၊ စာရေးခုံ",
+      "pos": "noun"
+    },
+    {
+      "ja": "いす",
+      "reading": "いす",
+      "my": "ထိုင်ခုံ",
+      "pos": "noun"
+    },
+    {
+      "ja": "チョコレート",
+      "reading": "チョコレート",
+      "my": "ချော့ကလက်",
+      "pos": "noun"
+    },
+    {
+      "ja": "コーヒー",
+      "reading": "コーヒー",
+      "my": "ကော်ဖီ",
+      "pos": "noun"
+    },
+    {
+      "ja": "[お]土産",
+      "reading": "[お]みやげ",
+      "my": "အပြန်လက်ဆောင်၊ အမှတ်တရလက်ဆောင်",
+      "pos": "noun"
+    },
+    {
+      "ja": "英語",
+      "reading": "えいご",
+      "my": "အင်္ဂလိပ်စာ",
+      "pos": "noun"
+    },
+    {
+      "ja": "日本語",
+      "reading": "にほんご",
+      "my": "ဂျပန်စာ",
+      "pos": "noun"
+    },
+    {
+      "ja": "〜語",
+      "reading": "〜ご",
+      "my": "〜ဘာသာ",
+      "pos": "other"
+    },
+    {
+      "ja": "何",
+      "reading": "なん",
+      "my": "ဘာ၊ ဘယ်ဟာ",
+      "pos": "noun"
+    },
+    {
+      "ja": "そう",
+      "reading": "そう",
+      "my": "အဲဒီလို",
+      "pos": "other"
+    },
+    {
+      "ja": "あのう",
+      "reading": "あのう",
+      "my": "အဲ... (တစ်ဖက်လူအား အားနာစွာလှမ်းခေါ်စကား)",
+      "pos": "other"
+    },
+    {
+      "ja": "えっ",
+      "reading": "えっ",
+      "my": "ဟင် (မထင်မှတ်ထားသောအရာကိုကြားရသည့်အခါ)",
+      "pos": "other"
+    },
+    {
+      "ja": "どうぞ",
+      "reading": "どうぞ",
+      "my": "ယူပါ၊ လက်ခံပါ",
+      "pos": "other"
+    },
+    {
+      "ja": "[どうも] ありがとう [ございます]",
+      "reading": "どうもありがとうございます",
+      "my": "ကျေးဇူးတင်ပါတယ်",
+      "pos": "other"
+    },
+    {
+      "ja": "そうですか",
+      "reading": "そうですか",
+      "my": "ဟုတ်လား (သတင်းသစ်ကိုသိရှိနားလည်ကြောင်းပြစကား)",
+      "pos": "other"
+    },
+    {
+      "ja": "違います",
+      "reading": "ちがいます",
+      "my": "မဟုတ်ဘူး၊ မှားပါတယ်",
+      "pos": "verb"
+    },
+    {
+      "ja": "あ",
+      "reading": "あ",
+      "my": "အယ် (ရုတ်တရက်သတိပြုမိသည့်အခါ)",
+      "pos": "other"
+    },
+    {
+      "ja": "これからお世話になります",
+      "reading": "これからおせわになります",
+      "my": "အခုချိန်ကစပြီး အကူအညီရယူပါရစေ",
+      "pos": "other"
+    },
+    {
+      "ja": "こちらこそ [どうぞ] よろしく",
+      "reading": "こちらこそどうぞよろしく",
+      "my": "ကျွန်တော့်/ကျွန်မဘက်ကလည်း ရင်းရင်းနှီးနှီးရှိချင်ပါတယ်",
+      "pos": "other"
+    }
+  ],
+  "kanji": [
+    {
+      "char": "辞",
+      "readings": [
+        "じ"
+      ]
+    },
+    {
+      "char": "書",
+      "readings": [
+        "しょ"
+      ]
+    },
+    {
+      "char": "雑",
+      "readings": [
+        "ざつ"
+      ]
+    },
+    {
+      "char": "誌",
+      "readings": [
+        "し"
+      ]
+    },
+    {
+      "char": "新",
+      "readings": [
+        "しん"
+      ]
+    },
+    {
+      "char": "聞",
+      "readings": [
+        "ぶん"
+      ]
+    },
+    {
+      "char": "手",
+      "readings": [
+        "て"
+      ]
+    },
+    {
+      "char": "帳",
+      "readings": [
+        "ちょう"
+      ]
+    },
+    {
+      "char": "名",
+      "readings": [
+        "めい"
+      ]
+    },
+    {
+      "char": "刺",
+      "readings": [
+        "し"
+      ]
+    },
+    {
+      "char": "鉛",
+      "readings": [
+        "えん"
+      ]
+    },
+    {
+      "char": "筆",
+      "readings": [
+        "ひつ"
+      ]
+    },
+    {
+      "char": "時",
+      "readings": [
+        "と",
+        "じ"
+      ]
+    },
+    {
+      "char": "計",
+      "readings": [
+        "けい"
+      ]
+    },
+    {
+      "char": "傘",
+      "readings": [
+        "かさ"
+      ]
+    },
+    {
+      "char": "車",
+      "readings": [
+        "くるま"
+      ]
+    },
+    {
+      "char": "机",
+      "readings": [
+        "つくえ"
+      ]
+    },
+    {
+      "char": "土",
+      "readings": [
+        "みや",
+        "ど"
+      ]
+    },
+    {
+      "char": "産",
+      "readings": [
+        "げ",
+        "さん"
+      ]
+    },
+    {
+      "char": "英",
+      "readings": [
+        "えい"
+      ]
+    },
+    {
+      "char": "語",
+      "readings": [
+        "ご"
+      ]
+    },
+    {
+      "char": "違",
+      "readings": [
+        "ちが"
+      ]
+    },
+    {
+      "char": "世",
+      "readings": [
+        "せ"
+      ]
+    },
+    {
+      "char": "話",
+      "readings": [
+        "わ"
+      ]
+    }
+  ],
+  "burmese_terms": [
+    {
+      "concept": "Demonstrative word for objects",
+      "term_my": "အရာဝတ္ထုကိုညွှန်ပြသောစကားလုံး"
+    },
+    {
+      "concept": "Noun modification",
+      "term_my": "နာမ်ကိုအထူးပြုခြင်း"
+    },
+    {
+      "concept": "Affirmative sentence",
+      "term_my": "အဟုတ်ဝါကျ (/အငြင်းမဟုတ်ဝါကျ)"
+    },
+    {
+      "concept": "Pronominal `の` (noun substitute)",
+      "term_my": "နာမ်အစားအသုံးပြုသည့်「の」"
+    },
+    {
+      "concept": "Prefix",
+      "term_my": "ရှေ့ဆက်စကားလုံး"
+    },
+    {
+      "concept": "Falling intonation",
+      "term_my": "အကျအင်တိုနေးရှင်း"
+    }
+  ],
+  "teaching_approach": "Instruction pairs three-zone spatial demonstratives against pre-nominal modifiers before extending the particle の to content, ownership, and object substitution. It contrasts natural confirmation and denial replies with polite conversational acknowledgment.",
+  "burmese_difficulty_notes": [
+    "Separating standalone これ/それ/あれ from noun-modifying この/その/あの since Burmese ဒီ/အဲဒီ/ဟို can attach directly",
+    "Using いいえ、違います instead of translating literal negative copula forms for object identification",
+    "Restricting pronominal の solely to inanimate items and never substituting it for human roles",
+    "Dropping pitch at the end of そうですか to convey acceptance rather than disbelief"
+  ],
+  "beyond_n5": [],
+  "confidence": "high",
+  "notes": "Cleanly structured lesson with 8 grammar points, 46 vocabulary items, and 24 kanji."
+}

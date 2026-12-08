@@ -1,0 +1,515 @@
+char,readings,first_seen_in,jlpt_level_guess,notes
+私,わたし,learn1:L01,N5,Core N5 kanji
+人,じん; ひと; にん; り,learn1:L01,N5,Core N5 kanji
+先,せん,learn1:L01,N5,Core N5 kanji
+生,せい; じょう; い; う,learn1:L01,N5,Core N5 kanji
+教,きょう; おし,learn1:L01,borderline,Introduced in textbook vocabulary; verify N5 necessity
+師,し,learn1:L01,borderline,Introduced in textbook vocabulary; verify N5 necessity
+学,がく,learn1:L01,N5,Core N5 kanji
+会,かい; あ; あう,learn1:L01,N5,Core N5 kanji
+社,しゃ; じゃ,learn1:L01,N5,Core N5 kanji
+員,いん,learn1:L01,borderline,Introduced in textbook vocabulary; verify N5 necessity
+銀,ぎん,learn1:L01,N5,Core N5 kanji
+行,こう; い; いく,learn1:L01,N5,Core N5 kanji
+医,い,learn1:L01,borderline,Introduced in textbook vocabulary; verify N5 necessity
+者,しゃ,learn1:L01,borderline,Introduced in textbook vocabulary; verify N5 necessity
+研,けん,learn1:L01,borderline,Introduced in textbook vocabulary; verify N5 necessity
+究,きゅう,learn1:L01,borderline,Introduced in textbook vocabulary; verify N5 necessity
+大,だい; おお; たい,learn1:L01,N5,Core N5 kanji
+病,びょう,learn1:L01,N5,Core N5 kanji
+院,いん,learn1:L01,N5,Core N5 kanji
+歳,さい,learn1:L01,borderline,Introduced in textbook vocabulary; verify N5 necessity
+何,なん; なに／なん,learn1:L01,N5,Core N5 kanji
+国,くに; こく,learn1:L01,N5,Core N5 kanji
+本,ほん,learn1:L01,N5,Core N5 kanji
+辞,じ,learn1:L02,borderline,Introduced in textbook vocabulary; verify N5 necessity
+書,しょ; か; かき; かく,learn1:L02,N5,Core N5 kanji
+雑,ざつ,learn1:L02,borderline,Introduced in textbook vocabulary; verify N5 necessity
+誌,し,learn1:L02,borderline,Introduced in textbook vocabulary; verify N5 necessity
+新,しん; あたら; あたらしい,learn1:L02,N5,Core N5 kanji
+聞,ぶん; き; きく,learn1:L02,N5,Core N5 kanji
+手,て,learn1:L02,N5,Core N5 kanji
+帳,ちょう,learn1:L02,borderline,Introduced in textbook vocabulary; verify N5 necessity
+名,めい; な,learn1:L02,N5,Core N5 kanji
+刺,し; さ,learn1:L02,borderline,Introduced in textbook vocabulary; verify N5 necessity
+鉛,えん,learn1:L02,borderline,Introduced in textbook vocabulary; verify N5 necessity
+筆,ひつ,learn1:L02,borderline,Introduced in textbook vocabulary; verify N5 necessity
+時,と; じ; とき,learn1:L02,N5,Core N5 kanji
+計,けい,learn1:L02,borderline,Introduced in textbook vocabulary; verify N5 necessity
+傘,かさ,learn1:L02,borderline,Introduced in textbook vocabulary; verify N5 necessity
+車,くるま; しゃ,learn1:L02,N5,Core N5 kanji
+机,つくえ,learn1:L02,borderline,Introduced in textbook vocabulary; verify N5 necessity
+土,みや; ど,learn1:L02,N5,Core N5 kanji
+産,げ; さん,learn1:L02,borderline,Introduced in textbook vocabulary; verify N5 necessity
+英,えい,learn1:L02,borderline,Introduced in textbook vocabulary; verify N5 necessity
+語,ご,learn1:L02,N5,Core N5 kanji
+違,ちが,learn1:L02,borderline,Introduced in textbook vocabulary; verify N5 necessity
+世,せ,learn1:L02,borderline,Introduced in textbook vocabulary; verify N5 necessity
+話,わ; はな; はなし; はなす／はなし,learn1:L02,N5,Core N5 kanji
+室,しつ,learn1:L03,borderline,Introduced in textbook vocabulary; verify N5 necessity
+食,しょく; た; たべる,learn1:L03,N5,Core N5 kanji
+堂,どう,learn1:L03,borderline,Introduced in textbook vocabulary; verify N5 necessity
+事,じ; ごと; ごと／こと,learn1:L03,borderline,Introduced in textbook vocabulary; verify N5 necessity
+務,む,learn1:L03,borderline,Introduced in textbook vocabulary; verify N5 necessity
+所,しょ; ところ,learn1:L03,borderline,Introduced in textbook vocabulary; verify N5 necessity
+議,ぎ,learn1:L03,borderline,Introduced in textbook vocabulary; verify N5 necessity
+受,う,learn1:L03,borderline,Introduced in textbook vocabulary; verify N5 necessity
+付,つけ,learn1:L03,borderline,Introduced in textbook vocabulary; verify N5 necessity
+部,へ; ぶ,learn1:L03,N5,Core N5 kanji
+屋,や,learn1:L03,N5,Core N5 kanji
+洗,あら; せん,learn1:L03,borderline,Introduced in textbook vocabulary; verify N5 necessity
+階,かい,learn1:L03,borderline,Introduced in textbook vocabulary; verify N5 necessity
+段,だん,learn1:L03,borderline,Introduced in textbook vocabulary; verify N5 necessity
+自,じ,learn1:L03,borderline,Introduced in textbook vocabulary; verify N5 necessity
+動,どう; うご,learn1:L03,borderline,Introduced in textbook vocabulary; verify N5 necessity
+販,はん,learn1:L03,borderline,Introduced in textbook vocabulary; verify N5 necessity
+売,ばい; う; うる,learn1:L03,borderline,Introduced in textbook vocabulary; verify N5 necessity
+機,き,learn1:L03,borderline,Introduced in textbook vocabulary; verify N5 necessity
+電,でん,learn1:L03,N5,Core N5 kanji
+靴,くつ,learn1:L03,borderline,Introduced in textbook vocabulary; verify N5 necessity
+場,ば; じょう,learn1:L03,borderline,Introduced in textbook vocabulary; verify N5 necessity
+地,ち,learn1:L03,borderline,Introduced in textbook vocabulary; verify N5 necessity
+下,か; へ; した,learn1:L03,N5,Core N5 kanji
+円,えん,learn1:L03,N5,Core N5 kanji
+百,ひゃく,learn1:L03,N5,Core N5 kanji
+千,せん,learn1:L03,N5,Core N5 kanji
+万,まん,learn1:L03,N5,Core N5 kanji
+見,み; けん; みる,learn1:L03,N5,Core N5 kanji
+阪,さか,learn1:L03,borderline,Introduced in textbook vocabulary; verify N5 necessity
+起,お; おきる,learn1:L04,borderline,Introduced in textbook vocabulary; verify N5 necessity
+寝,ね,learn1:L04,borderline,Introduced in textbook vocabulary; verify N5 necessity
+働,はたら; はたらく,learn1:L04,borderline,Introduced in textbook vocabulary; verify N5 necessity
+休,やす; やすむ,learn1:L04,N5,Core N5 kanji
+勉,べん,learn1:L04,borderline,Introduced in textbook vocabulary; verify N5 necessity
+強,きょう; つよ; きょう／つよい,learn1:L04,borderline,Introduced in textbook vocabulary; verify N5 necessity
+終,お,learn1:L04,borderline,Introduced in textbook vocabulary; verify N5 necessity
+郵,ゆう,learn1:L04,borderline,Introduced in textbook vocabulary; verify N5 necessity
+便,びん; べん,learn1:L04,borderline,Introduced in textbook vocabulary; verify N5 necessity
+局,きょく,learn1:L04,borderline,Introduced in textbook vocabulary; verify N5 necessity
+図,と; ず,learn1:L04,borderline,Introduced in textbook vocabulary; verify N5 necessity
+館,かん,learn1:L04,borderline,Introduced in textbook vocabulary; verify N5 necessity
+美,び,learn1:L04,borderline,Introduced in textbook vocabulary; verify N5 necessity
+術,じゅつ,learn1:L04,borderline,Introduced in textbook vocabulary; verify N5 necessity
+今,いま; こん,learn1:L04,N5,Core N5 kanji
+分,ふん; ぷん; ぶん; わかる,learn1:L04,N5,Core N5 kanji
+半,はん,learn1:L04,N5,Core N5 kanji
+午,ご,learn1:L04,N5,Core N5 kanji
+前,ぜん; まえ; ぜん／まえ,learn1:L04,N5,Core N5 kanji
+後,ご; ご／うしろ,learn1:L04,N5,Core N5 kanji
+朝,あさ,learn1:L04,borderline,Introduced in textbook vocabulary; verify N5 necessity
+昼,ひる,learn1:L04,borderline,Introduced in textbook vocabulary; verify N5 necessity
+晩,ばん,learn1:L04,borderline,Introduced in textbook vocabulary; verify N5 necessity
+夜,よる,learn1:L04,borderline,Introduced in textbook vocabulary; verify N5 necessity
+試,し,learn1:L04,borderline,Introduced in textbook vocabulary; verify N5 necessity
+験,けん,learn1:L04,borderline,Introduced in textbook vocabulary; verify N5 necessity
+映,えい,learn1:L04,borderline,Introduced in textbook vocabulary; verify N5 necessity
+画,が,learn1:L04,borderline,Introduced in textbook vocabulary; verify N5 necessity
+毎,まい,learn1:L04,N5,Core N5 kanji
+日,にち; び; か; にっ; ひ,learn1:L04,N5,Core N5 kanji
+月,げつ; がつ; つき,learn1:L04,N5,Core N5 kanji
+火,か,learn1:L04,N5,Core N5 kanji
+水,すい; みず,learn1:L04,N5,Core N5 kanji
+木,もく; き,learn1:L04,N5,Core N5 kanji
+金,きん; かね,learn1:L04,N5,Core N5 kanji
+曜,よう,learn1:L04,borderline,Introduced in textbook vocabulary; verify N5 necessity
+番,ばん,learn1:L04,borderline,Introduced in textbook vocabulary; verify N5 necessity
+号,ごう,learn1:L04,borderline,Introduced in textbook vocabulary; verify N5 necessity
+来,く; き; らい; くる,learn1:L05,N5,Core N5 kanji
+帰,かえ; かえる,learn1:L05,N5,Core N5 kanji
+校,こう,learn1:L05,N5,Core N5 kanji
+駅,えき,learn1:L05,N5,Core N5 kanji
+飛,ひ,learn1:L05,borderline,Introduced in textbook vocabulary; verify N5 necessity
+船,ふね; ふな,learn1:L05,borderline,Introduced in textbook vocabulary; verify N5 necessity
+鉄,てつ,learn1:L05,borderline,Introduced in textbook vocabulary; verify N5 necessity
+幹,かん,learn1:L05,borderline,Introduced in textbook vocabulary; verify N5 necessity
+線,せん,learn1:L05,borderline,Introduced in textbook vocabulary; verify N5 necessity
+転,てん,learn1:L05,borderline,Introduced in textbook vocabulary; verify N5 necessity
+歩,ある; ぽ,learn1:L05,borderline,Introduced in textbook vocabulary; verify N5 necessity
+友,とも,learn1:L05,N5,Core N5 kanji
+達,だち; たつ,learn1:L05,borderline,Introduced in textbook vocabulary; verify N5 necessity
+彼,かれ,learn1:L05,borderline,Introduced in textbook vocabulary; verify N5 necessity
+女,じょ; おんな,learn1:L05,N5,Core N5 kanji
+家,か; や; いえ,learn1:L05,N5,Core N5 kanji
+族,ぞく,learn1:L05,borderline,Introduced in textbook vocabulary; verify N5 necessity
+一,ひと; いち; いっ,learn1:L05,N5,Core N5 kanji
+週,しゅう,learn1:L05,N5,Core N5 kanji
+去,きょ,learn1:L05,borderline,Introduced in textbook vocabulary; verify N5 necessity
+年,ねん; とし; ねん／とし,learn1:L05,N5,Core N5 kanji
+誕,たん,learn1:L05,borderline,Introduced in textbook vocabulary; verify N5 necessity
+普,ふ,learn1:L05,borderline,Introduced in textbook vocabulary; verify N5 necessity
+通,つう,learn1:L05,borderline,Introduced in textbook vocabulary; verify N5 necessity
+急,きゅう; いそ,learn1:L05,borderline,Introduced in textbook vocabulary; verify N5 necessity
+特,とく,learn1:L05,borderline,Introduced in textbook vocabulary; verify N5 necessity
+次,つぎ,learn1:L05,borderline,Introduced in textbook vocabulary; verify N5 necessity
+飲,の; のむ,learn1:L06,N5,Core N5 kanji
+吸,す,learn1:L06,borderline,Introduced in textbook vocabulary; verify N5 necessity
+読,よ; よむ,learn1:L06,N5,Core N5 kanji
+買,か; かい; かう,learn1:L06,N5,Core N5 kanji
+撮,と,learn1:L06,borderline,Introduced in textbook vocabulary; verify N5 necessity
+卵,たまご,learn1:L06,borderline,Introduced in textbook vocabulary; verify N5 necessity
+肉,にく,learn1:L06,borderline,Introduced in textbook vocabulary; verify N5 necessity
+魚,さかな,learn1:L06,borderline,Introduced in textbook vocabulary; verify N5 necessity
+野,や,learn1:L06,borderline,Introduced in textbook vocabulary; verify N5 necessity
+菜,さい,learn1:L06,borderline,Introduced in textbook vocabulary; verify N5 necessity
+果,くだ,learn1:L06,borderline,Introduced in textbook vocabulary; verify N5 necessity
+物,もの; もつ; ぶつ; ぶっ,learn1:L06,borderline,Introduced in textbook vocabulary; verify N5 necessity
+茶,ちゃ; さ,learn1:L06,borderline,Introduced in textbook vocabulary; verify N5 necessity
+紅,こう; もみ,learn1:L06,borderline,Introduced in textbook vocabulary; verify N5 necessity
+牛,ぎゅう; うし,learn1:L06,borderline,Introduced in textbook vocabulary; verify N5 necessity
+乳,にゅう,learn1:L06,borderline,Introduced in textbook vocabulary; verify N5 necessity
+酒,さけ,learn1:L06,borderline,Introduced in textbook vocabulary; verify N5 necessity
+紙,がみ; かみ,learn1:L06,borderline,Introduced in textbook vocabulary; verify N5 necessity
+写,しゃ,learn1:L06,borderline,Introduced in textbook vocabulary; verify N5 necessity
+真,しん,learn1:L06,borderline,Introduced in textbook vocabulary; verify N5 necessity
+店,みせ; てん,learn1:L06,N5,Core N5 kanji
+庭,にわ,learn1:L06,borderline,Introduced in textbook vocabulary; verify N5 necessity
+宿,しゅく,learn1:L06,borderline,Introduced in textbook vocabulary; verify N5 necessity
+題,だい,learn1:L06,borderline,Introduced in textbook vocabulary; verify N5 necessity
+花,はな; ばな,learn1:L06,N5,Core N5 kanji
+緒,しょ,learn1:L06,borderline,Introduced in textbook vocabulary; verify N5 necessity
+切,き; きっ; せつ,learn1:L07,borderline,Introduced in textbook vocabulary; verify N5 necessity
+送,おく; そう,learn1:L07,borderline,Introduced in textbook vocabulary; verify N5 necessity
+貸,か,learn1:L07,borderline,Introduced in textbook vocabulary; verify N5 necessity
+借,か,learn1:L07,borderline,Introduced in textbook vocabulary; verify N5 necessity
+習,なら; しゅう,learn1:L07,borderline,Introduced in textbook vocabulary; verify N5 necessity
+消,け,learn1:L07,borderline,Introduced in textbook vocabulary; verify N5 necessity
+荷,に,learn1:L07,borderline,Introduced in textbook vocabulary; verify N5 necessity
+符,ぷ,learn1:L07,borderline,Introduced in textbook vocabulary; verify N5 necessity
+父,ちち; とう,learn1:L07,N5,Core N5 kanji
+母,はは; かあ,learn1:L07,N5,Core N5 kanji
+上,あ; じょう; うえ; うわ,learn1:L07,N5,Core N5 kanji
+失,しつ,learn1:L07,borderline,Introduced in textbook vocabulary; verify N5 necessity
+礼,れい,learn1:L07,borderline,Introduced in textbook vocabulary; verify N5 necessity
+静,しず,learn1:L08,borderline,Introduced in textbook vocabulary; verify N5 necessity
+有,ゆう,learn1:L08,borderline,Introduced in textbook vocabulary; verify N5 necessity
+親,しん,learn1:L08,borderline,Introduced in textbook vocabulary; verify N5 necessity
+元,げん,learn1:L08,borderline,Introduced in textbook vocabulary; verify N5 necessity
+気,き,learn1:L08,N5,Core N5 kanji
+暇,ひま,learn1:L08,borderline,Introduced in textbook vocabulary; verify N5 necessity
+利,り,learn1:L08,borderline,Introduced in textbook vocabulary; verify N5 necessity
+小,ちい; ちいさい,learn1:L08,N5,Core N5 kanji
+古,ふる; ふるい,learn1:L08,N5,Core N5 kanji
+悪,わる,learn1:L08,borderline,Introduced in textbook vocabulary; verify N5 necessity
+暑,あつ,learn1:L08,borderline,Introduced in textbook vocabulary; verify N5 necessity
+熱,あつ; ねつ,learn1:L08,borderline,Introduced in textbook vocabulary; verify N5 necessity
+寒,さむ,learn1:L08,borderline,Introduced in textbook vocabulary; verify N5 necessity
+冷,つめ; れい,learn1:L08,borderline,Introduced in textbook vocabulary; verify N5 necessity
+難,むずか,learn1:L08,borderline,Introduced in textbook vocabulary; verify N5 necessity
+易,やさ,learn1:L08,borderline,Introduced in textbook vocabulary; verify N5 necessity
+高,たか; こう; たかい,learn1:L08,N5,Core N5 kanji
+安,やす,learn1:L08,N5,Core N5 kanji
+低,ひく,learn1:L08,borderline,Introduced in textbook vocabulary; verify N5 necessity
+忙,いそが,learn1:L08,borderline,Introduced in textbook vocabulary; verify N5 necessity
+楽,たの; がく,learn1:L08,borderline,Introduced in textbook vocabulary; verify N5 necessity
+白,しろ; しろい,learn1:L08,N5,Core N5 kanji
+黒,くろ,learn1:L08,N5,Core N5 kanji
+赤,あか; あかい,learn1:L08,N5,Core N5 kanji
+青,あお; あお／あおい,learn1:L08,N5,Core N5 kanji
+桜,さくら,learn1:L08,borderline,Introduced in textbook vocabulary; verify N5 necessity
+山,やま,learn1:L08,N5,Core N5 kanji
+町,まち,learn1:L08,borderline,Introduced in textbook vocabulary; verify N5 necessity
+寮,りょう,learn1:L08,borderline,Introduced in textbook vocabulary; verify N5 necessity
+活,かつ,learn1:L08,borderline,Introduced in textbook vocabulary; verify N5 necessity
+仕,し,learn1:L08,borderline,Introduced in textbook vocabulary; verify N5 necessity
+好,す; すき,learn1:L09,borderline,Introduced in textbook vocabulary; verify N5 necessity
+嫌,きら,learn1:L09,borderline,Introduced in textbook vocabulary; verify N5 necessity
+料,りょう,learn1:L09,borderline,Introduced in textbook vocabulary; verify N5 necessity
+理,り,learn1:L09,borderline,Introduced in textbook vocabulary; verify N5 necessity
+球,きゅう,learn1:L09,borderline,Introduced in textbook vocabulary; verify N5 necessity
+音,おん; おと,learn1:L09,borderline,Introduced in textbook vocabulary; verify N5 necessity
+歌,うた; うた／うたう,learn1:L09,borderline,Introduced in textbook vocabulary; verify N5 necessity
+絵,え,learn1:L09,borderline,Introduced in textbook vocabulary; verify N5 necessity
+字,じ,learn1:L09,borderline,Introduced in textbook vocabulary; verify N5 necessity
+漢,かん,learn1:L09,borderline,Introduced in textbook vocabulary; verify N5 necessity
+細,こま,learn1:L09,borderline,Introduced in textbook vocabulary; verify N5 necessity
+間,かん; あいだ; かん／あいだ,learn1:L09,N5,Core N5 kanji
+用,よう,learn1:L09,borderline,Introduced in textbook vocabulary; verify N5 necessity
+約,やく,learn1:L09,borderline,Introduced in textbook vocabulary; verify N5 necessity
+束,そく,learn1:L09,borderline,Introduced in textbook vocabulary; verify N5 necessity
+主,しゅ,learn1:L09,borderline,Introduced in textbook vocabulary; verify N5 necessity
+夫,おっと; ぶ,learn1:L09,borderline,Introduced in textbook vocabulary; verify N5 necessity
+奥,おく,learn1:L09,borderline,Introduced in textbook vocabulary; verify N5 necessity
+妻,つま,learn1:L09,borderline,Introduced in textbook vocabulary; verify N5 necessity
+内,ない,learn1:L09,borderline,Introduced in textbook vocabulary; verify N5 necessity
+子,こ; し,learn1:L09,N5,Core N5 kanji
+少,すこ; すく; しょう; すこし,learn1:L09,N5,Core N5 kanji
+全,ぜん,learn1:L09,borderline,Introduced in textbook vocabulary; verify N5 necessity
+然,ぜん,learn1:L09,borderline,Introduced in textbook vocabulary; verify N5 necessity
+早,はや; はやい,learn1:L09,N5,Core N5 kanji
+速,はや; そく,learn1:L09,borderline,Introduced in textbook vocabulary; verify N5 necessity
+残,ざん,learn1:L09,borderline,Introduced in textbook vocabulary; verify N5 necessity
+念,ねん,learn1:L09,borderline,Introduced in textbook vocabulary; verify N5 necessity
+度,ど,learn1:L09,borderline,Introduced in textbook vocabulary; verify N5 necessity
+男,おとこ,learn1:L10,N5,Core N5 kanji
+犬,いぬ,learn1:L10,borderline,Introduced in textbook vocabulary; verify N5 necessity
+猫,ねこ,learn1:L10,borderline,Introduced in textbook vocabulary; verify N5 necessity
+池,ち,learn1:L10,borderline,Introduced in textbook vocabulary; verify N5 necessity
+箱,はこ,learn1:L10,borderline,Introduced in textbook vocabulary; verify N5 necessity
+蔵,ぞう,learn1:L10,borderline,Introduced in textbook vocabulary; verify N5 necessity
+庫,こ,learn1:L10,borderline,Introduced in textbook vocabulary; verify N5 necessity
+棚,たな,learn1:L10,borderline,Introduced in textbook vocabulary; verify N5 necessity
+窓,まど,learn1:L10,borderline,Introduced in textbook vocabulary; verify N5 necessity
+公,こう,learn1:L10,borderline,Introduced in textbook vocabulary; verify N5 necessity
+園,えん,learn1:L10,borderline,Introduced in textbook vocabulary; verify N5 necessity
+喫,きっ,learn1:L10,borderline,Introduced in textbook vocabulary; verify N5 necessity
+乗,の,learn1:L10,borderline,Introduced in textbook vocabulary; verify N5 necessity
+県,けん,learn1:L10,borderline,Introduced in textbook vocabulary; verify N5 necessity
+右,みぎ,learn1:L10,N5,Core N5 kanji
+左,ひだり,learn1:L10,N5,Core N5 kanji
+中,なか,learn1:L10,N5,Core N5 kanji
+外,そと; がい,learn1:L10,N5,Core N5 kanji
+隣,となり,learn1:L10,borderline,Introduced in textbook vocabulary; verify N5 necessity
+近,ちか; きん; ちかい,learn1:L10,borderline,Introduced in textbook vocabulary; verify N5 necessity
+目,め,learn1:L10,N5,Core N5 kanji
+二,ふた; に,learn1:L11,N5,Core N5 kanji
+三,みっ; さん,learn1:L11,N5,Core N5 kanji
+四,よっ; よん; し,learn1:L11,N5,Core N5 kanji
+五,いつ; ご,learn1:L11,N5,Core N5 kanji
+六,むっ; ろく,learn1:L11,N5,Core N5 kanji
+七,なな; しち,learn1:L11,N5,Core N5 kanji
+八,やっ; はち,learn1:L11,N5,Core N5 kanji
+九,ここの; きゅう; く,learn1:L11,N5,Core N5 kanji
+十,とお; じゅう,learn1:L11,N5,Core N5 kanji
+台,だい,learn1:L11,borderline,Introduced in textbook vocabulary; verify N5 necessity
+枚,まい,learn1:L11,borderline,Introduced in textbook vocabulary; verify N5 necessity
+回,かい; まわ,learn1:L11,borderline,Introduced in textbook vocabulary; verify N5 necessity
+封,ふう,learn1:L11,borderline,Introduced in textbook vocabulary; verify N5 necessity
+筒,とう,learn1:L11,borderline,Introduced in textbook vocabulary; verify N5 necessity
+留,とめ; りゅう,learn1:L11,borderline,Introduced in textbook vocabulary; verify N5 necessity
+航,こう,learn1:L11,borderline,Introduced in textbook vocabulary; verify N5 necessity
+空,くう,learn1:L11,N5,Core N5 kanji
+両,りょう,learn1:L11,borderline,Introduced in textbook vocabulary; verify N5 necessity
+兄,あに; にい,learn1:L11,borderline,Introduced in textbook vocabulary; verify N5 necessity
+弟,おとうと,learn1:L11,borderline,Introduced in textbook vocabulary; verify N5 necessity
+姉,あね; ねえ,learn1:L11,borderline,Introduced in textbook vocabulary; verify N5 necessity
+妹,いもうと,learn1:L11,borderline,Introduced in textbook vocabulary; verify N5 necessity
+天,てん,learn1:L11,N5,Core N5 kanji
+出,で; だ; でる,learn1:L11,N5,Core N5 kanji
+簡,かん,learn1:L12,borderline,Introduced in textbook vocabulary; verify N5 necessity
+単,たん,learn1:L12,borderline,Introduced in textbook vocabulary; verify N5 necessity
+遠,とお,learn1:L12,borderline,Introduced in textbook vocabulary; verify N5 necessity
+遅,おそ,learn1:L12,borderline,Introduced in textbook vocabulary; verify N5 necessity
+多,おお,learn1:L12,N5,Core N5 kanji
+暖,あたた,learn1:L12,borderline,Introduced in textbook vocabulary; verify N5 necessity
+温,あたた,learn1:L12,borderline,Introduced in textbook vocabulary; verify N5 necessity
+涼,すず,learn1:L12,borderline,Introduced in textbook vocabulary; verify N5 necessity
+甘,あま,learn1:L12,borderline,Introduced in textbook vocabulary; verify N5 necessity
+辛,から,learn1:L12,borderline,Introduced in textbook vocabulary; verify N5 necessity
+重,おも,learn1:L12,borderline,Introduced in textbook vocabulary; verify N5 necessity
+軽,かる,learn1:L12,borderline,Introduced in textbook vocabulary; verify N5 necessity
+季,き,learn1:L12,borderline,Introduced in textbook vocabulary; verify N5 necessity
+節,せつ,learn1:L12,borderline,Introduced in textbook vocabulary; verify N5 necessity
+春,はる,learn1:L12,borderline,Introduced in textbook vocabulary; verify N5 necessity
+夏,なつ,learn1:L12,borderline,Introduced in textbook vocabulary; verify N5 necessity
+秋,あき,learn1:L12,borderline,Introduced in textbook vocabulary; verify N5 necessity
+冬,ふゆ,learn1:L12,borderline,Introduced in textbook vocabulary; verify N5 necessity
+雨,あめ,learn1:L12,N5,Core N5 kanji
+雪,ゆき,learn1:L12,N5,Core N5 kanji
+曇,くも,learn1:L12,borderline,Introduced in textbook vocabulary; verify N5 necessity
+港,こう,learn1:L12,borderline,Introduced in textbook vocabulary; verify N5 necessity
+海,うみ,learn1:L12,borderline,Introduced in textbook vocabulary; verify N5 necessity
+界,かい,learn1:L12,borderline,Introduced in textbook vocabulary; verify N5 necessity
+祭,まつ,learn1:L12,borderline,Introduced in textbook vocabulary; verify N5 necessity
+焼,や,learn1:L12,borderline,Introduced in textbook vocabulary; verify N5 necessity
+身,み; しん,learn1:L12,borderline,Introduced in textbook vocabulary; verify N5 necessity
+葉,じ,learn1:L12,borderline,Introduced in textbook vocabulary; verify N5 necessity
+初,はじ,learn1:L12,borderline,Introduced in textbook vocabulary; verify N5 necessity
+疲,つか,learn1:L12,borderline,Introduced in textbook vocabulary; verify N5 necessity
+遊,あそ,learn1:L13,borderline,Introduced in textbook vocabulary; verify N5 necessity
+泳,およ,learn1:L13,borderline,Introduced in textbook vocabulary; verify N5 necessity
+迎,むか,learn1:L13,borderline,Introduced in textbook vocabulary; verify N5 necessity
+入,はい; い; はいる,learn1:L13,N5,Core N5 kanji
+結,けっ,learn1:L13,borderline,Introduced in textbook vocabulary; verify N5 necessity
+婚,こん,learn1:L13,borderline,Introduced in textbook vocabulary; verify N5 necessity
+散,さん,learn1:L13,borderline,Introduced in textbook vocabulary; verify N5 necessity
+変,へん; か,learn1:L13,borderline,Introduced in textbook vocabulary; verify N5 necessity
+寂,さび,learn1:L13,borderline,Introduced in textbook vocabulary; verify N5 necessity
+広,ひろ,learn1:L13,borderline,Introduced in textbook vocabulary; verify N5 necessity
+狭,せま,learn1:L13,borderline,Introduced in textbook vocabulary; verify N5 necessity
+市,し,learn1:L13,borderline,Introduced in textbook vocabulary; verify N5 necessity
+役,やく,learn1:L13,borderline,Introduced in textbook vocabulary; verify N5 necessity
+川,かわ,learn1:L13,N5,Core N5 kanji
+経,けい,learn1:L13,borderline,Introduced in textbook vocabulary; verify N5 necessity
+済,ざい,learn1:L13,borderline,Introduced in textbook vocabulary; verify N5 necessity
+釣,つ,learn1:L13,borderline,Introduced in textbook vocabulary; verify N5 necessity
+登,とう; のぼ,learn1:L13,borderline,Introduced in textbook vocabulary; verify N5 necessity
+録,ろく,learn1:L13,borderline,Introduced in textbook vocabulary; verify N5 necessity
+末,まつ,learn1:L13,borderline,Introduced in textbook vocabulary; verify N5 necessity
+渇,かわ,learn1:L13,borderline,Introduced in textbook vocabulary; verify N5 necessity
+注,ちゅう,learn1:L13,borderline,Introduced in textbook vocabulary; verify N5 necessity
+文,もん; ぶん,learn1:L13,borderline,Introduced in textbook vocabulary; verify N5 necessity
+定,てい,learn1:L13,borderline,Introduced in textbook vocabulary; verify N5 necessity
+待,ま,learn1:L13,borderline,Introduced in textbook vocabulary; verify N5 necessity
+別,べつ; わかれる,learn1:L13,borderline,Introduced in textbook vocabulary; verify N5 necessity
+開,あ,learn1:L14,borderline,Introduced in textbook vocabulary; verify N5 necessity
+閉,し,learn1:L14,borderline,Introduced in textbook vocabulary; verify N5 necessity
+止,と,learn1:L14,borderline,Introduced in textbook vocabulary; verify N5 necessity
+曲,ま,learn1:L14,borderline,Introduced in textbook vocabulary; verify N5 necessity
+持,も; もつ,learn1:L14,borderline,Introduced in textbook vocabulary; verify N5 necessity
+取,と,learn1:L14,borderline,Introduced in textbook vocabulary; verify N5 necessity
+伝,つだ,learn1:L14,borderline,Introduced in textbook vocabulary; verify N5 necessity
+呼,よ,learn1:L14,borderline,Introduced in textbook vocabulary; verify N5 necessity
+始,はじ,learn1:L14,borderline,Introduced in textbook vocabulary; verify N5 necessity
+降,ふ; お,learn1:L14,borderline,Introduced in textbook vocabulary; verify N5 necessity
+住,じゅう; す; すむ,learn1:L14,borderline,Introduced in textbook vocabulary; verify N5 necessity
+塩,しお,learn1:L14,borderline,Introduced in textbook vocabulary; verify N5 necessity
+砂,さ,learn1:L14,borderline,Introduced in textbook vocabulary; verify N5 necessity
+糖,とう,learn1:L14,borderline,Introduced in textbook vocabulary; verify N5 necessity
+方,かた,learn1:L14,borderline,Introduced in textbook vocabulary; verify N5 necessity
+信,しん,learn1:L14,borderline,Introduced in textbook vocabulary; verify N5 necessity
+立,た; たつ,learn1:L15,N5,Core N5 kanji
+座,すわ,learn1:L15,borderline,Introduced in textbook vocabulary; verify N5 necessity
+使,つか; し; つかう,learn1:L15,borderline,Introduced in textbook vocabulary; verify N5 necessity
+置,お,learn1:L15,borderline,Introduced in textbook vocabulary; verify N5 necessity
+作,つく; つくる,learn1:L15,borderline,Introduced in textbook vocabulary; verify N5 necessity
+造,つく,learn1:L15,borderline,Introduced in textbook vocabulary; verify N5 necessity
+知,し; しる,learn1:L15,borderline,Introduced in textbook vocabulary; verify N5 necessity
+資,し,learn1:L15,borderline,Introduced in textbook vocabulary; verify N5 necessity
+刻,こく,learn1:L15,borderline,Introduced in textbook vocabulary; verify N5 necessity
+表,ひょう,learn1:L15,borderline,Introduced in textbook vocabulary; verify N5 necessity
+服,ふく,learn1:L15,borderline,Introduced in textbook vocabulary; verify N5 necessity
+製,せい,learn1:L15,borderline,Introduced in textbook vocabulary; verify N5 necessity
+品,ひん,learn1:L15,borderline,Introduced in textbook vocabulary; verify N5 necessity
+専,せん,learn1:L15,borderline,Introduced in textbook vocabulary; verify N5 necessity
+門,もん,learn1:L15,N5,Core N5 kanji
+歯,は,learn1:L15,borderline,Introduced in textbook vocabulary; verify N5 necessity
+床,とこ,learn1:L15,borderline,Introduced in textbook vocabulary; verify N5 necessity
+独,どく,learn1:L15,borderline,Introduced in textbook vocabulary; verify N5 necessity
+思,おも; おもう,learn1:L15,borderline,Introduced in textbook vocabulary; verify N5 necessity
+換,か,learn1:L16,borderline,Introduced in textbook vocabulary; verify N5 necessity
+浴,あ,learn1:L16,borderline,Introduced in textbook vocabulary; verify N5 necessity
+押,お,learn1:L16,borderline,Introduced in textbook vocabulary; verify N5 necessity
+若,わか,learn1:L16,borderline,Introduced in textbook vocabulary; verify N5 necessity
+長,なが; ちょう; ながい,learn1:L16,N5,Core N5 kanji
+短,みじか,learn1:L16,borderline,Introduced in textbook vocabulary; verify N5 necessity
+明,あか; めい; あかるい,learn1:L16,borderline,Introduced in textbook vocabulary; verify N5 necessity
+暗,くら; あん,learn1:L16,borderline,Introduced in textbook vocabulary; verify N5 necessity
+背,せ,learn1:L16,borderline,Introduced in textbook vocabulary; verify N5 necessity
+頭,あたま,learn1:L16,borderline,Introduced in textbook vocabulary; verify N5 necessity
+体,からだ,learn1:L16,borderline,Introduced in textbook vocabulary; verify N5 necessity
+髪,かみ,learn1:L16,borderline,Introduced in textbook vocabulary; verify N5 necessity
+顔,かお,learn1:L16,borderline,Introduced in textbook vocabulary; verify N5 necessity
+耳,みみ,learn1:L16,N5,Core N5 kanji
+口,くち,learn1:L16,N5,Core N5 kanji
+足,あし,learn1:L16,N5,Core N5 kanji
+緑,みどり,learn1:L16,borderline,Introduced in textbook vocabulary; verify N5 necessity
+寺,てら,learn1:L16,borderline,Introduced in textbook vocabulary; verify N5 necessity
+神,じん; かみ,learn1:L16,borderline,Introduced in textbook vocabulary; verify N5 necessity
+引,ひ; ひっ,learn1:L16,borderline,Introduced in textbook vocabulary; verify N5 necessity
+証,しょう,learn1:L16,borderline,Introduced in textbook vocabulary; verify N5 necessity
+額,がく,learn1:L16,borderline,Introduced in textbook vocabulary; verify N5 necessity
+確,かく,learn1:L16,borderline,Introduced in textbook vocabulary; verify N5 necessity
+認,にん,learn1:L16,borderline,Introduced in textbook vocabulary; verify N5 necessity
+覚,おぼ,learn1:L17,borderline,Introduced in textbook vocabulary; verify N5 necessity
+忘,わす,learn1:L17,borderline,Introduced in textbook vocabulary; verify N5 necessity
+払,はら,learn1:L17,borderline,Introduced in textbook vocabulary; verify N5 necessity
+返,かえ,learn1:L17,borderline,Introduced in textbook vocabulary; verify N5 necessity
+脱,ぬ,learn1:L17,borderline,Introduced in textbook vocabulary; verify N5 necessity
+心,しん,learn1:L17,borderline,Introduced in textbook vocabulary; verify N5 necessity
+配,ぱい,learn1:L17,borderline,Introduced in textbook vocabulary; verify N5 necessity
+業,ぎょう,learn1:L17,borderline,Introduced in textbook vocabulary; verify N5 necessity
+張,ちょう; ば,learn1:L17,borderline,Introduced in textbook vocabulary; verify N5 necessity
+薬,くすり,learn1:L17,borderline,Introduced in textbook vocabulary; verify N5 necessity
+丈,じょう,learn1:L17,borderline,Introduced in textbook vocabulary; verify N5 necessity
+危,あぶ,learn1:L17,borderline,Introduced in textbook vocabulary; verify N5 necessity
+問,もん,learn1:L17,borderline,Introduced in textbook vocabulary; verify N5 necessity
+答,こた,learn1:L17,borderline,Introduced in textbook vocabulary; verify N5 necessity
+禁,きん,learn1:L17,borderline,Introduced in textbook vocabulary; verify N5 necessity
+煙,えん,learn1:L17,borderline,Introduced in textbook vocabulary; verify N5 necessity
+健,けん,learn1:L17,borderline,Introduced in textbook vocabulary; verify N5 necessity
+康,こう,learn1:L17,borderline,Introduced in textbook vocabulary; verify N5 necessity
+保,ほ,learn1:L17,borderline,Introduced in textbook vocabulary; verify N5 necessity
+険,けん,learn1:L17,borderline,Introduced in textbook vocabulary; verify N5 necessity
+着,ぎ; き; つ,learn1:L17,borderline,Introduced in textbook vocabulary; verify N5 necessity
+痛,いた,learn1:L17,borderline,Introduced in textbook vocabulary; verify N5 necessity
+弾,ひ,learn1:L18,borderline,Introduced in textbook vocabulary; verify N5 necessity
+集,あつ,learn1:L18,borderline,Introduced in textbook vocabulary; verify N5 necessity
+捨,す,learn1:L18,borderline,Introduced in textbook vocabulary; verify N5 necessity
+運,うん,learn1:L18,borderline,Introduced in textbook vocabulary; verify N5 necessity
+予,よ,learn1:L18,borderline,Introduced in textbook vocabulary; verify N5 necessity
+際,さい,learn1:L18,borderline,Introduced in textbook vocabulary; verify N5 necessity
+現,げん,learn1:L18,borderline,Introduced in textbook vocabulary; verify N5 necessity
+趣,しゅ,learn1:L18,borderline,Introduced in textbook vocabulary; verify N5 necessity
+味,み,learn1:L18,borderline,Introduced in textbook vocabulary; verify N5 necessity
+記,き,learn1:L18,borderline,Introduced in textbook vocabulary; verify N5 necessity
+祈,いの,learn1:L18,borderline,Introduced in textbook vocabulary; verify N5 necessity
+課,か,learn1:L18,borderline,Introduced in textbook vocabulary; verify N5 necessity
+馬,うま,learn1:L18,borderline,Introduced in textbook vocabulary; verify N5 necessity
+牧,ぼく,learn1:L18,borderline,Introduced in textbook vocabulary; verify N5 necessity
+当,とう,learn1:L18,borderline,Introduced in textbook vocabulary; verify N5 necessity
+泊,と,learn1:L19,borderline,Introduced in textbook vocabulary; verify N5 necessity
+掃,そう,learn1:L19,borderline,Introduced in textbook vocabulary; verify N5 necessity
+除,じょ,learn1:L19,borderline,Introduced in textbook vocabulary; verify N5 necessity
+濯,たく,learn1:L19,borderline,Introduced in textbook vocabulary; verify N5 necessity
+練,れん,learn1:L19,borderline,Introduced in textbook vocabulary; verify N5 necessity
+眠,ねむ,learn1:L19,borderline,Introduced in textbook vocabulary; verify N5 necessity
+弱,よわ,learn1:L19,borderline,Introduced in textbook vocabulary; verify N5 necessity
+調,ちょう; しら,learn1:L19,borderline,Introduced in textbook vocabulary; verify N5 necessity
+相,す,learn1:L19,borderline,Introduced in textbook vocabulary; verify N5 necessity
+撲,もう,learn1:L19,borderline,Introduced in textbook vocabulary; verify N5 necessity
+乾,かん,learn1:L19,borderline,Introduced in textbook vocabulary; verify N5 necessity
+杯,ぱい,learn1:L19,borderline,Introduced in textbook vocabulary; verify N5 necessity
+実,じつ,learn1:L19,borderline,Introduced in textbook vocabulary; verify N5 necessity
+無,む,learn1:L19,borderline,Introduced in textbook vocabulary; verify N5 necessity
+要,い,learn1:L20,borderline,Introduced in textbook vocabulary; verify N5 necessity
+直,なお,learn1:L20,borderline,Introduced in textbook vocabulary; verify N5 necessity
+修,しゅう,learn1:L20,borderline,Introduced in textbook vocabulary; verify N5 necessity
+僕,ぼく,learn1:L20,borderline,Introduced in textbook vocabulary; verify N5 necessity
+君,きみ; くん,learn1:L20,borderline,Introduced in textbook vocabulary; verify N5 necessity
+価,か,learn1:L20,borderline,Introduced in textbook vocabulary; verify N5 necessity
+色,いろ,learn1:L20,borderline,Introduced in textbook vocabulary; verify N5 necessity
+言,い; いう,learn1:L21,N5,Core N5 kanji
+勝,か,learn1:L21,borderline,Introduced in textbook vocabulary; verify N5 necessity
+負,ま,learn1:L21,borderline,Introduced in textbook vocabulary; verify N5 necessity
+駄,だ,learn1:L21,borderline,Introduced in textbook vocabulary; verify N5 necessity
+不,ふ,learn1:L21,borderline,Introduced in textbook vocabulary; verify N5 necessity
+交,こう,learn1:L21,borderline,Introduced in textbook vocabulary; verify N5 necessity
+放,ほう,learn1:L21,borderline,Introduced in textbook vocabulary; verify N5 necessity
+夢,ゆめ,learn1:L21,borderline,Introduced in textbook vocabulary; verify N5 necessity
+才,さい,learn1:L21,borderline,Introduced in textbook vocabulary; verify N5 necessity
+合,あい,learn1:L21,borderline,Introduced in textbook vocabulary; verify N5 necessity
+意,い,learn1:L21,borderline,Introduced in textbook vocabulary; verify N5 necessity
+最,さい,learn1:L21,borderline,Introduced in textbook vocabulary; verify N5 necessity
+帽,ぼう,learn1:L22,borderline,Introduced in textbook vocabulary; verify N5 necessity
+眼,め,learn1:L22,borderline,Introduced in textbook vocabulary; verify N5 necessity
+鏡,がね,learn1:L22,borderline,Introduced in textbook vocabulary; verify N5 necessity
+賃,ちん,learn1:L22,borderline,Introduced in textbook vocabulary; verify N5 necessity
+和,わ,learn1:L22,borderline,Introduced in textbook vocabulary; verify N5 necessity
+布,ふ,learn1:L22,borderline,Introduced in textbook vocabulary; verify N5 necessity
+団,とん,learn1:L22,borderline,Introduced in textbook vocabulary; verify N5 necessity
+渡,わた,learn1:L23,borderline,Introduced in textbook vocabulary; verify N5 necessity
+越,こ,learn1:L23,borderline,Introduced in textbook vocabulary; verify N5 necessity
+械,かい,learn1:L23,borderline,Introduced in textbook vocabulary; verify N5 necessity
+故,こ,learn1:L23,borderline,Introduced in textbook vocabulary; verify N5 necessity
+障,しょう,learn1:L23,borderline,Introduced in textbook vocabulary; verify N5 necessity
+道,みち,learn1:L23,N5,Core N5 kanji
+差,さ,learn1:L23,borderline,Introduced in textbook vocabulary; verify N5 necessity
+点,てん,learn1:L23,borderline,Introduced in textbook vocabulary; verify N5 necessity
+角,かど,learn1:L23,borderline,Introduced in textbook vocabulary; verify N5 necessity
+橋,はし,learn1:L23,borderline,Introduced in textbook vocabulary; verify N5 necessity
+駐,ちゅう,learn1:L23,borderline,Introduced in textbook vocabulary; verify N5 necessity
+正,しょう,learn1:L23,borderline,Introduced in textbook vocabulary; verify N5 necessity
+建,たて,learn1:L23,borderline,Introduced in textbook vocabulary; verify N5 necessity
+連,つ; つれる,learn1:L24,borderline,Introduced in textbook vocabulary; verify N5 necessity
+紹,しょう,learn1:L24,borderline,Introduced in textbook vocabulary; verify N5 necessity
+介,かい,learn1:L24,borderline,Introduced in textbook vocabulary; verify N5 necessity
+案,あん,learn1:L24,borderline,Introduced in textbook vocabulary; verify N5 necessity
+説,せつ,learn1:L24,borderline,Introduced in textbook vocabulary; verify N5 necessity
+準,じゅん,learn1:L24,borderline,Introduced in textbook vocabulary; verify N5 necessity
+備,び,learn1:L24,borderline,Introduced in textbook vocabulary; verify N5 necessity
+菓,か,learn1:L24,borderline,Introduced in textbook vocabulary; verify N5 necessity
+弁,べん,learn1:L24,borderline,Introduced in textbook vocabulary; verify N5 necessity
+考,かんが,learn1:L25,borderline,Introduced in textbook vocabulary; verify N5 necessity
+田,い; た,learn1:L25,N5,Core N5 kanji
+舎,なか,learn1:L25,borderline,Introduced in textbook vocabulary; verify N5 necessity
+億,おく,learn1:L25,borderline,Introduced in textbook vocabulary; verify N5 necessity
+勤,きん,learn1:L25,borderline,Introduced in textbook vocabulary; verify N5 necessity
+頑,がん,learn1:L25,borderline,Introduced in textbook vocabulary; verify N5 necessity
+東,ひがし,learn2:L06,N5,Core N5 kanji
+西,にし,learn2:L06,N5,Core N5 kanji
+南,みなみ,learn2:L06,N5,Core N5 kanji
+北,きた,learn2:L06,N5,Core N5 kanji
+京,きょう,learn2:L07,borderline,Introduced in textbook vocabulary; verify N5 necessity
+旅,りょ,learn2:L11,borderline,Introduced in textbook vocabulary; verify N5 necessity
+昔,むかし,learn2:L12,borderline,Introduced in textbook vocabulary; verify N5 necessity
+々,のま,learn2:L12,borderline,Introduced in textbook vocabulary; verify N5 necessity

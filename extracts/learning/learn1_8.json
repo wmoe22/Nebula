@@ -1,0 +1,716 @@
+{
+  "book": "learn1",
+  "lesson": 8,
+  "source_chunks": [
+    "batch4.md"
+  ],
+  "function": "Describe traits of objects, people, weather, and places using both Japanese adjective classes, ask for opinions or qualities, and join contrasting clauses.",
+  "grammar": [
+    {
+      "pattern": "Noun は な-Adjective です / じゃ（では）ありません; Noun は い-Adjective です / 〜くないです",
+      "use": "Forms polite non-past affirmative and negative predicates for both adjective types.",
+      "tag": "adjective_predicates_i_and_na",
+      "prerequisites": [
+        "noun_copula_affirmative",
+        "noun_copula_negative"
+      ],
+      "common_confusions": [
+        "Leaving な attached right before です on な-adjectives",
+        "Misclassifying きれい as an い-adjective because of its final い",
+        "Conjugating いい as いくないです instead of よくないです"
+      ]
+    },
+    {
+      "pattern": "い-Adjective + Noun / な-Adjective + な + Noun",
+      "use": "Places an adjective directly ahead of a noun to modify it.",
+      "tag": "attributive_adjective_noun_modification",
+      "prerequisites": [
+        "adjective_predicates_i_and_na"
+      ],
+      "common_confusions": [
+        "Omitting な between a な-adjective and its head noun",
+        "Inserting な after an い-adjective before a noun"
+      ]
+    },
+    {
+      "pattern": "とても / あまり + Adjective",
+      "use": "Indicates strong positive degree with とても or mild negative degree with あまり.",
+      "tag": "degree_adverbs_totemo_amari",
+      "prerequisites": [
+        "adjective_predicates_i_and_na"
+      ],
+      "common_confusions": [
+        "Pairing あまり with an affirmative predicate instead of a negative one"
+      ]
+    },
+    {
+      "pattern": "Noun は どうですか",
+      "use": "Requests an evaluation, impression, or update about a topic.",
+      "tag": "asking_impressions_doudesuka",
+      "prerequisites": [
+        "adjective_predicates_i_and_na",
+        "question_particle_ka"
+      ],
+      "common_confusions": [
+        "Confusing general impression どうですか with category-seeking どんなですか"
+      ]
+    },
+    {
+      "pattern": "Noun1 は どんな Noun2 ですか",
+      "use": "Asks what sort of item or person Noun1 is, expecting a modified noun in reply.",
+      "tag": "asking_characteristics_donna_noun",
+      "prerequisites": [
+        "attributive_adjective_noun_modification"
+      ],
+      "common_confusions": [
+        "Using どんな alone without a following noun"
+      ]
+    },
+    {
+      "pattern": "Sentence1 が、Sentence2",
+      "use": "Links two statements that express an unexpected contrast or trade-off.",
+      "tag": "contrastive_conjunction_ga",
+      "prerequisites": [
+        "adjective_predicates_i_and_na"
+      ],
+      "common_confusions": [
+        "Confusing clause-final conjunction が with the subject particle が"
+      ]
+    },
+    {
+      "pattern": "どれ",
+      "use": "Identifies a single unknown item out of three or more choices.",
+      "tag": "interrogative_dore_three_or_more",
+      "prerequisites": [
+        "question_particle_ka"
+      ],
+      "common_confusions": [
+        "Using どれ when only two options are being compared"
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "ja": "ハンサム［な］",
+      "reading": "ハンサム［な］",
+      "my": "ချောမောခန့်ညားသော",
+      "pos": "adj"
+    },
+    {
+      "ja": "きれい［な］",
+      "reading": "きれい［な］",
+      "my": "လှပသော၊ သန့်ရှင်းသော",
+      "pos": "adj"
+    },
+    {
+      "ja": "静か［な］",
+      "reading": "しずか［な］",
+      "my": "တိတ်ဆိတ်သော",
+      "pos": "adj"
+    },
+    {
+      "ja": "にぎやか［な］",
+      "reading": "にぎやか［な］",
+      "my": "စည်ကားသော",
+      "pos": "adj"
+    },
+    {
+      "ja": "有名［な］",
+      "reading": "ゆうめい［な］",
+      "my": "နာမည်ကြီးသော",
+      "pos": "adj"
+    },
+    {
+      "ja": "親切［な］",
+      "reading": "しんせつ［な］",
+      "my": "ကြင်နာသနားတတ်သော၊ ကူညီတတ်သော",
+      "pos": "adj"
+    },
+    {
+      "ja": "元気［な］",
+      "reading": "げんき［な］",
+      "my": "ကျန်းမာသော၊ တက်ကြွသော",
+      "pos": "adj"
+    },
+    {
+      "ja": "暇［な］",
+      "reading": "ひま［な］",
+      "my": "အားလပ်သော",
+      "pos": "adj"
+    },
+    {
+      "ja": "便利［な］",
+      "reading": "べんり［な］",
+      "my": "အဆင်ပြေသော၊ အသုံးဝင်သော",
+      "pos": "adj"
+    },
+    {
+      "ja": "すてき［な］",
+      "reading": "すてき［な］",
+      "my": "သိပ်ကောင်းသော၊ နှစ်လိုဖွယ်ကောင်းသော",
+      "pos": "adj"
+    },
+    {
+      "ja": "大きい",
+      "reading": "おおきい",
+      "my": "ကြီးသော",
+      "pos": "adj"
+    },
+    {
+      "ja": "小さい",
+      "reading": "ちいさい",
+      "my": "သေးသော",
+      "pos": "adj"
+    },
+    {
+      "ja": "新しい",
+      "reading": "あたらしい",
+      "my": "အသစ်ဖြစ်သော",
+      "pos": "adj"
+    },
+    {
+      "ja": "古い",
+      "reading": "ふるい",
+      "my": "ဟောင်းနွမ်းသော",
+      "pos": "adj"
+    },
+    {
+      "ja": "いい（よい）",
+      "reading": "いい（よい）",
+      "my": "ကောင်းသော",
+      "pos": "adj"
+    },
+    {
+      "ja": "悪い",
+      "reading": "わるい",
+      "my": "ဆိုးသော၊ မကောင်းသော",
+      "pos": "adj"
+    },
+    {
+      "ja": "暑い・熱い",
+      "reading": "あつい",
+      "my": "ပူသော (ရာသီဥတု / အထိအတွေ့)",
+      "pos": "adj"
+    },
+    {
+      "ja": "寒い",
+      "reading": "さむい",
+      "my": "အေးသော (ရာသီဥတု)",
+      "pos": "adj"
+    },
+    {
+      "ja": "冷たい",
+      "reading": "つめたい",
+      "my": "အေးစက်သော (အထိအတွေ့)",
+      "pos": "adj"
+    },
+    {
+      "ja": "難しい",
+      "reading": "むずかしい",
+      "my": "ခက်ခဲသော",
+      "pos": "adj"
+    },
+    {
+      "ja": "易しい",
+      "reading": "やさしい",
+      "my": "လွယ်ကူသော",
+      "pos": "adj"
+    },
+    {
+      "ja": "高い",
+      "reading": "たかい",
+      "my": "ဈေးကြီးသော၊ မြင့်သော",
+      "pos": "adj"
+    },
+    {
+      "ja": "安い",
+      "reading": "やすい",
+      "my": "ဈေးပေါသော",
+      "pos": "adj"
+    },
+    {
+      "ja": "低い",
+      "reading": "ひくい",
+      "my": "နိမ့်သော",
+      "pos": "adj"
+    },
+    {
+      "ja": "おもしろい",
+      "reading": "おもしろい",
+      "my": "စိတ်ဝင်စားဖွယ်ကောင်းသော၊ ရယ်စရာကောင်းသော",
+      "pos": "adj"
+    },
+    {
+      "ja": "おいしい",
+      "reading": "おいしい",
+      "my": "အရသာရှိသော",
+      "pos": "adj"
+    },
+    {
+      "ja": "忙しい",
+      "reading": "いそがしい",
+      "my": "အလုပ်များသော",
+      "pos": "adj"
+    },
+    {
+      "ja": "楽しい",
+      "reading": "たのしい",
+      "my": "ပျော်ရွှင်ဖွယ်ကောင်းသော",
+      "pos": "adj"
+    },
+    {
+      "ja": "白い",
+      "reading": "しろい",
+      "my": "အဖြူရောင်ဖြစ်သော",
+      "pos": "adj"
+    },
+    {
+      "ja": "黒い",
+      "reading": "くろい",
+      "my": "အနက်ရောင်ဖြစ်သော",
+      "pos": "adj"
+    },
+    {
+      "ja": "赤い",
+      "reading": "あかい",
+      "my": "အနီရောင်ဖြစ်သော",
+      "pos": "adj"
+    },
+    {
+      "ja": "青い",
+      "reading": "あおい",
+      "my": "အပြာရောင်ဖြစ်သော",
+      "pos": "adj"
+    },
+    {
+      "ja": "桜",
+      "reading": "さくら",
+      "my": "ချယ်ရီပန်း",
+      "pos": "noun"
+    },
+    {
+      "ja": "山",
+      "reading": "やま",
+      "my": "တောင်",
+      "pos": "noun"
+    },
+    {
+      "ja": "町",
+      "reading": "まち",
+      "my": "မြို့",
+      "pos": "noun"
+    },
+    {
+      "ja": "食べ物",
+      "reading": "たべもの",
+      "my": "အစားအသောက်",
+      "pos": "noun"
+    },
+    {
+      "ja": "車",
+      "reading": "くるま",
+      "my": "ကား",
+      "pos": "noun"
+    },
+    {
+      "ja": "所",
+      "reading": "ところ",
+      "my": "နေရာ",
+      "pos": "noun"
+    },
+    {
+      "ja": "寮",
+      "reading": "りょう",
+      "my": "အဆောင်",
+      "pos": "noun"
+    },
+    {
+      "ja": "勉強",
+      "reading": "べんきょう",
+      "my": "စာလေ့လာခြင်း",
+      "pos": "noun"
+    },
+    {
+      "ja": "生活",
+      "reading": "せいかつ",
+      "my": "လူနေမှုဘဝ",
+      "pos": "noun"
+    },
+    {
+      "ja": "［お］仕事",
+      "reading": "［お］しごと",
+      "my": "အလုပ်အကိုင်",
+      "pos": "noun"
+    },
+    {
+      "ja": "どう",
+      "reading": "どう",
+      "my": "ဘယ်လိုလဲ",
+      "pos": "other"
+    },
+    {
+      "ja": "どんな〜",
+      "reading": "どんな〜",
+      "my": "ဘယ်လို〜မျိုးလဲ",
+      "pos": "other"
+    },
+    {
+      "ja": "どれ",
+      "reading": "どれ",
+      "my": "ဘယ်တစ်ခုလဲ (သုံးခုနှင့်အထက်ထဲမှ)",
+      "pos": "noun"
+    },
+    {
+      "ja": "とても",
+      "reading": "とても",
+      "my": "အလွန်၊ သိပ်",
+      "pos": "other"
+    },
+    {
+      "ja": "あまり",
+      "reading": "あまり",
+      "my": "သိပ်ပြီး (မ〜ဘူး)",
+      "pos": "other"
+    },
+    {
+      "ja": "そして",
+      "reading": "そして",
+      "my": "ပြီးတော့၊ ထို့အပြင်",
+      "pos": "other"
+    },
+    {
+      "ja": "〜が、〜",
+      "reading": "〜が、〜",
+      "my": "〜ပေမယ့်、〜",
+      "pos": "other"
+    },
+    {
+      "ja": "お元気ですか",
+      "reading": "おげんきですか",
+      "my": "နေကောင်းပါသလား",
+      "pos": "other"
+    },
+    {
+      "ja": "そうですね",
+      "reading": "そうですね",
+      "my": "ဟုတ်ကဲ့နော် (စဉ်းစားသည့်အခါ/သဘောတူသည့်အခါသုံး)",
+      "pos": "other"
+    },
+    {
+      "ja": "日本の生活に慣れましたか",
+      "reading": "にほんのせいかつになれましたか",
+      "my": "ဂျပန်လူနေမှုဘဝမှာ နေသားကျပြီလား",
+      "pos": "other"
+    },
+    {
+      "ja": "［〜、］もう一杯いかがですか",
+      "reading": "［〜、］もういっぱいいかがですか",
+      "my": "[〜] နောက်တစ်ခွက်လောက် သုံးဆောင်ပါဦးလား",
+      "pos": "other"
+    },
+    {
+      "ja": "いいえ、けっこうです",
+      "reading": "いいえ、けっこうです",
+      "my": "ဟင့်အင်း၊ တော်ပါပြီ (ယဉ်ကျေးစွာငြင်းပယ်စကား)",
+      "pos": "other"
+    },
+    {
+      "ja": "もう〜ですね",
+      "reading": "もう〜ですね",
+      "my": "〜တောင် ဖြစ်သွားပြီနော်",
+      "pos": "other"
+    },
+    {
+      "ja": "そろそろ失礼します",
+      "reading": "そろそろしつれいします",
+      "my": "ကျွန်တော်/ကျွန်မ ပြန်ခွင့်ပြုပါဦးမယ်",
+      "pos": "other"
+    },
+    {
+      "ja": "またいらっしゃってください",
+      "reading": "またいらっしゃってください",
+      "my": "နောက်လည်း ထပ်လာလည်ပါဦးနော်",
+      "pos": "other"
+    }
+  ],
+  "kanji": [
+    {
+      "char": "静",
+      "readings": [
+        "しず"
+      ]
+    },
+    {
+      "char": "有",
+      "readings": [
+        "ゆう"
+      ]
+    },
+    {
+      "char": "名",
+      "readings": [
+        "めい"
+      ]
+    },
+    {
+      "char": "親",
+      "readings": [
+        "しん"
+      ]
+    },
+    {
+      "char": "切",
+      "readings": [
+        "せつ"
+      ]
+    },
+    {
+      "char": "元",
+      "readings": [
+        "げん"
+      ]
+    },
+    {
+      "char": "気",
+      "readings": [
+        "き"
+      ]
+    },
+    {
+      "char": "暇",
+      "readings": [
+        "ひま"
+      ]
+    },
+    {
+      "char": "便",
+      "readings": [
+        "べん"
+      ]
+    },
+    {
+      "char": "利",
+      "readings": [
+        "り"
+      ]
+    },
+    {
+      "char": "大",
+      "readings": [
+        "おお"
+      ]
+    },
+    {
+      "char": "小",
+      "readings": [
+        "ちい"
+      ]
+    },
+    {
+      "char": "新",
+      "readings": [
+        "あたら"
+      ]
+    },
+    {
+      "char": "古",
+      "readings": [
+        "ふる"
+      ]
+    },
+    {
+      "char": "悪",
+      "readings": [
+        "わる"
+      ]
+    },
+    {
+      "char": "暑",
+      "readings": [
+        "あつ"
+      ]
+    },
+    {
+      "char": "熱",
+      "readings": [
+        "あつ"
+      ]
+    },
+    {
+      "char": "寒",
+      "readings": [
+        "さむ"
+      ]
+    },
+    {
+      "char": "冷",
+      "readings": [
+        "つめ"
+      ]
+    },
+    {
+      "char": "難",
+      "readings": [
+        "むずか"
+      ]
+    },
+    {
+      "char": "易",
+      "readings": [
+        "やさ"
+      ]
+    },
+    {
+      "char": "高",
+      "readings": [
+        "たか"
+      ]
+    },
+    {
+      "char": "安",
+      "readings": [
+        "やす"
+      ]
+    },
+    {
+      "char": "低",
+      "readings": [
+        "ひく"
+      ]
+    },
+    {
+      "char": "忙",
+      "readings": [
+        "いそが"
+      ]
+    },
+    {
+      "char": "楽",
+      "readings": [
+        "たの"
+      ]
+    },
+    {
+      "char": "白",
+      "readings": [
+        "しろ"
+      ]
+    },
+    {
+      "char": "黒",
+      "readings": [
+        "くろ"
+      ]
+    },
+    {
+      "char": "赤",
+      "readings": [
+        "あか"
+      ]
+    },
+    {
+      "char": "青",
+      "readings": [
+        "あお"
+      ]
+    },
+    {
+      "char": "桜",
+      "readings": [
+        "さくら"
+      ]
+    },
+    {
+      "char": "山",
+      "readings": [
+        "やま"
+      ]
+    },
+    {
+      "char": "町",
+      "readings": [
+        "まち"
+      ]
+    },
+    {
+      "char": "食",
+      "readings": [
+        "た"
+      ]
+    },
+    {
+      "char": "物",
+      "readings": [
+        "もの"
+      ]
+    },
+    {
+      "char": "所",
+      "readings": [
+        "ところ"
+      ]
+    },
+    {
+      "char": "寮",
+      "readings": [
+        "りょう"
+      ]
+    },
+    {
+      "char": "生",
+      "readings": [
+        "せい"
+      ]
+    },
+    {
+      "char": "活",
+      "readings": [
+        "かつ"
+      ]
+    },
+    {
+      "char": "仕",
+      "readings": [
+        "し"
+      ]
+    },
+    {
+      "char": "事",
+      "readings": [
+        "ごと"
+      ]
+    }
+  ],
+  "burmese_terms": [
+    {
+      "concept": "い-adjective",
+      "term_my": "い နာမဝိသေသန"
+    },
+    {
+      "concept": "な-adjective",
+      "term_my": "な နာမဝိသေသန"
+    },
+    {
+      "concept": "Degree adverb (とても, あまり)",
+      "term_my": "အတိုင်းအတာပြကြိယာဝိသေသန"
+    },
+    {
+      "concept": "Contrastive conjunction が (\"but\")",
+      "term_my": "ဆန့်ကျင်ဘက်စကားဆက်「が」"
+    },
+    {
+      "concept": "The きれい (な-adjective ending in -ei) exception",
+      "term_my": "「きれい」၏ခြွင်းချက်"
+    }
+  ],
+  "teaching_approach": "The lesson separates い-adjectives from な-adjectives early through predicate polarity, then moves into noun modification and degree adverbs. Contrastive clauses and impression questions tie the grammar to everyday opinions about cities, food, and weather.",
+  "burmese_difficulty_notes": [
+    "Treating きれい as an い-adjective instead of a な-adjective because it ends in い",
+    "Remembering that Burmese has one adjective class while Japanese splits predicates and noun modifiers by class",
+    "Enforcing negative endings whenever あまり appears in a clause",
+    "Separating ambient weather words (暑い, 寒い) from touch-temperature words (熱い, 冷たい)"
+  ],
+  "beyond_n5": [],
+  "confidence": "high",
+  "notes": "Cleanly structured lesson with 7 grammar points, 57 vocabulary items, and 41 kanji."
+}

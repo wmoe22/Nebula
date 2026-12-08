@@ -1,0 +1,315 @@
+{
+  "unit_id": "U6",
+  "lesson_id": "U6_L02",
+  "title_ja": "とても・あまり・どうですか",
+  "title_my": "အတိုင်းအတာပြကြိယာဝိသေသနနှင့်「どうですか」",
+  "can_do": {
+    "en": "Qualify adjectives with とても/あまり and ask for impressions with どうですか.",
+    "my": "「とても」 (အလွန်) နှင့် 「あまり」 (သိပ်မ…) ကို နာမဝိသေသနများနှင့် တွဲသုံးနိုင်ပြီး 「どうですか」 ဖြင့် ထင်မြင်ချက် မေးမြန်းနိုင်မည်။"
+  },
+  "vocab": [
+    {
+      "theme": "Degree & Time",
+      "ja": "とても",
+      "kanji": null,
+      "reading": "とても",
+      "my": "အလွန်",
+      "pos": "other",
+      "example": {
+        "ja": "この へやは とても きれいです。",
+        "reading": "この へやは とても きれいです。",
+        "my": "ဒီအခန်းက အလွန်သန့်ရှင်းလှပပါတယ်။"
+      },
+      "confidence": "high"
+    },
+    {
+      "theme": "Degree & Time",
+      "ja": "おととい",
+      "kanji": null,
+      "reading": "おととい",
+      "my": "တစ်နေ့က",
+      "pos": "noun",
+      "example": {
+        "ja": "おととい、友(とも)だちに 会(あ)いました。",
+        "reading": "おととい、ともだちに あいました。",
+        "my": "တစ်နေ့က သူငယ်ချင်းနဲ့ တွေ့ခဲ့ပါတယ်။"
+      },
+      "confidence": "high"
+    },
+    {
+      "theme": "Degree & Time",
+      "ja": "あさって",
+      "kanji": null,
+      "reading": "あさって",
+      "my": "သန်ဘက်ခါ",
+      "pos": "noun",
+      "example": {
+        "ja": "あさって、タイへ 帰(かえ)ります。",
+        "reading": "あさって、タイへ かえります。",
+        "my": "သန်ဘက်ခါ ထိုင်းကို ပြန်ပါမယ်။"
+      },
+      "confidence": "high"
+    },
+    {
+      "theme": "Weather, Price & Taste",
+      "ja": "暑い・熱い",
+      "kanji": "暑い・熱い",
+      "reading": "あつい",
+      "my": "ပူသော (ရာသီဥတု / အထိအတွေ့)",
+      "pos": "adj",
+      "example": {
+        "ja": "きょうは あついですね。",
+        "reading": "きょうは あついですね。",
+        "my": "ဒီနေ့ ပူတယ်နော်။"
+      },
+      "confidence": "high",
+      "review_note": "Kanji 暑 and 熱 are not in cumulative U0-U6_L02 kanji, so example uses hiragana あつい."
+    },
+    {
+      "theme": "Weather, Price & Taste",
+      "ja": "寒い",
+      "kanji": "寒い",
+      "reading": "さむい",
+      "my": "အေးသော (ရာသီဥတု)",
+      "pos": "adj",
+      "example": {
+        "ja": "きょうは さむくないです。",
+        "reading": "きょうは さむくないです。",
+        "my": "ဒီနေ့ မအေးပါဘူး။"
+      },
+      "confidence": "high",
+      "review_note": "Kanji 寒 is not in cumulative U0-U6_L02 kanji, so example uses hiragana さむくないです."
+    },
+    {
+      "theme": "Weather, Price & Taste",
+      "ja": "高い",
+      "kanji": "高い",
+      "reading": "たかい",
+      "my": "ဈေးကြီးသော၊ မြင့်သော",
+      "pos": "adj",
+      "example": {
+        "ja": "デパートの くつは 高(たか)いです。",
+        "reading": "デパートの くつは たかいです。",
+        "my": "ကုန်တိုက်က ဖိနပ်တွေ ဈေးကြီးပါတယ်။"
+      },
+      "confidence": "high"
+    },
+    {
+      "theme": "Weather, Price & Taste",
+      "ja": "安い",
+      "kanji": "安い",
+      "reading": "やすい",
+      "my": "ဈေးပေါသော",
+      "pos": "adj",
+      "example": {
+        "ja": "スーパーの くだものは 安(やす)いですよ。",
+        "reading": "スーパーの くだものは やすいですよ。",
+        "my": "စူပါမားကတ်က သစ်သီးတွေ ဈေးပေါပါတယ်။"
+      },
+      "confidence": "high"
+    },
+    {
+      "theme": "Weather, Price & Taste",
+      "ja": "おいしい",
+      "kanji": null,
+      "reading": "おいしい",
+      "my": "အရသာရှိသော",
+      "pos": "adj",
+      "example": {
+        "ja": "この パンは とても おいしいです。",
+        "reading": "この パンは とても おいしいです。",
+        "my": "ဒီပေါင်မုန့်က အရမ်းအရသာရှိပါတယ်။"
+      },
+      "confidence": "high"
+    },
+    {
+      "theme": "Feelings & Daily Life",
+      "ja": "忙しい",
+      "kanji": "忙しい",
+      "reading": "いそがしい",
+      "my": "အလုပ်များသော",
+      "pos": "adj",
+      "example": {
+        "ja": "今週(こんしゅう)は いそがしいですか。",
+        "reading": "こんしゅうは いそがしいですか。",
+        "my": "ဒီအပတ် အလုပ်များသလား။"
+      },
+      "confidence": "high",
+      "review_note": "Kanji 忙 is not in cumulative U0-U6_L02 kanji, so example uses hiragana いそがしい."
+    },
+    {
+      "theme": "Feelings & Daily Life",
+      "ja": "楽しい",
+      "kanji": "楽しい",
+      "reading": "たのしい",
+      "my": "ပျော်စရာကောင်းသော",
+      "pos": "adj",
+      "example": {
+        "ja": "パーティーは たのしいですね。",
+        "reading": "パーティーは たのしいですね。",
+        "my": "ပါတီပွဲက ပျော်စရာကောင်းတယ်နော်။"
+      },
+      "confidence": "high",
+      "review_note": "Kanji 楽 is not in cumulative U0-U6_L02 kanji, so example uses hiragana たのしい."
+    },
+    {
+      "theme": "Feelings & Daily Life",
+      "ja": "おもしろい",
+      "kanji": null,
+      "reading": "おもしろい",
+      "my": "စိတ်ဝင်စားဖွယ်ကောင်းသော၊ ရယ်စရာကောင်းသော",
+      "pos": "adj",
+      "example": {
+        "ja": "この 本(ほん)は おもしろくないです。",
+        "reading": "この ほんは おもしろくないです。",
+        "my": "ဒီစာအုပ်က စိတ်ဝင်စားစရာ မကောင်းပါဘူး။"
+      },
+      "confidence": "high"
+    }
+  ],
+  "grammar": [
+    {
+      "tag": "degree_adverbs_totemo_amari",
+      "pattern": "とても + Affirmative Adj ／ あまり + Negative Adj",
+      "explanation_my": "「とても」 (အလွန်) ကို အမြဲ အဟုတ်ဝါကျ (〜です) နှင့် တွဲသုံးရပြီး 「あまり」 (သိပ်မ…) ကို အမြဲ အငြင်းဝါကျ (〜くないです / 〜じゃありません) နှင့်သာ တွဲသုံးရသည်။ 「とても 高(たか)くないです」 သို့မဟုတ် 「あまり おいしいです」 ဟု ပြောင်းပြန်တွဲ၍ မသုံးရပါ။",
+      "examples": [
+        {
+          "ja": "バンコクは とても あついです。",
+          "reading": "バンコクは とても あついです。",
+          "my": "ဘန်ကောက်က အရမ်းပူပါတယ်။"
+        },
+        {
+          "ja": "この 店(みせ)の コーヒーは あまり 高(たか)くないです。",
+          "reading": "この みせの コーヒーは あまり たかくないです。",
+          "my": "ဒီဆိုင်က ကော်ဖီက သိပ်ဈေးမကြီးပါဘူး။"
+        },
+        {
+          "ja": "わたしの へやは あまり 静(しず)かじゃありません… あ、しずかじゃありません。",
+          "reading": "わたしの へやは あまり しずかじゃありません。",
+          "my": "ကျွန်တော့်အခန်းက သိပ်မတိတ်ဆိတ်ပါဘူး။"
+        },
+        {
+          "ja": "きのうの えいがは とても おもしろいです… とても いい えいがですよ。",
+          "reading": "これは とても いい えいがですよ。",
+          "my": "ဒါက အရမ်းကောင်းတဲ့ ရုပ်ရှင်ပါ။"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "あまり おいしいです。 / とても 高(たか)くないです。",
+          "right": "とても おいしいです。 / あまり 高(たか)くないです。",
+          "why": "「とても」 ကို အဟုတ်နှင့်သာ တွဲပြီး 「あまり」 ကို အငြင်းနှင့်သာ တွဲရသည်။"
+        }
+      ],
+      "memory_hook": "とても (+ အဟုတ်) ｜ あまり (+ အငြင်း)။",
+      "confidence": "high"
+    },
+    {
+      "tag": "asking_impressions_doudesuka",
+      "pattern": "Noun は どうですか",
+      "explanation_my": "တစ်စုံတစ်ခု (အစားအသောက်၊ ကျောင်း၊ ကုမ္ပဏီ၊ ရာသီဥတု) အပေါ် ထင်မြင်ချက် သို့မဟုတ် အခြေအနေ မေးမြန်းလိုလျှင် 「Noun は どうですか。」 (…က ဘယ်လိုနေလဲ) ဟု သုံးသည်။ ဖြေဆိုရာတွင် 「とても 〜です」 သို့မဟုတ် 「あまり 〜くないです / 〜じゃありません」 ဖြင့် ဖြေလေ့ရှိသည်။",
+      "examples": [
+        {
+          "ja": "日本(にほん)の 大学(だいがく)は どうですか。",
+          "reading": "にほんの だいがくは どうですか。",
+          "my": "ဂျပန်တက္ကသိုလ်က ဘယ်လိုနေလဲ။"
+        },
+        {
+          "ja": "この おちゃは どうですか。",
+          "reading": "この おちゃは どうですか。",
+          "my": "ဒီရေနွေးကြမ်းက ဘယ်လိုနေလဲ။"
+        },
+        {
+          "ja": "新(あたら)しい 会社(かいしゃ)は どうですか。",
+          "reading": "あたらしい かいしゃは どうですか。",
+          "my": "ကုမ္ပဏီအသစ်က ဘယ်လိုနေလဲ။"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "どう な 大学(だいがく)ですか。(どう ကို နာမ်ရှေ့ထားခြင်း)",
+          "right": "大学(だいがく)は どうですか。",
+          "why": "ထင်မြင်ချက်မေးရာတွင် 「どうですか」 ကို ဝါကျအဆုံး၌သာ သုံးရသည်။ (နာမ်ရှေ့၌ 「どんな」 ကို သုံးသည်)။"
+        }
+      ],
+      "memory_hook": "Noun は どうですか = …က ဘယ်လိုနေလဲ။",
+      "confidence": "high"
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Hla",
+      "ja": "さとうさん、新(あたら)しい 会社(かいしゃ)は どうですか。",
+      "reading": "さとうさん、あたらしい かいしゃは どうですか。",
+      "my": "ဆာတို၊ ကုမ္ပဏီအသစ်က ဘယ်လိုနေလဲ။"
+    },
+    {
+      "speaker": "Satou",
+      "ja": "とても たのしいですよ。でも… あ、あまり いそがしくないです。",
+      "reading": "とても たのしいですよ。あまり いそがしくないです。",
+      "my": "အရမ်းပျော်စရာကောင်းပါတယ်။ သိပ်အလုပ်မများပါဘူး။"
+    },
+    {
+      "speaker": "Hla",
+      "ja": "そうですか。会社(かいしゃ)の 食(しょく)どうは どうですか。",
+      "reading": "そうですか。かいしゃの しょくどうは どうですか。",
+      "my": "ဟုတ်လား။ ကုမ္ပဏီထမင်းစားဆောင်ကကော ဘယ်လိုနေလဲ။"
+    },
+    {
+      "speaker": "Satou",
+      "ja": "とても おいしいです。それに… あ、安(やす)いですよ。",
+      "reading": "とても おいしいです。安(やす)いですよ。",
+      "my": "အရမ်းအရသာရှိပါတယ်။ ဈေးလည်း ပေါပါတယ်။"
+    }
+  ],
+  "exam_note": "JLPT N5 တွင် 「とても ＋ အဟုတ်」 နှင့် 「あまり ＋ အငြင်း」 ကို တွဲဖက်ရွေးချယ်ရသော မေးခွန်းများနှင့် 「どうですか」 ၏ အဖြေများ အမြဲပါဝင်သည်။",
+  "review_hooks": {
+    "grammar_tags": [
+      "adjective_predicates_i_and_na",
+      "attributive_adjective_noun_modification",
+      "frequency_adverbs_polarity"
+    ],
+    "vocab": [
+      "部屋",
+      "きれい［な］",
+      "友だち",
+      "会います［友達に〜］",
+      "タイ",
+      "帰ります",
+      "デパート",
+      "靴",
+      "スーパー",
+      "果物",
+      "パン",
+      "今週",
+      "パーティー",
+      "本",
+      "バンコク",
+      "店",
+      "コーヒー",
+      "静か［な］",
+      "日本",
+      "大学",
+      "お茶",
+      "新しい",
+      "会社",
+      "食堂"
+    ],
+    "note": "Revisits U0-U6_L01 adjectives and nouns with とても/あまり and どうですか."
+  },
+  "quality": {
+    "overall_confidence": "high",
+    "assumptions": [
+      "U6_L02.kanji adds 高, 安 (cumulative 85 kanji). Untaught kanji 暑, 熱, 寒, 忙, 楽 are written in kana."
+    ],
+    "uncertain_items": [
+      "Clean up hesitations in grammar 1 ex 3-4 and dialogue lines 2 & 4."
+    ],
+    "for_japanese_speaker": [
+      "Verify naturalness of the 4-line new-company dialogue."
+    ],
+    "for_burmese_reader": [
+      "Review Burmese explanations for とても vs あまり and どうですか."
+    ]
+  }
+}

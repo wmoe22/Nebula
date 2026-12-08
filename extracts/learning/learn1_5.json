@@ -1,0 +1,716 @@
+{
+  "book": "learn1",
+  "lesson": 5,
+  "source_chunks": [
+    "batch3.md"
+  ],
+  "function": "Describe travel to destinations, specify vehicles or companions, state calendar dates, and share new information.",
+  "grammar": [
+    {
+      "pattern": "Noun（place）へ 行きます / 来ます / 帰ります",
+      "use": "Indicates the target destination of motion verbs using directional へ, read as e.",
+      "tag": "destination_particle_e_motion_verbs",
+      "prerequisites": [
+        "polite_verb_conjugation_masu_tenses"
+      ],
+      "common_confusions": [
+        "Pronouncing directional へ as he instead of e",
+        "Using 帰ります for returning to a workplace or hotel instead of home"
+      ]
+    },
+    {
+      "pattern": "どこ［へ］も 行きません / 行きませんでした",
+      "use": "Combines an interrogative such as どこ or だれ with も before a negated verb to convey complete exclusion.",
+      "tag": "interrogative_plus_mo_total_negation",
+      "prerequisites": [
+        "destination_particle_e_motion_verbs",
+        "inclusive_particle_mo"
+      ],
+      "common_confusions": [
+        "Putting も before へ instead of へも",
+        "Using an affirmative verb after どこも"
+      ]
+    },
+    {
+      "pattern": "Noun（vehicle）で 行きます / 来ます / 帰ります",
+      "use": "Marks the transport method with で, whereas walking uses the standalone form 歩いて.",
+      "tag": "means_of_transport_particle_de",
+      "prerequisites": [
+        "destination_particle_e_motion_verbs"
+      ],
+      "common_confusions": [
+        "Adding で after 歩いて as 歩いてで",
+        "Using に instead of で with vehicle nouns"
+      ]
+    },
+    {
+      "pattern": "Noun（person / animal）と V",
+      "use": "Identifies an accompanying partner with と, contrasted with 一人で for acting solo.",
+      "tag": "companion_particle_to",
+      "prerequisites": [
+        "polite_verb_conjugation_masu_tenses"
+      ],
+      "common_confusions": [
+        "Attaching と after 一人で",
+        "Confusing companion と with noun-listing と"
+      ]
+    },
+    {
+      "pattern": "いつ",
+      "use": "Asks when an event happens without attaching the time particle に.",
+      "tag": "interrogative_time_itsu",
+      "prerequisites": [
+        "time_particle_ni_with_verbs"
+      ],
+      "common_confusions": [
+        "Adding に after いつ as いつに",
+        "Confusing general いつ with specific 何時 or 何日"
+      ]
+    },
+    {
+      "pattern": "Sentence よ",
+      "use": "Adds sentence-final よ to inform the listener of unfamiliar facts or stress a point.",
+      "tag": "sentence_final_particle_yo",
+      "prerequisites": [
+        "sentence_final_particle_ne"
+      ],
+      "common_confusions": [
+        "Using よ when seeking agreement instead of ね",
+        "Overusing よ in neutral statements, sounding overly assertive"
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "ja": "行きます",
+      "reading": "いきます",
+      "my": "သွားသည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "来ます",
+      "reading": "きます",
+      "my": "လာသည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "帰ります",
+      "reading": "かえります",
+      "my": "ပြန်သည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "学校",
+      "reading": "がっこう",
+      "my": "ကျောင်း",
+      "pos": "noun"
+    },
+    {
+      "ja": "スーパー",
+      "reading": "スーパー",
+      "my": "စူပါမားကတ်",
+      "pos": "noun"
+    },
+    {
+      "ja": "駅",
+      "reading": "えき",
+      "my": "ဘူတာရုံ",
+      "pos": "noun"
+    },
+    {
+      "ja": "飛行機",
+      "reading": "ひこうき",
+      "my": "လေယာဉ်ပျံ",
+      "pos": "noun"
+    },
+    {
+      "ja": "船",
+      "reading": "ふね",
+      "my": "သင်္ဘော",
+      "pos": "noun"
+    },
+    {
+      "ja": "電車",
+      "reading": "でんしゃ",
+      "my": "ရထား (လျှပ်စစ်ရထား)",
+      "pos": "noun"
+    },
+    {
+      "ja": "地下鉄",
+      "reading": "ちかてつ",
+      "my": "မြေအောက်ရထား",
+      "pos": "noun"
+    },
+    {
+      "ja": "新幹線",
+      "reading": "しんかんせん",
+      "my": "ကျည်ဆန်ရထား",
+      "pos": "noun"
+    },
+    {
+      "ja": "バス",
+      "reading": "バス",
+      "my": "ဘတ်စ်ကား",
+      "pos": "noun"
+    },
+    {
+      "ja": "タクシー",
+      "reading": "タクシー",
+      "my": "တက္ကစီ",
+      "pos": "noun"
+    },
+    {
+      "ja": "自転車",
+      "reading": "じてんしゃ",
+      "my": "စက်ဘီး",
+      "pos": "noun"
+    },
+    {
+      "ja": "歩いて",
+      "reading": "あるいて",
+      "my": "လမ်းလျှောက်ပြီး",
+      "pos": "other"
+    },
+    {
+      "ja": "人",
+      "reading": "ひと",
+      "my": "လူ",
+      "pos": "noun"
+    },
+    {
+      "ja": "友達",
+      "reading": "ともだち",
+      "my": "သူငယ်ချင်း",
+      "pos": "noun"
+    },
+    {
+      "ja": "彼",
+      "reading": "かれ",
+      "my": "သူ (အမျိုးသား)၊ ချစ်သူကောင်လေး",
+      "pos": "noun"
+    },
+    {
+      "ja": "彼女",
+      "reading": "かのじょ",
+      "my": "သူမ (အမျိုးသမီး)၊ ချစ်သူကောင်မလေး",
+      "pos": "noun"
+    },
+    {
+      "ja": "家族",
+      "reading": "かぞく",
+      "my": "မိသားစု",
+      "pos": "noun"
+    },
+    {
+      "ja": "一人で",
+      "reading": "ひとりで",
+      "my": "တစ်ယောက်တည်း",
+      "pos": "other"
+    },
+    {
+      "ja": "先週",
+      "reading": "せんしゅう",
+      "my": "ပြီးခဲ့တဲ့အပတ်",
+      "pos": "noun"
+    },
+    {
+      "ja": "今週",
+      "reading": "こんしゅう",
+      "my": "ဒီအပတ်",
+      "pos": "noun"
+    },
+    {
+      "ja": "来週",
+      "reading": "らいしゅう",
+      "my": "နောက်အပတ်",
+      "pos": "noun"
+    },
+    {
+      "ja": "先月",
+      "reading": "せんげつ",
+      "my": "ပြီးခဲ့တဲ့လ",
+      "pos": "noun"
+    },
+    {
+      "ja": "今月",
+      "reading": "こんげつ",
+      "my": "ဒီလ",
+      "pos": "noun"
+    },
+    {
+      "ja": "来月",
+      "reading": "らいげつ",
+      "my": "နောက်လ",
+      "pos": "noun"
+    },
+    {
+      "ja": "去年",
+      "reading": "きょねん",
+      "my": "မနှစ်က",
+      "pos": "noun"
+    },
+    {
+      "ja": "ことし",
+      "reading": "ことし",
+      "my": "ဒီနှစ်",
+      "pos": "noun"
+    },
+    {
+      "ja": "来年",
+      "reading": "らいねん",
+      "my": "နောက်နှစ်",
+      "pos": "noun"
+    },
+    {
+      "ja": "〜月",
+      "reading": "〜がつ",
+      "my": "〜လ",
+      "pos": "counter"
+    },
+    {
+      "ja": "何月",
+      "reading": "なんがつ",
+      "my": "ဘယ်လ",
+      "pos": "other"
+    },
+    {
+      "ja": "一日",
+      "reading": "ついたち",
+      "my": "၁ ရက်နေ့",
+      "pos": "noun"
+    },
+    {
+      "ja": "二日",
+      "reading": "ふつか",
+      "my": "၂ ရက်နေ့ / ၂ ရက်",
+      "pos": "noun"
+    },
+    {
+      "ja": "三日",
+      "reading": "みっか",
+      "my": "၃ ရက်နေ့ / ၃ ရက်",
+      "pos": "noun"
+    },
+    {
+      "ja": "四日",
+      "reading": "よっか",
+      "my": "၄ ရက်နေ့ / ၄ ရက်",
+      "pos": "noun"
+    },
+    {
+      "ja": "五日",
+      "reading": "いつか",
+      "my": "၅ ရက်နေ့ / ၅ ရက်",
+      "pos": "noun"
+    },
+    {
+      "ja": "六日",
+      "reading": "むいか",
+      "my": "၆ ရက်နေ့ / ၆ ရက်",
+      "pos": "noun"
+    },
+    {
+      "ja": "七日",
+      "reading": "なのか",
+      "my": "၇ ရက်နေ့ / ၇ ရက်",
+      "pos": "noun"
+    },
+    {
+      "ja": "八日",
+      "reading": "ようか",
+      "my": "၈ ရက်နေ့ / ၈ ရက်",
+      "pos": "noun"
+    },
+    {
+      "ja": "九日",
+      "reading": "ここのか",
+      "my": "၉ ရက်နေ့ / ၉ ရက်",
+      "pos": "noun"
+    },
+    {
+      "ja": "十日",
+      "reading": "とおか",
+      "my": "၁၀ ရက်နေ့ / ၁၀ ရက်",
+      "pos": "noun"
+    },
+    {
+      "ja": "十四日",
+      "reading": "じゅうよっか",
+      "my": "၁၄ ရက်နေ့ / ၁၄ ရက်",
+      "pos": "noun"
+    },
+    {
+      "ja": "二十日",
+      "reading": "はつか",
+      "my": "၂၀ ရက်နေ့ / ၂၀ ရက်",
+      "pos": "noun"
+    },
+    {
+      "ja": "二十四日",
+      "reading": "にじゅうよっか",
+      "my": "၂၄ ရက်နေ့ / ၂၄ ရက်",
+      "pos": "noun"
+    },
+    {
+      "ja": "〜日",
+      "reading": "〜にち",
+      "my": "〜ရက်နေ့ / 〜ရက်",
+      "pos": "counter"
+    },
+    {
+      "ja": "何日",
+      "reading": "なんにち",
+      "my": "ဘယ်နှရက်နေ့ / ဘယ်နှရက်",
+      "pos": "other"
+    },
+    {
+      "ja": "いつ",
+      "reading": "いつ",
+      "my": "ဘယ်တော့၊ ဘယ်အချိန်",
+      "pos": "noun"
+    },
+    {
+      "ja": "誕生日",
+      "reading": "たんじょうび",
+      "my": "မွေးနေ့",
+      "pos": "noun"
+    },
+    {
+      "ja": "普通",
+      "reading": "ふつう",
+      "my": "ရိုးရိုးရထား",
+      "pos": "noun"
+    },
+    {
+      "ja": "急行",
+      "reading": "きゅうこう",
+      "my": "အမြန်ရထား",
+      "pos": "noun"
+    },
+    {
+      "ja": "特急",
+      "reading": "とっきゅう",
+      "my": "အထူးအမြန်ရထား",
+      "pos": "noun"
+    },
+    {
+      "ja": "次の",
+      "reading": "つぎの",
+      "my": "နောက်တစ်ခု၊ နောက်လာမည့်",
+      "pos": "other"
+    },
+    {
+      "ja": "どういたしまして",
+      "reading": "どういたしまして",
+      "my": "ရပါတယ်၊ ကိစ္စမရှိပါဘူး",
+      "pos": "other"
+    },
+    {
+      "ja": "〜番線",
+      "reading": "〜ばんせん",
+      "my": "ပလက်ဖောင်းနံပါတ် 〜",
+      "pos": "other"
+    }
+  ],
+  "kanji": [
+    {
+      "char": "行",
+      "readings": [
+        "い"
+      ]
+    },
+    {
+      "char": "来",
+      "readings": [
+        "く",
+        "き",
+        "らい"
+      ]
+    },
+    {
+      "char": "帰",
+      "readings": [
+        "かえ"
+      ]
+    },
+    {
+      "char": "学",
+      "readings": [
+        "がく"
+      ]
+    },
+    {
+      "char": "校",
+      "readings": [
+        "こう"
+      ]
+    },
+    {
+      "char": "駅",
+      "readings": [
+        "えき"
+      ]
+    },
+    {
+      "char": "飛",
+      "readings": [
+        "ひ"
+      ]
+    },
+    {
+      "char": "機",
+      "readings": [
+        "き"
+      ]
+    },
+    {
+      "char": "船",
+      "readings": [
+        "ふね"
+      ]
+    },
+    {
+      "char": "電",
+      "readings": [
+        "でん"
+      ]
+    },
+    {
+      "char": "車",
+      "readings": [
+        "しゃ"
+      ]
+    },
+    {
+      "char": "地",
+      "readings": [
+        "ち"
+      ]
+    },
+    {
+      "char": "下",
+      "readings": [
+        "か"
+      ]
+    },
+    {
+      "char": "鉄",
+      "readings": [
+        "てつ"
+      ]
+    },
+    {
+      "char": "新",
+      "readings": [
+        "しん"
+      ]
+    },
+    {
+      "char": "幹",
+      "readings": [
+        "かん"
+      ]
+    },
+    {
+      "char": "線",
+      "readings": [
+        "せん"
+      ]
+    },
+    {
+      "char": "自",
+      "readings": [
+        "じ"
+      ]
+    },
+    {
+      "char": "転",
+      "readings": [
+        "てん"
+      ]
+    },
+    {
+      "char": "歩",
+      "readings": [
+        "ある"
+      ]
+    },
+    {
+      "char": "人",
+      "readings": [
+        "ひと"
+      ]
+    },
+    {
+      "char": "友",
+      "readings": [
+        "とも"
+      ]
+    },
+    {
+      "char": "達",
+      "readings": [
+        "だち"
+      ]
+    },
+    {
+      "char": "彼",
+      "readings": [
+        "かれ"
+      ]
+    },
+    {
+      "char": "女",
+      "readings": [
+        "じょ"
+      ]
+    },
+    {
+      "char": "家",
+      "readings": [
+        "か"
+      ]
+    },
+    {
+      "char": "族",
+      "readings": [
+        "ぞく"
+      ]
+    },
+    {
+      "char": "一",
+      "readings": [
+        "ひと",
+        "いち"
+      ]
+    },
+    {
+      "char": "先",
+      "readings": [
+        "せん"
+      ]
+    },
+    {
+      "char": "週",
+      "readings": [
+        "しゅう"
+      ]
+    },
+    {
+      "char": "今",
+      "readings": [
+        "こん"
+      ]
+    },
+    {
+      "char": "月",
+      "readings": [
+        "げつ",
+        "がつ"
+      ]
+    },
+    {
+      "char": "去",
+      "readings": [
+        "きょ"
+      ]
+    },
+    {
+      "char": "年",
+      "readings": [
+        "ねん"
+      ]
+    },
+    {
+      "char": "日",
+      "readings": [
+        "にち",
+        "か"
+      ]
+    },
+    {
+      "char": "誕",
+      "readings": [
+        "たん"
+      ]
+    },
+    {
+      "char": "生",
+      "readings": [
+        "じょう"
+      ]
+    },
+    {
+      "char": "普",
+      "readings": [
+        "ふ"
+      ]
+    },
+    {
+      "char": "通",
+      "readings": [
+        "つう"
+      ]
+    },
+    {
+      "char": "急",
+      "readings": [
+        "きゅう"
+      ]
+    },
+    {
+      "char": "特",
+      "readings": [
+        "とく"
+      ]
+    },
+    {
+      "char": "次",
+      "readings": [
+        "つぎ"
+      ]
+    },
+    {
+      "char": "番",
+      "readings": [
+        "ばん"
+      ]
+    }
+  ],
+  "burmese_terms": [
+    {
+      "concept": "Verb of movement (行きます, 来ます, 帰ります)",
+      "term_my": "ရွေ့လျားမှုပြကြိယာ"
+    },
+    {
+      "concept": "Directional particle へ",
+      "term_my": "ဦးတည်ရာပြဝိဘတ်「へ」"
+    },
+    {
+      "concept": "Total negation (疑問詞 \\+ も \\+ 否定)",
+      "term_my": "အလုံးစုံငြင်းပယ်ခြင်း"
+    },
+    {
+      "concept": "Means-of-transport particle で",
+      "term_my": "သွားလာရေးယာဉ်ပြဝိဘတ်「で」"
+    },
+    {
+      "concept": "Companion particle と",
+      "term_my": "အတူလုပ်ဆောင်သူပြဝိဘတ်「と」"
+    },
+    {
+      "concept": "Informative sentence-final particle よ",
+      "term_my": "အသိပေးအကြောင်းကြားပစ္စည်း「よ」"
+    }
+  ],
+  "teaching_approach": "The lesson expands verb clauses with directional, instrumental, and companion particles around three core motion verbs. Calendar dates are drilled via native reading sets, and sentence-final よ is contrasted directly with Lesson 4's ね.",
+  "burmese_difficulty_notes": [
+    "Reading the directional particle へ as e rather than he",
+    "Limiting 帰ります to returning home or to one's homeland rather than any previous location",
+    "Omitting extra particles after 一人で and 歩いて since both already function adverbially",
+    "Memorizing special calendar day readings like ついたち, はつか, and にじゅうよっか"
+  ],
+  "beyond_n5": [],
+  "confidence": "high",
+  "notes": "Cleanly structured lesson with 6 grammar points, 55 vocabulary items, and 43 kanji."
+}

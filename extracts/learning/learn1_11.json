@@ -1,0 +1,741 @@
+{
+  "book": "learn1",
+  "lesson": 11,
+  "source_chunks": [
+    "batch6.md"
+  ],
+  "function": "Count items and people with Japanese classifiers, state time spans and costs with かかります, express recurring frequency, and restrict quantities with だけ.",
+  "grammar": [
+    {
+      "pattern": "Quantifier + Verb",
+      "use": "Places a number-counter phrase directly ahead of the verb without a trailing particle.",
+      "tag": "quantifier_placement_before_verb",
+      "prerequisites": [
+        "existence_verbs_imasu_arimasu"
+      ],
+      "common_confusions": [
+        "Inserting を or が between a quantifier and the verb",
+        "Attaching 〜つ to numbers above ten"
+      ]
+    },
+    {
+      "pattern": "いくつ / 何人 / 何枚 / 何台",
+      "use": "Asks how many items, people, flat objects, or machines are present.",
+      "tag": "interrogatives_of_quantity",
+      "prerequisites": [
+        "quantifier_placement_before_verb"
+      ],
+      "common_confusions": [
+        "Pronouncing 4 people as よんにん instead of よにん",
+        "Using なんにん for 1 or 2 people instead of ひとり and ふたり"
+      ]
+    },
+    {
+      "pattern": "Duration + Verb / Duration + かかります",
+      "use": "Specifies how long an activity lasts or how much time and money a task requires.",
+      "tag": "duration_expressions_and_kakarimasu",
+      "prerequisites": [
+        "quantifier_placement_before_verb"
+      ],
+      "common_confusions": [
+        "Attaching the time-point particle に to duration expressions",
+        "Reading 〜か月 as じゅうにがつ instead of かげつ"
+      ]
+    },
+    {
+      "pattern": "Period に Frequency + Verb",
+      "use": "States how many times an action happens within a given time span.",
+      "tag": "frequency_per_time_period_particle_ni",
+      "prerequisites": [
+        "duration_expressions_and_kakarimasu"
+      ],
+      "common_confusions": [
+        "Omitting に after the base period noun"
+      ]
+    },
+    {
+      "pattern": "Quantifier / Noun + だけ",
+      "use": "Marks an upper limit meaning only or no more than the stated amount.",
+      "tag": "limiting_particle_dake",
+      "prerequisites": [
+        "quantifier_placement_before_verb"
+      ],
+      "common_confusions": [
+        "Using だけ with a negative verb like しか instead of an affirmative verb"
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "ja": "います［子どもが〜］",
+      "reading": "います［こどもが〜］",
+      "my": "[ကလေး] ရှိသည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "います［日本に〜］",
+      "reading": "います［にほんに〜］",
+      "my": "[ဂျပန်မှာ] နေသည်၊ ရှိသည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "かかります",
+      "reading": "かかります",
+      "my": "(အချိန်/ငွေ) ကုန်ကျသည်၊ ကြာသည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "休みます［会社を〜］",
+      "reading": "やすみます［かいしゃを〜］",
+      "my": "[ကုမ္ပဏီ/အလုပ်] နားသည်၊ ခွင့်ယူသည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "一つ",
+      "reading": "ひとつ",
+      "my": "တစ်ခု",
+      "pos": "counter"
+    },
+    {
+      "ja": "二つ",
+      "reading": "ふたつ",
+      "my": "နှစ်ခု",
+      "pos": "counter"
+    },
+    {
+      "ja": "三つ",
+      "reading": "みっつ",
+      "my": "သုံးခု",
+      "pos": "counter"
+    },
+    {
+      "ja": "四つ",
+      "reading": "よっつ",
+      "my": "လေးခု",
+      "pos": "counter"
+    },
+    {
+      "ja": "五つ",
+      "reading": "いつつ",
+      "my": "ငါးခု",
+      "pos": "counter"
+    },
+    {
+      "ja": "六つ",
+      "reading": "むっつ",
+      "my": "ခြောက်ခု",
+      "pos": "counter"
+    },
+    {
+      "ja": "七つ",
+      "reading": "ななつ",
+      "my": "ခုနစ်ခု",
+      "pos": "counter"
+    },
+    {
+      "ja": "八つ",
+      "reading": "やっつ",
+      "my": "ရှစ်ခု",
+      "pos": "counter"
+    },
+    {
+      "ja": "九つ",
+      "reading": "ここのつ",
+      "my": "ကိုးခု",
+      "pos": "counter"
+    },
+    {
+      "ja": "十",
+      "reading": "とお",
+      "my": "ဆယ်ခု",
+      "pos": "counter"
+    },
+    {
+      "ja": "いくつ",
+      "reading": "いくつ",
+      "my": "ဘယ်နှခုလဲ (အသက်မေးရာတွင်လည်းသုံး)",
+      "pos": "other"
+    },
+    {
+      "ja": "一人",
+      "reading": "ひとり",
+      "my": "တစ်ယောက်",
+      "pos": "counter"
+    },
+    {
+      "ja": "二人",
+      "reading": "ふたり",
+      "my": "နှစ်ယောက်",
+      "pos": "counter"
+    },
+    {
+      "ja": "〜人",
+      "reading": "〜にん",
+      "my": "〜ယောက်",
+      "pos": "counter"
+    },
+    {
+      "ja": "〜台",
+      "reading": "〜だい",
+      "my": "〜စီး / 〜လုံး (စက်ပစ္စည်း၊ ယာဉ်)",
+      "pos": "counter"
+    },
+    {
+      "ja": "〜枚",
+      "reading": "〜まい",
+      "my": "〜ချပ် / 〜ရွက် (ပါးလွှာသောအရာ)",
+      "pos": "counter"
+    },
+    {
+      "ja": "〜回",
+      "reading": "〜かい",
+      "my": "〜ကြိမ် / 〜ခါ",
+      "pos": "counter"
+    },
+    {
+      "ja": "りんご",
+      "reading": "りんご",
+      "my": "ပန်းသီး",
+      "pos": "noun"
+    },
+    {
+      "ja": "みかん",
+      "reading": "みかん",
+      "my": "လိမ္မော်သီး",
+      "pos": "noun"
+    },
+    {
+      "ja": "サンドイッチ",
+      "reading": "サンドイッチ",
+      "my": "အသားညှပ်ပေါင်မုန့်",
+      "pos": "noun"
+    },
+    {
+      "ja": "カレー［ライス］",
+      "reading": "カレー［ライス］",
+      "my": "ဟင်းနှင့်ထမင်း (ကာရီထမင်း)",
+      "pos": "noun"
+    },
+    {
+      "ja": "アイスクリーム",
+      "reading": "アイスクリーム",
+      "my": "ရေခဲမုန့်",
+      "pos": "noun"
+    },
+    {
+      "ja": "切手",
+      "reading": "きって",
+      "my": "တံဆိပ်ခေါင်း",
+      "pos": "noun"
+    },
+    {
+      "ja": "はがき",
+      "reading": "はがき",
+      "my": "ပို့စကတ်",
+      "pos": "noun"
+    },
+    {
+      "ja": "封筒",
+      "reading": "ふうとう",
+      "my": "စာအိတ်",
+      "pos": "noun"
+    },
+    {
+      "ja": "速達",
+      "reading": "そくたつ",
+      "my": "အမြန်ချောပို့",
+      "pos": "noun"
+    },
+    {
+      "ja": "書留",
+      "reading": "かきとめ",
+      "my": "မှတ်ပုံတင်စာ",
+      "pos": "noun"
+    },
+    {
+      "ja": "エアメール（航空便）",
+      "reading": "エアメール（こうくうびん）",
+      "my": "လေကြောင်းစာပို့",
+      "pos": "noun"
+    },
+    {
+      "ja": "船便",
+      "reading": "ふなびん",
+      "my": "ရေကြောင်းစာပို့",
+      "pos": "noun"
+    },
+    {
+      "ja": "両親",
+      "reading": "りょうしん",
+      "my": "မိဘနှစ်ပါး",
+      "pos": "noun"
+    },
+    {
+      "ja": "兄弟",
+      "reading": "きょうだい",
+      "my": "ညီအစ်ကိုမောင်နှမ",
+      "pos": "noun"
+    },
+    {
+      "ja": "兄",
+      "reading": "あに",
+      "my": "ကျွန်တော့်/ကျွန်မ၏ အစ်ကို",
+      "pos": "noun"
+    },
+    {
+      "ja": "お兄さん",
+      "reading": "おにいさん",
+      "my": "(သူတစ်ပါး၏) အစ်ကို၊ အစ်ကို",
+      "pos": "noun"
+    },
+    {
+      "ja": "姉",
+      "reading": "あね",
+      "my": "ကျွန်တော့်/ကျွန်မ၏ အစ်မ",
+      "pos": "noun"
+    },
+    {
+      "ja": "お姉さん",
+      "reading": "おねえさん",
+      "my": "(သူတစ်ပါး၏) အစ်မ၊ အစ်မ",
+      "pos": "noun"
+    },
+    {
+      "ja": "弟",
+      "reading": "おとうと",
+      "my": "ကျွန်တော့်/ကျွန်မ၏ ညီ/မောင်",
+      "pos": "noun"
+    },
+    {
+      "ja": "弟さん",
+      "reading": "おとうとさん",
+      "my": "(သူတစ်ပါး၏) ညီ/မောင်",
+      "pos": "noun"
+    },
+    {
+      "ja": "妹",
+      "reading": "いもうと",
+      "my": "ကျွန်တော့်/ကျွန်မ၏ ညီမ",
+      "pos": "noun"
+    },
+    {
+      "ja": "妹さん",
+      "reading": "いもうとさん",
+      "my": "(သူတစ်ပါး၏) ညီမ",
+      "pos": "noun"
+    },
+    {
+      "ja": "外国",
+      "reading": "がいこく",
+      "my": "နိုင်ငံခြား",
+      "pos": "noun"
+    },
+    {
+      "ja": "〜時間",
+      "reading": "〜じかん",
+      "my": "〜နာရီကြာ",
+      "pos": "counter"
+    },
+    {
+      "ja": "〜週間",
+      "reading": "〜しゅうかん",
+      "my": "〜ပတ်ကြာ",
+      "pos": "counter"
+    },
+    {
+      "ja": "〜か月",
+      "reading": "〜かげつ",
+      "my": "〜လကြာ",
+      "pos": "counter"
+    },
+    {
+      "ja": "〜年",
+      "reading": "〜ねん",
+      "my": "〜နှစ်ကြာ",
+      "pos": "counter"
+    },
+    {
+      "ja": "〜ぐらい",
+      "reading": "〜ぐらい",
+      "my": "〜လောက် (ခန့်မှန်းခြေ)",
+      "pos": "other"
+    },
+    {
+      "ja": "どのくらい",
+      "reading": "どのくらい",
+      "my": "ဘယ်လောက်ကြာသလဲ / ဘယ်လောက်လဲ",
+      "pos": "other"
+    },
+    {
+      "ja": "全部で",
+      "reading": "ぜんぶで",
+      "my": "အားလုံးပေါင်း",
+      "pos": "other"
+    },
+    {
+      "ja": "みんな",
+      "reading": "みんな",
+      "my": "အားလုံး",
+      "pos": "noun"
+    },
+    {
+      "ja": "〜だけ",
+      "reading": "〜だけ",
+      "my": "〜ပဲ / 〜သာလျှင်",
+      "pos": "other"
+    },
+    {
+      "ja": "いらっしゃいませ",
+      "reading": "いらっしゃいませ",
+      "my": "ကြိုဆိုပါတယ်",
+      "pos": "other"
+    },
+    {
+      "ja": "いいお天気ですね",
+      "reading": "いいおてんきですね",
+      "my": "ရာသီဥတုသာယာတယ်နော်",
+      "pos": "other"
+    },
+    {
+      "ja": "お出かけですか",
+      "reading": "おでかけですか",
+      "my": "အပြင်သွားမလို့လား",
+      "pos": "other"
+    },
+    {
+      "ja": "ちょっと〜まで",
+      "reading": "ちょっと〜まで",
+      "my": "ခဏလောက် 〜 အထိ သွားမလို့ပါ",
+      "pos": "other"
+    },
+    {
+      "ja": "行っていらっしゃい",
+      "reading": "いっていらっしゃい",
+      "my": "ကောင်းကောင်းသွားပါ (အိမ်ကျန်ရစ်သူမှနှုတ်ဆက်စကား)",
+      "pos": "other"
+    },
+    {
+      "ja": "行ってまいります",
+      "reading": "いってまいります",
+      "my": "သွားလိုက်ပါဦးမယ် (အပြင်ထွက်သူမှနှုတ်ဆက်စကား)",
+      "pos": "other"
+    },
+    {
+      "ja": "それから",
+      "reading": "それから",
+      "my": "ပြီးတော့",
+      "pos": "other"
+    },
+    {
+      "ja": "オーストラリア",
+      "reading": "オーストラリア",
+      "my": "ဩစတြေးလျ",
+      "pos": "noun"
+    }
+  ],
+  "kanji": [
+    {
+      "char": "一",
+      "readings": [
+        "ひと",
+        "いち"
+      ]
+    },
+    {
+      "char": "二",
+      "readings": [
+        "ふた",
+        "に"
+      ]
+    },
+    {
+      "char": "三",
+      "readings": [
+        "みっ",
+        "さん"
+      ]
+    },
+    {
+      "char": "四",
+      "readings": [
+        "よっ",
+        "よん"
+      ]
+    },
+    {
+      "char": "五",
+      "readings": [
+        "いつ",
+        "ご"
+      ]
+    },
+    {
+      "char": "六",
+      "readings": [
+        "むっ",
+        "ろく"
+      ]
+    },
+    {
+      "char": "七",
+      "readings": [
+        "なな",
+        "しち"
+      ]
+    },
+    {
+      "char": "八",
+      "readings": [
+        "やっ",
+        "はち"
+      ]
+    },
+    {
+      "char": "九",
+      "readings": [
+        "ここの",
+        "きゅう"
+      ]
+    },
+    {
+      "char": "十",
+      "readings": [
+        "とお",
+        "じゅう"
+      ]
+    },
+    {
+      "char": "人",
+      "readings": [
+        "にん",
+        "り"
+      ]
+    },
+    {
+      "char": "台",
+      "readings": [
+        "だい"
+      ]
+    },
+    {
+      "char": "枚",
+      "readings": [
+        "まい"
+      ]
+    },
+    {
+      "char": "回",
+      "readings": [
+        "かい"
+      ]
+    },
+    {
+      "char": "切",
+      "readings": [
+        "きっ"
+      ]
+    },
+    {
+      "char": "手",
+      "readings": [
+        "て"
+      ]
+    },
+    {
+      "char": "封",
+      "readings": [
+        "ふう"
+      ]
+    },
+    {
+      "char": "筒",
+      "readings": [
+        "とう"
+      ]
+    },
+    {
+      "char": "速",
+      "readings": [
+        "そく"
+      ]
+    },
+    {
+      "char": "達",
+      "readings": [
+        "たつ"
+      ]
+    },
+    {
+      "char": "書",
+      "readings": [
+        "かき"
+      ]
+    },
+    {
+      "char": "留",
+      "readings": [
+        "とめ"
+      ]
+    },
+    {
+      "char": "航",
+      "readings": [
+        "こう"
+      ]
+    },
+    {
+      "char": "空",
+      "readings": [
+        "くう"
+      ]
+    },
+    {
+      "char": "便",
+      "readings": [
+        "びん"
+      ]
+    },
+    {
+      "char": "船",
+      "readings": [
+        "ふな"
+      ]
+    },
+    {
+      "char": "両",
+      "readings": [
+        "りょう"
+      ]
+    },
+    {
+      "char": "親",
+      "readings": [
+        "しん"
+      ]
+    },
+    {
+      "char": "兄",
+      "readings": [
+        "あに",
+        "にい"
+      ]
+    },
+    {
+      "char": "弟",
+      "readings": [
+        "おとうと"
+      ]
+    },
+    {
+      "char": "姉",
+      "readings": [
+        "あね",
+        "ねえ"
+      ]
+    },
+    {
+      "char": "妹",
+      "readings": [
+        "いもうと"
+      ]
+    },
+    {
+      "char": "外",
+      "readings": [
+        "がい"
+      ]
+    },
+    {
+      "char": "国",
+      "readings": [
+        "こく"
+      ]
+    },
+    {
+      "char": "時",
+      "readings": [
+        "じ"
+      ]
+    },
+    {
+      "char": "間",
+      "readings": [
+        "かん"
+      ]
+    },
+    {
+      "char": "週",
+      "readings": [
+        "しゅう"
+      ]
+    },
+    {
+      "char": "年",
+      "readings": [
+        "ねん"
+      ]
+    },
+    {
+      "char": "全",
+      "readings": [
+        "ぜん"
+      ]
+    },
+    {
+      "char": "部",
+      "readings": [
+        "ぶ"
+      ]
+    },
+    {
+      "char": "天",
+      "readings": [
+        "てん"
+      ]
+    },
+    {
+      "char": "気",
+      "readings": [
+        "き"
+      ]
+    },
+    {
+      "char": "出",
+      "readings": [
+        "で"
+      ]
+    }
+  ],
+  "burmese_terms": [
+    {
+      "concept": "Counter / Classifier (〜つ, 〜人, 〜枚, 〜台, 〜回)",
+      "term_my": "မျိုးပြစကားလုံး"
+    },
+    {
+      "concept": "Duration expression (〜時間, 〜週間, 〜か月, 〜年)",
+      "term_my": "ကြာချိန်ပြစကားလုံး"
+    },
+    {
+      "concept": "Frequency per period (Period に Frequency)",
+      "term_my": "အကြိမ်အရေအတွက်ပြ「〜に〜回」"
+    },
+    {
+      "concept": "Limiting particle だけ (\"only\")",
+      "term_my": "ကန့်သတ်မှုပြဝိဘတ်「だけ」"
+    },
+    {
+      "concept": "Verb かかります (\"takes time/cost\")",
+      "term_my": "ကြာချိန်/ကုန်ကျစရိတ်ပြကြိယာ「かかります」"
+    }
+  ],
+  "teaching_approach": "The lesson introduces native 〜つ counting alongside Sino-Japanese classifiers, drilling irregular sound changes in context. Duration and frequency patterns then show where に is omitted for lengths of time versus required for rates.",
+  "burmese_difficulty_notes": [
+    "Placing counters adverbially without adding を after them",
+    "Memorizing irregular readings such as ひとり, ふたり, よにん, and 〜か月",
+    "Leaving に off duration phrases while keeping に on clock times and frequency periods",
+    "Marking the place of absence with を in 会社を休みます"
+  ],
+  "beyond_n5": [],
+  "confidence": "high",
+  "notes": "Cleanly structured lesson with 5 grammar points, 61 vocabulary items, and 43 kanji."
+}

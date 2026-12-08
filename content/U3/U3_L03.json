@@ -1,0 +1,257 @@
+{
+  "unit_id": "U3",
+  "lesson_id": "U3_L03",
+  "title_ja": "動詞のます形（現在・過去・否定）",
+  "title_my": "ကြိယာ ます ပုံစံ ၄ မျိုး",
+  "can_do": {
+    "en": "Conjugate polite verbs across non-past, negative, past, and past-negative.",
+    "my": "ယဉ်ကျေးသော ကြိယာ 「〜ます」 ၏ ပစ္စုပ္ပန်/အနာဂတ်၊ အငြင်း၊ အတိတ်နှင့် အတိတ်အငြင်း ပုံစံ (၄) မျိုးကို မှန်ကန်စွာ ပြောင်းလဲသုံးနိုင်မည်။"
+  },
+  "vocab": [
+    {
+      "theme": "Daily Verbs",
+      "ja": "起きます",
+      "kanji": "起きます",
+      "reading": "おきます",
+      "my": "အိပ်ရာထသည်",
+      "pos": "verb",
+      "example": {
+        "ja": "わたしは 毎(まい)あさ おきます。",
+        "reading": "わたしは まいあさ おきます。",
+        "my": "ကျွန်တော် မနက်တိုင်း အိပ်ရာထပါတယ်။"
+      },
+      "confidence": "high",
+      "review_note": "Kanji 起 is not in cumulative U0-U3_L03 kanji, so example uses hiragana おきます."
+    },
+    {
+      "theme": "Daily Verbs",
+      "ja": "寝ます",
+      "kanji": "寝ます",
+      "reading": "ねます",
+      "my": "အိပ်သည်",
+      "pos": "verb",
+      "example": {
+        "ja": "きのう、おとうさんは ねました。",
+        "reading": "きのう、おとうさんは ねました。",
+        "my": "မနေ့က အဖေ အိပ်သွားပါတယ်။"
+      },
+      "confidence": "high",
+      "review_note": "Kanji 寝 is not in cumulative U0-U3_L03 kanji, so example uses hiragana ねました."
+    },
+    {
+      "theme": "Daily Verbs",
+      "ja": "働きます",
+      "kanji": "働きます",
+      "reading": "はたらきます",
+      "my": "အလုပ်လုပ်သည်",
+      "pos": "verb",
+      "example": {
+        "ja": "ケンさんは 毎日(まいにち) はたらきます。",
+        "reading": "ケンさんは まいにち はたらきます。",
+        "my": "ကန်က နေ့တိုင်း အလုပ်လုပ်ပါတယ်။"
+      },
+      "confidence": "high",
+      "review_note": "Kanji 働 is not in cumulative U0-U3_L03 kanji, so example uses hiragana はたらきます."
+    },
+    {
+      "theme": "Daily Verbs",
+      "ja": "休みます",
+      "kanji": "休みます",
+      "reading": "やすみます",
+      "my": "အနားယူသည်၊ အားလပ်ရက်ယူသည် / [ကုမ္ပဏီ/အလုပ်] နားသည်၊ ခွင့်ယူသည်",
+      "pos": "verb",
+      "example": {
+        "ja": "きょう、わたしは 休(やす)みます。",
+        "reading": "きょう、わたしは やすみます。",
+        "my": "ဒီနေ့ ကျွန်တော် နားပါမယ်။"
+      },
+      "confidence": "high"
+    },
+    {
+      "theme": "Daily Verbs",
+      "ja": "勉強します",
+      "kanji": "勉強します",
+      "reading": "べんきょうします",
+      "my": "လေ့လာသည်၊ ဆည်းပူးသည်",
+      "pos": "verb",
+      "example": {
+        "ja": "アウンさんは 毎日(まいにち) べんきょうします。",
+        "reading": "アウンさんは まいにち べんきょうします。",
+        "my": "အောင်က နေ့တိုင်း စာလေ့လာပါတယ်။"
+      },
+      "confidence": "high",
+      "review_note": "Kanji 勉 and 強 are not in cumulative U0-U3_L03 kanji, so example uses hiragana べんきょうします."
+    },
+    {
+      "theme": "Daily Verbs",
+      "ja": "終わります",
+      "kanji": "終わります",
+      "reading": "おわります",
+      "my": "ပြီးဆုံးသည်",
+      "pos": "verb",
+      "example": {
+        "ja": "クラスは おわりました。",
+        "reading": "クラスは おわりました。",
+        "my": "အတန်း ပြီးသွားပါပြီ။"
+      },
+      "confidence": "high",
+      "review_note": "Kanji 終 is not in cumulative U0-U3_L03 kanji, so example uses hiragana おわりました."
+    },
+    {
+      "theme": "Time Adverbs",
+      "ja": "毎日",
+      "kanji": "毎日",
+      "reading": "まいにち",
+      "my": "နေ့တိုင်း",
+      "pos": "noun",
+      "example": {
+        "ja": "スウさんは 毎日(まいにち) はたらきますか。",
+        "reading": "スウさんは まいにち はたらきますか。",
+        "my": "စုက နေ့တိုင်း အလုပ်လုပ်သလား။"
+      },
+      "confidence": "high"
+    },
+    {
+      "theme": "Time Adverbs",
+      "ja": "けさ",
+      "kanji": null,
+      "reading": "けさ",
+      "my": "ဒီနေ့မနက်",
+      "pos": "noun",
+      "example": {
+        "ja": "けさ、おとうさんは おきました。",
+        "reading": "けさ、おとうさんは おきました。",
+        "my": "ဒီနေ့မနက် အဖေ အိပ်ရာထပါတယ်။"
+      },
+      "confidence": "high"
+    },
+    {
+      "theme": "Time Adverbs",
+      "ja": "きのう",
+      "kanji": null,
+      "reading": "きのう",
+      "my": "မနေ့က",
+      "pos": "noun",
+      "example": {
+        "ja": "きのう、わたしは 休(やす)みました。",
+        "reading": "きのう、わたしは やすみました。",
+        "my": "မနေ့က ကျွန်တော် နားခဲ့ပါတယ်။"
+      },
+      "confidence": "high"
+    },
+    {
+      "theme": "Time Adverbs",
+      "ja": "あした",
+      "kanji": null,
+      "reading": "あした",
+      "my": "မနက်ဖြန်",
+      "pos": "noun",
+      "example": {
+        "ja": "あした、はたらきますか。",
+        "reading": "あした、はたらきますか。",
+        "my": "မနက်ဖြန် အလုပ်လုပ်မှာလား။"
+      },
+      "confidence": "high"
+    }
+  ],
+  "grammar": [
+    {
+      "tag": "polite_verb_conjugation_masu_tenses",
+      "pattern": "V ます / ません / ました / ませんでした",
+      "explanation_my": "ဂျပန်ယဉ်ကျေးသော ကြိယာ (ます形) တွင် ပုံစံ (၄) မျိုးရှိသည် — (၁) 「〜ます」 (ပစ္စုပ္ပန်အလေ့အထနှင့် အနာဂတ်)၊ (၂) 「〜ません」 (မလုပ်ဘူး/မလုပ်ပါ)၊ (၃) 「〜ました」 (လုပ်ခဲ့ပြီးပြီ)၊ (၄) 「〜ませんでした」 (မလုပ်ခဲ့ပါ)။ ကြိယာနောက်တွင် 「です」 သို့မဟုတ် 「じゃありません」 ကို တွဲမသုံးရပါ။",
+      "examples": [
+        {
+          "ja": "わたしは あした べんきょうします。",
+          "reading": "わたしは あした べんきょうします。",
+          "my": "ကျွန်တော် မနက်ဖြန် စာလေ့လာပါမယ်။"
+        },
+        {
+          "ja": "きょう、メイさんは はたらきません。",
+          "reading": "きょう、メイさんは はたらきません。",
+          "my": "ဒီနေ့ မမေ အလုပ်မလုပ်ပါဘူး။"
+        },
+        {
+          "ja": "けさ、ともだちは おきましたか。",
+          "reading": "けさ、ともだちは おきましたか。",
+          "my": "ဒီနေ့မနက် သူငယ်ချင်း အိပ်ရာထပြီလား။"
+        },
+        {
+          "ja": "きのう、わたしは べんきょうしませんでした。",
+          "reading": "きのう、わたしは べんきょうしませんでした。",
+          "my": "မနေ့က ကျွန်တော် စာမလေ့လာခဲ့ပါဘူး။"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "はたらきます じゃありません。 / おわります です。",
+          "right": "はたらきません。 / おわります。",
+          "why": "「ます」 ကြိယာများကိုယ်တိုင်က ယဉ်ကျေးသောပုံစံဖြစ်၍ 「です」 နှင့် 「じゃありません」 တို့ကို မတွဲရပါ။"
+        },
+        {
+          "wrong": "きのう べんきょうしませんした。",
+          "right": "きのう べんきょうしませんでした。",
+          "why": "အတိတ်အငြင်းပုံစံတွင် 「ません」 နောက်၌ 「でした」 ကို ထည့်ရသည်။"
+        }
+      ],
+      "memory_hook": "ます (လုပ်တယ်/မယ်) ・ ません (မလုပ်) ・ ました (လုပ်ခဲ့) ・ ませんでした (မလုပ်ခဲ့)။",
+      "confidence": "high"
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Htet",
+      "ja": "もりさん、きのう はたらきましたか。",
+      "reading": "もりさん、きのう はたらきましたか。",
+      "my": "မိုရီ၊ မနေ့က အလုပ်လုပ်ခဲ့သလား။"
+    },
+    {
+      "speaker": "Mori",
+      "ja": "いいえ、はたらきませんでした。休(やす)みました。",
+      "reading": "いいえ、はたらきませんでした。やすみました。",
+      "my": "ဟင့်အင်း၊ အလုပ်မလုပ်ခဲ့ပါဘူး။ နားခဲ့ပါတယ်။"
+    },
+    {
+      "speaker": "Htet",
+      "ja": "そうですか。あしたも 休(やす)みますか。",
+      "reading": "そうですか。あしたも やすみますか。",
+      "my": "ဟုတ်လား။ မနက်ဖြန်လည်း နားမှာလား။"
+    },
+    {
+      "speaker": "Mori",
+      "ja": "いいえ、あしたは はたらきますよ。",
+      "reading": "いいえ、あしたは はたらきますよ。",
+      "my": "ဟင့်အင်း၊ မနက်ဖြန်တော့ အလုပ်လုပ်ပါမယ်။"
+    }
+  ],
+  "exam_note": "JLPT N5 တွင် 「きのう」 「けさ」 「あした」 「毎日」 ကဲ့သို့ အချိန်ပြစကားလုံးများနှင့် ကြိယာကာလ (〜ます vs 〜ました vs 〜ませんでした) ကိုက်ညီမှုကို အမြဲစစ်ဆေးလေ့ရှိသည်။",
+  "review_hooks": {
+    "grammar_tags": [
+      "question_particle_ka",
+      "inclusive_particle_mo",
+      "sentence_final_particles_ne_yo"
+    ],
+    "vocab": [
+      "きょう",
+      "毎朝",
+      "おとうさん",
+      "ともだち",
+      "クラス",
+      "そうですか"
+    ],
+    "note": "Revisits U0-U3_L02 time nouns and particles with the four polite verb tenses."
+  },
+  "quality": {
+    "overall_confidence": "high",
+    "assumptions": [
+      "U3_L03.kanji adds 0 kanji (cumulative 53 kanji). Untaught kanji 起, 寝, 働, 勉, 強, 終 are written in kana.",
+      "Time particle に is deferred to U3_L04 per curriculum order."
+    ],
+    "uncertain_items": [],
+    "for_japanese_speaker": [
+      "Verify naturalness of the 4-line work/rest dialogue."
+    ],
+    "for_burmese_reader": [
+      "Review Burmese explanations for the 4 polite verb forms."
+    ]
+  }
+}

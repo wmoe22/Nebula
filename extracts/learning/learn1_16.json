@@ -1,0 +1,644 @@
+{
+  "book": "learn1",
+  "lesson": 16,
+  "source_chunks": [
+    "batch8.md"
+  ],
+  "function": "Chain events in time order, combine descriptive predicates, specify a prior step before a second action, describe traits of a topic, and ask for routes or methods.",
+  "grammar": [
+    {
+      "pattern": "V1て、V2て、V3",
+      "use": "Sequences multiple actions from first to last, leaving the final verb to carry the sentence's tense.",
+      "tag": "te_form_verb_chaining",
+      "prerequisites": [
+        "verb_groups_and_te_form_conjugation"
+      ],
+      "common_confusions": [
+        "Conjugating intermediate verbs into past tense instead of keeping them in the te-form",
+        "Reordering events out of chronological sequence"
+      ]
+    },
+    {
+      "pattern": "い-Adj（〜くて）、/ な-Adj（〜で）、/ Noun で、〜",
+      "use": "Joins compatible descriptive predicates in one clause using -kute for i-adjectives and de for na-adjectives or nouns.",
+      "tag": "adjective_and_noun_clause_linking",
+      "prerequisites": [
+        "adjective_predicate_nonpast"
+      ],
+      "common_confusions": [
+        "Attaching で to i-adjectives instead of replacing い with くて",
+        "Chaining opposing positive and negative traits with くて instead of contrastive が"
+      ]
+    },
+    {
+      "pattern": "V1て から、V2",
+      "use": "Highlights that the second event happens only after the first event finishes, with V2 setting the tense.",
+      "tag": "sequential_precondition_te_kara",
+      "prerequisites": [
+        "te_form_verb_chaining"
+      ],
+      "common_confusions": [
+        "Putting V1 into the past ta-form before から",
+        "Stacking multiple てから clauses in the same sentence"
+      ]
+    },
+    {
+      "pattern": "Noun1 は Noun2 が Adjective",
+      "use": "Highlights a specific body part or trait of a broader topic noun using は for the whole and が for the attribute.",
+      "tag": "topic_wa_attribute_ga_adjective",
+      "prerequisites": [
+        "adjective_predicate_nonpast"
+      ],
+      "common_confusions": [
+        "Using の instead of は after the owner noun in a full predicate sentence",
+        "Marking the attribute noun with は instead of が"
+      ]
+    },
+    {
+      "pattern": "どうやって",
+      "use": "Inquires about the steps, technique, or transit path needed to accomplish something.",
+      "tag": "interrogative_method_douyatte",
+      "prerequisites": [
+        "te_form_verb_chaining"
+      ],
+      "common_confusions": [
+        "Using どう without やって when asking for step-by-step directions"
+      ]
+    },
+    {
+      "pattern": "どの Noun",
+      "use": "Asks which specific item out of three or more options is meant while directly modifying a noun.",
+      "tag": "interrogative_determiner_dono_noun",
+      "prerequisites": [],
+      "common_confusions": [
+        "Using standalone pronoun どれ directly before a noun instead of どの"
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "ja": "乗ります［電車に〜］",
+      "reading": "のります［でんしゃに〜］",
+      "my": "[ရထား] စီးသည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "降ります［電車を〜］",
+      "reading": "おります［でんしゃを〜］",
+      "my": "[ရထားပေါ်မှ] ဆင်းသည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "乗り換えます",
+      "reading": "のりかえます",
+      "my": "(ယာဉ်) ပြောင်းစီးသည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "浴びます［シャワーを〜］",
+      "reading": "あびます［シャワーを〜］",
+      "my": "[ရေပန်း] ချိုးသည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "入れます",
+      "reading": "いれます",
+      "my": "ထည့်သည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "出します",
+      "reading": "だします",
+      "my": "ထုတ်သည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "入ります［大学に〜］",
+      "reading": "はいります［だいがくに〜］",
+      "my": "[တက္ကသိုလ်] ဝင်သည် (တက်ရောက်သည်)",
+      "pos": "verb"
+    },
+    {
+      "ja": "出ます［大学を〜］",
+      "reading": "でます［だいがくを〜］",
+      "my": "[တက္ကသိုလ်မှ] ဘွဲ့ရသည် / ထွက်သည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "やめます［会社を〜］",
+      "reading": "やめます［かいしゃを〜］",
+      "my": "[အလုပ်/ကုမ္ပဏီ] ထွက်သည်၊ ရပ်နားသည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "押します",
+      "reading": "おします",
+      "my": "နှိပ်သည်၊ တွန်းသည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "若い",
+      "reading": "わかい",
+      "my": "ငယ်ရွယ်သော",
+      "pos": "adj"
+    },
+    {
+      "ja": "長い",
+      "reading": "ながい",
+      "my": "ရှည်လျားသော",
+      "pos": "adj"
+    },
+    {
+      "ja": "短い",
+      "reading": "みじかい",
+      "my": "တိုတောင်းသော",
+      "pos": "adj"
+    },
+    {
+      "ja": "明るい",
+      "reading": "あかるい",
+      "my": "လင်းထိန်သော၊ သွက်လက်ရွှင်လန်းသော",
+      "pos": "adj"
+    },
+    {
+      "ja": "暗い",
+      "reading": "くらい",
+      "my": "မှောင်မိုက်သော",
+      "pos": "adj"
+    },
+    {
+      "ja": "背が高い",
+      "reading": "せがたかい",
+      "my": "အရပ်မြင့်သော",
+      "pos": "other"
+    },
+    {
+      "ja": "頭がいい",
+      "reading": "あたまがいい",
+      "my": "ဉာဏ်ကောင်းသော",
+      "pos": "other"
+    },
+    {
+      "ja": "体",
+      "reading": "からだ",
+      "my": "ခန္ဓာကိုယ်",
+      "pos": "noun"
+    },
+    {
+      "ja": "頭",
+      "reading": "あたま",
+      "my": "ဦးခေါင်း",
+      "pos": "noun"
+    },
+    {
+      "ja": "髪",
+      "reading": "かみ",
+      "my": "ဆံပင်",
+      "pos": "noun"
+    },
+    {
+      "ja": "顔",
+      "reading": "かお",
+      "my": "မျက်နှာ",
+      "pos": "noun"
+    },
+    {
+      "ja": "目",
+      "reading": "め",
+      "my": "မျက်လုံး",
+      "pos": "noun"
+    },
+    {
+      "ja": "耳",
+      "reading": "みみ",
+      "my": "နားရွက်",
+      "pos": "noun"
+    },
+    {
+      "ja": "口",
+      "reading": "くち",
+      "my": "ပါးစပ်",
+      "pos": "noun"
+    },
+    {
+      "ja": "歯",
+      "reading": "は",
+      "my": "သွား",
+      "pos": "noun"
+    },
+    {
+      "ja": "おなか",
+      "reading": "おなか",
+      "my": "ဗိုက်၊ ဝမ်းဗိုက်",
+      "pos": "noun"
+    },
+    {
+      "ja": "足",
+      "reading": "あし",
+      "my": "ခြေထောက်",
+      "pos": "noun"
+    },
+    {
+      "ja": "サービス",
+      "reading": "サービス",
+      "my": "ဝန်ဆောင်မှု (အခမဲ့ဝန်ဆောင်မှု)",
+      "pos": "noun"
+    },
+    {
+      "ja": "ジョギング",
+      "reading": "ジョギング",
+      "my": "ရွရွပြေးခြင်း (Jogging)",
+      "pos": "noun"
+    },
+    {
+      "ja": "シャワー",
+      "reading": "シャワー",
+      "my": "ရေပန်း",
+      "pos": "noun"
+    },
+    {
+      "ja": "緑",
+      "reading": "みどり",
+      "my": "အစိမ်းရောင်၊ စိမ်းလန်းစိုပြည်မှု",
+      "pos": "noun"
+    },
+    {
+      "ja": "［お］寺",
+      "reading": "［お］てら",
+      "my": "ဘုရားကျောင်း (ဗုဒ္ဓဘာသာ)",
+      "pos": "noun"
+    },
+    {
+      "ja": "神社",
+      "reading": "じんじゃ",
+      "my": "ရှင်တိုနတ်ကွန်း",
+      "pos": "noun"
+    },
+    {
+      "ja": "留学生",
+      "reading": "りゅうがくせい",
+      "my": "နိုင်ငံခြားပညာတော်သင်ကျောင်းသား",
+      "pos": "noun"
+    },
+    {
+      "ja": "〜番",
+      "reading": "〜ばん",
+      "my": "နံပါတ်〜",
+      "pos": "counter"
+    },
+    {
+      "ja": "どうやって",
+      "reading": "どうやって",
+      "my": "ဘယ်လိုနည်းနဲ့၊ ဘယ်လိုလုပ်ပြီး",
+      "pos": "other"
+    },
+    {
+      "ja": "どの〜",
+      "reading": "どの〜",
+      "my": "ဘယ်〜လဲ (သုံးခုနှင့်အထက်ထဲမှ)",
+      "pos": "other"
+    },
+    {
+      "ja": "［いいえ、］まだまだです",
+      "reading": "［いいえ、］まだまだです",
+      "my": "[ဟင့်အင်း] အများကြီးလိုပါသေးတယ် (နှိမ့်ချဖြေကြားစကား)",
+      "pos": "other"
+    },
+    {
+      "ja": "お引き出しですか",
+      "reading": "おひきだしですか",
+      "my": "ငွေထုတ်မလို့ပါလားခင်ဗျာ/ရှင်",
+      "pos": "other"
+    },
+    {
+      "ja": "まず",
+      "reading": "まず",
+      "my": "ပထမဦးဆုံး",
+      "pos": "other"
+    },
+    {
+      "ja": "次に",
+      "reading": "つぎに",
+      "my": "နောက်တစ်ဆင့်အနေနဲ့",
+      "pos": "other"
+    },
+    {
+      "ja": "キャッシュカード",
+      "reading": "キャッシュカード",
+      "my": "ငွေထုတ်ကတ် (ATM ကတ်)",
+      "pos": "noun"
+    },
+    {
+      "ja": "暗証番号",
+      "reading": "あんしょうばんごう",
+      "my": "လျှို့ဝှက်နံပါတ် (PIN)",
+      "pos": "noun"
+    },
+    {
+      "ja": "金額",
+      "reading": "きんがく",
+      "my": "ငွေပမာဏ",
+      "pos": "noun"
+    },
+    {
+      "ja": "確認",
+      "reading": "かくにん",
+      "my": "အတည်ပြုစစ်ဆေးခြင်း",
+      "pos": "noun"
+    },
+    {
+      "ja": "ボタン",
+      "reading": "ボタン",
+      "my": "ခလုတ်",
+      "pos": "noun"
+    }
+  ],
+  "kanji": [
+    {
+      "char": "乗",
+      "readings": [
+        "の"
+      ]
+    },
+    {
+      "char": "降",
+      "readings": [
+        "お"
+      ]
+    },
+    {
+      "char": "換",
+      "readings": [
+        "か"
+      ]
+    },
+    {
+      "char": "浴",
+      "readings": [
+        "あ"
+      ]
+    },
+    {
+      "char": "入",
+      "readings": [
+        "い",
+        "はい"
+      ]
+    },
+    {
+      "char": "出",
+      "readings": [
+        "だ",
+        "で"
+      ]
+    },
+    {
+      "char": "押",
+      "readings": [
+        "お"
+      ]
+    },
+    {
+      "char": "若",
+      "readings": [
+        "わか"
+      ]
+    },
+    {
+      "char": "長",
+      "readings": [
+        "なが"
+      ]
+    },
+    {
+      "char": "短",
+      "readings": [
+        "みじか"
+      ]
+    },
+    {
+      "char": "明",
+      "readings": [
+        "あか"
+      ]
+    },
+    {
+      "char": "暗",
+      "readings": [
+        "くら"
+      ]
+    },
+    {
+      "char": "背",
+      "readings": [
+        "せ"
+      ]
+    },
+    {
+      "char": "高",
+      "readings": [
+        "たか"
+      ]
+    },
+    {
+      "char": "頭",
+      "readings": [
+        "あたま"
+      ]
+    },
+    {
+      "char": "体",
+      "readings": [
+        "からだ"
+      ]
+    },
+    {
+      "char": "髪",
+      "readings": [
+        "かみ"
+      ]
+    },
+    {
+      "char": "顔",
+      "readings": [
+        "かお"
+      ]
+    },
+    {
+      "char": "目",
+      "readings": [
+        "め"
+      ]
+    },
+    {
+      "char": "耳",
+      "readings": [
+        "みみ"
+      ]
+    },
+    {
+      "char": "口",
+      "readings": [
+        "くち"
+      ]
+    },
+    {
+      "char": "歯",
+      "readings": [
+        "は"
+      ]
+    },
+    {
+      "char": "足",
+      "readings": [
+        "あし"
+      ]
+    },
+    {
+      "char": "緑",
+      "readings": [
+        "みどり"
+      ]
+    },
+    {
+      "char": "寺",
+      "readings": [
+        "てら"
+      ]
+    },
+    {
+      "char": "神",
+      "readings": [
+        "じん"
+      ]
+    },
+    {
+      "char": "社",
+      "readings": [
+        "じゃ"
+      ]
+    },
+    {
+      "char": "留",
+      "readings": [
+        "りゅう"
+      ]
+    },
+    {
+      "char": "学",
+      "readings": [
+        "がく"
+      ]
+    },
+    {
+      "char": "生",
+      "readings": [
+        "せい"
+      ]
+    },
+    {
+      "char": "番",
+      "readings": [
+        "ばん"
+      ]
+    },
+    {
+      "char": "引",
+      "readings": [
+        "ひ"
+      ]
+    },
+    {
+      "char": "出",
+      "readings": [
+        "だ"
+      ]
+    },
+    {
+      "char": "次",
+      "readings": [
+        "つぎ"
+      ]
+    },
+    {
+      "char": "暗",
+      "readings": [
+        "あん"
+      ]
+    },
+    {
+      "char": "証",
+      "readings": [
+        "しょう"
+      ]
+    },
+    {
+      "char": "番",
+      "readings": [
+        "ばん"
+      ]
+    },
+    {
+      "char": "号",
+      "readings": [
+        "ごう"
+      ]
+    },
+    {
+      "char": "金",
+      "readings": [
+        "きん"
+      ]
+    },
+    {
+      "char": "額",
+      "readings": [
+        "がく"
+      ]
+    },
+    {
+      "char": "確",
+      "readings": [
+        "かく"
+      ]
+    },
+    {
+      "char": "認",
+      "readings": [
+        "にん"
+      ]
+    }
+  ],
+  "burmese_terms": [
+    {
+      "concept": "Chaining sequential actions with 〜て",
+      "term_my": "ဆက်တိုက်လုပ်ဆောင်မှုပြ「〜て、〜て」"
+    },
+    {
+      "concept": "Linking adjective/noun predicates (〜くて / 〜で)",
+      "term_my": "နာမဝိသေသန/နာမ် ချိတ်ဆက်ခြင်း「〜くて / 〜で」"
+    },
+    {
+      "concept": "Sequential precondition 〜てから (\"after doing ~\")",
+      "term_my": "ပြီးနောက်ပြ「〜てから」"
+    },
+    {
+      "concept": "Double-subject attribute pattern (N1 は N2 が Adj)",
+      "term_my": "ကိုယ်အင်္ဂါ/လက္ခဏာဖော်ပြပုံစံ「N1 は N2 が Adj」"
+    },
+    {
+      "concept": "Asking how/method (どうやって)",
+      "term_my": "နည်းလမ်းမေးမြန်းခြင်း「どうやって」"
+    }
+  ],
+  "teaching_approach": "The lesson extends te-form mastery into clause chaining for verbs, adjectives, and nouns, then applies sequential patterns to ATM instructions, transit transfers, and physical descriptions.",
+  "burmese_difficulty_notes": [
+    "Pairing に with boarding or entering verbs like 乗ります and 入ります while pairing を with exiting verbs like 降ります and 出ます",
+    "Avoiding 〜くて or 〜で when joining contrasting positive and negative evaluations, where が is required",
+    "Keeping V1 in the te-form before から regardless of past tense on the final verb",
+    "Using humble deflection いいえ、まだまだです instead of agreeing directly when praised"
+  ],
+  "beyond_n5": [],
+  "confidence": "high",
+  "notes": "Cleanly structured lesson with 6 grammar points, 46 vocabulary items, and 42 kanji."
+}

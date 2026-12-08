@@ -1,0 +1,576 @@
+{
+  "book": "learn2",
+  "lesson": 3,
+  "source_chunks": [
+    "batch2.md"
+  ],
+  "function": "Talk about daily routines and upcoming plans with polite verbs, specify time, place, and direction, and extend or decline invitations.",
+  "grammar": [
+    {
+      "pattern": "Verb (Dictionary, 〜ます / 〜ません)",
+      "use": "Conjugates ru-verbs, u-verbs, and irregular する/くる into polite affirmative and negative non-past stems.",
+      "tag": "verb_conjugation_present_polite",
+      "prerequisites": [],
+      "common_confusions": [
+        "Treating u-verbs ending in -eru like 帰る as ru-verbs",
+        "Failing to shift the u-vowel to i before adding ます"
+      ]
+    },
+    {
+      "pattern": "Verb 〜ます / 〜ません (Habitual & Future)",
+      "use": "Covers both repeated everyday habits and planned future actions in one non-past tense.",
+      "tag": "verb_present_habitual_future",
+      "prerequisites": [
+        "verb_conjugation_present_polite"
+      ],
+      "common_confusions": [
+        "Expecting a separate future tense form",
+        "Misreading 〜ます as an action happening right now"
+      ]
+    },
+    {
+      "pattern": "Particles を, で, に, へ",
+      "use": "Assigns object (を), activity site (で), time or goal (に), and motion direction (へ) roles.",
+      "tag": "particles_o_de_ni_e",
+      "prerequisites": [
+        "verb_conjugation_present_polite"
+      ],
+      "common_confusions": [
+        "Using に instead of で for where an activity occurs",
+        "Using へ with time nouns instead of movement verbs"
+      ]
+    },
+    {
+      "pattern": "Time Expressions (with/without に)",
+      "use": "Adds に to clock hours and weekdays while leaving relative dates, intervals, and いつ unmarked.",
+      "tag": "time_references_particle_ni",
+      "prerequisites": [
+        "particles_o_de_ni_e"
+      ],
+      "common_confusions": [
+        "Attaching に after 今日, 明日, 毎日, or いつ",
+        "Dropping に after specific days like 日曜日"
+      ]
+    },
+    {
+      "pattern": "〜ませんか",
+      "use": "Invites someone politely via a negative question rather than an informational 〜ますか query.",
+      "tag": "invitation_masenka",
+      "prerequisites": [
+        "verb_conjugation_present_polite"
+      ],
+      "common_confusions": [
+        "Using 〜ますか to invite someone instead of 〜ませんか",
+        "Refusing directly with いいえ instead of softening with ちょっと"
+      ]
+    },
+    {
+      "pattern": "Frequency Adverbs (毎日, よく, ときどき, あまり, ぜんぜん)",
+      "use": "Pairs positive adverbs with 〜ます and negative-polarity あまり or ぜんぜん with 〜ません.",
+      "tag": "frequency_adverbs_polarity",
+      "prerequisites": [
+        "verb_present_habitual_future"
+      ],
+      "common_confusions": [
+        "Using あまり or ぜんぜん with an affirmative verb"
+      ]
+    },
+    {
+      "pattern": "SOV Word Order",
+      "use": "Places particle-marked phrases before the final verb, commonly Topic, Time, Place, Object, then Verb.",
+      "tag": "japanese_word_order_sov",
+      "prerequisites": [
+        "particles_o_de_ni_e"
+      ],
+      "common_confusions": [
+        "Placing the object after the verb like English"
+      ]
+    },
+    {
+      "pattern": "は (Non-Subject Topics)",
+      "use": "Marks times or objects as the sentence topic, replacing を or following time phrases.",
+      "tag": "topic_particle_wa_nonsubject",
+      "prerequisites": [
+        "copula_wa_desu_affirmative",
+        "particles_o_de_ni_e"
+      ],
+      "common_confusions": [
+        "Keeping を alongside は as をは instead of replacing を"
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "ja": "映画",
+      "reading": "えいが",
+      "my": "ရုပ်ရှင်",
+      "pos": "noun"
+    },
+    {
+      "ja": "音楽",
+      "reading": "おんがく",
+      "my": "ဂီတ / သီချင်း",
+      "pos": "noun"
+    },
+    {
+      "ja": "雑誌",
+      "reading": "ざっし",
+      "my": "မဂ္ဂဇင်း",
+      "pos": "noun"
+    },
+    {
+      "ja": "スポーツ",
+      "reading": "スポーツ",
+      "my": "အားကစား",
+      "pos": "noun"
+    },
+    {
+      "ja": "デート",
+      "reading": "デート",
+      "my": "ချိန်းတွေ့ခြင်း (ဒိတ်လုပ်ခြင်း)",
+      "pos": "noun"
+    },
+    {
+      "ja": "テニス",
+      "reading": "テニス",
+      "my": "တင်းနစ်",
+      "pos": "noun"
+    },
+    {
+      "ja": "テレビ",
+      "reading": "テレビ",
+      "my": "တီဗီ (ရုပ်မြင်သံကြား)",
+      "pos": "noun"
+    },
+    {
+      "ja": "アイスクリーム",
+      "reading": "アイスクリーム",
+      "my": "ရေခဲမုန့်",
+      "pos": "noun"
+    },
+    {
+      "ja": "ハンバーガー",
+      "reading": "ハンバーガー",
+      "my": "ဟမ်ဘာဂါ",
+      "pos": "noun"
+    },
+    {
+      "ja": "お酒",
+      "reading": "おさけ",
+      "my": "အရက် / ဂျပန်ဆာကေး",
+      "pos": "noun"
+    },
+    {
+      "ja": "お茶",
+      "reading": "おちゃ",
+      "my": "လက်ဖက်ရည်ကြမ်း (ရေနွေးကြမ်း)",
+      "pos": "noun"
+    },
+    {
+      "ja": "コーヒー",
+      "reading": "コーヒー",
+      "my": "ကော်ဖီ",
+      "pos": "noun"
+    },
+    {
+      "ja": "水",
+      "reading": "みず",
+      "my": "ရေ",
+      "pos": "noun"
+    },
+    {
+      "ja": "朝ご飯",
+      "reading": "あさごはん",
+      "my": "မနက်စာ",
+      "pos": "noun"
+    },
+    {
+      "ja": "昼ご飯",
+      "reading": "ひるごはん",
+      "my": "နေ့လယ်စာ",
+      "pos": "noun"
+    },
+    {
+      "ja": "晩ご飯",
+      "reading": "ばんごはん",
+      "my": "ညစာ",
+      "pos": "noun"
+    },
+    {
+      "ja": "家",
+      "reading": "いえ",
+      "my": "အိမ်",
+      "pos": "noun"
+    },
+    {
+      "ja": "うち",
+      "reading": "うち",
+      "my": "အိမ် / ကျွန်တော်တို့အိမ်",
+      "pos": "noun"
+    },
+    {
+      "ja": "学校",
+      "reading": "がっこう",
+      "my": "ကျောင်း",
+      "pos": "noun"
+    },
+    {
+      "ja": "カフェ",
+      "reading": "カフェ",
+      "my": "ကော်ဖီဆိုင် (ကဖေး)",
+      "pos": "noun"
+    },
+    {
+      "ja": "明日",
+      "reading": "あした",
+      "my": "မနက်ဖြန်",
+      "pos": "noun"
+    },
+    {
+      "ja": "今日",
+      "reading": "きょう",
+      "my": "ဒီနေ့",
+      "pos": "noun"
+    },
+    {
+      "ja": "朝",
+      "reading": "あさ",
+      "my": "မနက်",
+      "pos": "noun"
+    },
+    {
+      "ja": "今晩",
+      "reading": "こんばん",
+      "my": "ဒီည",
+      "pos": "noun"
+    },
+    {
+      "ja": "毎日",
+      "reading": "まいにち",
+      "my": "နေ့တိုင်း",
+      "pos": "noun"
+    },
+    {
+      "ja": "毎晩",
+      "reading": "まいばん",
+      "my": "ညတိုင်း",
+      "pos": "noun"
+    },
+    {
+      "ja": "週末",
+      "reading": "しゅうまつ",
+      "my": "စနေ၊ တနင်္ဂနွေ (ရုံးပိတ်ရက်)",
+      "pos": "noun"
+    },
+    {
+      "ja": "土曜日",
+      "reading": "どようび",
+      "my": "စနေနေ့",
+      "pos": "noun"
+    },
+    {
+      "ja": "日曜日",
+      "reading": "にちようび",
+      "my": "တနင်္ဂနွေနေ့",
+      "pos": "noun"
+    },
+    {
+      "ja": "いつ",
+      "reading": "いつ",
+      "my": "ဘယ်တော့လဲ",
+      "pos": "noun"
+    },
+    {
+      "ja": "〜ごろ",
+      "reading": "〜ごろ",
+      "my": "〜လောက် (အချိန်ခန့်မှန်း)",
+      "pos": "other"
+    },
+    {
+      "ja": "行く",
+      "reading": "いく",
+      "my": "သွားသည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "帰る",
+      "reading": "かえる",
+      "my": "ပြန်သည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "聞く",
+      "reading": "きく",
+      "my": "နားထောင်သည် / ကြားသည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "飲む",
+      "reading": "のむ",
+      "my": "သောက်သည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "話す",
+      "reading": "はなす",
+      "my": "စကားပြောသည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "読む",
+      "reading": "よむ",
+      "my": "စာဖတ်သည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "起きる",
+      "reading": "おきる",
+      "my": "အိပ်ရာထသည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "食べる",
+      "reading": "たべる",
+      "my": "စားသည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "寝る",
+      "reading": "ねる",
+      "my": "အိပ်သည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "見る",
+      "reading": "みる",
+      "my": "ကြည့်သည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "来る",
+      "reading": "くる",
+      "my": "လာသည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "する",
+      "reading": "する",
+      "my": "လုပ်သည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "勉強する",
+      "reading": "べんきょうする",
+      "my": "စာကျက်သည် / လေ့လာသည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "いい",
+      "reading": "いい",
+      "my": "ကောင်းသော",
+      "pos": "adj"
+    },
+    {
+      "ja": "早い",
+      "reading": "はやい",
+      "my": "စောသော / မြန်သော",
+      "pos": "adj"
+    },
+    {
+      "ja": "あまり",
+      "reading": "あまり",
+      "my": "သိပ်ပြီး...မ〜ပါ (အငြင်းနှင့်တွဲသုံး)",
+      "pos": "other"
+    },
+    {
+      "ja": "全然",
+      "reading": "ぜんぜん",
+      "my": "လုံးဝ...မ〜ပါ (အငြင်းနှင့်တွဲသုံး)",
+      "pos": "other"
+    },
+    {
+      "ja": "たいてい",
+      "reading": "たいてい",
+      "my": "များသောအားဖြင့်",
+      "pos": "other"
+    },
+    {
+      "ja": "ちょっと",
+      "reading": "ちょっと",
+      "my": "နည်းနည်း / အဆင်မပြေလို့... (ယဉ်ကျေးစွာငြင်းပယ်ခြင်း)",
+      "pos": "other"
+    },
+    {
+      "ja": "時々",
+      "reading": "ときどき",
+      "my": "တစ်ခါတစ်ရံ",
+      "pos": "other"
+    },
+    {
+      "ja": "よく",
+      "reading": "よく",
+      "my": "မကြာခဏ / ကောင်းကောင်း",
+      "pos": "other"
+    },
+    {
+      "ja": "そうですね",
+      "reading": "そうですね",
+      "my": "ဟုတ်တာပေါ့ / အင်း... စဉ်းစားကြည့်ဦးမယ်",
+      "pos": "other"
+    },
+    {
+      "ja": "でも",
+      "reading": "でも",
+      "my": "ဒါပေမဲ့",
+      "pos": "other"
+    },
+    {
+      "ja": "どうですか",
+      "reading": "どうですか",
+      "my": "ဘယ်လိုလဲ / အဆင်ပြေလား",
+      "pos": "other"
+    },
+    {
+      "ja": "ええ",
+      "reading": "ええ",
+      "my": "ဟုတ်ကဲ့ / အင်း",
+      "pos": "other"
+    }
+  ],
+  "kanji": [
+    {
+      "char": "一",
+      "readings": [
+        "いち"
+      ]
+    },
+    {
+      "char": "二",
+      "readings": [
+        "に"
+      ]
+    },
+    {
+      "char": "三",
+      "readings": [
+        "さん"
+      ]
+    },
+    {
+      "char": "四",
+      "readings": [
+        "よん",
+        "し"
+      ]
+    },
+    {
+      "char": "五",
+      "readings": [
+        "ご"
+      ]
+    },
+    {
+      "char": "六",
+      "readings": [
+        "ろく"
+      ]
+    },
+    {
+      "char": "七",
+      "readings": [
+        "なな",
+        "しち"
+      ]
+    },
+    {
+      "char": "八",
+      "readings": [
+        "はち"
+      ]
+    },
+    {
+      "char": "九",
+      "readings": [
+        "きゅう",
+        "く"
+      ]
+    },
+    {
+      "char": "十",
+      "readings": [
+        "じゅう"
+      ]
+    },
+    {
+      "char": "百",
+      "readings": [
+        "ひゃく"
+      ]
+    },
+    {
+      "char": "千",
+      "readings": [
+        "せん"
+      ]
+    },
+    {
+      "char": "万",
+      "readings": [
+        "まん"
+      ]
+    },
+    {
+      "char": "円",
+      "readings": [
+        "えん"
+      ]
+    },
+    {
+      "char": "時",
+      "readings": [
+        "じ"
+      ]
+    }
+  ],
+  "burmese_terms": [
+    {
+      "concept": "動詞の活用グループ (I・II・III類) / Verb Conjugation Class",
+      "term_my": "ကြိယာအုပ်စု"
+    },
+    {
+      "concept": "辞書形 (じしょけい) / Dictionary Form",
+      "term_my": "အဘိဓာန်ပုံစံ"
+    },
+    {
+      "concept": "非過去形 (ひかこけい) / Non-Past Tense",
+      "term_my": "ပစ္စုပ္ပန်နှင့်အနာဂတ်ကာလ"
+    },
+    {
+      "concept": "目的格助詞「を」 / Direct Object Marker を",
+      "term_my": "ကံပုဒ်ပြဝါစင်္ဂ"
+    },
+    {
+      "concept": "場所の格助詞「で」 / Action Location Marker で",
+      "term_my": "ပြုလုပ်ရာနေရာပြဝါစင်္ဂ"
+    },
+    {
+      "concept": "方向・時間の格助詞「に／へ」 / Goal & Time Marker に／へ",
+      "term_my": "ဦးတည်ရာနှင့်အချိန်ပြဝါစင်္ဂ"
+    },
+    {
+      "concept": "頻度の副詞 (ひんどのふくし) / Frequency Adverb",
+      "term_my": "ကြိမ်နှုန်းပြကြိယာဝိသေသန"
+    }
+  ],
+  "teaching_approach": "Transitions from noun equations to verb predicates by teaching the three verb classes and polite 〜ます stems alongside core case particles and social invitations.",
+  "burmese_difficulty_notes": [
+    "Recognizing that 帰る conjugates as an u-verb (帰ります) despite its -eru ending",
+    "Separating に for movement goals from で for activity locations",
+    "Anchoring 来る exclusively to motion toward the speaker rather than the listener's spot",
+    "Softening refusals with 〜はちょっと instead of answering with a blunt いいえ",
+    "Requiring negative verb endings after あまり and ぜんぜん just as in Burmese"
+  ],
+  "beyond_n5": [],
+  "confidence": "high",
+  "notes": "First lesson introducing kanji (15 characters for numbers, yen, and hour). Contains 8 grammar points, 56 vocabulary items, and 7 Burmese grammatical terms."
+}

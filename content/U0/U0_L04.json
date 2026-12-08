@@ -1,0 +1,413 @@
+{
+  "unit_id": "U0",
+  "lesson_id": "U0_L04",
+  "title_ja": "拗音・促音・長音・助詞",
+  "title_my": "ပေါင်းစပ်သံ၊ အသံရပ်၊ သရရှည်နှင့် ဝိဘတ်အသံထွက်",
+  "can_do": {
+    "en": "Decode contracted yoon, double consonant small tsu, long vowels, and particle readings (wa, o, e).",
+    "my": "ပေါင်းစပ်သံ (拗音)၊ အသံရပ် っ (促音)၊ သရရှည် (長音) နှင့် ဝိဘတ် (は・を・へ) များ၏ အသံထွက်ကို မှန်ကန်စွာ ဖတ်နိုင်မည်။"
+  },
+  "vocab": [
+    {
+      "theme": "Time",
+      "ja": "きょう",
+      "kanji": null,
+      "reading": "きょう",
+      "my": "ဒီနေ့",
+      "pos": "noun",
+      "example": {
+        "ja": "きょう は えいが。",
+        "reading": "きょう は えいが。",
+        "my": "ဒီနေ့က ရုပ်ရှင်ပါ။"
+      },
+      "confidence": "medium",
+      "review_note": "Copula not yet taught in U0; check naturalness of minimal phrase."
+    },
+    {
+      "theme": "Time",
+      "ja": "きょねん",
+      "kanji": null,
+      "reading": "きょねん",
+      "my": "မနှစ်က",
+      "pos": "noun",
+      "example": {
+        "ja": "きょねん は さくら。",
+        "reading": "きょねん は さくら。",
+        "my": "မနှစ်က ချယ်ရီပန်းပါ။"
+      },
+      "confidence": "medium",
+      "review_note": "Copula not yet taught in U0; check naturalness of minimal phrase."
+    },
+    {
+      "theme": "Places & People",
+      "ja": "がっこう",
+      "kanji": null,
+      "reading": "がっこう",
+      "my": "ကျောင်း",
+      "pos": "noun",
+      "example": {
+        "ja": "きょう は がっこう へ。",
+        "reading": "きょう は がっこう へ。",
+        "my": "ဒီနေ့ ကျောင်းကိုပါ။"
+      },
+      "confidence": "high"
+    },
+    {
+      "theme": "Places & People",
+      "ja": "びょういん",
+      "kanji": null,
+      "reading": "びょういん",
+      "my": "ဆေးရုံ",
+      "pos": "noun",
+      "example": {
+        "ja": "はは は びょういん へ。",
+        "reading": "はは は びょういん へ。",
+        "my": "အမေက ဆေးရုံကိုပါ။"
+      },
+      "confidence": "high"
+    },
+    {
+      "theme": "Places & People",
+      "ja": "せんせい",
+      "kanji": null,
+      "reading": "せんせい",
+      "my": "ဆရာ/ဆရာမ / ဆရာဝန် (ဆေးရုံတွင် ဆရာဝန်ကိုခေါ်ဝေါ်ရာ၌သုံး)",
+      "pos": "noun",
+      "example": {
+        "ja": "せんせい は がっこう。",
+        "reading": "せんせい は がっこう。",
+        "my": "ဆရာက ကျောင်းမှာပါ။"
+      },
+      "confidence": "medium",
+      "review_note": "Copula not yet taught in U0; check naturalness of minimal phrase."
+    },
+    {
+      "theme": "Places & People",
+      "ja": "おとうさん",
+      "kanji": null,
+      "reading": "おとうさん",
+      "my": "(သူတစ်ပါး၏) အဖေ၊ အဖေ (ခေါ်ဝေါ်ရာတွင်သုံး)",
+      "pos": "noun",
+      "example": {
+        "ja": "おとうさん は げんき。",
+        "reading": "おとうさん は げんき。",
+        "my": "အဖေက ကျန်းမာပါတယ်။"
+      },
+      "confidence": "high"
+    },
+    {
+      "theme": "Places & People",
+      "ja": "おかあさん",
+      "kanji": null,
+      "reading": "おかあさん",
+      "my": "(သူတစ်ပါး၏) အမေ၊ အမေ (ခေါ်ဝေါ်ရာတွင်သုံး)",
+      "pos": "noun",
+      "example": {
+        "ja": "おかあさん は がっこう へ。",
+        "reading": "おかあさん は がっこう へ。",
+        "my": "အမေက ကျောင်းကိုပါ။"
+      },
+      "confidence": "high"
+    },
+    {
+      "theme": "Everyday Objects",
+      "ja": "しゃしん",
+      "kanji": null,
+      "reading": "しゃしん",
+      "my": "ဓာတ်ပုံ",
+      "pos": "noun",
+      "example": {
+        "ja": "しゃしん！",
+        "reading": "しゃしん！",
+        "my": "ဓာတ်ပုံပါ။"
+      },
+      "confidence": "medium",
+      "review_note": "Minimal phrase without copula/location particle に."
+    },
+    {
+      "theme": "Everyday Objects",
+      "ja": "きって",
+      "kanji": null,
+      "reading": "きって",
+      "my": "တံဆိပ်ခေါင်း",
+      "pos": "noun",
+      "example": {
+        "ja": "てがみ、きって。",
+        "reading": "てがみ、きって。",
+        "my": "စာနဲ့ တံဆိပ်ခေါင်း။"
+      },
+      "confidence": "high"
+    },
+    {
+      "theme": "Everyday Objects",
+      "ja": "ざっし",
+      "kanji": null,
+      "reading": "ざっし",
+      "my": "မဂ္ဂဇင်း",
+      "pos": "noun",
+      "example": {
+        "ja": "ざっし、ほん。",
+        "reading": "ざっし、ほん。",
+        "my": "မဂ္ဂဇင်းနဲ့ စာအုပ်။"
+      },
+      "confidence": "medium",
+      "review_note": "Minimal phrase without copula/location particle に."
+    }
+  ],
+  "grammar": [],
+  "script_points": [
+    {
+      "target": "きゃきゅきょ",
+      "pattern": "きゃ (kya) ・ きゅ (kyu) ・ きょ (kyo)",
+      "explanation_my": "「き」 နှင့် အရွယ်သေးသော 「ゃ・ゅ・ょ」 ကို တွဲရေးလျှင် နှစ်သံမဟုတ်ဘဲ တစ်သံတည်း (၁) ချက်စာအဖြစ် ပေါင်းစပ်ဖတ်ရသည်။ ဥပမာ 「きょう」 သည် 「き・よ・う」 (၃) ချက်မဟုတ်ဘဲ 「きょ・う」 (၂) ချက်ဖြစ်သည်။",
+      "examples": [
+        {
+          "ja": "きょう",
+          "reading": "きょう",
+          "my": "ဒီနေ့"
+        },
+        {
+          "ja": "きょねん",
+          "reading": "きょねん",
+          "my": "မနှစ်က"
+        },
+        {
+          "ja": "びょういん",
+          "reading": "びょういん",
+          "my": "ဆေးရုံ"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "「きょねん」 ကို 「き・よ・ね・ん」 ဟု 「き」 နှင့် 「よ」 ခွဲဖတ်ခြင်း",
+          "right": "「きょ」 ကို တစ်သံတည်း 「ကျို」 ဟု ပေါင်းစပ်ဖတ်ခြင်း",
+          "why": "「ゃ・ゅ・ょ」 သေးသေးလေးဖြစ်နေလျှင် ရှေ့စာလုံးနှင့် ပေါင်း၍ တစ်စည်းချက်တည်း ဖတ်ရသည်။"
+        }
+      ],
+      "memory_hook": "စာလုံးသေး 「ゃ・ゅ・ょ」 က ရှေ့စာလုံးနှင့် ပေါင်းပြီး တစ်သံတည်း ဖြစ်သွားသည်ဟု မှတ်ပါ။",
+      "confidence": "high"
+    },
+    {
+      "target": "しゃしゅしょ",
+      "pattern": "しゃ (sha) ・ しゅ (shu) ・ しょ (sho)",
+      "explanation_my": "「し」 နှင့် 「ゃ・ゅ・ょ」 သေးပေါင်းလျှင် 「sha・shu・sho」 (ရှ・ရှု・ရှို) အသံဖြစ်သည်။ 「し」 တွင် 'y' အသံထပ်မထည့်ဘဲ ညင်သာစွာ ထွက်ပါ။",
+      "examples": [
+        {
+          "ja": "しゃしん",
+          "reading": "しゃしん",
+          "my": "ဓာတ်ပုံ"
+        },
+        {
+          "ja": "しゅくだい",
+          "reading": "しゅくだい",
+          "my": "အိမ်စာ (စာဖတ်လေ့ကျင့်ရန် စကားလုံး)",
+          "script_drill_only": true
+        },
+        {
+          "ja": "しょくどう",
+          "reading": "しょくどう",
+          "my": "ထမင်းစားခန်း (စာဖတ်လေ့ကျင့်ရန် စကားလုံး)",
+          "script_drill_only": true
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "「しゃしん」 ကို 「し・や・し・ん」 ဟု ခွဲဖတ်ခြင်း",
+          "right": "「しゃ・し・ん」 (၃) ချက်ဖြင့် 「ရှရှင်း」 ဟု ဖတ်ခြင်း",
+          "why": "「ゃ」 သေးနှင့် 「や」 အကြီး အရွယ်အစားကို ခွဲခြားဖတ်ရမည်။"
+        }
+      ],
+      "memory_hook": "し + ゃゅょ = ရှာ၊ ရှု၊ ရှို။",
+      "confidence": "high"
+    },
+    {
+      "target": "ちゃちゅちょ",
+      "pattern": "ちゃ (cha) ・ ちゅ (chu) ・ ちょ (cho)",
+      "explanation_my": "「ち」 နှင့် 「ゃ・ゅ・ょ」 သေးပေါင်းလျှင် 「cha・chu・cho」 (ချ・ချု・ချို) အသံဖြစ်သည်။ မြန်မာ 「ချ」 အသံနှင့် နီးစပ်သော်လည်း ပိုတိုတောင်းသည်။",
+      "examples": [
+        {
+          "ja": "おちゃ",
+          "reading": "おちゃ",
+          "my": "လက်ဖက်ရည် (စာဖတ်လေ့ကျင့်ရန် စကားလုံး)",
+          "script_drill_only": true
+        },
+        {
+          "ja": "ちゅうい",
+          "reading": "ちゅうい",
+          "my": "သတိ (စာဖတ်လေ့ကျင့်ရန် စကားလုံး)",
+          "script_drill_only": true
+        },
+        {
+          "ja": "ちょきん",
+          "reading": "ちょきん",
+          "my": "ငွေစုခြင်း (စာဖတ်လေ့ကျင့်ရန် စကားလုံး)",
+          "script_drill_only": true
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "「おちゃ」 ကို 「お・ち・や」 ဟု ခွဲဖတ်ခြင်း",
+          "right": "「お・ちゃ」 ဟု စည်းချက် (၂) ချက်ဖြင့် ဖတ်ခြင်း",
+          "why": "စာလုံးသေး 「ゃ」 သည် သီးခြားစည်းချက်မဟုတ်ဘဲ 「ち」 နှင့် ပေါင်းစပ်သည်။"
+        }
+      ],
+      "memory_hook": "ち + ゃゅょ = ချာ၊ ချု၊ ချို။",
+      "confidence": "high"
+    },
+    {
+      "target": "っ",
+      "pattern": "っ (သေးငယ်သော つ = အသံရပ် / 促音)",
+      "explanation_my": "စာလုံးသေး 「っ」 သည် 「tsu」 ဟု အသံမထွက်ဘဲ နောက်မှလာမည့် ဗျည်းအသံ (k, s, t, p) ရှေ့တွင် စည်းချက် (၁) ချက်စာ ခဏရပ်တန့် (pause) ပေးရသော သင်္ကေတဖြစ်သည်။ မြန်မာစာတွင် အသတ်ပါသကဲ့သို့ အသံကို ဖြတ်တောက်ရပ်တန့်ရသည်။",
+      "examples": [
+        {
+          "ja": "きって",
+          "reading": "きって",
+          "my": "တံဆိပ်ခေါင်း"
+        },
+        {
+          "ja": "ざっし",
+          "reading": "ざっし",
+          "my": "မဂ္ဂဇင်း"
+        },
+        {
+          "ja": "がっこう",
+          "reading": "がっこう",
+          "my": "ကျောင်း"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "「きって」 ကို 「きて」 (လာပါ) ဟု အသံမရပ်ဘဲ ဖတ်ခြင်း",
+          "right": "「き・っ・て」 ဟု 「き」 ပြီးနောက် (၁) ချက်စာ အသံရပ်ပြီးမှ 「て」 ကို ဖတ်ခြင်း",
+          "why": "「っ」 ပါခြင်းနှင့် မပါခြင်းက စကားလုံးအဓိပ္ပာယ်ကို လုံးဝပြောင်းလဲစေသည်။"
+        }
+      ],
+      "memory_hook": "「っ」 သေးလေးတွေ့လျှင် ၁ ချက် ဘရိတ်အုပ် (brake) ပြီးမှ နောက်စာလုံးကို ထွက်ပါ။",
+      "confidence": "high"
+    },
+    {
+      "target": "長音",
+      "pattern": "သရရှည် (あ+あ、い+い、う+う、え+い、お+う)",
+      "explanation_my": "ဂျပန်စာတွင် သရကို (၂) ချက်စာ ဆွဲဖတ်ရသော သရရှည်များရှိသည်။ အထူးသဖြင့် 「お+う」 (ဥပမာ がっこう、おとうさん) ကို 「o-u」 ဟု မဖတ်ဘဲ 「ō」 (အို) ဟု ဆွဲဖတ်ရပြီး 「え+い」 (ဥပမာ せんせい) ကို 「ē」 (အေး) ဟု ဆွဲဖတ်လေ့ရှိသည်။",
+      "examples": [
+        {
+          "ja": "がっこう",
+          "reading": "がっこう",
+          "my": "ကျောင်း"
+        },
+        {
+          "ja": "おとうさん",
+          "reading": "おとうさん",
+          "my": "အဖေ"
+        },
+        {
+          "ja": "おかあさん",
+          "reading": "おかあさん",
+          "my": "အမေ"
+        },
+        {
+          "ja": "せんせい",
+          "reading": "せんせい",
+          "my": "ဆရာ/ဆရာမ"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "「おとうさん」 ကို 「お・と・う・さ・ん」 ဟု 「う」 အသံထွက်ဖတ်ခြင်း",
+          "right": "「お・とー・さ・ん」 ဟု 「と」 ကို (၂) ချက်စာ ဆွဲဖတ်ခြင်း",
+          "why": "「お」 အတန်းနောက်မှ 「う」 လိုက်လျှင် သရရှည် 「ō」 ဖြစ်သွားသောကြောင့် ဖြစ်သည်။"
+        }
+      ],
+      "memory_hook": "「お+う → ō」 နှင့် 「え+い → ē」 သည် စည်းချက် (၂) ချက်ဆွဲဖတ်ရသော အတွဲများဖြစ်သည်။",
+      "confidence": "high"
+    },
+    {
+      "target": "は(wa)・を(o)・へ(e)",
+      "pattern": "ဝိဘတ် (particle) အဖြစ် は (wa) ・ を (o) ・ へ (e)",
+      "explanation_my": "ဝါကျတစ်ကြောင်းတွင် စကားလုံးများကို ဆက်ပေးသော ဝိဘတ် (particle) အဖြစ် သုံးသောအခါ 「は」 ကို 「wa」 ဟုလည်းကောင်း၊ 「を」 ကို 「o」 ဟုလည်းကောင်း၊ 「へ」 ကို 「e」 ဟုလည်းကောင်း ဖတ်ရသည်။",
+      "examples": [
+        {
+          "ja": "わたし は ごはん を。",
+          "reading": "わたし は ごはん を。",
+          "my": "ကျွန်တော်က ထမင်းကို (စားမယ်)။"
+        },
+        {
+          "ja": "ともだち は びょういん へ。",
+          "reading": "ともだち は びょういん へ。",
+          "my": "သူငယ်ချင်းက ဆေးရုံကို (သွားတယ်)။"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "「わたし は」 ကို 「わたし ha」 ဟု ဖတ်ခြင်း",
+          "right": "「わたし wa」 ဟု ဖတ်ခြင်း",
+          "why": "စကားလုံးထဲတွင် (ဥပမာ はな) 「ha」 ဖြစ်သော်လည်း အကြောင်းအရာပြ ဝိဘတ်အဖြစ်သုံးလျှင် အမြဲ 「wa」 ဟု ဖတ်ရသည်။"
+        }
+      ],
+      "memory_hook": "ဝိဘတ် (particle) ၃ ခု「は・を・へ」 ကို 「wa・o・e」 ဟု တွဲမှတ်ပါ။",
+      "confidence": "high"
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Kyaw",
+      "ja": "きょう は がっこう へ？",
+      "reading": "きょう は がっこう へ？",
+      "my": "ဒီနေ့ ကျောင်းသွားမှာလား။"
+    },
+    {
+      "speaker": "Mya",
+      "ja": "いいえ、びょういん へ。おかあさん、げんき。",
+      "reading": "いいえ、びょういん へ。おかあさん、げんき。",
+      "my": "ဟင့်အင်း၊ ဆေးရုံကိုပါ။ အမေက ကျန်းမာပါတယ်။"
+    },
+    {
+      "speaker": "Kyaw",
+      "ja": "せんせい は？",
+      "reading": "せんせい は？",
+      "my": "ဆရာကရော။"
+    },
+    {
+      "speaker": "Mya",
+      "ja": "せんせい は きょう、えいが。",
+      "reading": "せんせい は きょう、えいが。",
+      "my": "ဆရာက ဒီနေ့ ရုပ်ရှင်ပါ။"
+    }
+  ],
+  "exam_note": "JLPT N5 ဝေါဟာရနှင့် စာဖတ်မှုအပိုင်းတွင် 「っ」 (きって vs きて) နှင့် သရရှည် (びょういん vs びょいん) မှားဖတ်မိပါက အမှတ်ဆုံးရှုံးနိုင်သဖြင့် စည်းချက်အရေအတွက်ကို သတိထားပါ။",
+  "review_hooks": {
+    "grammar_tags": [],
+    "vocab": [
+      "えいが",
+      "さくら",
+      "はは",
+      "げんき",
+      "かばん",
+      "てがみ",
+      "いす",
+      "うえ",
+      "いいえ",
+      "わたし",
+      "ごはん",
+      "ともだち"
+    ],
+    "note": "Revisits U0_L01-L03 Hiragana and vocabulary inside yoon, sokuon, long-vowel, and particle-reading phrases."
+  },
+  "quality": {
+    "overall_confidence": "medium",
+    "assumptions": [
+      "U0_L04 has grammar_tags: [] and kanji: [] in lessons.json.",
+      "script_points[].examples includes decodable kana-only phonetic drill words (しゅくだい, しょくどう, おちゃ, ちゅうい, ちょきん) composed strictly of taught U0_L01-U0_L04 characters.",
+      "Particles は, を, へ are taught as script_targets in U0_L04 and used in phrases without verbs/copula."
+    ],
+    "uncertain_items": [
+      "Naturalness of elliptic particle phrases like 'わたし は ごはん を。' without verbs."
+    ],
+    "for_japanese_speaker": [
+      "Verify whether elliptic particle phrases like 'きょう は がっこう へ？' and 'わたし は ごはん を。' are acceptable for script-only reading practice."
+    ],
+    "for_burmese_reader": [
+      "Review Burmese explanations for っ (sokuon) and 長音 (long vowels) for clarity."
+    ]
+  }
+}

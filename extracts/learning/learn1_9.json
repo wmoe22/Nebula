@@ -1,0 +1,657 @@
+{
+  "book": "learn1",
+  "lesson": 9,
+  "source_chunks": [
+    "batch5.md"
+  ],
+  "function": "State personal tastes, skills, comprehension, and possessions with が, grade actions or states by degree and amount, and explain reasons with から.",
+  "grammar": [
+    {
+      "pattern": "Noun が あります / わかります",
+      "use": "Marks an owned object, scheduled commitment, or understood subject with が.",
+      "tag": "stative_verbs_arimasu_wakarimasu_ga",
+      "prerequisites": [
+        "noun_copula_affirmative"
+      ],
+      "common_confusions": [
+        "Marking the understood or possessed noun with を instead of が",
+        "Using あります for living people or animals"
+      ]
+    },
+    {
+      "pattern": "Noun が 好きです / 嫌いです / 上手です / 下手です",
+      "use": "Identifies the target of fondness, dislike, or skill using the particle が.",
+      "tag": "adjectives_of_preference_ability_ga",
+      "prerequisites": [
+        "adjective_predicates_i_and_na"
+      ],
+      "common_confusions": [
+        "Using を before 好き or 上手 as if they were transitive verbs",
+        "Applying 上手です to describe one's own ability"
+      ]
+    },
+    {
+      "pattern": "どんな Noun",
+      "use": "Requests a specific subtype or genre when asking about tastes or interests.",
+      "tag": "interrogative_donna_noun_preference",
+      "prerequisites": [
+        "asking_characteristics_donna_noun"
+      ],
+      "common_confusions": [
+        "Substituting 何の for どんな when asking about stylistic categories"
+      ]
+    },
+    {
+      "pattern": "よく / だいたい / たくさん / 少し / あまり / 全然",
+      "use": "Scales how well, how often, or how much something happens, locking あまり and 全然 to negatives.",
+      "tag": "adverbs_of_degree_and_quantity",
+      "prerequisites": [
+        "degree_adverbs_totemo_amari"
+      ],
+      "common_confusions": [
+        "Using よく or たくさん with negative predicates",
+        "Using 全然 with an affirmative predicate"
+      ]
+    },
+    {
+      "pattern": "Sentence1 から、Sentence2",
+      "use": "Places a cause or motive before から to explain the outcome in the main clause.",
+      "tag": "causal_conjunction_kara",
+      "prerequisites": [
+        "stative_verbs_arimasu_wakarimasu_ga"
+      ],
+      "common_confusions": [
+        "Putting から at the start of the reason clause like English because",
+        "Omitting です before から when speaking politely"
+      ]
+    },
+    {
+      "pattern": "どうして",
+      "use": "Asks for the motive or cause behind an event, expecting a から reply.",
+      "tag": "interrogative_reason_doushite",
+      "prerequisites": [
+        "causal_conjunction_kara",
+        "question_particle_ka"
+      ],
+      "common_confusions": [
+        "Replying to どうして without ending the explanation in からです or から"
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "ja": "わかります",
+      "reading": "わかります",
+      "my": "နားလည်သည်၊ သိသည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "あります",
+      "reading": "あります",
+      "my": "ရှိသည် (သက်မဲ့အရာများ/အချိန်/ကိစ္စ)",
+      "pos": "verb"
+    },
+    {
+      "ja": "好き［な］",
+      "reading": "すき［な］",
+      "my": "ကြိုက်နှစ်သက်သော",
+      "pos": "adj"
+    },
+    {
+      "ja": "嫌い［な］",
+      "reading": "きらい［な］",
+      "my": "မုန်းသော၊ မကြိုက်သော",
+      "pos": "adj"
+    },
+    {
+      "ja": "上手［な］",
+      "reading": "じょうず［な］",
+      "my": "တော်သော၊ ကျွမ်းကျင်သော",
+      "pos": "adj"
+    },
+    {
+      "ja": "下手［な］",
+      "reading": "へた［な］",
+      "my": "ညံ့သော၊ မကျွမ်းကျင်သော",
+      "pos": "adj"
+    },
+    {
+      "ja": "料理",
+      "reading": "りょうり",
+      "my": "ဟင်းလျာ၊ ချက်ပြုတ်ခြင်း",
+      "pos": "noun"
+    },
+    {
+      "ja": "飲み物",
+      "reading": "のみもの",
+      "my": "သောက်စရာ",
+      "pos": "noun"
+    },
+    {
+      "ja": "スポーツ",
+      "reading": "スポーツ",
+      "my": "အားကစား",
+      "pos": "noun"
+    },
+    {
+      "ja": "野球",
+      "reading": "やきゅう",
+      "my": "ဘေ့စ်ဘောကစားနည်း",
+      "pos": "noun"
+    },
+    {
+      "ja": "ダンス",
+      "reading": "ダンス",
+      "my": "အက",
+      "pos": "noun"
+    },
+    {
+      "ja": "音楽",
+      "reading": "おんがく",
+      "my": "ဂီတ",
+      "pos": "noun"
+    },
+    {
+      "ja": "歌",
+      "reading": "うた",
+      "my": "သီချင်း",
+      "pos": "noun"
+    },
+    {
+      "ja": "クラシック",
+      "reading": "クラシック",
+      "my": "ဂန္ထဝင်ဂီတ",
+      "pos": "noun"
+    },
+    {
+      "ja": "ジャズ",
+      "reading": "ジャズ",
+      "my": "ဂျက်ဇ်ဂီတ",
+      "pos": "noun"
+    },
+    {
+      "ja": "コンサート",
+      "reading": "コンサート",
+      "my": "တေးဂီတဖျော်ဖြေပွဲ",
+      "pos": "noun"
+    },
+    {
+      "ja": "カラオケ",
+      "reading": "カラオケ",
+      "my": "ကာရာအိုကေ",
+      "pos": "noun"
+    },
+    {
+      "ja": "歌舞伎",
+      "reading": "かぶき",
+      "my": "ကဘုကိပြဇာတ် (ဂျပန်ရိုးရာပြဇာတ်)",
+      "pos": "noun"
+    },
+    {
+      "ja": "絵",
+      "reading": "え",
+      "my": "ပန်းချီကား၊ ပုံ",
+      "pos": "noun"
+    },
+    {
+      "ja": "字",
+      "reading": "じ",
+      "my": "စာလုံး၊ အက္ခရာ",
+      "pos": "noun"
+    },
+    {
+      "ja": "漢字",
+      "reading": "かんじ",
+      "my": "ခန်းဂျီး (တရုတ်စာလုံး)",
+      "pos": "noun"
+    },
+    {
+      "ja": "ひらがな",
+      "reading": "ひらがな",
+      "my": "ဟိရဂန",
+      "pos": "noun"
+    },
+    {
+      "ja": "カタカナ",
+      "reading": "カタカナ",
+      "my": "ခတခန",
+      "pos": "noun"
+    },
+    {
+      "ja": "ローマ字",
+      "reading": "ローマじ",
+      "my": "ရိုမာဂျီ (အင်္ဂလိပ်အက္ခရာဖြင့်ရေးသောဂျပန်စာ)",
+      "pos": "noun"
+    },
+    {
+      "ja": "細かいお金",
+      "reading": "こまかいおかね",
+      "my": "အကြွေစေ့/ငွေအကြွေ",
+      "pos": "noun"
+    },
+    {
+      "ja": "チケット",
+      "reading": "チケット",
+      "my": "လက်မှတ် (ပွဲကြည့်လက်မှတ်)",
+      "pos": "noun"
+    },
+    {
+      "ja": "時間",
+      "reading": "じかん",
+      "my": "အချိန်",
+      "pos": "noun"
+    },
+    {
+      "ja": "用事",
+      "reading": "ようじ",
+      "my": "ကိစ္စ၊ အလုပ်ကိစ္စ",
+      "pos": "noun"
+    },
+    {
+      "ja": "約束",
+      "reading": "やくそく",
+      "my": "ချိန်းဆိုမှု၊ ကတိ",
+      "pos": "noun"
+    },
+    {
+      "ja": "ご主人",
+      "reading": "ごしゅじん",
+      "my": "(သူတစ်ပါး၏) ခင်ပွန်း",
+      "pos": "noun"
+    },
+    {
+      "ja": "夫／主人",
+      "reading": "おっと／しゅじん",
+      "my": "ကျွန်မ၏ ခင်ပွန်း",
+      "pos": "noun"
+    },
+    {
+      "ja": "奥さん",
+      "reading": "おくさん",
+      "my": "(သူတစ်ပါး၏) ဇနီး",
+      "pos": "noun"
+    },
+    {
+      "ja": "妻／家内",
+      "reading": "つま／かない",
+      "my": "ကျွန်တော့် ဇနီး",
+      "pos": "noun"
+    },
+    {
+      "ja": "子ども",
+      "reading": "こども",
+      "my": "ကလေး၊ သားသမီး",
+      "pos": "noun"
+    },
+    {
+      "ja": "よく",
+      "reading": "よく",
+      "my": "ကောင်းကောင်း၊ မကြာခဏ",
+      "pos": "other"
+    },
+    {
+      "ja": "だいたい",
+      "reading": "だいたい",
+      "my": "အကြမ်းဖျင်း၊ အတော်အသင့်",
+      "pos": "other"
+    },
+    {
+      "ja": "たくさん",
+      "reading": "たくさん",
+      "my": "အများကြီး",
+      "pos": "other"
+    },
+    {
+      "ja": "少し",
+      "reading": "すこし",
+      "my": "နည်းနည်း",
+      "pos": "other"
+    },
+    {
+      "ja": "全然",
+      "reading": "ぜんぜん",
+      "my": "လုံးဝ (မ〜ဘူး)",
+      "pos": "other"
+    },
+    {
+      "ja": "早く／速く",
+      "reading": "はやく",
+      "my": "စောစော / မြန်မြန်",
+      "pos": "other"
+    },
+    {
+      "ja": "〜から",
+      "reading": "〜から",
+      "my": "〜သောကြောင့်",
+      "pos": "other"
+    },
+    {
+      "ja": "どうして",
+      "reading": "どうして",
+      "my": "ဘာကြောင့်လဲ",
+      "pos": "other"
+    },
+    {
+      "ja": "残念ですね",
+      "reading": "ざんねんですね",
+      "my": "စိတ်မကောင်းစရာပဲနော်၊ နှမြောစရာပဲနော်",
+      "pos": "other"
+    },
+    {
+      "ja": "すみません",
+      "reading": "すみません",
+      "my": "တောင်းပန်ပါတယ်",
+      "pos": "other"
+    },
+    {
+      "ja": "もしもし",
+      "reading": "もしもし",
+      "my": "ဟယ်လို (ဖုန်းပြောရာတွင်သုံး)",
+      "pos": "other"
+    },
+    {
+      "ja": "ああ",
+      "reading": "ああ",
+      "my": "အော် (နားလည်သဘောပေါက်သည့်အခါသုံး)",
+      "pos": "other"
+    },
+    {
+      "ja": "一緒にいかがですか",
+      "reading": "いっしょにいかがですか",
+      "my": "အတူတူ သွားကြမလား / လုပ်ကြမလား",
+      "pos": "other"
+    },
+    {
+      "ja": "［〜は］ちょっと……",
+      "reading": "［〜は］ちょっと……",
+      "my": "[〜ကတော့] နည်းနည်း... (ယဉ်ကျေးစွာငြင်းပယ်သည့်အသုံး)",
+      "pos": "other"
+    },
+    {
+      "ja": "だめですか",
+      "reading": "だめですか",
+      "my": "မရဘူးလား၊ အဆင်မပြေဘူးလား",
+      "pos": "other"
+    },
+    {
+      "ja": "また今度お願いします",
+      "reading": "またこんどおねがいします",
+      "my": "နောက်တစ်ခေါက်ကျမှပဲ လုပ်ကြတာပေါ့နော်",
+      "pos": "other"
+    }
+  ],
+  "kanji": [
+    {
+      "char": "好",
+      "readings": [
+        "す"
+      ]
+    },
+    {
+      "char": "嫌",
+      "readings": [
+        "きら"
+      ]
+    },
+    {
+      "char": "上",
+      "readings": [
+        "じょう"
+      ]
+    },
+    {
+      "char": "下",
+      "readings": [
+        "へ"
+      ]
+    },
+    {
+      "char": "料",
+      "readings": [
+        "りょう"
+      ]
+    },
+    {
+      "char": "理",
+      "readings": [
+        "り"
+      ]
+    },
+    {
+      "char": "飲",
+      "readings": [
+        "の"
+      ]
+    },
+    {
+      "char": "物",
+      "readings": [
+        "もの"
+      ]
+    },
+    {
+      "char": "野",
+      "readings": [
+        "や"
+      ]
+    },
+    {
+      "char": "球",
+      "readings": [
+        "きゅう"
+      ]
+    },
+    {
+      "char": "音",
+      "readings": [
+        "おん"
+      ]
+    },
+    {
+      "char": "楽",
+      "readings": [
+        "がく"
+      ]
+    },
+    {
+      "char": "歌",
+      "readings": [
+        "うた"
+      ]
+    },
+    {
+      "char": "絵",
+      "readings": [
+        "え"
+      ]
+    },
+    {
+      "char": "字",
+      "readings": [
+        "じ"
+      ]
+    },
+    {
+      "char": "漢",
+      "readings": [
+        "かん"
+      ]
+    },
+    {
+      "char": "細",
+      "readings": [
+        "こま"
+      ]
+    },
+    {
+      "char": "時",
+      "readings": [
+        "じ"
+      ]
+    },
+    {
+      "char": "間",
+      "readings": [
+        "かん"
+      ]
+    },
+    {
+      "char": "用",
+      "readings": [
+        "よう"
+      ]
+    },
+    {
+      "char": "事",
+      "readings": [
+        "じ"
+      ]
+    },
+    {
+      "char": "約",
+      "readings": [
+        "やく"
+      ]
+    },
+    {
+      "char": "束",
+      "readings": [
+        "そく"
+      ]
+    },
+    {
+      "char": "主",
+      "readings": [
+        "しゅ"
+      ]
+    },
+    {
+      "char": "人",
+      "readings": [
+        "じん"
+      ]
+    },
+    {
+      "char": "夫",
+      "readings": [
+        "おっと"
+      ]
+    },
+    {
+      "char": "奥",
+      "readings": [
+        "おく"
+      ]
+    },
+    {
+      "char": "妻",
+      "readings": [
+        "つま"
+      ]
+    },
+    {
+      "char": "家",
+      "readings": [
+        "か"
+      ]
+    },
+    {
+      "char": "内",
+      "readings": [
+        "ない"
+      ]
+    },
+    {
+      "char": "子",
+      "readings": [
+        "こ"
+      ]
+    },
+    {
+      "char": "少",
+      "readings": [
+        "すこ"
+      ]
+    },
+    {
+      "char": "全",
+      "readings": [
+        "ぜん"
+      ]
+    },
+    {
+      "char": "然",
+      "readings": [
+        "ぜん"
+      ]
+    },
+    {
+      "char": "早",
+      "readings": [
+        "はや"
+      ]
+    },
+    {
+      "char": "速",
+      "readings": [
+        "はや"
+      ]
+    },
+    {
+      "char": "残",
+      "readings": [
+        "ざん"
+      ]
+    },
+    {
+      "char": "念",
+      "readings": [
+        "ねん"
+      ]
+    },
+    {
+      "char": "今",
+      "readings": [
+        "こん"
+      ]
+    },
+    {
+      "char": "度",
+      "readings": [
+        "ど"
+      ]
+    }
+  ],
+  "burmese_terms": [
+    {
+      "concept": "Particle が marking targets of preference/ability",
+      "term_my": "နှစ်သက်မှု/ကျွမ်းကျင်မှုပြဝိဘတ်「が」"
+    },
+    {
+      "concept": "Causal conjunction から (\"because\")",
+      "term_my": "အကြောင်းပြချက်ပြစကားဆက်「から」"
+    },
+    {
+      "concept": "Interrogative どうして (\"why\")",
+      "term_my": "အမေးစကားလုံး「どうして」"
+    },
+    {
+      "concept": "Adverbs of degree and quantity",
+      "term_my": "အတိုင်းအတာနှင့်ပမာဏပြကြိယာဝိသေသန"
+    },
+    {
+      "concept": "Soft/indirect refusal (〜はちょっと……)",
+      "term_my": "သွယ်ဝိုက်ငြင်းပယ်ခြင်း「ちょっと……」"
+    }
+  ],
+  "teaching_approach": "The lesson contrasts stative predicates taking が against earlier action verbs taking を, then layers degree adverbs and causal clauses onto the same frames. Polite refusal expressions show how speakers soften rejections in social invitations.",
+  "burmese_difficulty_notes": [
+    "Using を instead of が with 好き, 嫌い, 上手, 下手, わかります, and あります",
+    "Avoiding self-praise with 上手です for personal or family skills",
+    "Keeping あまり and 全然 paired exclusively with negative endings",
+    "Using indirect trailing refusals like ちょっと…… instead of a flat いいえ"
+  ],
+  "beyond_n5": [],
+  "confidence": "high",
+  "notes": "Cleanly structured lesson with 6 grammar points, 50 vocabulary items, and 40 kanji."
+}

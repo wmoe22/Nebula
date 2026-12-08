@@ -1,0 +1,410 @@
+{
+  "book": "learn2",
+  "lesson": 2,
+  "source_chunks": [
+    "batch1.md"
+  ],
+  "function": "Point out objects and places by distance, inquire about prices and ownership, negate noun sentences, and order items in shops.",
+  "grammar": [
+    {
+      "pattern": "これ／それ／あれ／どれ",
+      "use": "Substitutes for nouns by proximity to speaker or listener, with どれ asking which one using が.",
+      "tag": "demonstrative_pronouns_kore_sore_are",
+      "prerequisites": [
+        "copula_wa_desu_affirmative"
+      ],
+      "common_confusions": [
+        "Marking どれ with は instead of が",
+        "Using これ or あれ to point out people"
+      ]
+    },
+    {
+      "pattern": "この／その／あの／どの + Noun",
+      "use": "Modifies an immediately following noun by spatial distance, and is acceptable when referring to people.",
+      "tag": "demonstrative_determiners_kono_sono_ano",
+      "prerequisites": [
+        "demonstrative_pronouns_kore_sore_are"
+      ],
+      "common_confusions": [
+        "Using この or その without a following noun",
+        "Attaching は after どの Noun instead of が"
+      ]
+    },
+    {
+      "pattern": "ここ／そこ／あそこ／どこ",
+      "use": "Identifies locations based on speaker-listener proximity or asks where something is.",
+      "tag": "demonstrative_places_koko_soko_asoko",
+      "prerequisites": [
+        "demonstrative_pronouns_kore_sore_are"
+      ],
+      "common_confusions": [
+        "Confusing そこ (near listener) with あそこ (away from both)",
+        "Using これ instead of ここ for a place"
+      ]
+    },
+    {
+      "pattern": "だれの Noun",
+      "use": "Pairs だれ with の before a noun to ask who owns an item.",
+      "tag": "question_word_dare_no",
+      "prerequisites": [
+        "particle_no_modification"
+      ],
+      "common_confusions": [
+        "Dropping の between だれ and the noun"
+      ]
+    },
+    {
+      "pattern": "Noun も",
+      "use": "Substitutes for は to show that a noun shares the same attribute as an earlier topic.",
+      "tag": "particle_mo_also",
+      "prerequisites": [
+        "copula_wa_desu_affirmative"
+      ],
+      "common_confusions": [
+        "Writing はも together instead of letting も replace は"
+      ]
+    },
+    {
+      "pattern": "Noun じゃないです",
+      "use": "Negates noun statements politely, ranging from casual じゃないです to formal ではありません.",
+      "tag": "copula_ja_nai_desu_negative",
+      "prerequisites": [
+        "copula_wa_desu_affirmative"
+      ],
+      "common_confusions": [
+        "Attaching じゃないです to adjectives like たかい",
+        "Using じゃないです by itself without a noun"
+      ]
+    },
+    {
+      "pattern": "〜ね／〜よ",
+      "use": "Closes a sentence to invite agreement with ね or deliver new or correcting info with よ.",
+      "tag": "sentence_final_particles_ne_yo",
+      "prerequisites": [
+        "copula_wa_desu_affirmative"
+      ],
+      "common_confusions": [
+        "Using よ when seeking shared confirmation",
+        "Overusing ね on purely factual announcements"
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "ja": "これ",
+      "reading": "これ",
+      "my": "ဒီဟာ (ပြောသူအနီး)",
+      "pos": "noun"
+    },
+    {
+      "ja": "それ",
+      "reading": "それ",
+      "my": "အဲဒီဟာ (နားထောင်သူအနီး)",
+      "pos": "noun"
+    },
+    {
+      "ja": "あれ",
+      "reading": "あれ",
+      "my": "ဟိုဟာ (နှစ်ဦးစလုံးနှင့်ဝေး)",
+      "pos": "noun"
+    },
+    {
+      "ja": "どれ",
+      "reading": "どれ",
+      "my": "ဘယ်ဟာလဲ",
+      "pos": "noun"
+    },
+    {
+      "ja": "この",
+      "reading": "この",
+      "my": "ဒီ〜",
+      "pos": "other"
+    },
+    {
+      "ja": "その",
+      "reading": "その",
+      "my": "အဲဒီ〜",
+      "pos": "other"
+    },
+    {
+      "ja": "あの",
+      "reading": "あの",
+      "my": "ဟို〜",
+      "pos": "other"
+    },
+    {
+      "ja": "どの",
+      "reading": "どの",
+      "my": "ဘယ်〜လဲ",
+      "pos": "other"
+    },
+    {
+      "ja": "ここ",
+      "reading": "ここ",
+      "my": "ဒီနေရာ",
+      "pos": "noun"
+    },
+    {
+      "ja": "そこ",
+      "reading": "そこ",
+      "my": "အဲဒီနေရာ",
+      "pos": "noun"
+    },
+    {
+      "ja": "あそこ",
+      "reading": "あそこ",
+      "my": "ဟိုနေရာ",
+      "pos": "noun"
+    },
+    {
+      "ja": "どこ",
+      "reading": "どこ",
+      "my": "ဘယ်နေရာလဲ",
+      "pos": "noun"
+    },
+    {
+      "ja": "だれ",
+      "reading": "だれ",
+      "my": "ဘယ်သူလဲ",
+      "pos": "noun"
+    },
+    {
+      "ja": "おいしい",
+      "reading": "おいしい",
+      "my": "အရသာရှိသော",
+      "pos": "adj"
+    },
+    {
+      "ja": "さかな",
+      "reading": "さかな",
+      "my": "ငါး",
+      "pos": "noun"
+    },
+    {
+      "ja": "とんかつ",
+      "reading": "とんかつ",
+      "my": "ဝက်သားကြော် (ဂျပန်စတိုင်)",
+      "pos": "noun"
+    },
+    {
+      "ja": "にく",
+      "reading": "にく",
+      "my": "အသား",
+      "pos": "noun"
+    },
+    {
+      "ja": "メニュー",
+      "reading": "メニュー",
+      "my": "မီနူး (အစားအသောက်စာရင်း)",
+      "pos": "noun"
+    },
+    {
+      "ja": "やさい",
+      "reading": "やさい",
+      "my": "ဟင်းသီးဟင်းရွက်",
+      "pos": "noun"
+    },
+    {
+      "ja": "かさ",
+      "reading": "かさ",
+      "my": "ထီး",
+      "pos": "noun"
+    },
+    {
+      "ja": "かばん",
+      "reading": "かばん",
+      "my": "အိတ်",
+      "pos": "noun"
+    },
+    {
+      "ja": "くつ",
+      "reading": "くつ",
+      "my": "ဖိနပ်",
+      "pos": "noun"
+    },
+    {
+      "ja": "さいふ",
+      "reading": "さいふ",
+      "my": "ပိုက်ဆံအိတ်",
+      "pos": "noun"
+    },
+    {
+      "ja": "ジーンズ",
+      "reading": "ジーンズ",
+      "my": "ဂျင်းဘောင်းဘီ",
+      "pos": "noun"
+    },
+    {
+      "ja": "じてんしゃ",
+      "reading": "じてんしゃ",
+      "my": "စက်ဘီး",
+      "pos": "noun"
+    },
+    {
+      "ja": "しんぶん",
+      "reading": "しんぶん",
+      "my": "သတင်းစာ",
+      "pos": "noun"
+    },
+    {
+      "ja": "スマホ",
+      "reading": "スマホ",
+      "my": "စမတ်ဖုန်း",
+      "pos": "noun"
+    },
+    {
+      "ja": "Ｔシャツ",
+      "reading": "ティーシャツ",
+      "my": "တီရှပ်",
+      "pos": "noun"
+    },
+    {
+      "ja": "とけい",
+      "reading": "とけい",
+      "my": "နာရီ",
+      "pos": "noun"
+    },
+    {
+      "ja": "ノート",
+      "reading": "ノート",
+      "my": "မှတ်စုစာအုပ်",
+      "pos": "noun"
+    },
+    {
+      "ja": "ペン",
+      "reading": "ペン",
+      "my": "ဘောပင်",
+      "pos": "noun"
+    },
+    {
+      "ja": "ぼうし",
+      "reading": "ぼうし",
+      "my": "ဦးထုပ်",
+      "pos": "noun"
+    },
+    {
+      "ja": "ほん",
+      "reading": "ほん",
+      "my": "စာအုပ်",
+      "pos": "noun"
+    },
+    {
+      "ja": "ぎんこう",
+      "reading": "ぎんこう",
+      "my": "ဘဏ်",
+      "pos": "noun"
+    },
+    {
+      "ja": "コンビニ",
+      "reading": "コンビニ",
+      "my": "စတိုးဆိုင် (၂၄ နာရီဆိုင်)",
+      "pos": "noun"
+    },
+    {
+      "ja": "トイレ",
+      "reading": "トイレ",
+      "my": "အိမ်သာ / သန့်စင်ခန်း",
+      "pos": "noun"
+    },
+    {
+      "ja": "としょかん",
+      "reading": "としょかん",
+      "my": "စာကြည့်တိုက်",
+      "pos": "noun"
+    },
+    {
+      "ja": "ゆうびんきょく",
+      "reading": "ゆうびんきょく",
+      "my": "စာတိုက်",
+      "pos": "noun"
+    },
+    {
+      "ja": "いくら",
+      "reading": "いくら",
+      "my": "ဘယ်လောက်လဲ (ဈေးနှုန်း)",
+      "pos": "noun"
+    },
+    {
+      "ja": "〜えん",
+      "reading": "〜えん",
+      "my": "〜ယန်း (ဂျပန်ငွေကြေး)",
+      "pos": "counter"
+    },
+    {
+      "ja": "たかい",
+      "reading": "たかい",
+      "my": "ဈေးကြီးသော / မြင့်သော",
+      "pos": "adj"
+    },
+    {
+      "ja": "いらっしゃいませ",
+      "reading": "いらっしゃいませ",
+      "my": "ကြိုဆိုပါတယ် (ဆိုင်ရှင်နှုတ်ခွန်းဆက်)",
+      "pos": "other"
+    },
+    {
+      "ja": "（〜を）おねがいします",
+      "reading": "（〜を）おねがいします",
+      "my": "（〜ကို）ပေးပါ / တောင်းဆိုပါတယ်",
+      "pos": "other"
+    },
+    {
+      "ja": "（〜を）ください",
+      "reading": "（〜を）ください",
+      "my": "（〜ကို）ပေးပါ",
+      "pos": "other"
+    },
+    {
+      "ja": "じゃあ",
+      "reading": "じゃあ",
+      "my": "ဒါဆိုရင်",
+      "pos": "other"
+    },
+    {
+      "ja": "どうぞ",
+      "reading": "どうぞ",
+      "my": "ဟုတ်ကဲ့၊ ဒီမှာပါ / သုံးဆောင်ပါ",
+      "pos": "other"
+    },
+    {
+      "ja": "どうも",
+      "reading": "どうも",
+      "my": "ကျေးဇူးတင်ပါတယ်",
+      "pos": "other"
+    }
+  ],
+  "kanji": [],
+  "burmese_terms": [
+    {
+      "concept": "指示代名詞 (しじだいめいし) / Demonstrative Pronoun",
+      "term_my": "ညွှန်းပြနာမ်စား"
+    },
+    {
+      "concept": "連体詞 (れんたいし) / Pre-nominal Demonstrative",
+      "term_my": "နာမ်ရှေ့ညွှန်းပြစကားလုံး"
+    },
+    {
+      "concept": "否定形 (ひていけい) / Negative Form",
+      "term_my": "အငြင်းပုံစံ"
+    },
+    {
+      "concept": "終助詞 (しゅうじょし) / Sentence-Final Particle",
+      "term_my": "ဝါကျအဆုံးသတ်ဝါစင်္ဂ"
+    },
+    {
+      "concept": "係助詞「も」 / Inclusive Particle も",
+      "term_my": "ထပ်တူပြဝါစင်္ဂ"
+    }
+  ],
+  "teaching_approach": "Organizes spatial demonstratives into a unified ko-so-a-do grid across objects, modifiers, and places, then introduces noun negation and shop transactions with large yen numbers.",
+  "burmese_difficulty_notes": [
+    "Using このひと or こちら for people instead of これ or それ",
+    "Restricting じゃないです to nouns only since adjectives require different negative endings",
+    "Pairing interrogatives like どれ and どの with が rather than は",
+    "Grouping large numbers in units of ten thousand (まん) and applying sound shifts on 300, 600, 800, 3000, and 8000",
+    "Distinguishing confirmation-seeking ね from informative よ by matching Burmese sentence-ending nuances"
+  ],
+  "beyond_n5": [],
+  "confidence": "high",
+  "notes": "Script focus: Katakana characters, long vowel mark ー, and foreign loanword spellings; kanji starts in Lesson 3. Contains 7 grammar points, 47 vocabulary items, and 5 Burmese grammatical terms."
+}

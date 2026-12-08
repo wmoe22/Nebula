@@ -1,0 +1,638 @@
+{
+  "book": "learn1",
+  "lesson": 12,
+  "source_chunks": [
+    "batch6.md"
+  ],
+  "function": "Describe past states and weather via past-inflected nouns and adjectives, and compare two or more items.",
+  "grammar": [
+    {
+      "pattern": "Noun / な-Adjective でした / じゃ（では）ありませんでした",
+      "use": "Forms polite past affirmative and negative predicates for nouns and na-adjectives.",
+      "tag": "past_tense_noun_and_na_adjective",
+      "prerequisites": [
+        "noun_copula_affirmative",
+        "noun_copula_negative"
+      ],
+      "common_confusions": [
+        "Using かったです on na-adjectives instead of でした"
+      ]
+    },
+    {
+      "pattern": "い-Adjective（〜い → 〜かったです / 〜くなかったです）",
+      "use": "Forms polite past affirmative and negative predicates for i-adjectives, with いい shifting to よかった.",
+      "tag": "past_tense_i_adjective",
+      "prerequisites": [
+        "i_adjective_nonpast"
+      ],
+      "common_confusions": [
+        "Appending でした after かったです",
+        "Forgetting the irregular stem よ for いい"
+      ]
+    },
+    {
+      "pattern": "Noun1 は Noun2 より Adjective です",
+      "use": "Expresses that the topic noun exhibits more of an adjective quality than the compared noun.",
+      "tag": "comparative_yori_than",
+      "prerequisites": [
+        "noun_copula_affirmative"
+      ],
+      "common_confusions": [
+        "Reversing the compared nouns around より"
+      ]
+    },
+    {
+      "pattern": "Noun1 と Noun2 と どちらが Adjective ですか",
+      "use": "Asks which of two named items has greater degree, replied to with のほうが or どちらも.",
+      "tag": "binary_choice_question_dochira_ga",
+      "prerequisites": [
+        "comparative_yori_than"
+      ],
+      "common_confusions": [
+        "Using どれ instead of どちら for two items",
+        "Forgetting のほうが in the answer"
+      ]
+    },
+    {
+      "pattern": "Noun1［の中で］ 何 / どこ / だれ / いつ が いちばん Adjective ですか",
+      "use": "Asks which member of a category holds the highest degree of a quality.",
+      "tag": "superlative_question_ichiban",
+      "prerequisites": [
+        "binary_choice_question_dochira_ga"
+      ],
+      "common_confusions": [
+        "Choosing the wrong interrogative for the category type"
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "ja": "簡単［な］",
+      "reading": "かんたん［な］",
+      "my": "လွယ်ကူသော၊ ရိုးရှင်းသော",
+      "pos": "adj"
+    },
+    {
+      "ja": "近い",
+      "reading": "ちかい",
+      "my": "နီးသော",
+      "pos": "adj"
+    },
+    {
+      "ja": "遠い",
+      "reading": "とおい",
+      "my": "ဝေးသော",
+      "pos": "adj"
+    },
+    {
+      "ja": "速い・早い",
+      "reading": "はやい",
+      "my": "မြန်သော / စောသော",
+      "pos": "adj"
+    },
+    {
+      "ja": "遅い",
+      "reading": "おそい",
+      "my": "နှေးသော / နောက်ကျသော",
+      "pos": "adj"
+    },
+    {
+      "ja": "多い［人が〜］",
+      "reading": "おおい［ひとが〜］",
+      "my": "[လူ] များသော",
+      "pos": "adj"
+    },
+    {
+      "ja": "少ない［人が〜］",
+      "reading": "すくない［ひとが〜］",
+      "my": "[လူ] နည်းသော",
+      "pos": "adj"
+    },
+    {
+      "ja": "暖かい・温かい",
+      "reading": "あたたかい",
+      "my": "နွေးထွေးသော (ရာသီဥတု / အထိအတွေ့)",
+      "pos": "adj"
+    },
+    {
+      "ja": "涼しい",
+      "reading": "すずしい",
+      "my": "အေးမြသော (ရာသီဥတု)",
+      "pos": "adj"
+    },
+    {
+      "ja": "甘い",
+      "reading": "あまい",
+      "my": "ချိုသော",
+      "pos": "adj"
+    },
+    {
+      "ja": "辛い",
+      "reading": "からい",
+      "my": "စပ်သော",
+      "pos": "adj"
+    },
+    {
+      "ja": "重い",
+      "reading": "おもい",
+      "my": "လေးလံသော",
+      "pos": "adj"
+    },
+    {
+      "ja": "軽い",
+      "reading": "かるい",
+      "my": "ပေါ့ပါးသော",
+      "pos": "adj"
+    },
+    {
+      "ja": "いい［コーヒーが〜］",
+      "reading": "いい［コーヒーが〜］",
+      "my": "[ကော်ဖီ] ကြိုက်နှစ်သက်သော / ကောင်းသော",
+      "pos": "adj"
+    },
+    {
+      "ja": "季節",
+      "reading": "きせつ",
+      "my": "ရာသီဥတု (ဥတုလေးပါး)",
+      "pos": "noun"
+    },
+    {
+      "ja": "春",
+      "reading": "はる",
+      "my": "နွေဦးရာသီ",
+      "pos": "noun"
+    },
+    {
+      "ja": "夏",
+      "reading": "なつ",
+      "my": "နွေရာသီ",
+      "pos": "noun"
+    },
+    {
+      "ja": "秋",
+      "reading": "あき",
+      "my": "ဆောင်းဦးရာသီ",
+      "pos": "noun"
+    },
+    {
+      "ja": "冬",
+      "reading": "ふゆ",
+      "my": "ဆောင်းရာသီ",
+      "pos": "noun"
+    },
+    {
+      "ja": "天気",
+      "reading": "てんき",
+      "my": "မိုးလေဝသ၊ ရာသီဥတု",
+      "pos": "noun"
+    },
+    {
+      "ja": "雨",
+      "reading": "あめ",
+      "my": "မိုး",
+      "pos": "noun"
+    },
+    {
+      "ja": "雪",
+      "reading": "ゆき",
+      "my": "နှင်း",
+      "pos": "noun"
+    },
+    {
+      "ja": "曇り",
+      "reading": "くもり",
+      "my": "တိမ်ထူထပ်ခြင်း",
+      "pos": "noun"
+    },
+    {
+      "ja": "ホテル",
+      "reading": "ホテル",
+      "my": "ဟိုတယ်",
+      "pos": "noun"
+    },
+    {
+      "ja": "空港",
+      "reading": "くうこう",
+      "my": "လေဆိပ်",
+      "pos": "noun"
+    },
+    {
+      "ja": "海",
+      "reading": "うみ",
+      "my": "ပင်လယ်",
+      "pos": "noun"
+    },
+    {
+      "ja": "世界",
+      "reading": "せかい",
+      "my": "ကမ္ဘာ",
+      "pos": "noun"
+    },
+    {
+      "ja": "パーティー",
+      "reading": "パーティー",
+      "my": "ပါတီပွဲ",
+      "pos": "noun"
+    },
+    {
+      "ja": "［お］祭り",
+      "reading": "［お］まつり",
+      "my": "ပွဲတော်",
+      "pos": "noun"
+    },
+    {
+      "ja": "試験",
+      "reading": "しけん",
+      "my": "စာမေးပွဲ",
+      "pos": "noun"
+    },
+    {
+      "ja": "すき焼き",
+      "reading": "すきやき",
+      "my": "ဆုကိယာကိ (ဂျပန်အမဲသားဟင်းအိုး)",
+      "pos": "noun"
+    },
+    {
+      "ja": "刺身",
+      "reading": "さしみ",
+      "my": "ဆာရှိမိ (ငါးအစိမ်းလွှာ)",
+      "pos": "noun"
+    },
+    {
+      "ja": "［お］すし",
+      "reading": "［お］すし",
+      "my": "ဆူရှီ",
+      "pos": "noun"
+    },
+    {
+      "ja": "てんぷら",
+      "reading": "てんぷら",
+      "my": "တန်ပူရာ (ဂျပန်အကြော်စုံ)",
+      "pos": "noun"
+    },
+    {
+      "ja": "生け花",
+      "reading": "いけばな",
+      "my": "ဂျပန်ပန်းအလှပြင်ပညာ",
+      "pos": "noun"
+    },
+    {
+      "ja": "紅葉",
+      "reading": "もみじ",
+      "my": "မေပယ်ရွက်နီ (ဆောင်းဦးသစ်ရွက်ရောင်စုံ)",
+      "pos": "noun"
+    },
+    {
+      "ja": "どちら",
+      "reading": "どちら",
+      "my": "ဘယ်ဟာလဲ (နှစ်ခုထဲမှ)",
+      "pos": "other"
+    },
+    {
+      "ja": "どちらも",
+      "reading": "どちらも",
+      "my": "နှစ်ခုစလုံး",
+      "pos": "other"
+    },
+    {
+      "ja": "ずっと",
+      "reading": "ずっと",
+      "my": "အများကြီးပိုပြီး (နှိုင်းယှဉ်ရာတွင်သုံး)",
+      "pos": "other"
+    },
+    {
+      "ja": "初めて",
+      "reading": "はじめて",
+      "my": "ပထမဆုံးအကြိမ်",
+      "pos": "other"
+    },
+    {
+      "ja": "ただいま",
+      "reading": "ただいま",
+      "my": "ပြန်ရောက်ပါပြီ (အိမ်ပြန်ရောက်သူမှနှုတ်ဆက်စကား)",
+      "pos": "other"
+    },
+    {
+      "ja": "お帰りなさい",
+      "reading": "おかえりなさい",
+      "my": "ပြန်ရောက်လာပြီလား / ကြိုဆိုပါတယ် (အိမ်ရှင်မှပြန်နှုတ်ဆက်စကား)",
+      "pos": "other"
+    },
+    {
+      "ja": "すごいですね",
+      "reading": "すごいですね",
+      "my": "မိုက်လိုက်တာနော်၊ အံ့ဩစရာပဲနော်",
+      "pos": "other"
+    },
+    {
+      "ja": "でも",
+      "reading": "でも",
+      "my": "ဒါပေမယ့်",
+      "pos": "other"
+    },
+    {
+      "ja": "疲れました",
+      "reading": "つかれました",
+      "my": "ပင်ပန်းသွားပြီ",
+      "pos": "other"
+    },
+    {
+      "ja": "祇園祭",
+      "reading": "ぎおんまつり",
+      "my": "ဂိအွန်ပွဲတော် (ကျိုတိုမြို့ပွဲတော်)",
+      "pos": "noun"
+    },
+    {
+      "ja": "香港",
+      "reading": "ほんこん",
+      "my": "ဟောင်ကောင်",
+      "pos": "noun"
+    },
+    {
+      "ja": "シンガポール",
+      "reading": "シンガポール",
+      "my": "စင်ကာပူ",
+      "pos": "noun"
+    }
+  ],
+  "kanji": [
+    {
+      "char": "簡",
+      "readings": [
+        "かん"
+      ]
+    },
+    {
+      "char": "単",
+      "readings": [
+        "たん"
+      ]
+    },
+    {
+      "char": "近",
+      "readings": [
+        "ちか"
+      ]
+    },
+    {
+      "char": "遠",
+      "readings": [
+        "とお"
+      ]
+    },
+    {
+      "char": "速",
+      "readings": [
+        "はや"
+      ]
+    },
+    {
+      "char": "早",
+      "readings": [
+        "はや"
+      ]
+    },
+    {
+      "char": "遅",
+      "readings": [
+        "おそ"
+      ]
+    },
+    {
+      "char": "多",
+      "readings": [
+        "おお"
+      ]
+    },
+    {
+      "char": "少",
+      "readings": [
+        "すく"
+      ]
+    },
+    {
+      "char": "暖",
+      "readings": [
+        "あたた"
+      ]
+    },
+    {
+      "char": "温",
+      "readings": [
+        "あたた"
+      ]
+    },
+    {
+      "char": "涼",
+      "readings": [
+        "すず"
+      ]
+    },
+    {
+      "char": "甘",
+      "readings": [
+        "あま"
+      ]
+    },
+    {
+      "char": "辛",
+      "readings": [
+        "から"
+      ]
+    },
+    {
+      "char": "重",
+      "readings": [
+        "おも"
+      ]
+    },
+    {
+      "char": "軽",
+      "readings": [
+        "かる"
+      ]
+    },
+    {
+      "char": "季",
+      "readings": [
+        "き"
+      ]
+    },
+    {
+      "char": "節",
+      "readings": [
+        "せつ"
+      ]
+    },
+    {
+      "char": "春",
+      "readings": [
+        "はる"
+      ]
+    },
+    {
+      "char": "夏",
+      "readings": [
+        "なつ"
+      ]
+    },
+    {
+      "char": "秋",
+      "readings": [
+        "あき"
+      ]
+    },
+    {
+      "char": "冬",
+      "readings": [
+        "ふゆ"
+      ]
+    },
+    {
+      "char": "雨",
+      "readings": [
+        "あめ"
+      ]
+    },
+    {
+      "char": "雪",
+      "readings": [
+        "ゆき"
+      ]
+    },
+    {
+      "char": "曇",
+      "readings": [
+        "くも"
+      ]
+    },
+    {
+      "char": "空",
+      "readings": [
+        "くう"
+      ]
+    },
+    {
+      "char": "港",
+      "readings": [
+        "こう"
+      ]
+    },
+    {
+      "char": "海",
+      "readings": [
+        "うみ"
+      ]
+    },
+    {
+      "char": "世",
+      "readings": [
+        "せ"
+      ]
+    },
+    {
+      "char": "界",
+      "readings": [
+        "かい"
+      ]
+    },
+    {
+      "char": "祭",
+      "readings": [
+        "まつ"
+      ]
+    },
+    {
+      "char": "焼",
+      "readings": [
+        "や"
+      ]
+    },
+    {
+      "char": "刺",
+      "readings": [
+        "さ"
+      ]
+    },
+    {
+      "char": "身",
+      "readings": [
+        "み"
+      ]
+    },
+    {
+      "char": "生",
+      "readings": [
+        "い"
+      ]
+    },
+    {
+      "char": "花",
+      "readings": [
+        "ばな"
+      ]
+    },
+    {
+      "char": "紅",
+      "readings": [
+        "もみ"
+      ]
+    },
+    {
+      "char": "葉",
+      "readings": [
+        "じ"
+      ]
+    },
+    {
+      "char": "初",
+      "readings": [
+        "はじ"
+      ]
+    },
+    {
+      "char": "帰",
+      "readings": [
+        "かえ"
+      ]
+    },
+    {
+      "char": "疲",
+      "readings": [
+        "つか"
+      ]
+    }
+  ],
+  "burmese_terms": [
+    {
+      "term_my": "နာမဝိသေသန၏ အတိတ်ပုံစံ",
+      "concept": "Past tense of adjectives (〜かったです / 〜でした)"
+    },
+    {
+      "term_my": "နှိုင်းယှဉ်ခြင်း「〜より」",
+      "concept": "Comparative particle より (\"than\")"
+    },
+    {
+      "term_my": "နှစ်ခုအနက် ရွေးချယ်မေးမြန်းခြင်း「どちらが」",
+      "concept": "Two-item choice question (どちらが)"
+    },
+    {
+      "term_my": "အနှိုင်းမဲ့အဆင့်မေးမြန်းခြင်း「いちばん」",
+      "concept": "Superlative question (いちばん)"
+    },
+    {
+      "term_my": "「多い・少ない」၏ နာမ်အထူးပြုကန့်သတ်ချက်",
+      "concept": "Attributive restriction on 多い / 少ない"
+    }
+  ],
+  "teaching_approach": "The lesson introduces past-tense inflection for nouns and adjectives first, then builds comparative and superlative frames. It contrasts two-item choices against open-set superlatives and highlights predicate-only adjective constraints.",
+  "burmese_difficulty_notes": [
+    "Avoiding double past marking such as 暑かったでした on i-adjectives",
+    "Keeping 多い and 少ない in predicate position rather than before nouns",
+    "Distinguishing どちら for two items from どれ for three or more",
+    "Using のほうが or どちらも to answer binary comparison questions"
+  ],
+  "beyond_n5": [],
+  "confidence": "high",
+  "notes": "Clean extraction from learn1 lesson 12."
+}

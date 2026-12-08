@@ -1,0 +1,526 @@
+{
+  "book": "learn2",
+  "lesson": 9,
+  "source_chunks": [
+    "batch5.md"
+  ],
+  "function": "Narrate past events casually, quote past statements, attach descriptive clauses to nouns, check completion status, and state reasons.",
+  "grammar": [
+    {
+      "pattern": "Plain Past Predicates (〜た / 〜なかった / 〜かった / 〜だった)",
+      "use": "Converts verbs, adjectives, plus nouns to casual past-tense forms for both affirmative and negative statements.",
+      "tag": "short_forms_past_plain",
+      "prerequisites": [
+        "short_forms_present_plain",
+        "te_form"
+      ],
+      "common_confusions": [
+        "Using 〜なかったた instead of 〜なかった for past negatives",
+        "Forgetting to change いい to よかった in the past tense"
+      ]
+    },
+    {
+      "pattern": "Casual Past Conversation",
+      "use": "Applies casual past forms in relaxed peer dialogue, marking questions strictly with rising intonation.",
+      "tag": "short_forms_past_informal",
+      "prerequisites": [
+        "short_forms_past_plain",
+        "short_forms_informal_speech"
+      ],
+      "common_confusions": [
+        "Adding か to plain past questions in casual talk",
+        "Dropping だった when asking about past noun states"
+      ]
+    },
+    {
+      "pattern": "Past Short Form + と思います／と言っていました",
+      "use": "Places casual past clauses ahead of quotative と to share guesses or reports about completed events.",
+      "tag": "quoted_past_short_forms",
+      "prerequisites": [
+        "short_forms_past_plain",
+        "quoted_thought_to_omoimasu",
+        "quoted_hearsay_to_itte_imashita"
+      ],
+      "common_confusions": [
+        "Omitting だった on nouns and na-adjectives before と",
+        "Using polite 〜ました inside the embedded clause"
+      ]
+    },
+    {
+      "pattern": "Plain-Form Clause + Noun",
+      "use": "Positions a complete modifying clause immediately ahead of a head noun to specify or describe it.",
+      "tag": "relative_clause_noun_modification",
+      "prerequisites": [
+        "short_forms_present_plain",
+        "short_forms_past_plain"
+      ],
+      "common_confusions": [
+        "Marking the subordinate clause subject with は instead of が or の",
+        "Inserting だ before the modified noun following na-adjectives or noun"
+      ]
+    },
+    {
+      "pattern": "もう〜ました / まだ〜ていません",
+      "use": "Asks or confirms whether an action is finished, pairing もう with past tense and まだ with 〜ていません.",
+      "tag": "aspect_mou_mashita_mada_teimasen",
+      "prerequisites": [
+        "progressive_te_iru_action"
+      ],
+      "common_confusions": [
+        "Replying to もう〜ましたか with simple past negative 〜ませんでした",
+        "Using まだ with an affirmative past verb"
+      ]
+    },
+    {
+      "pattern": "Reason + から、Result",
+      "use": "Links a justification to a conclusion or request by placing から at the end of the reason clause.",
+      "tag": "causal_clause_kara_explanation",
+      "prerequisites": [
+        "short_forms_present_plain"
+      ],
+      "common_confusions": [
+        "Putting から at the front of the reason clause like English because",
+        "Mixing polite and plain predicates inconsistently across clauses"
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "ja": "いい子",
+      "reading": "いいこ",
+      "my": "လိမ္မာသောကလေး",
+      "pos": "noun"
+    },
+    {
+      "ja": "色",
+      "reading": "いろ",
+      "my": "အရောင်",
+      "pos": "noun"
+    },
+    {
+      "ja": "お弁当",
+      "reading": "おべんとう",
+      "my": "ထမင်းဘူး",
+      "pos": "noun"
+    },
+    {
+      "ja": "歌舞伎",
+      "reading": "かぶき",
+      "my": "ခါဘုကိ (ဂျပန်ရိုးရာပြဇာတ်)",
+      "pos": "noun"
+    },
+    {
+      "ja": "ギター",
+      "reading": "ギター",
+      "my": "ဂစ်တာ",
+      "pos": "noun"
+    },
+    {
+      "ja": "去年",
+      "reading": "きょねん",
+      "my": "မနှစ်က",
+      "pos": "noun"
+    },
+    {
+      "ja": "薬",
+      "reading": "くすり",
+      "my": "ဆေး",
+      "pos": "noun"
+    },
+    {
+      "ja": "薬を飲む",
+      "reading": "くすりをのむ",
+      "my": "ဆေးသောက်သည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "コンサート",
+      "reading": "コンサート",
+      "my": "ဂီတဖျော်ဖြေပွဲ",
+      "pos": "noun"
+    },
+    {
+      "ja": "今度",
+      "reading": "こんど",
+      "my": "ဒီတစ်ခေါက် / နောက်တစ်ခါ",
+      "pos": "noun"
+    },
+    {
+      "ja": "作文",
+      "reading": "さくぶん",
+      "my": "စာစီစာကုံး",
+      "pos": "noun"
+    },
+    {
+      "ja": "試験",
+      "reading": "しけん",
+      "my": "စာမေးပွဲ",
+      "pos": "noun"
+    },
+    {
+      "ja": "スキー",
+      "reading": "スキー",
+      "my": "နှင်းလျှောစီးခြင်း",
+      "pos": "noun"
+    },
+    {
+      "ja": "先月",
+      "reading": "せんげつ",
+      "my": "ပြီးခဲ့တဲ့လ",
+      "pos": "noun"
+    },
+    {
+      "ja": "単語",
+      "reading": "たんご",
+      "my": "ဝေါဟာရ / စကားလုံး",
+      "pos": "noun"
+    },
+    {
+      "ja": "ピアノ",
+      "reading": "ピアノ",
+      "my": "စန္ဒရား",
+      "pos": "noun"
+    },
+    {
+      "ja": "ピザ",
+      "reading": "ピザ",
+      "my": "ပီဇာ",
+      "pos": "noun"
+    },
+    {
+      "ja": "病気",
+      "reading": "びょうき",
+      "my": "ရောဂါ / နေမကောင်းခြင်း",
+      "pos": "noun"
+    },
+    {
+      "ja": "留学",
+      "reading": "りゅうがく",
+      "my": "နိုင်ငံခြားပညာတော်သင်သွားခြင်း",
+      "pos": "noun"
+    },
+    {
+      "ja": "青い",
+      "reading": "あおい",
+      "my": "အပြာရောင်ဖြစ်သော",
+      "pos": "adj"
+    },
+    {
+      "ja": "赤い",
+      "reading": "あかい",
+      "my": "အနီရောင်ဖြစ်သော",
+      "pos": "adj"
+    },
+    {
+      "ja": "黒い",
+      "reading": "くろい",
+      "my": "အနက်ရောင်ဖြစ်သော",
+      "pos": "adj"
+    },
+    {
+      "ja": "寂しい",
+      "reading": "さびしい",
+      "my": "အထီးကျန်သော / လွမ်းဆွတ်သော",
+      "pos": "adj"
+    },
+    {
+      "ja": "白い",
+      "reading": "しろい",
+      "my": "အဖြူရောင်ဖြစ်သော",
+      "pos": "adj"
+    },
+    {
+      "ja": "わかい",
+      "reading": "わかい",
+      "my": "အသက်ငယ်ရွယ်သော",
+      "pos": "adj"
+    },
+    {
+      "ja": "意地悪（な）",
+      "reading": "いじわる（な）",
+      "my": "စိတ်ပုပ်သော / အနိုင်ကျင့်တတ်သော",
+      "pos": "adj"
+    },
+    {
+      "ja": "踊る",
+      "reading": "おどる",
+      "my": "ကသည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "終わる",
+      "reading": "おわる",
+      "my": "ပြီးဆုံးသည် (〜が)",
+      "pos": "verb"
+    },
+    {
+      "ja": "人気がある",
+      "reading": "にんきがある",
+      "my": "လူကြိုက်များသည် / နာမည်ကြီးသည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "始まる",
+      "reading": "はじまる",
+      "my": "စတင်သည် (〜が)",
+      "pos": "verb"
+    },
+    {
+      "ja": "弾く",
+      "reading": "ひく",
+      "my": "တီးခတ်သည် (စန္ဒရား/ဂစ်တာ \\+ を)",
+      "pos": "verb"
+    },
+    {
+      "ja": "もらう",
+      "reading": "もらう",
+      "my": "လက်ခံရရှိသည် (〜に／から 〜を)",
+      "pos": "verb"
+    },
+    {
+      "ja": "覚える",
+      "reading": "おぼえる",
+      "my": "မှတ်မိသည် / ကျက်မှတ်သည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "出る",
+      "reading": "でる",
+      "my": "ထွက်သည် / ပါဝင်တက်ရောက်သည် (〜に／を)",
+      "pos": "verb"
+    },
+    {
+      "ja": "運動する",
+      "reading": "うんどうする",
+      "my": "ကိုယ်လက်လှုပ်ရှားလေ့ကျင့်ခန်းလုပ်သည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "散歩する",
+      "reading": "さんぽする",
+      "my": "လမ်းလျှောက်ထွက်သည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "〜から",
+      "reading": "〜から",
+      "my": "〜သောကြောင့်",
+      "pos": "particle"
+    },
+    {
+      "ja": "是非",
+      "reading": "ぜひ",
+      "my": "မဖြစ်မနေ / ကျိန်းသေပေါက်",
+      "pos": "other"
+    },
+    {
+      "ja": "ところで",
+      "reading": "ところで",
+      "my": "စကားမစပ်",
+      "pos": "other"
+    },
+    {
+      "ja": "みんな",
+      "reading": "みんな",
+      "my": "အားလုံး",
+      "pos": "noun"
+    },
+    {
+      "ja": "もう",
+      "reading": "もう",
+      "my": "ပြီးပြီ / အခုပဲ",
+      "pos": "other"
+    },
+    {
+      "ja": "〜つ",
+      "reading": "〜つ",
+      "my": "〜ခု (ယေဘုယျအရာဝတ္ထုရေတွက်ပစ္စည်း)",
+      "pos": "counter"
+    },
+    {
+      "ja": "一つ",
+      "reading": "ひとつ",
+      "my": "တစ်ခု",
+      "pos": "counter"
+    },
+    {
+      "ja": "二つ",
+      "reading": "ふたつ",
+      "my": "နှစ်ခု",
+      "pos": "counter"
+    },
+    {
+      "ja": "三つ",
+      "reading": "みっつ",
+      "my": "သုံးခု",
+      "pos": "counter"
+    },
+    {
+      "ja": "四つ",
+      "reading": "よっつ",
+      "my": "လေးခု",
+      "pos": "counter"
+    },
+    {
+      "ja": "五つ",
+      "reading": "いつつ",
+      "my": "ငါးခု",
+      "pos": "counter"
+    },
+    {
+      "ja": "六つ",
+      "reading": "むっつ",
+      "my": "ခြောက်ခု",
+      "pos": "counter"
+    },
+    {
+      "ja": "七つ",
+      "reading": "ななつ",
+      "my": "ခုနစ်ခု",
+      "pos": "counter"
+    },
+    {
+      "ja": "八つ",
+      "reading": "やっつ",
+      "my": "ရှစ်ခု",
+      "pos": "counter"
+    },
+    {
+      "ja": "九つ",
+      "reading": "ここのつ",
+      "my": "ကိုးခု",
+      "pos": "counter"
+    },
+    {
+      "ja": "とお",
+      "reading": "とお",
+      "my": "ဆယ်ခု",
+      "pos": "counter"
+    }
+  ],
+  "kanji": [
+    {
+      "char": "午",
+      "readings": [
+        "ご"
+      ]
+    },
+    {
+      "char": "後",
+      "readings": [
+        "ご／うしろ"
+      ]
+    },
+    {
+      "char": "前",
+      "readings": [
+        "ぜん／まえ"
+      ]
+    },
+    {
+      "char": "名",
+      "readings": [
+        "な"
+      ]
+    },
+    {
+      "char": "白",
+      "readings": [
+        "しろい"
+      ]
+    },
+    {
+      "char": "雨",
+      "readings": [
+        "あめ"
+      ]
+    },
+    {
+      "char": "書",
+      "readings": [
+        "かく"
+      ]
+    },
+    {
+      "char": "友",
+      "readings": [
+        "とも"
+      ]
+    },
+    {
+      "char": "間",
+      "readings": [
+        "かん／あいだ"
+      ]
+    },
+    {
+      "char": "家",
+      "readings": [
+        "いえ"
+      ]
+    },
+    {
+      "char": "話",
+      "readings": [
+        "はなす／はなし"
+      ]
+    },
+    {
+      "char": "少",
+      "readings": [
+        "すこし"
+      ]
+    },
+    {
+      "char": "古",
+      "readings": [
+        "ふるい"
+      ]
+    },
+    {
+      "char": "知",
+      "readings": [
+        "しる"
+      ]
+    },
+    {
+      "char": "来",
+      "readings": [
+        "くる"
+      ]
+    }
+  ],
+  "burmese_terms": [
+    {
+      "concept": "過去普通形 (た形)",
+      "term_my": "အတိတ်ရိုးရိုးပုံစံ (Plain Past Form 〜た)"
+    },
+    {
+      "concept": "Modifying Clause)** — 連体修飾節 (れんたいしゅうしょくせつ)",
+      "term_my": "နာမ်အထူးပြုဝါကျငယ် (Relative / Noun"
+    },
+    {
+      "concept": "完了表現「もう〜ました」",
+      "term_my": "ပြီးစီးမှုပြပုံစံ (Completive Aspect もう〜ました)"
+    },
+    {
+      "concept": "未完了表現「まだ〜ていません」",
+      "term_my": "မပြီးသေးမှုပြပုံစံ (Incompletive Aspect まだ〜ていません)"
+    },
+    {
+      "concept": "ひとつ〜とおの助数詞",
+      "term_my": "ယေဘုယျရေတွက်ပစ္စည်း (Native General Counter 〜つ)"
+    }
+  ],
+  "teaching_approach": "Building directly on te-form sound changes, this unit derives plain past predicates and applies them to casual talk, reported past speech, and pre-nominal relative clauses. It also pairs aspectual completion checks with causal explanations.",
+  "burmese_difficulty_notes": [
+    "Answering もう〜ましたか negatively with まだ〜ていません or まだです rather than simple past 〜ませんでした",
+    "Replacing は with が or の for subjects inside noun-modifying clauses and using な or の before the head noun",
+    "Connecting Japanese pre-nominal clauses to Burmese pre-nominal တဲ့ and သော modifiers",
+    "Selecting が for intransitive 始まる and 終わる versus を for transitive 始める",
+    "Pairing 薬 with 飲む rather than 食べる regardless of pill or liquid form"
+  ],
+  "beyond_n5": [],
+  "confidence": "high",
+  "notes": "Lesson 9 extracted with 6 grammar points, 52 vocabulary items, 15 kanji, and 5 Burmese terms."
+}

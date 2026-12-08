@@ -1,0 +1,535 @@
+{
+  "unit_id": "U0",
+  "lesson_id": "U0_L05",
+  "title_ja": "カタカナ１（基本46文字）",
+  "title_my": "ခါတာခါန အခြေခံ (၄၆ လုံး)",
+  "can_do": {
+    "en": "Read basic Katakana characters and prolonged sound mark in common loanwords.",
+    "my": "အခြေခံ ခါတာခါန စာလုံး ၄၆ လုံးနှင့် သရရှည်သင်္ကေတ 「ー」 ကို နေ့စဉ်သုံး မွေးစားစကားလုံးများတွင် ဖတ်နိုင်မည်။"
+  },
+  "vocab": [
+    {
+      "theme": "Places & School",
+      "ja": "ホテル",
+      "kanji": null,
+      "reading": "ホテル",
+      "my": "ဟိုတယ်",
+      "pos": "noun",
+      "example": {
+        "ja": "きょう は ホテル へ。",
+        "reading": "きょう は ホテル へ。",
+        "my": "ဒီနေ့ ဟိုတယ်ကိုပါ။"
+      },
+      "confidence": "high"
+    },
+    {
+      "theme": "Places & School",
+      "ja": "レストラン",
+      "kanji": null,
+      "reading": "レストラン",
+      "my": "စားသောက်ဆိုင်",
+      "pos": "noun",
+      "example": {
+        "ja": "ひる は レストラン へ。",
+        "reading": "ひる は レストラン へ。",
+        "my": "နေ့လယ်စာ စားသောက်ဆိုင်ကိုပါ။"
+      },
+      "confidence": "high"
+    },
+    {
+      "theme": "Places & School",
+      "ja": "クラス",
+      "kanji": null,
+      "reading": "クラス",
+      "my": "အတန်း",
+      "pos": "noun",
+      "example": {
+        "ja": "クラス は がっこう。",
+        "reading": "クラス は がっこう。",
+        "my": "အတန်းက ကျောင်းမှာပါ။"
+      },
+      "confidence": "medium",
+      "review_note": "Minimal phrase without copula/location particle に."
+    },
+    {
+      "theme": "Places & School",
+      "ja": "トイレ（おてあらい）",
+      "kanji": null,
+      "reading": "トイレ（おてあらい）",
+      "my": "အိမ်သာ (သန့်စင်ခန်း)",
+      "pos": "noun",
+      "example": {
+        "ja": "おてあらい は うえ。",
+        "reading": "おてあらい は うえ。",
+        "my": "သန့်စင်ခန်းက အပေါ်ထပ်မှာ။"
+      },
+      "confidence": "high"
+    },
+    {
+      "theme": "Drinks & Everyday Items",
+      "ja": "コーヒー",
+      "kanji": null,
+      "reading": "コーヒー",
+      "my": "ကော်ဖီ",
+      "pos": "noun",
+      "example": {
+        "ja": "あさ、コーヒー を。",
+        "reading": "あさ、コーヒー を。",
+        "my": "မနက်ခင်း ကော်ဖီပါ။"
+      },
+      "confidence": "medium",
+      "review_note": "Elliptic object phrase without verb (飲みます)."
+    },
+    {
+      "theme": "Drinks & Everyday Items",
+      "ja": "カメラ",
+      "kanji": null,
+      "reading": "カメラ",
+      "my": "ကင်မရာ",
+      "pos": "noun",
+      "example": {
+        "ja": "あおい カメラ。",
+        "reading": "あおい カメラ。",
+        "my": "အပြာရောင် ကင်မရာ။"
+      },
+      "confidence": "medium",
+      "review_note": "Minimal phrase without copula/location particle に."
+    },
+    {
+      "theme": "Drinks & Everyday Items",
+      "ja": "メモ",
+      "kanji": null,
+      "reading": "メモ",
+      "my": "မှတ်စု",
+      "pos": "noun",
+      "example": {
+        "ja": "メモ、ノート。",
+        "reading": "メモ、ノート。",
+        "my": "မှတ်စုနဲ့ မှတ်စုစာအုပ်။"
+      },
+      "confidence": "medium",
+      "review_note": "lessons.json had empty 'my' field; added Burmese meaning 'မှတ်စု' for native Burmese reader check."
+    },
+    {
+      "theme": "Drinks & Everyday Items",
+      "ja": "ノート",
+      "kanji": null,
+      "reading": "ノート",
+      "my": "မှတ်စုစာအုပ်",
+      "pos": "noun",
+      "example": {
+        "ja": "あおい ノート。",
+        "reading": "あおい ノート。",
+        "my": "အပြာရောင် မှတ်စုစာအုပ်။"
+      },
+      "confidence": "high"
+    },
+    {
+      "theme": "Clothing",
+      "ja": "シャツ",
+      "kanji": null,
+      "reading": "シャツ",
+      "my": "ရှပ်အင်္ကျီ",
+      "pos": "noun",
+      "example": {
+        "ja": "あおい シャツ。",
+        "reading": "あおい シャツ。",
+        "my": "အပြာရောင် ရှပ်အင်္ကျီ။"
+      },
+      "confidence": "high"
+    },
+    {
+      "theme": "Clothing",
+      "ja": "ネクタイ",
+      "kanji": null,
+      "reading": "ネクタイ",
+      "my": "နက်ကတိုင်",
+      "pos": "noun",
+      "example": {
+        "ja": "おとうさん、ネクタイ。",
+        "reading": "おとうさん、ネクタイ。",
+        "my": "အဖေ့ နက်ကတိုင်။"
+      },
+      "confidence": "high"
+    }
+  ],
+  "grammar": [],
+  "script_points": [
+    {
+      "target": "アイウエオ",
+      "pattern": "ア (a) ・ イ (i) ・ ウ (u) ・ エ (e) ・ オ (o)",
+      "explanation_my": "ခါတာခါနကို နိုင်ငံခြားမွေးစားစကားလုံးများ (loanwords) တွင် အဓိကသုံးသည်။ 「ア・イ・ウ・エ・オ」 သည် ဟိရာဂါန 「あ・い・う・え・お」 နှင့် အသံတူသော်လည်း မျဉ်းဖြောင့်နှင့် ထောင့်ချွန်ပုံစံများဖြင့် ရေးသည်။",
+      "examples": [
+        {
+          "ja": "ネクタイ",
+          "reading": "ネクタイ",
+          "my": "နက်ကတိုင်"
+        },
+        {
+          "ja": "トイレ",
+          "reading": "トイレ",
+          "my": "အိမ်သာ"
+        },
+        {
+          "ja": "エア",
+          "reading": "エア",
+          "my": "လေ (စာဖတ်လေ့ကျင့်ရန် စကားလုံး)",
+          "script_drill_only": true
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "「ア」 နှင့် 「マ」 ကို ရောထွေးခြင်း",
+          "right": "「ア」 တွင် အလယ်မျဉ်းသည် အောက်သို့ ကွေးဆင်းပြီး 「マ」 တွင် ညာဘက်အောက်၌ အစက်တိုလေး ပါသည်ကို ခွဲခြားခြင်း",
+          "why": "အပေါ်ဘက်ထောင့်ချိုးပုံစံ တူသော်လည်း ဒုတိယမျဉ်းပုံစံ မတူပါ။"
+        }
+      ],
+      "memory_hook": "「エ」 သည် အင်္ဂလိပ်စာလုံး 'I' (Engineering I-beam) ပုံစံ 'e' ဟု မှတ်ပါ။",
+      "confidence": "high"
+    },
+    {
+      "target": "カキクケコ",
+      "pattern": "カ (ka) ・ キ (ki) ・ ク (ku) ・ ケ (ke) ・ コ (ko)",
+      "explanation_my": "「カ」 နှင့် 「キ」 သည် ဟိရာဂါန 「か」 「き」 တို့နှင့် ပုံစံနီးစပ်သဖြင့် မှတ်မိလွယ်သည်။ 「ク」 နှင့် 「ケ」 တွင် အပေါ်ကန့်လန့်မျဉ်း ရှိမရှိ ခွဲခြားပါ။",
+      "examples": [
+        {
+          "ja": "カメラ",
+          "reading": "カメラ",
+          "my": "ကင်မရာ"
+        },
+        {
+          "ja": "クラス",
+          "reading": "クラス",
+          "my": "အတန်း"
+        },
+        {
+          "ja": "コーヒー",
+          "reading": "コーヒー",
+          "my": "ကော်ဖီ"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "「ク」 နှင့် 「ケ」 ကို မှားဖတ်ခြင်း",
+          "right": "「ク」 တွင် ဘယ်ဘက်အပေါ်မျဉ်း (၁) ချောင်းသာပါပြီး 「ケ」 တွင် ကန့်လန့်မျဉ်း (၁) ချောင်းနှင့် အောက်မျဉ်း (၁) ချောင်းပါသည်ကို ခွဲခြားခြင်း",
+          "why": "မျဉ်းစောင်းပုံစံ တူသဖြင့် အပေါ်ကန့်လန့်မျဉ်းကို စစ်ဆေးပါ။"
+        }
+      ],
+      "memory_hook": "「コ」 သည် ထောင့် (corner) ပုံစံ 'ko' ဟု မှတ်ပါ။",
+      "confidence": "high"
+    },
+    {
+      "target": "サシスセソ",
+      "pattern": "サ (sa) ・ シ (shi) ・ ス (su) ・ セ (se) ・ ソ (so)",
+      "explanation_my": "「シ」 (shi) နှင့် 「ソ」 (so) သည် ခါတာခါနတွင် အမှားအများဆုံး စာလုံးများဖြစ်သည်။ 「シ」 ၏ အစက်နှစ်စက်သည် အထက်အောက် တန်းစီနေပြီး မျဉ်းရှည်ကို အောက်မှအပေါ်သို့ ရေးသည်။",
+      "examples": [
+        {
+          "ja": "クラス",
+          "reading": "クラス",
+          "my": "အတန်း"
+        },
+        {
+          "ja": "レストラン",
+          "reading": "レストラン",
+          "my": "စားသောက်ဆိုင်"
+        },
+        {
+          "ja": "シャツ",
+          "reading": "シャツ",
+          "my": "ရှပ်အင်္ကျီ"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "「シ」 နှင့် 「ツ」 ကို မှားဖတ်ခြင်း",
+          "right": "「シ」 (shi) တွင် အစက်များက အထက်အောက်တန်းပြီး 「ツ」 (tsu) တွင် ဘေးတိုက်တန်းသည်ကို ခွဲခြားခြင်း",
+          "why": "စာလုံးနှစ်လုံး၏ အစက်ဦးတည်ချက်နှင့် မျဉ်းဆွဲပုံ ကွာခြားသည်။"
+        }
+      ],
+      "memory_hook": "「シ」 (shi) က မျက်နှာစောင်းပြီး ပြုံးနေသလို ဘေးတိုက်ကြည့်သည်။",
+      "confidence": "high"
+    },
+    {
+      "target": "タチツテト",
+      "pattern": "タ (ta) ・ チ (chi) ・ ツ (tsu) ・ テ (te) ・ ト (to)",
+      "explanation_my": "「ト」 သည် 「ホテル」 「ノート」 「レストラン」 တို့တွင် အလွန်အသုံးများသည်။ 「ー」 (သရရှည်သင်္ကေတ) ပါလာလျှင် ရှေ့သရကို (၂) ချက်စာ ဆွဲဖတ်ရမည်။",
+      "examples": [
+        {
+          "ja": "ホテル",
+          "reading": "ホテル",
+          "my": "ဟိုတယ်"
+        },
+        {
+          "ja": "ノート",
+          "reading": "ノート",
+          "my": "မှတ်စုစာအုပ်"
+        },
+        {
+          "ja": "シャツ",
+          "reading": "シャツ",
+          "my": "ရှပ်အင်္ကျီ"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "「ノート」 ကို 「ノ・ト」 ဟု တိုတိုဖတ်ခြင်း",
+          "right": "「ノ・ー・ト」 ဟု 「ー」 နေရာတွင် (၁) ချက်စာ အသံဆွဲဖတ်ခြင်း",
+          "why": "ခါတာခါနတွင် 「ー」 သည် သရရှည်ပြသင်္ကေတဖြစ်ပြီး စည်းချက် (၁) ချက်အပြည့် ယူရသည်။"
+        }
+      ],
+      "memory_hook": "「ト」 သည် သစ်ပင်ပင်စည် (totem pole) ပုံစံ 'to' ဟု မှတ်ပါ။",
+      "confidence": "high"
+    },
+    {
+      "target": "ナニヌネノ",
+      "pattern": "ナ (na) ・ ニ (ni) ・ ヌ (nu) ・ ネ (ne) ・ ノ (no)",
+      "explanation_my": "「ニ」 သည် ကန့်လန့်မျဉ်းနှစ်ကြောင်းသာ ပါပြီး ခန်းဂျီး 「二」 နှင့် တူသည်။ 「ノ」 သည် မျဉ်းစောင်းတစ်ကြောင်းတည်း ဖြစ်သည်။",
+      "examples": [
+        {
+          "ja": "ネクタイ",
+          "reading": "ネクタイ",
+          "my": "နက်ကတိုင်"
+        },
+        {
+          "ja": "ノート",
+          "reading": "ノート",
+          "my": "မှတ်စုစာအုပ်"
+        },
+        {
+          "ja": "ナイフ",
+          "reading": "ナイフ",
+          "my": "ဓား (စာဖတ်လေ့ကျင့်ရန် စကားလုံး)",
+          "script_drill_only": true
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "「ヌ」 နှင့် 「ス」 ကို ရောထွေးခြင်း",
+          "right": "「ヌ」 တွင် အလယ်ဖြတ်မျဉ်းတို ပါပြီး 「ス」 တွင် မပါသည်ကို ခွဲခြားခြင်း",
+          "why": "「ヌ」 တွင် ကြက်ခြေခတ်ပုံစံ ဖြတ်မျဉ်းပါဝင်သည်။"
+        }
+      ],
+      "memory_hook": "「ニ」 သည် မျဉ်း (၂) ကြောင်း (ni = 2) ဟု မှတ်ပါ။",
+      "confidence": "high"
+    },
+    {
+      "target": "ハヒフヘホ",
+      "pattern": "ハ (ha) ・ ヒ (hi) ・ フ (fu) ・ ヘ (he) ・ ホ (ho)",
+      "explanation_my": "「ヘ」 သည် ဟိရာဂါန 「へ」 နှင့် ပုံစံတူသည်။ 「ホ」 သည် 「ホテル」 「コーヒー」 (コー + ヒー) စသည့် နေ့စဉ်သုံးစကားလုံးများတွင် ပါဝင်သည်။",
+      "examples": [
+        {
+          "ja": "ホテル",
+          "reading": "ホテル",
+          "my": "ဟိုတယ်"
+        },
+        {
+          "ja": "コーヒー",
+          "reading": "コーヒー",
+          "my": "ကော်ဖီ"
+        },
+        {
+          "ja": "ナイフ",
+          "reading": "ナイフ",
+          "my": "ဓား (စာဖတ်လေ့ကျင့်ရန် စကားလုံး)",
+          "script_drill_only": true
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "「フ」 နှင့် 「ワ」 ကို မှားဖတ်ခြင်း",
+          "right": "「フ」 တွင် ဘယ်ဘက်ဒေါင်လိုက်မျဉ်း မပါဘဲ 「ワ」 တွင် ပါသည်ကို ခွဲခြားခြင်း",
+          "why": "「ワ」 သည် ဘယ်ဘက်၌ မျဉ်းတိုတစ်ကြောင်း ထပ်ပါသည်။"
+        }
+      ],
+      "memory_hook": "「ハ」 သည် အမိုးနှစ်ခြမ်း (house roof) ပုံစံ 'ha' ဟု မှတ်ပါ။",
+      "confidence": "high"
+    },
+    {
+      "target": "マミムメモ",
+      "pattern": "マ (ma) ・ ミ (mi) ・ ム (mu) ・ メ (me) ・ モ (mo)",
+      "explanation_my": "「ミ」 သည် မျဉ်းစောင်း (၃) ကြောင်းသာ ပါသည်။ 「メ」 သည် ကြက်ခြေခတ်ပုံစံဖြစ်ပြီး 「メモ」 တွင် ပါဝင်သည်။",
+      "examples": [
+        {
+          "ja": "メモ",
+          "reading": "メモ",
+          "my": "မှတ်စု"
+        },
+        {
+          "ja": "カメラ",
+          "reading": "カメラ",
+          "my": "ကင်မရာ"
+        },
+        {
+          "ja": "ミルク",
+          "reading": "ミルク",
+          "my": "နို့ (စာဖတ်လေ့ကျင့်ရန် စကားလုံး)",
+          "script_drill_only": true
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "「メ」 နှင့် 「ナ」 ကို ရောထွေးခြင်း",
+          "right": "「メ」 သည် မျဉ်းစောင်းနှစ်ကြောင်း ဖြတ်ထားပြီး 「ナ」 သည် အလျားလိုက်နှင့် ဒေါင်လိုက်မျဉ်း ဖြစ်သည်ကို ခွဲခြားခြင်း",
+          "why": "「メ」 တွင် အပေါ်ကန့်လန့်မျဉ်း မပါပါ။"
+        }
+      ],
+      "memory_hook": "「ミ」 သည် မျဉ်း (၃) ကြောင်း (mi = 3) ဟု မှတ်ပါ။",
+      "confidence": "high"
+    },
+    {
+      "target": "ヤユヨ",
+      "pattern": "ヤ (ya) ・ ユ (yu) ・ ヨ (yo)",
+      "explanation_my": "「ヤ」 သည် ဟိရာဂါန 「や」 နှင့် ဆင်တူသည်။ 「ヨ」 သည် ဘယ်ဘက်သို့ မျက်နှာမူထားသော 'E' ပြောင်းပြန်ပုံစံဖြစ်သည်။",
+      "examples": [
+        {
+          "ja": "タイヤ",
+          "reading": "タイヤ",
+          "my": "တာယာ (စာဖတ်လေ့ကျင့်ရန် စကားလုံး)",
+          "script_drill_only": true
+        },
+        {
+          "ja": "ユーモア",
+          "reading": "ユーモア",
+          "my": "ဟာသဉာဏ် (စာဖတ်လေ့ကျင့်ရန် စကားလုံး)",
+          "script_drill_only": true
+        },
+        {
+          "ja": "クレヨン",
+          "reading": "クレヨン",
+          "my": "ဖယောင်းတောင့် (စာဖတ်လေ့ကျင့်ရန် စကားလုံး)",
+          "script_drill_only": true
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "「ユ」 နှင့် 「コ」 ကို မှားဖတ်ခြင်း",
+          "right": "「ユ」 တွင် အောက်ခြေမျဉ်းက ညာဘက်သို့ ရှည်ထွက်နေသည်ကို ခွဲခြားခြင်း",
+          "why": "「コ」 သည် ထောင့်တူလေးထောင့်ပုံဖြစ်ပြီး 「ユ」 တွင် အောက်ခြေအမြီးရှည်ပါသည်။"
+        }
+      ],
+      "memory_hook": "「ヨ」 သည် 'yo' စာလုံးအတိုကောက် E ပြောင်းပြန်ပုံစံ ဖြစ်သည်။",
+      "confidence": "high"
+    },
+    {
+      "target": "ラリルレロ",
+      "pattern": "ラ (ra) ・ リ (ri) ・ ル (ru) ・ レ (re) ・ ロ (ro)",
+      "explanation_my": "「ラ」 「リ」 「ル」 「レ」 「ロ」 တို့သည် ခါတာခါနတွင် အသုံးအများဆုံး စာလုံးတန်းဖြစ်သည်။ 「ロ」 သည် လေးထောင့်ပုံစံဖြစ်ပြီး 「ル」 နှင့် 「レ」 ကို အောက်ခြေမျဉ်းဖြင့် ခွဲခြားပါ။",
+      "examples": [
+        {
+          "ja": "カメラ",
+          "reading": "カメラ",
+          "my": "ကင်မရာ"
+        },
+        {
+          "ja": "ホテル",
+          "reading": "ホテル",
+          "my": "ဟိုတယ်"
+        },
+        {
+          "ja": "トイレ",
+          "reading": "トイレ",
+          "my": "အိမ်သာ"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "「ラ」 နှင့် 「ヲ」 ကို ရောထွေးခြင်း",
+          "right": "「ラ」 တွင် အပေါ်မျဉ်းတိုနှင့် အောက်မျဉ်းရှည်ပါပြီး 「ヲ」 တွင် ကန့်လန့်မျဉ်း (၂) ကြောင်းပါသည်ကို ခွဲခြားခြင်း",
+          "why": "မျဉ်းအရေအတွက်နှင့် အောက်ခြေကွေးပုံ မတူပါ။"
+        }
+      ],
+      "memory_hook": "「ロ」 သည် လေးထောင့်အခန်း (room = ro) ဟု မှတ်ပါ။",
+      "confidence": "high"
+    },
+    {
+      "target": "ワヲン",
+      "pattern": "ワ (wa) ・ ヲ (o) ・ ン (n)",
+      "explanation_my": "「ワ」 သည် 'wa' ဖြစ်ပြီး 「ヲ」 သည် အသုံးနည်းသည်။ 「ン」 သည် 「レストラン」 ကဲ့သို့ မွေးစားစကားလုံးများတွင် အလွန်အသုံးများပြီး 「ソ」 နှင့် မရောအောင် ဂရုစိုက်ရမည်။",
+      "examples": [
+        {
+          "ja": "レストラン",
+          "reading": "レストラン",
+          "my": "စားသောက်ဆိုင်"
+        },
+        {
+          "ja": "ワイン",
+          "reading": "ワイン",
+          "my": "ဝိုင် (စာဖတ်လေ့ကျင့်ရန် စကားလုံး)",
+          "script_drill_only": true
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "「ン」 နှင့် 「ソ」 ကို မှားဖတ်ခြင်း",
+          "right": "「ン」 (n) တွင် အစက်သည် ဘေးတိုက်အပေါ်၌ရှိပြီး မျဉ်းကို အောက်မှအပေါ်သို့ ဆွဲသည်ကို ခွဲခြားခြင်း",
+          "why": "「ソ」 (so) သည် အပေါ်မှအောက်သို့ ဆွဲချပြီး 「ン」 (n) သည် အောက်မှအပေါ်သို့ ဆွဲတင်သည်။"
+        }
+      ],
+      "memory_hook": "「ン」 (n) သည် အောက်မှအပေါ်သို့ (n = upward) ဆွဲတင်သည်။",
+      "confidence": "high"
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Ko Ko",
+      "ja": "ひる は ホテル？",
+      "reading": "ひる は ホテル？",
+      "my": "နေ့လယ်စာ ဟိုတယ်မှာလား။"
+    },
+    {
+      "speaker": "Nandar",
+      "ja": "いいえ、レストラン へ。",
+      "reading": "いいえ、レストラン へ。",
+      "my": "ဟင့်အင်း၊ စားသောက်ဆိုင်ကိုပါ။"
+    },
+    {
+      "speaker": "Ko Ko",
+      "ja": "トイレ は？",
+      "reading": "トイレ は？",
+      "my": "အိမ်သာကရော။"
+    },
+    {
+      "speaker": "Nandar",
+      "ja": "トイレ は うえ。",
+      "reading": "トイレ は うえ。",
+      "my": "အိမ်သာက အပေါ်ထပ်မှာပါ။"
+    }
+  ],
+  "exam_note": "JLPT N5 တွင် မွေးစားစကားလုံးများ (カタカナ) ကို ဟိရာဂါနနှင့် ရောနှောဖတ်ရှုရပြီး 「ー」 (သရရှည်) နှင့် 「シ/ツ」「ソ/ン」 ခွဲခြားမှုများ မကြာခဏ ပါဝင်တတ်သည်။",
+  "review_hooks": {
+    "grammar_tags": [],
+    "vocab": [
+      "きょう",
+      "ひる",
+      "あさ",
+      "がっこう",
+      "かばん",
+      "ほん",
+      "うえ",
+      "あおい",
+      "おとうさん",
+      "いいえ"
+    ],
+    "note": "Revisits U0_L01-L04 vocabulary and particles (は, を, へ) combined with basic Katakana loanwords."
+  },
+  "quality": {
+    "overall_confidence": "medium",
+    "assumptions": [
+      "U0_L05 has grammar_tags: [] and kanji: [] in lessons.json.",
+      "lessons.json lists 'トイレ（おてあらい）' as one combined entry; vocab[] preserves that exact key while examples use 'おてあらい' and 'トイレ'.",
+      "script_points[].examples includes decodable Katakana drill words (エア, ナイフ, ミルク, ワイン) composed strictly of taught U0_L05 characters."
+    ],
+    "uncertain_items": [
+      "Filled missing Burmese meaning in lessons.json for 'メモ' (မှတ်စု).",
+      "Elliptic phrases without verbs/copula due to U0 script-only constraints.",
+      "Curriculum overlap: U0_L05 assigns vocab 'シャツ' (containing small ャ) before Katakana yoon 'キャ〜ピョ' is taught in U0_L06."
+    ],
+    "for_japanese_speaker": [
+      "Verify whether elliptic phrases like 'あさ、コーヒー を。' are acceptable for script-only reading practice."
+    ],
+    "for_burmese_reader": [
+      "Confirm Burmese meaning added for 'メモ' (မှတ်စု).",
+      "Review Katakana stroke-direction explanations for シ/ツ and ソ/ン."
+    ]
+  }
+}

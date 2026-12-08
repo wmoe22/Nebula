@@ -1,0 +1,472 @@
+{
+  "book": "learn1",
+  "lesson": 15,
+  "source_chunks": [
+    "batch8.md"
+  ],
+  "function": "Request and grant permission, state rules or prohibitions, report enduring personal states and jobs, and negate knowledge properly.",
+  "grammar": [
+    {
+      "pattern": "Vて も いいですか",
+      "use": "Requests approval to do something, inviting either casual consent or a polite refusal.",
+      "tag": "asking_permission_te_mo_ii_desuka",
+      "prerequisites": [
+        "verb_groups_and_te_form_conjugation"
+      ],
+      "common_confusions": [
+        "Saying はい、してもいいです to a superior instead of どうぞ",
+        "Omitting も between the te-form and いいですか"
+      ]
+    },
+    {
+      "pattern": "Vて は いけません",
+      "use": "Declares a rule, ban, or warning against an action, appropriate for equals, juniors, or public notices.",
+      "tag": "prohibition_te_wa_ikemasen",
+      "prerequisites": [
+        "verb_groups_and_te_form_conjugation"
+      ],
+      "common_confusions": [
+        "Pronouncing は as ha rather than wa",
+        "Using this blunt prohibition directly toward a boss or teacher"
+      ]
+    },
+    {
+      "pattern": "Vて います (Resultant State & Habitual)",
+      "use": "Reports a lasting condition after a past change or a regular occupation and business activity.",
+      "tag": "resultant_state_and_habitual_te_imasu",
+      "prerequisites": [
+        "present_progressive_te_imasu"
+      ],
+      "common_confusions": [
+        "Reading 結婚しています as currently holding a wedding ceremony",
+        "Using 住みます instead of 住んでいます for where someone currently lives"
+      ]
+    },
+    {
+      "pattern": "知っています vs. 知りません",
+      "use": "Pairs affirmative 知っています with the simple negative 知りません to express lack of knowledge.",
+      "tag": "negation_of_shitte_imasu_shirimasen",
+      "prerequisites": [
+        "resultant_state_and_habitual_te_imasu"
+      ],
+      "common_confusions": [
+        "Forming 知っていません as the negative of 知っています"
+      ]
+    },
+    {
+      "pattern": "Noun（place）に Verb",
+      "use": "Indicates the exact surface or spot where someone puts, parks, or attaches something.",
+      "tag": "landing_point_particle_ni",
+      "prerequisites": [
+        "verb_groups_and_te_form_conjugation"
+      ],
+      "common_confusions": [
+        "Using で instead of に with placement verbs like 置きます and 止めます"
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "ja": "立ちます",
+      "reading": "たちます",
+      "my": "မတ်တတ်ရပ်သည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "座ります",
+      "reading": "すわります",
+      "my": "ထိုင်သည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "使います",
+      "reading": "つかいます",
+      "my": "အသုံးပြုသည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "置きます",
+      "reading": "おきます",
+      "my": "ထားသည် (ပစ္စည်းတစ်ခုခုကို)",
+      "pos": "verb"
+    },
+    {
+      "ja": "作ります・造ります",
+      "reading": "つくります",
+      "my": "ပြုလုပ်သည်၊ တည်ဆောက်သည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "売ります",
+      "reading": "うります",
+      "my": "ရောင်းသည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "知ります",
+      "reading": "しります",
+      "my": "သိသည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "住みます",
+      "reading": "すみます",
+      "my": "နေထိုင်သည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "研究します",
+      "reading": "けんきゅうします",
+      "my": "သုတေသနပြုသည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "知っています",
+      "reading": "しっています",
+      "my": "သိထားသည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "住んでいます［大阪に〜］",
+      "reading": "すんでいます［おおさかに〜］",
+      "my": "[အိုဆာကာမှာ] နေထိုင်လျက်ရှိသည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "資料",
+      "reading": "しりょう",
+      "my": "စာရွက်စာတမ်း၊ အချက်အလက်",
+      "pos": "noun"
+    },
+    {
+      "ja": "カタログ",
+      "reading": "カタログ",
+      "my": "ကတ်တလောက် (ပစ္စည်းစာရင်းစာအုပ်)",
+      "pos": "noun"
+    },
+    {
+      "ja": "時刻表",
+      "reading": "じこくひょう",
+      "my": "အချိန်ဇယား (ရထား၊ ဘတ်စ်ကား)",
+      "pos": "noun"
+    },
+    {
+      "ja": "服",
+      "reading": "ふく",
+      "my": "အဝတ်အစား",
+      "pos": "noun"
+    },
+    {
+      "ja": "製品",
+      "reading": "せいひん",
+      "my": "ထုတ်ကုန်ပစ္စည်း",
+      "pos": "noun"
+    },
+    {
+      "ja": "ソフト",
+      "reading": "ソフト",
+      "my": "ဆော့ဖ်ဝဲ",
+      "pos": "noun"
+    },
+    {
+      "ja": "専門",
+      "reading": "せんもん",
+      "my": "အထူးပြုဘာသာရပ်",
+      "pos": "noun"
+    },
+    {
+      "ja": "歯医者",
+      "reading": "はいしゃ",
+      "my": "သွားဆရာဝန်",
+      "pos": "noun"
+    },
+    {
+      "ja": "床屋",
+      "reading": "とこや",
+      "my": "ဆံပင်ညှပ်ဆိုင်",
+      "pos": "noun"
+    },
+    {
+      "ja": "プレイガイド",
+      "reading": "プレイガイド",
+      "my": "လက်မှတ်အရောင်းဌာန",
+      "pos": "noun"
+    },
+    {
+      "ja": "独身",
+      "reading": "どくしん",
+      "my": "တစ်ကိုယ်ရေတစ်ကာယ (အိမ်ထောင်မရှိသူ)",
+      "pos": "noun"
+    },
+    {
+      "ja": "特に",
+      "reading": "とくに",
+      "my": "အထူးသဖြင့်",
+      "pos": "other"
+    },
+    {
+      "ja": "思い出します",
+      "reading": "おもいだします",
+      "my": "ပြန်လည်သတိရသည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "ご家族",
+      "reading": "ごかぞく",
+      "my": "(သူတစ်ပါး၏) မိသားစု",
+      "pos": "noun"
+    },
+    {
+      "ja": "いらっしゃいます",
+      "reading": "いらっしゃいます",
+      "my": "ရှိတော်မူသည် (います ၏ယဉ်ကျေးသောအသုံး)",
+      "pos": "verb"
+    },
+    {
+      "ja": "高校",
+      "reading": "こうこう",
+      "my": "အထက်တန်းကျောင်း",
+      "pos": "noun"
+    }
+  ],
+  "kanji": [
+    {
+      "char": "立",
+      "readings": [
+        "た"
+      ]
+    },
+    {
+      "char": "座",
+      "readings": [
+        "すわ"
+      ]
+    },
+    {
+      "char": "使",
+      "readings": [
+        "つか"
+      ]
+    },
+    {
+      "char": "置",
+      "readings": [
+        "お"
+      ]
+    },
+    {
+      "char": "作",
+      "readings": [
+        "つく"
+      ]
+    },
+    {
+      "char": "造",
+      "readings": [
+        "つく"
+      ]
+    },
+    {
+      "char": "売",
+      "readings": [
+        "う"
+      ]
+    },
+    {
+      "char": "知",
+      "readings": [
+        "し"
+      ]
+    },
+    {
+      "char": "住",
+      "readings": [
+        "す"
+      ]
+    },
+    {
+      "char": "研",
+      "readings": [
+        "けん"
+      ]
+    },
+    {
+      "char": "究",
+      "readings": [
+        "きゅう"
+      ]
+    },
+    {
+      "char": "資",
+      "readings": [
+        "し"
+      ]
+    },
+    {
+      "char": "料",
+      "readings": [
+        "りょう"
+      ]
+    },
+    {
+      "char": "時",
+      "readings": [
+        "じ"
+      ]
+    },
+    {
+      "char": "刻",
+      "readings": [
+        "こく"
+      ]
+    },
+    {
+      "char": "表",
+      "readings": [
+        "ひょう"
+      ]
+    },
+    {
+      "char": "服",
+      "readings": [
+        "ふく"
+      ]
+    },
+    {
+      "char": "製",
+      "readings": [
+        "せい"
+      ]
+    },
+    {
+      "char": "品",
+      "readings": [
+        "ひん"
+      ]
+    },
+    {
+      "char": "専",
+      "readings": [
+        "せん"
+      ]
+    },
+    {
+      "char": "門",
+      "readings": [
+        "もん"
+      ]
+    },
+    {
+      "char": "歯",
+      "readings": [
+        "は"
+      ]
+    },
+    {
+      "char": "医",
+      "readings": [
+        "い"
+      ]
+    },
+    {
+      "char": "者",
+      "readings": [
+        "しゃ"
+      ]
+    },
+    {
+      "char": "床",
+      "readings": [
+        "とこ"
+      ]
+    },
+    {
+      "char": "屋",
+      "readings": [
+        "や"
+      ]
+    },
+    {
+      "char": "独",
+      "readings": [
+        "どく"
+      ]
+    },
+    {
+      "char": "身",
+      "readings": [
+        "しん"
+      ]
+    },
+    {
+      "char": "特",
+      "readings": [
+        "とく"
+      ]
+    },
+    {
+      "char": "思",
+      "readings": [
+        "おも"
+      ]
+    },
+    {
+      "char": "出",
+      "readings": [
+        "だ"
+      ]
+    },
+    {
+      "char": "家",
+      "readings": [
+        "か"
+      ]
+    },
+    {
+      "char": "族",
+      "readings": [
+        "ぞく"
+      ]
+    },
+    {
+      "char": "高",
+      "readings": [
+        "こう"
+      ]
+    },
+    {
+      "char": "校",
+      "readings": [
+        "こう"
+      ]
+    }
+  ],
+  "burmese_terms": [
+    {
+      "concept": "Asking permission (〜てもいいですか)",
+      "term_my": "ခွင့်ပြုချက်တောင်းခံခြင်း「〜てもいいですか」"
+    },
+    {
+      "concept": "Prohibition (〜てはいけません)",
+      "term_my": "တားမြစ်ခြင်း「〜てはいけません」"
+    },
+    {
+      "concept": "Resultant state (〜ています)",
+      "term_my": "အခြေအနေတည်မြဲမှုပြ「〜ています」"
+    },
+    {
+      "concept": "Affirmative 知っています vs. negative 知りません",
+      "term_my": "「知っています」နှင့်「知りません」ခြွင်းချက်"
+    }
+  ],
+  "teaching_approach": "The lesson builds directly on the te-form from Lesson 14 to contrast permission and prohibition pairs, then expands 〜ています from ongoing motion to persistent personal states and occupations.",
+  "burmese_difficulty_notes": [
+    "Reading は as wa inside 〜てはいけません instead of ha",
+    "Distinguishing progressive 〜ています from resultant-stative predicates like 結婚しています and 住んでいます",
+    "Remembering to negate 知っています with 知りません rather than 知っていません",
+    "Selecting に for static residence with 住んでいます versus で for active workplace with 働いています"
+  ],
+  "beyond_n5": [],
+  "confidence": "high",
+  "notes": "Cleanly structured lesson with 5 grammar points, 27 vocabulary items, and 35 kanji."
+}

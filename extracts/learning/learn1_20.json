@@ -1,0 +1,380 @@
+{
+  "book": "learn1",
+  "lesson": 20,
+  "source_chunks": [
+    "batch10.md"
+  ],
+  "function": "Shift polite predicates into plain forms across all tenses and polarities for informal talk with peers and relatives.",
+  "grammar": [
+    {
+      "pattern": "Plain Form (普通形) vs. Polite Form (丁寧形)",
+      "use": "Converts verb, adjective, and noun predicates into dictionary, ない, た, and なかった forms for informal speech and embedded clauses.",
+      "tag": "polite_vs_plain_form_paradigm",
+      "prerequisites": [
+        "verb_dictionary_form",
+        "verb_nai_form",
+        "verb_ta_form",
+        "adjective_past_negative"
+      ],
+      "common_confusions": [
+        "Attaching だ after い-adjectives instead of dropping です",
+        "Using ます or です inside plain-style sentences"
+      ]
+    },
+    {
+      "pattern": "Plain-Style Questions (Rising Intonation)",
+      "use": "Forms informal yes-no queries by omitting か and raising pitch on the final syllable, while removing だ on nouns and な-adjectives.",
+      "tag": "plain_style_questions_intonation",
+      "prerequisites": [
+        "polite_vs_plain_form_paradigm"
+      ],
+      "common_confusions": [
+        "Keeping だ before a rising question mark on noun predicates",
+        "Adding か to casual verb questions"
+      ]
+    },
+    {
+      "pattern": "Plain-Style Replies (うん / ううん)",
+      "use": "Answers informal questions using うん or ううん and bare noun or な-adjective predicates, optionally adding よ for emphasis.",
+      "tag": "plain_style_responses_un_uun",
+      "prerequisites": [
+        "plain_style_questions_intonation"
+      ],
+      "common_confusions": [
+        "Using いいえ or はい in strictly casual exchanges",
+        "Forgetting だ when appending よ to a noun reply"
+      ]
+    },
+    {
+      "pattern": "Casual Particle Omission (は, を, へ, が)",
+      "use": "Leaves out topic, object, and direction markers during relaxed conversation when shared context keeps roles clear.",
+      "tag": "casual_particle_dropping",
+      "prerequisites": [
+        "polite_vs_plain_form_paradigm"
+      ],
+      "common_confusions": [
+        "Dropping location or instrument markers like で and に that carry essential meaning",
+        "Omitting particles in formal writing or polite speech"
+      ]
+    },
+    {
+      "pattern": "〜けど",
+      "use": "Links contrasting clauses or softens an opening remark in casual dialogue as the informal counterpart of 〜が.",
+      "tag": "casual_conjunction_kedo",
+      "prerequisites": [
+        "polite_vs_plain_form_paradigm"
+      ],
+      "common_confusions": [
+        "Mixing 〜けど into stiff polite presentations instead of 〜が",
+        "Attaching 〜けど directly to a bare noun without だ in non-question statements"
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "ja": "要ります［ビザが〜］",
+      "reading": "いります［ビザが〜］",
+      "my": "[ဗီဇာ] လိုအပ်သည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "調べます",
+      "reading": "しらべます",
+      "my": "စုံစမ်းစစ်ဆေးသည်၊ ရှာဖွေသည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "直します",
+      "reading": "なおします",
+      "my": "ပြင်ဆင်သည်၊ အမှားပြင်သည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "修理します",
+      "reading": "しゅうりします",
+      "my": "စက်ပစ္စည်းပြုပြင်သည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "電話します",
+      "reading": "でんわします",
+      "my": "ဖုန်းဆက်သည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "僕",
+      "reading": "ぼく",
+      "my": "ကျွန်တော် (ယောက်ျားလေးသုံး ရင်းနှီးသောနာမ်စား)",
+      "pos": "noun"
+    },
+    {
+      "ja": "君",
+      "reading": "きみ",
+      "my": "မင်း၊ နင် (ရင်းနှီးသူ/ငယ်သူကိုခေါ်သောနာမ်စား)",
+      "pos": "noun"
+    },
+    {
+      "ja": "〜君",
+      "reading": "〜くん",
+      "my": "မောင်〜 (ယောက်ျားလေးအမည်နောက်ဆက်)",
+      "pos": "other"
+    },
+    {
+      "ja": "うん",
+      "reading": "うん",
+      "my": "အင်း (ရင်းနှီးသောအဖြေစကား)",
+      "pos": "other"
+    },
+    {
+      "ja": "ううん",
+      "reading": "ううん",
+      "my": "ဟင့်အင်း (ရင်းနှီးသောအငြင်းစကား)",
+      "pos": "other"
+    },
+    {
+      "ja": "サラリーマン",
+      "reading": "サラリーマン",
+      "my": "လစာစားဝန်ထမ်း",
+      "pos": "noun"
+    },
+    {
+      "ja": "ことば",
+      "reading": "ことば",
+      "my": "စကားလုံး၊ ဘာသာစကား",
+      "pos": "noun"
+    },
+    {
+      "ja": "物価",
+      "reading": "ぶっか",
+      "my": "ကုန်ဈေးနှုန်း",
+      "pos": "noun"
+    },
+    {
+      "ja": "着物",
+      "reading": "きもの",
+      "my": "ကီမိုနို (ဂျပန်ရိုးရာဝတ်စုံ)",
+      "pos": "noun"
+    },
+    {
+      "ja": "ビザ",
+      "reading": "ビザ",
+      "my": "ဗီဇာ (ပြည်ဝင်ခွင့်)",
+      "pos": "noun"
+    },
+    {
+      "ja": "初め",
+      "reading": "はじめ",
+      "my": "အစ၊ ပထမဦးဆုံး",
+      "pos": "noun"
+    },
+    {
+      "ja": "終わり",
+      "reading": "おわり",
+      "my": "အဆုံး၊ ပြီးဆုံးခြင်း",
+      "pos": "noun"
+    },
+    {
+      "ja": "こっち",
+      "reading": "こっち",
+      "my": "ဒီဘက် (こちら ၏ရင်းနှီးသောအသုံး)",
+      "pos": "noun"
+    },
+    {
+      "ja": "そっち",
+      "reading": "そっち",
+      "my": "အဲဒီဘက် (そちら ၏ရင်းနှီးသောအသုံး)",
+      "pos": "noun"
+    },
+    {
+      "ja": "あっち",
+      "reading": "あっち",
+      "my": "ဟိုဘက် (あちら ၏ရင်းနှီးသောအသုံး)",
+      "pos": "noun"
+    },
+    {
+      "ja": "どっち",
+      "reading": "どっち",
+      "my": "ဘယ်ဘက်/ဘယ်ဟာ (どちら ၏ရင်းနှီးသောအသုံး)",
+      "pos": "noun"
+    },
+    {
+      "ja": "この間",
+      "reading": "このあいだ",
+      "my": "ဟိုတလောက",
+      "pos": "noun"
+    },
+    {
+      "ja": "みんなで",
+      "reading": "みんなで",
+      "my": "အားလုံးအတူတကွ",
+      "pos": "other"
+    },
+    {
+      "ja": "〜けど",
+      "reading": "〜けど",
+      "my": "〜ပေမယ့် (〜が ၏ရင်းနှီးသောအသုံး)",
+      "pos": "particle"
+    },
+    {
+      "ja": "国へ帰るの？",
+      "reading": "くにへかえるの？",
+      "my": "နိုင်ငံပြန်တော့မလို့လား",
+      "pos": "other"
+    },
+    {
+      "ja": "どうするの？",
+      "reading": "どうするの？",
+      "my": "ဘယ်လိုလုပ်မှာလဲ",
+      "pos": "other"
+    },
+    {
+      "ja": "どうしようかな",
+      "reading": "どうしようかな",
+      "my": "ဘယ်လိုလုပ်ရင်ကောင်းမလဲနော်",
+      "pos": "other"
+    },
+    {
+      "ja": "よかったら",
+      "reading": "よかったら",
+      "my": "အဆင်ပြေမယ်ဆိုရင်",
+      "pos": "other"
+    },
+    {
+      "ja": "色々",
+      "reading": "いろいろ",
+      "my": "အမျိုးမျိုး",
+      "pos": "adj"
+    }
+  ],
+  "kanji": [
+    {
+      "char": "要",
+      "readings": [
+        "い"
+      ]
+    },
+    {
+      "char": "調",
+      "readings": [
+        "しら"
+      ]
+    },
+    {
+      "char": "直",
+      "readings": [
+        "なお"
+      ]
+    },
+    {
+      "char": "修",
+      "readings": [
+        "しゅう"
+      ]
+    },
+    {
+      "char": "理",
+      "readings": [
+        "り"
+      ]
+    },
+    {
+      "char": "電",
+      "readings": [
+        "でん"
+      ]
+    },
+    {
+      "char": "話",
+      "readings": [
+        "わ"
+      ]
+    },
+    {
+      "char": "僕",
+      "readings": [
+        "ぼく"
+      ]
+    },
+    {
+      "char": "君",
+      "readings": [
+        "きみ",
+        "くん"
+      ]
+    },
+    {
+      "char": "物",
+      "readings": [
+        "ぶっ",
+        "もの"
+      ]
+    },
+    {
+      "char": "価",
+      "readings": [
+        "か"
+      ]
+    },
+    {
+      "char": "着",
+      "readings": [
+        "き"
+      ]
+    },
+    {
+      "char": "初",
+      "readings": [
+        "はじ"
+      ]
+    },
+    {
+      "char": "終",
+      "readings": [
+        "お"
+      ]
+    },
+    {
+      "char": "間",
+      "readings": [
+        "あいだ"
+      ]
+    },
+    {
+      "char": "色",
+      "readings": [
+        "いろ"
+      ]
+    }
+  ],
+  "burmese_terms": [
+    {
+      "concept": "Polite style / Polite form",
+      "term_my": "ယဉ်ကျေးသောပုံစံ (丁寧体・丁寧形)"
+    },
+    {
+      "concept": "Plain style / Plain form",
+      "term_my": "ရင်းနှီးသောပုံစံ (普通体・普通形)"
+    },
+    {
+      "concept": "Particle omission in casual speech",
+      "term_my": "ဝိဘတ်ဖြုတ်ချခြင်း"
+    },
+    {
+      "concept": "Asking questions via rising intonation (dropping か)",
+      "term_my": "အတက်အင်တိုနေးရှင်းဖြင့်မေးခြင်း"
+    }
+  ],
+  "teaching_approach": "The lesson organizes plain conjugations into a four-cell grid for verbs, adjectives, and nouns before demonstrating how questions, replies, and particles simplify in relaxed speech. It also sets social boundaries on register so students reserve plain forms for close relationships.",
+  "burmese_difficulty_notes": [
+    "Knowing when だ is required in plain statements yet omitted in casual questions and bare answers",
+    "Distinguishing Group I 要ります (needs が for the required item) from homophonous 入ります",
+    "Reserving plain speech for close friends or juniors rather than teachers and strangers",
+    "Recognizing which particles can be omitted safely without losing location or instrument meaning"
+  ],
+  "beyond_n5": [
+    "casual_particle_dropping",
+    "casual_conjunction_kedo"
+  ],
+  "confidence": "high",
+  "notes": "Cleanly structured lesson with 5 grammar points, 29 vocabulary items, and 16 unique kanji."
+}

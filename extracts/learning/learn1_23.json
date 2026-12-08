@@ -1,0 +1,515 @@
+{
+  "book": "learn1",
+  "lesson": 23,
+  "source_chunks": [
+    "batch12.md"
+  ],
+  "function": "Anchor actions in time with 〜とき, state automatic outcomes with 〜と, and trace movement paths with を.",
+  "grammar": [
+    {
+      "pattern": "V辞書形 / Vない / い-Adj / な-Adj な / Noun の とき、〜",
+      "use": "Sets a temporal frame using plain verbs or い-adjectives directly, な after な-adjectives, and の after nouns.",
+      "tag": "temporal_clause_toki",
+      "prerequisites": [
+        "polite_vs_plain_form_paradigm"
+      ],
+      "common_confusions": [
+        "Omitting な on な-adjectives or の on nouns ahead of とき",
+        "Attaching だ directly before とき"
+      ]
+    },
+    {
+      "pattern": "V辞書形 とき vs. Vた とき",
+      "use": "Signals relative timing so dictionary-form とき precedes or overlaps the main act while た-form とき follows completion.",
+      "tag": "toki_nonpast_vs_past_aspect",
+      "prerequisites": [
+        "temporal_clause_toki"
+      ],
+      "common_confusions": [
+        "Matching とき verb tense to the main clause past tense instead of relative order",
+        "Using Vた とき for actions taken before reaching a destination"
+      ]
+    },
+    {
+      "pattern": "V辞書形 / Vない と、〜",
+      "use": "Links a trigger to an automatic, mechanical, or habitual consequence, barring requests, invitations, or wishes in the result.",
+      "tag": "conditional_to_inevitable_result",
+      "prerequisites": [
+        "verb_dictionary_form",
+        "verb_nai_form"
+      ],
+      "common_confusions": [
+        "Putting 〜てください or 〜ましょう in the main clause after 〜と",
+        "Using 〜と for one-off hypothetical plans instead of inevitable outcomes"
+      ]
+    },
+    {
+      "pattern": "Noun が Adjective / V",
+      "use": "Marks subjects of 〜とき or 〜と embedded clauses and natural phenomena with が instead of topic は.",
+      "tag": "subordinate_clause_subject_particle_ga",
+      "prerequisites": [
+        "temporal_clause_toki",
+        "conditional_to_inevitable_result"
+      ],
+      "common_confusions": [
+        "Placing topic は on subjects within 〜とき or 〜と embedded clauses"
+      ]
+    },
+    {
+      "pattern": "Noun（place）を V（motion）",
+      "use": "Indicates the road, bridge, park, or crossing traversed by a motion verb using を.",
+      "tag": "motion_traversal_particle_o",
+      "prerequisites": [
+        "motion_particles_e_ni"
+      ],
+      "common_confusions": [
+        "Using で instead of を for walking along a street or crossing a bridge",
+        "Confusing traversal を with direct-object を"
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "ja": "聞きます［先生に〜］",
+      "reading": "ききます［せんせいに〜］",
+      "my": "[ဆရာ့ကို] မေးမြန်းသည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "回します",
+      "reading": "まわします",
+      "my": "လှည့်သည် (ခလုတ် စသည်)",
+      "pos": "verb"
+    },
+    {
+      "ja": "引きます",
+      "reading": "ひきます",
+      "my": "ဆွဲသည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "変えます",
+      "reading": "かえます",
+      "my": "ပြောင်းလဲသည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "さわります［ドアに〜］",
+      "reading": "さわります［ドアに〜］",
+      "my": "[တံခါးကို] ထိသည်၊ ကိုင်တွယ်သည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "出ます［お釣りが〜］",
+      "reading": "でます［おつりが〜］",
+      "my": "[ပြန်အမ်းငွေ] ထွက်လာသည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "動きます［時計が〜］",
+      "reading": "うごきます［とけいが〜］",
+      "my": "[နာရီ] အလုပ်လုပ်သည် / ရွေ့လျားသည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "歩きます［道を〜］",
+      "reading": "あるきます［みちを〜］",
+      "my": "[လမ်းပေါ်] လမ်းလျှောက်သည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "渡ります［橋を〜］",
+      "reading": "わたります［はしを〜］",
+      "my": "[တံတား] ဖြတ်ကူးသည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "気をつけます［車に〜］",
+      "reading": "きをつけます［くるまに〜］",
+      "my": "[ကားကို] သတိထားသည်၊ ဂရုစိုက်သည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "引っ越しします",
+      "reading": "ひっこしします",
+      "my": "အိမ်ပြောင်းသည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "電気屋",
+      "reading": "でんきや",
+      "my": "လျှပ်စစ်ပစ္စည်းဆိုင်",
+      "pos": "noun"
+    },
+    {
+      "ja": "〜屋",
+      "reading": "〜や",
+      "my": "〜ဆိုင် / 〜ဆိုင်ရှင်",
+      "pos": "other"
+    },
+    {
+      "ja": "サイズ",
+      "reading": "サイズ",
+      "my": "အရွယ်အစား (Size)",
+      "pos": "noun"
+    },
+    {
+      "ja": "音",
+      "reading": "おと",
+      "my": "အသံ",
+      "pos": "noun"
+    },
+    {
+      "ja": "機械",
+      "reading": "きかい",
+      "my": "စက်၊ စက်ပစ္စည်း",
+      "pos": "noun"
+    },
+    {
+      "ja": "つまみ",
+      "reading": "つまみ",
+      "my": "လှည့်ခလုတ် (ဘူး/စက်ခလုတ်)",
+      "pos": "noun"
+    },
+    {
+      "ja": "故障",
+      "reading": "こしょう",
+      "my": "စက်ပျက်ခြင်း၊ ချို့ယွင်းခြင်း",
+      "pos": "noun"
+    },
+    {
+      "ja": "道",
+      "reading": "みち",
+      "my": "လမ်း",
+      "pos": "noun"
+    },
+    {
+      "ja": "交差点",
+      "reading": "こうさてん",
+      "my": "လမ်းဆုံ၊ မီးပွိုင့်လမ်းဆုံ",
+      "pos": "noun"
+    },
+    {
+      "ja": "信号",
+      "reading": "しんごう",
+      "my": "မီးပွိုင့်၊ အချက်ပြမီး",
+      "pos": "noun"
+    },
+    {
+      "ja": "角",
+      "reading": "かど",
+      "my": "ထောင့် (လမ်းထောင့်)",
+      "pos": "noun"
+    },
+    {
+      "ja": "橋",
+      "reading": "はし",
+      "my": "တံတား",
+      "pos": "noun"
+    },
+    {
+      "ja": "駐車場",
+      "reading": "ちゅうしゃじょう",
+      "my": "ကားရပ်နားစခန်း (ပါကင်)",
+      "pos": "noun"
+    },
+    {
+      "ja": "〜目",
+      "reading": "〜め",
+      "my": "〜မြောက် (အစဉ်လိုက်ပြစကားလုံး)",
+      "pos": "other"
+    },
+    {
+      "ja": "［お］正月",
+      "reading": "［お］しょうがつ",
+      "my": "နှစ်သစ်ကူးပွဲတော် (ဂျပန်နှစ်ဆန်း ၁ ရက်)",
+      "pos": "noun"
+    },
+    {
+      "ja": "ごちそうさまでした",
+      "reading": "ごちそうさまでした",
+      "my": "စားကောင်းပါတယ် / ကျွေးမွေးဧည့်ခံမှုအတွက်ကျေးဇူးတင်ပါတယ်",
+      "pos": "other"
+    },
+    {
+      "ja": "建物",
+      "reading": "たてもの",
+      "my": "အဆောက်အအုံ",
+      "pos": "noun"
+    },
+    {
+      "ja": "外国人登録証",
+      "reading": "がいこくじんとうろくしょう",
+      "my": "နိုင်ငံခြားသားမှတ်ပုံတင်ကတ်ပြား",
+      "pos": "noun"
+    }
+  ],
+  "kanji": [
+    {
+      "char": "聞",
+      "readings": [
+        "き"
+      ]
+    },
+    {
+      "char": "回",
+      "readings": [
+        "まわ"
+      ]
+    },
+    {
+      "char": "引",
+      "readings": [
+        "ひ",
+        "ひっ"
+      ]
+    },
+    {
+      "char": "変",
+      "readings": [
+        "か"
+      ]
+    },
+    {
+      "char": "出",
+      "readings": [
+        "で"
+      ]
+    },
+    {
+      "char": "動",
+      "readings": [
+        "うご"
+      ]
+    },
+    {
+      "char": "歩",
+      "readings": [
+        "ある"
+      ]
+    },
+    {
+      "char": "渡",
+      "readings": [
+        "わた"
+      ]
+    },
+    {
+      "char": "気",
+      "readings": [
+        "き"
+      ]
+    },
+    {
+      "char": "越",
+      "readings": [
+        "こ"
+      ]
+    },
+    {
+      "char": "電",
+      "readings": [
+        "でん"
+      ]
+    },
+    {
+      "char": "屋",
+      "readings": [
+        "や"
+      ]
+    },
+    {
+      "char": "音",
+      "readings": [
+        "おと"
+      ]
+    },
+    {
+      "char": "機",
+      "readings": [
+        "き"
+      ]
+    },
+    {
+      "char": "械",
+      "readings": [
+        "かい"
+      ]
+    },
+    {
+      "char": "故",
+      "readings": [
+        "こ"
+      ]
+    },
+    {
+      "char": "障",
+      "readings": [
+        "しょう"
+      ]
+    },
+    {
+      "char": "道",
+      "readings": [
+        "みち"
+      ]
+    },
+    {
+      "char": "交",
+      "readings": [
+        "こう"
+      ]
+    },
+    {
+      "char": "差",
+      "readings": [
+        "さ"
+      ]
+    },
+    {
+      "char": "点",
+      "readings": [
+        "てん"
+      ]
+    },
+    {
+      "char": "信",
+      "readings": [
+        "しん"
+      ]
+    },
+    {
+      "char": "号",
+      "readings": [
+        "ごう"
+      ]
+    },
+    {
+      "char": "角",
+      "readings": [
+        "かど"
+      ]
+    },
+    {
+      "char": "橋",
+      "readings": [
+        "はし"
+      ]
+    },
+    {
+      "char": "駐",
+      "readings": [
+        "ちゅう"
+      ]
+    },
+    {
+      "char": "車",
+      "readings": [
+        "しゃ"
+      ]
+    },
+    {
+      "char": "場",
+      "readings": [
+        "じょう"
+      ]
+    },
+    {
+      "char": "目",
+      "readings": [
+        "め"
+      ]
+    },
+    {
+      "char": "正",
+      "readings": [
+        "しょう"
+      ]
+    },
+    {
+      "char": "月",
+      "readings": [
+        "がつ"
+      ]
+    },
+    {
+      "char": "建",
+      "readings": [
+        "たて"
+      ]
+    },
+    {
+      "char": "物",
+      "readings": [
+        "もの"
+      ]
+    },
+    {
+      "char": "外",
+      "readings": [
+        "がい"
+      ]
+    },
+    {
+      "char": "国",
+      "readings": [
+        "こく"
+      ]
+    },
+    {
+      "char": "人",
+      "readings": [
+        "じん"
+      ]
+    },
+    {
+      "char": "登",
+      "readings": [
+        "とう"
+      ]
+    },
+    {
+      "char": "録",
+      "readings": [
+        "ろく"
+      ]
+    },
+    {
+      "char": "証",
+      "readings": [
+        "しょう"
+      ]
+    }
+  ],
+  "burmese_terms": [
+    {
+      "concept": "Temporal clause 〜とき (\"when \\~\")",
+      "term_my": "အချိန်ပြဝါကျ「〜とき」"
+    },
+    {
+      "concept": "Non-past vs. past aspect before とき",
+      "term_my": "「V辞書形 とき」နှင့်「Vた とき」ခြားနားချက်"
+    },
+    {
+      "concept": "Automatic/inevitable conditional 〜と",
+      "term_my": "သဘာဝအလျောက်အကျိုးဆက်ပြ「〜と」"
+    },
+    {
+      "concept": "Path/traversal particle を",
+      "term_my": "ဖြတ်သန်းသွားလာရာနေရာပြဝိဘတ်「を」"
+    }
+  ],
+  "teaching_approach": "The lesson separates relative aspect inside 〜とき clauses from overall sentence tense, then introduces 〜と for predictable machine operations and street directions. Traversal particle を integrates naturally into route-giving practice.",
+  "burmese_difficulty_notes": [
+    "Choosing dictionary form versus た-form before とき based on action sequence rather than main-clause tense",
+    "Avoiding volitional endings such as requests or invitations after 〜と",
+    "Using に rather than を for the person questioned with 聞きます and the target touched with さわります",
+    "Marking motion paths with を instead of location particle で"
+  ],
+  "beyond_n5": [
+    "toki_nonpast_vs_past_aspect",
+    "conditional_to_inevitable_result"
+  ],
+  "confidence": "high",
+  "notes": "Cleanly structured lesson with 5 grammar points, 29 vocabulary items, and 39 unique kanji."
+}

@@ -1,0 +1,314 @@
+{
+  "unit_id": "U4",
+  "lesson_id": "U4_L02",
+  "title_ja": "何をして・どこで",
+  "title_my": "「何をしますか」နှင့် ပြုလုပ်ရာနေရာ「で」",
+  "can_do": {
+    "en": "Ask what someone does with 何をしますか and mark action locations with で.",
+    "my": "「何(なに)を しますか」 ဖြင့် ဘာလုပ်သလဲ မေးမြန်းနိုင်ပြီး လှုပ်ရှားမှုပြုလုပ်ရာနေရာကို 「で」 ဖြင့် ပြောနိုင်မည်။"
+  },
+  "vocab": [
+    {
+      "theme": "Food & Groceries",
+      "ja": "朝ごはん",
+      "kanji": "朝ごはん",
+      "reading": "あさごはん",
+      "my": "မနက်စာ",
+      "pos": "noun",
+      "example": {
+        "ja": "わたしは 毎(まい)あさ 七時(しちじ)に あさごはんを 食(た)べます。",
+        "reading": "わたしは まいあさ しちじに あさごはんを たべます。",
+        "my": "ကျွန်တော် မနက်တိုင်း ၇ နာရီမှာ မနက်စာ စားပါတယ်။"
+      },
+      "confidence": "high",
+      "review_note": "Kanji 朝 is not in cumulative U0-U4_L02 kanji, so example uses hiragana あさごはん."
+    },
+    {
+      "theme": "Food & Groceries",
+      "ja": "魚",
+      "kanji": "魚",
+      "reading": "さかな",
+      "my": "ငါး",
+      "pos": "noun",
+      "example": {
+        "ja": "きのう、スーパーで さかなを 買(か)いました。",
+        "reading": "きのう、スーパーで さかなを かいました。",
+        "my": "မနေ့က စူပါမားကတ်မှာ ငါး ဝယ်ခဲ့ပါတယ်။"
+      },
+      "confidence": "high",
+      "review_note": "Kanji 魚 is not in cumulative U0-U4_L02 kanji, so example uses hiragana さかな."
+    },
+    {
+      "theme": "Food & Groceries",
+      "ja": "野菜",
+      "kanji": "野菜",
+      "reading": "やさい",
+      "my": "ဟင်းသီးဟင်းရွက်",
+      "pos": "noun",
+      "example": {
+        "ja": "ははは スーパーで やさいを 買(か)います。",
+        "reading": "ははは スーパーで やさいを かいます。",
+        "my": "အမေ စူပါမားကတ်မှာ ဟင်းသီးဟင်းရွက် ဝယ်ပါတယ်။"
+      },
+      "confidence": "high",
+      "review_note": "Kanji 野 and 菜 are not in cumulative U0-U4_L02 kanji."
+    },
+    {
+      "theme": "Food & Groceries",
+      "ja": "果物",
+      "kanji": "果物",
+      "reading": "くだもの",
+      "my": "သစ်သီးဝလံ",
+      "pos": "noun",
+      "example": {
+        "ja": "わたしは デパートで くだものを 買(か)いました。",
+        "reading": "わたしは デパートで くだものを かいました。",
+        "my": "ကျွန်တော် ကုန်တိုက်မှာ သစ်သီးဝလံ ဝယ်ခဲ့ပါတယ်။"
+      },
+      "confidence": "high",
+      "review_note": "Kanji 果 and 物 are not in cumulative U0-U4_L02 kanji."
+    },
+    {
+      "theme": "Food & Groceries",
+      "ja": "牛乳（ミルク）",
+      "kanji": "牛乳（ミルク）",
+      "reading": "ぎゅうにゅう（ミルク）",
+      "my": "နွားနို့",
+      "pos": "noun",
+      "example": {
+        "ja": "毎(まい)あさ ぎゅうにゅうを 飲(の)みますか。",
+        "reading": "まいあさ ぎゅうにゅうを のみますか。",
+        "my": "မနက်တိုင်း နွားနို့ သောက်သလား။"
+      },
+      "confidence": "high",
+      "review_note": "Kanji 牛 and 乳 are not in cumulative U0-U4_L02 kanji."
+    },
+    {
+      "theme": "Food & Groceries",
+      "ja": "卵",
+      "kanji": "卵",
+      "reading": "たまご",
+      "my": "ကြက်ဥ၊ ဘဲဥ",
+      "pos": "noun",
+      "example": {
+        "ja": "けさ、たまごを 食(た)べました。",
+        "reading": "けさ、たまごを たべました。",
+        "my": "ဒီနေ့မနက် ကြက်ဥ စားခဲ့ပါတယ်။"
+      },
+      "confidence": "high",
+      "review_note": "Kanji 卵 is not in cumulative U0-U4_L02 kanji."
+    },
+    {
+      "theme": "Office & Building",
+      "ja": "何階",
+      "kanji": "何階",
+      "reading": "なんがい",
+      "my": "ဘယ်နှထပ်၊ ဘယ်အထပ်",
+      "pos": "other",
+      "example": {
+        "ja": "レストランは 何(なん)がいですか。",
+        "reading": "レストランは なんがいですか。",
+        "my": "စားသောက်ဆိုင်က ဘယ်နှထပ်မှာလဲ။"
+      },
+      "confidence": "high",
+      "review_note": "Kanji 階 is not in cumulative U0-U4_L02 kanji, so example writes 何(なん)がい."
+    },
+    {
+      "theme": "Office & Building",
+      "ja": "パンチ",
+      "kanji": null,
+      "reading": "パンチ",
+      "my": "စာရွက်ဖောက်စက်",
+      "pos": "noun",
+      "example": {
+        "ja": "これは わたしの パンチです。",
+        "reading": "これは わたしの パンチです。",
+        "my": "ဒါက ကျွန်တော့် စာရွက်ဖောက်စက်ပါ။"
+      },
+      "confidence": "high"
+    },
+    {
+      "theme": "Polite Expressions",
+      "ja": "こちら",
+      "kanji": null,
+      "reading": "こちら",
+      "my": "ဒီဘက် / ဒီပုဂ္ဂိုလ် (ယဉ်ကျေးသောအသုံး)",
+      "pos": "noun",
+      "example": {
+        "ja": "こちらは たなかさんです。",
+        "reading": "こちらは たなかさんです。",
+        "my": "ဒီဘက်က တာနာကာပါ။"
+      },
+      "confidence": "high"
+    },
+    {
+      "theme": "Polite Expressions",
+      "ja": "あ",
+      "kanji": null,
+      "reading": "あ",
+      "my": "အယ် (ရုတ်တရက်သတိပြုမိသည့်အခါ)",
+      "pos": "other",
+      "example": {
+        "ja": "あ、わたしの かさです。",
+        "reading": "あ、わたしの かさです。",
+        "my": "အယ်၊ ကျွန်တော့်ထီးပါ။"
+      },
+      "confidence": "high"
+    },
+    {
+      "theme": "Polite Expressions",
+      "ja": "これからお世話になります",
+      "kanji": "これからお世話になります",
+      "reading": "これからおせわになります",
+      "my": "အခုချိန်ကစပြီး အကူအညီရယူပါရစေ",
+      "pos": "other",
+      "example": {
+        "ja": "これから おせわに なります。どうぞ よろしく おねがいします。",
+        "reading": "これから おせわに なります。どうぞ よろしく おねがいします。",
+        "my": "အခုချိန်ကစပြီး အကူအညီရယူပါရစေ။ ခင်မင်ရင်းနှီးစွာ ဆက်ဆံပါရစေ။"
+      },
+      "confidence": "high",
+      "review_note": "Kanji 世 and 話 are not in cumulative U0-U4_L02 kanji, so example uses hiragana おせわ."
+    }
+  ],
+  "grammar": [
+    {
+      "tag": "interrogative_nani_o_shimasuka",
+      "pattern": "何(なに)を しますか",
+      "explanation_my": "တစ်စုံတစ်ယောက် ဘာလုပ်သလဲ/လုပ်ခဲ့သလဲ/လုပ်မလဲ မေးလိုလျှင် 「何(なに)を しますか」 ဟု သုံးသည်။ 「を」 ရှေ့တွင် 「何」 ကို 「なに」 ဟု ဖတ်ရပြီး 「です / の / counter」 ရှေ့တွင် 「なん」 ဟု ဖတ်ရသည် (ဥပမာ 何(なん)ですか、何(なん)がい)။",
+      "examples": [
+        {
+          "ja": "あした、何(なに)を しますか。",
+          "reading": "あした、なにを しますか。",
+          "my": "မနက်ဖြန် ဘာလုပ်မှာလဲ။"
+        },
+        {
+          "ja": "きのうの ばん、何(なに)を しましたか。",
+          "reading": "きのうの ばん、なにを しましたか。",
+          "my": "မနေ့ညက ဘာလုပ်ခဲ့သလဲ။"
+        },
+        {
+          "ja": "日(にち)よう日(び)は 何(なに)を しますか。",
+          "reading": "にちようびは なにを しますか。",
+          "my": "တနင်္ဂနွေနေ့ ဘာလုပ်မှာလဲ။"
+        },
+        {
+          "ja": "あさごはんは 何(なに)を 食(た)べましたか。",
+          "reading": "あさごはんは なにを たべましたか。",
+          "my": "မနက်စာ ဘာစားခဲ့သလဲ။"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "なんを しますか。(を ရှေ့တွင် なん ဟုဖတ်ခြင်း)",
+          "right": "何(なに)を しますか。",
+          "why": "「を」 ရှေ့တွင် 「何」 ကို အမြဲ 「なに」 ဟု ဖတ်ရသည်။"
+        }
+      ],
+      "memory_hook": "何(なに)を しますか (なに + を) / 何(なん)ですか (なん + です)။",
+      "confidence": "high"
+    },
+    {
+      "tag": "action_location_particle_de",
+      "pattern": "Place で Verb",
+      "explanation_my": "လှုပ်ရှားမှုတစ်ခု ပြုလုပ်ရာနေရာကို ပြလိုလျှင် နေရာနောက်တွင် 「で」 (…မှာ/…တွင်) ထည့်ရသည်။ ဥပမာ 「駅(えき)で 新聞(しんぶん)を 買(か)います」 (ဘူတာရုံမှာ သတင်းစာဝယ်တယ်) ဖြစ်သည်။ 「へ」 သည် သွားလာရာဦးတည်ချက် ဖြစ်ပြီး 「で」 သည် အလုပ်လုပ်ရာနေရာ ဖြစ်သည်ကို ခွဲခြားမှတ်ပါ။",
+      "examples": [
+        {
+          "ja": "駅(えき)で 新聞(しんぶん)を 買(か)いました。",
+          "reading": "えきで しんぶんを かいました。",
+          "my": "ဘူတာရုံမှာ သတင်းစာ ဝယ်ခဲ့ပါတယ်။"
+        },
+        {
+          "ja": "食(しょく)どうで ごはんを 食(た)べます。",
+          "reading": "しょくどうで ごはんを たべます。",
+          "my": "ထမင်းစားဆောင်မှာ ထမင်းစားပါတယ်။"
+        },
+        {
+          "ja": "どこで 日本語(にほんご)を べんきょうしますか。",
+          "reading": "どこで にほんごを べんきょうしますか。",
+          "my": "ဘယ်မှာ ဂျပန်စာ လေ့လာသလဲ။"
+        },
+        {
+          "ja": "きょうしつで しゃしんを とりませんでした。",
+          "reading": "きょうしつで しゃしんを とりませんでした。",
+          "my": "စာသင်ခန်းမှာ ဓာတ်ပုံမရိုက်ခဲ့ပါဘူး။"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "スーパーに さかなを 買(か)いました。(ပြုလုပ်ရာနေရာတွင် に သုံးခြင်း)",
+          "right": "スーパーで さかなを 買(か)いました。",
+          "why": "စားခြင်း၊ ဝယ်ခြင်း၊ စာလေ့လာခြင်းစသည့် လှုပ်ရှားမှုနေရာကို 「で」 ဖြင့်သာ ပြရသည်။"
+        }
+      ],
+      "memory_hook": "အလုပ်လုပ်တဲ့နေရာ = 「Place で Verb」။",
+      "confidence": "high"
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Wai",
+      "ja": "さとうさん、きのう 何(なに)を しましたか。",
+      "reading": "さとうさん、きのう なにを しましたか。",
+      "my": "ဆာတို၊ မနေ့က ဘာလုပ်ခဲ့သလဲ။"
+    },
+    {
+      "speaker": "Sato",
+      "ja": "スーパーで さかなと やさいを 買(か)いました。",
+      "reading": "スーパーで さかなと やさいを かいました。",
+      "my": "စူပါမားကတ်မှာ ငါးနဲ့ ဟင်းသီးဟင်းရွက် ဝယ်ခဲ့ပါတယ်။"
+    },
+    {
+      "speaker": "Wai",
+      "ja": "そうですか。きょう、どこで べんきょうしますか。",
+      "reading": "そうですか。きょう、どこで べんきょうしますか。",
+      "my": "ဟုတ်လား။ ဒီနေ့ ဘယ်မှာ စာလေ့လာမှာလဲ။"
+    },
+    {
+      "speaker": "Sato",
+      "ja": "大学(だいがく)で べんきょうしますよ。",
+      "reading": "だいがくで べんきょうしますよ。",
+      "my": "တက္ကသိုလ်မှာ စာလေ့လာမှာပါ။"
+    }
+  ],
+  "exam_note": "JLPT N5 တွင် 「Place で (လုပ်ဆောင်ရာနေရာ)」 နှင့် 「Place へ (သွားရာနေရာ)」 ကို ကြိယာအမျိုးအစားကြည့်၍ ရွေးချယ်ရသော မေးခွန်းများ အမြဲပါဝင်သည်။",
+  "review_hooks": {
+    "grammar_tags": [
+      "direct_object_particle_o",
+      "noun_plus_shimasu_activities",
+      "polite_verb_conjugation_masu_tenses",
+      "noun_conjunction_particle_to"
+    ],
+    "vocab": [
+      "食べます",
+      "飲みます",
+      "買います",
+      "勉強します",
+      "撮ります［写真を〜］",
+      "スーパー",
+      "デパート",
+      "駅",
+      "食堂",
+      "教室",
+      "大学",
+      "新聞",
+      "毎朝",
+      "けさ",
+      "きのう"
+    ],
+    "note": "Revisits U4_L01 action verbs and U2-U3 place nouns with で and 何をしますか."
+  },
+  "quality": {
+    "overall_confidence": "high",
+    "assumptions": [
+      "U4_L02.kanji adds 0 kanji (cumulative 68 kanji). Untaught kanji 階, 朝, 魚, 野, 菜, 果, 物, 牛, 乳, 卵, 世, 話 are written in kana."
+    ],
+    "uncertain_items": [],
+    "for_japanese_speaker": [
+      "Verify naturalness of the 4-line shopping/study dialogue."
+    ],
+    "for_burmese_reader": [
+      "Review Burmese explanations for 何(なに) vs 何(なん) and action location particle で."
+    ]
+  }
+}

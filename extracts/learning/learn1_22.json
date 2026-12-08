@@ -1,0 +1,292 @@
+{
+  "book": "learn1",
+  "lesson": 22,
+  "source_chunks": [
+    "batch11.md"
+  ],
+  "function": "Describe nouns with preceding plain clauses, select body-specific dressing verbs, and state available time or plans.",
+  "grammar": [
+    {
+      "pattern": "Plain-Form Clause + Noun (連体修飾)",
+      "use": "Places a complete plain-form clause directly ahead of a head noun to qualify it, switching any internal topic は to が.",
+      "tag": "noun_modification_by_plain_clauses",
+      "prerequisites": [
+        "polite_vs_plain_form_paradigm"
+      ],
+      "common_confusions": [
+        "Placing the modifying clause after the noun like English relative clauses",
+        "Keeping は instead of が on the subject inside the modifier"
+      ]
+    },
+    {
+      "pattern": "Noun（modified）は / が / を 〜",
+      "use": "Inserts an entire modified noun phrase into any subject, object, or adjunct slot of a larger matrix sentence.",
+      "tag": "embedding_modified_nouns_in_sentences",
+      "prerequisites": [
+        "noun_modification_by_plain_clauses"
+      ],
+      "common_confusions": [
+        "Attaching the matrix sentence particle to the verb instead of the head noun",
+        "Losing track of which verb belongs to the embedded modifier versus the main clause"
+      ]
+    },
+    {
+      "pattern": "V辞書形 時間 / 用事 / 約束 が あります",
+      "use": "Attaches a dictionary-form verb before schedule nouns like 時間, 用事, or 約束 to express availability or commitments.",
+      "tag": "modified_time_errand_promise_nouns",
+      "prerequisites": [
+        "noun_modification_by_plain_clauses"
+      ],
+      "common_confusions": [
+        "Using 〜て form before 時間 instead of the dictionary form",
+        "Translating the verb directly as a noun without keeping it in plain non-past form"
+      ]
+    },
+    {
+      "pattern": "着ます / はきます / かぶります / かけます / します",
+      "use": "Matches five distinct dressing verbs to upper garments, lower items and shoes, headwear, eyewear, and accessories, using 〜ています for worn states.",
+      "tag": "clothing_verbs_by_body_part",
+      "prerequisites": [
+        "verb_te_imasu_state"
+      ],
+      "common_confusions": [
+        "Using 着ます for trousers, shoes, hats, or glasses",
+        "Using plain non-past instead of 〜ています when describing what someone currently has on"
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "ja": "着ます［シャツを〜］",
+      "reading": "きます［シャツを〜］",
+      "my": "[ရှပ်အင်္ကျီ] ဝတ်ဆင်သည် (အပေါ်ပိုင်း)",
+      "pos": "verb"
+    },
+    {
+      "ja": "はきます［靴を〜］",
+      "reading": "はきます［くつを〜］",
+      "my": "[ဖိနပ်/ဘောင်းဘီ] စီးသည်/ဝတ်သည် (အောက်ပိုင်း)",
+      "pos": "verb"
+    },
+    {
+      "ja": "かぶります［帽子を〜］",
+      "reading": "かぶります［ぼうしを〜］",
+      "my": "[ဦးထုပ်] ဆောင်းသည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "かけます［眼鏡を〜］",
+      "reading": "かけます［めがねを〜］",
+      "my": "[မျက်မှန်] တပ်သည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "生まれます",
+      "reading": "うまれます",
+      "my": "မွေးဖွားသည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "コート",
+      "reading": "コート",
+      "my": "ကုတ်အင်္ကျီ",
+      "pos": "noun"
+    },
+    {
+      "ja": "スーツ",
+      "reading": "スーツ",
+      "my": "အနောက်တိုင်းဝတ်စုံ (Suit)",
+      "pos": "noun"
+    },
+    {
+      "ja": "セーター",
+      "reading": "セーター",
+      "my": "ဆွယ်တာအင်္ကျီ",
+      "pos": "noun"
+    },
+    {
+      "ja": "帽子",
+      "reading": "ぼうし",
+      "my": "ဦးထုပ်",
+      "pos": "noun"
+    },
+    {
+      "ja": "眼鏡",
+      "reading": "めがね",
+      "my": "မျက်မှန်",
+      "pos": "noun"
+    },
+    {
+      "ja": "よく",
+      "reading": "よく",
+      "my": "မကြာခဏ",
+      "pos": "other"
+    },
+    {
+      "ja": "おめでとうございます",
+      "reading": "おめでとうございます",
+      "my": "ဂုဏ်ယူပါတယ်၊ ဝမ်းသာပါတယ် (ဆုမွန်ကောင်းတောင်းစကား)",
+      "pos": "other"
+    },
+    {
+      "ja": "こちら",
+      "reading": "こちら",
+      "my": "ဒီဘက် / ဒီပစ္စည်း (これ ၏ယဉ်ကျေးသောအသုံး)",
+      "pos": "noun"
+    },
+    {
+      "ja": "家賃",
+      "reading": "やちん",
+      "my": "အိမ်လခ",
+      "pos": "noun"
+    },
+    {
+      "ja": "うーん",
+      "reading": "うーん",
+      "my": "အင်း... (စဉ်းစားသည့်အခါသုံး)",
+      "pos": "other"
+    },
+    {
+      "ja": "ダイニングキッチン",
+      "reading": "ダイニングキッチン",
+      "my": "ထမင်းစားခန်းနှင့်မီးဖိုချောင်တွဲလျက်အခန်း",
+      "pos": "noun"
+    },
+    {
+      "ja": "和室",
+      "reading": "わしつ",
+      "my": "ဂျပန်ရိုးရာအခန်း",
+      "pos": "noun"
+    },
+    {
+      "ja": "押し入れ",
+      "reading": "おしいれ",
+      "my": "ဂျပန်ရိုးရာနံရံကပ်ဗီရို",
+      "pos": "noun"
+    },
+    {
+      "ja": "布団",
+      "reading": "ふとん",
+      "my": "ဂျပန်ရိုးရာအိပ်ရာခင်းနှင့်စောင်",
+      "pos": "noun"
+    },
+    {
+      "ja": "アパート",
+      "reading": "アパート",
+      "my": "တိုက်ခန်း (အငှားတိုက်ခန်း)",
+      "pos": "noun"
+    }
+  ],
+  "kanji": [
+    {
+      "char": "着",
+      "readings": [
+        "き"
+      ]
+    },
+    {
+      "char": "生",
+      "readings": [
+        "う"
+      ]
+    },
+    {
+      "char": "帽",
+      "readings": [
+        "ぼう"
+      ]
+    },
+    {
+      "char": "子",
+      "readings": [
+        "し"
+      ]
+    },
+    {
+      "char": "眼",
+      "readings": [
+        "め"
+      ]
+    },
+    {
+      "char": "鏡",
+      "readings": [
+        "がね"
+      ]
+    },
+    {
+      "char": "家",
+      "readings": [
+        "や"
+      ]
+    },
+    {
+      "char": "賃",
+      "readings": [
+        "ちん"
+      ]
+    },
+    {
+      "char": "和",
+      "readings": [
+        "わ"
+      ]
+    },
+    {
+      "char": "室",
+      "readings": [
+        "しつ"
+      ]
+    },
+    {
+      "char": "押",
+      "readings": [
+        "お"
+      ]
+    },
+    {
+      "char": "入",
+      "readings": [
+        "い"
+      ]
+    },
+    {
+      "char": "布",
+      "readings": [
+        "ふ"
+      ]
+    },
+    {
+      "char": "団",
+      "readings": [
+        "とん"
+      ]
+    }
+  ],
+  "burmese_terms": [
+    {
+      "concept": "Modifying a noun with a clause (relative clause structure)",
+      "term_my": "ဝါကျဖြင့်နာမ်ကိုအထူးပြုခြင်း (連体修飾)"
+    },
+    {
+      "concept": "Subject marker が inside a noun-modifying clause",
+      "term_my": "အထူးပြုဝါကျအတွင်းရှိ ကတ္တားပြ「が」"
+    },
+    {
+      "concept": "Clothing/accessory verbs (着ます, はきます, かぶります, かけます, します)",
+      "term_my": "အဝတ်အစားဝတ်ဆင်ခြင်းပြကြိယာများ"
+    }
+  ],
+  "teaching_approach": "The lesson builds left-branching noun modification from plain verb and adjective predicates, showing how the whole modifier-noun block functions as a single argument in a larger sentence. It pairs this syntax with body-zone dressing verbs and resultant 〜ています states for describing people.",
+  "burmese_difficulty_notes": [
+    "Replacing は with が for the subject inside any noun-modifying clause",
+    "Using な or の rather than だ when nouns or な-adjectives modify a head noun",
+    "Selecting 〜ています instead of simple non-past to describe clothing currently worn",
+    "Keeping five separate dressing verbs distinct rather than using one general verb for wear"
+  ],
+  "beyond_n5": [
+    "embedding_modified_nouns_in_sentences"
+  ],
+  "confidence": "high",
+  "notes": "Cleanly structured lesson with 4 grammar points, 20 vocabulary items, and 14 kanji."
+}

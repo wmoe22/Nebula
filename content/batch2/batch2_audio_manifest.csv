@@ -1,0 +1,13 @@
+audio_filename,unit,lesson,question_num,speaker_gender,speech_rate,japanese_script,burmese_context
+u03_l04_q01.mp3,3,4,1,dialogue_mf,0.9,すみません、食堂はどこですか。二階です。,Unit 3 asking cafeteria location on second floor
+u03_l04_q02.mp3,3,4,2,dialogue_mf,0.9,お国はどちらですか。タイです。バンコクから来ました。,Unit 3 asking country politely Thailand
+u03_l04_q03.mp3,3,4,3,dialogue_mf,0.9,それはどこのコンピューターですか。日本のコンピューターです。,Unit 3 asking computer origin Japan
+u03_l04_q04.mp3,3,4,4,dialogue_mf,0.9,このワインはいくらですか。二千五百円です。,Unit 3 asking wine price 2500 yen
+u03_l04_q05.mp3,3,4,5,female,0.9,事務所はあちらです。三階です。,Unit 3 pointing office direction and floor
+u03_l04_q06.mp3,3,4,6,male,0.9,田中さんは会議室です。,Unit 3 stating Tanaka is in the meeting room
+u04_l04_q01.mp3,4,4,1,female,0.9,今、午前八時十五分です。,Unit 4 telling time 8:15 AM
+u04_l04_q02.mp3,4,4,2,dialogue_mf,0.9,図書館は何時から何時までですか。九時半から六時までです。,Unit 4 asking library opening hours 9:30 to 6:00
+u04_l04_q03.mp3,4,4,3,male,0.9,きのうの晩、十二時に寝ました。,Unit 4 stating bedtime last night at 12:00
+u04_l04_q04.mp3,4,4,4,dialogue_mf,0.9,美術館の休みは何曜日ですか。月曜日です。,Unit 4 asking art museum closed day Monday
+u04_l04_q05.mp3,4,4,5,dialogue_mf,0.9,ミンスーさん、きのう働きましたか。いいえ、働きませんでした。休みました。,Unit 4 past negative verb question and answer
+u04_l04_q06.mp3,4,4,6,dialogue_mf,0.9,試験は何曜日ですか。金曜日です。,Unit 4 asking exam day Friday

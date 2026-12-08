@@ -1,0 +1,536 @@
+{
+  "book": "learn2",
+  "lesson": 7,
+  "source_chunks": [
+    "batch4.md"
+  ],
+  "function": "Talk about family members, portray appearances and ongoing activities, state why someone travels somewhere, and combine descriptive clauses.",
+  "grammar": [
+    {
+      "pattern": "Verb て-form + いる",
+      "use": "Expresses an activity happening right now by pairing the verb's te-form with いる.",
+      "tag": "progressive_te_iru_action",
+      "prerequisites": [
+        "te_form"
+      ],
+      "common_confusions": [
+        "Using the plain non-past form instead of 〜ている for present actions",
+        "Forgetting to conjugate いる for politeness or tense"
+      ]
+    },
+    {
+      "pattern": "Change-of-State Verb て-form + いる",
+      "use": "Indicates an enduring condition, residence, knowledge, or worn item resulting from a completed event.",
+      "tag": "resultant_state_te_iru",
+      "prerequisites": [
+        "progressive_te_iru_action"
+      ],
+      "common_confusions": [
+        "Interpreting 結婚している as an ongoing wedding ceremony",
+        "Negating 知っています as 知っていません instead of 知りません"
+      ]
+    },
+    {
+      "pattern": "Noun1 は Noun2 が Adjective",
+      "use": "Highlights a specific trait or body feature of a topic by marking the trait with が.",
+      "tag": "double_subject_wa_ga_attributes",
+      "prerequisites": [
+        "noun_copula_affirmative",
+        "adjectives_present"
+      ],
+      "common_confusions": [
+        "Marking the body part or trait with は instead of が",
+        "Reversing the topic and attribute nouns"
+      ]
+    },
+    {
+      "pattern": "い-adj くて / な-adj で / Noun で",
+      "use": "Chains multiple adjectival or nominal predicates together inside a single sentence.",
+      "tag": "adjective_noun_te_form_joining",
+      "prerequisites": [
+        "adjectives_present",
+        "noun_copula_affirmative"
+      ],
+      "common_confusions": [
+        "Attaching で to i-adjectives instead of replacing い with くて",
+        "Leaving です before で on nouns or na-adjectives"
+      ]
+    },
+    {
+      "pattern": "Verb ます-stem + に行く／来る／帰る",
+      "use": "Specifies the intended activity motivating a trip by linking the verb stem with に before a motion verb.",
+      "tag": "purpose_of_movement_stem_ni_iku",
+      "prerequisites": [
+        "verb_masu_form",
+        "motion_verbs_particles"
+      ],
+      "common_confusions": [
+        "Using the dictionary form instead of the masu-stem before に",
+        "Substituting で for に as the purpose marker"
+      ]
+    },
+    {
+      "pattern": "Number + 人",
+      "use": "Enumerates people with special native words for one and two and regular Sino-Japanese numbers plus にん thereafter.",
+      "tag": "counter_nin_people",
+      "prerequisites": [
+        "numbers_basic"
+      ],
+      "common_confusions": [
+        "Saying いちにん or ににん instead of ひとり and ふたり",
+        "Reading 四人 as しにん instead of よにん"
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "ja": "姉",
+      "reading": "あね",
+      "my": "အစ်မ (မိမိအစ်မ)",
+      "pos": "noun"
+    },
+    {
+      "ja": "アパート",
+      "reading": "アパート",
+      "my": "တိုက်ခန်း",
+      "pos": "noun"
+    },
+    {
+      "ja": "妹",
+      "reading": "いもうと",
+      "my": "ညီမ",
+      "pos": "noun"
+    },
+    {
+      "ja": "歌",
+      "reading": "うた",
+      "my": "သီချင်း",
+      "pos": "noun"
+    },
+    {
+      "ja": "おじいさん",
+      "reading": "おじいさん",
+      "my": "အဘိုး",
+      "pos": "noun"
+    },
+    {
+      "ja": "おとうと",
+      "reading": "おとうと",
+      "my": "ညီ / မောင်",
+      "pos": "noun"
+    },
+    {
+      "ja": "おとこのひと",
+      "reading": "おとこのひと",
+      "my": "အမျိုးသား / ယောက်ျား",
+      "pos": "noun"
+    },
+    {
+      "ja": "おにいさん",
+      "reading": "おにいさん",
+      "my": "အစ်ကို",
+      "pos": "noun"
+    },
+    {
+      "ja": "おねえさん",
+      "reading": "おねえさん",
+      "my": "အစ်မ",
+      "pos": "noun"
+    },
+    {
+      "ja": "おばあさん",
+      "reading": "おばあさん",
+      "my": "အဘွား",
+      "pos": "noun"
+    },
+    {
+      "ja": "おんなのひと",
+      "reading": "おんなのひと",
+      "my": "အမျိုးသမီး / မိန်းမ",
+      "pos": "noun"
+    },
+    {
+      "ja": "会社",
+      "reading": "かいしゃ",
+      "my": "ကုမ္ပဏီ",
+      "pos": "noun"
+    },
+    {
+      "ja": "家族",
+      "reading": "かぞく",
+      "my": "မိသားစု",
+      "pos": "noun"
+    },
+    {
+      "ja": "髪",
+      "reading": "かみ",
+      "my": "ဆံပင်",
+      "pos": "noun"
+    },
+    {
+      "ja": "兄弟",
+      "reading": "きょうだい",
+      "my": "ညီအစ်ကိုမောင်နှမ",
+      "pos": "noun"
+    },
+    {
+      "ja": "口",
+      "reading": "くち",
+      "my": "ပါးစပ်",
+      "pos": "noun"
+    },
+    {
+      "ja": "国",
+      "reading": "くに",
+      "my": "နိုင်ငံ / ဇာတိမြေ",
+      "pos": "noun"
+    },
+    {
+      "ja": "車",
+      "reading": "くるま",
+      "my": "ကား",
+      "pos": "noun"
+    },
+    {
+      "ja": "ゲーム",
+      "reading": "ゲーム",
+      "my": "ဂိမ်း",
+      "pos": "noun"
+    },
+    {
+      "ja": "コンビニ",
+      "reading": "コンビニ",
+      "my": "စတိုးဆိုင်",
+      "pos": "noun"
+    },
+    {
+      "ja": "サークル",
+      "reading": "サークル",
+      "my": "ကျောင်းတွင်းကလပ်အသင်း",
+      "pos": "noun"
+    },
+    {
+      "ja": "食堂",
+      "reading": "しょくどう",
+      "my": "ထမင်းစားဆောင် / ကန်တင်း",
+      "pos": "noun"
+    },
+    {
+      "ja": "父",
+      "reading": "ちち",
+      "my": "အဖေ (မိမိအဖေ)",
+      "pos": "noun"
+    },
+    {
+      "ja": "ディズニーランド",
+      "reading": "ディズニーランド",
+      "my": "ဒစ္စနေးလန်း",
+      "pos": "noun"
+    },
+    {
+      "ja": "母",
+      "reading": "はは",
+      "my": "အမေ (မိမိအမေ)",
+      "pos": "noun"
+    },
+    {
+      "ja": "目",
+      "reading": "め",
+      "my": "မျက်လုံး",
+      "pos": "noun"
+    },
+    {
+      "ja": "眼鏡",
+      "reading": "めがね",
+      "my": "မျက်မှန်",
+      "pos": "noun"
+    },
+    {
+      "ja": "頭がいい",
+      "reading": "あたまがいい",
+      "my": "ဉာဏ်ကောင်းသော",
+      "pos": "adj"
+    },
+    {
+      "ja": "かわいい",
+      "reading": "かわいい",
+      "my": "ချစ်စရာကောင်းသော",
+      "pos": "adj"
+    },
+    {
+      "ja": "背が高い",
+      "reading": "せがたかい",
+      "my": "အရပ်ရှည်သော",
+      "pos": "adj"
+    },
+    {
+      "ja": "背が低い",
+      "reading": "せがひくい",
+      "my": "အရပ်ပုသော",
+      "pos": "adj"
+    },
+    {
+      "ja": "長い",
+      "reading": "ながい",
+      "my": "ရှည်သော",
+      "pos": "adj"
+    },
+    {
+      "ja": "早い",
+      "reading": "はやい",
+      "my": "မြန်သော / စောသော",
+      "pos": "adj"
+    },
+    {
+      "ja": "短い",
+      "reading": "みじかい",
+      "my": "တိုသော",
+      "pos": "adj"
+    },
+    {
+      "ja": "親切（な）",
+      "reading": "しんせつ（な）",
+      "my": "ကြင်နာတတ်သော / သဘောကောင်းသော",
+      "pos": "adj"
+    },
+    {
+      "ja": "便利（な）",
+      "reading": "べんり（な）",
+      "my": "အဆင်ပြေလွယ်ကူသော",
+      "pos": "adj"
+    },
+    {
+      "ja": "歌う",
+      "reading": "うたう",
+      "my": "သီချင်းဆိုသည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "かぶる",
+      "reading": "かぶる",
+      "my": "ဆောင်းသည် (ဦးထုပ်)",
+      "pos": "verb"
+    },
+    {
+      "ja": "知る",
+      "reading": "しる",
+      "my": "သိသည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "住む",
+      "reading": "すむ",
+      "my": "နေထိုင်သည် (နေရာ \\+ に)",
+      "pos": "verb"
+    },
+    {
+      "ja": "はく",
+      "reading": "はく",
+      "my": "ဝတ်သည် / စီးသည် (ဘောင်းဘီ၊ စကတ်၊ ဖိနပ်)",
+      "pos": "verb"
+    },
+    {
+      "ja": "太る",
+      "reading": "ふとる",
+      "my": "ဝလာသည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "眼鏡をかける",
+      "reading": "めがねをかける",
+      "my": "မျက်မှန်တပ်သည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "着る",
+      "reading": "きる",
+      "my": "ဝတ်သည် (အင်္ကျီ/အပေါ်ပိုင်းအဝတ်)",
+      "pos": "verb"
+    },
+    {
+      "ja": "勤める",
+      "reading": "つとめる",
+      "my": "အလုပ်လုပ်သည် (ကုမ္ပဏီ \\+ に)",
+      "pos": "verb"
+    },
+    {
+      "ja": "やせる",
+      "reading": "やせる",
+      "my": "ပိန်လာသည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "結婚する",
+      "reading": "けっこんする",
+      "my": "လက်ထပ်သည် (〜と)",
+      "pos": "verb"
+    },
+    {
+      "ja": "〜が",
+      "reading": "〜が",
+      "my": "〜သော်လည်း / 〜ပေမဲ့ (ဝါကျဆက်စကားလုံး)",
+      "pos": "particle"
+    },
+    {
+      "ja": "何も",
+      "reading": "なにも",
+      "my": "ဘာမှ...မ〜ပါ (အငြင်းနှင့်တွဲသုံး)",
+      "pos": "other"
+    },
+    {
+      "ja": "〜人",
+      "reading": "〜にん",
+      "my": "〜ယောက် (လူရေတွက်ပစ္စည်း)",
+      "pos": "counter"
+    },
+    {
+      "ja": "一人",
+      "reading": "ひとり",
+      "my": "တစ်ယောက်",
+      "pos": "counter"
+    },
+    {
+      "ja": "二人",
+      "reading": "ふたり",
+      "my": "နှစ်ယောက်",
+      "pos": "counter"
+    },
+    {
+      "ja": "別に",
+      "reading": "べつに",
+      "my": "အထူးတလည်...မ〜ပါ (အငြင်းနှင့်တွဲသုံး)",
+      "pos": "other"
+    },
+    {
+      "ja": "もしよかったら",
+      "reading": "もしよかったら",
+      "my": "အဆင်ပြေမယ်ဆိုရင်",
+      "pos": "other"
+    },
+    {
+      "ja": "もちろん",
+      "reading": "もちろん",
+      "my": "သေချာတာပေါ့ / ဟုတ်တာပေါ့",
+      "pos": "other"
+    }
+  ],
+  "kanji": [
+    {
+      "char": "京",
+      "readings": [
+        "きょう"
+      ]
+    },
+    {
+      "char": "子",
+      "readings": [
+        "こ"
+      ]
+    },
+    {
+      "char": "小",
+      "readings": [
+        "ちいさい"
+      ]
+    },
+    {
+      "char": "会",
+      "readings": [
+        "あう"
+      ]
+    },
+    {
+      "char": "社",
+      "readings": [
+        "しゃ"
+      ]
+    },
+    {
+      "char": "父",
+      "readings": [
+        "ちち"
+      ]
+    },
+    {
+      "char": "母",
+      "readings": [
+        "はは"
+      ]
+    },
+    {
+      "char": "高",
+      "readings": [
+        "たかい"
+      ]
+    },
+    {
+      "char": "校",
+      "readings": [
+        "こう"
+      ]
+    },
+    {
+      "char": "毎",
+      "readings": [
+        "まい"
+      ]
+    },
+    {
+      "char": "語",
+      "readings": [
+        "ご"
+      ]
+    },
+    {
+      "char": "文",
+      "readings": [
+        "ぶん"
+      ]
+    },
+    {
+      "char": "帰",
+      "readings": [
+        "かえる"
+      ]
+    },
+    {
+      "char": "入",
+      "readings": [
+        "はいる"
+      ]
+    }
+  ],
+  "burmese_terms": [
+    {
+      "concept": "進行形・結果の状態「〜ている」",
+      "term_my": "ပြုလုပ်ဆဲနှင့်ရလဒ်အခြေအနေပြပုံစံ (Progressive & Resultant State 〜ている)"
+    },
+    {
+      "concept": "Subject Construction は〜が)** — 二重主語構文「〜は〜が」",
+      "term_my": "နှစ်ထပ်ကတ္တားဝါကျ (Double"
+    },
+    {
+      "concept": "Form)** — 形容詞・名詞のて形接続",
+      "term_my": "နာမဝိသေသနနှင့်နာမ်ဆက်ပုံစံ (Adjective/Noun Conjunctive Te"
+    },
+    {
+      "concept": "移動の目的「動詞ます形＋に行く」",
+      "term_my": "သွားရောက်ရခြင်းရည်ရွယ်ချက်ပြပုံစံ (Purpose of Movement Stem \\+ に行く)"
+    },
+    {
+      "concept": "Group / Humble Family Terms)** — 謙譲の親族名称 (身内)",
+      "term_my": "အင်းဂရု (In"
+    }
+  ],
+  "teaching_approach": "The unit expands te-form mastery from requests into aspectual 〜ている, contrasting dynamic ongoing actions with static resultant conditions. It pairs family photo descriptions with double-subject attribute clauses, clause chaining, and purpose-of-movement expressions.",
+  "burmese_difficulty_notes": [
+    "Recognizing that state-change verbs need 〜ている to describe present conditions, and that 知っています negates to 知りません",
+    "Choosing among 着る, はく, かぶる, and かける based on body region rather than using one general verb for wearing",
+    "Separating humble in-group family vocabulary from polite out-group terms depending on the listener",
+    "Marking residences and workplaces with に for 住む and 勤める rather than で",
+    "Pairing 何も and 別に strictly with negative predicate endings"
+  ],
+  "beyond_n5": [],
+  "confidence": "high",
+  "notes": "Lesson 7 extracted with 6 grammar points, 55 vocabulary items, 14 kanji, and 5 Burmese terms."
+}

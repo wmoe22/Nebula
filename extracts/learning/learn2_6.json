@@ -1,0 +1,522 @@
+{
+  "book": "learn2",
+  "lesson": 6,
+  "source_chunks": [
+    "batch3.md"
+  ],
+  "function": "Derive verb te-forms to issue polite requests, chain sequential events, ask or deny permission, give reasons, and volunteer help.",
+  "grammar": [
+    {
+      "pattern": "Verb て-form Conjugation",
+      "use": "Forms the connective te-form by attaching て to ru-verbs, applying consonant-based sound changes to u-verbs, and memorizing irregular して, きて, and 行って.",
+      "tag": "verb_te_form_conjugation",
+      "prerequisites": [
+        "verb_conjugation_present_polite"
+      ],
+      "common_confusions": [
+        "Conjugating 行く as 行いて instead of irregular 行って",
+        "Confusing voiceless -ku (いて) with voiced -gu (いで)"
+      ]
+    },
+    {
+      "pattern": "〜てください",
+      "use": "Pairs a te-form verb with ください to give a polite instruction or request.",
+      "tag": "polite_request_te_kudasai",
+      "prerequisites": [
+        "verb_te_form_conjugation"
+      ],
+      "common_confusions": [
+        "Attaching ください to a dictionary or 〜ます verb instead of the te-form"
+      ]
+    },
+    {
+      "pattern": "Verb₁-て、Verb₂",
+      "use": "Links consecutive actions in order so only the final verb marks tense and polarity.",
+      "tag": "te_form_sequential_actions",
+      "prerequisites": [
+        "verb_te_form_conjugation"
+      ],
+      "common_confusions": [
+        "Putting past tense on the first verb before chaining",
+        "Connecting unrelated states instead of sequential actions"
+      ]
+    },
+    {
+      "pattern": "〜てもいいです",
+      "use": "Grants permission in statements and asks for permission in questions using the te-form plus もいいです.",
+      "tag": "permission_te_mo_ii_desu",
+      "prerequisites": [
+        "verb_te_form_conjugation"
+      ],
+      "common_confusions": [
+        "Using 〜てはいけません directly to refuse peers instead of softening"
+      ]
+    },
+    {
+      "pattern": "〜てはいけません",
+      "use": "States rules or prohibitions by adding はいけません (pronounced wa) after a te-form verb.",
+      "tag": "prohibition_te_wa_ikemasen",
+      "prerequisites": [
+        "verb_te_form_conjugation"
+      ],
+      "common_confusions": [
+        "Pronouncing は as ha instead of wa in てはいけません"
+      ]
+    },
+    {
+      "pattern": "〜から (Reason)",
+      "use": "Follows a reason clause to explain the cause behind the main clause.",
+      "tag": "conjunction_kara_because",
+      "prerequisites": [
+        "copula_wa_desu_affirmative",
+        "verb_conjugation_present_polite"
+      ],
+      "common_confusions": [
+        "Placing から at the start of the sentence instead of the end of the reason clause"
+      ]
+    },
+    {
+      "pattern": "〜ましょうか (Offering Help)",
+      "use": "Voluntarily offers assistance to a listener when spoken by the speaker.",
+      "tag": "offer_assistance_mashouka",
+      "prerequisites": [
+        "volitional_polite_mashou"
+      ],
+      "common_confusions": [
+        "Confusing a personal offer of help with an invitation to act together"
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "ja": "お金",
+      "reading": "おかね",
+      "my": "ပိုက်ဆံ / ငွေ",
+      "pos": "noun"
+    },
+    {
+      "ja": "お風呂",
+      "reading": "おふろ",
+      "my": "ရေချိုးခန်း / ရေစိမ်ကန်",
+      "pos": "noun"
+    },
+    {
+      "ja": "漢字",
+      "reading": "かんじ",
+      "my": "ခန်းဂျိ (တရုတ်စာလုံး)",
+      "pos": "noun"
+    },
+    {
+      "ja": "教科書",
+      "reading": "きょうかしょ",
+      "my": "ပြဋ္ဌာန်းစာအုပ်",
+      "pos": "noun"
+    },
+    {
+      "ja": "今週",
+      "reading": "こんしゅう",
+      "my": "ဒီအပတ်",
+      "pos": "noun"
+    },
+    {
+      "ja": "市民病院",
+      "reading": "しみんびょういん",
+      "my": "ပြည်သူ့ဆေးရုံ",
+      "pos": "noun"
+    },
+    {
+      "ja": "次",
+      "reading": "つぎ",
+      "my": "နောက်တစ်ခု / အဆက်",
+      "pos": "noun"
+    },
+    {
+      "ja": "テレビゲーム",
+      "reading": "テレビゲーム",
+      "my": "ဗီဒီယိုဂိမ်း",
+      "pos": "noun"
+    },
+    {
+      "ja": "電気",
+      "reading": "でんき",
+      "my": "လျှပ်စစ်မီး",
+      "pos": "noun"
+    },
+    {
+      "ja": "電車",
+      "reading": "でんしゃ",
+      "my": "ရထား",
+      "pos": "noun"
+    },
+    {
+      "ja": "荷物",
+      "reading": "にもつ",
+      "my": "အထုပ်အပိုး / ခရီးဆောင်အိတ်",
+      "pos": "noun"
+    },
+    {
+      "ja": "パソコン",
+      "reading": "パソコン",
+      "my": "ကိုယ်ပိုင်ကွန်ပျူတာ",
+      "pos": "noun"
+    },
+    {
+      "ja": "ページ",
+      "reading": "ページ",
+      "my": "စာမျက်နှာ",
+      "pos": "noun"
+    },
+    {
+      "ja": "窓",
+      "reading": "まど",
+      "my": "ပြတင်းပေါက်",
+      "pos": "noun"
+    },
+    {
+      "ja": "夜",
+      "reading": "よる",
+      "my": "ည",
+      "pos": "noun"
+    },
+    {
+      "ja": "来週",
+      "reading": "らいしゅう",
+      "my": "နောက်အပတ်",
+      "pos": "noun"
+    },
+    {
+      "ja": "来年",
+      "reading": "らいねん",
+      "my": "နောက်နှစ်",
+      "pos": "noun"
+    },
+    {
+      "ja": "大変（な）",
+      "reading": "たいへん（な）",
+      "my": "ခက်ခဲပင်ပန်းသော / ဒုက္ခရောက်သော",
+      "pos": "adj"
+    },
+    {
+      "ja": "遊ぶ",
+      "reading": "あそぶ",
+      "my": "ကစားသည် / အပန်းဖြေလည်ပတ်သည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "急ぐ",
+      "reading": "いそぐ",
+      "my": "အလျင်လိုသည် / မြန်မြန်လုပ်သည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "お風呂に入る",
+      "reading": "おふろにはいる",
+      "my": "ရေချိုးသည် (ရေစိမ်ကန်ထဲဝင်သည်)",
+      "pos": "verb"
+    },
+    {
+      "ja": "返す",
+      "reading": "かえす",
+      "my": "ပြန်ပေးသည် (〜に 〜を)",
+      "pos": "verb"
+    },
+    {
+      "ja": "消す",
+      "reading": "けす",
+      "my": "ပိတ်သည် (မီး/တီဗီ) / ဖျက်သည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "死ぬ",
+      "reading": "しぬ",
+      "my": "သေဆုံးသည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "座る",
+      "reading": "すわる",
+      "my": "ထိုင်သည် (နေရာ \\+ に)",
+      "pos": "verb"
+    },
+    {
+      "ja": "立つ",
+      "reading": "たつ",
+      "my": "မတ်တတ်ရပ်သည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "たばこを吸う",
+      "reading": "たばこをすう",
+      "my": "ဆေးလိပ်သောက်သည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "使う",
+      "reading": "つかう",
+      "my": "အသုံးပြုသည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "手伝う",
+      "reading": "てつだう",
+      "my": "ကူညီသည် (〜を)",
+      "pos": "verb"
+    },
+    {
+      "ja": "入る",
+      "reading": "はいる",
+      "my": "ဝင်သည် (နေရာ \\+ に)",
+      "pos": "verb"
+    },
+    {
+      "ja": "持つ",
+      "reading": "もつ",
+      "my": "ကိုင်ဆောင်သည် / သယ်ဆောင်သည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "休む",
+      "reading": "やすむ",
+      "my": "အနားယူသည် / ကျောင်း/အလုပ်ပျက်သည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "開ける",
+      "reading": "あける",
+      "my": "ဖွင့်သည် (တံခါး/ပြတင်းပေါက်)",
+      "pos": "verb"
+    },
+    {
+      "ja": "教える",
+      "reading": "おしえる",
+      "my": "သင်ကြားပေးသည် / ပြောပြသည် (〜に 〜を)",
+      "pos": "verb"
+    },
+    {
+      "ja": "降りる",
+      "reading": "おりる",
+      "my": "ဆင်းသည် (ယာဉ် \\+ を)",
+      "pos": "verb"
+    },
+    {
+      "ja": "借りる",
+      "reading": "かりる",
+      "my": "ငှားရမ်းသည် (〜に／から 〜を)",
+      "pos": "verb"
+    },
+    {
+      "ja": "閉める",
+      "reading": "しめる",
+      "my": "ပိတ်သည် (တံခါး/ပြတင်းပေါက်)",
+      "pos": "verb"
+    },
+    {
+      "ja": "シャワーを浴びる",
+      "reading": "シャワーをあびる",
+      "my": "ရေပန်းဖြင့်ရေချိုးသည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "つける",
+      "reading": "つける",
+      "my": "ဖွင့်သည် (မီး/လျှပ်စစ်ပစ္စည်း)",
+      "pos": "verb"
+    },
+    {
+      "ja": "電話をかける",
+      "reading": "でんわをかける",
+      "my": "ဖုန်းဆက်သည် (〜に)",
+      "pos": "verb"
+    },
+    {
+      "ja": "忘れる",
+      "reading": "わすれる",
+      "my": "မေ့လျော့သည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "連れてくる",
+      "reading": "つれてくる",
+      "my": "ခေါ်ဆောင်လာသည် (လူ \\+ を)",
+      "pos": "verb"
+    },
+    {
+      "ja": "持ってくる",
+      "reading": "もってくる",
+      "my": "ယူဆောင်လာသည် (အရာဝတ္ထု \\+ を)",
+      "pos": "verb"
+    },
+    {
+      "ja": "後で",
+      "reading": "あとで",
+      "my": "နောက်မှ / ပြီးမှ",
+      "pos": "other"
+    },
+    {
+      "ja": "遅く",
+      "reading": "おそく",
+      "my": "နောက်ကျပြီး",
+      "pos": "other"
+    },
+    {
+      "ja": "〜から",
+      "reading": "〜から",
+      "my": "〜သောကြောင့်",
+      "pos": "particle"
+    },
+    {
+      "ja": "結構です",
+      "reading": "けっこうです",
+      "my": "ရပါပြီ / မလိုတော့ပါဘူး (ယဉ်ကျေးစွာငြင်းပယ်ခြင်း)",
+      "pos": "other"
+    },
+    {
+      "ja": "すぐ",
+      "reading": "すぐ",
+      "my": "ချက်ချင်း",
+      "pos": "other"
+    },
+    {
+      "ja": "本当ですか",
+      "reading": "ほんとうですか",
+      "my": "တကယ်လား",
+      "pos": "other"
+    },
+    {
+      "ja": "ゆっくり",
+      "reading": "ゆっくり",
+      "my": "ဖြည်းဖြည်းချင်း / အေးအေးဆေးဆေး",
+      "pos": "other"
+    }
+  ],
+  "kanji": [
+    {
+      "char": "東",
+      "readings": [
+        "ひがし"
+      ]
+    },
+    {
+      "char": "西",
+      "readings": [
+        "にし"
+      ]
+    },
+    {
+      "char": "南",
+      "readings": [
+        "みなみ"
+      ]
+    },
+    {
+      "char": "北",
+      "readings": [
+        "きた"
+      ]
+    },
+    {
+      "char": "口",
+      "readings": [
+        "くち"
+      ]
+    },
+    {
+      "char": "出",
+      "readings": [
+        "でる"
+      ]
+    },
+    {
+      "char": "右",
+      "readings": [
+        "みぎ"
+      ]
+    },
+    {
+      "char": "左",
+      "readings": [
+        "ひだり"
+      ]
+    },
+    {
+      "char": "分",
+      "readings": [
+        "ふん",
+        "ぷん",
+        "わかる"
+      ]
+    },
+    {
+      "char": "先",
+      "readings": [
+        "せん"
+      ]
+    },
+    {
+      "char": "生",
+      "readings": [
+        "せい"
+      ]
+    },
+    {
+      "char": "大",
+      "readings": [
+        "だい",
+        "おお"
+      ]
+    },
+    {
+      "char": "学",
+      "readings": [
+        "がく"
+      ]
+    },
+    {
+      "char": "外",
+      "readings": [
+        "がい",
+        "そと"
+      ]
+    },
+    {
+      "char": "国",
+      "readings": [
+        "こく",
+        "くに"
+      ]
+    }
+  ],
+  "burmese_terms": [
+    {
+      "concept": "て形 (てけい) / Te-Form",
+      "term_my": "て-ပုံစံ"
+    },
+    {
+      "concept": "依頼表現「〜てください」 / Polite Request",
+      "term_my": "တောင်းဆိုခြင်းပုံစံ"
+    },
+    {
+      "concept": "許可表現「〜てもいいです」 / Permission",
+      "term_my": "ခွင့်ပြုချက်ပြပုံစံ"
+    },
+    {
+      "concept": "禁止表現「〜てはいけません」 / Prohibition",
+      "term_my": "တားမြစ်ချက်ပြပုံစံ"
+    },
+    {
+      "concept": "理由・原因の接続助詞「から」 / Causal Conjunction から",
+      "term_my": "အကြောင်းပြချက်ဆက်စကားလုံး"
+    }
+  ],
+  "teaching_approach": "Establishes the te-form sound-change rules upfront, then unlocks four high-frequency functions on that single stem: requests, clause chaining, permission, and prohibition.",
+  "burmese_difficulty_notes": [
+    "Remembering the irregular te-form 行って for 行く instead of 行いて",
+    "Distinguishing u-verbs 入る and 返す from ru-verbs 降りる and 借りる",
+    "Pairing に with entering (入る) versus を with exiting (降りる, 出る), and separating physical 開ける/閉める from electrical つける/消す",
+    "Declining permission softly with すみません、ちょっと rather than blunt 〜てはいけません",
+    "Mapping Verb₁-て、Verb₂ chaining onto Burmese ပြီး clause linking so tense appears solely on the closing verb"
+  ],
+  "beyond_n5": [],
+  "confidence": "high",
+  "notes": "Cleanly structured lesson with 7 grammar points, 50 vocabulary items, 15 kanji, and 5 Burmese grammatical terms."
+}

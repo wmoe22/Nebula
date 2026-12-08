@@ -1,0 +1,323 @@
+{
+  "unit_id": "U2",
+  "lesson_id": "U2_L06",
+  "title_ja": "いくらですか・〜をください",
+  "title_my": "ဈေးနှုန်းမေးခြင်းနှင့် ပစ္စည်းဝယ်ခြင်း",
+  "can_do": {
+    "en": "Ask prices with いくらですか, state product origins, and buy an item with 〜をください.",
+    "my": "「いくらですか」 ဖြင့် ဈေးနှုန်းမေးမြန်းနိုင်ပြီး ပစ္စည်းထုတ်လုပ်ရာနိုင်ငံ/တံဆိပ်ကို ပြောဆိုကာ 「〜をください」 ဖြင့် ဈေးဝယ်နိုင်မည်။"
+  },
+  "vocab": [
+    {
+      "theme": "Shopping & Prices",
+      "ja": "いくら",
+      "kanji": null,
+      "reading": "いくら",
+      "my": "ဘယ်လောက်လဲ (ဈေးနှုန်း)",
+      "pos": "noun",
+      "example": {
+        "ja": "この かばんは いくらですか。",
+        "reading": "この かばんは いくらですか。",
+        "my": "ဒီအိတ်က ဘယ်လောက်လဲ။"
+      },
+      "confidence": "high"
+    },
+    {
+      "theme": "Shopping & Prices",
+      "ja": "〜円",
+      "kanji": "〜円",
+      "reading": "〜えん",
+      "my": "〜ယန်း",
+      "pos": "counter",
+      "example": {
+        "ja": "それは 五百(ごひゃく)円(えん)です。",
+        "reading": "それは ごひゃくえんです。",
+        "my": "အဲဒါက ၅၀၀ ယန်းပါ။"
+      },
+      "confidence": "high"
+    },
+    {
+      "theme": "Shopping & Prices",
+      "ja": "デパート",
+      "kanji": null,
+      "reading": "デパート",
+      "my": "ကုန်တိုက်",
+      "pos": "noun",
+      "example": {
+        "ja": "デパートは あそこですよ。",
+        "reading": "デパートは あそこですよ。",
+        "my": "ကုန်တိုက်က ဟိုနေရာမှာပါ။"
+      },
+      "confidence": "high"
+    },
+    {
+      "theme": "Shopping & Prices",
+      "ja": "[〜を] 見せてください",
+      "kanji": "[〜を] 見せてください",
+      "reading": "[〜を] みせてください",
+      "my": "[〜ကို] ပြပေးပါ",
+      "pos": "other",
+      "example": {
+        "ja": "その 時(と)けいを 見(み)せて ください。",
+        "reading": "その とけいを みせて ください。",
+        "my": "အဲဒီနာရီကို ပြပေးပါ။"
+      },
+      "confidence": "high"
+    },
+    {
+      "theme": "Goods & Gifts",
+      "ja": "靴",
+      "kanji": "靴",
+      "reading": "くつ",
+      "my": "ဖိနပ်",
+      "pos": "noun",
+      "example": {
+        "ja": "この くつは いくらですか。",
+        "reading": "この くつは いくらですか。",
+        "my": "ဒီဖိနပ်က ဘယ်လောက်လဲ။"
+      },
+      "confidence": "high",
+      "review_note": "Kanji 靴 is not in cumulative U0-U2_L06 kanji, so example uses hiragana くつ."
+    },
+    {
+      "theme": "Goods & Gifts",
+      "ja": "ワイン",
+      "kanji": null,
+      "reading": "ワイン",
+      "my": "ဝိုင်အရက်",
+      "pos": "noun",
+      "example": {
+        "ja": "それは ドイツの ワインです。",
+        "reading": "それは ドイツの ワインです。",
+        "my": "အဲဒါက ဂျာမနီဝိုင်ပါ။"
+      },
+      "confidence": "high"
+    },
+    {
+      "theme": "Goods & Gifts",
+      "ja": "地図",
+      "kanji": "地図",
+      "reading": "ちず",
+      "my": "မြေပုံ",
+      "pos": "noun",
+      "example": {
+        "ja": "日本(にほん)の ちずは どれですか。",
+        "reading": "にほんの ちずは どれですか。",
+        "my": "ဂျပန်မြေပုံက ဘယ်ဟာလဲ။"
+      },
+      "confidence": "high",
+      "review_note": "Kanji 地 and 図 are not in cumulative U0-U2_L06 kanji, so example uses hiragana ちず."
+    },
+    {
+      "theme": "Goods & Gifts",
+      "ja": "コンピューター",
+      "kanji": null,
+      "reading": "コンピューター",
+      "my": "ကွန်ပျူတာ",
+      "pos": "noun",
+      "example": {
+        "ja": "この コンピューターは アメリカのです。",
+        "reading": "この コンピューターは アメリカのです。",
+        "my": "ဒီကွန်ပျူတာက အမေရိကန်ထုတ်ပါ။"
+      },
+      "confidence": "high"
+    },
+    {
+      "theme": "Goods & Gifts",
+      "ja": "机",
+      "kanji": "机",
+      "reading": "つくえ",
+      "my": "စာရေးစားပွဲ",
+      "pos": "noun",
+      "example": {
+        "ja": "その つくえは 三千(さんぜん)円(えん)ですか。",
+        "reading": "その つくえは さんぜんえんですか。",
+        "my": "အဲဒီစာရေးစားပွဲက ၃,၀၀၀ ယန်းလား။"
+      },
+      "confidence": "high",
+      "review_note": "Kanji 机 is not in cumulative U0-U2_L06 kanji, so example uses hiragana つくえ."
+    },
+    {
+      "theme": "Goods & Gifts",
+      "ja": "チョコレート",
+      "kanji": null,
+      "reading": "チョコレート",
+      "my": "ချော့ကလက်",
+      "pos": "noun",
+      "example": {
+        "ja": "この チョコレートを ください。",
+        "reading": "この チョコレートを ください。",
+        "my": "ဒီချော့ကလက်ကို ပေးပါ။"
+      },
+      "confidence": "high"
+    },
+    {
+      "theme": "Goods & Gifts",
+      "ja": "[お]土産",
+      "kanji": "[お]土産",
+      "reading": "[お]みやげ",
+      "my": "အပြန်လက်ဆောင်၊ အမှတ်တရလက်ဆောင်",
+      "pos": "noun",
+      "example": {
+        "ja": "この おみやげは おかあさんのです。",
+        "reading": "この おみやげは おかあさんのです。",
+        "my": "ဒီအပြန်လက်ဆောင်က အမေ့အတွက်ပါ။"
+      },
+      "confidence": "high",
+      "review_note": "Kanji 産 is not in cumulative U0-U2_L06 kanji, so example uses hiragana おみやげ."
+    }
+  ],
+  "grammar": [
+    {
+      "tag": "price_question_ikura_desu_ka",
+      "pattern": "Noun は いくらですか ／ Noun を ください",
+      "explanation_my": "ဈေးနှုန်းမေးလိုလျှင် 「Noun は いくらですか。」 (…က ဘယ်လောက်လဲ) ဟု သုံးရသည်။ ဖြေဆိုရာတွင် 「〜円(えん)です。」 ဟု ယန်းငွေပမာဏဖြင့် ဖြေသည်။ ပစ္စည်းဝယ်ယူလိုသောအခါ 「Noun を ください。」 (…ကို ပေးပါ) ဟု ယဉ်ကျေးစွာ တောင်းခံနိုင်သည်။ 「を」 ကို 「o」 ဟု ဖတ်ရသည်။",
+      "examples": [
+        {
+          "ja": "この かさは いくらですか。",
+          "reading": "この かさは いくらですか。",
+          "my": "ဒီထီးက ဘယ်လောက်လဲ။"
+        },
+        {
+          "ja": "その シャツは 二千(にせん)円(えん)です。",
+          "reading": "その シャツは にせんえんです。",
+          "my": "အဲဒီရှပ်အင်္ကျီက ၂,၀၀၀ ယန်းပါ။"
+        },
+        {
+          "ja": "あの ネクタイを 見(み)せて ください。",
+          "reading": "あの ネクタイを みせて ください。",
+          "my": "ဟိုနက်ကတိုင်ကို ပြပေးပါ။"
+        },
+        {
+          "ja": "それを ください。",
+          "reading": "それを ください。",
+          "my": "အဲဒါကို ပေးပါ။"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "この かばんは 何(なん)円(えん)ですか。",
+          "right": "この かばんは いくらですか。",
+          "why": "ဈေးနှုန်းမေးရာတွင် 「何円」 ထက် 「いくらですか」 ကိုသာ သဘာဝကျကျ သုံးလေ့ရှိသည်။"
+        },
+        {
+          "wrong": "これを どうぞ。(ဈေးဝယ်သူက ဆိုင်ရှင်ကို ပြောခြင်း)",
+          "right": "これを ください。",
+          "why": "「どうぞ」 သည် ပေးသူက ပြောခြင်းဖြစ်ပြီး ဝယ်သူ/တောင်းသူက 「〜を ください」 ဟု ပြောရသည်။"
+        }
+      ],
+      "memory_hook": "ဈေးမေး = 「いくらですか」၊ ဝယ် = 「〜を ください」။",
+      "confidence": "high"
+    },
+    {
+      "tag": "noun_modifier_no_origin_brand",
+      "pattern": "Country / Brand の Noun",
+      "explanation_my": "「Noun1 の Noun2」 ကို ပစ္စည်းတစ်ခု ထုတ်လုပ်ရာနိုင်ငံ သို့မဟုတ် ကုမ္ပဏီတံဆိပ်ကို ဖော်ပြရာတွင်လည်း သုံးသည်။ ဥပမာ 「日本(にほん)の くるま」 (ဂျပန်ထုတ်ကား)၊ 「ドイツの カメラ」 (ဂျာမနီထုတ်ကင်မရာ) ဖြစ်သည်။",
+      "examples": [
+        {
+          "ja": "これは 日本(にほん)の カメラです。",
+          "reading": "これは にほんの カメラです。",
+          "my": "ဒါက ဂျပန်ထုတ် ကင်မရာပါ။"
+        },
+        {
+          "ja": "それは イギリスの くつですか。",
+          "reading": "それは イギリスの くつですか。",
+          "my": "အဲဒါက အင်္ဂလန်ထုတ် ဖိနပ်လား။"
+        },
+        {
+          "ja": "この ラジオは かんこくのじゃありません。",
+          "reading": "この ラジオは かんこくのじゃありません。",
+          "my": "ဒီရေဒီယိုက ကိုရီးယားထုတ် မဟုတ်ပါဘူး။"
+        },
+        {
+          "ja": "あの くるまは タイのじゃありません。",
+          "reading": "あの くるまは タイのじゃありません。",
+          "my": "ဟိုကားက ထိုင်းနိုင်ငံထုတ် မဟုတ်ပါဘူး။"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "カメラの 日本(にほん)です。",
+          "right": "日本(にほん)の カメラです。",
+          "why": "နိုင်ငံ သို့မဟုတ် တံဆိပ်ကို အမြဲ 「の」 ရှေ့တွင် ထားရသည်။"
+        }
+      ],
+      "memory_hook": "နိုင်ငံ/တံဆိပ် + の + ပစ္စည်း (ဥပမာ 日本の くるま)။",
+      "confidence": "high"
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Aye",
+      "ja": "しつれいですが、その かばんを 見(み)せて ください。",
+      "reading": "しつれいですが、その かばんを みせて ください。",
+      "my": "တစ်ဆိတ်လောက်၊ အဲဒီအိတ်ကို ပြပေးပါ။"
+    },
+    {
+      "speaker": "Sakura",
+      "ja": "はい、どうぞ。",
+      "reading": "はい、どうぞ。",
+      "my": "ဟုတ်ကဲ့၊ ကြည့်ပါရှင်။"
+    },
+    {
+      "speaker": "Aye",
+      "ja": "これは どこの かばんですか。",
+      "reading": "これは どこの かばんですか。",
+      "my": "ဒါက ဘယ်နိုင်ငံထုတ် အိတ်လဲ။"
+    },
+    {
+      "speaker": "Sakura",
+      "ja": "ドイツのです。五千(ごせん)円(えん)です。",
+      "reading": "ドイツのです。ごせんえんです。",
+      "my": "ဂျာမနီထုတ်ပါ။ ၅,၀၀၀ ယန်းပါ။"
+    },
+    {
+      "speaker": "Aye",
+      "ja": "わかりました。じゃあ、これを ください。",
+      "reading": "わかりました。じゃあ、これを ください。",
+      "my": "နားလည်ပါပြီ။ ဒါဆို ဒါကို ပေးပါ။"
+    }
+  ],
+  "exam_note": "JLPT N5 နားထောင်မှုတွင် ဈေးနှုန်း (いくらですか / 〜円) နှင့် နိုင်ငံထုတ်/တံဆိပ် (どこの〜ですか) ကို တွဲဖက်မေးမြန်းလေ့ရှိသည်။",
+  "review_hooks": {
+    "grammar_tags": [
+      "demonstrative_determiners_kono_sono_ano",
+      "noun_modifier_no_content_possession",
+      "numbers_basic",
+      "interrogative_place_doko_dochira"
+    ],
+    "vocab": [
+      "かばん",
+      "かさ",
+      "時計",
+      "シャツ",
+      "ネクタイ",
+      "カメラ",
+      "ラジオ",
+      "くるま",
+      "日本",
+      "ドイツ",
+      "イギリス",
+      "アメリカ",
+      "韓国",
+      "タイ",
+      "百",
+      "千"
+    ],
+    "note": "Revisits U0-U2_L05 items, countries, and numbers inside shopping price/origin exchanges."
+  },
+  "quality": {
+    "overall_confidence": "high",
+    "assumptions": [
+      "U2_L06.kanji adds 円, 見, 土 (cumulative 45 kanji). Untaught kanji 靴, 地, 図, 机, 産 are written in kana.",
+      "Dialogue uses どうぞ and じゃあ (formally listed in U2_L07.vocab) for natural shopping flow."
+    ],
+    "uncertain_items": [],
+    "for_japanese_speaker": [
+      "Verify naturalness of the 5-line department store shopping dialogue."
+    ],
+    "for_burmese_reader": [
+      "Review Burmese explanations for いくらですか, 〜をください, and Country の Noun."
+    ]
+  }
+}

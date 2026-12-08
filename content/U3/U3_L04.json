@@ -1,0 +1,301 @@
+{
+  "unit_id": "U3",
+  "lesson_id": "U3_L04",
+  "title_ja": "時間のに・いつ",
+  "title_my": "အချိန်ပြ「に」နှင့်「いつ」",
+  "can_do": {
+    "en": "Mark specific times with に and ask when events occur using いつ.",
+    "my": "တိကျသော အချိန်နောက်တွင် 「に」 ကို ထည့်သုံးနိုင်ပြီး 「いつ」 (ဘယ်တော့လဲ) ဖြင့် အချိန်မေးမြန်းနိုင်မည်။"
+  },
+  "vocab": [
+    {
+      "theme": "Question Word",
+      "ja": "いつ",
+      "kanji": null,
+      "reading": "いつ",
+      "my": "ဘယ်တော့လဲ",
+      "pos": "noun",
+      "example": {
+        "ja": "しけんは いつですか。",
+        "reading": "しけんは いつですか。",
+        "my": "စာမေးပွဲက ဘယ်တော့လဲ။"
+      },
+      "confidence": "high"
+    },
+    {
+      "theme": "Days of the Week",
+      "ja": "月曜日",
+      "kanji": "月曜日",
+      "reading": "げつようび",
+      "my": "တနင်္လာနေ့",
+      "pos": "noun",
+      "example": {
+        "ja": "月(げつ)よう日(び)に はたらきます。",
+        "reading": "げつようびに はたらきます。",
+        "my": "တနင်္လာနေ့မှာ အလုပ်လုပ်ပါတယ်။"
+      },
+      "confidence": "high",
+      "review_note": "Kanji 曜 is not in cumulative U0-U3_L04 kanji, so example writes 月(げつ)よう日(び)."
+    },
+    {
+      "theme": "Days of the Week",
+      "ja": "火曜日",
+      "kanji": "火曜日",
+      "reading": "かようび",
+      "my": "အင်္ဂါနေ့",
+      "pos": "noun",
+      "example": {
+        "ja": "火(か)よう日(び)は 午前(ごぜん) 九時(くじ)からです。",
+        "reading": "かようびは ごぜん くじからです。",
+        "my": "အင်္ဂါနေ့က မနက် ၉ နာရီကနေ စပါတယ်။"
+      },
+      "confidence": "high",
+      "review_note": "Kanji 曜 is not in cumulative U0-U3_L04 kanji."
+    },
+    {
+      "theme": "Days of the Week",
+      "ja": "水曜日",
+      "kanji": "水曜日",
+      "reading": "すいようび",
+      "my": "ဗုဒ္ဓဟူးနေ့",
+      "pos": "noun",
+      "example": {
+        "ja": "水(すい)よう日(び)に べんきょうします。",
+        "reading": "すいようびに べんきょうします。",
+        "my": "ဗုဒ္ဓဟူးနေ့မှာ စာလေ့လာပါတယ်။"
+      },
+      "confidence": "high",
+      "review_note": "Kanji 曜 is not in cumulative U0-U3_L04 kanji."
+    },
+    {
+      "theme": "Days of the Week",
+      "ja": "木曜日",
+      "kanji": "木曜日",
+      "reading": "もくようび",
+      "my": "ကြာသပတေးနေ့",
+      "pos": "noun",
+      "example": {
+        "ja": "木(もく)よう日(び)は じむしょです。",
+        "reading": "もくようびは じむしょです。",
+        "my": "ကြာသပတေးနေ့က ရုံးခန်းမှာပါ။"
+      },
+      "confidence": "high",
+      "review_note": "Kanji 曜 is not in cumulative U0-U3_L04 kanji."
+    },
+    {
+      "theme": "Days of the Week",
+      "ja": "金曜日",
+      "kanji": "金曜日",
+      "reading": "きんようび",
+      "my": "သောကြာနေ့",
+      "pos": "noun",
+      "example": {
+        "ja": "金(きん)よう日(び)は パーティーです。",
+        "reading": "きんようびは パーティーです。",
+        "my": "သောကြာနေ့က ပါတီပွဲပါ။"
+      },
+      "confidence": "high",
+      "review_note": "Kanji 曜 is not in cumulative U0-U3_L04 kanji."
+    },
+    {
+      "theme": "Days of the Week",
+      "ja": "土曜日",
+      "kanji": "土曜日",
+      "reading": "どようび",
+      "my": "စနေနေ့",
+      "pos": "noun",
+      "example": {
+        "ja": "土(ど)よう日(び)に 休(やす)みます。",
+        "reading": "どようびに やすみます。",
+        "my": "စနေနေ့မှာ နားပါတယ်။"
+      },
+      "confidence": "high",
+      "review_note": "Kanji 曜 is not in cumulative U0-U3_L04 kanji."
+    },
+    {
+      "theme": "Days of the Week",
+      "ja": "日曜日",
+      "kanji": "日曜日",
+      "reading": "にちようび",
+      "my": "တနင်္ဂနွေနေ့",
+      "pos": "noun",
+      "example": {
+        "ja": "日(にち)よう日(び)も 休(やす)みますか。",
+        "reading": "にちようびも やすみますか。",
+        "my": "တနင်္ဂနွေနေ့လည်း နားသလား။"
+      },
+      "confidence": "high",
+      "review_note": "Kanji 曜 is not in cumulative U0-U3_L04 kanji."
+    },
+    {
+      "theme": "Events",
+      "ja": "誕生日",
+      "kanji": "誕生日",
+      "reading": "たんじょうび",
+      "my": "မွေးနေ့",
+      "pos": "noun",
+      "example": {
+        "ja": "スウさんの たんじょう日(び)は 五月(ごがつ) 十日(とおか)です。",
+        "reading": "スウさんの たんじょうびは ごがつ とおかです。",
+        "my": "စုရဲ့ မွေးနေ့က မေလ ၁၀ ရက်နေ့ပါ။"
+      },
+      "confidence": "high",
+      "review_note": "Kanji 誕 and 祥 are not in cumulative U0-U3_L04 kanji."
+    },
+    {
+      "theme": "Events",
+      "ja": "試験",
+      "kanji": "試験",
+      "reading": "しけん",
+      "my": "စာမေးပွဲ",
+      "pos": "noun",
+      "example": {
+        "ja": "日本語(にほんご)の しけんは 木(もく)よう日(び)です。",
+        "reading": "にほんごの しけんは もくようびです。",
+        "my": "ဂျပန်စာ စာမေးပွဲက ကြာသပတေးနေ့ပါ။"
+      },
+      "confidence": "high",
+      "review_note": "Kanji 試 and 験 are not in cumulative U0-U3_L04 kanji."
+    }
+  ],
+  "grammar": [
+    {
+      "tag": "time_particle_ni_with_verbs",
+      "pattern": "Specific Time に Verb",
+      "explanation_my": "ကြိယာတစ်ခုကို တိကျသော အချိန် (နာရီ၊ ရက်စွဲ၊ နေ့ရက်) တွင် ပြုလုပ်ကြောင်း ပြောလိုလျှင် အချိန်နောက်၌ 「に」 (…မှာ/…တွင်) ထည့်ရသည်။ ဥပမာ 「六時(ろくじ)に おきます」 (၆ နာရီမှာ အိပ်ရာထတယ်) ဖြစ်သည်။ သို့သော် 「きょう」「きのう」「あした」「毎朝」「毎日」「いつ」 ကဲ့သို့ ယေဘုယျ/နှိုင်းရအချိန်ပြ စကားလုံးများနောက်တွင် 「に」 ကို ဘယ်တော့မှ မထည့်ရပါ။ နေ့အမည် (月よう日) နောက်တွင် 「に」 ထည့်၍ရသလို ချန်ထား၍လည်း ရသည်။",
+      "examples": [
+        {
+          "ja": "わたしは 毎(まい)あさ 六時(ろくじ)に おきます。",
+          "reading": "わたしは まいあさ ろくじに おきます。",
+          "my": "ကျွန်တော် မနက်တိုင်း ၆ နာရီမှာ အိပ်ရာထပါတယ်။"
+        },
+        {
+          "ja": "きのう、十時(じゅうじ)半(はん)に ねました。",
+          "reading": "きのう、じゅうじはんに ねました。",
+          "my": "မနေ့က ၁၀ နာရီခွဲမှာ အိပ်ခဲ့ပါတယ်။"
+        },
+        {
+          "ja": "クラスは 九時(くじ)に おわります。",
+          "reading": "クラスは くじに おわります。",
+          "my": "အတန်းက ၉ နာရီမှာ ပြီးပါတယ်။"
+        },
+        {
+          "ja": "五月(ごがつ) 三日(みっか)に はたらきません。",
+          "reading": "ごがつ みっかに はたらきません。",
+          "my": "မေလ ၃ ရက်နေ့မှာ အလုပ်မလုပ်ပါဘူး။"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "あしたに べんきょうします。 / 毎日(まいにち)に おきます。",
+          "right": "あした べんきょうします。 / 毎日(まいにち) おきます。",
+          "why": "「あした」「きのう」「きょう」「毎日」「いつ」 တို့နောက်တွင် 「に」 မထည့်ရပါ။"
+        },
+        {
+          "wrong": "七時(しちじ) おきました。(နာရီနောက် に ချန်ထားခြင်း)",
+          "right": "七時(しちじ)に おきました。",
+          "why": "တိကျသော နာရီနှင့် ရက်စွဲနောက်တွင် 「に」 ကို ထည့်ရမည်။"
+        }
+      ],
+      "memory_hook": "နာရီ/ရက်စွဲ အတိအကျ = 「に」 ထည့်၊ 「きょう・あした・毎日(まいにち)・いつ」 = 「に」 မထည့်။",
+      "confidence": "high"
+    },
+    {
+      "tag": "interrogative_time_itsu",
+      "pattern": "いつ Verb / いつですか",
+      "explanation_my": "「いつ」 သည် 「ဘယ်တော့လဲ / ဘယ်အချိန်လဲ」 ဟု မေးမြန်းသော စကားလုံးဖြစ်သည်။ နေ့ရက်၊ လ၊ အချိန်ကို ယေဘုယျ မေးလိုသောအခါ သုံးသည်။ 「いつ」 နောက်တွင် 「に」 ကို မထည့်ရပါ။ (တိကျသော နာရီကို မေးလိုမှသာ 「何時(なんじ)に」 ဟု 「に」 ထည့်ရသည်)။",
+      "examples": [
+        {
+          "ja": "アウンさんの たんじょう日(び)は いつですか。",
+          "reading": "アウンさんの たんじょうびは いつですか。",
+          "my": "အောင်ရဲ့ မွေးနေ့က ဘယ်တော့လဲ။"
+        },
+        {
+          "ja": "ケンさんは いつ 日本(にほん)から 来(き)ましたか。",
+          "reading": "ケンさんは いつ にほんから きましたか。",
+          "my": "ကန်က ဂျပန်ကနေ ဘယ်တုန်းက လာခဲ့တာလဲ။"
+        },
+        {
+          "ja": "わたしは いつ 休(やす)みますか。",
+          "reading": "わたしは いつ やすみますか。",
+          "my": "ကျွန်တော် ဘယ်တော့ နားရမလဲ။"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "いつに べんきょうしますか。",
+          "right": "いつ べんきょうしますか。",
+          "why": "「いつ」 နောက်တွင် 「に」 ကို ဘယ်တော့မှ မထည့်ရပါ။"
+        }
+      ],
+      "memory_hook": "「いつ」 = 「に」 မလို (「何時(なんじ)に」 နှင့် ခွဲမှတ်ပါ)။",
+      "confidence": "high"
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Phyo",
+      "ja": "はやしさん、しけんは いつですか。",
+      "reading": "はやしさん、しけんは いつですか。",
+      "my": "ဟာယာရှိ၊ စာမေးပွဲက ဘယ်တော့လဲ။"
+    },
+    {
+      "speaker": "Hayashi",
+      "ja": "金(きん)よう日(び)ですよ。午前(ごぜん) 十時(じゅうじ)からです。",
+      "reading": "きんようびですよ。ごぜん じゅうじからです。",
+      "my": "သောကြာနေ့ပါ။ မနက် ၁၀ နာရီကနေ စပါတယ်။"
+    },
+    {
+      "speaker": "Phyo",
+      "ja": "そうですか。何時(なんじ)に おわりますか。",
+      "reading": "そうですか。なんじに おわりますか。",
+      "my": "ဟုတ်လား။ ဘယ်နှနာရီမှာ ပြီးမှာလဲ။"
+    },
+    {
+      "speaker": "Hayashi",
+      "ja": "十一時(じゅういちじ)半(はん)に おわります。",
+      "reading": "じゅういちじはんに おわります。",
+      "my": "၁၁ နာရီခွဲမှာ ပြီးပါတယ်။"
+    }
+  ],
+  "exam_note": "JLPT N5 တွင် 「に」 ထည့်ရမည့် အချိန် (六時に) နှင့် မထည့်ရမည့် အချိန် (あした・毎日・いつ) ကို ခွဲခြားဖြေဆိုရသော မေးခွန်းများ အမြဲပါဝင်သည်။",
+  "review_hooks": {
+    "grammar_tags": [
+      "polite_verb_conjugation_masu_tenses",
+      "telling_time_ima_ji_fun_desu",
+      "range_particles_kara_made",
+      "months_and_dates_gatsu_nichi"
+    ],
+    "vocab": [
+      "起きます",
+      "寝ます",
+      "働きます",
+      "休みます",
+      "勉強します",
+      "終わります",
+      "毎朝",
+      "きのう",
+      "五月",
+      "三日",
+      "十日",
+      "パーティー",
+      "事務所",
+      "日本語",
+      "クラス"
+    ],
+    "note": "Revisits U3_L01-L03 time words, months, and polite verbs with に and いつ."
+  },
+  "quality": {
+    "overall_confidence": "high",
+    "assumptions": [
+      "U3_L04.kanji adds 火, 水, 木, 金 (cumulative 57 kanji). Untaught kanji 曜, 誕, 祥, 試, 験 are written in kana."
+    ],
+    "uncertain_items": [],
+    "for_japanese_speaker": [
+      "Verify naturalness of the 4-line exam schedule dialogue."
+    ],
+    "for_burmese_reader": [
+      "Review Burmese explanations for time particle に vs zero-particle words (あした, 毎日, いつ)."
+    ]
+  }
+}

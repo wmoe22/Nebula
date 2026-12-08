@@ -1,0 +1,279 @@
+[
+  {
+    "target_file": "content/U0/U0_L01.json",
+    "target_field": "vocab[9].example",
+    "old_value": {
+      "ja": "あおい かさ、いす、うえ。",
+      "reading": "あおい かさ、いす、うえ。",
+      "my": "အပြာရောင် ထီးက ထိုင်ခုံပေါ်မှာ။"
+    },
+    "new_value": {
+      "ja": "あおい いぬ。",
+      "reading": "あおい いぬ。",
+      "my": "အပြာရောင် ခွေးလေး။"
+    },
+    "reason": "Fixes JSON/MD desync with U0_L01.md, removes unnatural 3-noun mashup, and avoids duplicating vocab[7] (あおい かさ。).",
+    "severity": "MAJOR",
+    "confidence": "high"
+  },
+  {
+    "target_file": "content/U0/U0_L02.json",
+    "target_field": "script_points[4].explanation_my",
+    "old_value": "「わ」 သည် 'wa' ဖြစ်ပြီး 「を」 ကို ဝါကျများတွင် အမှုန် (particle) အဖြစ် 「o」 ဟု ဖတ်သည်။ 「ん」 သည် သရမပါသော နှာသံဗျည်းဖြစ်သော်လည်း ဂျပန်ဘာသာတွင် စည်းချက် (၁) ချက်အပြည့် (one beat) အချိန်ယူ၍ ဖတ်ရသည်။",
+    "new_value": "「わ」 သည် 'wa' ဖြစ်ပြီး 「を」 ကို ဝါကျများတွင် ဝိဘတ် (particle) အဖြစ် 「o」 ဟု ဖတ်သည်။ 「ん」 သည် သရမပါသော နှာသံဗျည်းဖြစ်သော်လည်း ဂျပန်ဘာသာတွင် စည်းချက် (၁) ချက်အပြည့် (one beat) အချိန်ယူ၍ ဖတ်ရသည်။",
+    "reason": "Replaces non-standard term အမှုန် with locked Burmese grammar term ဝိဘတ် per PHASE_1_2_SCHEMA_AND_STYLE_LOCK.md.",
+    "severity": "MINOR",
+    "confidence": "high"
+  },
+  {
+    "target_file": "content/U0/U0_L02.json",
+    "target_field": "vocab[1].example",
+    "old_value": {
+      "ja": "はは、かさ。",
+      "reading": "はは、かさ。",
+      "my": "အမေ့ထီး။"
+    },
+    "new_value": {
+      "ja": "はは！",
+      "reading": "はは！",
+      "my": "အမေပါ။"
+    },
+    "reason": "Removes unnatural comma-joined noun pair whose Burmese translation invents possessive の.",
+    "severity": "MAJOR",
+    "confidence": "high"
+  },
+  {
+    "target_file": "content/U0/U0_L02.json",
+    "target_field": "vocab[6].example",
+    "old_value": {
+      "ja": "やま、ゆき。",
+      "reading": "やま、ゆき。",
+      "my": "တောင်ပေါ်မှာ နှင်း။"
+    },
+    "new_value": {
+      "ja": "ゆき！",
+      "reading": "ゆき！",
+      "my": "နှင်းတွေပါ။"
+    },
+    "reason": "Removes unnatural comma-joined noun pair whose Burmese translation invents spatial grammar.",
+    "severity": "MAJOR",
+    "confidence": "high"
+  },
+  {
+    "target_file": "content/U0/U0_L02.json",
+    "target_field": "vocab[7].example",
+    "old_value": {
+      "ja": "はは、ほん。",
+      "reading": "はは、ほん。",
+      "my": "အမေ့စာအုပ်။"
+    },
+    "new_value": {
+      "ja": "ほん！",
+      "reading": "ほん！",
+      "my": "စာအုပ်ပါ။"
+    },
+    "reason": "Removes unnatural comma-joined noun pair whose Burmese translation invents possessive の.",
+    "severity": "MAJOR",
+    "confidence": "high"
+  },
+  {
+    "target_file": "content/U0/U0_L02.json",
+    "target_field": "dialogue[2]",
+    "old_value": {
+      "speaker": "Hnin",
+      "ja": "やま、さくら？",
+      "reading": "やま、さくら？",
+      "my": "တောင်ပေါ်က ချယ်ရီပန်းလား။"
+    },
+    "new_value": {
+      "speaker": "Hnin",
+      "ja": "やま？",
+      "reading": "やま？",
+      "my": "တောင်ပေါ်မှာလား။"
+    },
+    "reason": "Replaces unnatural comma-joined やま、さくら？ with natural pointing question.",
+    "severity": "MAJOR",
+    "confidence": "high"
+  },
+  {
+    "target_file": "content/U0/U0_L03.json",
+    "target_field": "vocab[4].example",
+    "old_value": {
+      "ja": "かばん、でんわ。",
+      "reading": "かばん、でんわ。",
+      "my": "အိတ်ထဲက တယ်လီဖုန်း။"
+    },
+    "new_value": {
+      "ja": "でんわ！",
+      "reading": "でんわ！",
+      "my": "တယ်လီဖုန်းပါ။"
+    },
+    "reason": "Removes unnatural comma-joined noun pair whose Burmese translation invents spatial grammar.",
+    "severity": "MAJOR",
+    "confidence": "high"
+  },
+  {
+    "target_file": "content/U0/U0_L03.json",
+    "target_field": "vocab[5].example",
+    "old_value": {
+      "ja": "はは、てがみ。",
+      "reading": "はは、てがみ。",
+      "my": "အမေ့ဆီက စာ။"
+    },
+    "new_value": {
+      "ja": "てがみ！",
+      "reading": "てがみ！",
+      "my": "စာပါ။"
+    },
+    "reason": "Removes unnatural comma-joined noun pair whose Burmese translation invents ablative/possessive grammar.",
+    "severity": "MAJOR",
+    "confidence": "high"
+  },
+  {
+    "target_file": "content/U0/U0_L04.json",
+    "target_field": "title_my",
+    "old_value": "ပေါင်းစပ်သံ၊ အသံရပ်၊ သရရှည်နှင့် အမှုန်အသံထွက်",
+    "new_value": "ပေါင်းစပ်သံ၊ အသံရပ်၊ သရရှည်နှင့် ဝိဘတ်အသံထွက်",
+    "reason": "Uses locked Burmese grammar term ဝိဘတ် instead of အမှုန်.",
+    "severity": "MINOR",
+    "confidence": "high"
+  },
+  {
+    "target_file": "content/U0/U0_L04.json",
+    "target_field": "can_do.my",
+    "old_value": "ပေါင်းစပ်သံ (拗音)၊ အသံရပ် っ (促音)၊ သရရှည် (長音) နှင့် အမှုန် (は・を・へ) များ၏ အသံထွက်ကို မှန်ကန်စွာ ဖတ်နိုင်မည်။",
+    "new_value": "ပေါင်းစပ်သံ (拗音)၊ အသံရပ် っ (促音)၊ သရရှည် (長音) နှင့် ဝိဘတ် (は・を・へ) များ၏ အသံထွက်ကို မှန်ကန်စွာ ဖတ်နိုင်မည်။",
+    "reason": "Uses locked Burmese grammar term ဝိဘတ် instead of အမှုန်.",
+    "severity": "MINOR",
+    "confidence": "high"
+  },
+  {
+    "target_file": "content/U0/U0_L04.json",
+    "target_field": "script_points[5]",
+    "old_value": "အမှုန် (particle) (4 occurrences in pattern, explanation_my, common_mistakes[0].why, memory_hook)",
+    "new_value": "ဝိဘတ် (particle) (replace all 4 occurrences of အမှုန် with ဝိဘတ် in script_points[5])",
+    "reason": "Standardizes particle terminology to ဝိဘတ် across U0_L04.",
+    "severity": "MINOR",
+    "confidence": "high"
+  },
+  {
+    "target_file": "content/U0/U0_L04.json",
+    "target_field": "script_points[1].common_mistakes[0].right",
+    "old_value": "「しゃ・し・ん」 (၃) ချက်ဖြင့် 「ရှာ့ရှိန်」 ဟု ဖတ်ခြင်း",
+    "new_value": "「しゃ・し・ん」 (၃) ချက်ဖြင့် 「ရှရှင်း」 ဟု ဖတ်ခြင်း",
+    "reason": "Removes inaccurate glottal creaky tone mark on ရှာ့ and inaccurate -ei- vowel in ရှိန်.",
+    "severity": "MINOR",
+    "confidence": "medium"
+  },
+  {
+    "target_file": "content/U0/U0_L04.json",
+    "target_field": "vocab[7].example",
+    "old_value": {
+      "ja": "しゃしん は かばん。",
+      "reading": "しゃしん は かばん。",
+      "my": "ဓာတ်ပုံက အိတ်ထဲမှာ။"
+    },
+    "new_value": {
+      "ja": "しゃしん！",
+      "reading": "しゃしん！",
+      "my": "ဓာတ်ပုံပါ။"
+    },
+    "reason": "Avoids literal 'The photo is a bag' phrasing caused by missing location particle に and 中.",
+    "severity": "MAJOR",
+    "confidence": "high"
+  },
+  {
+    "target_file": "content/U0/U0_L04.json",
+    "target_field": "vocab[9].example",
+    "old_value": {
+      "ja": "ざっし は いす、うえ。",
+      "reading": "ざっし は いす、うえ。",
+      "my": "မဂ္ဂဇင်းက ထိုင်ခုံပေါ်မှာ။"
+    },
+    "new_value": {
+      "ja": "ざっし、ほん。",
+      "reading": "ざっし、ほん。",
+      "my": "မဂ္ဂဇင်းနဲ့ စာအုပ်။"
+    },
+    "reason": "Replaces unnatural comma-joined いす、うえ with a natural item pair.",
+    "severity": "MAJOR",
+    "confidence": "high"
+  },
+  {
+    "target_file": "content/U0/U0_L05.json",
+    "target_field": "script_points[2].common_mistakes[0].right",
+    "old_value": "「シ」 (shi) တွင် အစက်များက အလျားလိုက်တန်းပြီး 「ツ」 (tsu) တွင် ဒေါင်လိုက်တန်းသည်ကို ခွဲခြားခြင်း",
+    "new_value": "「シ」 (shi) တွင် အစက်များက အထက်အောက်တန်းပြီး 「ツ」 (tsu) တွင် ဘေးတိုက်တန်းသည်ကို ခွဲခြားခြင်း",
+    "reason": "Fixes inverted dot-alignment rule that directly contradicts U0_L05 script_points[2].explanation_my and U0_L06.",
+    "severity": "BLOCKER",
+    "confidence": "high"
+  },
+  {
+    "target_file": "content/U0/U0_L05.json",
+    "target_field": "script_points[7].examples",
+    "old_value": [
+      {"ja": "ヤ", "reading": "ヤ", "my": "ya အသံ (စာလုံးအခြေခံ)"},
+      {"ja": "ユ", "reading": "ユ", "my": "yu အသံ (စာလုံးအခြေခံ)"},
+      {"ja": "ヨ", "reading": "ヨ", "my": "yo အသံ (စာလုံးအခြေခံ)"}
+    ],
+    "new_value": [
+      {"ja": "タイヤ", "reading": "タイヤ", "my": "တာယာ (စာဖတ်လေ့ကျင့်ရန် စကားလုံး)", "script_drill_only": true},
+      {"ja": "ユーモア", "reading": "ユーモア", "my": "ဟာသဉာဏ် (စာဖတ်လေ့ကျင့်ရန် စကားလုံး)", "script_drill_only": true},
+      {"ja": "クレヨン", "reading": "クレヨン", "my": "ဖယောင်းတောင့် (စာဖတ်လေ့ကျင့်ရန် စကားလုံး)", "script_drill_only": true}
+    ],
+    "reason": "Replaces isolated single characters ヤ, ユ, ヨ with decodable Katakana words using only U0_L05 characters.",
+    "severity": "MAJOR",
+    "confidence": "high"
+  },
+  {
+    "target_file": "content/U0/U0_L05.json",
+    "target_field": "vocab[5].example",
+    "old_value": {
+      "ja": "カメラ は かばん。",
+      "reading": "カメラ は かばん。",
+      "my": "ကင်မရာက အိတ်ထဲမှာ။"
+    },
+    "new_value": {
+      "ja": "あおい カメラ。",
+      "reading": "あおい カメラ。",
+      "my": "အပြာရောင် ကင်မရာ။"
+    },
+    "reason": "Avoids literal 'The camera is a bag' phrasing caused by missing location grammar.",
+    "severity": "MAJOR",
+    "confidence": "high"
+  },
+  {
+    "target_file": "content/U0/U0_L05.json",
+    "target_field": "vocab[6].example",
+    "old_value": {
+      "ja": "メモ は ほん、うえ。",
+      "reading": "メモ は ほん、うえ。",
+      "my": "မှတ်စုက စာအုပ်ပေါ်မှာ။"
+    },
+    "new_value": {
+      "ja": "メモ、ノート。",
+      "reading": "メモ、ノート。",
+      "my": "မှတ်စုနဲ့ မှတ်စုစာအုပ်။"
+    },
+    "reason": "Removes unnatural comma-joined ほん、うえ.",
+    "severity": "MAJOR",
+    "confidence": "high"
+  },
+  {
+    "target_file": "content/U0/U0_L06.json",
+    "target_field": "vocab[2].example",
+    "old_value": {
+      "ja": "かばん は ベッド。",
+      "reading": "かばん は ベッド。",
+      "my": "အိတ်က ခုတင်ပေါ်မှာ။"
+    },
+    "new_value": {
+      "ja": "あおい ベッド。",
+      "reading": "あおい ベッド。",
+      "my": "အပြာရောင် ခုတင်။"
+    },
+    "reason": "Avoids literal 'The bag is a bed' phrasing caused by missing location grammar.",
+    "severity": "MAJOR",
+    "confidence": "high"
+  }
+]

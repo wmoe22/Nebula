@@ -1,0 +1,75 @@
+[
+  {
+    "target_file": "content/U2/U2_L01.json",
+    "target_field": "grammar[0].common_mistakes[0].wrong",
+    "old_value": "これ ほん(本)は わたしのです。",
+    "new_value": "これ 本(ほん)は わたしのです。",
+    "reason": "Fixes inverted furigana notation ほん(本) to standard 本(ほん).",
+    "severity": "MINOR",
+    "confidence": "high"
+  },
+  {
+    "target_file": "content/U2/U2_L03.json",
+    "target_field": "dialogue[3]",
+    "old_value": {
+      "speaker": "Suzuki",
+      "ja": "いいえ、おてあらいは あそこです。ロビーの あそこですよ。",
+      "reading": "いいえ、おてあらいは あそこです。ロビーの あそこですよ。",
+      "my": "ဟင့်အင်း၊ သန့်စင်ခန်းက ဟိုနေရာမှာပါ။ နားနေခန်းဘက်က ဟိုနေရာပါဗျ။"
+    },
+    "new_value": {
+      "speaker": "Suzuki",
+      "ja": "いいえ、おてあらいは あそこですよ。",
+      "reading": "いいえ、おてあらいは あそこですよ。",
+      "my": "ဟင့်အင်း၊ သန့်စင်ခန်းက ဟိုနေရာမှာပါဗျ။"
+    },
+    "reason": "Removes unnatural phrase ロビーの あそこですよ。 ('over there of the lobby').",
+    "severity": "MAJOR",
+    "confidence": "high"
+  },
+  {
+    "target_file": "content/U2/U2_L04.json",
+    "target_field": "dialogue[1]",
+    "old_value": {
+      "speaker": "Watanabe",
+      "ja": "あちらです。ロビーの あちらですよ。",
+      "reading": "あちらです。ロビーの あちらですよ。",
+      "my": "ဟိုဘက်မှာပါ။ နားနေခန်းရဲ့ ဟိုဘက်မှာပါဗျ။"
+    },
+    "new_value": {
+      "speaker": "Watanabe",
+      "ja": "あちらですよ。",
+      "reading": "あちらですよ。",
+      "my": "ဟိုဘက်မှာပါဗျ။"
+    },
+    "reason": "Removes unnatural phrase ロビーの あちらですよ。 ('that way of the lobby').",
+    "severity": "MAJOR",
+    "confidence": "high"
+  },
+  {
+    "target_file": "content/U2/U2_L05.json",
+    "target_field": "vocab[3].example",
+    "old_value": {
+      "ja": "四日(よっか)は がっこうじゃありません。",
+      "reading": "よっかは がっこうじゃありません。",
+      "my": "၄ ရက်နေ့က ကျောင်းမဟုတ်ပါဘူး (ကျောင်းပိတ်ရက်ပါ)။"
+    },
+    "new_value": {
+      "ja": "四日(よっか)は サッカーです。",
+      "reading": "よっかは サッカーです。",
+      "my": "၄ ရက်နေ့က ဘောလုံးပွဲပါ။"
+    },
+    "reason": "Replaces unnatural 'The 4th is not a school' substitute for 'school holiday' with a natural date-event sentence.",
+    "severity": "MAJOR",
+    "confidence": "high"
+  },
+  {
+    "target_file": "content/U2/U2_L07.json",
+    "target_field": "grammar[1].memory_hook",
+    "old_value": "「お名前・お国・お茶・お酒・お土産・お手洗い」 တို့ကို 「お」 တွဲစကားလုံးများအဖြစ် မှတ်ထားပါ။",
+    "new_value": "「お名前(なまえ)・お国(くに)・おちゃ・おさけ・おみやげ・おてあらい」 တို့ကို 「お」 တွဲစကားလုံးများအဖြစ် မှတ်ထားပါ။",
+    "reason": "Removes untaught bare kanji (茶, 酒, 産, 洗) and adds furigana to taught kanji in memory_hook.",
+    "severity": "MINOR",
+    "confidence": "high"
+  }
+]

@@ -1,0 +1,423 @@
+{
+  "book": "learn1",
+  "lesson": 19,
+  "source_chunks": [
+    "batch10.md"
+  ],
+  "function": "Conjugate verbs into the plain past ta-form, recount life experiences, sample typical activities without strict order, describe state transitions, and express agreement.",
+  "grammar": [
+    {
+      "pattern": "Verb た-form (Groups I, II, III)",
+      "use": "Creates the plain past verb form by applying the same sound-change clusters as the te-form and swapping て/で for た/だ.",
+      "tag": "verb_ta_form_conjugation",
+      "prerequisites": [
+        "verb_groups_and_te_form_conjugation"
+      ],
+      "common_confusions": [
+        "Forgetting to voice た into だ after んで stems like 飲んだ",
+        "Applying regular rules to 行きます instead of 行った"
+      ]
+    },
+    {
+      "pattern": "Vた ことが あります",
+      "use": "Reports whether the speaker has had an experience at any point in life, using ありません to negate.",
+      "tag": "past_experience_ta_koto_ga_arimasu",
+      "prerequisites": [
+        "verb_ta_form_conjugation"
+      ],
+      "common_confusions": [
+        "Using 〜たことがあります for a specific dated past event instead of simple 〜ました",
+        "Putting the verb in dictionary form before ことがあります when meaning past experience"
+      ]
+    },
+    {
+      "pattern": "V1た り、V2た り します",
+      "use": "Presents sample actions from a broader set without fixed sequence, letting the final します mark tense and mood.",
+      "tag": "representative_actions_tari_tari_shimasu",
+      "prerequisites": [
+        "verb_ta_form_conjugation"
+      ],
+      "common_confusions": [
+        "Omitting り on the final listed verb before します",
+        "Assuming 〜たり〜たりします enforces strict chronological order like 〜て、〜て"
+      ]
+    },
+    {
+      "pattern": "い-Adj（〜く）/ な-Adj（〜に）/ Noun に なります",
+      "use": "Describes a shift into a new condition, attaching く to i-adjectives and に to na-adjectives or nouns.",
+      "tag": "change_of_state_narimasu",
+      "prerequisites": [
+        "adjective_predicate_nonpast"
+      ],
+      "common_confusions": [
+        "Using に instead of く on i-adjectives before なります",
+        "Using を instead of に with なります"
+      ]
+    },
+    {
+      "pattern": "そうですね",
+      "use": "Signals empathy or shared agreement with what the other speaker just remarked.",
+      "tag": "interjection_sou_desu_ne_agreement",
+      "prerequisites": [],
+      "common_confusions": [
+        "Confusing empathetic そうですね with questioning そうですか"
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "ja": "登ります［山に〜］",
+      "reading": "のぼります［やまに〜］",
+      "my": "[တောင်] တက်သည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "泊まります［ホテルに〜］",
+      "reading": "とまります［ホテルに〜］",
+      "my": "[ဟိုတယ်မှာ] တည်းခိုသည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "掃除します",
+      "reading": "そうじします",
+      "my": "သန့်ရှင်းရေးလုပ်သည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "洗濯します",
+      "reading": "せんたくします",
+      "my": "အဝတ်လျှော်သည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "練習します",
+      "reading": "れんしゅうします",
+      "my": "လေ့ကျင့်သည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "なります",
+      "reading": "なります",
+      "my": "ဖြစ်လာသည် (အခြေအနေပြောင်းလဲလာသည်)",
+      "pos": "verb"
+    },
+    {
+      "ja": "眠い",
+      "reading": "ねむい",
+      "my": "အိပ်ချင်သော",
+      "pos": "adj"
+    },
+    {
+      "ja": "強い",
+      "reading": "つよい",
+      "my": "သန်မာသော၊ အားကောင်းသော",
+      "pos": "adj"
+    },
+    {
+      "ja": "弱い",
+      "reading": "よわい",
+      "my": "အားနည်းသော၊ ပျော့ညံ့သော",
+      "pos": "adj"
+    },
+    {
+      "ja": "調子がいい",
+      "reading": "ちょうしがいい",
+      "my": "အခြေအနေကောင်းသော၊ ကျန်းမာရေးကောင်းသော",
+      "pos": "other"
+    },
+    {
+      "ja": "調子が悪い",
+      "reading": "ちょうしがわるい",
+      "my": "အခြေအနေမကောင်းသော၊ နေထိုင်မကောင်းသော",
+      "pos": "other"
+    },
+    {
+      "ja": "調子",
+      "reading": "ちょうし",
+      "my": "အခြေအနေ (ခန္ဓာကိုယ်/စက်ပစ္စည်း)",
+      "pos": "noun"
+    },
+    {
+      "ja": "ゴルフ",
+      "reading": "ゴルフ",
+      "my": "ဂေါက်သီးရိုက်ကစားနည်း",
+      "pos": "noun"
+    },
+    {
+      "ja": "相撲",
+      "reading": "すもう",
+      "my": "ဆူမိုနပန်း",
+      "pos": "noun"
+    },
+    {
+      "ja": "パチンコ",
+      "reading": "パチンコ",
+      "my": "ပါချင်ကို (ဂျပန်စက်ကစားနည်း)",
+      "pos": "noun"
+    },
+    {
+      "ja": "お茶",
+      "reading": "おちゃ",
+      "my": "လက်ဖက်ရည်ကြမ်းပွဲ (ဂျပန်ရိုးရာလက်ဖက်ရည်ဖျော်နည်းပညာ)",
+      "pos": "noun"
+    },
+    {
+      "ja": "日",
+      "reading": "ひ",
+      "my": "နေ့ရက်",
+      "pos": "noun"
+    },
+    {
+      "ja": "一度",
+      "reading": "いちど",
+      "my": "တစ်ကြိမ်",
+      "pos": "counter"
+    },
+    {
+      "ja": "一度も",
+      "reading": "いちども",
+      "my": "တစ်ကြိမ်မျှ (မ〜ဘူး)",
+      "pos": "other"
+    },
+    {
+      "ja": "だんだん",
+      "reading": "だんだん",
+      "my": "တဖြည်းဖြည်းချင်း",
+      "pos": "other"
+    },
+    {
+      "ja": "もうすぐ",
+      "reading": "もうすぐ",
+      "my": "မကြာခင်၊ မကြာတော့ဘူး",
+      "pos": "other"
+    },
+    {
+      "ja": "おかげさまで",
+      "reading": "おかげさまで",
+      "my": "ကျေးဇူးတော်ကြောင့်ပါ (နေကောင်းလာကြောင်းပြန်ဖြေစကား)",
+      "pos": "other"
+    },
+    {
+      "ja": "乾杯",
+      "reading": "かんぱい",
+      "my": "ချီးယားစ် (သောက်ရင်းဆုတောင်းစကား)",
+      "pos": "other"
+    },
+    {
+      "ja": "実は",
+      "reading": "じつは",
+      "my": "အမှန်တော့",
+      "pos": "other"
+    },
+    {
+      "ja": "ダイエット",
+      "reading": "ダイエット",
+      "my": "ဝိတ်လျှော့ခြင်း (Diet)",
+      "pos": "noun"
+    },
+    {
+      "ja": "何回も",
+      "reading": "なんかいも",
+      "my": "အကြိမ်ပေါင်းများစွာ",
+      "pos": "other"
+    },
+    {
+      "ja": "しかし",
+      "reading": "しかし",
+      "my": "သို့သော်လည်း",
+      "pos": "other"
+    },
+    {
+      "ja": "無理［な］",
+      "reading": "むり［な］",
+      "my": "မဖြစ်နိုင်သော၊ အလွန်အကျွံဖြစ်သော",
+      "pos": "adj"
+    },
+    {
+      "ja": "体にいい",
+      "reading": "からだにいい",
+      "my": "ကျန်းမာရေးအတွက်ကောင်းသော",
+      "pos": "other"
+    },
+    {
+      "ja": "ケーキ",
+      "reading": "ケーキ",
+      "my": "ကိတ်မုန့်",
+      "pos": "noun"
+    }
+  ],
+  "kanji": [
+    {
+      "char": "登",
+      "readings": [
+        "のぼ"
+      ]
+    },
+    {
+      "char": "泊",
+      "readings": [
+        "と"
+      ]
+    },
+    {
+      "char": "掃",
+      "readings": [
+        "そう"
+      ]
+    },
+    {
+      "char": "除",
+      "readings": [
+        "じょ"
+      ]
+    },
+    {
+      "char": "洗",
+      "readings": [
+        "せん"
+      ]
+    },
+    {
+      "char": "濯",
+      "readings": [
+        "たく"
+      ]
+    },
+    {
+      "char": "練",
+      "readings": [
+        "れん"
+      ]
+    },
+    {
+      "char": "習",
+      "readings": [
+        "しゅう"
+      ]
+    },
+    {
+      "char": "眠",
+      "readings": [
+        "ねむ"
+      ]
+    },
+    {
+      "char": "強",
+      "readings": [
+        "つよ"
+      ]
+    },
+    {
+      "char": "弱",
+      "readings": [
+        "よわ"
+      ]
+    },
+    {
+      "char": "調",
+      "readings": [
+        "ちょう"
+      ]
+    },
+    {
+      "char": "子",
+      "readings": [
+        "し"
+      ]
+    },
+    {
+      "char": "相",
+      "readings": [
+        "す"
+      ]
+    },
+    {
+      "char": "撲",
+      "readings": [
+        "もう"
+      ]
+    },
+    {
+      "char": "日",
+      "readings": [
+        "ひ"
+      ]
+    },
+    {
+      "char": "一",
+      "readings": [
+        "いち"
+      ]
+    },
+    {
+      "char": "度",
+      "readings": [
+        "ど"
+      ]
+    },
+    {
+      "char": "乾",
+      "readings": [
+        "かん"
+      ]
+    },
+    {
+      "char": "杯",
+      "readings": [
+        "ぱい"
+      ]
+    },
+    {
+      "char": "実",
+      "readings": [
+        "じつ"
+      ]
+    },
+    {
+      "char": "無",
+      "readings": [
+        "む"
+      ]
+    },
+    {
+      "char": "理",
+      "readings": [
+        "り"
+      ]
+    },
+    {
+      "char": "体",
+      "readings": [
+        "からだ"
+      ]
+    }
+  ],
+  "burmese_terms": [
+    {
+      "concept": "Plain past た-form",
+      "term_my": "たပုံစံ (た-form)"
+    },
+    {
+      "concept": "Past experience (〜たことがあります)",
+      "term_my": "အတွေ့အကြုံပြ「〜たことがあります」"
+    },
+    {
+      "concept": "Representative actions (〜たり〜たりします)",
+      "term_my": "လုပ်ဆောင်ချက်နမူနာပြ「〜たり〜たりします」"
+    },
+    {
+      "concept": "Change of state (〜なります)",
+      "term_my": "အခြေအနေပြောင်းလဲမှုပြ「〜なります」"
+    }
+  ],
+  "teaching_approach": "The lesson maps the ta-form directly onto the te-form rules from Lesson 14, then applies it to life-experience statements and unordered activity lists alongside adjective and noun state changes.",
+  "burmese_difficulty_notes": [
+    "Separating general life experience in 〜たことがあります from specific dated events in simple 〜ました",
+    "Remembering that 〜たり〜たりします lists sample activities without time order, unlike 〜て、〜て",
+    "Pairing 一度も alongside negated verbs to express 'not even once'",
+    "Marking destinations for 登ります and 泊まります with に"
+  ],
+  "beyond_n5": [],
+  "confidence": "high",
+  "notes": "Cleanly structured lesson with 5 grammar points, 30 vocabulary items, and 24 kanji."
+}

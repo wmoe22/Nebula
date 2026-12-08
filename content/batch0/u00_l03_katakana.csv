@@ -1,0 +1,11 @@
+type,skill,grammar_tag,prompt_ja,prompt_my,options,correct_answer,explanation_my,audio_path,status
+multiple_choice,vocab,katakana_vowels,ア・イ・ウ・エ・オ,အောက်ပါတို့အနက် 'e' ဟု ဖတ်သော ခတခန စာလုံးကို ရွေးပါ။,エ|ア|イ|オ,エ,ア=a၊ イ=i၊ ウ=u၊ エ=e၊ オ=o ဖြစ်သည်။,,draft
+multiple_choice,vocab,katakana_shi_tsu,シ နှင့် ツ,အောက်ပါတို့အနက် 'shi' ဟု ဖတ်သော ခတခန စာလုံးကို ရွေးပါ။,シ|ツ|ソ|ン,シ,シ (shi) သည် အစက်နှစ်စက် ဒေါင်လိုက်စီပြီး အောက်မှအပေါ်သို့ ဆွဲသည်။ ツ (tsu) သည် ဘေးတိုက်စီပြီး အပေါ်မှအောက်သို့ ဆွဲသည်။,,draft
+multiple_choice,vocab,katakana_so_n,ソ နှင့် ン,အောက်ပါတို့အနက် 'n' ဟု ဖတ်သော ခတခန စာလုံးကို ရွေးပါ။,ン|ソ|シ|ツ,ン,ン (n) သည် အောက်မှအပေါ်သို့ ဆွဲပြီး ソ (so) သည် အပေါ်မှအောက်သို့ ဆွဲသည်။,,draft
+multiple_choice,vocab,katakana_myanmar,ミャンマー,အောက်ပါ ခတခန စကားလုံး၏ ဖတ်နည်းကို ရွေးပါ။,myanmaa|myanma|miyama|mayanma,myanmaa,ミャ(mya) + ン(n) + マ(ma) + ー(အသံရှည်) = myanmaa (မြန်မာ) ဖြစ်သည်။,,draft
+multiple_choice,vocab,katakana_coffee,コーヒー,အောက်ပါ ခတခန စကားလုံး၏ အဓိပ္ပာယ်ကို ရွေးပါ။,ကော်ဖီ|ချော့ကလက်|ကင်မရာ|ကွန်ပျူတာ,ကော်ဖီ,コーヒー (koohii) သည် ကော်ဖီ ဖြစ်သည်။,,draft
+multiple_choice,vocab,katakana_camera,カメラ,အောက်ပါ ခတခန စကားလုံး၏ ဖတ်နည်းကို ရွေးပါ။,kamera|karime|makera|kamero,kamera,カ(ka) + メ(me) + ラ(ra) = kamera (ကင်မရာ) ဖြစ်သည်။,,draft
+multiple_choice,vocab,katakana_notebook,ノート,အောက်ပါ ခတခန စကားလုံး၏ အဓိပ္ပာယ်ကို ရွေးပါ။,မှတ်စုစာအုပ်|ဘောပင်|ကား|ရေဒီယို,မှတ်စုစာအုပ်,ノート (nooto) သည် မှတ်စုစာအုပ် ဖြစ်သည်။,,draft
+multiple_choice,vocab,katakana_tv,テレビ,အောက်ပါ ခတခန စကားလုံး၏ ဖတ်နည်းကို ရွေးပါ။,terebi|teberi|rebi|terefu,terebi,テ(te) + レ(re) + ビ(bi) = terebi (တီဗီ) ဖြစ်သည်။,,draft
+multiple_choice,vocab,katakana_ballpoint,ボールペン,ခတခန စကားလုံးတွင် ပါဝင်သော မျဉ်းတို (ー) ၏ လုပ်ဆောင်ချက်မှာ ဘာလဲ။,ရှေ့သရကို အသံရှည်ဆွဲပေးသည်|အသံရပ်ပေးသည်|အသံပြင်းပြောင်းပေးသည်|စာကြောင်းအဆုံးသတ်သည်,ရှေ့သရကို အသံရှည်ဆွဲပေးသည်,ခတခနတွင် ー သည် ရှေ့သရကို အသံရှည်ဆွဲရန် သုံးသည်။,,draft
+multiple_choice,vocab,katakana_thailand,タイ,အောက်ပါ ခတခန စကားလုံးသည် မည်သည့်နိုင်ငံ ဖြစ်သနည်း။,ထိုင်း|အိန္ဒိယ|ဂျာမနီ|အမေရိက,ထိုင်း,タ(ta) + イ(i) = tai (ထိုင်းနိုင်ငံ) ဖြစ်သည်။,,draft

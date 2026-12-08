@@ -1,0 +1,377 @@
+{
+  "book": "learn1",
+  "lesson": 24,
+  "source_chunks": [
+    "batch12.md"
+  ],
+  "function": "Express directional giving toward the speaker, describe favors done or received, and spotlight the helper with が.",
+  "grammar": [
+    {
+      "pattern": "Noun（person）が［私に］Noun（thing）を くれます",
+      "use": "States that an outsider gives an object to the speaker or relatives, tagging the donor with が and omitting 私に when clear.",
+      "tag": "giving_to_speaker_kuremasu",
+      "prerequisites": [
+        "giving_receiving_agemasu_moraimasu"
+      ],
+      "common_confusions": [
+        "Using あげます when someone gives a gift to the speaker",
+        "Marking the recipient with が instead of the giver"
+      ]
+    },
+    {
+      "pattern": "Vて あげます",
+      "use": "Describes performing a helpful action for another person, avoided when speaking up to superiors or strangers where 〜ましょうか fits better.",
+      "tag": "favor_giving_te_agemasu",
+      "prerequisites": [
+        "verb_te_form",
+        "giving_receiving_agemasu_moraimasu"
+      ],
+      "common_confusions": [
+        "Offering 〜てあげます directly to a teacher or boss, which sounds patronizing",
+        "Using 〜てあげます for favors received by the speaker"
+      ]
+    },
+    {
+      "pattern": "Vて もらいます",
+      "use": "Expresses receiving a helpful act from someone marked with に or から, placing the beneficiary in subject position.",
+      "tag": "favor_receiving_te_moraimasu",
+      "prerequisites": [
+        "verb_te_form",
+        "giving_receiving_agemasu_moraimasu"
+      ],
+      "common_confusions": [
+        "Marking the person who performed the favor with が instead of に or から",
+        "Mixing up the grammatical subject between 〜てもらいます and 〜てくれます"
+      ]
+    },
+    {
+      "pattern": "Vて くれます",
+      "use": "Expresses appreciation when someone outside helps the speaker or relatives, placing the helper in subject position with が.",
+      "tag": "favor_done_for_speaker_te_kuremasu",
+      "prerequisites": [
+        "verb_te_form",
+        "giving_to_speaker_kuremasu"
+      ],
+      "common_confusions": [
+        "Using 〜てあげます when someone helps the speaker",
+        "Marking the helper with に instead of が"
+      ]
+    },
+    {
+      "pattern": "Noun1（person）が V",
+      "use": "Emphasizes the person who carried out an action or favor by marking the agent with が in answers and focus statements.",
+      "tag": "agent_focus_particle_ga",
+      "prerequisites": [
+        "favor_done_for_speaker_te_kuremasu"
+      ],
+      "common_confusions": [
+        "Answering a だれが question with は instead of が"
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "ja": "くれます",
+      "reading": "くれます",
+      "my": "ပေးသည် (ကျွန်တော့်/ကျွန်မအား သို့မဟုတ် မိသားစုအား)",
+      "pos": "verb"
+    },
+    {
+      "ja": "連れて行きます",
+      "reading": "つれていきます",
+      "my": "ခေါ်သွားသည် (လူ/တိရစ္ဆာန်)",
+      "pos": "verb"
+    },
+    {
+      "ja": "連れて来ます",
+      "reading": "つれてきます",
+      "my": "ခေါ်လာသည် (လူ/တိရစ္ဆာန်)",
+      "pos": "verb"
+    },
+    {
+      "ja": "送ります［人を〜］",
+      "reading": "おくります［ひとを〜］",
+      "my": "[လူကို] လိုက်ပို့သည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "紹介します",
+      "reading": "しょうかいします",
+      "my": "မိတ်ဆက်ပေးသည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "案内します",
+      "reading": "あんないします",
+      "my": "လမ်းညွှန်ပေးသည်၊ လိုက်လံပြသသည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "説明します",
+      "reading": "せつめいします",
+      "my": "ရှင်းပြသည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "いれます［コーヒーを〜］",
+      "reading": "いれます［コーヒーを〜］",
+      "my": "[ကော်ဖီ] ဖျော်သည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "おじいさん／おじいちゃん",
+      "reading": "おじいさん／おじいちゃん",
+      "my": "အဘိုး",
+      "pos": "noun"
+    },
+    {
+      "ja": "おばあさん／おばあちゃん",
+      "reading": "おばあさん／おばあちゃん",
+      "my": "အဘွား",
+      "pos": "noun"
+    },
+    {
+      "ja": "準備",
+      "reading": "じゅんび",
+      "my": "ပြင်ဆင်ခြင်း",
+      "pos": "noun"
+    },
+    {
+      "ja": "意味",
+      "reading": "いみ",
+      "my": "အဓိပ္ပာယ်",
+      "pos": "noun"
+    },
+    {
+      "ja": "［お］菓子",
+      "reading": "［お］かし",
+      "my": "မုန့်ပဲသရေစာ",
+      "pos": "noun"
+    },
+    {
+      "ja": "全部",
+      "reading": "ぜんぶ",
+      "my": "အားလုံး",
+      "pos": "noun"
+    },
+    {
+      "ja": "自分で",
+      "reading": "じぶんで",
+      "my": "ကိုယ်တိုင်",
+      "pos": "other"
+    },
+    {
+      "ja": "ほかに",
+      "reading": "ほかに",
+      "my": "အခြား၊ ဒီပြင်",
+      "pos": "other"
+    },
+    {
+      "ja": "ワゴン車",
+      "reading": "ワゴンしゃ",
+      "my": "ဗင်ကား (Wagon car)",
+      "pos": "noun"
+    },
+    {
+      "ja": "［お］弁当",
+      "reading": "［お］べんとう",
+      "my": "ထမင်းဘူး",
+      "pos": "noun"
+    },
+    {
+      "ja": "母の日",
+      "reading": "ははのひ",
+      "my": "အမေများနေ့",
+      "pos": "noun"
+    }
+  ],
+  "kanji": [
+    {
+      "char": "連",
+      "readings": [
+        "つ"
+      ]
+    },
+    {
+      "char": "行",
+      "readings": [
+        "い"
+      ]
+    },
+    {
+      "char": "来",
+      "readings": [
+        "き"
+      ]
+    },
+    {
+      "char": "送",
+      "readings": [
+        "おく"
+      ]
+    },
+    {
+      "char": "紹",
+      "readings": [
+        "しょう"
+      ]
+    },
+    {
+      "char": "介",
+      "readings": [
+        "かい"
+      ]
+    },
+    {
+      "char": "案",
+      "readings": [
+        "あん"
+      ]
+    },
+    {
+      "char": "内",
+      "readings": [
+        "ない"
+      ]
+    },
+    {
+      "char": "説",
+      "readings": [
+        "せつ"
+      ]
+    },
+    {
+      "char": "明",
+      "readings": [
+        "めい"
+      ]
+    },
+    {
+      "char": "準",
+      "readings": [
+        "じゅん"
+      ]
+    },
+    {
+      "char": "備",
+      "readings": [
+        "び"
+      ]
+    },
+    {
+      "char": "意",
+      "readings": [
+        "い"
+      ]
+    },
+    {
+      "char": "味",
+      "readings": [
+        "み"
+      ]
+    },
+    {
+      "char": "菓",
+      "readings": [
+        "か"
+      ]
+    },
+    {
+      "char": "子",
+      "readings": [
+        "し"
+      ]
+    },
+    {
+      "char": "全",
+      "readings": [
+        "ぜん"
+      ]
+    },
+    {
+      "char": "部",
+      "readings": [
+        "ぶ"
+      ]
+    },
+    {
+      "char": "自",
+      "readings": [
+        "じ"
+      ]
+    },
+    {
+      "char": "分",
+      "readings": [
+        "ぶん"
+      ]
+    },
+    {
+      "char": "車",
+      "readings": [
+        "しゃ"
+      ]
+    },
+    {
+      "char": "弁",
+      "readings": [
+        "べん"
+      ]
+    },
+    {
+      "char": "当",
+      "readings": [
+        "とう"
+      ]
+    },
+    {
+      "char": "母",
+      "readings": [
+        "はは"
+      ]
+    },
+    {
+      "char": "日",
+      "readings": [
+        "ひ"
+      ]
+    }
+  ],
+  "burmese_terms": [
+    {
+      "concept": "Speaker-directed giving verb くれます",
+      "term_my": "မိမိဘက်သို့ပေးခြင်းကြိယာ「くれます」"
+    },
+    {
+      "concept": "Doing a favor (〜てあげます)",
+      "term_my": "ကျေးဇူးပြုပေးခြင်း「〜てあげます」"
+    },
+    {
+      "concept": "Receiving a favor (〜てもらいます)",
+      "term_my": "ကျေးဇူးပြုခံရခြင်း「〜てもらいます」"
+    },
+    {
+      "concept": "Someone doing a favor for the speaker (〜てくれます)",
+      "term_my": "မိမိဘက်သို့ကျေးဇူးပြုပေးခြင်း「〜てくれます」"
+    },
+    {
+      "concept": "Agent-focus particle が",
+      "term_my": "ပြုလုပ်သူကတ္တားကိုအလေးပေးသော「が」"
+    }
+  ],
+  "teaching_approach": "The lesson completes the Lesson 7 exchange model by adding speaker-directed くれます and extending all three verbs to て-form favor constructions. It contrasts viewpoint shifts between 〜てもらいます and 〜てくれます while teaching social politeness limits on 〜てあげます.",
+  "burmese_difficulty_notes": [
+    "Choosing between 〜てくれます (giver as subject) and 〜てもらいます (receiver as subject) for the same favor",
+    "Replacing 〜てあげます with 〜ましょうか when offering help to teachers, bosses, or strangers",
+    "Keeping track of が versus に particle assignments across the three directional verbs",
+    "Using が instead of は to highlight who performed a helpful act"
+  ],
+  "beyond_n5": [
+    "giving_to_speaker_kuremasu",
+    "favor_giving_te_agemasu",
+    "favor_receiving_te_moraimasu",
+    "favor_done_for_speaker_te_kuremasu"
+  ],
+  "confidence": "high",
+  "notes": "Cleanly structured lesson with 5 grammar points, 19 vocabulary items, and 25 kanji."
+}

@@ -1,0 +1,696 @@
+{
+  "book": "learn1",
+  "lesson": 4,
+  "source_chunks": [
+    "batch2.md"
+  ],
+  "function": "Tell clock time, state business hours and weekdays, and describe present, habitual, and past actions with polite verbs.",
+  "grammar": [
+    {
+      "pattern": "今 〜時 〜分 です",
+      "use": "Reports the time of day using hour and minute counters with です, asked via 何時 and 何分.",
+      "tag": "telling_time_ima_ji_fun_desu",
+      "prerequisites": [
+        "noun_copula_affirmative"
+      ],
+      "common_confusions": [
+        "Choosing the wrong ふん/ぷん sound change on minute numbers",
+        "Using よんじ instead of よじ for 4 o'clock"
+      ]
+    },
+    {
+      "pattern": "Vます / Vません / Vました / Vませんでした",
+      "use": "Inflects polite verbs across affirmative and negative forms for both non-past and past time.",
+      "tag": "polite_verb_conjugation_masu_tenses",
+      "prerequisites": [],
+      "common_confusions": [
+        "Answering verb questions with はい、そうです instead of repeating the verb",
+        "Mixing up non-past negative ません with past negative ませんでした"
+      ]
+    },
+    {
+      "pattern": "Noun（time）に V",
+      "use": "Marks numerical times and dates with に while leaving relative expressions like きょう and まいにち unmarked.",
+      "tag": "time_particle_ni_with_verbs",
+      "prerequisites": [
+        "polite_verb_conjugation_masu_tenses"
+      ],
+      "common_confusions": [
+        "Attaching に to relative time words such as きょう or まいあさ",
+        "Omitting に after exact clock times like 6時に"
+      ]
+    },
+    {
+      "pattern": "Noun1 から Noun2 まで",
+      "use": "Marks start and end boundaries for time spans or locations, usable together, separately, or before です.",
+      "tag": "range_particles_kara_made",
+      "prerequisites": [
+        "noun_copula_affirmative"
+      ],
+      "common_confusions": [
+        "Using に instead of から/まで for opening and closing hours",
+        "Dropping です when から〜まで ends a nominal sentence"
+      ]
+    },
+    {
+      "pattern": "Noun1 と Noun2",
+      "use": "Joins nouns in an exhaustive list meaning \"and.\"",
+      "tag": "noun_conjunction_particle_to",
+      "prerequisites": [],
+      "common_confusions": [
+        "Using と to link two clauses or verbs instead of nouns",
+        "Adding a trailing と after the final noun"
+      ]
+    },
+    {
+      "pattern": "Sentence ね",
+      "use": "Closes a statement to invite agreement, express sympathy, or verify shared understanding.",
+      "tag": "sentence_final_particle_ne",
+      "prerequisites": [],
+      "common_confusions": [
+        "Using ね when delivering brand-new facts instead of よ",
+        "Omitting the softening particle in empathetic remarks like 大変ですね"
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "ja": "起きます",
+      "reading": "おきます",
+      "my": "အိပ်ရာထသည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "寝ます",
+      "reading": "ねます",
+      "my": "အိပ်သည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "働きます",
+      "reading": "はたらきます",
+      "my": "အလုပ်လုပ်သည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "休みます",
+      "reading": "やすみます",
+      "my": "အနားယူသည်၊ အားလပ်ရက်ယူသည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "勉強します",
+      "reading": "べんきょうします",
+      "my": "လေ့လာသည်၊ ဆည်းပူးသည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "終わります",
+      "reading": "おわります",
+      "my": "ပြီးဆုံးသည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "デパート",
+      "reading": "デパート",
+      "my": "ကုန်တိုက်",
+      "pos": "noun"
+    },
+    {
+      "ja": "銀行",
+      "reading": "ぎんこう",
+      "my": "ဘဏ်",
+      "pos": "noun"
+    },
+    {
+      "ja": "郵便局",
+      "reading": "ゆうびんきょく",
+      "my": "စာတိုက်",
+      "pos": "noun"
+    },
+    {
+      "ja": "図書館",
+      "reading": "としょかん",
+      "my": "စာကြည့်တိုက်",
+      "pos": "noun"
+    },
+    {
+      "ja": "美術館",
+      "reading": "びじゅつかん",
+      "my": "အနုပညာပြတိုက်",
+      "pos": "noun"
+    },
+    {
+      "ja": "今",
+      "reading": "いま",
+      "my": "ယခု",
+      "pos": "noun"
+    },
+    {
+      "ja": "〜時",
+      "reading": "〜じ",
+      "my": "〜နာရီ",
+      "pos": "counter"
+    },
+    {
+      "ja": "〜分",
+      "reading": "〜ふん（〜ぷん）",
+      "my": "〜မိနစ်",
+      "pos": "counter"
+    },
+    {
+      "ja": "半",
+      "reading": "はん",
+      "my": "ခွဲ၊ တစ်ဝက်",
+      "pos": "noun"
+    },
+    {
+      "ja": "何時",
+      "reading": "なんじ",
+      "my": "ဘယ်နှနာရီ",
+      "pos": "other"
+    },
+    {
+      "ja": "何分",
+      "reading": "なんぷん",
+      "my": "ဘယ်နှမိနစ်",
+      "pos": "other"
+    },
+    {
+      "ja": "午前",
+      "reading": "ごぜん",
+      "my": "နံနက်ပိုင်း (AM)",
+      "pos": "noun"
+    },
+    {
+      "ja": "午後",
+      "reading": "ごご",
+      "my": "မွန်းလွဲပိုင်း (PM)",
+      "pos": "noun"
+    },
+    {
+      "ja": "朝",
+      "reading": "あさ",
+      "my": "နံနက်",
+      "pos": "noun"
+    },
+    {
+      "ja": "昼",
+      "reading": "ひる",
+      "my": "နေ့၊ နေ့လယ်",
+      "pos": "noun"
+    },
+    {
+      "ja": "晩（夜）",
+      "reading": "ばん（よる）",
+      "my": "ည",
+      "pos": "noun"
+    },
+    {
+      "ja": "おととい",
+      "reading": "おととい",
+      "my": "တစ်နေ့က",
+      "pos": "noun"
+    },
+    {
+      "ja": "きのう",
+      "reading": "きのう",
+      "my": "မနေ့က",
+      "pos": "noun"
+    },
+    {
+      "ja": "きょう",
+      "reading": "きょう",
+      "my": "ဒီနေ့",
+      "pos": "noun"
+    },
+    {
+      "ja": "あした",
+      "reading": "あした",
+      "my": "မနက်ဖြန်",
+      "pos": "noun"
+    },
+    {
+      "ja": "あさって",
+      "reading": "あさって",
+      "my": "သန်ဘက်ခါ",
+      "pos": "noun"
+    },
+    {
+      "ja": "けさ",
+      "reading": "けさ",
+      "my": "ဒီနေ့မနက်",
+      "pos": "noun"
+    },
+    {
+      "ja": "こんばん",
+      "reading": "こんばん",
+      "my": "ဒီနေ့ည",
+      "pos": "noun"
+    },
+    {
+      "ja": "休み",
+      "reading": "やすみ",
+      "my": "အနားယူချိန်၊ အားလပ်ရက်၊ နားရက်",
+      "pos": "noun"
+    },
+    {
+      "ja": "昼休み",
+      "reading": "ひるやすみ",
+      "my": "နေ့ခင်းနားချိန်",
+      "pos": "noun"
+    },
+    {
+      "ja": "試験",
+      "reading": "しけん",
+      "my": "စာမေးပွဲ",
+      "pos": "noun"
+    },
+    {
+      "ja": "会議",
+      "reading": "かいぎ",
+      "my": "အစည်းအဝေး",
+      "pos": "noun"
+    },
+    {
+      "ja": "映画",
+      "reading": "えいが",
+      "my": "ရုပ်ရှင်",
+      "pos": "noun"
+    },
+    {
+      "ja": "毎朝",
+      "reading": "まいあさ",
+      "my": "မနက်တိုင်း",
+      "pos": "noun"
+    },
+    {
+      "ja": "毎日",
+      "reading": "まいにち",
+      "my": "နေ့တိုင်း",
+      "pos": "noun"
+    },
+    {
+      "ja": "毎晩",
+      "reading": "まいばん",
+      "my": "ညတိုင်း",
+      "pos": "noun"
+    },
+    {
+      "ja": "月曜日",
+      "reading": "げつようび",
+      "my": "တနင်္လာနေ့",
+      "pos": "noun"
+    },
+    {
+      "ja": "火曜日",
+      "reading": "かようび",
+      "my": "အင်္ဂါနေ့",
+      "pos": "noun"
+    },
+    {
+      "ja": "水曜日",
+      "reading": "すいようび",
+      "my": "ဗုဒ္ဓဟူးနေ့",
+      "pos": "noun"
+    },
+    {
+      "ja": "木曜日",
+      "reading": "もくようび",
+      "my": "ကြာသပတေးနေ့",
+      "pos": "noun"
+    },
+    {
+      "ja": "金曜日",
+      "reading": "きんようび",
+      "my": "သောကြာနေ့",
+      "pos": "noun"
+    },
+    {
+      "ja": "土曜日",
+      "reading": "どようび",
+      "my": "စနေနေ့",
+      "pos": "noun"
+    },
+    {
+      "ja": "日曜日",
+      "reading": "にちようび",
+      "my": "တနင်္ဂနွေနေ့",
+      "pos": "noun"
+    },
+    {
+      "ja": "何曜日",
+      "reading": "なんようび",
+      "my": "ဘယ်နေ့၊ ဘယ်ရက် (ရက်သတ္တပတ်)",
+      "pos": "other"
+    },
+    {
+      "ja": "〜から",
+      "reading": "〜から",
+      "my": "〜က / 〜မှ",
+      "pos": "particle"
+    },
+    {
+      "ja": "〜まで",
+      "reading": "〜まで",
+      "my": "〜အထိ",
+      "pos": "particle"
+    },
+    {
+      "ja": "〜と〜",
+      "reading": "〜と〜",
+      "my": "〜နှင့်〜",
+      "pos": "particle"
+    },
+    {
+      "ja": "大変ですね",
+      "reading": "たいへんですね",
+      "my": "မလွယ်ဘူးနော်၊ ဒုက္ခပဲနော်",
+      "pos": "other"
+    },
+    {
+      "ja": "番号",
+      "reading": "ばんごう",
+      "my": "နံပါတ်",
+      "pos": "noun"
+    },
+    {
+      "ja": "何番",
+      "reading": "なんばん",
+      "my": "နံပါတ်ဘယ်လောက်",
+      "pos": "other"
+    },
+    {
+      "ja": "そちら",
+      "reading": "そちら",
+      "my": "အဲဒီဘက်",
+      "pos": "noun"
+    }
+  ],
+  "kanji": [
+    {
+      "char": "起",
+      "readings": [
+        "お"
+      ]
+    },
+    {
+      "char": "寝",
+      "readings": [
+        "ね"
+      ]
+    },
+    {
+      "char": "働",
+      "readings": [
+        "はたら"
+      ]
+    },
+    {
+      "char": "休",
+      "readings": [
+        "やす"
+      ]
+    },
+    {
+      "char": "勉",
+      "readings": [
+        "べん"
+      ]
+    },
+    {
+      "char": "強",
+      "readings": [
+        "きょう"
+      ]
+    },
+    {
+      "char": "終",
+      "readings": [
+        "お"
+      ]
+    },
+    {
+      "char": "銀",
+      "readings": [
+        "ぎん"
+      ]
+    },
+    {
+      "char": "行",
+      "readings": [
+        "こう"
+      ]
+    },
+    {
+      "char": "郵",
+      "readings": [
+        "ゆう"
+      ]
+    },
+    {
+      "char": "便",
+      "readings": [
+        "びん"
+      ]
+    },
+    {
+      "char": "局",
+      "readings": [
+        "きょく"
+      ]
+    },
+    {
+      "char": "図",
+      "readings": [
+        "と"
+      ]
+    },
+    {
+      "char": "書",
+      "readings": [
+        "しょ"
+      ]
+    },
+    {
+      "char": "館",
+      "readings": [
+        "かん"
+      ]
+    },
+    {
+      "char": "美",
+      "readings": [
+        "び"
+      ]
+    },
+    {
+      "char": "術",
+      "readings": [
+        "じゅつ"
+      ]
+    },
+    {
+      "char": "今",
+      "readings": [
+        "いま"
+      ]
+    },
+    {
+      "char": "時",
+      "readings": [
+        "じ"
+      ]
+    },
+    {
+      "char": "分",
+      "readings": [
+        "ふん",
+        "ぷん"
+      ]
+    },
+    {
+      "char": "半",
+      "readings": [
+        "はん"
+      ]
+    },
+    {
+      "char": "午",
+      "readings": [
+        "ご"
+      ]
+    },
+    {
+      "char": "前",
+      "readings": [
+        "ぜん"
+      ]
+    },
+    {
+      "char": "後",
+      "readings": [
+        "ご"
+      ]
+    },
+    {
+      "char": "朝",
+      "readings": [
+        "あさ"
+      ]
+    },
+    {
+      "char": "昼",
+      "readings": [
+        "ひる"
+      ]
+    },
+    {
+      "char": "晩",
+      "readings": [
+        "ばん"
+      ]
+    },
+    {
+      "char": "夜",
+      "readings": [
+        "よる"
+      ]
+    },
+    {
+      "char": "試",
+      "readings": [
+        "し"
+      ]
+    },
+    {
+      "char": "験",
+      "readings": [
+        "けん"
+      ]
+    },
+    {
+      "char": "映",
+      "readings": [
+        "えい"
+      ]
+    },
+    {
+      "char": "画",
+      "readings": [
+        "が"
+      ]
+    },
+    {
+      "char": "毎",
+      "readings": [
+        "まい"
+      ]
+    },
+    {
+      "char": "日",
+      "readings": [
+        "にち",
+        "び"
+      ]
+    },
+    {
+      "char": "月",
+      "readings": [
+        "げつ"
+      ]
+    },
+    {
+      "char": "火",
+      "readings": [
+        "か"
+      ]
+    },
+    {
+      "char": "水",
+      "readings": [
+        "すい"
+      ]
+    },
+    {
+      "char": "木",
+      "readings": [
+        "もく"
+      ]
+    },
+    {
+      "char": "金",
+      "readings": [
+        "きん"
+      ]
+    },
+    {
+      "char": "土",
+      "readings": [
+        "ど"
+      ]
+    },
+    {
+      "char": "曜",
+      "readings": [
+        "よう"
+      ]
+    },
+    {
+      "char": "番",
+      "readings": [
+        "ばん"
+      ]
+    },
+    {
+      "char": "号",
+      "readings": [
+        "ごう"
+      ]
+    }
+  ],
+  "burmese_terms": [
+    {
+      "concept": "Counter / Classifier",
+      "term_my": "မျိုးပြစကားလုံး"
+    },
+    {
+      "concept": "Verb",
+      "term_my": "ကြိယာ"
+    },
+    {
+      "concept": "Non-past (Present / Future)",
+      "term_my": "အတိတ်မဟုတ် (ပစ္စုပ္ပန် · အနာဂတ်)"
+    },
+    {
+      "concept": "Past",
+      "term_my": "အတိတ်"
+    },
+    {
+      "concept": "Affirmative",
+      "term_my": "အဟုတ် (/အငြင်းမဟုတ်)"
+    },
+    {
+      "concept": "Negative",
+      "term_my": "အငြင်း (/မဟုတ်)"
+    },
+    {
+      "concept": "Starting point (`から`) / Ending point (`まで`)",
+      "term_my": "စမှတ် / ဆုံးမှတ်"
+    },
+    {
+      "concept": "Sentence-final particle",
+      "term_my": "ပစ္စည်း"
+    }
+  ],
+  "teaching_approach": "This lesson transitions from noun copulas to verb predicates by first drilling clock counters, then introducing the four-way polite ます paradigm. Time-particle rules are grouped into mandatory, prohibited, and optional tiers, reinforced by Burmese range-particle parallels.",
+  "burmese_difficulty_notes": [
+    "Mastering irregular sound shifts on 〜分 such as いっぷん and はっぷん",
+    "Repeating the verb in yes-no replies rather than defaulting to はい、そうです",
+    "Separating numerical time nouns that require に from relative words like きょう that forbid it",
+    "Aligning 〜から 〜まで with Burmese 〜ကနေ 〜အထိ while keeping polite です at the end of range statements"
+  ],
+  "beyond_n5": [],
+  "confidence": "high",
+  "notes": "Cleanly structured lesson with 6 grammar points, 52 vocabulary items, and 43 kanji."
+}

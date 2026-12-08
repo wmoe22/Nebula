@@ -1,0 +1,385 @@
+{
+  "unit_id": "U0",
+  "lesson_id": "U0_L06",
+  "title_ja": "カタカナ２（濁音・拗音・識別チェック）",
+  "title_my": "ခါတာခါန အသံပြင်းနှင့် ဆင်တူစာလုံး ခွဲခြားခြင်း",
+  "checkpoint": "CP1_KANA",
+  "can_do": {
+    "en": "Read voiced/contracted Katakana and pass the confusable kana checkpoint.",
+    "my": "အသံပြင်းနှင့် ပေါင်းစပ်သံ ခါတာခါနများကို ဖတ်နိုင်ပြီး ဆင်တူစာလုံးများကို တိကျစွာ ခွဲခြားနိုင်မည်။"
+  },
+  "vocab": [
+    {
+      "theme": "Electronics & Home",
+      "ja": "テレビ",
+      "kanji": null,
+      "reading": "テレビ",
+      "my": "ရုပ်မြင်သံကြား၊ တီဗီ",
+      "pos": "noun",
+      "example": {
+        "ja": "テレビ は うえ。",
+        "reading": "テレビ は うえ。",
+        "my": "တီဗီက အပေါ်မှာ။"
+      },
+      "confidence": "medium",
+      "review_note": "Minimal phrase without copula/location particle に."
+    },
+    {
+      "theme": "Electronics & Home",
+      "ja": "パソコン",
+      "kanji": null,
+      "reading": "パソコン",
+      "my": "ကိုယ်ပိုင်ကွန်ပျူတာ",
+      "pos": "noun",
+      "example": {
+        "ja": "あおい パソコン。",
+        "reading": "あおい パソコン。",
+        "my": "အပြာရောင် ကွန်ပျူတာ။"
+      },
+      "confidence": "high"
+    },
+    {
+      "theme": "Electronics & Home",
+      "ja": "ベッド",
+      "kanji": null,
+      "reading": "ベッド",
+      "my": "ခုတင်၊ အိပ်ရာ",
+      "pos": "noun",
+      "example": {
+        "ja": "あおい ベッド。",
+        "reading": "あおい ベッド。",
+        "my": "အပြာရောင် ခုတင်။"
+      },
+      "confidence": "medium",
+      "review_note": "Minimal phrase without copula/location particle に."
+    },
+    {
+      "theme": "Transport",
+      "ja": "バス",
+      "kanji": null,
+      "reading": "バス",
+      "my": "ဘတ်စ်ကား",
+      "pos": "noun",
+      "example": {
+        "ja": "バス は がっこう へ。",
+        "reading": "バス は がっこう へ。",
+        "my": "ဘတ်စ်ကားက ကျောင်းကိုပါ။"
+      },
+      "confidence": "high"
+    },
+    {
+      "theme": "Transport",
+      "ja": "タクシー",
+      "kanji": null,
+      "reading": "タクシー",
+      "my": "တက္ကစီ",
+      "pos": "noun",
+      "example": {
+        "ja": "タクシー、ホテル へ。",
+        "reading": "タクシー、ホテル へ。",
+        "my": "တက္ကစီက ဟိုတယ်ကိုပါ။"
+      },
+      "confidence": "high"
+    },
+    {
+      "theme": "Food & Drink",
+      "ja": "パン",
+      "kanji": null,
+      "reading": "パン",
+      "my": "ပေါင်မုန့်",
+      "pos": "noun",
+      "example": {
+        "ja": "あさ、パン を。",
+        "reading": "あさ、パン を。",
+        "my": "မနက်ခင်း ပေါင်မုန့်ပါ။"
+      },
+      "confidence": "medium",
+      "review_note": "Elliptic object phrase without verb (食べます)."
+    },
+    {
+      "theme": "Food & Drink",
+      "ja": "ジュース",
+      "kanji": null,
+      "reading": "ジュース",
+      "my": "ဖျော်ရည်",
+      "pos": "noun",
+      "example": {
+        "ja": "ひる、ジュース を。",
+        "reading": "ひる、ジュース を。",
+        "my": "နေ့လယ်ခင်း ဖျော်ရည်ပါ။"
+      },
+      "confidence": "medium",
+      "review_note": "Elliptic object phrase without verb (飲みます)."
+    },
+    {
+      "theme": "Sports & Events",
+      "ja": "サッカー",
+      "kanji": null,
+      "reading": "サッカー",
+      "my": "ဘောလုံးအားကစား",
+      "pos": "noun",
+      "example": {
+        "ja": "きょう は サッカー。",
+        "reading": "きょう は サッカー。",
+        "my": "ဒီနေ့ ဘောလုံးပွဲပါ။"
+      },
+      "confidence": "high"
+    },
+    {
+      "theme": "Sports & Events",
+      "ja": "スポーツ",
+      "kanji": null,
+      "reading": "スポーツ",
+      "my": "အားကစား",
+      "pos": "noun",
+      "example": {
+        "ja": "スポーツ は サッカー。",
+        "reading": "スポーツ は サッカー。",
+        "my": "အားကစားက ဘောလုံးပါ။"
+      },
+      "confidence": "high"
+    },
+    {
+      "theme": "Sports & Events",
+      "ja": "パーティー",
+      "kanji": null,
+      "reading": "パーティー",
+      "my": "ပါတီပွဲ",
+      "pos": "noun",
+      "example": {
+        "ja": "ひる は パーティー。",
+        "reading": "ひる は パーティー。",
+        "my": "နေ့လယ်ခင်း ပါတီပွဲပါ။"
+      },
+      "confidence": "high"
+    }
+  ],
+  "grammar": [],
+  "script_points": [
+    {
+      "target": "ガ〜ポ",
+      "pattern": "ガギグゲゴ ・ ザジズゼゾ ・ ダヂヅデド ・ バビブベボ ・ パピプペポ",
+      "explanation_my": "ဟိရာဂါနနည်းတူ ခါတာခါနတွင်လည်း ゛ (အသံပြင်း) နှင့် ゜ (တစ်ဝက်အသံပြင်း) ထည့်၍ g, z/j, d, b, p အသံများ ဖန်တီးနိုင်သည်။ 「バ」 နှင့် 「パ」 ကို အစက်နှင့် အဝိုင်းဖြင့် ခွဲခြားပါ။",
+      "examples": [
+        {
+          "ja": "テレビ",
+          "reading": "テレビ",
+          "my": "တီဗီ"
+        },
+        {
+          "ja": "パソコン",
+          "reading": "パソコン",
+          "my": "ကွန်ပျူတာ"
+        },
+        {
+          "ja": "バス",
+          "reading": "バス",
+          "my": "ဘတ်စ်ကား"
+        },
+        {
+          "ja": "パン",
+          "reading": "パン",
+          "my": "ပေါင်မုန့်"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "「パソコン」 နှင့် 「バス」 တွင် 「パ」 (pa) နှင့် 「バ」 (ba) ကို ရောထွေးခြင်း",
+          "right": "「パ」 တွင် အဝိုင်း (゜) ပါ၍ 「p」၊ 「バ」 တွင် အစက် (゛) ပါ၍ 「b」 ဟု ခွဲခြားခြင်း",
+          "why": "အရွယ်အစားသေးငယ်သဖြင့် ညာဘက်အပေါ် သင်္ကေတကို သေချာကြည့်ရမည်။"
+        }
+      ],
+      "memory_hook": "゛ = ဘ/ဂ/ဒ/ဇ (အသံပြင်း)၊ ゜ = ပ (တစ်ဝက်အသံပြင်း)။",
+      "confidence": "high"
+    },
+    {
+      "target": "キャ〜ピョ",
+      "pattern": "キャ・キュ・キョ 〜 ピャ・ピュ・ピョ (+ ティ)",
+      "explanation_my": "ခါတာခါနတွင် စာလုံးသေး 「ャ・ュ・ョ」 ကို တွဲ၍ ပေါင်းစပ်သံများ (ဥပမာ ジ+ュ = ジュ、シャ) ရေးသည်။ ထို့အပြင် နိုင်ငံခြားအသံများအတွက် 「テ+ィ = ティ (ti)」 (ဥပမာ パーティー) ကဲ့သို့ စာလုံးသေး 「ィ」 ကိုလည်း သုံးသည်။",
+      "examples": [
+        {
+          "ja": "ジュース",
+          "reading": "ジュース",
+          "my": "ဖျော်ရည်"
+        },
+        {
+          "ja": "シャツ",
+          "reading": "シャツ",
+          "my": "ရှပ်အင်္ကျီ"
+        },
+        {
+          "ja": "パーティー",
+          "reading": "パーティー",
+          "my": "ပါတီပွဲ"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "「パーティー」 ကို 「パーテイー」 ဟု 「イ」 အကြီးဖြင့် ဖတ်ခြင်း",
+          "right": "「ティ」 ကို တစ်သံတည်း 「တီ」 ဟု ပေါင်းဖတ်ပြီး 「ー」 ဖြင့် ဆွဲဖတ်ခြင်း",
+          "why": "「ィ」 သေးနေလျှင် 「テ」 နှင့် ပေါင်း၍ 「ti」 ဟု ထွက်ရသည်။"
+        }
+      ],
+      "memory_hook": "စာလုံးသေး 「ャ・ュ・ョ・ィ」 သည် ရှေ့စာလုံးနှင့် ပေါင်းပြီး တစ်သံတည်း ဖြစ်သွားသည်။",
+      "confidence": "high"
+    },
+    {
+      "target": "シ/ツ",
+      "pattern": "シ (shi) vs ツ (tsu)",
+      "explanation_my": "「シ」 နှင့် 「ツ」 သည် ခါတာခါနတွင် အဆင်တူဆုံး စာလုံးနှစ်လုံးဖြစ်သည်။ 「シ」 သည် မျဉ်းနှစ်စက် အထက်အောက် တန်းစီပြီး အောက်မှအပေါ်သို့ ဆွဲတင်သည်။ 「ツ」 သည် မျဉ်းနှစ်စက် ဘေးတိုက်တန်းစီပြီး အပေါ်မှအောက်သို့ ဆွဲချသည်။",
+      "examples": [
+        {
+          "ja": "タクシー",
+          "reading": "タクシー",
+          "my": "တက္ကစီ"
+        },
+        {
+          "ja": "スポーツ",
+          "reading": "スポーツ",
+          "my": "အားကစား"
+        },
+        {
+          "ja": "シャツ",
+          "reading": "シャツ",
+          "my": "ရှပ်အင်္ကျီ"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "「スポーツ」 ကို 「スポーシ」 ဟု မှားဖတ်ခြင်း",
+          "right": "「ツ」 ၏ အစက်နှစ်စက်က ဘေးတိုက်တန်းနေသည်ကို ကြည့်၍ 「tsu」 ဟု ဖတ်ခြင်း",
+          "why": "အစက်များ ဘေးတိုက် = ツ (tsu)၊ အစက်များ အထက်အောက် = シ (shi) ဖြစ်သည်။"
+        }
+      ],
+      "memory_hook": "「シ」 (shi) = အောက်မှအပေါ် မျက်နှာစောင်းကြည့်၊ 「ツ」 (tsu) = အပေါ်မှအောက် စိုက်ကြည့်။",
+      "confidence": "high"
+    },
+    {
+      "target": "ソ/ン",
+      "pattern": "ソ (so) vs ン (n)",
+      "explanation_my": "「ソ」 နှင့် 「ン」 တွင် အစက် (၁) စက်သာပါသော်လည်း 「シ/ツ」 ကဲ့သို့ပင် ဦးတည်ချက် ကွာခြားသည်။ 「ソ」 (so) သည် အပေါ်မှအောက်သို့ ဆွဲချပြီး 「ン」 (n) သည် အောက်မှအပေါ်သို့ ဆွဲတင်သည်။",
+      "examples": [
+        {
+          "ja": "パソコン",
+          "reading": "パソコン",
+          "my": "ကွန်ပျူတာ"
+        },
+        {
+          "ja": "パン",
+          "reading": "パン",
+          "my": "ပေါင်မုန့်"
+        },
+        {
+          "ja": "レストラン",
+          "reading": "レストラン",
+          "my": "စားသောက်ဆိုင်"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "「パソコン」 ကို 「パソコソ」 ဟု မှားဖတ်ခြင်း",
+          "right": "ပထမ 「ソ」 (so) နှင့် နောက်ဆုံး 「ン」 (n) ကို အစက်နေရာနှင့် မျဉ်းဦးတည်ချက်ကြည့်၍ ခွဲခြားခြင်း",
+          "why": "「ソ」 ၏ အစက်သည် အပေါ်ပိုင်းတွင် ရှိပြီး 「ン」 ၏ အစက်သည် ဘေးဘက်တွင် ရှိသည်။"
+        }
+      ],
+      "memory_hook": "「ソ」 (so) = ツ လို အပေါ်မှအောက်၊ 「ン」 (n) = シ လို အောက်မှအပေါ်။",
+      "confidence": "high"
+    },
+    {
+      "target": "し/ち/つ",
+      "pattern": "し (shi) ・ ち (chi) ・ つ (tsu) ဟိရာဂါန ပြန်လည်စစ်ဆေးခြင်း",
+      "explanation_my": "U0 ၏ နောက်ဆုံးစစ်ဆေးချက် (Checkpoint) အနေဖြင့် ဟိရာဂါန 「し・ち・つ」 တို့၏ အသံထွက်နှင့် ပုံစံကို ပြန်လည်တိုက်ဆိုင်စစ်ဆေးပါ။ 「し」 သည် တစ်ချောင်းတည်းကွေး၊ 「ち」 သည် ဘယ်ဘက်သို့ မျက်နှာမူ၊ 「つ」 သည် ညာဘက်သို့ မျက်နှာမူသည်။",
+      "examples": [
+        {
+          "ja": "すし",
+          "reading": "すし",
+          "my": "ဆူရှီ"
+        },
+        {
+          "ja": "ともだち",
+          "reading": "ともだち",
+          "my": "သူငယ်ချင်း"
+        },
+        {
+          "ja": "くつ",
+          "reading": "くつ",
+          "my": "ဖိနပ် (စာဖတ်လေ့ကျင့်ရန် စကားလုံး)",
+          "script_drill_only": true
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "「ち」 နှင့် 「さ」 သို့မဟုတ် 「つ」 နှင့် 「し」 ကို အသံ/ပုံစံ ရောထွေးခြင်း",
+          "right": "「し」 (shi)၊ 「ち」 (chi)၊ 「つ」 (tsu) ဟု ခြွင်းချက် (၃) လုံးကို တိကျစွာ ခွဲခြားဖတ်ခြင်း",
+          "why": "ဤသုံးလုံးသည် JLPT N5 စကားလုံးများတွင် အမြဲပါဝင်သောကြောင့် ၁၀၀% ကျွမ်းကျင်ရန် လိုအပ်သည်။"
+        }
+      ],
+      "memory_hook": "し (shi) ・ ち (chi) ・ つ (tsu) — ဟိရာဂါန ခြွင်းချက် ၃ ဖော်။",
+      "confidence": "high"
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Min",
+      "ja": "きょう は サッカー？",
+      "reading": "きょう は サッカー？",
+      "my": "ဒီနေ့ ဘောလုံးကစားမှာလား။"
+    },
+    {
+      "speaker": "Lin",
+      "ja": "いいえ、パーティー へ。",
+      "reading": "いいえ、パーティー へ。",
+      "my": "ဟင့်အင်း၊ ပါတီပွဲကိုပါ။"
+    },
+    {
+      "speaker": "Min",
+      "ja": "パン、ジュース？",
+      "reading": "パン、ジュース？",
+      "my": "ပေါင်မုန့်နဲ့ ဖျော်ရည်လား။"
+    },
+    {
+      "speaker": "Lin",
+      "ja": "いいえ、すし、コーヒー！",
+      "reading": "いいえ、すし、コーヒー！",
+      "my": "ဟင့်အင်း၊ ဆူရှီနဲ့ ကော်ဖီပါ။"
+    }
+  ],
+  "exam_note": "JLPT N5 တွင် 「シ/ツ」「ソ/ン」「し/ち/つ」 ကဲ့သို့ ဆင်တူစာလုံးများကို မြန်မြန်ဆန်ဆန် မှန်ကန်စွာ ဖတ်နိုင်မှသာ စာဖတ်ချိန်နှင့် နားထောင်ချိန် လုံလောက်မည်ဖြစ်သည်။",
+  "review_hooks": {
+    "grammar_tags": [],
+    "vocab": [
+      "きょう",
+      "ひる",
+      "あさ",
+      "がっこう",
+      "ホテル",
+      "かばん",
+      "うえ",
+      "あおい",
+      "すし",
+      "コーヒー",
+      "ともだち",
+      "いいえ",
+      "シャツ",
+      "レストラン"
+    ],
+    "note": "CP1_KANA checkpoint: revisits Hiragana (し/ち/つ) and earlier U0_L01-L05 vocabulary alongside voiced/contracted Katakana."
+  },
+  "quality": {
+    "overall_confidence": "medium",
+    "assumptions": [
+      "U0_L06 has grammar_tags: [] and kanji: [] in lessons.json, and serves as checkpoint CP1_KANA.",
+      "Katakana special combination ティ (in パーティー) and small ッ (in サッカー, ベッド) are introduced via assigned U0_L06 vocab.",
+      "くつ is reused from U0_L01 phonetic drill for the し/ち/つ review target."
+    ],
+    "uncertain_items": [
+      "Elliptic phrases without verbs/copula due to U0 script-only constraints."
+    ],
+    "for_japanese_speaker": [
+      "Verify whether elliptic phrases like 'あさ、パン を。' and 'ひる、ジュース を。' are acceptable for script-only reading practice."
+    ],
+    "for_burmese_reader": [
+      "Review Burmese explanations for シ/ツ and ソ/ン visual/stroke distinctions."
+    ]
+  }
+}

@@ -1,0 +1,476 @@
+{
+  "book": "learn2",
+  "lesson": 1,
+  "source_chunks": [
+    "batch1.md"
+  ],
+  "function": "Give self-introductions, share personal details like major, age, and occupation, and ask or tell clock times.",
+  "grammar": [
+    {
+      "pattern": "XはYです",
+      "use": "Links a topic X to a predicate noun Y in polite speech, often dropping understood subjects.",
+      "tag": "copula_wa_desu_affirmative",
+      "prerequisites": [],
+      "common_confusions": [
+        "Reading topic particle は as ha instead of wa",
+        "Restating obvious topics instead of omitting them naturally"
+      ]
+    },
+    {
+      "pattern": "〜ですか",
+      "use": "Converts a declarative clause into a polite question via sentence-final か while leaving interrogative words in place.",
+      "tag": "question_particle_ka",
+      "prerequisites": [
+        "copula_wa_desu_affirmative"
+      ],
+      "common_confusions": [
+        "Fronting question words like English instead of keeping them in situ",
+        "Adding a western question mark when か already marks the query"
+      ]
+    },
+    {
+      "pattern": "Noun₁ の Noun₂",
+      "use": "Joins two nouns so the first narrows, owns, or qualifies the second head noun.",
+      "tag": "particle_no_modification",
+      "prerequisites": [
+        "copula_wa_desu_affirmative"
+      ],
+      "common_confusions": [
+        "Putting the head noun before the modifier",
+        "Omitting の between two adjacent nouns"
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "ja": "だいがく",
+      "reading": "だいがく",
+      "my": "တက္ကသိုလ်",
+      "pos": "noun"
+    },
+    {
+      "ja": "こうこう",
+      "reading": "こうこう",
+      "my": "အထက်တန်းကျောင်း",
+      "pos": "noun"
+    },
+    {
+      "ja": "がくせい",
+      "reading": "がくせい",
+      "my": "ကျောင်းသား/ကျောင်းသူ",
+      "pos": "noun"
+    },
+    {
+      "ja": "だいがくせい",
+      "reading": "だいがくせい",
+      "my": "တက္ကသိုလ်ကျောင်းသား",
+      "pos": "noun"
+    },
+    {
+      "ja": "りゅうがくせい",
+      "reading": "りゅうがくせい",
+      "my": "နိုင်ငံခြားပညာတော်သင်ကျောင်းသား",
+      "pos": "noun"
+    },
+    {
+      "ja": "せんせい",
+      "reading": "せんせい",
+      "my": "ဆရာ/ဆရာမ",
+      "pos": "noun"
+    },
+    {
+      "ja": "〜ねんせい",
+      "reading": "〜ねんせい",
+      "my": "〜နှစ်ကျောင်းသား",
+      "pos": "counter"
+    },
+    {
+      "ja": "いちねんせい",
+      "reading": "いちねんせい",
+      "my": "ပထမနှစ်ကျောင်းသား",
+      "pos": "noun"
+    },
+    {
+      "ja": "せんこう",
+      "reading": "せんこう",
+      "my": "အဓိကဘာသာရပ် (မေဂျာ)",
+      "pos": "noun"
+    },
+    {
+      "ja": "わたし",
+      "reading": "わたし",
+      "my": "ကျွန်တော်/ကျွန်မ",
+      "pos": "noun"
+    },
+    {
+      "ja": "ともだち",
+      "reading": "ともだち",
+      "my": "သူငယ်ချင်း",
+      "pos": "noun"
+    },
+    {
+      "ja": "〜さん",
+      "reading": "〜さん",
+      "my": "ဦး/ဒေါ်/ကို/မ (ယဉ်ကျေးမှုခေါ်ဝေါ်ပုံ)",
+      "pos": "other"
+    },
+    {
+      "ja": "〜じん",
+      "reading": "〜じん",
+      "my": "〜လူမျိုး",
+      "pos": "other"
+    },
+    {
+      "ja": "にほんじん",
+      "reading": "にほんじん",
+      "my": "ဂျပန်လူမျိုး",
+      "pos": "noun"
+    },
+    {
+      "ja": "いま",
+      "reading": "いま",
+      "my": "အခု",
+      "pos": "noun"
+    },
+    {
+      "ja": "ごぜん",
+      "reading": "ごぜん",
+      "my": "မနက်ပိုင်း (A.M.)",
+      "pos": "noun"
+    },
+    {
+      "ja": "ごご",
+      "reading": "ごご",
+      "my": "ညနေပိုင်း (P.M.)",
+      "pos": "noun"
+    },
+    {
+      "ja": "〜じ",
+      "reading": "〜じ",
+      "my": "〜နာရီ",
+      "pos": "counter"
+    },
+    {
+      "ja": "いちじ",
+      "reading": "いちじ",
+      "my": "တစ်နာရီ",
+      "pos": "noun"
+    },
+    {
+      "ja": "はん",
+      "reading": "はん",
+      "my": "ခွဲ (နာရီဝက်)",
+      "pos": "noun"
+    },
+    {
+      "ja": "にじはん",
+      "reading": "にじはん",
+      "my": "နှစ်နာရီခွဲ",
+      "pos": "noun"
+    },
+    {
+      "ja": "にほん",
+      "reading": "にほん",
+      "my": "ဂျပန်နိုင်ငံ",
+      "pos": "noun"
+    },
+    {
+      "ja": "アメリカ",
+      "reading": "アメリカ",
+      "my": "အမေရိကန်ပြည်ထောင်စု",
+      "pos": "noun"
+    },
+    {
+      "ja": "〜ご",
+      "reading": "〜ご",
+      "my": "〜ဘာသာစကား",
+      "pos": "other"
+    },
+    {
+      "ja": "にほんご",
+      "reading": "にほんご",
+      "my": "ဂျပန်ဘာသာစကား",
+      "pos": "noun"
+    },
+    {
+      "ja": "〜さい",
+      "reading": "〜さい",
+      "my": "〜နှစ် (အသက်)",
+      "pos": "counter"
+    },
+    {
+      "ja": "でんわ",
+      "reading": "でんわ",
+      "my": "တယ်လီဖုန်း",
+      "pos": "noun"
+    },
+    {
+      "ja": "〜ばん",
+      "reading": "〜ばん",
+      "my": "နံပါတ်〜",
+      "pos": "counter"
+    },
+    {
+      "ja": "ばんごう",
+      "reading": "ばんごう",
+      "my": "နံပါတ်/ဂဏန်း",
+      "pos": "noun"
+    },
+    {
+      "ja": "なまえ",
+      "reading": "なまえ",
+      "my": "နာမည်",
+      "pos": "noun"
+    },
+    {
+      "ja": "なん／なに",
+      "reading": "なん／なに",
+      "my": "ဘာလဲ",
+      "pos": "noun"
+    },
+    {
+      "ja": "あのう",
+      "reading": "あのう",
+      "my": "ဟိုလေ... / အဲဒါက...",
+      "pos": "other"
+    },
+    {
+      "ja": "はい",
+      "reading": "はい",
+      "my": "ဟုတ်ကဲ့",
+      "pos": "other"
+    },
+    {
+      "ja": "そうです",
+      "reading": "そうです",
+      "my": "ဟုတ်ပါတယ်",
+      "pos": "other"
+    },
+    {
+      "ja": "そうですか",
+      "reading": "そうですか",
+      "my": "ဟုတ်လား / အဲဒီလိုလား",
+      "pos": "other"
+    },
+    {
+      "ja": "イギリス",
+      "reading": "イギリス",
+      "my": "ဗြိတိန် (အင်္ဂလန်)",
+      "pos": "noun"
+    },
+    {
+      "ja": "オーストラリア",
+      "reading": "オーストラリア",
+      "my": "ဩစတြေးလျ",
+      "pos": "noun"
+    },
+    {
+      "ja": "かんこく",
+      "reading": "かんこく",
+      "my": "ကိုရီးယား",
+      "pos": "noun"
+    },
+    {
+      "ja": "カナダ",
+      "reading": "カナダ",
+      "my": "ကနေဒါ",
+      "pos": "noun"
+    },
+    {
+      "ja": "ちゅうごく",
+      "reading": "ちゅうごく",
+      "my": "တရုတ်",
+      "pos": "noun"
+    },
+    {
+      "ja": "インド",
+      "reading": "インド",
+      "my": "အိန္ဒိယ",
+      "pos": "noun"
+    },
+    {
+      "ja": "エジプト",
+      "reading": "エジプト",
+      "my": "အီဂျစ်",
+      "pos": "noun"
+    },
+    {
+      "ja": "フィリピン",
+      "reading": "フィリピン",
+      "my": "ဖိလစ်ပိုင်",
+      "pos": "noun"
+    },
+    {
+      "ja": "アジアけんきゅう",
+      "reading": "アジアけんきゅう",
+      "my": "အာရှလေ့လာရေး",
+      "pos": "noun"
+    },
+    {
+      "ja": "けいざい",
+      "reading": "けいざい",
+      "my": "ဘောဂဗေဒ (စီးပွားရေးပညာ)",
+      "pos": "noun"
+    },
+    {
+      "ja": "こうがく",
+      "reading": "こうがく",
+      "my": "အင်ဂျင်နီယာပညာ",
+      "pos": "noun"
+    },
+    {
+      "ja": "こくさいかんけい",
+      "reading": "こくさいかんけい",
+      "my": "နိုင်ငံတကာဆက်ဆံရေး",
+      "pos": "noun"
+    },
+    {
+      "ja": "コンピューター",
+      "reading": "コンピューター",
+      "my": "ကွန်ပျူတာ",
+      "pos": "noun"
+    },
+    {
+      "ja": "せいじ",
+      "reading": "せいじ",
+      "my": "နိုင်ငံရေးသိပ္ပံ",
+      "pos": "noun"
+    },
+    {
+      "ja": "せいぶつがく",
+      "reading": "せいぶつがく",
+      "my": "ဇီဝဗေဒ",
+      "pos": "noun"
+    },
+    {
+      "ja": "ビジネス",
+      "reading": "ビジネス",
+      "my": "စီးပွားရေးလုပ်ငန်း",
+      "pos": "noun"
+    },
+    {
+      "ja": "ぶんがく",
+      "reading": "ぶんがく",
+      "my": "စာပေ",
+      "pos": "noun"
+    },
+    {
+      "ja": "れきし",
+      "reading": "れきし",
+      "my": "သမိုင်း",
+      "pos": "noun"
+    },
+    {
+      "ja": "いしゃ",
+      "reading": "いしゃ",
+      "my": "ဆရာဝန်",
+      "pos": "noun"
+    },
+    {
+      "ja": "かいしゃいん",
+      "reading": "かいしゃいん",
+      "my": "ကုမ္ပဏီဝန်ထမ်း",
+      "pos": "noun"
+    },
+    {
+      "ja": "かんごし",
+      "reading": "かんごし",
+      "my": "သူနာပြု",
+      "pos": "noun"
+    },
+    {
+      "ja": "こうこうせい",
+      "reading": "こうこうせい",
+      "my": "အထက်တန်းကျောင်းသား",
+      "pos": "noun"
+    },
+    {
+      "ja": "しゅふ",
+      "reading": "しゅふ",
+      "my": "အိမ်ရှင်မ",
+      "pos": "noun"
+    },
+    {
+      "ja": "だいがくいんせい",
+      "reading": "だいがくいんせい",
+      "my": "ဘွဲ့လွန်ကျောင်းသား",
+      "pos": "noun"
+    },
+    {
+      "ja": "べんごし",
+      "reading": "べんごし",
+      "my": "ရှေ့နေ",
+      "pos": "noun"
+    },
+    {
+      "ja": "おかあさん",
+      "reading": "おかあさん",
+      "my": "အမေ",
+      "pos": "noun"
+    },
+    {
+      "ja": "おとうさん",
+      "reading": "おとうさん",
+      "my": "အဖေ",
+      "pos": "noun"
+    },
+    {
+      "ja": "おねえさん",
+      "reading": "おねえさん",
+      "my": "အစ်မ",
+      "pos": "noun"
+    },
+    {
+      "ja": "おにいさん",
+      "reading": "おにいさん",
+      "my": "အစ်ကို",
+      "pos": "noun"
+    },
+    {
+      "ja": "いもうと",
+      "reading": "いもうと",
+      "my": "ညီမ",
+      "pos": "noun"
+    },
+    {
+      "ja": "おとうと",
+      "reading": "おとうと",
+      "my": "ညီ/မောင်",
+      "pos": "noun"
+    }
+  ],
+  "kanji": [],
+  "burmese_terms": [
+    {
+      "concept": "助詞 (じょし / joshi)",
+      "term_my": "ဝါစင်္ဂ / နာမ်နောက်ဆက် (Particle)"
+    },
+    {
+      "concept": "主題の「は」",
+      "term_my": "ခေါင်းစဉ်ပြဝါစင်္ဂ (Topic Marker は)"
+    },
+    {
+      "concept": "連体修飾の「の」",
+      "term_my": "ပိုင်ဆိုင်မှု/ဆက်စပ်မှုပြဝါစင်္ဂ (Possessive/Modifying Particle の)"
+    },
+    {
+      "concept": "疑問の終助詞「か」",
+      "term_my": "အမေးဝါစင်္ဂ (Question Particle か)"
+    },
+    {
+      "concept": "助数詞 (じょすうし / josuushi)",
+      "term_my": "ရေတွက်ပစ္စည်း (Counter Suffix)"
+    }
+  ],
+  "teaching_approach": "Builds polite noun clauses around the です copula first, then layers question formation and の noun linking onto that single frame while embedding campus vocabulary and time expressions.",
+  "burmese_difficulty_notes": [
+    "Pronouncing は as wa in topic position and greetings even though it represents ha elsewhere",
+    "Placing modifiers before the head noun in の phrases rather than following Burmese modifier-after-noun patterns",
+    "Withholding 〜さん from one's own name and using きょうし instead of せんせい for self-reference",
+    "Memorizing sound shifts on counters such as よじ, しちじ, くじ, いっさい, はっさい, and はたち",
+    "Matching そうですか pitch to intent so rising tone signals surprise and falling tone signals acknowledgment"
+  ],
+  "beyond_n5": [],
+  "confidence": "high",
+  "notes": "Script focus: Hiragana (46 basic characters, voiced marks, glides, geminates, and long vowels); no kanji introduced yet. Contains 3 grammar points, 66 vocabulary items, and 5 Burmese grammatical terms."
+}

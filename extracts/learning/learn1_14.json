@@ -1,0 +1,556 @@
+{
+  "book": "learn1",
+  "lesson": 14,
+  "source_chunks": [
+    "batch7.md"
+  ],
+  "function": "Sort verbs across three morphological groups, build the te-form, issue polite requests, report actions happening right now, offer assistance, and note live weather events.",
+  "grammar": [
+    {
+      "pattern": "Verb Groups I, II, III & て-form",
+      "use": "Sorts verbs into three morphological classes so learners can apply the correct stem or sound-change rule to form the te-form.",
+      "tag": "verb_groups_and_te_form_conjugation",
+      "prerequisites": [
+        "polite_verb_masu_form"
+      ],
+      "common_confusions": [
+        "Treating Group I verbs ending in -imasu like 帰ります or 切ります as Group II verbs",
+        "Applying regular ki-to-ite rules to 行きます instead of the irregular 行って"
+      ]
+    },
+    {
+      "pattern": "Vて ください",
+      "use": "Asks or directs a listener to carry out an action politely, often paired with an opening apology phrase for favors.",
+      "tag": "polite_request_te_kudasai",
+      "prerequisites": [
+        "verb_groups_and_te_form_conjugation"
+      ],
+      "common_confusions": [
+        "Using the masu-stem instead of the te-form before ください",
+        "Using this pattern to command superiors without a softening opener"
+      ]
+    },
+    {
+      "pattern": "Vて います",
+      "use": "Indicates an activity or weather condition that is actively unfolding at the present moment.",
+      "tag": "present_progressive_te_imasu",
+      "prerequisites": [
+        "verb_groups_and_te_form_conjugation"
+      ],
+      "common_confusions": [
+        "Omitting い and saying てます in formal polite speech",
+        "Confusing ongoing action with habitual future plans"
+      ]
+    },
+    {
+      "pattern": "Vます-stem + ましょうか",
+      "use": "Volunteers the speaker's own effort to help the listener, inviting acceptance or polite refusal.",
+      "tag": "offering_assistance_mashouka",
+      "prerequisites": [
+        "polite_verb_masu_form"
+      ],
+      "common_confusions": [
+        "Attaching ましょうか to the te-form instead of the masu-stem",
+        "Confusing an offer to help with a joint invitation like ましょう"
+      ]
+    },
+    {
+      "pattern": "Sentence1 が、Sentence2",
+      "use": "Links an opening polite phrase to a main request or question to make the utterance less abrupt.",
+      "tag": "introductory_particle_ga_softener",
+      "prerequisites": [],
+      "common_confusions": [
+        "Interpreting が here as a contrastive 'but' instead of a conversational cushion"
+      ]
+    },
+    {
+      "pattern": "Noun が Verb",
+      "use": "Presents an observable weather or natural occurrence as new information with が marking the subject.",
+      "tag": "natural_phenomena_subject_particle_ga",
+      "prerequisites": [
+        "present_progressive_te_imasu"
+      ],
+      "common_confusions": [
+        "Marking the weather noun with topic は instead of subject が"
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "ja": "つけます",
+      "reading": "つけます",
+      "my": "ဖွင့်သည် (မီး၊ လေအေးပေးစက် စသည်)",
+      "pos": "verb"
+    },
+    {
+      "ja": "消します",
+      "reading": "けします",
+      "my": "ပိတ်သည် (မီး၊ လေအေးပေးစက် စသည်)",
+      "pos": "verb"
+    },
+    {
+      "ja": "開けます",
+      "reading": "あけます",
+      "my": "ဖွင့်သည် (တံခါး၊ ပြတင်းပေါက် စသည်)",
+      "pos": "verb"
+    },
+    {
+      "ja": "閉めます",
+      "reading": "しめます",
+      "my": "ပိတ်သည် (တံခါး၊ ပြတင်းပေါက် စသည်)",
+      "pos": "verb"
+    },
+    {
+      "ja": "急ぎます",
+      "reading": "いそぎます",
+      "my": "အလျင်လိုသည်၊ မြန်မြန်လုပ်သည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "待ちます",
+      "reading": "まちます",
+      "my": "စောင့်သည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "止めます",
+      "reading": "とめます",
+      "my": "ရပ်သည် (ကား၊ စက် စသည်)",
+      "pos": "verb"
+    },
+    {
+      "ja": "曲がります［右へ〜］",
+      "reading": "まがります［みぎへ〜］",
+      "my": "[ညာဘက်သို့] ကွေ့သည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "持ちます",
+      "reading": "もちます",
+      "my": "ကိုင်သည်၊ သယ်သည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "取ります",
+      "reading": "とります",
+      "my": "ယူသည်၊ လှမ်းယူသည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "手伝います",
+      "reading": "てつだいます",
+      "my": "ကူညီသည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "呼びます",
+      "reading": "よびます",
+      "my": "ခေါ်သည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "話します",
+      "reading": "はなします",
+      "my": "စကားပြောသည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "見せます",
+      "reading": "みせます",
+      "my": "ပြသည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "教えます［住所を〜］",
+      "reading": "おしえます［じゅうしょを〜］",
+      "my": "[လိပ်စာ] ပြောပြသည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "始めます",
+      "reading": "はじめます",
+      "my": "စတင်သည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "降ります［雨が〜］",
+      "reading": "ふります［あめが〜］",
+      "my": "[မိုး] ရွာသည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "コピーします",
+      "reading": "コピーします",
+      "my": "မိတ္တူကူးသည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "エアコン",
+      "reading": "エアコン",
+      "my": "လေအေးပေးစက် (အဲယားကွန်း)",
+      "pos": "noun"
+    },
+    {
+      "ja": "パスポート",
+      "reading": "パスポート",
+      "my": "နိုင်ငံကူးလက်မှတ် (ပတ်စ်ပို့)",
+      "pos": "noun"
+    },
+    {
+      "ja": "名前",
+      "reading": "なまえ",
+      "my": "နာမည်",
+      "pos": "noun"
+    },
+    {
+      "ja": "住所",
+      "reading": "じゅうしょ",
+      "my": "လိပ်စာ",
+      "pos": "noun"
+    },
+    {
+      "ja": "地図",
+      "reading": "ちず",
+      "my": "မြေပုံ",
+      "pos": "noun"
+    },
+    {
+      "ja": "塩",
+      "reading": "しお",
+      "my": "ဆား",
+      "pos": "noun"
+    },
+    {
+      "ja": "砂糖",
+      "reading": "さとう",
+      "my": "သကြား",
+      "pos": "noun"
+    },
+    {
+      "ja": "読み方",
+      "reading": "よみかた",
+      "my": "ဖတ်နည်း",
+      "pos": "noun"
+    },
+    {
+      "ja": "〜方",
+      "reading": "〜かた",
+      "my": "〜နည်း (ပြုလုပ်နည်း)",
+      "pos": "other"
+    },
+    {
+      "ja": "ゆっくり",
+      "reading": "ゆっくり",
+      "my": "ဖြည်းဖြည်း၊ အေးအေးဆေးဆေး",
+      "pos": "other"
+    },
+    {
+      "ja": "すぐ",
+      "reading": "すぐ",
+      "my": "ချက်ချင်း",
+      "pos": "other"
+    },
+    {
+      "ja": "また",
+      "reading": "また",
+      "my": "နောက်ထပ်၊ ထပ်ပြီး",
+      "pos": "other"
+    },
+    {
+      "ja": "あとで",
+      "reading": "あとで",
+      "my": "နောက်မှ၊ ခဏနေမှ",
+      "pos": "other"
+    },
+    {
+      "ja": "もう少し",
+      "reading": "もうすこし",
+      "my": "နောက်နည်းနည်းလောက်",
+      "pos": "other"
+    },
+    {
+      "ja": "もう〜",
+      "reading": "もう〜",
+      "my": "နောက်ထပ်〜",
+      "pos": "other"
+    },
+    {
+      "ja": "いいですよ",
+      "reading": "いいですよ",
+      "my": "ရပါတယ်၊ ကောင်းပါပြီ",
+      "pos": "other"
+    },
+    {
+      "ja": "さあ",
+      "reading": "さあ",
+      "my": "ကဲ (တိုက်တွန်းသည့်အခါ/စတင်သည့်အခါသုံး)",
+      "pos": "other"
+    },
+    {
+      "ja": "あれ？",
+      "reading": "あれ？",
+      "my": "ဟင် (အံ့ဩမိသည့်အခါ/ထူးဆန်းမိသည့်အခါသုံး)",
+      "pos": "other"
+    },
+    {
+      "ja": "信号を右へ曲がってください",
+      "reading": "しんごうをみぎへまがってください",
+      "my": "မီးပွိုင့်မှာ ညာဘက်ကို ကွေ့ပါ",
+      "pos": "other"
+    },
+    {
+      "ja": "まっすぐ",
+      "reading": "まっすぐ",
+      "my": "တည့်တည့်",
+      "pos": "other"
+    },
+    {
+      "ja": "これでおねがいします",
+      "reading": "これでおねがいします",
+      "my": "ဒါနဲ့ ရှင်းပါမယ် / ဒါနဲ့ လုပ်ပေးပါ",
+      "pos": "other"
+    },
+    {
+      "ja": "お釣り",
+      "reading": "おつり",
+      "my": "ပြန်အမ်းငွေ",
+      "pos": "noun"
+    }
+  ],
+  "kanji": [
+    {
+      "char": "消",
+      "readings": [
+        "け"
+      ]
+    },
+    {
+      "char": "開",
+      "readings": [
+        "あ"
+      ]
+    },
+    {
+      "char": "閉",
+      "readings": [
+        "し"
+      ]
+    },
+    {
+      "char": "急",
+      "readings": [
+        "いそ"
+      ]
+    },
+    {
+      "char": "待",
+      "readings": [
+        "ま"
+      ]
+    },
+    {
+      "char": "止",
+      "readings": [
+        "と"
+      ]
+    },
+    {
+      "char": "曲",
+      "readings": [
+        "ま"
+      ]
+    },
+    {
+      "char": "持",
+      "readings": [
+        "も"
+      ]
+    },
+    {
+      "char": "取",
+      "readings": [
+        "と"
+      ]
+    },
+    {
+      "char": "手",
+      "readings": [
+        "て"
+      ]
+    },
+    {
+      "char": "伝",
+      "readings": [
+        "つだ"
+      ]
+    },
+    {
+      "char": "呼",
+      "readings": [
+        "よ"
+      ]
+    },
+    {
+      "char": "話",
+      "readings": [
+        "はな"
+      ]
+    },
+    {
+      "char": "見",
+      "readings": [
+        "み"
+      ]
+    },
+    {
+      "char": "教",
+      "readings": [
+        "おし"
+      ]
+    },
+    {
+      "char": "始",
+      "readings": [
+        "はじ"
+      ]
+    },
+    {
+      "char": "降",
+      "readings": [
+        "ふ"
+      ]
+    },
+    {
+      "char": "名",
+      "readings": [
+        "な"
+      ]
+    },
+    {
+      "char": "前",
+      "readings": [
+        "まえ"
+      ]
+    },
+    {
+      "char": "住",
+      "readings": [
+        "じゅう"
+      ]
+    },
+    {
+      "char": "所",
+      "readings": [
+        "しょ"
+      ]
+    },
+    {
+      "char": "地",
+      "readings": [
+        "ち"
+      ]
+    },
+    {
+      "char": "図",
+      "readings": [
+        "ず"
+      ]
+    },
+    {
+      "char": "塩",
+      "readings": [
+        "しお"
+      ]
+    },
+    {
+      "char": "砂",
+      "readings": [
+        "さ"
+      ]
+    },
+    {
+      "char": "糖",
+      "readings": [
+        "とう"
+      ]
+    },
+    {
+      "char": "読",
+      "readings": [
+        "よ"
+      ]
+    },
+    {
+      "char": "方",
+      "readings": [
+        "かた"
+      ]
+    },
+    {
+      "char": "少",
+      "readings": [
+        "すこ"
+      ]
+    },
+    {
+      "char": "信",
+      "readings": [
+        "しん"
+      ]
+    },
+    {
+      "char": "号",
+      "readings": [
+        "ごう"
+      ]
+    },
+    {
+      "char": "右",
+      "readings": [
+        "みぎ"
+      ]
+    },
+    {
+      "char": "釣",
+      "readings": [
+        "つ"
+      ]
+    }
+  ],
+  "burmese_terms": [
+    {
+      "concept": "Verb Groups (I, II, III)",
+      "term_my": "ကြိယာအုပ်စု (၁၊ ၂၊ ၃)"
+    },
+    {
+      "concept": "Verb て-form",
+      "term_my": "てပုံစံ (て-form)"
+    },
+    {
+      "concept": "Request / instruction pattern (〜てください)",
+      "term_my": "တောင်းဆိုခြင်း/ညွှန်ကြားခြင်း「〜てください」"
+    },
+    {
+      "concept": "Present progressive aspect (〜ています)",
+      "term_my": "လက်ရှိဖြစ်ပေါ်နေဆဲပြ「〜ています」"
+    },
+    {
+      "concept": "Offering help (〜ましょうか)",
+      "term_my": "အကူအညီကမ်းလှမ်းခြင်း「〜ましょうか」"
+    },
+    {
+      "concept": "\"Way of doing ~\" suffix (〜方)",
+      "term_my": "ပြုလုပ်နည်းပြ「Vます-stem + かた」"
+    }
+  ],
+  "teaching_approach": "The lesson establishes verb classification before introducing any te-form patterns so students can derive conjugated forms systematically. It pairs request, progressive, and offer patterns with everyday navigation and service dialogues.",
+  "burmese_difficulty_notes": [
+    "Memorizing the five Group I consonant-change endings plus the irregular 行って without confusing them",
+    "Distinguishing Group II verbs ending in -imasu such as 見ます and 起きます from Group I lookalikes like 切ります and 帰ります",
+    "Selecting を for turning landmarks like 信号を and へ for turn direction like 右へ",
+    "Separating speaker offers in 〜ましょうか from shared invitations in 〜ましょう"
+  ],
+  "beyond_n5": [],
+  "confidence": "high",
+  "notes": "Cleanly structured lesson with 6 grammar points, 40 vocabulary items, and 33 kanji."
+}

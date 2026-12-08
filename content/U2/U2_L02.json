@@ -1,0 +1,328 @@
+{
+  "unit_id": "U2",
+  "lesson_id": "U2_L02",
+  "title_ja": "この〜・だれの〜",
+  "title_my": "ဒီ/အဲဒီ/ဟို 〜 နှင့် ဘယ်သူ့ပစ္စည်းလဲ မေးခြင်း",
+  "can_do": {
+    "en": "Modify nouns with この/その/あの/どの and ask or state who owns an item.",
+    "my": "この・その・あの・どの ကို နာမ်ရှေ့၌ တွဲသုံးနိုင်ပြီး ပစ္စည်းတစ်ခု၏ အကြောင်းအရာနှင့် ပိုင်ရှင်ကို 「〜の〜」 ဖြင့် ပြောဆိုနိုင်မည်။"
+  },
+  "vocab": [
+    {
+      "theme": "Demonstratives & Time",
+      "ja": "この間",
+      "kanji": "この間",
+      "reading": "このあいだ",
+      "my": "ဟိုတလောက",
+      "pos": "noun",
+      "example": {
+        "ja": "この間(あいだ)の 本(ほん)は わたしのです。",
+        "reading": "このあいだの ほんは わたしのです。",
+        "my": "ဟိုတလောက စာအုပ်က ကျွန်တော့်ဟာပါ။"
+      },
+      "confidence": "high"
+    },
+    {
+      "theme": "Demonstratives & Time",
+      "ja": "あの〜",
+      "kanji": null,
+      "reading": "あの〜",
+      "my": "ဟို〜",
+      "pos": "other",
+      "example": {
+        "ja": "あの 人(ひと)は わたしの せんせいです。",
+        "reading": "あの ひとは わたしの せんせいです。",
+        "my": "ဟိုလူက ကျွန်တော့်ဆရာပါ။"
+      },
+      "confidence": "high"
+    },
+    {
+      "theme": "Demonstratives & Time",
+      "ja": "どの〜",
+      "kanji": null,
+      "reading": "どの〜",
+      "my": "ဘယ်〜လဲ",
+      "pos": "other",
+      "example": {
+        "ja": "アウンさんの かばんは どの かばんですか。",
+        "reading": "アウンさんの かばんは どの かばんですか。",
+        "my": "အောင်ရဲ့ အိတ်က ဘယ်အိတ်လဲ။"
+      },
+      "confidence": "high"
+    },
+    {
+      "theme": "Stationery & Personal Items",
+      "ja": "鉛筆",
+      "kanji": "鉛筆",
+      "reading": "えんぴつ",
+      "my": "ခဲတံ",
+      "pos": "noun",
+      "example": {
+        "ja": "その えんぴつは スウさんのですか。",
+        "reading": "その えんぴつは スウさんのですか。",
+        "my": "အဲဒီခဲတံက စုရဲ့ဟာလား။"
+      },
+      "confidence": "high",
+      "review_note": "Kanji 鉛 and 筆 are not in cumulative U0-U2_L02 kanji, so example uses hiragana えんぴつ."
+    },
+    {
+      "theme": "Stationery & Personal Items",
+      "ja": "ボールペン",
+      "kanji": null,
+      "reading": "ボールペン",
+      "my": "ဘောပင်",
+      "pos": "noun",
+      "example": {
+        "ja": "この ボールペンは ケンさんのです。",
+        "reading": "この ボールペンは ケンさんのです。",
+        "my": "ဒီဘောပင်က ကန်ရဲ့ဟာပါ။"
+      },
+      "confidence": "high"
+    },
+    {
+      "theme": "Stationery & Personal Items",
+      "ja": "シャープペンシル",
+      "kanji": null,
+      "reading": "シャープペンシル",
+      "my": "ခဲဆံဘောပင်",
+      "pos": "noun",
+      "example": {
+        "ja": "その シャープペンシルは だれのですか。",
+        "reading": "その シャープペンシルは だれのですか。",
+        "my": "အဲဒီခဲဆံဘောပင်က ဘယ်သူ့ဟာလဲ။"
+      },
+      "confidence": "high"
+    },
+    {
+      "theme": "Stationery & Personal Items",
+      "ja": "新聞",
+      "kanji": "新聞",
+      "reading": "しんぶん",
+      "my": "သတင်းစာ",
+      "pos": "noun",
+      "example": {
+        "ja": "あれは 日本(にほん)の 新聞(しんぶん)です。",
+        "reading": "あれは にほんの しんぶんです。",
+        "my": "ဟိုဟာက ဂျပန်သတင်းစာပါ။"
+      },
+      "confidence": "high"
+    },
+    {
+      "theme": "Stationery & Personal Items",
+      "ja": "手帳",
+      "kanji": "手帳",
+      "reading": "てちょう",
+      "my": "အိတ်ဆောင်မှတ်စု",
+      "pos": "noun",
+      "example": {
+        "ja": "これは わたしの 手(て)ちょうじゃありません。",
+        "reading": "これは わたしの てちょうじゃありません。",
+        "my": "ဒါက ကျွန်တော့် အိတ်ဆောင်မှတ်စု မဟုတ်ပါဘူး။"
+      },
+      "confidence": "high",
+      "review_note": "Kanji 帳 is not in cumulative U0-U2_L02 kanji, so example writes 手(て)ちょう."
+    },
+    {
+      "theme": "Stationery & Personal Items",
+      "ja": "名刺",
+      "kanji": "名刺",
+      "reading": "めいし",
+      "my": "လိပ်စာကတ်",
+      "pos": "noun",
+      "example": {
+        "ja": "それは たなかさんの 名(めい)しですか。",
+        "reading": "それは たなかさんの めいしですか。",
+        "my": "အဲဒါက တာနာကာရဲ့ လိပ်စာကတ်လား။"
+      },
+      "confidence": "high",
+      "review_note": "Kanji 刺 is not in cumulative U0-U2_L02 kanji, so example writes 名(めい)し."
+    },
+    {
+      "theme": "Stationery & Personal Items",
+      "ja": "カード",
+      "kanji": null,
+      "reading": "カード",
+      "my": "(ခရက်ဒစ်) ကတ်",
+      "pos": "noun",
+      "example": {
+        "ja": "この カードは 銀行(ぎんこう)の カードです。",
+        "reading": "この カードは ぎんこうの カードです。",
+        "my": "ဒီကတ်က ဘဏ်ကတ်ပါ။"
+      },
+      "confidence": "high"
+    },
+    {
+      "theme": "Stationery & Personal Items",
+      "ja": "かぎ",
+      "kanji": null,
+      "reading": "かぎ",
+      "my": "သော့",
+      "pos": "noun",
+      "example": {
+        "ja": "あおい かぎは わたしのです。",
+        "reading": "あおい かぎは わたしのです。",
+        "my": "အပြာရောင် သော့က ကျွန်တော့်ဟာပါ။"
+      },
+      "confidence": "high"
+    }
+  ],
+  "grammar": [
+    {
+      "tag": "demonstrative_determiners_kono_sono_ano",
+      "pattern": "この / その / あの / どの + Noun",
+      "explanation_my": "နာမ်တစ်ခုကို တိုက်ရိုက်ညွှန်ပြလိုလျှင် 「これ・それ・あれ」 အစား 「この」 (ဒီ)၊ 「その」 (အဲဒီ)၊ 「あの」 (ဟို)၊ 「どの」 (ဘယ်) တို့ကို နာမ်ရှေ့တွင် တွဲသုံးရသည်။ ဤစကားလုံး (၄) လုံးသည် နာမ်မပါဘဲ တစ်လုံးတည်း ရပ်တည်၍ မရပါ။ လူကို ညွှန်ပြရာတွင်လည်း 「この 人(ひと)」 「あの 人(ひと)」 ဟု သုံးနိုင်သည်။",
+      "examples": [
+        {
+          "ja": "この 時(と)けいは ドイツのです。",
+          "reading": "この とけいは ドイツのです。",
+          "my": "ဒီနာရီက ဂျာမနီနိုင်ငံထုတ်ပါ။"
+        },
+        {
+          "ja": "その じ書(しょ)は メイさんのですか。",
+          "reading": "その じしょは メイさんのですか。",
+          "my": "အဲဒီအဘိဓာန်က မမေရဲ့ဟာလား။"
+        },
+        {
+          "ja": "あの くるまは おとうさんのです。",
+          "reading": "あの くるまは おとうさんのです。",
+          "my": "ဟိုကားက အဖေ့ကားပါ။"
+        },
+        {
+          "ja": "さとうさんの ノートは どの ノートですか。",
+          "reading": "さとうさんの ノートは どの ノートですか。",
+          "my": "ဆာတိုရဲ့ မှတ်စုစာအုပ်က ဘယ်စာအုပ်လဲ။"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "このは わたしのです。",
+          "right": "これは わたしのです。 / この かばんは わたしのです。",
+          "why": "「この・その・あの・どの」 နောက်တွင် နာမ်တစ်ခု အမြဲလိုက်ရမည်။"
+        },
+        {
+          "wrong": "どれ 本(ほん)ですか。",
+          "right": "どの 本(ほん)ですか。",
+          "why": "နာမ်ရှေ့တွင် မေးခွန်းထည့်လိုလျှင် 「どれ」 အစား 「どの」 ကို သုံးရသည်။"
+        }
+      ],
+      "memory_hook": "「これ/それ/あれ」 = နာမ်မပါ (တစ်လုံးတည်း)၊ 「この/その/あの」 = နာမ်နှင့်တွဲ။",
+      "confidence": "high"
+    },
+    {
+      "tag": "noun_modifier_no_content_possession",
+      "pattern": "Noun1 の Noun2 (Content & Possession)",
+      "explanation_my": "「Noun1 の Noun2」 ကို ပိုင်ဆိုင်မှု (ဥပမာ わたしの かぎ = ကျွန်တော့်သော့) သာမက အကြောင်းအရာ/ဘာသာရပ် (ဥပမာ 日本語(にほんご)の 本(ほん) = ဂျပန်စာအုပ်) ကို ဖော်ပြရာတွင်လည်း သုံးသည်။ ပစ္စည်းနာမ်ကို ထပ်မပြောဘဲ 「わたしのです」 (ကျွန်တော့်ဟာပါ) ဟု Noun2 ကို ချန်ထား၍လည်း သုံးနိုင်သည်။",
+      "examples": [
+        {
+          "ja": "これは えい語(ご)の 新聞(しんぶん)です。",
+          "reading": "これは えいごの しんぶんです。",
+          "my": "ဒါက အင်္ဂလိပ်သတင်းစာပါ။"
+        },
+        {
+          "ja": "それは くるまの ざっしですか。",
+          "reading": "それは くるまの ざっしですか。",
+          "my": "အဲဒါက ကားအကြောင်း မဂ္ဂဇင်းလား။"
+        },
+        {
+          "ja": "この かさは リンさんのじゃありません。わたしのです。",
+          "reading": "この かさは リンさんのじゃありません。わたしのです。",
+          "my": "ဒီထီးက မလင်းရဲ့ဟာ မဟုတ်ပါဘူး။ ကျွန်တော့်ဟာပါ။"
+        },
+        {
+          "ja": "その かばんは だれの かばんですか。",
+          "reading": "その かばんは だれの かばんですか。",
+          "my": "အဲဒီအိတ်က ဘယ်သူ့အိတ်လဲ။"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "本(ほん)の 日本語(にほんご)です。",
+          "right": "日本語(にほんご)の 本(ほん)です。",
+          "why": "အကြောင်းအရာ/ပိုင်ရှင် (Noun1) ကို ရှေ့မှာထားပြီး ပစ္စည်း (Noun2) ကို နောက်မှာထားရမည်။"
+        },
+        {
+          "wrong": "これは わたしです。(わたしの かさです ဟုဆိုလိုရာတွင်)",
+          "right": "これは わたしのです。",
+          "why": "「の」 မပါလျှင် 「ဒါက ကျွန်တော်ဖြစ်ပါတယ်」 ဟု အဓိပ္ပာယ်လွဲသွားနိုင်သည်။"
+        }
+      ],
+      "memory_hook": "ပိုင်ရှင်/အကြောင်းအရာ + の + ပစ္စည်း (ပစ္စည်းချန်ထားလျှင် 〜のです)။",
+      "confidence": "high"
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Phyu",
+      "ja": "たかはしさん、この 手(て)ちょうは たかはしさんのですか。",
+      "reading": "たかはしさん、この てちょうは たかはしさんのですか。",
+      "my": "တာကာဟာရှိ၊ ဒီအိတ်ဆောင်မှတ်စုက တာကာဟာရှိရဲ့ဟာလား။"
+    },
+    {
+      "speaker": "Takahashi",
+      "ja": "いいえ、そうじゃありません。わたしのは あおい 手(て)ちょうですよ。",
+      "reading": "いいえ、そうじゃありません。わたしのは あおい てちょうですよ。",
+      "my": "ဟင့်အင်း၊ မဟုတ်ပါဘူး။ ကျွန်တော့်ဟာက အပြာရောင် အိတ်ဆောင်မှတ်စုပါ။"
+    },
+    {
+      "speaker": "Phyu",
+      "ja": "そうですか。では、どの 手(て)ちょうですか。",
+      "reading": "そうですか。では、どの てちょうですか。",
+      "my": "ဟုတ်လား။ ဒါဆို ဘယ်အိတ်ဆောင်မှတ်စုလဲ။"
+    },
+    {
+      "speaker": "Takahashi",
+      "ja": "あれです。ボールペンの うえ。",
+      "reading": "あれです。ボールペンの うえ。",
+      "my": "ဟိုဟာပါ။ ဘောပင်ရဲ့ အပေါ်မှာ။"
+    },
+    {
+      "speaker": "Phyu",
+      "ja": "あ、わかりました。どうぞ。",
+      "reading": "あ、わかりました。どうぞ。",
+      "my": "အော်၊ နားလည်ပါပြီ။ ရော့ပါ။"
+    }
+  ],
+  "exam_note": "JLPT N5 တွင် 「わたしのです」 ကဲ့သို့ 「の」 ဖြင့် ပစ္စည်းကို ကိုယ်စားပြုသည့် ပုံစံနှင့် 「この/その/あの/どの」 ရွေးချယ်မှုများ မကြာခဏ မေးလေ့ရှိသည်။",
+  "review_hooks": {
+    "grammar_tags": [
+      "demonstrative_pronouns_kore_sore_are",
+      "affirming_denying_noun_predicates",
+      "noun_modifier_no_affiliation",
+      "question_particle_ka"
+    ],
+    "vocab": [
+      "本",
+      "かばん",
+      "かさ",
+      "ノート",
+      "辞書",
+      "時計",
+      "あおい",
+      "うえ",
+      "くるま",
+      "ざっし",
+      "日本語",
+      "英語",
+      "銀行",
+      "だれ（どなた）",
+      "ドイツ"
+    ],
+    "note": "Revisits U2_L01 demonstratives and U1 の affiliation to extend into content and possession."
+  },
+  "quality": {
+    "overall_confidence": "high",
+    "assumptions": [
+      "U2_L02.kanji adds 間, 新, 聞, 手 (cumulative 26 kanji). Untaught kanji 鉛, 筆, 帳, 刺 are written in kana.",
+      "Dialogue uses あ and どうぞ ahead of U2_L07 as natural conversational interjections; flagged for review."
+    ],
+    "uncertain_items": [
+      "Dialogue line 5 uses 'どうぞ' (taught in U2_L07) and 'あ、' as natural speech."
+    ],
+    "for_japanese_speaker": [
+      "Verify naturalness of the 5-line lost-notebook dialogue."
+    ],
+    "for_burmese_reader": [
+      "Review Burmese explanations for この/その/あの/どの and の (content vs possession)."
+    ]
+  }
+}

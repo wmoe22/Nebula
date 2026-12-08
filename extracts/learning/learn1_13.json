@@ -1,0 +1,578 @@
+{
+  "book": "learn1",
+  "lesson": 13,
+  "source_chunks": [
+    "batch7.md"
+  ],
+  "function": "State wants regarding items and activities, express movement purposes, and make simple selections.",
+  "grammar": [
+    {
+      "pattern": "Noun が ほしいです",
+      "use": "States the speaker wants a noun object, or asks the listener directly, marking the target with が.",
+      "tag": "desire_for_object_noun_ga_hoshii",
+      "prerequisites": [
+        "past_tense_i_adjective"
+      ],
+      "common_confusions": [
+        "Marking the desired noun with を instead of が",
+        "Using ほしい for third-person subjects"
+      ]
+    },
+    {
+      "pattern": "Vます-stem + たいです",
+      "use": "Expresses desire to perform a verb action and inflects like an i-adjective.",
+      "tag": "desire_for_action_v_tai",
+      "prerequisites": [
+        "desire_for_object_noun_ga_hoshii"
+      ],
+      "common_confusions": [
+        "Applying 〜たい directly to third-person subjects",
+        "Confusing を and が object marking"
+      ]
+    },
+    {
+      "pattern": "Noun（place）へ Vます-stem / Noun に 行きます / 来ます / 帰ります",
+      "use": "Marks a verb stem or action noun with に to specify the purpose of movement.",
+      "tag": "purpose_of_movement_ni",
+      "prerequisites": [
+        "movement_verbs_e"
+      ],
+      "common_confusions": [
+        "Attaching purpose に to concrete object nouns instead of action nouns"
+      ]
+    },
+    {
+      "pattern": "どこか / 何か",
+      "use": "Uses indefinite pronouns for somewhere and something, typically dropping particles へ and を.",
+      "tag": "indefinite_pronouns_dokoka_nanika",
+      "prerequisites": [
+        "question_particle_ka"
+      ],
+      "common_confusions": [
+        "Inserting へ or を after どこか or 何か in casual prompts"
+      ]
+    },
+    {
+      "pattern": "〜で いいです / 〜に します",
+      "use": "Indicates an acceptable option with で いいです and a chosen decision with に します.",
+      "tag": "expressing_choice_de_ii_ni_shimasu",
+      "prerequisites": [
+        "noun_copula_affirmative"
+      ],
+      "common_confusions": [
+        "Swapping で and に when stating a firm choice versus a compromise"
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "ja": "遊びます",
+      "reading": "あそびます",
+      "my": "ကစားသည်၊ လည်ပတ်ပျော်ပါးသည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "泳ぎます",
+      "reading": "およぎます",
+      "my": "ရေကူးသည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "迎えます",
+      "reading": "むかえます",
+      "my": "ကြိုဆိုသည် (သွားကြိုသည်)",
+      "pos": "verb"
+    },
+    {
+      "ja": "疲れます",
+      "reading": "つかれます",
+      "my": "ပင်ပန်းသည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "出します［手紙を〜］",
+      "reading": "だします［てがみを〜］",
+      "my": "[စာ] ထည့်သည် / ပို့သည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "入ります［喫茶店に〜］",
+      "reading": "はいります［きっさてんに〜］",
+      "my": "[ကော်ဖီဆိုင်ထဲ] ဝင်သည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "出ます［喫茶店を〜］",
+      "reading": "でます［きっさてんを〜］",
+      "my": "[ကော်ဖီဆိုင်မှ] ထွက်သည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "結婚します",
+      "reading": "けっこんします",
+      "my": "လက်ထပ်သည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "買い物します",
+      "reading": "かいものします",
+      "my": "ဈေးဝယ်သည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "食事します",
+      "reading": "しょくじします",
+      "my": "ထမင်းစားသည် (အစာစားသည်)",
+      "pos": "verb"
+    },
+    {
+      "ja": "散歩します［公園を〜］",
+      "reading": "さんぽします［こうえんを〜］",
+      "my": "[ပန်းခြံထဲ] လမ်းလျှောက်သည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "大変［な］",
+      "reading": "たいへん［な］",
+      "my": "ခက်ခဲပင်ပန်းသော၊ ကြီးမားသော",
+      "pos": "adj"
+    },
+    {
+      "ja": "ほしい",
+      "reading": "ほしい",
+      "my": "လိုချင်သော",
+      "pos": "adj"
+    },
+    {
+      "ja": "寂しい",
+      "reading": "さびしい",
+      "my": "အထီးကျန်သော၊ လွမ်းဆွတ်သော",
+      "pos": "adj"
+    },
+    {
+      "ja": "広い",
+      "reading": "ひろい",
+      "my": "ကျယ်ဝန်းသော",
+      "pos": "adj"
+    },
+    {
+      "ja": "狭い",
+      "reading": "せまい",
+      "my": "ကျဉ်းမြောင်းသော",
+      "pos": "adj"
+    },
+    {
+      "ja": "市役所",
+      "reading": "しやくしょ",
+      "my": "မြို့တော်ခန်းမ၊ မြူနီစီပယ်ရုံး",
+      "pos": "noun"
+    },
+    {
+      "ja": "プール",
+      "reading": "プール",
+      "my": "ရေကူးကန်",
+      "pos": "noun"
+    },
+    {
+      "ja": "川",
+      "reading": "かわ",
+      "my": "မြစ်၊ ချောင်း",
+      "pos": "noun"
+    },
+    {
+      "ja": "経済",
+      "reading": "けいざい",
+      "my": "စီးပွားရေး",
+      "pos": "noun"
+    },
+    {
+      "ja": "美術",
+      "reading": "びじゅつ",
+      "my": "အနုပညာ",
+      "pos": "noun"
+    },
+    {
+      "ja": "釣り",
+      "reading": "つり",
+      "my": "ငါးမျှားခြင်း",
+      "pos": "noun"
+    },
+    {
+      "ja": "スキー",
+      "reading": "スキー",
+      "my": "နှင်းလျှောစီးခြင်း",
+      "pos": "noun"
+    },
+    {
+      "ja": "会議",
+      "reading": "かいぎ",
+      "my": "အစည်းအဝေး",
+      "pos": "noun"
+    },
+    {
+      "ja": "登録",
+      "reading": "とうろく",
+      "my": "မှတ်ပုံတင်ခြင်း",
+      "pos": "noun"
+    },
+    {
+      "ja": "週末",
+      "reading": "しゅうまつ",
+      "my": "ရက်သတ္တပတ်ကုန် (စနေ၊ တနင်္ဂနွေ)",
+      "pos": "noun"
+    },
+    {
+      "ja": "〜ごろ",
+      "reading": "〜ごろ",
+      "my": "〜လောက် (အချိန်ခန့်မှန်းခြေ)",
+      "pos": "other"
+    },
+    {
+      "ja": "何か",
+      "reading": "なにか",
+      "my": "တစ်ခုခု",
+      "pos": "other"
+    },
+    {
+      "ja": "どこか",
+      "reading": "どこか",
+      "my": "တစ်နေရာရာ",
+      "pos": "other"
+    },
+    {
+      "ja": "おなかがすきました",
+      "reading": "おなかがすきました",
+      "my": "ဗိုက်ဆာပြီ",
+      "pos": "other"
+    },
+    {
+      "ja": "おなかがいっぱいです",
+      "reading": "おなかがいっぱいです",
+      "my": "ဗိုက်ပြည့်ပြီ",
+      "pos": "other"
+    },
+    {
+      "ja": "のどが渇きました",
+      "reading": "のどがかわきました",
+      "my": "ရေငတ်ပြီ",
+      "pos": "other"
+    },
+    {
+      "ja": "そうですね",
+      "reading": "そうですね",
+      "my": "ဟုတ်တာပေါ့၊ သဘောတူပါတယ်",
+      "pos": "other"
+    },
+    {
+      "ja": "そうしましょう",
+      "reading": "そうしましょう",
+      "my": "အဲဒီလိုလုပ်ကြတာပေါ့",
+      "pos": "other"
+    },
+    {
+      "ja": "ご注文は？",
+      "reading": "ごちゅうもんは",
+      "my": "ဘာများမှာယူပါမလဲခင်ဗျာ/ရှင်",
+      "pos": "other"
+    },
+    {
+      "ja": "定食",
+      "reading": "ていしょく",
+      "my": "ထမင်းဟင်းအစုံတွဲ (Set meal)",
+      "pos": "noun"
+    },
+    {
+      "ja": "牛どん",
+      "reading": "ぎゅうどん",
+      "my": "အမဲသားထမင်းပေါင်း",
+      "pos": "noun"
+    },
+    {
+      "ja": "［少々］お待ちください",
+      "reading": "［しょうしょう］おまちください",
+      "my": "[ခဏလောက်] စောင့်ပေးပါခင်ဗျာ/ရှင်",
+      "pos": "other"
+    },
+    {
+      "ja": "別々に",
+      "reading": "べつべつに",
+      "my": "သီးခြားစီ၊ ခွဲပြီး",
+      "pos": "other"
+    }
+  ],
+  "kanji": [
+    {
+      "char": "遊",
+      "readings": [
+        "あそ"
+      ]
+    },
+    {
+      "char": "泳",
+      "readings": [
+        "およ"
+      ]
+    },
+    {
+      "char": "迎",
+      "readings": [
+        "むか"
+      ]
+    },
+    {
+      "char": "疲",
+      "readings": [
+        "つか"
+      ]
+    },
+    {
+      "char": "出",
+      "readings": [
+        "だ",
+        "で"
+      ]
+    },
+    {
+      "char": "入",
+      "readings": [
+        "はい"
+      ]
+    },
+    {
+      "char": "結",
+      "readings": [
+        "けっ"
+      ]
+    },
+    {
+      "char": "婚",
+      "readings": [
+        "こん"
+      ]
+    },
+    {
+      "char": "買",
+      "readings": [
+        "かい"
+      ]
+    },
+    {
+      "char": "物",
+      "readings": [
+        "もの"
+      ]
+    },
+    {
+      "char": "食",
+      "readings": [
+        "しょく"
+      ]
+    },
+    {
+      "char": "事",
+      "readings": [
+        "じ"
+      ]
+    },
+    {
+      "char": "散",
+      "readings": [
+        "さん"
+      ]
+    },
+    {
+      "char": "歩",
+      "readings": [
+        "ぽ"
+      ]
+    },
+    {
+      "char": "大",
+      "readings": [
+        "たい"
+      ]
+    },
+    {
+      "char": "変",
+      "readings": [
+        "へん"
+      ]
+    },
+    {
+      "char": "寂",
+      "readings": [
+        "さび"
+      ]
+    },
+    {
+      "char": "広",
+      "readings": [
+        "ひろ"
+      ]
+    },
+    {
+      "char": "狭",
+      "readings": [
+        "せま"
+      ]
+    },
+    {
+      "char": "市",
+      "readings": [
+        "し"
+      ]
+    },
+    {
+      "char": "役",
+      "readings": [
+        "やく"
+      ]
+    },
+    {
+      "char": "所",
+      "readings": [
+        "しょ"
+      ]
+    },
+    {
+      "char": "川",
+      "readings": [
+        "かわ"
+      ]
+    },
+    {
+      "char": "経",
+      "readings": [
+        "けい"
+      ]
+    },
+    {
+      "char": "済",
+      "readings": [
+        "ざい"
+      ]
+    },
+    {
+      "char": "美",
+      "readings": [
+        "び"
+      ]
+    },
+    {
+      "char": "術",
+      "readings": [
+        "じゅつ"
+      ]
+    },
+    {
+      "char": "釣",
+      "readings": [
+        "つ"
+      ]
+    },
+    {
+      "char": "登",
+      "readings": [
+        "とう"
+      ]
+    },
+    {
+      "char": "録",
+      "readings": [
+        "ろく"
+      ]
+    },
+    {
+      "char": "週",
+      "readings": [
+        "しゅう"
+      ]
+    },
+    {
+      "char": "末",
+      "readings": [
+        "まつ"
+      ]
+    },
+    {
+      "char": "渇",
+      "readings": [
+        "かわ"
+      ]
+    },
+    {
+      "char": "注",
+      "readings": [
+        "ちゅう"
+      ]
+    },
+    {
+      "char": "文",
+      "readings": [
+        "もん"
+      ]
+    },
+    {
+      "char": "定",
+      "readings": [
+        "てい"
+      ]
+    },
+    {
+      "char": "牛",
+      "readings": [
+        "ぎゅう"
+      ]
+    },
+    {
+      "char": "少",
+      "readings": [
+        "しょう"
+      ]
+    },
+    {
+      "char": "待",
+      "readings": [
+        "ま"
+      ]
+    },
+    {
+      "char": "別",
+      "readings": [
+        "べつ"
+      ]
+    }
+  ],
+  "burmese_terms": [
+    {
+      "term_my": "လိုချင်မှုပြနာမဝိသေသန「ほしい」",
+      "concept": "Adjective of desire ほしい"
+    },
+    {
+      "term_my": "လုပ်ချင်မှုပြပုံစံ「〜たいです」",
+      "concept": "Desiderative verb suffix 〜たい"
+    },
+    {
+      "term_my": "ရည်ရွယ်ချက်ပြဝိဘတ်「に」",
+      "concept": "Purpose-of-movement particle に"
+    },
+    {
+      "term_my": "မတိကျသောအမေးနာမ်စား「どこか・何か」",
+      "concept": "Indefinite pronouns どこか / 何か"
+    },
+    {
+      "term_my": "「〜ごろ」နှင့်「〜ぐらい」ခြားနားချက်",
+      "concept": "Point-in-time approx. 〜ごろ vs. duration/quantity approx. 〜ぐらい"
+    }
+  ],
+  "teaching_approach": "The lesson pairs nominal desire (ほしい) with verbal desire (〜たい) so i-adjective inflection carries over cleanly. It then introduces purpose-of-movement phrases and contrasts approximation suffixes 〜ごろ and 〜ぐらい.",
+  "burmese_difficulty_notes": [
+    "Restricting ほしい and 〜たい to first-person statements and second-person questions",
+    "Using action nouns rather than concrete objects before purpose に",
+    "Selecting に for entry, を for exit, and を for traversing spaces",
+    "Distinguishing point-in-time 〜ごろ from duration 〜ぐらい"
+  ],
+  "beyond_n5": [],
+  "confidence": "high",
+  "notes": "Clean extraction from learn1 lesson 13."
+}

@@ -1,0 +1,11 @@
+type,skill,grammar_tag,prompt_ja,prompt_my,options,correct_answer,explanation_my,audio_path,status
+multiple_choice,vocab,hiragana_vowels,あ・い・う・え・お,အောက်ပါတို့အနက် 'u' အသံထွက်သော ဟိရဂန စာလုံးကို ရွေးပါ။,う|あ|え|お,う,あ=a၊ い=i၊ う=u၊ え=e၊ お=o ဖြစ်သည်။,,draft
+multiple_choice,vocab,hiragana_s_row,し,အောက်ပါ ဟိရဂန စာလုံး၏ အသံထွက်ကို ရွေးပါ။,shi|si|chi|tsu,shi,さ(sa) တန်းတွင် し ကို si ဟု မဖတ်ဘဲ shi ဟု ဖတ်ရသည်။,,draft
+multiple_choice,vocab,hiragana_t_row,ち,အောက်ပါ ဟိရဂန စာလုံး၏ အသံထွက်ကို ရွေးပါ။,chi|ti|shi|tsu,chi,た(ta) တန်းတွင် ち ကို ti ဟု မဖတ်ဘဲ chi ဟု ဖတ်ရသည်။,,draft
+multiple_choice,vocab,hiragana_t_row,つ,အောက်ပါ ဟိရဂန စာလုံး၏ အသံထွက်ကို ရွေးပါ။,tsu|tu|su|ku,tsu,た(ta) တန်းတွင် つ ကို tu ဟု မဖတ်ဘဲ tsu ဟု ဖတ်ရသည်။,,draft
+multiple_choice,vocab,hiragana_h_row,ふ,အောက်ပါ ဟိရဂန စာလုံး၏ အသံထွက်ကို ရွေးပါ။,fu|hu|bu|pu,fu,は(ha) တန်းတွင် ふ ကို hu ဟု မဖတ်ဘဲ fu ဟု ဖတ်ရသည်။,,draft
+multiple_choice,vocab,hiragana_n_ending,ん,အောက်ပါ ဟိရဂန စာလုံး၏ အသံထွက်ကို ရွေးပါ။,n|m|ra|wa,n,ん သည် တစ်လုံးတည်း အသတ်သံ (n) ထွက်သော စာလုံး ဖြစ်သည်။,,draft
+multiple_choice,vocab,hiragana_confusable_wa_ne,わ နှင့် ね,အောက်ပါတို့အနက် 'wa' ဟု ဖတ်သော စာလုံးကို ရွေးပါ။,わ|ね|れ|ぬ,わ,わ (wa) သည် အောက်ခြေခွေမထားဘဲ ね (ne) နှင့် れ (re) တို့နှင့် ကွဲပြားသည်။,,draft
+multiple_choice,vocab,hiragana_confusable_ha_ho,は နှင့် ほ,အောက်ပါတို့အနက် 'ho' ဟု ဖတ်သော စာလုံးကို ရွေးပါ။,ほ|は|ま|よ,ほ,ほ (ho) တွင် အပေါ်၌ အလျားလိုက်မျဉ်း နှစ်ကြောင်း ပါရှိသည်။,,draft
+multiple_choice,vocab,hiragana_reading_word,つくえ,အောက်ပါ ဟိရဂန စကားလုံး၏ မှန်ကန်သော ဖတ်နည်းကို ရွေးပါ။,tsukue|sukue|chikuhe|tukuwe,tsukue,つ(tsu) + く(ku) + え(e) = tsukue (စားပွဲ) ဖြစ်သည်။,,draft
+multiple_choice,vocab,hiragana_reading_word,おなまえ,အောက်ပါ ဟိရဂန စကားလုံး၏ မှန်ကန်သော ဖတ်နည်းကို ရွေးပါ။,onamae|onamaye|ahamae|oname,onamae,お(o) + な(na) + ま(ma) + え(e) = onamae (နာမည်) ဖြစ်သည်။,,draft

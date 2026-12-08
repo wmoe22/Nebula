@@ -1,0 +1,446 @@
+{
+  "book": "learn2",
+  "lesson": 11,
+  "source_chunks": [
+    "batch6.md"
+  ],
+  "function": "Share personal wishes, mention sample activities without listing everything, recount life experiences, and give open-ended noun examples.",
+  "grammar": [
+    {
+      "pattern": "Verb ます-stem + たいです",
+      "use": "States the speaker's wish or asks the listener's wish to perform an action, inflecting like an i-adjective.",
+      "tag": "desire_verb_stem_tai",
+      "prerequisites": [
+        "verb_masu_form",
+        "adjectives_present"
+      ],
+      "common_confusions": [
+        "Using 〜たい directly for a third person's wishes",
+        "Conjugating 〜たい as a na-adjective instead of an i-adjective"
+      ]
+    },
+    {
+      "pattern": "Verb た-form + り、Verb た-form + りする",
+      "use": "Presents two or more sample actions in no fixed sequence while placing overall tense and negation on する.",
+      "tag": "representative_actions_tari_suru",
+      "prerequisites": [
+        "short_forms_past_plain"
+      ],
+      "common_confusions": [
+        "Conjugating the 〜たり verbs themselves for tense instead of the final する",
+        "Attaching 〜たり to the dictionary form instead of the plain past base"
+      ]
+    },
+    {
+      "pattern": "Verb た-form + ことがある",
+      "use": "Reports whether someone has ever experienced an activity at least once in their life.",
+      "tag": "past_experience_ta_koto_ga_aru",
+      "prerequisites": [
+        "short_forms_past_plain"
+      ],
+      "common_confusions": [
+        "Using 〜たことがある for a specific recent event like yesterday",
+        "Combining the negative 〜ない form with ことがある instead of ことがありません"
+      ]
+    },
+    {
+      "pattern": "Noun1 や Noun2 （など）",
+      "use": "Lists representative nouns as an open-ended sample rather than a complete inventory.",
+      "tag": "particle_ya_non_exhaustive_list",
+      "prerequisites": [
+        "noun_copula_affirmative"
+      ],
+      "common_confusions": [
+        "Using や when every single item in a closed set is meant",
+        "Mixing と and や inside the same noun list"
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "ja": "お菓子",
+      "reading": "おかし",
+      "my": "မုန့်ပဲသရေစာ",
+      "pos": "noun"
+    },
+    {
+      "ja": "お正月",
+      "reading": "おしょうがつ",
+      "my": "ဂျပန်နှစ်သစ်ကူးပွဲတော်",
+      "pos": "noun"
+    },
+    {
+      "ja": "男の子",
+      "reading": "おとこのこ",
+      "my": "ယောက်ျားလေး",
+      "pos": "noun"
+    },
+    {
+      "ja": "おもちゃ",
+      "reading": "おもちゃ",
+      "my": "ကစားစရာအရုပ်",
+      "pos": "noun"
+    },
+    {
+      "ja": "温泉",
+      "reading": "おんせん",
+      "my": "ရေပူစမ်း",
+      "pos": "noun"
+    },
+    {
+      "ja": "女の子",
+      "reading": "おんなのこ",
+      "my": "မိန်းကလေး",
+      "pos": "noun"
+    },
+    {
+      "ja": "外国",
+      "reading": "がいこく",
+      "my": "နိုင်ငံခြား",
+      "pos": "noun"
+    },
+    {
+      "ja": "歌手",
+      "reading": "かしゅ",
+      "my": "အဆိုတော်",
+      "pos": "noun"
+    },
+    {
+      "ja": "キャンプ",
+      "reading": "キャンプ",
+      "my": "စခန်းချခရီးထွက်ခြင်း",
+      "pos": "noun"
+    },
+    {
+      "ja": "こちら",
+      "reading": "こちら",
+      "my": "ဒီဘက် / ဒီပုဂ္ဂိုလ် (ယဉ်ကျေးသောအသုံး)",
+      "pos": "noun"
+    },
+    {
+      "ja": "今学期",
+      "reading": "こんがっき",
+      "my": "ဒီစာသင်နှစ်ဝက်",
+      "pos": "noun"
+    },
+    {
+      "ja": "社長",
+      "reading": "しゃちょう",
+      "my": "ကုမ္ပဏီဥက္ကဋ္ဌ",
+      "pos": "noun"
+    },
+    {
+      "ja": "授業",
+      "reading": "じゅぎょう",
+      "my": "အတန်း / သင်ခန်းစာ",
+      "pos": "noun"
+    },
+    {
+      "ja": "将来",
+      "reading": "しょうらい",
+      "my": "အနာဂတ်",
+      "pos": "noun"
+    },
+    {
+      "ja": "神社",
+      "reading": "じんじゃ",
+      "my": "ရှင်တိုနတ်ကွန်း",
+      "pos": "noun"
+    },
+    {
+      "ja": "つり",
+      "reading": "つり",
+      "my": "ငါးမျှားခြင်း",
+      "pos": "noun"
+    },
+    {
+      "ja": "ドライブ",
+      "reading": "ドライブ",
+      "my": "ကားမောင်းအပျော်ခရီးထွက်ခြင်း",
+      "pos": "noun"
+    },
+    {
+      "ja": "ビール",
+      "reading": "ビール",
+      "my": "ဘီယာ",
+      "pos": "noun"
+    },
+    {
+      "ja": "美術館",
+      "reading": "びじゅつかん",
+      "my": "အနုပညာပြတိုက်",
+      "pos": "noun"
+    },
+    {
+      "ja": "ホストファミリー",
+      "reading": "ホストファミリー",
+      "my": "အိမ်ရှင်မိသားစု",
+      "pos": "noun"
+    },
+    {
+      "ja": "湖",
+      "reading": "みずうみ",
+      "my": "ရေကန်",
+      "pos": "noun"
+    },
+    {
+      "ja": "山",
+      "reading": "やま",
+      "my": "တောင်",
+      "pos": "noun"
+    },
+    {
+      "ja": "夢",
+      "reading": "ゆめ",
+      "my": "အိပ်မက် / ရည်မှန်းချက်",
+      "pos": "noun"
+    },
+    {
+      "ja": "ルームメイト",
+      "reading": "ルームメイト",
+      "my": "အခန်းဖော်",
+      "pos": "noun"
+    },
+    {
+      "ja": "嘘をつく",
+      "reading": "うそをつく",
+      "my": "လိမ်ညာပြောသည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "おなかがすく",
+      "reading": "おなかがすく",
+      "my": "ဗိုက်ဆာသည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "飼う",
+      "reading": "かう",
+      "my": "အိမ်မွေးတိရစ္ဆာန်မွေးမြူသည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "サボる",
+      "reading": "サボる",
+      "my": "အတန်းလစ်သည် / အလုပ်ခိုသည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "取る",
+      "reading": "とる",
+      "my": "ယူသည် / ရရှိသည် (အတန်း/ခွင့်ရက်)",
+      "pos": "verb"
+    },
+    {
+      "ja": "習う",
+      "reading": "ならう",
+      "my": "သင်ယူသည် (ဆရာထံမှ \\+ に／から)",
+      "pos": "verb"
+    },
+    {
+      "ja": "登る",
+      "reading": "のぼる",
+      "my": "တက်သည် (တောင် \\+ に)",
+      "pos": "verb"
+    },
+    {
+      "ja": "働く",
+      "reading": "はたらく",
+      "my": "အလုပ်လုပ်သည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "疲れる",
+      "reading": "つかれる",
+      "my": "ပင်ပန်းနွမ်းနယ်သည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "やめる",
+      "reading": "やめる",
+      "my": "ရပ်နားသည် / အလုပ်ထွက်သည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "けんかする",
+      "reading": "けんかする",
+      "my": "ရန်ဖြစ်သည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "紹介する",
+      "reading": "しょうかいする",
+      "my": "မိတ်ဆက်ပေးသည် (〜に 〜を)",
+      "pos": "verb"
+    },
+    {
+      "ja": "ダイエットする",
+      "reading": "ダイエットする",
+      "my": "ဝိတ်လျှော့သည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "遅刻する",
+      "reading": "ちこくする",
+      "my": "နောက်ကျသည် (အတန်း/အလုပ်)",
+      "pos": "verb"
+    },
+    {
+      "ja": "留学する",
+      "reading": "りゅうがくする",
+      "my": "နိုင်ငံခြားပညာတော်သင်သွားသည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "出身",
+      "reading": "しゅっしん",
+      "my": "ဇာတိမြေ / မွေးရပ်မြေ",
+      "pos": "noun"
+    },
+    {
+      "ja": "久しぶり",
+      "reading": "ひさしぶり",
+      "my": "မတွေ့ရတာကြာပြီနော်",
+      "pos": "other"
+    },
+    {
+      "ja": "まあまあ",
+      "reading": "まあまあ",
+      "my": "မဆိုးပါဘူး / အသင့်အတင့်ပါပဲ",
+      "pos": "other"
+    },
+    {
+      "ja": "もっと",
+      "reading": "もっと",
+      "my": "ပိုပြီးတော့",
+      "pos": "other"
+    }
+  ],
+  "kanji": [
+    {
+      "char": "手",
+      "readings": [
+        "て"
+      ]
+    },
+    {
+      "char": "紙",
+      "readings": [
+        "かみ"
+      ]
+    },
+    {
+      "char": "好",
+      "readings": [
+        "すき"
+      ]
+    },
+    {
+      "char": "近",
+      "readings": [
+        "ちかい"
+      ]
+    },
+    {
+      "char": "明",
+      "readings": [
+        "あかるい"
+      ]
+    },
+    {
+      "char": "病",
+      "readings": [
+        "びょう"
+      ]
+    },
+    {
+      "char": "院",
+      "readings": [
+        "いん"
+      ]
+    },
+    {
+      "char": "映",
+      "readings": [
+        "えい"
+      ]
+    },
+    {
+      "char": "画",
+      "readings": [
+        "が"
+      ]
+    },
+    {
+      "char": "歌",
+      "readings": [
+        "うた／うたう"
+      ]
+    },
+    {
+      "char": "市",
+      "readings": [
+        "し"
+      ]
+    },
+    {
+      "char": "所",
+      "readings": [
+        "ところ"
+      ]
+    },
+    {
+      "char": "勉",
+      "readings": [
+        "べん"
+      ]
+    },
+    {
+      "char": "強",
+      "readings": [
+        "きょう／つよい"
+      ]
+    },
+    {
+      "char": "有",
+      "readings": [
+        "ゆう"
+      ]
+    },
+    {
+      "char": "旅",
+      "readings": [
+        "りょ"
+      ]
+    }
+  ],
+  "burmese_terms": [
+    {
+      "concept": "願望表現「〜たい」",
+      "term_my": "ဆန္ဒပြပုံစံ (Desiderative Form 〜たい)"
+    },
+    {
+      "concept": "列挙表現「〜たり〜たりする」",
+      "term_my": "ဥပမာပြလုပ်ဆောင်ချက်ပုံစံ (Representative Action Pattern 〜たり〜たりする)"
+    },
+    {
+      "concept": "経験表現「〜たことがある」",
+      "term_my": "အတွေ့အကြုံပြပုံစံ (Experiential Aspect 〜たことがある)"
+    },
+    {
+      "concept": "Exhaustive Particle や)** — 例示の並立助詞「や」",
+      "term_my": "မပြည့်စုံသောစာရင်းပြဝါစင်္ဂ (Non"
+    }
+  ],
+  "teaching_approach": "Using post-holiday reflections as context, this chapter pairs desiderative 〜たい with two plain-past constructions for sampling activities and recounting life experiences, alongside non-exhaustive noun listing.",
+  "burmese_difficulty_notes": [
+    "Limiting 〜たい to first-person statements and second-person questions rather than third-person desires",
+    "Placing sentence tense and polarity strictly on the closing する of 〜たり〜たりする",
+    "Reserving 〜たことがある for lifetime experiences while keeping specific dated events in simple past",
+    "Marking mountain climbing destinations with に for 登る instead of を",
+    "Connecting 〜たい and 〜たことがある directly to Burmese ချင်တယ် and ဖူးတယ်"
+  ],
+  "beyond_n5": [],
+  "confidence": "high",
+  "notes": "Lesson 11 extracted with 4 grammar points, 43 vocabulary items, 16 kanji, and 4 Burmese terms."
+}

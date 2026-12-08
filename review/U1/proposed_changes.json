@@ -1,0 +1,118 @@
+[
+  {
+    "target_file": "content/U1/U1_L01.json",
+    "target_field": "dialogue[2]",
+    "old_value": {
+      "speaker": "Satou",
+      "ja": "わたしは せんせいです。",
+      "reading": "わたしは せんせいです。",
+      "my": "ကျွန်မက ဆရာမပါ။"
+    },
+    "new_value": {
+      "speaker": "Satou",
+      "ja": "わたしは 日本人(にほんじん)です。",
+      "reading": "わたしは にほんじんです。",
+      "my": "ကျွန်မက ဂျပန်လူမျိုးပါ။"
+    },
+    "reason": "Eliminates contradiction with U1_L01 grammar[0].explanation_my, which states not to use せんせい for one's own occupation.",
+    "severity": "MAJOR",
+    "confidence": "high"
+  },
+  {
+    "target_file": "content/U1/U1_L01.json",
+    "target_field": "grammar[0].common_mistakes[0].why",
+    "old_value": "အကြောင်းအရာပြ အမှုန် 「は」 ကို အမြဲ 「wa」 ဟု ဖတ်ရသည်။",
+    "new_value": "အကြောင်းအရာပြ ဝိဘတ် 「は」 ကို အမြဲ 「wa」 ဟု ဖတ်ရသည်။",
+    "reason": "Standardizes particle terminology from အမှုန် to ဝိဘတ် per PHASE_1_2_SCHEMA_AND_STYLE_LOCK.md.",
+    "severity": "MINOR",
+    "confidence": "high"
+  },
+  {
+    "target_file": "content/U1/U1_L01.json",
+    "target_field": "exam_note",
+    "old_value": "JLPT N5 တွင် 「は」 အမှုန်ကို 「wa」 ဟု ဖတ်ခြင်းနှင့် မိမိနာမည်၌ 「〜さん」 မထည့်ရခြင်းတို့ကို အခြေခံစာဖတ်/နားထောင်မှုတွင် စစ်ဆေးလေ့ရှိသည်။",
+    "new_value": "JLPT N5 တွင် 「は」 ဝိဘတ်ကို 「wa」 ဟု ဖတ်ခြင်းနှင့် မိမိနာမည်၌ 「〜さん」 မထည့်ရခြင်းတို့ကို အခြေခံစာဖတ်/နားထောင်မှုတွင် စစ်ဆေးလေ့ရှိသည်။",
+    "reason": "Standardizes particle terminology from အမှုန် to ဝိဘတ်.",
+    "severity": "MINOR",
+    "confidence": "high"
+  },
+  {
+    "target_file": "content/U1/U1_L02.json",
+    "target_field": "vocab[7].example",
+    "old_value": {
+      "ja": "コーヒーは いいえ、けっこうです。",
+      "reading": "コーヒーは いいえ、けっこうです。",
+      "my": "ကော်ဖီကတော့ ဟင့်အင်း၊ တော်ပါပြီ။"
+    },
+    "new_value": {
+      "ja": "いいえ、けっこうです。",
+      "reading": "いいえ、けっこうです。",
+      "my": "ဟင့်အင်း၊ တော်ပါပြီ။"
+    },
+    "reason": "Removes unnatural topic-plus-refusal mashup コーヒーは いいえ、けっこうです。.",
+    "severity": "MAJOR",
+    "confidence": "high"
+  },
+  {
+    "target_file": "content/U1/U1_L02.json",
+    "target_field": "dialogue[2..3]",
+    "old_value": [
+      {
+        "speaker": "Hla",
+        "ja": "わたしは フラです。学生(がくせい)です。やまださんは きょうしですか。",
+        "reading": "わたしは フラです。がくせいです。やまださんは きょうしですか。",
+        "my": "ကျွန်တော်က ဖလာပါ။ ကျောင်းသားပါ။ ယာမာဒါက ကျောင်းဆရာလား။"
+      },
+      {
+        "speaker": "Yamada",
+        "ja": "いいえ、きょうしじゃありません。けんきゅうしゃです。",
+        "reading": "いいえ、きょうしじゃありません。けんきゅうしゃです。",
+        "my": "ဟင့်အင်း၊ ကျောင်းဆရာ မဟုတ်ပါဘူး။ သုတေသနပညာရှင်ပါ။"
+      }
+    ],
+    "new_value": [
+      {
+        "speaker": "Hla",
+        "ja": "わたしは フラです。学生(がくせい)です。やまださんは 会社(かいしゃ)いんですか。",
+        "reading": "わたしは フラです。がくせいです。やまださんは かいしゃいんですか。",
+        "my": "ကျွန်တော်က ဖလာပါ။ ကျောင်းသားပါ။ ယာမာဒါက ကုမ္ပဏီဝန်ထမ်းလား။"
+      },
+      {
+        "speaker": "Yamada",
+        "ja": "いいえ、会社(かいしゃ)いんじゃありません。けんきゅうしゃです。",
+        "reading": "いいえ、かいしゃいんじゃありません。けんきゅうしゃです。",
+        "my": "ဟင့်အင်း၊ ကုမ္ပဏီဝန်ထမ်း မဟုတ်ပါဘူး။ သုတေသနပညာရှင်ပါ။"
+      }
+    ],
+    "reason": "Avoids addressing a listener directly with きょうし (which is unnatural compared to せんせい or asking about 会社いん).",
+    "severity": "MAJOR",
+    "confidence": "high"
+  },
+  {
+    "target_file": "content/U1/U1_L02.json",
+    "target_field": "grammar[0].common_mistakes[0].why",
+    "old_value": "「では」 ထဲမှ 「は」 သည် အမှုန်ဖြစ်၍ 「wa」 ဟု ဖတ်ရသည်။",
+    "new_value": "「では」 ထဲမှ 「は」 သည် ဝိဘတ်ဖြစ်၍ 「wa」 ဟု ဖတ်ရသည်။",
+    "reason": "Standardizes particle terminology from အမှုန် to ဝိဘတ်.",
+    "severity": "MINOR",
+    "confidence": "high"
+  },
+  {
+    "target_file": "content/U1/U1_L04.json",
+    "target_field": "grammar[0].explanation_my",
+    "old_value": "ဂျပန်ဝါကျတည်ဆောက်ပုံသည် အင်္ဂလိပ် (SVO) နှင့် မတူဘဲ မြန်မာစကားကဲ့သို့ SOV (Subject - Object - Verb/Predicate) ဖြစ်သည်။ အဓိကကြိယာ သို့မဟုတ် 「です / じゃありません」 သည် အမြဲ ဝါကျအဆုံး၌သာ နေရာယူသည်။ အမှုန် (は, の, も, か) များသည် မိမိတွဲဆက်သော နာမ်၏ နောက်မှသာ လိုက်ရသည်။",
+    "new_value": "ဂျပန်ဝါကျတည်ဆောက်ပုံသည် အင်္ဂလိပ် (SVO) နှင့် မတူဘဲ မြန်မာစကားကဲ့သို့ SOV (Subject - Object - Verb/Predicate) ဖြစ်သည်။ အဓိကကြိယာ သို့မဟုတ် 「です / じゃありません」 သည် အမြဲ ဝါကျအဆုံး၌သာ နေရာယူသည်။ ဝိဘတ် (は, の, も, か) များသည် မိမိတွဲဆက်သော နာမ်၏ နောက်မှသာ လိုက်ရသည်။",
+    "reason": "Standardizes particle terminology from အမှုန် to ဝိဘတ်.",
+    "severity": "MINOR",
+    "confidence": "high"
+  },
+  {
+    "target_file": "content/U1/U1_L04.json",
+    "target_field": "grammar[1].common_mistakes[1].wrong",
+    "old_value": "いいえ、違います/じゃありませんね。(တစ်ဖက်သားကို ပြင်ပေးချိန်တွင်)",
+    "new_value": "いいえ、ちがいます/じゃありませんね。(တစ်ဖက်သားကို ပြင်ပေးချိန်တွင်)",
+    "reason": "Replaces untaught bare kanji 違 with hiragana ちがいます.",
+    "severity": "MINOR",
+    "confidence": "high"
+  }
+]

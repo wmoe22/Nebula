@@ -1,0 +1,72 @@
+[
+  {
+    "target_file": "content/U3/U3_L02.json",
+    "target_field": "vocab[0].example",
+    "old_value": {
+      "ja": "一月(いちがつ) 一日(ついたち)は さくらですか。",
+      "reading": "いちがつ ついたちは さくらですか。",
+      "my": "ဇန်နဝါရီ ၁ ရက်နေ့က ချယ်ရီပန်းလား။"
+    },
+    "new_value": {
+      "ja": "一月(いちがつ) 一日(ついたち)は 休(やす)みです。",
+      "reading": "いちがつ ついたちは やすみです。",
+      "my": "ဇန်နဝါရီ ၁ ရက်နေ့က အားလပ်ရက်ပါ။"
+    },
+    "reason": "Replaces unnatural/off-season 'Is January 1st cherry blossoms?' with natural holiday sentence.",
+    "severity": "MAJOR",
+    "confidence": "high"
+  },
+  {
+    "target_file": "content/U3/U3_L02.json",
+    "target_field": "vocab[7].example",
+    "old_value": {
+      "ja": "八月(はちがつ) 八日(ようか)は 病院(びょういん)じゃありません。",
+      "reading": "はちがつ ようかは びょういんじゃありません。",
+      "my": "ဩဂုတ်လ ၈ ရက်နေ့က ဆေးရုံမဟုတ်ပါဘူး။"
+    },
+    "new_value": {
+      "ja": "八月(はちがつ) 八日(ようか)は パーティーじゃありません。",
+      "reading": "はちがつ ようかは パーティーじゃありません。",
+      "my": "ဩဂုတ်လ ၈ ရက်နေ့က ပါတီပွဲ မဟုတ်ပါဘူး။"
+    },
+    "reason": "Replaces unnatural 'August 8th is not a hospital' with natural event negation.",
+    "severity": "MAJOR",
+    "confidence": "high"
+  },
+  {
+    "target_file": "content/U3/U3_L05.json",
+    "target_field": "dialogue[0].ja",
+    "old_value": "やまもとさん、きょうは何(なん)で 大学(だいがく)へ 来(き)ましたか。",
+    "new_value": "やまもとさん、きょうは 何(なん)で 大学(だいがく)へ 来(き)ましたか。",
+    "reason": "Adds space after きょうは to match U3_L05.md and keep word-spacing consistent.",
+    "severity": "MINOR",
+    "confidence": "high"
+  },
+  {
+    "target_file": "content/U3/U3_L04.json",
+    "target_field": "grammar[0].memory_hook",
+    "old_value": "နာရီ/ရက်စွဲ အတိအကျ = 「に」 ထည့်၊ 「きょう・あした・毎日・いつ」 = 「に」 မထည့်။",
+    "new_value": "နာရီ/ရက်စွဲ အတိအကျ = 「に」 ထည့်၊ 「きょう・あした・毎日(まいにち)・いつ」 = 「に」 မထည့်။",
+    "reason": "Adds furigana to 毎日 in memory_hook.",
+    "severity": "MINOR",
+    "confidence": "high"
+  },
+  {
+    "target_file": "content/U3/U3_L05.json",
+    "target_field": "grammar[0].memory_hook",
+    "old_value": "行きます・来ます・帰ります ရှေ့မှာ နေရာ + 「へ (e)」 ထည့်ပါ။",
+    "new_value": "行(い)きます・来(き)ます・帰(かえ)ります ရှေ့မှာ နေရာ + 「へ (e)」 ထည့်ပါ။",
+    "reason": "Adds furigana to 行きます, 来ます, 帰ります in memory_hook.",
+    "severity": "MINOR",
+    "confidence": "high"
+  },
+  {
+    "target_file": "content/U3/U3_L06.json",
+    "target_field": "grammar[0].memory_hook",
+    "old_value": "လူ + 「と」 (အတူ) / တစ်ယောက်တည်း = 「一人で」။",
+    "new_value": "လူ + 「と」 (အတူ) / တစ်ယောက်တည်း = 「一人(ひとり)で」။",
+    "reason": "Adds furigana to 一人 in memory_hook.",
+    "severity": "MINOR",
+    "confidence": "high"
+  }
+]

@@ -1,0 +1,294 @@
+{
+  "unit_id": "U2",
+  "lesson_id": "U2_L03",
+  "title_ja": "ここ・そこ・あそこ",
+  "title_my": "ဒီနေရာ၊ အဲဒီနေရာ၊ ဟိုနေရာ",
+  "can_do": {
+    "en": "State where people, rooms, and facilities are located.",
+    "my": "ここ・そこ・あそこ ကိုသုံး၍ လူ၊ အခန်းနှင့် နေရာဌာနများ၏ တည်နေရာကို ပြောဆိုနိုင်မည်။"
+  },
+  "vocab": [
+    {
+      "theme": "Place Demonstratives",
+      "ja": "ここ",
+      "kanji": null,
+      "reading": "ここ",
+      "my": "ဒီနေရာ",
+      "pos": "noun",
+      "example": {
+        "ja": "ここは 大学(だいがく)の ロビーです。",
+        "reading": "ここは だいがくの ロビーです。",
+        "my": "ဒီနေရာက တက္ကသိုလ်ရဲ့ နားနေခန်းပါ။"
+      },
+      "confidence": "high"
+    },
+    {
+      "theme": "Place Demonstratives",
+      "ja": "そこ",
+      "kanji": null,
+      "reading": "そこ",
+      "my": "အဲဒီနေရာ",
+      "pos": "noun",
+      "example": {
+        "ja": "そこは うけつけですか。",
+        "reading": "そこは うけつけですか。",
+        "my": "အဲဒီနေရာက ဧည့်ကြိုကောင်တာလား။"
+      },
+      "confidence": "high"
+    },
+    {
+      "theme": "Place Demonstratives",
+      "ja": "あそこ",
+      "kanji": null,
+      "reading": "あそこ",
+      "my": "ဟိုနေရာ",
+      "pos": "noun",
+      "example": {
+        "ja": "あそこは 食(しょく)どうですよ。",
+        "reading": "あそこは しょくどうですよ。",
+        "my": "ဟိုနေရာက ထမင်းစားဆောင်ပါဗျ။"
+      },
+      "confidence": "high"
+    },
+    {
+      "theme": "Rooms & Facilities",
+      "ja": "教室",
+      "kanji": "教室",
+      "reading": "きょうしつ",
+      "my": "စာသင်ခန်း",
+      "pos": "noun",
+      "example": {
+        "ja": "きょうしつは ここじゃありません。",
+        "reading": "きょうしつは ここじゃありません。",
+        "my": "စာသင်ခန်းက ဒီနေရာ မဟုတ်ပါဘူး။"
+      },
+      "confidence": "high",
+      "review_note": "Kanji 教 and 室 are not in cumulative U0-U2_L03 kanji, so example uses hiragana きょうしつ."
+    },
+    {
+      "theme": "Rooms & Facilities",
+      "ja": "食堂",
+      "kanji": "食堂",
+      "reading": "しょくどう",
+      "my": "ထမင်းစားဆောင် / ကန်တင်း",
+      "pos": "noun",
+      "example": {
+        "ja": "食(しょく)どうは あそこです。",
+        "reading": "しょくどうは あそこです。",
+        "my": "ထမင်းစားဆောင်က ဟိုနေရာပါ။"
+      },
+      "confidence": "high",
+      "review_note": "Kanji 堂 is not in cumulative U0-U2_L03 kanji, so example writes 食(しょく)どう."
+    },
+    {
+      "theme": "Rooms & Facilities",
+      "ja": "事務所",
+      "kanji": "事務所",
+      "reading": "じむしょ",
+      "my": "ရုံးခန်း",
+      "pos": "noun",
+      "example": {
+        "ja": "じむしょは そこです。",
+        "reading": "じむしょは そこです。",
+        "my": "ရုံးခန်းက အဲဒီနေရာပါ။"
+      },
+      "confidence": "high",
+      "review_note": "Kanji 事, 務, 所 are not in cumulative U0-U2_L03 kanji, so example uses hiragana じむしょ."
+    },
+    {
+      "theme": "Rooms & Facilities",
+      "ja": "会議室",
+      "kanji": "会議室",
+      "reading": "かいぎしつ",
+      "my": "အစည်းအဝေးခန်း",
+      "pos": "noun",
+      "example": {
+        "ja": "会(かい)ぎしつは あそこですか。",
+        "reading": "かいぎしつは あそこですか。",
+        "my": "အစည်းအဝေးခန်းက ဟိုနေရာလား။"
+      },
+      "confidence": "high",
+      "review_note": "Kanji 議 and 室 are not in cumulative U0-U2_L03 kanji, so example writes 会(かい)ぎしつ."
+    },
+    {
+      "theme": "Rooms & Facilities",
+      "ja": "受付",
+      "kanji": "受付",
+      "reading": "うけつけ",
+      "my": "ဧည့်ကြိုကောင်တာ",
+      "pos": "noun",
+      "example": {
+        "ja": "たなかさんは うけつけです。",
+        "reading": "たなかさんは うけつけです。",
+        "my": "တာနာကာက ဧည့်ကြိုကောင်တာမှာပါ။"
+      },
+      "confidence": "high",
+      "review_note": "Kanji 受 and 付 are not in cumulative U0-U2_L03 kanji, so example uses hiragana うけつけ."
+    },
+    {
+      "theme": "Rooms & Facilities",
+      "ja": "ロビー",
+      "kanji": null,
+      "reading": "ロビー",
+      "my": "နားနေခန်း",
+      "pos": "noun",
+      "example": {
+        "ja": "ホテルの ロビーは あそこですよ。",
+        "reading": "ホテルの ロビーは あそこですよ。",
+        "my": "ဟိုတယ်ရဲ့ နားနေခန်းက ဟိုနေရာပါဗျ။"
+      },
+      "confidence": "high"
+    },
+    {
+      "theme": "Rooms & Facilities",
+      "ja": "部屋",
+      "kanji": "部屋",
+      "reading": "へや",
+      "my": "အခန်း",
+      "pos": "noun",
+      "example": {
+        "ja": "アウンさんの 部(へ)屋(や)は ここですか。",
+        "reading": "アウンさんの へやは ここですか。",
+        "my": "အောင်ရဲ့ အခန်းက ဒီနေရာလား။"
+      },
+      "confidence": "high"
+    }
+  ],
+  "grammar": [
+    {
+      "tag": "demonstrative_places_koko_soko_asoko",
+      "pattern": "ここ / そこ / あそこ は Place です",
+      "explanation_my": "「ここ」 (ဒီနေရာ) သည် ပြောသူရှိနေသော နေရာ၊ 「そこ」 (အဲဒီနေရာ) သည် နားထောင်သူရှိနေသော နေရာ၊ 「あそこ」 (ဟိုနေရာ) သည် နှစ်ဦးစလုံးနှင့် ဝေးသောနေရာကို ညွှန်ပြသည်။ 「これ・それ・あれ」 ကို အရာဝတ္ထုအတွက်သုံးပြီး 「ここ・そこ・あそこ」 ကို နေရာအတွက်သာ သုံးရသည်။",
+      "examples": [
+        {
+          "ja": "ここは きょうしつです。",
+          "reading": "ここは きょうしつです。",
+          "my": "ဒီနေရာက စာသင်ခန်းပါ။"
+        },
+        {
+          "ja": "そこは 会(かい)ぎしつですか。",
+          "reading": "そこは かいぎしつですか。",
+          "my": "အဲဒီနေရာက အစည်းအဝေးခန်းလား။"
+        },
+        {
+          "ja": "あそこは 病院(びょういん)です。",
+          "reading": "あそこは びょういんです。",
+          "my": "ဟိုနေရာက ဆေးရုံပါ။"
+        },
+        {
+          "ja": "ここは じむしょじゃありません。",
+          "reading": "ここは じむしょじゃありません。",
+          "my": "ဒီနေရာက ရုံးခန်း မဟုတ်ပါဘူး။"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "ここは かばんです。(အရာဝတ္ထုကို နေရာစကားလုံးဖြင့် ပြောခြင်း)",
+          "right": "これは かばんです。",
+          "why": "အရာဝတ္ထုအတွက် 「これ」 ကိုသုံးပြီး နေရာအတွက်သာ 「ここ」 ကို သုံးရသည်။"
+        },
+        {
+          "wrong": "ここ 部(へ)屋(や)は ひろいです。",
+          "right": "この 部(へ)屋(や)は … / ここが 部(へ)屋(や)です。",
+          "why": "「ここ・そこ・あそこ」 နောက်တွင် နာမ်တိုက်ရိုက်တွဲ၍ မရပါ။"
+        }
+      ],
+      "memory_hook": "ကိုယ့်နေရာ = ここ၊ သူ့နေရာ = そこ၊ ဝေးနေရာ = あそこ။",
+      "confidence": "high"
+    },
+    {
+      "tag": "location_copula_noun_wa_place_desu",
+      "pattern": "Noun は Place です",
+      "explanation_my": "လူ သို့မဟုတ် နေရာ/အဆောက်အအုံတစ်ခု ဘယ်နေရာမှာ ရှိကြောင်း ပြောလိုလျှင် 「Noun は Place です」 ပုံစံကို သုံးနိုင်သည်။ (ဥပမာ トイレは あそこです = အိမ်သာက ဟိုနေရာမှာပါ)။ နေရာကို အထူးပြု 「に」 မထည့်ဘဲ 「です」 ဖြင့် ရိုးရိုးတန်းတန်း ပြောနိုင်သည်။",
+      "examples": [
+        {
+          "ja": "トイレは あそこです。",
+          "reading": "トイレは あそこです。",
+          "my": "အိမ်သာက ဟိုနေရာမှာပါ။"
+        },
+        {
+          "ja": "さとうさんは じむしょですよ。",
+          "reading": "さとうさんは じむしょですよ。",
+          "my": "ဆာတိုက ရုံးခန်းမှာပါ။"
+        },
+        {
+          "ja": "クラスは ここじゃありません。",
+          "reading": "クラスは ここじゃありません。",
+          "my": "အတန်းက ဒီနေရာမှာ မဟုတ်ပါဘူး။"
+        },
+        {
+          "ja": "本屋(ほんや)は そこですか。",
+          "reading": "ほんやは そこですか。",
+          "my": "စာအုပ်ဆိုင်က အဲဒီနေရာမှာလား။"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "あそこは さとうさんです。",
+          "right": "さとうさんは あそこです。",
+          "why": "လူ (သို့) နေရာကို Topic (は) အဖြစ် ရှေ့မှာထားပြီး တည်နေရာ (ここ/そこ/あそこ) ကို နောက်မှာထားရသည်။"
+        }
+      ],
+      "memory_hook": "ဘယ်သူ/ဘာ (は) + ဘယ်နေရာ (ここ/そこ/あそこ) + です။",
+      "confidence": "high"
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Wai",
+      "ja": "すずきさん、ここは 会(かい)ぎしつですか。",
+      "reading": "すずきさん、ここは かいぎしつですか。",
+      "my": "ဆူဇူကီး၊ ဒီနေရာက အစည်းအဝေးခန်းလား။"
+    },
+    {
+      "speaker": "Suzuki",
+      "ja": "いいえ、ここは きょうしつですよ。会(かい)ぎしつは そこです。",
+      "reading": "いいえ、ここは きょうしつですよ。かいぎしつは そこです。",
+      "my": "ဟင့်အင်း၊ ဒီနေရာက စာသင်ခန်းပါ။ အစည်းအဝေးခန်းက အဲဒီနေရာပါ။"
+    },
+    {
+      "speaker": "Wai",
+      "ja": "そうですか。おてあらいも そこですか。",
+      "reading": "そうですか。おてあらいも そこですか。",
+      "my": "ဟုတ်လား။ သန့်စင်ခန်းလည်း အဲဒီနေရာမှာလား။"
+    },
+    {
+      "speaker": "Suzuki",
+      "ja": "いいえ、おてあらいは あそこですよ。",
+      "reading": "いいえ、おてあらいは あそこですよ。",
+      "my": "ဟင့်အင်း၊ သန့်စင်ခန်းက ဟိုနေရာမှာပါဗျ။"
+    }
+  ],
+  "exam_note": "JLPT N5 တွင် 「これ/それ/あれ」 (အရာဝတ္ထု) နှင့် 「ここ/そこ/あそこ」 (နေရာ) ကို ရောထွေးအောင် မေးလေ့ရှိသည်။",
+  "review_hooks": {
+    "grammar_tags": [
+      "demonstrative_pronouns_kore_sore_are",
+      "inclusive_particle_mo",
+      "noun_copula_negative",
+      "question_particle_ka"
+    ],
+    "vocab": [
+      "大学",
+      "病院",
+      "ホテル",
+      "本屋",
+      "トイレ（おてあらい）",
+      "クラス",
+      "そう"
+    ],
+    "note": "Revisits U0-U2_L02 place nouns and particles (は, も, か) with place demonstratives."
+  },
+  "quality": {
+    "overall_confidence": "high",
+    "assumptions": [
+      "U2_L03.kanji adds 食, 部 (cumulative 28 kanji). Untaught kanji 教, 室, 堂, 事, 務, 所, 議, 受, 付 are written in kana."
+    ],
+    "uncertain_items": [],
+    "for_japanese_speaker": [
+      "Verify naturalness of the 4-line building tour dialogue."
+    ],
+    "for_burmese_reader": [
+      "Review Burmese explanations for ここ/そこ/あそこ and Noun は Place です."
+    ]
+  }
+}

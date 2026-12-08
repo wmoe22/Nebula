@@ -1,0 +1,331 @@
+{
+  "unit_id": "U2",
+  "lesson_id": "U2_L01",
+  "title_ja": "これ・それ・あれ",
+  "title_my": "ဒါ၊ အဲဒါ၊ ဟိုဟာ ညွှန်ပြနာမ်စားများ",
+  "can_do": {
+    "en": "Identify everyday objects near the speaker, listener, or away from both.",
+    "my": "ပြောသူအနီး၊ နားထောင်သူအနီးနှင့် နှစ်ဦးစလုံးနှင့်ဝေးရာရှိ အရာဝတ္ထုများကို これ・それ・あれ ဖြင့် ညွှန်ပြပြောဆိုနိုင်မည်။"
+  },
+  "vocab": [
+    {
+      "theme": "Demonstratives",
+      "ja": "これ",
+      "kanji": null,
+      "reading": "これ",
+      "my": "ဒီဟာ (ပြောသူအနီး)",
+      "pos": "noun",
+      "example": {
+        "ja": "これは 本(ほん)です。",
+        "reading": "これは ほんです。",
+        "my": "ဒါက စာအုပ်ပါ။"
+      },
+      "confidence": "high"
+    },
+    {
+      "theme": "Demonstratives",
+      "ja": "それ",
+      "kanji": null,
+      "reading": "それ",
+      "my": "အဲဒါ (နာသူအနီးရှိအရာ)",
+      "pos": "noun",
+      "example": {
+        "ja": "それは じ書(しょ)ですか。",
+        "reading": "それは じしょですか。",
+        "my": "အဲဒါက အဘိဓာန်လား။"
+      },
+      "confidence": "high"
+    },
+    {
+      "theme": "Demonstratives",
+      "ja": "あれ",
+      "kanji": null,
+      "reading": "あれ",
+      "my": "ဟိုဟာ (နှစ်ဦးစလုံးနှင့်ဝေး)",
+      "pos": "noun",
+      "example": {
+        "ja": "あれは かばんです。",
+        "reading": "あれは かばんです。",
+        "my": "ဟိုဟာက အိတ်ပါ။"
+      },
+      "confidence": "high"
+    },
+    {
+      "theme": "Demonstratives",
+      "ja": "どれ",
+      "kanji": null,
+      "reading": "どれ",
+      "my": "ဘယ်ဟာလဲ",
+      "pos": "noun",
+      "example": {
+        "ja": "サトウさんの かさは どれですか。",
+        "reading": "サトウさんの かさは どれですか。",
+        "my": "ဆာတိုရဲ့ ထီးက ဘယ်ဟာလဲ။"
+      },
+      "confidence": "high"
+    },
+    {
+      "theme": "Demonstratives",
+      "ja": "この〜",
+      "kanji": null,
+      "reading": "この〜",
+      "my": "ဒီ〜",
+      "pos": "other",
+      "example": {
+        "ja": "この ノートは わたしのです。",
+        "reading": "この ノートは わたしのです。",
+        "my": "ဒီမှတ်စုစာအုပ်က ကျွန်တော့်ဟာပါ။"
+      },
+      "confidence": "high",
+      "review_note": "この〜 modifies a following noun; full determiner grammar is covered in U2_L02."
+    },
+    {
+      "theme": "Demonstratives",
+      "ja": "その〜",
+      "kanji": null,
+      "reading": "その〜",
+      "my": "အဲဒီ〜",
+      "pos": "other",
+      "example": {
+        "ja": "その カメラは たなかさんのですか。",
+        "reading": "その カメラは たなかさんのですか。",
+        "my": "အဲဒီကင်မရာက တာနာကာရဲ့ဟာလား။"
+      },
+      "confidence": "high",
+      "review_note": "その〜 modifies a following noun; full determiner grammar is covered in U2_L02."
+    },
+    {
+      "theme": "Places & Everyday Objects",
+      "ja": "本屋",
+      "kanji": "本屋",
+      "reading": "ほんや",
+      "my": "စာအုပ်ဆိုင်",
+      "pos": "noun",
+      "example": {
+        "ja": "あれは 本屋(ほんや)ですよ。",
+        "reading": "あれは ほんやですよ。",
+        "my": "ဟိုဟာက စာအုပ်ဆိုင်ပါဗျ။"
+      },
+      "confidence": "high"
+    },
+    {
+      "theme": "Places & Everyday Objects",
+      "ja": "辞書",
+      "kanji": "辞書",
+      "reading": "じしょ",
+      "my": "အဘိဓာန်",
+      "pos": "noun",
+      "example": {
+        "ja": "これは 日本語(にほんご)の じ書(しょ)です。",
+        "reading": "これは にほんごの じしょです。",
+        "my": "ဒါက ဂျပန်စာ အဘိဓာန်ပါ။"
+      },
+      "confidence": "high",
+      "review_note": "Kanji 辞 is not in cumulative U0-U2_L01 kanji, so example writes じ書(しょ)."
+    },
+    {
+      "theme": "Places & Everyday Objects",
+      "ja": "時計",
+      "kanji": "時計",
+      "reading": "とけい",
+      "my": "နာရီ",
+      "pos": "noun",
+      "example": {
+        "ja": "それは アウンさんの 時(と)けいですか。",
+        "reading": "それは アウンさんの とけいですか。",
+        "my": "အဲဒါက အောင်ရဲ့ နာရီလား။"
+      },
+      "confidence": "high",
+      "review_note": "Kanji 計 is not in cumulative U0-U2_L01 kanji, so example writes 時(と)けい."
+    },
+    {
+      "theme": "Countries",
+      "ja": "ドイツ",
+      "kanji": null,
+      "reading": "ドイツ",
+      "my": "ဂျာမနီ",
+      "pos": "noun",
+      "example": {
+        "ja": "マックスさんは ドイツから 来(き)ました。",
+        "reading": "マックスさんは ドイツから きました。",
+        "my": "မက်စ်က ဂျာမနီက လာပါတယ်။"
+      },
+      "confidence": "high"
+    },
+    {
+      "theme": "Countries",
+      "ja": "ブラジル",
+      "kanji": null,
+      "reading": "ブラジル",
+      "my": "ဘရာဇီး",
+      "pos": "noun",
+      "example": {
+        "ja": "ペドロさんは ブラジル人(じん)です。",
+        "reading": "ペドロさんは ブラジルじんです。",
+        "my": "ပီဒရိုက ဘရာဇီးလူမျိုးပါ။"
+      },
+      "confidence": "high"
+    }
+  ],
+  "grammar": [
+    {
+      "tag": "demonstrative_pronouns_kore_sore_are",
+      "pattern": "これ / それ / あれ は Noun です",
+      "explanation_my": "「これ」 (ဒီဟာ) သည် ပြောသူအနီးရှိ အရာဝတ္ထု၊ 「それ」 (အဲဒါ) သည် နားထောင်သူအနီးရှိ အရာဝတ္ထု၊ 「あれ」 (ဟိုဟာ) သည် နှစ်ဦးစလုံးနှင့် ဝေးရာရှိ အရာဝတ္ထုကို ညွှန်ပြသည်။ မြန်မာစာ 「ဒီ/အဲဒီ/ဟို」 ကို နာမ်ရှေ့၌ တိုက်ရိုက်တွဲနိုင်သော်လည်း ဂျပန်တွင် 「これ・それ・あれ」 နောက်၌ နာမ်တိုက်ရိုက်မထည့်ရပါ (နာမ်ထည့်လိုလျှင် 「この・その・あの」 ကို သုံးရသည်)။ ထို့အပြင် လူကို ညွှန်ပြရာတွင် 「これ・あれ」 ကို မသုံးရပါ။",
+      "examples": [
+        {
+          "ja": "これは パソコンです。",
+          "reading": "これは パソコンです。",
+          "my": "ဒါက ကွန်ပျူတာပါ။"
+        },
+        {
+          "ja": "それは ざっしですか。",
+          "reading": "それは ざっしですか。",
+          "my": "အဲဒါက မဂ္ဂဇင်းလား။"
+        },
+        {
+          "ja": "あれは 大学(だいがく)ですよ。",
+          "reading": "あれは だいがくですよ。",
+          "my": "ဟိုဟာက တက္ကသိုလ်ပါဗျ။"
+        },
+        {
+          "ja": "これは えい語(ご)の じ書(しょ)じゃありません。",
+          "reading": "これは えいごの じしょじゃありません。",
+          "my": "ဒါက အင်္ဂလိပ်စာ အဘိဓာန် မဟုတ်ပါဘူး။"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "これ 本(ほん)は わたしのです。",
+          "right": "この 本(ほん)は わたしのです。",
+          "why": "「これ・それ・あれ」 သည် သီးခြားနာမ်စားဖြစ်၍ နောက်မှ နာမ်တိုက်ရိုက် မလိုက်ရပါ။"
+        },
+        {
+          "wrong": "あれは たなかさんです。(လူကို ညွှန်ပြခြင်း)",
+          "right": "あの 人(ひと)は たなかさんです。",
+          "why": "「これ・それ・あれ」 ကို အရာဝတ္ထုနှင့် အဆောက်အအုံများအတွက်သာ သုံးပြီး လူအတွက် 「あの 人(ひと)」 ကို သုံးရသည်။"
+        }
+      ],
+      "memory_hook": "ကိုယ့်နား = これ (ko)၊ သူ့နား = それ (so)၊ ဝေးရာ = あれ (a)။",
+      "confidence": "high"
+    },
+    {
+      "tag": "affirming_denying_noun_predicates",
+      "pattern": "はい、そうです ／ いいえ、そうじゃありません（〜じゃありません）",
+      "explanation_my": "「これは 〜ですか」 ဟူသော မေးခွန်းကို 「ဟုတ်ပါတယ်」 ဟု ဖြေလိုလျှင် 「はい、そうです。」 ဟု ပြောနိုင်သည်။ 「မဟုတ်ပါဘူး」 ဟု ငြင်းလိုလျှင် 「いいえ、そうじゃありません。」 သို့မဟုတ် 「いいえ、〜じゃありません。」 ဟု ဖြေပြီး အမှန်ကို ဆက်ပြောလေ့ရှိသည်။ မြန်မာလို 「ဟင့်အင်း၊ ဟုတ်ပါတယ်」 မရှိသကဲ့သို့ 「いいえ、そうです」 ဟု တွဲမသုံးရပါ။",
+      "examples": [
+        {
+          "ja": "それは でんわですか。はい、そうです。",
+          "reading": "それは でんわですか。はい、そうです。",
+          "my": "အဲဒါက ဖုန်းလား။ ဟုတ်ကဲ့၊ ဟုတ်ပါတယ်။"
+        },
+        {
+          "ja": "これは コーヒーですか。いいえ、そうじゃありません。みずです。",
+          "reading": "これは コーヒーですか。いいえ、そうじゃありません。みずです。",
+          "my": "ဒါက ကော်ဖီလား။ ဟင့်အင်း၊ မဟုတ်ပါဘူး။ ရေပါ။"
+        },
+        {
+          "ja": "あれは ホテルですか。いいえ、ホテルじゃありません。びょういんです。",
+          "reading": "あれは ホテルですか。いいえ、ホテルじゃありません。びょういんです。",
+          "my": "ဟိုဟာက ဟိုတယ်လား။ ဟင့်အင်း၊ ဟိုတယ်မဟုတ်ပါဘူး။ ဆေးရုံပါ။"
+        },
+        {
+          "ja": "その 本(ほん)は リンさんのですか。はい、そうです。",
+          "reading": "その ほんは リンさんのですか。はい、そうです。",
+          "my": "အဲဒီစာအုပ်က မလင်းရဲ့ဟာလား။ ဟုတ်ကဲ့၊ ဟုတ်ပါတယ်။"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "いいえ、そうです。",
+          "right": "いいえ、そうじゃありません。",
+          "why": "「いいえ」 (မဟုတ်) နှင့် 「そうです」 (ဟုတ်တယ်) သည် အဓိပ္ပာယ် ဆန့်ကျင်နေသောကြောင့် တွဲမသုံးရပါ။"
+        },
+        {
+          "wrong": "どれは かぎですか。",
+          "right": "かぎは どれですか。",
+          "why": "「どれ」 ကို မေးခွန်းအဖြစ်သုံးလျှင် Topic (は) နောက်တွင်သာ ထားလေ့ရှိသည်။"
+        }
+      ],
+      "memory_hook": "ဟုတ် = 「はい、そうです。」 / မဟုတ် = 「いいえ、そうじゃありません。」",
+      "confidence": "high"
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Khin",
+      "ja": "ケンジさん、それは 何(なん)ですか。",
+      "reading": "ケンジさん、それは なんですか。",
+      "my": "ကန်ဂျီ၊ အဲဒါ ဘာလဲ။"
+    },
+    {
+      "speaker": "Kenji",
+      "ja": "これですか。日本語(にほんご)の じ書(しょ)ですよ。",
+      "reading": "これですか。にほんごの じしょですよ。",
+      "my": "ဒါလား။ ဂျပန်စာ အဘိဓာန်ပါ။"
+    },
+    {
+      "speaker": "Khin",
+      "ja": "そうですか。あれは 本屋(ほんや)ですか。",
+      "reading": "そうですか。あれは ほんやですか。",
+      "my": "ဟုတ်လား။ ဟိုဟာက စာအုပ်ဆိုင်လား။"
+    },
+    {
+      "speaker": "Kenji",
+      "ja": "いいえ、そうじゃありません。レストランです。",
+      "reading": "いいえ、そうじゃありません。レストランです。",
+      "my": "ဟင့်အင်း၊ မဟုတ်ပါဘူး။ စားသောက်ဆိုင်ပါ။"
+    },
+    {
+      "speaker": "Khin",
+      "ja": "わかりました。ありがとう ございます。",
+      "reading": "わかりました。ありがとう ございます。",
+      "my": "နားလည်ပါပြီ။ ကျေးဇူးတင်ပါတယ်။"
+    }
+  ],
+  "exam_note": "JLPT N5 တွင် 「これ・それ・あれ」 နှင့် 「この・その・あの」 ကို နာမ်ပါမပါ ကြည့်၍ ခွဲခြားဖြေဆိုရသော သဒ္ဒါမေးခွန်းများ အမြဲပါဝင်တတ်သည်။",
+  "review_hooks": {
+    "grammar_tags": [
+      "noun_copula_affirmative",
+      "noun_copula_negative",
+      "question_particle_ka",
+      "noun_modifier_no_affiliation",
+      "sentence_final_particles_ne_yo"
+    ],
+    "vocab": [
+      "ほん",
+      "かばん",
+      "かさ",
+      "ノート",
+      "カメラ",
+      "パソコン",
+      "ざっし",
+      "大学",
+      "日本語",
+      "英語",
+      "でんわ",
+      "コーヒー",
+      "みず",
+      "ホテル",
+      "びょういん",
+      "レストラン",
+      "そう",
+      "わかりました"
+    ],
+    "note": "Revisits U0-U1 nouns, copula, question particle か, の, and ね/よ inside demonstrative sentences."
+  },
+  "quality": {
+    "overall_confidence": "high",
+    "assumptions": [
+      "U2_L01.kanji adds 屋, 書, 時 (cumulative 22 kanji). Untaught kanji 辞 (in 辞書) and 計 (in 時計) are written in kana as じ書(しょ) and 時(と)けい.",
+      "この〜 and その〜 appear in U2_L01.vocab per lessons.json, while full determiner contrast is taught in U2_L02."
+    ],
+    "uncertain_items": [],
+    "for_japanese_speaker": [
+      "Verify naturalness of the 5-line dialogue between Khin and Kenji."
+    ],
+    "for_burmese_reader": [
+      "Review Burmese explanations distinguishing standalone これ/それ/あれ from noun-modifying この/その/あの."
+    ]
+  }
+}

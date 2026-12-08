@@ -1,0 +1,475 @@
+{
+  "book": "learn1",
+  "lesson": 18,
+  "source_chunks": [
+    "batch9.md"
+  ],
+  "function": "Form the plain dictionary form of verbs, state skills and possibilities, talk about hobbies, order events prior to another action or time, and qualify statements with adverbs.",
+  "grammar": [
+    {
+      "pattern": "Verb Dictionary Form (辞書形)",
+      "use": "Builds the base plain verb form by shifting Group I i-stems to u-endings, replacing ます with る in Group II, and memorizing Group III irregulars.",
+      "tag": "verb_dictionary_form_conjugation",
+      "prerequisites": [
+        "verb_groups_and_te_form_conjugation"
+      ],
+      "common_confusions": [
+        "Adding る to Group I verbs instead of shifting the i-vowel to u",
+        "Using 來る or する with ます attached"
+      ]
+    },
+    {
+      "pattern": "Noun / V辞書形 ことが できます",
+      "use": "States personal skill or situational possibility using either an action noun or a verb phrase turned into a noun with こと.",
+      "tag": "expressing_ability_koto_ga_dekimasu",
+      "prerequisites": [
+        "verb_dictionary_form_conjugation"
+      ],
+      "common_confusions": [
+        "Placing a concrete object noun like ピアノ directly before ができます without a verb and こと",
+        "Omitting こと after the dictionary form"
+      ]
+    },
+    {
+      "pattern": "趣味は Noun / V辞書形 こと です",
+      "use": "Names a personal pastime by pairing 趣味 with a noun or a verb clause turned into a noun via こと.",
+      "tag": "expressing_hobbies_shumi_wa_koto_desu",
+      "prerequisites": [
+        "verb_dictionary_form_conjugation"
+      ],
+      "common_confusions": [
+        "Forgetting こと when a verb phrase serves as the predicate noun before です"
+      ]
+    },
+    {
+      "pattern": "V1辞書形 / Noun の / Duration 前に、V2",
+      "use": "Places V2 earlier in time than V1, a named event, or a stated span of time ago.",
+      "tag": "temporal_sequence_mae_ni",
+      "prerequisites": [
+        "verb_dictionary_form_conjugation"
+      ],
+      "common_confusions": [
+        "Putting V1 into the past form when V2 happened in the past",
+        "Adding の after a duration noun such as ３年 before 前に"
+      ]
+    },
+    {
+      "pattern": "なかなか + Negative",
+      "use": "Modifies a negative predicate to convey that a result is hard to achieve or slower than hoped.",
+      "tag": "adverb_nakanaka_with_negative",
+      "prerequisites": [
+        "expressing_ability_koto_ga_dekimasu"
+      ],
+      "common_confusions": [
+        "Pairing なかなか with an affirmative verb when intending the 'not easily' meaning"
+      ]
+    },
+    {
+      "pattern": "ぜひ",
+      "use": "Reinforces a speaker's earnest wish, invitation, or request alongside desiderative or imperative forms.",
+      "tag": "adverb_zehi_strong_desire",
+      "prerequisites": [
+        "polite_request_te_kudasai"
+      ],
+      "common_confusions": [
+        "Using ぜひ in plain factual statements instead of wishes, invitations, or requests"
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "ja": "できます",
+      "reading": "できます",
+      "my": "လုပ်နိုင်သည်၊ တတ်မြောက်သည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "洗います",
+      "reading": "あらいます",
+      "my": "ဆေးကြောသည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "弾きます",
+      "reading": "ひきます",
+      "my": "တီးခတ်သည် (စန္ဒရား၊ ဂစ်တာ စသည်)",
+      "pos": "verb"
+    },
+    {
+      "ja": "歌います",
+      "reading": "うたいます",
+      "my": "သီချင်းဆိုသည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "集めます",
+      "reading": "あつめます",
+      "my": "စုဆောင်းသည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "捨てます",
+      "reading": "すてます",
+      "my": "လွှင့်ပစ်သည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "換えます",
+      "reading": "かえます",
+      "my": "လဲလှယ်သည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "運転します",
+      "reading": "うんてんします",
+      "my": "ကားမောင်းသည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "予約します",
+      "reading": "よやくします",
+      "my": "ကြိုတင်စာရင်းသွင်းသည် (ဘွတ်ကင်လုပ်သည်)",
+      "pos": "verb"
+    },
+    {
+      "ja": "見学します",
+      "reading": "けんがくします",
+      "my": "လေ့လာရေးခရီးထွက်သည် (စက်ရုံ၊ ပြတိုက် စသည်)",
+      "pos": "verb"
+    },
+    {
+      "ja": "ピアノ",
+      "reading": "ピアノ",
+      "my": "စန္ဒရား",
+      "pos": "noun"
+    },
+    {
+      "ja": "〜メートル",
+      "reading": "〜メートル",
+      "my": "〜မီတာ",
+      "pos": "counter"
+    },
+    {
+      "ja": "国際〜",
+      "reading": "こくさい〜",
+      "my": "နိုင်ငံတကာ〜",
+      "pos": "other"
+    },
+    {
+      "ja": "現金",
+      "reading": "げんきん",
+      "my": "ငွေသား (လက်ငင်းငွေ)",
+      "pos": "noun"
+    },
+    {
+      "ja": "趣味",
+      "reading": "しゅみ",
+      "my": "ဝါသနာ",
+      "pos": "noun"
+    },
+    {
+      "ja": "日記",
+      "reading": "にっき",
+      "my": "နေ့စဉ်မှတ်တမ်း (ဒိုင်ယာရီ)",
+      "pos": "noun"
+    },
+    {
+      "ja": "［お］祈り",
+      "reading": "［お］いのり",
+      "my": "ဆုတောင်းခြင်း",
+      "pos": "noun"
+    },
+    {
+      "ja": "課長",
+      "reading": "かちょう",
+      "my": "ဌာနခွဲမှူး",
+      "pos": "noun"
+    },
+    {
+      "ja": "部長",
+      "reading": "ぶちょう",
+      "my": "ဌာနမှူး",
+      "pos": "noun"
+    },
+    {
+      "ja": "社長",
+      "reading": "しゃちょう",
+      "my": "ကုမ္ပဏီဥက္ကဋ္ဌ",
+      "pos": "noun"
+    },
+    {
+      "ja": "動物",
+      "reading": "どうぶつ",
+      "my": "တိရစ္ဆာန်",
+      "pos": "noun"
+    },
+    {
+      "ja": "馬",
+      "reading": "うま",
+      "my": "မြင်း",
+      "pos": "noun"
+    },
+    {
+      "ja": "へえ",
+      "reading": "へえ",
+      "my": "ဟယ် / အော် (အံ့ဩစိတ်ဝင်စားသည့်အခါသုံး)",
+      "pos": "other"
+    },
+    {
+      "ja": "それはおもしろいですね",
+      "reading": "それはおもしろいですね",
+      "my": "အဲဒါ စိတ်ဝင်စားစရာကောင်းသားပဲနော်",
+      "pos": "other"
+    },
+    {
+      "ja": "なかなか",
+      "reading": "なかなか",
+      "my": "တော်ရုံနှင့် (မ〜ဘူး)",
+      "pos": "other"
+    },
+    {
+      "ja": "牧場",
+      "reading": "ぼくじょう",
+      "my": "မွေးမြူရေးခြံ",
+      "pos": "noun"
+    },
+    {
+      "ja": "本当ですか",
+      "reading": "ほんとうですか",
+      "my": "တကယ်လား",
+      "pos": "other"
+    },
+    {
+      "ja": "ぜひ",
+      "reading": "ぜひ",
+      "my": "မဖြစ်မနေ၊ ဆက်ဆက်",
+      "pos": "other"
+    }
+  ],
+  "kanji": [
+    {
+      "char": "洗",
+      "readings": [
+        "あら"
+      ]
+    },
+    {
+      "char": "弾",
+      "readings": [
+        "ひ"
+      ]
+    },
+    {
+      "char": "歌",
+      "readings": [
+        "うた"
+      ]
+    },
+    {
+      "char": "集",
+      "readings": [
+        "あつ"
+      ]
+    },
+    {
+      "char": "捨",
+      "readings": [
+        "す"
+      ]
+    },
+    {
+      "char": "換",
+      "readings": [
+        "か"
+      ]
+    },
+    {
+      "char": "運",
+      "readings": [
+        "うん"
+      ]
+    },
+    {
+      "char": "転",
+      "readings": [
+        "てん"
+      ]
+    },
+    {
+      "char": "予",
+      "readings": [
+        "よ"
+      ]
+    },
+    {
+      "char": "約",
+      "readings": [
+        "やく"
+      ]
+    },
+    {
+      "char": "見",
+      "readings": [
+        "けん"
+      ]
+    },
+    {
+      "char": "学",
+      "readings": [
+        "がく"
+      ]
+    },
+    {
+      "char": "国",
+      "readings": [
+        "こく"
+      ]
+    },
+    {
+      "char": "際",
+      "readings": [
+        "さい"
+      ]
+    },
+    {
+      "char": "現",
+      "readings": [
+        "げん"
+      ]
+    },
+    {
+      "char": "金",
+      "readings": [
+        "きん"
+      ]
+    },
+    {
+      "char": "趣",
+      "readings": [
+        "しゅ"
+      ]
+    },
+    {
+      "char": "味",
+      "readings": [
+        "み"
+      ]
+    },
+    {
+      "char": "日",
+      "readings": [
+        "にっ"
+      ]
+    },
+    {
+      "char": "記",
+      "readings": [
+        "き"
+      ]
+    },
+    {
+      "char": "祈",
+      "readings": [
+        "いの"
+      ]
+    },
+    {
+      "char": "課",
+      "readings": [
+        "か"
+      ]
+    },
+    {
+      "char": "長",
+      "readings": [
+        "ちょう"
+      ]
+    },
+    {
+      "char": "部",
+      "readings": [
+        "ぶ"
+      ]
+    },
+    {
+      "char": "社",
+      "readings": [
+        "しゃ"
+      ]
+    },
+    {
+      "char": "動",
+      "readings": [
+        "どう"
+      ]
+    },
+    {
+      "char": "物",
+      "readings": [
+        "ぶつ"
+      ]
+    },
+    {
+      "char": "馬",
+      "readings": [
+        "うま"
+      ]
+    },
+    {
+      "char": "牧",
+      "readings": [
+        "ぼく"
+      ]
+    },
+    {
+      "char": "場",
+      "readings": [
+        "じょう"
+      ]
+    },
+    {
+      "char": "本",
+      "readings": [
+        "ほん"
+      ]
+    },
+    {
+      "char": "当",
+      "readings": [
+        "とう"
+      ]
+    }
+  ],
+  "burmese_terms": [
+    {
+      "concept": "Dictionary form (辞書形)",
+      "term_my": "အဘိဓာန်ပုံစံ (辞書形)"
+    },
+    {
+      "concept": "Ability / possibility (〜ことができます)",
+      "term_my": "တတ်နိုင်မှု/ဖြစ်နိုင်ခြေပြ「〜ことができます」"
+    },
+    {
+      "concept": "Verb nominalization with こと",
+      "term_my": "ကြိယာကိုနာမ်ပြောင်းခြင်း「V辞書形 + こと」"
+    },
+    {
+      "concept": "Temporal sequence 〜前に (\"before ~\")",
+      "term_my": "မတိုင်မီပြ「〜前に」"
+    },
+    {
+      "concept": "Adverb なかなか + negative verb (\"not easily ~\")",
+      "term_my": "「なかなか + အငြင်းဝါကျ」"
+    }
+  ],
+  "teaching_approach": "The lesson introduces the dictionary form and nominalizer こと together so learners can plug verb clauses into noun slots for ability, hobbies, and before-clauses.",
+  "burmese_difficulty_notes": [
+    "Inserting nominalizer こと after a dictionary-form verb before ができます or です",
+    "Distinguishing skill nouns that attach directly to ができます from concrete nouns that need a verb",
+    "Leaving V1 in its base dictionary form before 前に even for past-tense stories",
+    "Choosing between V辞書形+前に, Noun+の+前に, and Duration+前に without adding の after durations"
+  ],
+  "beyond_n5": [],
+  "confidence": "high",
+  "notes": "Cleanly structured lesson with 6 grammar points, 28 vocabulary items, and 32 kanji."
+}

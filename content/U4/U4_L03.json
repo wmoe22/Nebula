@@ -1,0 +1,301 @@
+{
+  "unit_id": "U4",
+  "lesson_id": "U4_L03",
+  "title_ja": "〜ませんか・〜ましょう",
+  "title_my": "ဖိတ်ခေါ်ခြင်း「〜ませんか」နှင့် အတူလုပ်ရန်「〜ましょう」",
+  "can_do": {
+    "en": "Invite someone politely with 〜ませんか and agree or propose with 〜ましょう.",
+    "my": "「〜ませんか」 ဖြင့် ယဉ်ကျေးစွာ ဖိတ်ခေါ်နိုင်ပြီး 「〜ましょう」 ဖြင့် သဘောတူညီ/အကြံပြုနိုင်မည်။"
+  },
+  "vocab": [
+    {
+      "theme": "Adverbs & Connectors",
+      "ja": "一緒に",
+      "kanji": "一緒に",
+      "reading": "いっしょに",
+      "my": "အတူတကွ",
+      "pos": "other",
+      "example": {
+        "ja": "いっしょに レストランへ 行(い)きませんか。",
+        "reading": "いっしょに レストランへ いきませんか。",
+        "my": "အတူတူ စားသောက်ဆိုင်ကို သွားကြမလား။"
+      },
+      "confidence": "high",
+      "review_note": "Kanji 緒 is not in cumulative U0-U4_L03 kanji, so example uses hiragana いっしょに."
+    },
+    {
+      "theme": "Adverbs & Connectors",
+      "ja": "ちょっと",
+      "kanji": null,
+      "reading": "ちょっと",
+      "my": "ခဏလောက်၊ နည်းနည်း",
+      "pos": "other",
+      "example": {
+        "ja": "ちょっと 休(やす)みませんか。",
+        "reading": "ちょっと やすみませんか。",
+        "my": "ခဏလောက် နားကြမလား။"
+      },
+      "confidence": "high"
+    },
+    {
+      "theme": "Adverbs & Connectors",
+      "ja": "いつも",
+      "kanji": null,
+      "reading": "いつも",
+      "my": "အမြဲတမ်း",
+      "pos": "other",
+      "example": {
+        "ja": "わたしは いつも 八時(はちじ)に 会社(かいしゃ)へ 行(い)きます。",
+        "reading": "わたしは いつも はちじに かいしゃへ いきます。",
+        "my": "ကျွန်တော် အမြဲတမ်း ၈ နာရီမှာ ကုမ္ပဏီကို သွားပါတယ်။"
+      },
+      "confidence": "high"
+    },
+    {
+      "theme": "Adverbs & Connectors",
+      "ja": "時々",
+      "kanji": "時々",
+      "reading": "ときどき",
+      "my": "တစ်ခါတစ်ရံ",
+      "pos": "other",
+      "example": {
+        "ja": "ときどき 本屋(ほんや)で ざっしを 買(か)います。",
+        "reading": "ときどき ほんやで ざっしを かいます。",
+        "my": "တစ်ခါတစ်ရံ စာအုပ်ဆိုင်မှာ မဂ္ဂဇင်း ဝယ်ပါတယ်။"
+      },
+      "confidence": "high",
+      "review_note": "Iteration mark 々 is not in cumulative U0-U4_L03 kanji, so example uses hiragana ときどき."
+    },
+    {
+      "theme": "Adverbs & Connectors",
+      "ja": "それから",
+      "kanji": null,
+      "reading": "それから",
+      "my": "ပြီးတော့၊ အဲဒီနောက်",
+      "pos": "other",
+      "example": {
+        "ja": "スーパーへ 行(い)きます。それから、うちへ 帰(かえ)ります。",
+        "reading": "スーパーへ いきます。それから、うちへ かえります。",
+        "my": "စူပါမားကတ်ကို သွားမယ်။ ပြီးတော့ အိမ်ပြန်ပါမယ်။"
+      },
+      "confidence": "high"
+    },
+    {
+      "theme": "Responses",
+      "ja": "ええ",
+      "kanji": null,
+      "reading": "ええ",
+      "my": "ဟုတ်ကဲ့ / အင်း",
+      "pos": "other",
+      "example": {
+        "ja": "ええ、いいですね。",
+        "reading": "ええ、いいですね。",
+        "my": "အင်း၊ ကောင်းသားပဲနော်။"
+      },
+      "confidence": "high"
+    },
+    {
+      "theme": "Responses",
+      "ja": "いいですね",
+      "kanji": null,
+      "reading": "いいですね",
+      "my": "ကောင်းသားပဲနော်",
+      "pos": "other",
+      "example": {
+        "ja": "いいですね。行(い)きましょう。",
+        "reading": "いいですね。いきましょう。",
+        "my": "ကောင်းသားပဲနော်။ သွားကြစို့။"
+      },
+      "confidence": "high"
+    },
+    {
+      "theme": "Places & Shopping",
+      "ja": "店",
+      "kanji": "店",
+      "reading": "みせ",
+      "my": "ဆိုင်",
+      "pos": "noun",
+      "example": {
+        "ja": "あの 店(みせ)で パンを 買(か)いました。",
+        "reading": "あの みせで パンを かいました。",
+        "my": "ဟိုဆိုင်မှာ ပေါင်မုန့် ဝယ်ခဲ့ပါတယ်။"
+      },
+      "confidence": "high"
+    },
+    {
+      "theme": "Places & Shopping",
+      "ja": "エスカレーター",
+      "kanji": null,
+      "reading": "エスカレーター",
+      "my": "ရွေ့လျားစက်လှေကား",
+      "pos": "noun",
+      "example": {
+        "ja": "エスカレーターは あちらです。",
+        "reading": "エスカレーターは あちらです。",
+        "my": "စက်လှေကားက ဟိုဘက်မှာပါ။"
+      },
+      "confidence": "high"
+    },
+    {
+      "theme": "Places & Shopping",
+      "ja": "うち",
+      "kanji": null,
+      "reading": "うち",
+      "my": "အိမ်",
+      "pos": "noun",
+      "example": {
+        "ja": "きのう、うちで べんきょうしました。",
+        "reading": "きのう、うちで べんきょうしました。",
+        "my": "မနေ့က အိမ်မှာ စာလေ့လာခဲ့ပါတယ်။"
+      },
+      "confidence": "high"
+    },
+    {
+      "theme": "Places & Shopping",
+      "ja": "売り場",
+      "kanji": "売り場",
+      "reading": "うりば",
+      "my": "အရောင်း (ပစ္စည်းထားသော) နေရာ",
+      "pos": "noun",
+      "example": {
+        "ja": "くつの うりばは どこですか。",
+        "reading": "くつの うりばは どこですか。",
+        "my": "ဖိနပ်အရောင်းကောင်တာက ဘယ်မှာလဲ။"
+      },
+      "confidence": "high",
+      "review_note": "Kanji 売 and 場 are not in cumulative U0-U4_L03 kanji, so example uses hiragana うりば."
+    }
+  ],
+  "grammar": [
+    {
+      "tag": "polite_invitation_masenka",
+      "pattern": "Verb ませんか",
+      "explanation_my": "တစ်စုံတစ်ယောက်ကို တစ်ခုခု အတူလုပ်ရန် ယဉ်ကျေးစွာ ဖိတ်ခေါ်လိုလျှင် ကြိယာ 「〜ます」 ကို 「〜ませんか」 ဟု ပြောင်း၍ သုံးရသည်။ (ဥပမာ 「いっしょに コーヒーを 飲(の)みませんか。」 = အတူတူ ကော်ဖီသောက်ကြမလား)။ ဖိတ်ခေါ်ရာတွင် 「〜ますか」 ကို မသုံးရပါ (「〜ますか」 သည် ရိုးရိုးမေးခွန်းသာ ဖြစ်သည်)။",
+      "examples": [
+        {
+          "ja": "あした、いっしょに えいがを 見(み)ませんか。",
+          "reading": "あした、いっしょに えいがを みませんか。",
+          "my": "မနက်ဖြန် အတူတူ ရုပ်ရှင်ကြည့်ကြမလား။"
+        },
+        {
+          "ja": "食(しょく)どうで ごはんを 食(た)べませんか。",
+          "reading": "しょくどうで ごはんを たべませんか。",
+          "my": "ထမင်းစားဆောင်မှာ ထမင်းစားကြမလား။"
+        },
+        {
+          "ja": "日(にち)よう日(び)に デパートへ 行(い)きませんか。",
+          "reading": "にちようびに デパートへ いきませんか。",
+          "my": "တနင်္ဂနွေနေ့မှာ ကုန်တိုက်ကို သွားကြမလား။"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "いっしょに ごはんを 食(た)べますか。(ဖိတ်ခေါ်ရာတွင်)",
+          "right": "いっしょに ごはんを 食(た)べませんか。",
+          "why": "တစ်စုံတစ်ယောက်ကို ဖိတ်ခေါ်ရာတွင် 「〜ますか」 မသုံးဘဲ 「〜ませんか」 ကိုသာ သုံးရသည်။"
+        }
+      ],
+      "memory_hook": "ယဉ်ကျေးစွာ ဖိတ်ခေါ် = 「〜ませんか」 (မ…ဘူးလား → …ကြမလား)။",
+      "confidence": "high"
+    },
+    {
+      "tag": "positive_proposal_mashou",
+      "pattern": "Verb ましょう",
+      "explanation_my": "ဖိတ်ခေါ်မှုကို သဘောတူလက်ခံသောအခါ သို့မဟုတ် အတူတူလုပ်ရန် တိုက်တွန်းအကြံပြုသောအခါ ကြိယာ 「〜ます」 ကို 「〜ましょう」 (…ကြစို့) ဟု ပြောင်း၍ သုံးရသည်။ 「ええ、〜ましょう。」 ဟု ပြန်ဖြေလေ့ရှိသည်။ ငြင်းဆိုလိုလျှင် 「すみません、ちょっと…」 ဟု ယဉ်ကျေးစွာ ငြင်းပယ်နိုင်သည်။",
+      "examples": [
+        {
+          "ja": "食(しょく)どうで ちょっと 休(やす)みましょう。",
+          "reading": "しょくどうで ちょっと やすみましょう。",
+          "my": "ထမင်းစားဆောင်မှာ ခဏလောက် နားကြစို့။"
+        },
+        {
+          "ja": "駅(えき)へ いっしょに 帰(かえ)りましょう。",
+          "reading": "えきへ いっしょに かえりましょう。",
+          "my": "ဘူတာရုံကို အတူတူ ပြန်ကြစို့။"
+        },
+        {
+          "ja": "これから 日本語(にほんご)を べんきょうしましょう。",
+          "reading": "これから にほんごを べんきょうしましょう。",
+          "my": "အခုကစပြီး ဂျပန်စာ လေ့လာကြစို့။"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "wrong": "いっしょに 帰(かえ)りましょうか。(အလုပ်ကူညီပေးခြင်း မဟုတ်ဘဲ ရိုးရိုးဖိတ်ခေါ်ရာတွင်)",
+          "right": "いっしょに 帰(かえ)りませんか。 / 帰(かえ)りましょう。",
+          "why": "တစ်ဖက်သား၏ ဆန္ဒကို မေး၍ ဖိတ်ခေါ်ရာတွင် 「〜ませんか」 က ပိုယဉ်ကျေးပြီး သဘောတူချိန်တွင် 「〜ましょう」 ကို သုံးသည်။"
+        }
+      ],
+      "memory_hook": "「〜ませんか」 (ဖိတ်ခေါ်) → 「ええ、〜ましょう。」 (သဘောတူ)။",
+      "confidence": "high"
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Khin",
+      "ja": "やまださん、クラスは おわりましたね。",
+      "reading": "やまださん、クラスは おわりましたね。",
+      "my": "ယာမာဒါ၊ အတန်းပြီးသွားပြီနော်။"
+    },
+    {
+      "speaker": "Yamada",
+      "ja": "ええ。ちょっと コーヒーを 飲(の)みませんか。",
+      "reading": "ええ。ちょっと コーヒーを のみませんか。",
+      "my": "အင်း။ ခဏလောက် ကော်ဖီသောက်ကြမလား။"
+    },
+    {
+      "speaker": "Khin",
+      "ja": "いいですね。あの 店(みせ)へ 行(い)きましょう。",
+      "reading": "いいですね。あの みせへ いきましょう。",
+      "my": "ကောင်းသားပဲနော်။ ဟိုဆိုင်ကို သွားကြစို့။"
+    },
+    {
+      "speaker": "Yamada",
+      "ja": "ええ。それから、スーパーで くだものを 買(か)いましょう。",
+      "reading": "ええ。それから、スーパーで くだものを かいましょう。",
+      "my": "အင်း။ ပြီးတော့ စူပါမားကတ်မှာ သစ်သီးဝလံ ဝယ်ကြစို့။"
+    }
+  ],
+  "exam_note": "JLPT N5 တွင် 「〜ませんか」 (ဖိတ်ခေါ်မှု) ကို 「ええ、〜ましょう」 (သဘောတူမှု) သို့မဟုတ် 「すみません、ちょっと…」 (ငြင်းပယ်မှု) ဖြင့် ပြန်ဖြေရသော စကားပြောမေးခွန်းများ အမြဲပါဝင်သည်။",
+  "review_hooks": {
+    "grammar_tags": [
+      "action_location_particle_de",
+      "destination_particle_e_motion_verbs",
+      "direct_object_particle_o"
+    ],
+    "vocab": [
+      "レストラン",
+      "会社",
+      "本屋",
+      "ざっし",
+      "パン",
+      "コーヒー",
+      "えいが",
+      "食堂",
+      "デパート",
+      "駅",
+      "日本語",
+      "果物",
+      "スーパー",
+      "終わります",
+      "休みます",
+      "買います",
+      "飲みます"
+    ],
+    "note": "Revisits U4_L01-L02 verbs and particles inside polite invitations and proposals."
+  },
+  "quality": {
+    "overall_confidence": "high",
+    "assumptions": [
+      "U4_L03.kanji adds 店 (cumulative 69 kanji). Untaught kanji 緒, 々, 売, 場 are written in kana.",
+      "Grammar 2 example 3 uses これから (introduced in U4_L02 via これからお世話になります and formally in U4_L06)."
+    ],
+    "uncertain_items": [],
+    "for_japanese_speaker": [
+      "Verify naturalness of the 4-line after-class coffee invitation dialogue."
+    ],
+    "for_burmese_reader": [
+      "Review Burmese explanations for 〜ませんか vs 〜ましょう."
+    ]
+  }
+}

@@ -1,0 +1,502 @@
+{
+  "book": "learn2",
+  "lesson": 12,
+  "source_chunks": [
+    "batch6.md"
+  ],
+  "function": "Explain situations and symptoms, note excesses, offer recommendations, state soft reasons, express obligations, and ask tentative questions.",
+  "grammar": [
+    {
+      "pattern": "Short Form (+ な) + んです",
+      "use": "Requests or supplies background context for an observed situation, inserting な on present affirmative nominal and na-adjective predicates.",
+      "tag": "explanatory_predicate_n_desu",
+      "prerequisites": [
+        "short_forms_present_plain",
+        "short_forms_past_plain"
+      ],
+      "common_confusions": [
+        "Leaving だ before んです instead of changing it to な",
+        "Attaching んです to polite ます or です forms"
+      ]
+    },
+    {
+      "pattern": "Verb ます-stem / Adj-stem + すぎる",
+      "use": "Indicates that an action or quality goes past a reasonable limit.",
+      "tag": "excessive_stem_sugiru",
+      "prerequisites": [
+        "verb_masu_form",
+        "adjectives_present"
+      ],
+      "common_confusions": [
+        "Keeping final い on i-adjectives before すぎる",
+        "Attaching すぎる to the dictionary form instead of the masu-stem"
+      ]
+    },
+    {
+      "pattern": "Verb た-form / ない-form + ほうがいいです",
+      "use": "Advises someone to take an action using the past た-form or to avoid it using the 〜ない form.",
+      "tag": "advice_ta_hou_ga_ii_desu",
+      "prerequisites": [
+        "short_forms_past_plain",
+        "short_forms_present_plain"
+      ],
+      "common_confusions": [
+        "Using plain non-past verb stems instead of 〜た for positive advice",
+        "Using 〜なかった instead of 〜ない for negative advice"
+      ]
+    },
+    {
+      "pattern": "Reason (+ な) + ので、Result",
+      "use": "Presents a factual or polite cause leading to an outcome, changing だ to な on nominal and na-adjective predicates.",
+      "tag": "causal_clause_node_since",
+      "prerequisites": [
+        "causal_clause_kara_explanation"
+      ],
+      "common_confusions": [
+        "Using だ instead of な before ので",
+        "Ending a sentence with ので without a polite tone or context"
+      ]
+    },
+    {
+      "pattern": "Verb ない-stem + ければいけません／きゃいけません",
+      "use": "States a duty or requirement by transforming a verb's plain negative ending into ければいけません or casual きゃいけません.",
+      "tag": "obligation_nakereba_ikemasen",
+      "prerequisites": [
+        "short_forms_present_plain"
+      ],
+      "common_confusions": [
+        "Attaching ければ directly without first forming 〜ない",
+        "Leaving い intact before ければいけません"
+      ]
+    },
+    {
+      "pattern": "Short Form + でしょうか",
+      "use": "Expresses a courteous guess or deferential inquiry while omitting だ on nominal and na-adjective predicates.",
+      "tag": "conjecture_polite_deshouka",
+      "prerequisites": [
+        "short_forms_present_plain"
+      ],
+      "common_confusions": [
+        "Keeping だ before でしょうか on nouns or na-adjectives",
+        "Confusing tentative でしょうか with factual ですか"
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "ja": "足",
+      "reading": "あし",
+      "my": "ခြေထောက်",
+      "pos": "noun"
+    },
+    {
+      "ja": "意味",
+      "reading": "いみ",
+      "my": "အဓိပ္ပာယ်",
+      "pos": "noun"
+    },
+    {
+      "ja": "お手洗い",
+      "reading": "おてあらい",
+      "my": "သန့်စင်ခန်း / အိမ်သာ",
+      "pos": "noun"
+    },
+    {
+      "ja": "おなか",
+      "reading": "おなか",
+      "my": "ဗိုက်",
+      "pos": "noun"
+    },
+    {
+      "ja": "風邪",
+      "reading": "かぜ",
+      "my": "အအေးမိခြင်း / တုပ်ကွေး",
+      "pos": "noun"
+    },
+    {
+      "ja": "彼女",
+      "reading": "かのじょ",
+      "my": "ရည်းစား (မိန်းကလေး) / သူမ",
+      "pos": "noun"
+    },
+    {
+      "ja": "彼",
+      "reading": "かれ",
+      "my": "ရည်းစား (ယောက်ျားလေး) / သူ",
+      "pos": "noun"
+    },
+    {
+      "ja": "気温",
+      "reading": "きおん",
+      "my": "အပူချိန် (လေထုအပူချိန်)",
+      "pos": "noun"
+    },
+    {
+      "ja": "曇り",
+      "reading": "くもり",
+      "my": "မိုးအုံ့ခြင်း",
+      "pos": "noun"
+    },
+    {
+      "ja": "試合",
+      "reading": "しあい",
+      "my": "ပြိုင်ပွဲ",
+      "pos": "noun"
+    },
+    {
+      "ja": "ジュース",
+      "reading": "ジュース",
+      "my": "သစ်သီးဖျော်ရည်",
+      "pos": "noun"
+    },
+    {
+      "ja": "政治",
+      "reading": "せいじ",
+      "my": "နိုင်ငံရေး",
+      "pos": "noun"
+    },
+    {
+      "ja": "成績",
+      "reading": "せいせき",
+      "my": "စာမေးပွဲရမှတ် / အဆင့်",
+      "pos": "noun"
+    },
+    {
+      "ja": "せき",
+      "reading": "せき",
+      "my": "ချောင်းဆိုးခြင်း",
+      "pos": "noun"
+    },
+    {
+      "ja": "喉",
+      "reading": "のど",
+      "my": "လည်ချောင်း",
+      "pos": "noun"
+    },
+    {
+      "ja": "歯",
+      "reading": "は",
+      "my": "သွား",
+      "pos": "noun"
+    },
+    {
+      "ja": "花見",
+      "reading": "はなみ",
+      "my": "ချယ်ရီပန်းကြည့်ပွဲ",
+      "pos": "noun"
+    },
+    {
+      "ja": "服",
+      "reading": "ふく",
+      "my": "အဝတ်အစား",
+      "pos": "noun"
+    },
+    {
+      "ja": "二日酔い",
+      "reading": "ふつかよい",
+      "my": "အရက်နာကျခြင်း",
+      "pos": "noun"
+    },
+    {
+      "ja": "プレゼント",
+      "reading": "プレゼント",
+      "my": "လက်ဆောင်",
+      "pos": "noun"
+    },
+    {
+      "ja": "ホームシック",
+      "reading": "ホームシック",
+      "my": "အိမ်လွမ်းနာကျခြင်း",
+      "pos": "noun"
+    },
+    {
+      "ja": "毎朝",
+      "reading": "まいあさ",
+      "my": "မနက်တိုင်း",
+      "pos": "noun"
+    },
+    {
+      "ja": "物",
+      "reading": "もの",
+      "my": "အရာဝတ္ထု / ပစ္စည်း",
+      "pos": "noun"
+    },
+    {
+      "ja": "用事",
+      "reading": "ようじ",
+      "my": "ကိစ္စ / အလုပ်ကိစ္စ",
+      "pos": "noun"
+    },
+    {
+      "ja": "雪",
+      "reading": "ゆき",
+      "my": "နှင်း",
+      "pos": "noun"
+    },
+    {
+      "ja": "甘い",
+      "reading": "あまい",
+      "my": "ချိုသော",
+      "pos": "adj"
+    },
+    {
+      "ja": "痛い",
+      "reading": "いたい",
+      "my": "နာကျင်သော / ကိုက်ခဲသော",
+      "pos": "adj"
+    },
+    {
+      "ja": "多い",
+      "reading": "おおい",
+      "my": "များပြားသော",
+      "pos": "adj"
+    },
+    {
+      "ja": "狭い",
+      "reading": "せまい",
+      "my": "ကျဉ်းမြောင်းသော",
+      "pos": "adj"
+    },
+    {
+      "ja": "都合が悪い",
+      "reading": "つごうがわるい",
+      "my": "အဆင်မပြေသော / အချိန်မပေးနိုင်သော",
+      "pos": "adj"
+    },
+    {
+      "ja": "悪い",
+      "reading": "わるい",
+      "my": "ဆိုးရွားသော / မကောင်းသော",
+      "pos": "adj"
+    },
+    {
+      "ja": "素敵（な）",
+      "reading": "すてき（な）",
+      "my": "လှပတင့်တယ်သော / ခမ်းနားသော",
+      "pos": "adj"
+    },
+    {
+      "ja": "歩く",
+      "reading": "あるく",
+      "my": "လမ်းလျှောက်သည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "風邪をひく",
+      "reading": "かぜをひく",
+      "my": "အအေးမိသည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "興味がある",
+      "reading": "きょうみがある",
+      "my": "စိတ်ဝင်စားမှုရှိသည် (〜に)",
+      "pos": "verb"
+    },
+    {
+      "ja": "なくす",
+      "reading": "なくす",
+      "my": "ပျောက်ဆုံးသည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "のどが渇く",
+      "reading": "のどがかわく",
+      "my": "ရေဆာသည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "せきが出る",
+      "reading": "せきがでる",
+      "my": "ချောင်းဆိုးသည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "別れる",
+      "reading": "わかれる",
+      "my": "လမ်းခွဲသည် (လူ \\+ と)",
+      "pos": "verb"
+    },
+    {
+      "ja": "緊張する",
+      "reading": "きんちょうする",
+      "my": "စိတ်လှုပ်ရှားသည် / တင်းကျပ်သည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "心配する",
+      "reading": "しんぱいする",
+      "my": "စိုးရိမ်ပူပန်သည်",
+      "pos": "verb"
+    },
+    {
+      "ja": "お大事に",
+      "reading": "おだいじに",
+      "my": "ကျန်းမာရေးဂရုစိုက်ပါ / အမြန်သက်သာပါစေ",
+      "pos": "other"
+    },
+    {
+      "ja": "元気がない",
+      "reading": "げんきがない",
+      "my": "စိတ်ဓာတ်ကျနေသော / အားမရှိသော",
+      "pos": "adj"
+    },
+    {
+      "ja": "多分",
+      "reading": "たぶん",
+      "my": "ဖြစ်နိုင်ခြေရှိတယ် / ალဘတ် (ပြည့်စုံစွာ မသေချာသေး)",
+      "pos": "other"
+    },
+    {
+      "ja": "できるだけ",
+      "reading": "できるだけ",
+      "my": "တတ်နိုင်သမျှ",
+      "pos": "other"
+    },
+    {
+      "ja": "二、三日",
+      "reading": "にさんにち",
+      "my": "နှစ်ရက်၊ သုံးရက်",
+      "pos": "noun"
+    },
+    {
+      "ja": "初めて",
+      "reading": "はじめて",
+      "my": "ပထမဆုံးအကြိမ်",
+      "pos": "other"
+    },
+    {
+      "ja": "もうすぐ",
+      "reading": "もうすぐ",
+      "my": "မကြာခင် / အခုပဲ",
+      "pos": "other"
+    }
+  ],
+  "kanji": [
+    {
+      "char": "昔",
+      "readings": [
+        "むかし"
+      ]
+    },
+    {
+      "char": "々",
+      "readings": [
+        "のま"
+      ]
+    },
+    {
+      "char": "神",
+      "readings": [
+        "かみ"
+      ]
+    },
+    {
+      "char": "早",
+      "readings": [
+        "はやい"
+      ]
+    },
+    {
+      "char": "起",
+      "readings": [
+        "おきる"
+      ]
+    },
+    {
+      "char": "牛",
+      "readings": [
+        "うし"
+      ]
+    },
+    {
+      "char": "使",
+      "readings": [
+        "つかう"
+      ]
+    },
+    {
+      "char": "働",
+      "readings": [
+        "はたらく"
+      ]
+    },
+    {
+      "char": "連",
+      "readings": [
+        "つれる"
+      ]
+    },
+    {
+      "char": "別",
+      "readings": [
+        "わかれる"
+      ]
+    },
+    {
+      "char": "度",
+      "readings": [
+        "ど"
+      ]
+    },
+    {
+      "char": "赤",
+      "readings": [
+        "あかい"
+      ]
+    },
+    {
+      "char": "青",
+      "readings": [
+        "あお／あおい"
+      ]
+    },
+    {
+      "char": "色",
+      "readings": [
+        "いろ"
+      ]
+    }
+  ],
+  "burmese_terms": [
+    {
+      "concept": "説明・理由の「〜んです」",
+      "term_my": "ရှင်းလင်းချက်ပြပုံစံ (Explanatory Predicate 〜んです)"
+    },
+    {
+      "concept": "過度を表す「〜すぎる」",
+      "term_my": "လွန်ကဲမှုပြကြိယာ (Excessive Suffix 〜すぎる)"
+    },
+    {
+      "concept": "助言表現「〜ほうがいいです」",
+      "term_my": "အကြံပေးခြင်းပုံစံ (Advice Pattern 〜ほうがいいです)"
+    },
+    {
+      "concept": "原因・理由の接続助詞「〜ので」",
+      "term_my": "အကြောင်းပြချက်ဆက်စကားလုံး (Objective Causal Conjunction 〜ので)"
+    },
+    {
+      "concept": "義務・必要「〜なければいけません」",
+      "term_my": "မဖြစ်မနေလုပ်ရမည့်ပုံစံ (Obligation Pattern 〜なければいけません)"
+    },
+    {
+      "concept": "推量の疑問「〜でしょうか」",
+      "term_my": "ယဉ်ကျေးစွာခန့်မှန်းမေးမြန်းခြင်း (Polite Conjecture 〜でしょうか)"
+    }
+  ],
+  "teaching_approach": "Framed around health visits and personal troubles, this final unit teaches explanatory 〜んです alongside soft causality, excessiveness, advice, obligation, and polite conjecture.",
+  "burmese_difficulty_notes": [
+    "Inserting な on present affirmative nominal and na-adjective predicates before both んです and ので",
+    "Pairing past 〜た with ほうがいいです for positive future recommendations while keeping 〜ない for negative advice",
+    "Deriving 〜なければいけません cleanly from plain negative 〜ない stems and recognizing casual 〜なきゃ",
+    "Marking bodily symptoms with が (e.g. 頭が痛い, せきが出る) while using を for 風邪をひく",
+    "Relating 〜んです to Burmese တာပါ or လို့ပါ and 〜なければいけません to မှဖြစ်မယ် or ရမယ်"
+  ],
+  "beyond_n5": [
+    "〜すぎる (excessive degree)",
+    "〜ので (soft causal conjunction)",
+    "〜でしょうか (polite conjecture)"
+  ],
+  "confidence": "high",
+  "notes": "Lesson 12 extracted with 6 grammar points, 48 vocabulary items, 14 kanji, and 6 Burmese terms."
+}
