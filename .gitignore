@@ -1,0 +1,66 @@
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+
+# Archive
+_archive/
+
+# OS & Editors
+.DS_Store
+.idea/
+*.iml
+*.swp
+
+# Flutter / Mobile
+mobile/.dart_tool/
+mobile/.flutter-plugins-dependencies
+mobile/.packages
+mobile/build/
+mobile/coverage/
+mobile/**/ios/Flutter/.last_build_id
+mobile/android/app/debug
+mobile/android/app/profile
+mobile/android/app/release
+
+# Python / Backend
+**/__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+backend/.venv/
+
+# Node / Next.js / Web
+node_modules/
+web/.next/
+web/out/
+web/.turbo/
+web/test-results/
+web/playwright-report/
+*.tsbuildinfo
+
+# Supabase local
+supabase/.branches/
+supabase/.temp/
+
+# Source books, fonts library, and generated pipeline output
+# (kept outside the repo; regenerate with scripts/)
+n5books/learn/
+n5books/practice/
+n5books/_work/
+allfonts/
+work/
+content/.audio_cache/
+
+# Local tooling / scratch
+.mcp.json
+.tmp_gen/
+saved/
+mobile/linux/
+/*.zip
+
+# Android release signing (CI writes key.properties from secrets)
+mobile/android/key.properties
+*.jks
+*.keystore

@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+:root {
+  --background: #f8fafc;
+  --surface: #ffffff;
+  --foreground: #0f172a;
+  --muted: #64748b;
+  --primary: #16a34a;
+  --primary-foreground: #ffffff;
+  --accent: #0284c7;
+  --border: #e2e8f0;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist), var(--font-myanmar), var(--font-japanese), -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-display: var(--font-geist), var(--font-myanmar), var(--font-japanese), -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+html,
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+}
+
+h1,
+h2,
+h3,
+button {
+  font-family: var(--font-display);
+}
+
+html:has(dialog[open]) {
+  overflow: hidden;
+}
+
+:lang(my) body {
+  line-height: 1.65;
+}

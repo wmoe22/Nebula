@@ -1,0 +1,221 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+ROOT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+
+load_local_env() {
+  local line name value allowed
+  [[ -f "$ROOT_DIR/.env.local" ]] || return 0
+  while IFS= read -r line || [[ -n "$line" ]]; do
+    line="${line%$'\r'}"
+    [[ "$line" =~ ^[[:space:]]*([A-Z_][A-Z0-9_]*)[[:space:]]*=[[:space:]]*(.*)$ ]] || continue
+    name="${BASH_REMATCH[1]}"
+    value="${BASH_REMATCH[2]}"
+    [[ -v "$name" ]] && continue
+    for allowed in "$@"; do
+      [[ "$name" == "$allowed" ]] || continue
+      value="${value%"${value##*[![:space:]]}"}"
+      if [[ "$value" == \"*\" || "$value" == \'*\' ]]; then
+        value="${value:1:${#value}-2}"
+      fi
+      export "$name=$value"
+      break
+    done
+  done < "$ROOT_DIR/.env.local"
+}
+
+case "${1:-}" in
+  mobile)
+    shift
+    load_local_env API_BASE_URL SUPABASE_PROXY_URL SUPABASE_PUBLISHABLE_KEY NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY
+    SUPABASE_PUBLISHABLE_KEY="${SUPABASE_PUBLISHABLE_KEY:-${NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY:-}}"
+    DEVICE_ARGS=()
+    DEVICE_ID=""
+    for ((i = 1; i <= $#; i++)); do
+      arg="${!i}"
+      case "$arg" in
+        -d|--device-id)
+          next=$((i + 1))
+          DEVICE_ID="${!next:-}"
+          if [[ -z "$DEVICE_ID" || "$DEVICE_ID" == -* ]]; then
+            echo "$arg requires a Flutter device ID." >&2
+            exit 2
+          fi
+          break
+          ;;
+        -d=*|--device-id=*)
+          DEVICE_ID="${arg#*=}"
+          if [[ -z "$DEVICE_ID" ]]; then
+            echo "$arg requires a Flutter device ID." >&2
+            exit 2
+          fi
+          break
+          ;;
+      esac
+    done
+    if [[ -z "$DEVICE_ID" ]]; then
+      DEVICE_ID=chrome
+      if [[ "$OSTYPE" == linux* && -z "${DISPLAY:-}${WAYLAND_DISPLAY:-}" ]]; then
+        DEVICE_ID=web-server
+      fi
+      DEVICE_ARGS=(-d "$DEVICE_ID")
+    fi
+
+    if [[ -z "${API_BASE_URL:-}" ]]; then
+      case "$DEVICE_ID" in
+        chrome|edge|web-server|linux|macos|windows) API_BASE_URL=http://localhost:8000 ;;
+        *) API_BASE_URL=http://10.0.2.2:8000 ;;
+      esac
+    fi
+    SUPABASE_PROXY_URL="${SUPABASE_PROXY_URL:-${API_BASE_URL%/}/supabase}"
+
+    case "${API_BASE_URL%/}" in
+      http://localhost:8000|http://127.0.0.1:8000|http://10.0.2.2:8000)
+        backend_healthy() {
+          curl --noproxy '*' --silent --fail --max-time 1 http://127.0.0.1:8000/health >/dev/null
+        }
+
+        if ! backend_healthy; then
+          "$ROOT_DIR/run" backend &
+          LOCAL_BACKEND_PID=$!
+          trap 'kill "$LOCAL_BACKEND_PID" 2>/dev/null || true; wait "$LOCAL_BACKEND_PID" 2>/dev/null || true' EXIT
+          trap 'exit 130' INT
+          trap 'exit 143' TERM
+
+          for _ in {1..50}; do
+            if backend_healthy || ! kill -0 "$LOCAL_BACKEND_PID" 2>/dev/null; then
+              break
+            fi
+            sleep 0.2
+          done
+
+          if ! backend_healthy; then
+            echo "The local API did not become ready at http://127.0.0.1:8000/health. Check the backend output above." >&2
+            exit 1
+          fi
+        fi
+        ;;
+    esac
+
+    cd "$ROOT_DIR/mobile"
+    DART_DEFINES=(
+      --dart-define="SUPABASE_PROXY_URL=$SUPABASE_PROXY_URL"
+      --dart-define="SUPABASE_PUBLISHABLE_KEY=$SUPABASE_PUBLISHABLE_KEY"
+      --dart-define="API_BASE_URL=$API_BASE_URL"
+    )
+    flutter run "${DEVICE_ARGS[@]}" "${DART_DEFINES[@]}" "$@"
+    ;;
+  backend)
+    shift
+    load_local_env APP_ENV SUPABASE_URL NEXT_PUBLIC_SUPABASE_URL \
+      SUPABASE_ANON_KEY SUPABASE_PUBLISHABLE_KEY NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY \
+      SUPABASE_SERVICE_ROLE_KEY SUPABASE_JWT_SECRET BACKEND_CORS_ORIGINS \
+      REVENUECAT_SECRET_KEY REVENUECAT_ENTITLEMENT_ID REVENUECAT_PRODUCT_ID BILLING_WEBHOOK_SECRET
+    cd "$ROOT_DIR/backend"
+    exec .venv/bin/python -m uvicorn app.main:app --reload --port 8000 "$@"
+    ;;
+  web)
+    shift
+    load_local_env NEXT_PUBLIC_SUPABASE_URL NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY
+    cd "$ROOT_DIR/web"
+    exec pnpm dev "$@"
+    ;;
+  mcp)
+    shift
+    MCP_PORT="${MCP_PORT:-8001}"
+    if [[ ! "$MCP_PORT" =~ ^[1-9][0-9]{0,4}$ ]] || (( MCP_PORT > 65535 )); then
+      echo "MCP_PORT must be a port from 1 to 65535." >&2
+      exit 2
+    fi
+    TUNNEL="${MCP_TUNNEL:-1}"
+    MCP_ARGS=()
+    for arg in "$@"; do
+      case "$arg" in
+        --no-tunnel|--local-only) TUNNEL=0 ;;
+        *) MCP_ARGS+=("$arg") ;;
+      esac
+    done
+    if [[ "$TUNNEL" == "0" ]]; then
+      echo "MCP: http://127.0.0.1:$MCP_PORT/mcp"
+      exec uv --directory "$ROOT_DIR/mcp-code-review" run code-review-mcp \
+        --repo-root "$ROOT_DIR" "${MCP_ARGS[@]}" \
+        --transport streamable-http --host 127.0.0.1 --port "$MCP_PORT" \
+        --allowed-host '*.trycloudflare.com'
+    fi
+    if ! command -v cloudflared >/dev/null 2>&1; then
+      echo "cloudflared not found; install it or run './run mcp --no-tunnel'." >&2
+      exit 2
+    fi
+    TUNNEL_LOG="$(mktemp "${TMPDIR:-/tmp}/run-mcp-cloudflared.XXXXXX")"
+    MCP_PID=""
+    TUNNEL_PID=""
+    cleanup() {
+      [[ -n "$TUNNEL_PID" ]] && kill "$TUNNEL_PID" 2>/dev/null || true
+      [[ -n "$MCP_PID" ]] && kill "$MCP_PID" 2>/dev/null || true
+      [[ -n "$TUNNEL_PID" ]] && wait "$TUNNEL_PID" 2>/dev/null || true
+      [[ -n "$MCP_PID" ]] && wait "$MCP_PID" 2>/dev/null || true
+      rm -f "$TUNNEL_LOG"
+    }
+    trap cleanup EXIT
+    trap 'exit 130' INT
+    trap 'exit 143' TERM
+    uv --directory "$ROOT_DIR/mcp-code-review" run code-review-mcp \
+      --repo-root "$ROOT_DIR" "${MCP_ARGS[@]}" \
+      --transport streamable-http --host 127.0.0.1 --port "$MCP_PORT" \
+      --allowed-host '*.trycloudflare.com' &
+    MCP_PID=$!
+    MCP_READY=0
+    for _ in {1..50}; do
+      CODE="$(curl --noproxy '*' --silent --max-time 1 -o /dev/null -w '%{http_code}' "http://127.0.0.1:$MCP_PORT/mcp" 2>/dev/null || true)"
+      if [[ "$CODE" == "400" ]]; then
+        MCP_READY=1
+        break
+      fi
+      if ! kill -0 "$MCP_PID" 2>/dev/null; then
+        echo "MCP server exited before becoming ready." >&2
+        exit 1
+      fi
+      sleep 0.2
+    done
+    if [[ "$MCP_READY" != "1" ]]; then
+      echo "MCP server did not become ready at http://127.0.0.1:$MCP_PORT/mcp." >&2
+      exit 1
+    fi
+    echo "Local MCP: http://127.0.0.1:$MCP_PORT/mcp"
+    echo "Starting Cloudflare tunnel..."
+    cloudflared tunnel --no-autoupdate --url "http://127.0.0.1:$MCP_PORT" > >(tee "$TUNNEL_LOG") 2>&1 &
+    TUNNEL_PID=$!
+    TUNNEL_URL=""
+    for _ in {1..60}; do
+      TUNNEL_URL="$(grep -oE 'https://[A-Za-z0-9-]+\.trycloudflare\.com' "$TUNNEL_LOG" 2>/dev/null | head -n 1 || true)"
+      [[ -n "$TUNNEL_URL" ]] && break
+      if ! kill -0 "$TUNNEL_PID" 2>/dev/null; then
+        echo "cloudflared exited before printing a tunnel URL." >&2
+        exit 1
+      fi
+      sleep 0.5
+    done
+    if [[ -z "$TUNNEL_URL" ]]; then
+      echo "Timed out waiting for a Cloudflare tunnel URL." >&2
+      exit 1
+    fi
+    echo
+    echo "MCP (external): $TUNNEL_URL/mcp"
+    echo "Warning: no auth — anyone with this link can use the MCP tools. Stop with Ctrl+C."
+    echo
+    while kill -0 "$MCP_PID" 2>/dev/null; do
+      if ! kill -0 "$TUNNEL_PID" 2>/dev/null; then
+        echo "cloudflared exited." >&2
+        exit 1
+      fi
+      sleep 0.5
+    done
+    MCP_STATUS=0
+    wait "$MCP_PID" 2>/dev/null || MCP_STATUS=$?
+    exit "$MCP_STATUS"
+    ;;
+  *)
+    echo "Usage: ./run {mobile|backend|web|mcp} [extra args]"
+    exit 1
+    ;;
+esac
