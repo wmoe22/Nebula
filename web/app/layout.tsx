@@ -31,22 +31,10 @@ const myanmar = localFont({
 });
 
 export const metadata: Metadata = {
-  title: "JLPT N5 Burmese Prep",
-  description:
-    "Offline-first JLPT N5 lessons with Burmese explanations, a spaced-repetition mistake bank, readiness tracking, and timed mock tests for Myanmar learners.",
-  openGraph: {
-    title: "JLPT N5 Burmese Prep",
-    description:
-      "Pass JLPT N5 with Burmese explanations. Short offline lessons, mistake bank, and timed mock tests.",
-    siteName: "JLPT N5 Burmese Prep",
-    type: "website",
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: "JLPT N5 Burmese Prep",
-    description:
-      "Pass JLPT N5 with Burmese explanations. Offline lessons, mistake bank, and timed mock tests.",
-  },
+  title: "Nebula Admin",
+  description: "Administration for Nebula's JLPT N5 content.",
+  icons: { icon: "/nebula-mark.svg" },
+  robots: { index: false, follow: false },
 };
 
 export default async function RootLayout({

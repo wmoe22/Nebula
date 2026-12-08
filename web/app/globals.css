@@ -39,3 +39,50 @@ html:has(dialog[open]) {
 :lang(my) body {
   line-height: 1.65;
 }
+
+.admin-login {
+  --login-ink: #102a43;
+  --login-muted: #4b5c69;
+  --login-line: #d4dcd8;
+  background: #f7f8f5;
+  color: var(--login-ink);
+}
+
+.admin-login-card,
+.admin-login-secondary {
+  border-color: var(--login-line);
+}
+
+.admin-login-card {
+  box-shadow: 0 12px 32px -26px #102a4366;
+}
+
+.admin-login-muted {
+  color: var(--login-muted);
+}
+
+.admin-login-input {
+  border-color: #a0aca9;
+}
+
+.admin-login-secondary {
+  background: #fff;
+}
+
+.admin-login-secondary:hover {
+  background: #edf3ef;
+}
+
+.admin-login-submit {
+  background: var(--login-ink);
+  color: #fff;
+}
+
+.admin-login-submit:hover:not(:disabled) {
+  background: #1b405e;
+}
+
+.admin-login :is(button, input):focus-visible {
+  outline: 2px solid #13664d;
+  outline-offset: 2px;
+}

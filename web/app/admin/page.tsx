@@ -1,6 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import Image from "next/image";
 import { useRouter } from "next/navigation";
 import { CsvImportModal } from "@/components/CsvImportModal";
 import { ConfirmDialog, Modal } from "@/components/Modal";
@@ -27,6 +28,20 @@ const PAGE_SIZE = 50;
 const METADATA_PAGE_SIZE = 500;
 const EMPTY_LESSONS: Lesson[] = [];
 const EMPTY_QUESTIONS: Question[] = [];
+const WORKSPACE_SECTIONS = ["overview", "curriculum", "reports", "studyGuides"] as const;
+
+type WorkspaceSection = (typeof WORKSPACE_SECTIONS)[number];
+type WorkspaceStats = {
+  totalUsers: number | null;
+  lessonsCompleted: number | null;
+  mostMissed: AdminDashboardStats["mostMissed"] | null;
+};
+type UnitLoadState =
+  | { status: "loading" }
+  | { status: "ready"; units: Unit[] }
+  | { status: "error"; message: string };
+
+const EMPTY_UNITS: Unit[] = [];
 
 function questionSearchFilter(needle: string) {
   const literalRegex = needle.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
@@ -44,15 +59,18 @@ export default function AdminPage() {
   const router = useRouter();
   const { t, toggleLocale } = useI18n();
 
+  const [section, setSection] = useState<WorkspaceSection>("overview");
+  const workspaceHeading = useRef<HTMLHeadingElement>(null);
   const [checkingAuth, setCheckingAuth] = useState(true);
-  const [stats, setStats] = useState<AdminDashboardStats>({
-    totalUsers: 0,
-    lessonsCompleted: 0,
-    mostMissed: [],
+  const [stats, setStats] = useState<WorkspaceStats>({
+    totalUsers: null,
+    lessonsCompleted: null,
+    mostMissed: null,
   });
-  const [openReports, setOpenReports] = useState<QuestionReport[]>([]);
-  const [openReportsTotal, setOpenReportsTotal] = useState(0);
-  const [units, setUnits] = useState<Unit[]>([]);
+  const [openReports, setOpenReports] = useState<QuestionReport[] | null>(null);
+  const [openReportsTotal, setOpenReportsTotal] = useState<number | null>(null);
+  const [reportsError, setReportsError] = useState<string | null>(null);
+  const [unitsResult, setUnitsResult] = useState<UnitLoadState>({ status: "loading" });
   const [lessonResult, setLessonResult] = useState<{ unitId: string; rows: Lesson[]; error?: string } | null>(null);
   const [lessonRevision, setLessonRevision] = useState(0);
   const [questionResult, setQuestionResult] = useState<{
@@ -104,6 +122,8 @@ export default function AdminPage() {
   const [preview, setPreview] = useState<{lesson: Lesson; questions: Question[]} | null>(null);
   const [studyCardsOpen, setStudyCardsOpen] = useState(false);
 
+  const units = unitsResult.status === "ready" ? unitsResult.units : EMPTY_UNITS;
+  const activeUnit = units.find(({ id }) => id === selectedUnitId);
   const currentLessons = lessonResult?.unitId === selectedUnitId ? lessonResult : null;
   const lessons = currentLessons?.rows ?? EMPTY_LESSONS;
   const selectedLessonId = lessonChoice?.unitId === selectedUnitId &&
@@ -187,9 +207,9 @@ export default function AdminPage() {
       .slice(0, 5);
 
     setStats({
-      totalUsers: userCount ?? 0,
-      lessonsCompleted: lessonCount ?? 0,
-      mostMissed,
+      totalUsers: userCount,
+      lessonsCompleted: lessonCount,
+      mostMissed: missesError ? null : mostMissed,
     });
     const normalizedReports = (reportRows ?? []).map((r) => {
       const rel = r.questions as Question | Question[] | null;
@@ -205,7 +225,8 @@ export default function AdminPage() {
       };
     });
     setOpenReports(normalizedReports);
-    setOpenReportsTotal(reportsCount ?? normalizedReports.length);
+    setOpenReportsTotal(reportsCount);
+    setReportsError(reportsError?.message ?? null);
   }, []);
 
   const loadUnits = useCallback(async () => {
@@ -215,11 +236,12 @@ export default function AdminPage() {
       .select("*")
       .order("sort_order", { ascending: true });
     if (error) {
+      setUnitsResult({ status: "error", message: error.message });
       setToast({ kind: "error", text: error.message });
       return;
     }
     const list = (data as Unit[]) ?? [];
-    setUnits(list);
+    setUnitsResult({ status: "ready", units: list });
     setSelectedUnitId((current) => list.find(({ id }) => id === current)?.id ?? list[0]?.id ?? null);
   }, []);
 
@@ -363,8 +385,7 @@ export default function AdminPage() {
         return;
       }
       setCheckingAuth(false);
-      await loadDashboard();
-      await loadUnits();
+      await Promise.all([loadDashboard(), loadUnits()]);
     };
     void verifyAdmin();
   }, [loadDashboard, loadUnits, router]);
@@ -557,9 +578,11 @@ export default function AdminPage() {
   };
 
   const handleSignOut = async () => {
-    const supabase = getSupabaseClient();
-    await supabase.auth.signOut();
-    router.replace("/admin/login");
+    await runBusy("sign-out", async () => {
+      const { error } = await getSupabaseClient().auth.signOut();
+      if (error) throw new Error(t.admin.signOutFailed);
+      router.replace("/admin/login");
+    });
   };
 
   if (checkingAuth) {
@@ -576,32 +599,75 @@ export default function AdminPage() {
     ? (lessons.find((l) => l.id === selectedLessonId) ?? null)
     : null;
   const pageCount = Math.max(1, Math.ceil(questionsTotal / PAGE_SIZE));
+  const openSection = (next: WorkspaceSection) => {
+    setSection(next);
+    requestAnimationFrame(() => workspaceHeading.current?.focus());
+  };
 
   return (
-    <div className="min-h-screen bg-slate-50">
-      <header className="border-b border-slate-200 bg-white">
-        <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-4">
-          <h1 className="text-xl font-bold text-slate-900">{t.admin.title}</h1>
-          <div className="flex items-center gap-3">
-            <button
-              type="button"
-              onClick={toggleLocale}
-              className="rounded-xl border border-slate-300 px-3 py-1.5 text-sm font-medium text-slate-700"
-            >
-              {t.common.languageToggle}
-            </button>
-            <button
-              type="button"
-              onClick={handleSignOut}
-              className="rounded-xl border border-slate-300 px-3 py-1.5 text-sm font-medium text-slate-700 hover:bg-slate-100"
-            >
-              {t.common.signOut}
-            </button>
+    <div className="min-h-screen bg-[#f9f8f4] lg:grid lg:grid-cols-[14rem_minmax(0,1fr)]">
+      <a
+        href="#workspace-main"
+        className="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-50 focus:rounded-lg focus:bg-white focus:px-4 focus:py-2"
+      >
+        {t.admin.skipToContent}
+      </a>
+      <header className="flex flex-wrap items-center justify-between gap-2 bg-[#102a43] px-4 py-3 text-white lg:sticky lg:top-0 lg:h-dvh lg:flex-col lg:flex-nowrap lg:items-stretch lg:justify-start lg:gap-6 lg:overflow-y-auto lg:px-4 lg:py-5">
+        <div className="flex min-w-0 items-center gap-2 lg:px-2">
+          <Image src="/nebula-mark.svg" alt="" width={36} height={36} className="shrink-0 rounded-md" />
+          <div className="min-w-0">
+            <p className="font-semibold leading-tight">Nebula</p>
+            <p className="mt-0.5 text-xs text-slate-300">{t.admin.workspace}</p>
           </div>
+        </div>
+        <nav aria-label={t.admin.workspace} className="order-last grid w-full grid-cols-2 gap-1 sm:grid-cols-4 lg:order-none lg:grid-cols-1">
+          {WORKSPACE_SECTIONS.map((item) => (
+            <button
+              key={item}
+              type="button"
+              aria-current={section === item ? "page" : undefined}
+              aria-controls={`workspace-${item}`}
+              onClick={() => setSection(item)}
+              className="min-h-11 rounded-lg px-3 text-left text-sm font-semibold text-slate-200 transition-colors hover:bg-white/10 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#a8f0c6] aria-[current=page]:bg-[#a8f0c6] aria-[current=page]:text-[#102a43] motion-reduce:transition-none"
+            >
+              {t.admin[item]}
+            </button>
+          ))}
+        </nav>
+        <div className="ml-auto flex max-w-full flex-wrap gap-1 lg:mt-auto lg:ml-0 lg:w-full lg:border-t lg:border-white/20 lg:pt-3">
+          <button
+            type="button"
+            onClick={toggleLocale}
+            className="min-h-11 rounded-lg px-2.5 text-sm font-medium text-slate-200 hover:bg-white/10 focus-visible:outline-2 focus-visible:outline-[#a8f0c6]"
+          >
+            {t.common.languageToggle}
+          </button>
+          <button
+            type="button"
+            disabled={busyKey !== null}
+            onClick={() => void handleSignOut()}
+            className="min-h-11 rounded-lg px-2.5 text-sm font-medium text-slate-200 hover:bg-white/10 focus-visible:outline-2 focus-visible:outline-[#a8f0c6] disabled:opacity-50"
+          >
+            {t.common.signOut}
+          </button>
         </div>
       </header>
 
-      <main className="mx-auto max-w-7xl space-y-6 px-6 py-6">
+      <main id="workspace-main" tabIndex={-1} className="mx-auto w-full max-w-[92rem] min-w-0 space-y-5 px-4 py-5 sm:px-6 lg:px-8 lg:py-8">
+        <header className="flex flex-wrap items-center justify-between gap-3">
+          <h1 ref={workspaceHeading} tabIndex={-1} className="text-[1.75rem] font-semibold leading-tight tracking-tight text-[#102a43] sm:text-4xl">
+            {t.admin[section]}
+          </h1>
+          {section === "overview" && (
+            <button
+              type="button"
+              onClick={() => openSection("curriculum")}
+              className="min-h-11 rounded-lg bg-[#102a43] px-4 text-sm font-semibold text-white hover:bg-[#233f5c] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#102a43]"
+            >
+              {t.admin.openCurriculum}
+            </button>
+          )}
+        </header>
         {toast && (
           <div
             role={toast.kind === "error" ? "alert" : "status"}
@@ -622,63 +688,77 @@ export default function AdminPage() {
             </button>
           </div>
         )}
-        <section>
-          <h2 className="mb-3 text-sm font-bold uppercase tracking-wide text-slate-500">
-            {t.admin.dashboard}
-          </h2>
-          <div className="grid gap-4 sm:grid-cols-3">
-            <div className="rounded-2xl border border-slate-200 bg-white p-4">
-              <p className="text-xs font-medium text-slate-500">
-                {t.admin.totalUsers}
-              </p>
-              <p className="mt-1 text-2xl font-bold text-slate-900">
-                {stats.totalUsers}
-              </p>
-            </div>
-            <div className="rounded-2xl border border-slate-200 bg-white p-4">
-              <p className="text-xs font-medium text-slate-500">
-                {t.admin.lessonsCompleted}
-              </p>
-              <p className="mt-1 text-2xl font-bold text-slate-900">
-                {stats.lessonsCompleted}
-              </p>
-            </div>
-            <div className="rounded-2xl border border-slate-200 bg-white p-4">
-              <p className="text-xs font-medium text-slate-500">
-                {t.admin.mostMissed}
-              </p>
-              <p className="mt-0.5 text-[11px] text-slate-600">{t.admin.mostMissedNote}</p>
-              {stats.mostMissed.length === 0 ? (
-                <p className="mt-2 text-xs text-slate-500">
-                  {t.admin.noMissedYet}
-                </p>
-              ) : (
-                <ul className="mt-2 space-y-1 text-xs text-slate-700">
-                  {stats.mostMissed.map((m) => (
-                    <li key={m.question_id} className="flex justify-between gap-2">
-                      <span className="truncate">{m.prompt_ja}</span>
-                      <span className="shrink-0 font-semibold text-red-600">
-                        {m.miss_count} {t.admin.missesCount}
-                      </span>
-                    </li>
-                  ))}
-                </ul>
-              )}
-            </div>
-          </div>
-        </section>
+        <div id="workspace-overview" hidden={section !== "overview"}>
+          <dl className="grid gap-3 sm:grid-cols-3">
+            {[
+              { label: t.admin.totalUsers, value: stats.totalUsers },
+              { label: t.admin.lessonsCompleted, value: stats.lessonsCompleted },
+              { label: t.admin.openReports, value: openReportsTotal, action: "reports" as const },
+            ].map(({ label, value, action }) => (
+              <div key={label} className="rounded-xl border border-slate-200 bg-white p-4 sm:p-5">
+                <dt className="text-sm font-medium text-slate-600">{label}</dt>
+                <dd className="mt-2 flex flex-wrap items-center justify-between gap-2">
+                  <span className="text-3xl font-semibold tracking-tight text-[#102a43] tabular-nums">
+                    {value ?? "—"}
+                  </span>
+                  {action && (
+                    <button
+                      type="button"
+                      onClick={() => openSection(action)}
+                      className="min-h-11 rounded-lg px-2 text-sm font-semibold text-[#102a43] underline-offset-4 hover:bg-slate-50 hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#102a43]"
+                    >
+                      {t.admin.reviewReports}
+                    </button>
+                  )}
+                </dd>
+              </div>
+            ))}
+          </dl>
+          <section className="mt-4 rounded-xl border border-slate-200 bg-white p-4 sm:p-5">
+            <h2 className="text-lg font-semibold text-[#102a43]">{t.admin.mostMissed}</h2>
+            <p className="mt-1 text-sm text-slate-600">{t.admin.mostMissedNote}</p>
+            {stats.mostMissed === null ? null : stats.mostMissed.length === 0 ? (
+              <p className="mt-4 border-t border-slate-200 pt-4 text-sm text-slate-600">{t.admin.noMissedYet}</p>
+            ) : (
+              <ul className="mt-3 divide-y divide-slate-200 text-sm text-slate-800">
+                {stats.mostMissed.map((item) => (
+                  <li key={item.question_id} className="flex items-start justify-between gap-3 py-3">
+                    <span lang="ja" className="min-w-0 break-words">{item.prompt_ja}</span>
+                    <span className="shrink-0 font-medium text-slate-600 tabular-nums">
+                      {item.miss_count} {item.miss_count === 1 ? t.admin.oneMiss : t.admin.missesCount}
+                    </span>
+                  </li>
+                ))}
+              </ul>
+            )}
+          </section>
+        </div>
 
-        <section className="rounded-2xl border border-slate-200 bg-white p-4">
+        <section id="workspace-reports" hidden={section !== "reports"} className="rounded-xl border border-slate-200 bg-white p-4 sm:p-5">
           <div className="flex items-center justify-between">
-            <h2 className="text-sm font-bold uppercase tracking-wide text-slate-500">
-              {t.admin.openReports} ({openReportsTotal >= 30 ? `${openReportsTotal}` : openReports.length})
+            <h2 className="text-lg font-semibold text-[#102a43]">
+              {t.admin.openReports}{openReportsTotal !== null && ` (${openReportsTotal})`}
             </h2>
           </div>
-          {openReportsTotal >= 30 && (
+          {(openReportsTotal ?? openReports?.length ?? 0) >= 30 && (
             <p className="mt-1 text-[11px] text-slate-600">{t.admin.reportsMoreNote}</p>
           )}
-          {openReports.length === 0 ? (
-            <p className="mt-2 text-xs text-slate-500">{t.admin.noOpenReports}</p>
+          {reportsError ? (
+            <div className="mt-3 text-sm text-slate-700">
+              <p role="alert">{reportsError}</p>
+              <button
+                type="button"
+                disabled={busyKey !== null}
+                className="mt-2 min-h-10 font-semibold underline disabled:opacity-50"
+                onClick={() => void runBusy("reload-reports", loadDashboard)}
+              >
+                {t.common.retry}
+              </button>
+            </div>
+          ) : openReports === null ? (
+            <p role="status" className="mt-3 text-sm text-slate-600">{t.common.loading}</p>
+          ) : openReports.length === 0 ? (
+            <p className="mt-3 text-sm text-slate-600">{t.admin.noOpenReports}</p>
           ) : (
             <div className="mt-3 space-y-2">
               {openReports.map((rep) => (
@@ -686,7 +766,7 @@ export default function AdminPage() {
                   key={rep.id}
                   className="flex flex-wrap items-start justify-between gap-2 rounded-xl border border-amber-200 bg-amber-50/40 p-3"
                 >
-                  <div className="max-w-2xl space-y-1">
+                  <div className="w-full min-w-0 max-w-2xl space-y-1 md:w-auto md:flex-1">
                     <div className="flex flex-wrap items-center gap-1.5 text-[11px] font-semibold">
                       <span className="rounded-md bg-red-100 px-2 py-0.5 text-red-800">
                         {rep.reason}
@@ -697,11 +777,11 @@ export default function AdminPage() {
                         </span>
                       )}
                     </div>
-                    <p className="text-sm font-semibold text-slate-900">
+                    <p className="break-words text-sm font-semibold text-slate-900">
                       {rep.questions?.prompt_ja ?? rep.question_prompt_ja ?? rep.question_id}
                     </p>
                     {rep.note && (
-                      <p className="text-xs text-slate-700">{rep.note}</p>
+                      <p className="break-words text-sm text-slate-700">{rep.note}</p>
                     )}
                   </div>
                   <div className="flex flex-wrap gap-1.5">
@@ -740,27 +820,46 @@ export default function AdminPage() {
           )}
         </section>
 
-        <section className="grid gap-6 lg:grid-cols-12">
-          <div className="rounded-2xl border border-slate-200 bg-white p-4 lg:col-span-4">
-            <div className="flex items-center justify-between">
+        <section id="workspace-curriculum" hidden={section !== "curriculum"} className="grid gap-4 lg:grid-cols-[minmax(14rem,1fr)_minmax(0,2fr)]">
+          <div className="min-w-0 rounded-xl border border-slate-200 bg-white p-4 xl:self-start">
+            <div className="flex flex-wrap items-center justify-between gap-2">
               <h2 className="text-base font-bold text-slate-900">
                 {t.admin.units}
               </h2>
               <button
                 type="button"
                 onClick={() => openUnitForm(null)}
-                className="rounded-xl bg-green-700 px-3 py-1.5 text-xs font-semibold text-white"
+                className="min-h-10 rounded-lg bg-[#102a43] px-3 text-sm font-semibold text-white hover:bg-[#233f5c]"
               >
                 + {t.admin.addUnit}
               </button>
             </div>
-            <div className="mt-3 space-y-2">
+            <div className="mt-3 max-h-56 space-y-2 overflow-y-auto pr-1 xl:max-h-80">
+              {unitsResult.status === "loading" && (
+                <p role="status" className="text-sm text-slate-600">{t.common.loading}</p>
+              )}
+              {unitsResult.status === "error" && (
+                <div className="text-sm text-slate-700">
+                  <p role="alert">{unitsResult.message}</p>
+                  <button
+                    type="button"
+                    disabled={busyKey !== null}
+                    className="mt-2 min-h-10 font-semibold underline disabled:opacity-50"
+                    onClick={() => void runBusy("reload-units", loadUnits)}
+                  >
+                    {t.common.retry}
+                  </button>
+                </div>
+              )}
+              {unitsResult.status === "ready" && units.length === 0 && (
+                <p className="text-sm text-slate-600">{t.admin.noUnits}</p>
+              )}
               {units.map((u) => (
                 <div
                   key={u.id}
-                  className={`flex items-start gap-1 rounded-xl border p-3 ${
+                  className={`flex flex-wrap items-start gap-1 rounded-lg border p-2.5 ${
                     selectedUnitId === u.id
-                      ? "border-green-600 bg-green-50"
+                      ? "border-[#79aa90] bg-[#eef8f0]"
                       : "border-slate-200 hover:bg-slate-50"
                   }`}
                 >
@@ -773,7 +872,7 @@ export default function AdminPage() {
                       setLessonChoice(null);
                       resetFilters();
                     }}
-                    className="min-w-0 flex-1 text-left"
+                    className="min-h-10 min-w-24 flex-1 break-words text-left"
                   >
                     <span className="block text-sm font-semibold text-slate-900">
                       {u.sort_order}. {u.title_ja}
@@ -787,7 +886,7 @@ export default function AdminPage() {
                     <button
                       type="button"
                       onClick={() => openUnitForm(u)}
-                      className="rounded-lg px-2 py-1 text-xs text-slate-600 hover:bg-white"
+                      className="min-h-9 rounded-md px-2 text-xs text-slate-700 hover:bg-white"
                     >
                       {t.common.edit}
                     </button>
@@ -801,7 +900,7 @@ export default function AdminPage() {
                           label: `${u.sort_order}. ${u.title_ja}${selectedUnitId === u.id ? ` (${lessons.length} ${t.admin.lessons.toLowerCase()})` : ""}`,
                         })
                       }
-                      className="rounded-lg px-2 py-1 text-xs text-red-600 hover:bg-white disabled:opacity-50"
+                      className="min-h-9 rounded-md px-2 text-xs text-red-700 hover:bg-white disabled:opacity-50"
                     >
                       {t.common.delete}
                     </button>
@@ -811,7 +910,7 @@ export default function AdminPage() {
             </div>
 
             <div className="mt-6 border-t border-slate-200 pt-4">
-              <div className="flex items-center justify-between">
+              <div className="flex flex-wrap items-center justify-between gap-2">
                 <h2 className="text-base font-bold text-slate-900">
                   {t.admin.lessons}
                 </h2>
@@ -819,7 +918,7 @@ export default function AdminPage() {
                   <button
                     type="button"
                     onClick={() => openLessonForm(null)}
-                    className="rounded-xl bg-sky-700 px-3 py-1.5 text-xs font-semibold text-white"
+                    className="min-h-10 rounded-lg border border-slate-300 px-3 text-sm font-semibold text-[#102a43] hover:bg-slate-50"
                   >
                     + {t.admin.addLesson}
                   </button>
@@ -836,9 +935,10 @@ export default function AdminPage() {
                   <p role="alert">{currentLessons.error}</p>
                   <button type="button" className="mt-2 underline" onClick={refreshLessons}>{t.common.retry}</button>
                 </div>
+              ) : lessons.length === 0 ? (
+                <p className="mt-3 text-sm text-slate-600">{t.admin.noLessons}</p>
               ) : (
-                <div className="mt-3 space-y-2">
-                  {lessons.length > 0 && (
+                <div className="mt-3 max-h-52 space-y-2 overflow-y-auto pr-1 xl:max-h-72">
                     <button
                       type="button"
                       aria-current={selectedLessonId === ALL_LESSONS_ID ? "true" : undefined}
@@ -849,7 +949,7 @@ export default function AdminPage() {
                       }}
                       className={`w-full cursor-pointer rounded-xl border p-3 text-left ${
                         selectedLessonId === ALL_LESSONS_ID
-                          ? "border-sky-600 bg-sky-50"
+                          ? "border-[#79aa90] bg-[#eef8f0]"
                           : "border-slate-200 hover:bg-slate-50"
                       }`}
                     >
@@ -857,13 +957,12 @@ export default function AdminPage() {
                         {t.admin.allLessonsInUnit}
                       </span>
                     </button>
-                  )}
                   {lessons.map((l) => (
                     <div
                       key={l.id}
-                      className={`flex items-start gap-1 rounded-xl border p-3 ${
+                      className={`flex flex-wrap items-start gap-1 rounded-lg border p-2.5 ${
                         selectedLessonId === l.id
-                          ? "border-sky-600 bg-sky-50"
+                          ? "border-[#79aa90] bg-[#eef8f0]"
                           : "border-slate-200 hover:bg-slate-50"
                       }`}
                     >
@@ -875,7 +974,7 @@ export default function AdminPage() {
                           setLessonChoice({ unitId: selectedUnitId, id: l.id });
                           resetFilters();
                         }}
-                        className="min-w-0 flex-1 text-left"
+                        className="min-h-10 min-w-24 flex-1 break-words text-left"
                       >
                         <span className="block text-sm font-semibold text-slate-900">
                           {l.sort_order}. {l.title_ja}
@@ -886,7 +985,7 @@ export default function AdminPage() {
                         <button
                           type="button"
                           onClick={() => openLessonForm(l)}
-                          className="rounded-lg px-2 py-1 text-xs text-slate-600 hover:bg-white"
+                          className="min-h-9 rounded-md px-2 text-xs text-slate-700 hover:bg-white"
                         >
                           {t.common.edit}
                         </button>
@@ -900,7 +999,7 @@ export default function AdminPage() {
                               label: `${l.sort_order}. ${l.title_ja}`,
                             })
                           }
-                          className="rounded-lg px-2 py-1 text-xs text-red-600 hover:bg-white disabled:opacity-50"
+                          className="min-h-9 rounded-md px-2 text-xs text-red-700 hover:bg-white disabled:opacity-50"
                         >
                           {t.common.delete}
                         </button>
@@ -912,8 +1011,21 @@ export default function AdminPage() {
             </div>
           </div>
 
-          <div className="rounded-2xl border border-slate-200 bg-white p-4 lg:col-span-8">
+          <div className="min-w-0 rounded-xl border border-slate-200 bg-white p-4">
             <div className="space-y-3 border-b border-slate-200 pb-3">
+              {activeUnit && (
+                <ol aria-label={t.admin.curriculum} className="flex flex-wrap items-center gap-x-2 gap-y-1 text-sm text-slate-600">
+                  <li lang="ja" className="max-w-full break-words">{activeUnit.title_ja}</li>
+                  {selectedLessonId && (
+                    <li className="flex min-w-0 items-start gap-2">
+                      <span aria-hidden="true">/</span>
+                      <span lang={activeLesson ? "ja" : undefined} className="min-w-0 break-words font-medium text-[#102a43]">
+                        {activeLesson?.title_ja ?? t.admin.allLessonsInUnit}
+                      </span>
+                    </li>
+                  )}
+                </ol>
+              )}
               <div className="flex flex-wrap items-center justify-between gap-3">
                 <h2 className="text-base font-bold text-slate-900">
                   {t.admin.questions} {currentQuestionPage && !currentQuestionPage.error && `(${questionsTotal})`}
@@ -950,7 +1062,7 @@ export default function AdminPage() {
                         setEditingQuestion(null);
                         setEditorOpen(true);
                       }}
-                      className="rounded-xl bg-green-700 px-3 py-1.5 text-xs font-semibold text-white"
+                      className="min-h-10 rounded-lg bg-[#102a43] px-3 text-sm font-semibold text-white hover:bg-[#233f5c] disabled:opacity-50"
                     >
                       + {t.admin.addQuestion}
                     </button>
@@ -966,7 +1078,7 @@ export default function AdminPage() {
                       setPage(0);
                       setSkillFilter(e.target.value as "all" | SkillType);
                     }}
-                    className="rounded-xl border border-slate-300 px-2.5 py-1 text-xs"
+                      className="min-h-10 max-w-full rounded-lg border border-slate-300 px-2.5 text-sm"
                   >
                     <option value="all">{t.admin.allSkills}</option>
                     <option value="vocab">vocab</option>
@@ -981,7 +1093,7 @@ export default function AdminPage() {
                       setPage(0);
                       setTypeFilter(e.target.value as "all" | QuestionType);
                     }}
-                    className="rounded-xl border border-slate-300 px-2.5 py-1 text-xs"
+                      className="min-h-10 max-w-full rounded-lg border border-slate-300 px-2.5 text-sm"
                   >
                     <option value="all">{t.admin.allTypes}</option>
                     <option value="multiple_choice">multiple_choice</option>
@@ -997,7 +1109,7 @@ export default function AdminPage() {
                       setPage(0);
                       setStatusFilter(e.target.value as "all" | QuestionStatus);
                     }}
-                    className="rounded-xl border border-slate-300 px-2.5 py-1 text-xs"
+                      className="min-h-10 max-w-full rounded-lg border border-slate-300 px-2.5 text-sm"
                   >
                     <option value="all">{t.admin.allStatuses}</option>
                     <option value="draft">{t.admin.draft}</option>
@@ -1011,7 +1123,7 @@ export default function AdminPage() {
                       setPage(0);
                       setTagFilter(e.target.value);
                     }}
-                    className="max-w-[220px] rounded-xl border border-slate-300 px-2.5 py-1 text-xs"
+                      className="min-h-10 max-w-full rounded-lg border border-slate-300 px-2.5 text-sm"
                   >
                     <option value="all">{t.admin.allTags}</option>
                     {(metadata?.tags ?? (tagFilter === "all" ? [] : [tagFilter])).map((tag) => (
@@ -1030,7 +1142,7 @@ export default function AdminPage() {
                     }}
                     aria-label={t.admin.searchQuestions}
                     placeholder={t.admin.searchQuestions}
-                    className="min-w-[180px] flex-1 rounded-xl border border-slate-300 px-2.5 py-1 text-xs"
+                    className="min-h-10 min-w-0 flex-[1_1_180px] rounded-lg border border-slate-300 px-2.5 text-sm"
                   />
                   {hasActiveFilters && (
                     <button
@@ -1080,7 +1192,7 @@ export default function AdminPage() {
                     className="rounded-xl border border-slate-200 p-3 hover:bg-slate-50"
                   >
                     <div className="flex flex-wrap items-start justify-between gap-2">
-                      <div className="max-w-xl">
+                      <div className="max-w-full min-w-0 break-words">
                         <div className="flex flex-wrap items-center gap-1.5 text-[11px] font-semibold">
                           {selectedLessonId === ALL_LESSONS_ID && parentLesson && (
                             <span className="rounded-md bg-indigo-50 px-2 py-0.5 text-indigo-700">
@@ -1227,7 +1339,9 @@ export default function AdminPage() {
           </div>
         </section>
 
-        <TutorContentCmsSection />
+        <div id="workspace-studyGuides" hidden={section !== "studyGuides"}>
+          <TutorContentCmsSection />
+        </div>
       </main>
 
       {unitFormOpen && (
@@ -1346,7 +1460,7 @@ export default function AdminPage() {
         </Modal>
       )}
 
-      {editorOpen && editingQuestion && (isSpecificLesson || selectedLessonId === ALL_LESSONS_ID || openReports.some((r) => r.questions?.id === editingQuestion.id)) && (
+      {editorOpen && editingQuestion && (isSpecificLesson || selectedLessonId === ALL_LESSONS_ID || openReports?.some((r) => r.questions?.id === editingQuestion.id)) && (
         <QuestionEditor
           lessonId={editingQuestion.lesson_id}
           initialQuestion={editingQuestion}

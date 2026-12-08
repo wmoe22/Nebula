@@ -98,6 +98,8 @@ vi.mock("@/lib/supabase", () => ({
 
 it("browses beyond 1,000 questions using filtered-scope server pages", async () => {
   render(<I18nProvider initialLocale="en"><AdminPage /></I18nProvider>);
+  expect(await screen.findByRole("heading", { name: "Overview" })).toBeVisible();
+  fireEvent.click(screen.getByRole("button", { name: "Curriculum" }));
   fireEvent.click(await screen.findByRole("button", { name: /Second lesson/ }));
   expect(await screen.findByText("Server result 1")).toBeInTheDocument();
   expect(screen.getByRole("heading", { name: "Questions (1001)" })).toBeInTheDocument();
@@ -106,6 +108,11 @@ it("browses beyond 1,000 questions using filtered-scope server pages", async () 
     expect(await screen.findByText(`Server result ${page * 50 + 1}`)).toBeInTheDocument();
   }
   expect(questionRanges).toHaveBeenLastCalledWith(1000, 1049);
+  fireEvent.click(screen.getByRole("button", { name: "Reports" }));
+  expect(screen.getByRole("heading", { name: "Reports" })).toBeVisible();
+  expect(screen.queryByRole("heading", { name: "Questions (1001)" })).not.toBeInTheDocument();
+  fireEvent.click(screen.getByRole("button", { name: "Curriculum" }));
+  expect(screen.getByText("Server result 1001")).toBeVisible();
   const secondLesson = screen.getByRole("button", { name: /Second lesson/ });
   expect(secondLesson).toHaveAttribute("aria-current", "true");
   expect(within(secondLesson).getByText(/Second lesson/)).toBeVisible();
