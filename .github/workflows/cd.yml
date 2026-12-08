@@ -1,0 +1,275 @@
+name: CD
+
+# Prod deploys are secret-guarded: jobs skip cleanly until the credentials
+# documented in docs/CI_CD.md are added as repository secrets.
+# Build-only jobs (GHCR image, mobile release artifacts on tags) always run.
+
+on:
+  push:
+    branches: [main]
+    tags: ["v*.*.*"]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: cd-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  configure:
+    name: Resolve deploy configuration
+    runs-on: ubuntu-latest
+    outputs:
+      has_vercel: ${{ steps.flags.outputs.has_vercel }}
+      has_deploy: ${{ steps.flags.outputs.has_deploy }}
+      has_supabase: ${{ steps.flags.outputs.has_supabase }}
+      has_keystore: ${{ steps.flags.outputs.has_keystore }}
+    steps:
+      - id: flags
+        env:
+          VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
+          VERCEL_ORG_ID: ${{ secrets.VERCEL_ORG_ID }}
+          VERCEL_PROJECT_ID: ${{ secrets.VERCEL_PROJECT_ID }}
+          DEPLOY_HOST: ${{ secrets.DEPLOY_HOST }}
+          DEPLOY_SSH_KEY: ${{ secrets.DEPLOY_SSH_KEY }}
+          SUPABASE_ACCESS_TOKEN: ${{ secrets.SUPABASE_ACCESS_TOKEN }}
+          SUPABASE_DB_PASSWORD: ${{ secrets.SUPABASE_DB_PASSWORD }}
+          SUPABASE_PROJECT_REF: ${{ secrets.SUPABASE_PROJECT_REF }}
+          ANDROID_KEYSTORE_BASE64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
+        run: |
+          flag() { if [ -n "$1" ]; then echo "true"; else echo "false"; fi; }
+          echo "has_vercel=$( [ -n "$VERCEL_TOKEN" ] && [ -n "$VERCEL_ORG_ID" ] && [ -n "$VERCEL_PROJECT_ID" ] && echo true || echo false)" >> "$GITHUB_OUTPUT"
+          echo "has_deploy=$( [ -n "$DEPLOY_HOST" ] && [ -n "$DEPLOY_SSH_KEY" ] && echo true || echo false)" >> "$GITHUB_OUTPUT"
+          echo "has_supabase=$( [ -n "$SUPABASE_ACCESS_TOKEN" ] && [ -n "$SUPABASE_DB_PASSWORD" ] && [ -n "$SUPABASE_PROJECT_REF" ] && echo true || echo false)" >> "$GITHUB_OUTPUT"
+          echo "has_keystore=$(flag "$ANDROID_KEYSTORE_BASE64")" >> "$GITHUB_OUTPUT"
+
+  web-vercel:
+    name: Deploy web (Vercel)
+    needs: configure
+    if: github.ref_type == 'branch' && needs.configure.outputs.has_vercel == 'true'
+    runs-on: ubuntu-latest
+    env:
+      VERCEL_ORG_ID: ${{ secrets.VERCEL_ORG_ID }}
+      VERCEL_PROJECT_ID: ${{ secrets.VERCEL_PROJECT_ID }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 10
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: pnpm
+          cache-dependency-path: web/pnpm-lock.yaml
+      - name: Install Vercel CLI
+        run: pnpm install -g vercel@latest
+      - name: Pull Vercel environment
+        working-directory: web
+        run: |
+          if [ "${{ github.ref_name }}" = "main" ]; then
+            vercel pull --yes --environment=production --token="${{ secrets.VERCEL_TOKEN }}"
+          else
+            vercel pull --yes --environment=preview --token="${{ secrets.VERCEL_TOKEN }}"
+          fi
+      - name: Build
+        working-directory: web
+        run: |
+          if [ "${{ github.ref_name }}" = "main" ]; then
+            vercel build --prod --token="${{ secrets.VERCEL_TOKEN }}"
+          else
+            vercel build --token="${{ secrets.VERCEL_TOKEN }}"
+          fi
+      - name: Deploy
+        working-directory: web
+        run: |
+          if [ "${{ github.ref_name }}" = "main" ]; then
+            URL=$(vercel deploy --prebuilt --prod --token="${{ secrets.VERCEL_TOKEN }}")
+          else
+            URL=$(vercel deploy --prebuilt --token="${{ secrets.VERCEL_TOKEN }}")
+          fi
+          echo "Deployed: $URL" >> "$GITHUB_STEP_SUMMARY"
+
+  backend-image:
+    name: Build backend image (GHCR)
+    if: github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      packages: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: docker/setup-buildx-action@v3
+      - uses: docker/login-action@v3
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+      - name: Derive image tags
+        id: tags
+        run: |
+          IMAGE="ghcr.io/${{ github.repository_owner }}/nebula-backend"
+          TAGS="${IMAGE}:sha-${{ github.sha }}"
+          if [ "${{ github.ref_type }}" = "tag" ]; then
+            TAGS="${TAGS},${IMAGE}:${{ github.ref_name }}"
+          elif [ "${{ github.ref_name }}" = "main" ]; then
+            TAGS="${TAGS},${IMAGE}:latest"
+          fi
+          echo "tags=$TAGS" >> "$GITHUB_OUTPUT"
+      - uses: docker/build-push-action@v6
+        with:
+          context: backend
+          file: backend/Dockerfile
+          platforms: linux/amd64,linux/arm64
+          push: true
+          tags: ${{ steps.tags.outputs.tags }}
+          cache-from: type=gha
+          cache-to: type=gha,mode=max
+
+  backend-deploy:
+    name: Deploy backend (SSH)
+    needs: [configure, backend-image]
+    if: github.ref == 'refs/heads/main' && needs.configure.outputs.has_deploy == 'true'
+    runs-on: ubuntu-latest
+    env:
+      DEPLOY_PATH: ${{ vars.DEPLOY_PATH || '/opt/nebula-backend' }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Copy compose file to server
+        uses: appleboy/scp-action@v0.1.7
+        with:
+          host: ${{ secrets.DEPLOY_HOST }}
+          username: ${{ secrets.DEPLOY_USER }}
+          key: ${{ secrets.DEPLOY_SSH_KEY }}
+          port: ${{ secrets.DEPLOY_PORT || '22' }}
+          source: deploy/docker-compose.backend.yml
+          target: ${{ env.DEPLOY_PATH }}
+      - name: Pull + restart via compose, then health-check
+        uses: appleboy/ssh-action@v1.2.0
+        env:
+          BACKEND_IMAGE: ghcr.io/${{ github.repository_owner }}/nebula-backend:sha-${{ github.sha }}
+        with:
+          host: ${{ secrets.DEPLOY_HOST }}
+          username: ${{ secrets.DEPLOY_USER }}
+          key: ${{ secrets.DEPLOY_SSH_KEY }}
+          port: ${{ secrets.DEPLOY_PORT || '22' }}
+          envs: BACKEND_IMAGE,DEPLOY_PATH
+          script: |
+            set -e
+            cd "$DEPLOY_PATH"
+            if [ -f docker-compose.backend.yml ]; then
+              mv docker-compose.backend.yml docker-compose.yml
+            fi
+            docker compose pull
+            docker compose up -d
+            docker image prune -f >/dev/null 2>&1 || true
+            for i in $(seq 1 15); do
+              if curl -sf http://127.0.0.1:8000/health >/dev/null; then
+                echo "backend healthy"
+                exit 0
+              fi
+              sleep 2
+            done
+            echo "backend health check failed; recent logs:"
+            docker compose logs --tail=50
+            exit 1
+
+  supabase-migrate:
+    name: Apply Supabase migrations
+    needs: configure
+    if: github.ref == 'refs/heads/main' && needs.configure.outputs.has_supabase == 'true'
+    runs-on: ubuntu-latest
+    env:
+      SUPABASE_ACCESS_TOKEN: ${{ secrets.SUPABASE_ACCESS_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: supabase/setup-cli@v1
+        with:
+          version: latest
+      - name: Link + push migrations
+        run: |
+          supabase link --project-ref "${{ secrets.SUPABASE_PROJECT_REF }}" --password "${{ secrets.SUPABASE_DB_PASSWORD }}"
+          supabase db push
+
+  mobile-release:
+    name: Android release (tag)
+    needs: configure
+    if: github.ref_type == 'tag'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    defaults:
+      run:
+        working-directory: mobile
+    steps:
+      - uses: actions/checkout@v4
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          cache: true
+      - name: Decode release keystore (if configured)
+        if: needs.configure.outputs.has_keystore == 'true'
+        env:
+          KEYSTORE_BASE64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
+        run: |
+          echo "::warning::Release signed with the configured upload keystore."
+          printf '%s' "$KEYSTORE_BASE64" | base64 --decode > android/app/upload-keystore.jks
+          cat > android/key.properties <<EOF
+          storeFile=upload-keystore.jks
+          storePassword=${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+          keyAlias=${{ secrets.ANDROID_KEY_ALIAS }}
+          keyPassword=${{ secrets.ANDROID_KEY_PASSWORD }}
+          EOF
+      - name: Warn when keystore missing (debug-signed artifact)
+        if: needs.configure.outputs.has_keystore != 'true'
+        run: echo "::warning::ANDROID_KEYSTORE_BASE64 not set — APK/AAB will be debug-signed (not Play-publishable). See docs/CI_CD.md."
+      - run: flutter pub get
+      - name: Build APK + AAB
+        env:
+          SUPABASE_PUBLISHABLE_KEY: ${{ secrets.SUPABASE_PUBLISHABLE_KEY }}
+          SUPABASE_PROXY_URL: ${{ vars.SUPABASE_PROXY_URL }}
+          API_BASE_URL: ${{ vars.API_BASE_URL }}
+        run: |
+          flutter build apk --release \
+            --dart-define=SUPABASE_PUBLISHABLE_KEY="${SUPABASE_PUBLISHABLE_KEY}" \
+            --dart-define=SUPABASE_PROXY_URL="${SUPABASE_PROXY_URL}" \
+            --dart-define=API_BASE_URL="${API_BASE_URL}"
+          flutter build appbundle --release \
+            --dart-define=SUPABASE_PUBLISHABLE_KEY="${SUPABASE_PUBLISHABLE_KEY}" \
+            --dart-define=SUPABASE_PROXY_URL="${SUPABASE_PROXY_URL}" \
+            --dart-define=API_BASE_URL="${API_BASE_URL}"
+      - name: Attach to GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          files: |
+            mobile/build/app/outputs/flutter-apk/app-release.apk
+            mobile/build/app/outputs/bundle/release/app-release.aab
+          fail_on_unmatched_files: true
+
+  ios-build:
+    name: iOS unsigned build (tag)
+    if: github.ref_type == 'tag'
+    runs-on: macos-latest
+    defaults:
+      run:
+        working-directory: mobile
+    steps:
+      - uses: actions/checkout@v4
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          cache: true
+      - run: flutter pub get
+      - name: Build iOS (no codesign)
+        run: flutter build ios --release --no-codesign
+      - name: Zip .app as artifact
+        run: |
+          cd build/ios/iphoneos
+          zip -r "../../../../ios-release.zip" -- *.app >/dev/null
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ios-unsigned-${{ github.ref_name }}
+          path: mobile/ios-release.zip
+          if-no-files-found: error

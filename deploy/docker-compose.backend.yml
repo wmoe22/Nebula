@@ -1,0 +1,16 @@
+# Production compose for the FastAPI backend.
+# Lives on the server at ~/nebula-backend/docker-compose.yml with a sibling
+# .env file (SUPABASE_URL, SUPABASE_SERVICE_ROLE_KEY, SUPABASE_JWT_SECRET,
+# BACKEND_CORS_ORIGINS, ...). CI copies this file there and runs
+# `docker compose pull && docker compose up -d`.
+services:
+  api:
+    image: ${BACKEND_IMAGE:-ghcr.io/wmoe22/nebula-backend:latest}
+    restart: unless-stopped
+    env_file:
+      - .env
+    environment:
+      APP_ENV: production
+    # Bind to localhost only: put Caddy/nginx in front for TLS + domain.
+    ports:
+      - "127.0.0.1:8000:8000"
