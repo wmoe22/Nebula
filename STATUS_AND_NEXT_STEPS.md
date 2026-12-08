@@ -18,6 +18,11 @@ and all eight Playwright tests passed with both public Supabase variables
 empty. The default Turbopack build hit a local socket permission error.
 Docker is unavailable here, so the image and migration checks remain open.
 
+The first GitHub run passed the web job, including the default Turbopack
+build and Playwright. Backend lint and Flutter analysis failed after CI
+selected newer tools than the local baseline. The follow-up pins Ruff to
+`0.15.14` and Flutter to `3.44.0` so GitHub can retest that baseline.
+
 Deliberately excluded from any commit so far (decide explicitly):
 `.tmp_gen6/`, `.tmp_gen9/` (scratch generators), `dark.png`, `exampletheme.jpg`,
 `finger_counter.py` (orphan — its model file doesn't exist),
@@ -123,11 +128,13 @@ verified against a database**:
    the three seeding and audio scripts use private variable names for service
    credentials. No public service-role or secret variable names remain in
    those files. Rotate credentials if a prior web build exposed them.
-4. **Content QA (product-critical, untouched).** Burmese translation
+4. **Content QA (product-critical).** Burmese translation
    accuracy, wrong "correct" answers, Zawgyi-encoding leftovers, duplicates
    in master CSVs, coverage vs `questionbank/jlpt_n5_blueprints_audit.md`.
-   Start from `logs/qa_report.md` + `curriculum/coverage_gaps.md`, run
-   `scripts/validate_curriculum.py` and `scripts/check_burmese_unicode.py`.
+   `scripts/validate_curriculum.py` passed. The Burmese Unicode scan of 48
+   files flagged likely Zawgyi or inconclusive segments in source extracts,
+   curriculum data, and progress logs. Review the segments before converting
+   text. Use `logs/qa_report.md` and `curriculum/coverage_gaps.md` for context.
 5. **JWT hardening** (`backend/app/auth.py`): pin `algorithms` allowlist
    (today `alg` is attacker-controlled), add `issuer`, require `exp`.
    Add tests for the ES256/JWKS branch (currently HS256-only coverage).
