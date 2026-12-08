@@ -139,8 +139,7 @@ case "${1:-}" in
       echo "MCP: http://127.0.0.1:$MCP_PORT/mcp"
       exec uv --directory "$ROOT_DIR/mcp-code-review" run code-review-mcp \
         --repo-root "$ROOT_DIR" "${MCP_ARGS[@]}" \
-        --transport streamable-http --host 127.0.0.1 --port "$MCP_PORT" \
-        --allowed-host '*.trycloudflare.com'
+        --transport streamable-http --host 127.0.0.1 --port "$MCP_PORT"
     fi
     if ! command -v cloudflared >/dev/null 2>&1; then
       echo "cloudflared not found; install it or run './run mcp --no-tunnel'." >&2
@@ -159,14 +158,18 @@ case "${1:-}" in
     trap cleanup EXIT
     trap 'exit 130' INT
     trap 'exit 143' TERM
+    MCP_ORIGIN="127.0.0.1:$MCP_PORT"
+    MCP_URL="http://$MCP_ORIGIN/mcp"
     uv --directory "$ROOT_DIR/mcp-code-review" run code-review-mcp \
       --repo-root "$ROOT_DIR" "${MCP_ARGS[@]}" \
       --transport streamable-http --host 127.0.0.1 --port "$MCP_PORT" \
-      --allowed-host '*.trycloudflare.com' &
+      --allowed-host "$MCP_ORIGIN" --json-response &
     MCP_PID=$!
     MCP_READY=0
     for _ in {1..50}; do
-      CODE="$(curl --noproxy '*' --silent --max-time 1 -o /dev/null -w '%{http_code}' "http://127.0.0.1:$MCP_PORT/mcp" 2>/dev/null || true)"
+      CODE="$(curl --noproxy '*' --silent --max-time 1 -o /dev/null -w '%{http_code}' \
+        -H 'Accept: text/event-stream' "$MCP_URL" 2>/dev/null || true)"
+      # A GET without an MCP session returns 400 once the transport is ready.
       if [[ "$CODE" == "400" ]]; then
         MCP_READY=1
         break
@@ -178,25 +181,28 @@ case "${1:-}" in
       sleep 0.2
     done
     if [[ "$MCP_READY" != "1" ]]; then
-      echo "MCP server did not become ready at http://127.0.0.1:$MCP_PORT/mcp." >&2
+      echo "MCP server did not become ready at $MCP_URL." >&2
       exit 1
     fi
-    echo "Local MCP: http://127.0.0.1:$MCP_PORT/mcp"
+    echo "Local MCP: $MCP_URL"
     echo "Starting Cloudflare tunnel..."
-    cloudflared tunnel --no-autoupdate --url "http://127.0.0.1:$MCP_PORT" > >(tee "$TUNNEL_LOG") 2>&1 &
+    cloudflared tunnel --no-autoupdate --url "http://$MCP_ORIGIN" \
+      --http-host-header "$MCP_ORIGIN" >"$TUNNEL_LOG" 2>&1 &
     TUNNEL_PID=$!
     TUNNEL_URL=""
     for _ in {1..60}; do
-      TUNNEL_URL="$(grep -oE 'https://[A-Za-z0-9-]+\.trycloudflare\.com' "$TUNNEL_LOG" 2>/dev/null | head -n 1 || true)"
+      TUNNEL_URL="$(grep -oE -m 1 'https://[A-Za-z0-9-]+\.trycloudflare\.com' "$TUNNEL_LOG" || true)"
       [[ -n "$TUNNEL_URL" ]] && break
       if ! kill -0 "$TUNNEL_PID" 2>/dev/null; then
         echo "cloudflared exited before printing a tunnel URL." >&2
+        cat "$TUNNEL_LOG" >&2
         exit 1
       fi
       sleep 0.5
     done
     if [[ -z "$TUNNEL_URL" ]]; then
       echo "Timed out waiting for a Cloudflare tunnel URL." >&2
+      cat "$TUNNEL_LOG" >&2
       exit 1
     fi
     echo
@@ -206,6 +212,7 @@ case "${1:-}" in
     while kill -0 "$MCP_PID" 2>/dev/null; do
       if ! kill -0 "$TUNNEL_PID" 2>/dev/null; then
         echo "cloudflared exited." >&2
+        cat "$TUNNEL_LOG" >&2
         exit 1
       fi
       sleep 0.5
