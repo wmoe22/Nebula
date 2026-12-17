@@ -232,15 +232,28 @@ jobs:
           SUPABASE_PUBLISHABLE_KEY: ${{ secrets.SUPABASE_PUBLISHABLE_KEY }}
           SUPABASE_PROXY_URL: ${{ vars.SUPABASE_PROXY_URL }}
           API_BASE_URL: ${{ vars.API_BASE_URL }}
+          SUPPORT_URL: ${{ vars.SUPPORT_URL }}
+          PRIVACY_POLICY_URL: ${{ vars.PRIVACY_POLICY_URL }}
+          TERMS_OF_SERVICE_URL: ${{ vars.TERMS_OF_SERVICE_URL }}
         run: |
+          test -n "$SUPABASE_PUBLISHABLE_KEY" && test -n "$SUPABASE_PROXY_URL$API_BASE_URL" || {
+            echo "::error::Configure the Supabase publishable key and a proxy or API URL for online practice."
+            exit 1
+          }
           flutter build apk --release \
             --dart-define=SUPABASE_PUBLISHABLE_KEY="${SUPABASE_PUBLISHABLE_KEY}" \
             --dart-define=SUPABASE_PROXY_URL="${SUPABASE_PROXY_URL}" \
-            --dart-define=API_BASE_URL="${API_BASE_URL}"
+            --dart-define=API_BASE_URL="${API_BASE_URL}" \
+            --dart-define=SUPPORT_URL="${SUPPORT_URL}" \
+            --dart-define=PRIVACY_POLICY_URL="${PRIVACY_POLICY_URL}" \
+            --dart-define=TERMS_OF_SERVICE_URL="${TERMS_OF_SERVICE_URL}"
           flutter build appbundle --release \
             --dart-define=SUPABASE_PUBLISHABLE_KEY="${SUPABASE_PUBLISHABLE_KEY}" \
             --dart-define=SUPABASE_PROXY_URL="${SUPABASE_PROXY_URL}" \
-            --dart-define=API_BASE_URL="${API_BASE_URL}"
+            --dart-define=API_BASE_URL="${API_BASE_URL}" \
+            --dart-define=SUPPORT_URL="${SUPPORT_URL}" \
+            --dart-define=PRIVACY_POLICY_URL="${PRIVACY_POLICY_URL}" \
+            --dart-define=TERMS_OF_SERVICE_URL="${TERMS_OF_SERVICE_URL}"
       - name: Attach to GitHub Release
         uses: softprops/action-gh-release@v2
         with:
@@ -265,7 +278,25 @@ jobs:
           cache: true
       - run: flutter pub get
       - name: Build iOS (no codesign)
-        run: flutter build ios --release --no-codesign
+        env:
+          SUPABASE_PUBLISHABLE_KEY: ${{ secrets.SUPABASE_PUBLISHABLE_KEY }}
+          SUPABASE_PROXY_URL: ${{ vars.SUPABASE_PROXY_URL }}
+          API_BASE_URL: ${{ vars.API_BASE_URL }}
+          SUPPORT_URL: ${{ vars.SUPPORT_URL }}
+          PRIVACY_POLICY_URL: ${{ vars.PRIVACY_POLICY_URL }}
+          TERMS_OF_SERVICE_URL: ${{ vars.TERMS_OF_SERVICE_URL }}
+        run: |
+          test -n "$SUPABASE_PUBLISHABLE_KEY" && test -n "$SUPABASE_PROXY_URL$API_BASE_URL" || {
+            echo "::error::Configure the Supabase publishable key and a proxy or API URL for online practice."
+            exit 1
+          }
+          flutter build ios --release --no-codesign \
+            --dart-define=SUPABASE_PUBLISHABLE_KEY="${SUPABASE_PUBLISHABLE_KEY}" \
+            --dart-define=SUPABASE_PROXY_URL="${SUPABASE_PROXY_URL}" \
+            --dart-define=API_BASE_URL="${API_BASE_URL}" \
+            --dart-define=SUPPORT_URL="${SUPPORT_URL}" \
+            --dart-define=PRIVACY_POLICY_URL="${PRIVACY_POLICY_URL}" \
+            --dart-define=TERMS_OF_SERVICE_URL="${TERMS_OF_SERVICE_URL}"
       - name: Zip .app as artifact
         run: |
           cd build/ios/iphoneos

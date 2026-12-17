@@ -22,6 +22,7 @@ const kProProductId = String.fromEnvironment(
 class EntitlementState {
   const EntitlementState({
     this.isPro = false,
+    this.subscriptionStatusKnown = true,
     this.diagnosticCompleted = false,
     this.isLoading = false,
     this.isPurchasing = false,
@@ -31,6 +32,7 @@ class EntitlementState {
   });
 
   final bool isPro;
+  final bool subscriptionStatusKnown;
   final bool diagnosticCompleted;
   final bool isLoading;
   final bool isPurchasing;
@@ -40,6 +42,7 @@ class EntitlementState {
 
   EntitlementState copyWith({
     bool? isPro,
+    bool? subscriptionStatusKnown,
     bool? diagnosticCompleted,
     bool? isLoading,
     bool? isPurchasing,
@@ -50,6 +53,8 @@ class EntitlementState {
   }) {
     return EntitlementState(
       isPro: isPro ?? this.isPro,
+      subscriptionStatusKnown:
+          subscriptionStatusKnown ?? this.subscriptionStatusKnown,
       diagnosticCompleted: diagnosticCompleted ?? this.diagnosticCompleted,
       isLoading: isLoading ?? this.isLoading,
       isPurchasing: isPurchasing ?? this.isPurchasing,
@@ -173,12 +178,14 @@ class EntitlementController extends Notifier<EntitlementState> {
 
   Future<void> _restore(Ref operationRef, String? accountId) async {
     var isPro = false;
+    var statusKnown = !AppConfig.hasSupabase;
     var diagnosticCompleted = false;
     final token = _accessToken();
     if (token != null && accountId != null) {
       final server =
           await _fetchEntitlement(token) ?? await _readEntitlement(accountId);
       isPro = server?.isPro ?? false;
+      statusKnown = server != null;
       diagnosticCompleted = server?.diagnosticCompleted ?? false;
     } else if (kDebugMode && !AppConfig.hasSupabase) {
       // Unconfigured development builds can display demo entitlements.
@@ -190,6 +197,7 @@ class EntitlementController extends Notifier<EntitlementState> {
     if (!operationRef.mounted) return;
     state = state.copyWith(
       isPro: isPro,
+      subscriptionStatusKnown: statusKnown,
       diagnosticCompleted: diagnosticCompleted,
       isLoading: false,
     );
@@ -224,7 +232,9 @@ class EntitlementController extends Notifier<EntitlementState> {
           .eq('user_id', accountId)
           .maybeSingle()
           .timeout(const Duration(seconds: 6));
-      return row == null ? null : _parseEntitlement(row);
+      return row == null
+          ? (isPro: false, diagnosticCompleted: false)
+          : _parseEntitlement(row);
     } catch (_) {
       return null;
     }
@@ -279,6 +289,7 @@ class EntitlementController extends Notifier<EntitlementState> {
         final entitlement = _parseEntitlement(body);
         state = state.copyWith(
           isPro: entitlement.isPro,
+          subscriptionStatusKnown: true,
           diagnosticCompleted: entitlement.diagnosticCompleted,
           clearError: true,
         );
@@ -385,6 +396,7 @@ class EntitlementController extends Notifier<EntitlementState> {
           final isPro = entitlement.isPro;
           state = state.copyWith(
             isPro: isPro,
+            subscriptionStatusKnown: true,
             diagnosticCompleted: entitlement.diagnosticCompleted,
             isPurchasing: false,
             errorMessage: isPro

@@ -1,4 +1,5 @@
 import 'package:flutter/cupertino.dart';
+import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
@@ -8,9 +9,14 @@ import '../../core/theme/app_theme.dart';
 import '../../core/widgets/app_logo.dart';
 import '../../core/widgets/ios_components.dart';
 import 'auth_controller.dart';
+import 'password_recovery_screen.dart';
+
+enum AuthPresentation { jlpt, ged }
 
 class AuthScreen extends ConsumerStatefulWidget {
-  const AuthScreen({super.key});
+  const AuthScreen({super.key, this.presentation = AuthPresentation.jlpt});
+
+  final AuthPresentation presentation;
 
   @override
   ConsumerState<AuthScreen> createState() => _AuthScreenState();
@@ -22,6 +28,7 @@ class _AuthScreenState extends ConsumerState<AuthScreen> {
   bool _isSignUp = false;
   bool _passwordVisible = false;
   bool _missingFields = false;
+  bool _passwordReset = false;
 
   @override
   void dispose() {
@@ -38,7 +45,10 @@ class _AuthScreenState extends ConsumerState<AuthScreen> {
     final missingFields =
         _emailController.text.trim().isEmpty ||
         _passwordController.text.isEmpty;
-    setState(() => _missingFields = missingFields);
+    setState(() {
+      _missingFields = missingFields;
+      _passwordReset = false;
+    });
     if (missingFields) return;
     final controller = ref.read(authControllerProvider.notifier);
     if (_isSignUp) {
@@ -54,16 +64,36 @@ class _AuthScreenState extends ConsumerState<AuthScreen> {
     }
   }
 
+  Future<void> _recoverPassword() async {
+    final recoveredEmail = await Navigator.of(context).push<String>(
+      MaterialPageRoute(
+        builder: (_) =>
+            PasswordRecoveryScreen(initialEmail: _emailController.text.trim()),
+      ),
+    );
+    if (recoveredEmail == null || !mounted) return;
+    _emailController.text = recoveredEmail;
+    _passwordController.clear();
+    setState(() {
+      _missingFields = false;
+      _passwordReset = true;
+      _isSignUp = false;
+    });
+  }
+
   @override
   Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context);
+    final isGed = widget.presentation == AuthPresentation.ged;
     final auth = ref.watch(authControllerProvider);
-    final message = _missingFields
+    final message = _passwordReset
+        ? l10n.passwordResetComplete
+        : _missingFields
         ? l10n.authFieldsRequired
         : auth.errorMessage == null
         ? null
         : l10n.authFeedback(auth.errorMessage);
-    final pendingConfirmation = auth.errorMessage == 'check_email';
+    final informational = _passwordReset || auth.errorMessage == 'check_email';
 
     return Scaffold(
       body: SafeArea(
@@ -79,7 +109,11 @@ class _AuthScreenState extends ConsumerState<AuthScreen> {
                     horizontal: 12,
                     vertical: 6,
                   ),
-                  onPressed: () => ref.read(localeProvider.notifier).toggle(),
+                  onPressed: () => ref
+                      .read(
+                        (isGed ? gedLocaleProvider : localeProvider).notifier,
+                      )
+                      .toggle(),
                   child: Text(
                     l10n.toggleLanguageLabel,
                     style: TextStyle(
@@ -90,10 +124,14 @@ class _AuthScreenState extends ConsumerState<AuthScreen> {
                 ),
               ),
               const SizedBox(height: 16),
-              const Center(child: AppLogo(size: 56)),
+              Center(
+                child: isGed
+                    ? const Icon(Icons.menu_book_outlined, size: 48)
+                    : const AppLogo(size: 56),
+              ),
               const SizedBox(height: 16),
               Text(
-                l10n.appName,
+                isGed ? 'GED Prep' : l10n.appName,
                 style: Theme.of(context).textTheme.titleLarge?.copyWith(
                   fontWeight: FontWeight.w700,
                   letterSpacing: -0.3,
@@ -107,7 +145,7 @@ class _AuthScreenState extends ConsumerState<AuthScreen> {
                   padding: const EdgeInsets.all(12),
                   decoration: BoxDecoration(
                     color: AppColors.of(context).surfaceLow,
-                    borderRadius: BorderRadius.circular(14),
+                    borderRadius: BorderRadius.circular(AppRadius.md),
                     border: Border.all(
                       color: AppColors.of(
                         context,
@@ -117,8 +155,8 @@ class _AuthScreenState extends ConsumerState<AuthScreen> {
                   ),
                   child: Text(
                     l10n.supabaseNotConfigured,
-                    style: TextStyle(
-                      fontSize: 12,
+                    style: AppTypeScale.caption1(
+                      context,
                       color: AppColors.of(context).streakOrange,
                     ),
                     textAlign: TextAlign.center,
@@ -131,13 +169,13 @@ class _AuthScreenState extends ConsumerState<AuthScreen> {
                   CupertinoTextField(
                     controller: _emailController,
                     placeholder: l10n.emailLabel,
-                    placeholderStyle: TextStyle(
+                    placeholderStyle: AppTypeScale.callout(
+                      context,
                       color: AppColors.of(context).textMuted,
-                      fontSize: 16,
                     ),
-                    style: TextStyle(
+                    style: AppTypeScale.callout(
+                      context,
                       color: AppColors.of(context).textPrimary,
-                      fontSize: 16,
                     ),
                     padding: const EdgeInsets.symmetric(
                       horizontal: 16,
@@ -152,13 +190,13 @@ class _AuthScreenState extends ConsumerState<AuthScreen> {
                   CupertinoTextField(
                     controller: _passwordController,
                     placeholder: l10n.passwordLabel,
-                    placeholderStyle: TextStyle(
+                    placeholderStyle: AppTypeScale.callout(
+                      context,
                       color: AppColors.of(context).textMuted,
-                      fontSize: 16,
                     ),
-                    style: TextStyle(
+                    style: AppTypeScale.callout(
+                      context,
                       color: AppColors.of(context).textPrimary,
-                      fontSize: 16,
                     ),
                     padding: const EdgeInsets.fromLTRB(16, 14, 4, 14),
                     decoration: const BoxDecoration(color: Colors.transparent),
@@ -204,7 +242,7 @@ class _AuthScreenState extends ConsumerState<AuthScreen> {
                     message,
                     style: AppTypeScale.footnote(
                       context,
-                      color: pendingConfirmation
+                      color: informational
                           ? AppColors.of(context).textSecondary
                           : AppColors.of(context).error,
                     ),
@@ -219,18 +257,36 @@ class _AuthScreenState extends ConsumerState<AuthScreen> {
                     : _submit,
                 child: Text(_isSignUp ? l10n.signUp : l10n.signIn),
               ),
-              const SizedBox(height: 10),
-              OutlinedButton(
-                onPressed: auth.isSubmitting || !AppConfig.hasSupabase
-                    ? null
-                    : () => ref
-                          .read(authControllerProvider.notifier)
-                          .signInWithGoogle(),
-                child: Text(l10n.continueWithGoogle),
-              ),
+              if (!_isSignUp && AppConfig.hasSupabase && !kIsWeb)
+                TextButton(
+                  onPressed: auth.isSubmitting ? null : _recoverPassword,
+                  child: Text(l10n.forgotPassword),
+                ),
+              if (!isGed) ...[
+                const SizedBox(height: 10),
+                OutlinedButton(
+                  onPressed: auth.isSubmitting || !AppConfig.hasSupabase
+                      ? null
+                      : () => ref
+                            .read(authControllerProvider.notifier)
+                            .signInWithGoogle(),
+                  child: Text(l10n.continueWithGoogle),
+                ),
+              ],
               const SizedBox(height: 6),
               TextButton(
-                onPressed: () => setState(() => _isSignUp = !_isSignUp),
+                onPressed: auth.isSubmitting
+                    ? null
+                    : () {
+                        ref
+                            .read(authControllerProvider.notifier)
+                            .clearFeedback();
+                        setState(() {
+                          _isSignUp = !_isSignUp;
+                          _missingFields = false;
+                          _passwordReset = false;
+                        });
+                      },
                 child: Text(
                   _isSignUp ? l10n.switchToSignIn : l10n.switchToSignUp,
                 ),

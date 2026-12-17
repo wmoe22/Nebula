@@ -3,6 +3,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 
 import '../auth/auth_controller.dart';
 import '../home/progress_repository.dart';
+import '../sync/sync_service.dart';
 
 const onboardingCompletedPrefKey = 'onboarding_completed';
 const examDatePrefKey = 'exam_date_iso';
@@ -98,16 +99,30 @@ class OnboardingController extends Notifier<OnboardingState> {
 
   Future<void> _load(Ref operationRef, String? accountId) async {
     final prefs = await SharedPreferences.getInstance();
-    final completed =
-        prefs.getBool(
-          accountPreferenceKey(onboardingCompletedPrefKey, accountId),
-        ) ??
-        false;
-    final goal =
-        prefs.getInt(
-          accountPreferenceKey(dailyGoalMinutesPrefKey, accountId),
-        ) ??
-        10;
+    if (!operationRef.mounted) return;
+    final completedKey = accountPreferenceKey(
+      onboardingCompletedPrefKey,
+      accountId,
+    );
+    final goalKey = accountPreferenceKey(dailyGoalMinutesPrefKey, accountId);
+    final dateKey = accountPreferenceKey(examDatePrefKey, accountId);
+    if (accountId != null) {
+      final restored = await operationRef
+          .read(syncServiceProvider)
+          .restoreIfAuthenticated();
+      if (!operationRef.mounted) return;
+      if (restored != null && prefs.getBool(completedKey) != true) {
+        final examDate = restored.examDate;
+        final dailyGoal = restored.dailyGoal;
+        if (examDate != null && dailyGoal != null) {
+          await prefs.setString(dateKey, examDate);
+          await prefs.setInt(goalKey, dailyGoal);
+          await prefs.setBool(completedKey, true);
+        }
+      }
+    }
+    final completed = prefs.getBool(completedKey) ?? false;
+    final goal = prefs.getInt(goalKey) ?? 10;
     final lessonsGoal =
         prefs.getInt(
           accountPreferenceKey(dailyLessonsGoalPrefKey, accountId),
@@ -116,9 +131,7 @@ class OnboardingController extends Notifier<OnboardingState> {
     final goalScore =
         prefs.getInt(accountPreferenceKey(goalScorePrefKey, accountId)) ??
         kDefaultN5GoalScore;
-    final rawDate = prefs.getString(
-      accountPreferenceKey(examDatePrefKey, accountId),
-    );
+    final rawDate = prefs.getString(dateKey);
     if (!operationRef.mounted) return;
     final parsedDate = rawDate != null ? DateTime.tryParse(rawDate) : null;
     state = OnboardingState(

@@ -197,112 +197,119 @@ void main() {
     },
   );
 
-  testWidgets(
-    'MistakeBankScreen renders skill filter chips and filters mistakes when tapped',
-    (tester) async {
-      final db = AppDatabase(NativeDatabase.memory());
-      addTearDown(db.close);
+  testWidgets('MistakeBankScreen combines text search with a skill filter', (
+    tester,
+  ) async {
+    final db = AppDatabase(NativeDatabase.memory());
+    addTearDown(db.close);
 
-      await db.saveUnitPack(
-        const UnitPack(
-          unit: UnitSummary(
-            id: 'u1',
-            level: 'N5',
+    await db.saveUnitPack(
+      const UnitPack(
+        unit: UnitSummary(
+          id: 'u1',
+          level: 'N5',
+          sortOrder: 1,
+          titleJa: 'ユニット1',
+          titleMy: 'ယူနစ် ၁',
+          version: 1,
+        ),
+        lessons: [
+          LessonItem(
+            id: 'l1',
+            unitId: 'u1',
             sortOrder: 1,
-            titleJa: 'ユニット1',
-            titleMy: 'ယူနစ် ၁',
-            version: 1,
-          ),
-          lessons: [
-            LessonItem(
-              id: 'l1',
-              unitId: 'u1',
-              sortOrder: 1,
-              titleJa: 'あいさつ',
-              titleMy: 'နှုတ်ဆက်စကား',
-              questions: [
-                QuestionItem(
-                  id: 'q1',
-                  lessonId: 'l1',
-                  sortOrder: 1,
-                  type: ExerciseType.multipleChoice,
-                  skill: SkillType.vocab,
-                  grammarTag: 'greeting',
-                  promptJa: 'すみません',
-                  promptMy: 'အဓိပ္ပာယ်ရွေးပါ',
-                  options: ['တောင်းပန်ပါတယ်', 'ကျေးဇူးတင်ပါတယ်'],
-                  correctAnswer: 'တောင်းပန်ပါတယ်',
-                  explanationMy: 'すみません သည် တောင်းပန်စကားဖြစ်သည်။',
-                ),
-                QuestionItem(
-                  id: 'q2',
-                  lessonId: 'l1',
-                  sortOrder: 2,
-                  type: ExerciseType.fillInBlank,
-                  skill: SkillType.grammar,
-                  grammarTag: 'particle_wa',
-                  promptJa: 'わたし ___ がくせいです',
-                  promptMy: 'အဖြေမှန်ရွေးပါ',
-                  options: ['は', 'を'],
-                  correctAnswer: 'は',
-                  explanationMy: 'は သည် subject marker ဖြစ်သည်။',
-                ),
-              ],
-            ),
-          ],
-        ),
-      );
-
-      final past = DateTime.now().toUtc().subtract(const Duration(days: 2));
-      await db.recordQuestionAttempt(
-        attemptId: 'a1',
-        questionId: 'q1',
-        skill: 'vocab',
-        correct: false,
-        now: past,
-      );
-      await db.recordQuestionAttempt(
-        attemptId: 'a2',
-        questionId: 'q2',
-        skill: 'grammar',
-        correct: false,
-        now: past,
-      );
-
-      await tester.pumpWidget(
-        ProviderScope(
-          overrides: [appDatabaseProvider.overrideWithValue(db)],
-          child: MaterialApp(
-            theme: AppTheme.light(useGoogleFonts: false),
-            locale: const Locale('en'),
-            supportedLocales: const [Locale('my'), Locale('en')],
-            localizationsDelegates: const [
-              AppLocalizationsDelegate(),
-              GlobalMaterialLocalizations.delegate,
-              GlobalWidgetsLocalizations.delegate,
-              GlobalCupertinoLocalizations.delegate,
+            titleJa: 'あいさつ',
+            titleMy: 'နှုတ်ဆက်စကား',
+            questions: [
+              QuestionItem(
+                id: 'q1',
+                lessonId: 'l1',
+                sortOrder: 1,
+                type: ExerciseType.multipleChoice,
+                skill: SkillType.vocab,
+                grammarTag: 'greeting',
+                promptJa: 'すみません',
+                promptMy: 'အဓိပ္ပာယ်ရွေးပါ',
+                options: ['တောင်းပန်ပါတယ်', 'ကျေးဇူးတင်ပါတယ်'],
+                correctAnswer: 'တောင်းပန်ပါတယ်',
+                explanationMy: 'すみません သည် တောင်းပန်စကားဖြစ်သည်။',
+              ),
+              QuestionItem(
+                id: 'q2',
+                lessonId: 'l1',
+                sortOrder: 2,
+                type: ExerciseType.fillInBlank,
+                skill: SkillType.grammar,
+                grammarTag: 'particle_wa',
+                promptJa: 'わたし ___ がくせいです',
+                promptMy: 'အဖြေမှန်ရွေးပါ',
+                options: ['は', 'を'],
+                correctAnswer: 'は',
+                explanationMy: 'は သည် subject marker ဖြစ်သည်။',
+              ),
             ],
-            home: const MistakeBankScreen(),
           ),
+        ],
+      ),
+    );
+
+    final past = DateTime.now().toUtc().subtract(const Duration(days: 2));
+    await db.recordQuestionAttempt(
+      attemptId: 'a1',
+      questionId: 'q1',
+      skill: 'vocab',
+      correct: false,
+      now: past,
+    );
+    await db.recordQuestionAttempt(
+      attemptId: 'a2',
+      questionId: 'q2',
+      skill: 'grammar',
+      correct: false,
+      now: past,
+    );
+
+    await tester.pumpWidget(
+      ProviderScope(
+        overrides: [appDatabaseProvider.overrideWithValue(db)],
+        child: MaterialApp(
+          theme: AppTheme.light(useGoogleFonts: false),
+          locale: const Locale('en'),
+          supportedLocales: const [Locale('my'), Locale('en')],
+          localizationsDelegates: const [
+            AppLocalizationsDelegate(),
+            GlobalMaterialLocalizations.delegate,
+            GlobalWidgetsLocalizations.delegate,
+            GlobalCupertinoLocalizations.delegate,
+          ],
+          home: const MistakeBankScreen(),
         ),
-      );
-      await tester.pumpAndSettle();
+      ),
+    );
+    await tester.pumpAndSettle();
 
-      expect(find.text('All · 2'), findsOneWidget);
-      expect(find.text('Vocab · 1'), findsOneWidget);
-      expect(find.text('Grammar · 1'), findsOneWidget);
-      expect(find.text('Reading · 0'), findsOneWidget);
-      expect(find.text('Listen · 0'), findsOneWidget);
-      expect(find.text('2 due'), findsOneWidget);
-      expect(find.text('すみません'), findsOneWidget);
-      expect(find.text('わたし ___ がくせいです'), findsOneWidget);
+    expect(find.text('Search mistakes'), findsOneWidget);
+    expect(find.text('2 due'), findsOneWidget);
+    expect(find.text('すみません'), findsOneWidget);
+    expect(find.text('わたし ___ がくせいです'), findsOneWidget);
 
-      await tester.tap(find.text('Grammar · 1'));
-      await tester.pumpAndSettle();
+    await tester.tap(find.text('Filter'));
+    await tester.pumpAndSettle();
+    final grammar = find.text('Grammar');
+    await tester.ensureVisible(grammar);
+    await tester.tap(grammar);
+    await tester.tap(find.text('Apply filters'));
+    await tester.pumpAndSettle();
 
-      expect(find.text('1 due'), findsOneWidget);
-      expect(find.text('わたし ___ がくせいです'), findsOneWidget);
-      expect(find.text('すみません'), findsNothing);
-    },
-  );
+    expect(find.text('1 due'), findsOneWidget);
+    expect(find.text('わたし ___ がくせいです'), findsOneWidget);
+    expect(find.text('すみません'), findsNothing);
+
+    await tester.enterText(find.byType(EditableText), 'すみません');
+    await tester.pumpAndSettle();
+    expect(find.text('No matching mistakes'), findsOneWidget);
+    await tester.tap(find.text('Clear search and filters'));
+    await tester.pumpAndSettle();
+    expect(find.text('2 due'), findsOneWidget);
+  });
 }

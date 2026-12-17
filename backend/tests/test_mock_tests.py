@@ -20,6 +20,7 @@ class FakeMockTestSupabase:
     def __init__(self, entitlement: dict[str, Any] | None = None) -> None:
         self.saved_results: list[dict[str, Any]] = []
         self.tests: dict[tuple[UUID, UUID], dict[str, Any]] = {}
+        self.requested_exam_sets: list[UUID | None] = []
         self.entitlement = entitlement or {
             "plan_tier": "free",
             "diagnostic_completed": False,
@@ -35,6 +36,7 @@ class FakeMockTestSupabase:
     async def list_published_questionbank_questions(
         self, exam_set_id: UUID | None = None,
     ) -> list[dict[str, Any]]:
+        self.requested_exam_sets.append(exam_set_id)
         return self.questions()
 
     async def list_mini_lessons_by_ids(self, ids: list[str]) -> list[dict[str, Any]]:

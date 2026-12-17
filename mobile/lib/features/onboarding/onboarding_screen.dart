@@ -141,10 +141,9 @@ class _OnboardingScreenState extends ConsumerState<OnboardingScreen> {
               padding: const EdgeInsets.only(left: 16, bottom: 8),
               child: Text(
                 l10n.dailyGoalPrompt,
-                style: TextStyle(
-                  fontSize: 12,
+                style: AppTypeScale.caption1(
+                  context,
                   fontWeight: FontWeight.w600,
-                  letterSpacing: 0,
                   color: colors.textMuted,
                 ),
               ),
@@ -160,8 +159,8 @@ class _OnboardingScreenState extends ConsumerState<OnboardingScreen> {
                     ),
                     child: Text(
                       '$mins ${l10n.minutesUnit}',
-                      style: TextStyle(
-                        fontSize: 12,
+                      style: AppTypeScale.caption1(
+                        context,
                         fontWeight: FontWeight.w600,
                         color: _dailyGoal == mins
                             ? colors.primary
@@ -185,10 +184,9 @@ class _OnboardingScreenState extends ConsumerState<OnboardingScreen> {
               padding: const EdgeInsets.only(left: 16, bottom: 8),
               child: Text(
                 l10n.dailyLessonsLabel,
-                style: TextStyle(
-                  fontSize: 12,
+                style: AppTypeScale.caption1(
+                  context,
                   fontWeight: FontWeight.w600,
-                  letterSpacing: 0,
                   color: colors.textMuted,
                 ),
               ),
@@ -204,8 +202,8 @@ class _OnboardingScreenState extends ConsumerState<OnboardingScreen> {
                     ),
                     child: Text(
                       '$count',
-                      style: TextStyle(
-                        fontSize: 13,
+                      style: AppTypeScale.footnote(
+                        context,
                         fontWeight: FontWeight.w600,
                         color: _dailyLessons == count
                             ? colors.primary

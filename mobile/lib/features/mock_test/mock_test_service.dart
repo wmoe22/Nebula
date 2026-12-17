@@ -255,6 +255,15 @@ class MockTestUpgradeRequired implements Exception {
   const MockTestUpgradeRequired();
 }
 
+class MockTestRequestFailed implements Exception {
+  const MockTestRequestFailed(this.statusCode);
+
+  final int statusCode;
+
+  @override
+  String toString() => 'Mock test request failed (HTTP $statusCode)';
+}
+
 class MockTestRepository {
   MockTestRepository({required this.db, http.Client? httpClient})
     : _http = httpClient ?? http.Client();
@@ -358,7 +367,7 @@ class MockTestRepository {
         .timeout(const Duration(seconds: 10));
     if (response.statusCode == 402) throw const MockTestUpgradeRequired();
     if (response.statusCode != 200) {
-      throw StateError('Mock test request failed (${response.statusCode}).');
+      throw MockTestRequestFailed(response.statusCode);
     }
     return jsonDecode(response.body) as Map<String, dynamic>;
   }
@@ -416,16 +425,21 @@ class MockTestRepository {
     final correctAnswer = (row['correct_answer'] ?? '').toString();
     final explanationMy = (row['explanation_my'] ?? row['explanation'] ?? '')
         .toString();
+    final explanationEn = (row['explanation_en'] ?? '').toString();
     final userAnswer = (row['submitted_choice'] ?? row['user_answer'] ?? '')
         .toString();
     final rationale = row['distractor_rationale']?.toString();
     return MockQuestionReview(
-      question: question.withAnswer(correctAnswer, explanationMy),
+      question: question.withAnswer(
+        correctAnswer,
+        explanationMy,
+        englishExplanation: explanationEn.isEmpty ? null : explanationEn,
+      ),
       userAnswer: userAnswer,
       correctAnswer: correctAnswer,
       isCorrect: row['is_correct'] == true,
       explanationMy: explanationMy,
-      explanationEn: (row['explanation_en'] ?? '').toString(),
+      explanationEn: explanationEn,
       errorCause: row['error_cause']?.toString(),
       conceptId: row['concept_id']?.toString(),
       vocabIds: [

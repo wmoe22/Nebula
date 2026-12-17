@@ -4,6 +4,7 @@ from fastapi import Depends, FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
 
 from app.config import Settings, get_settings
+from app.routers.account import router as account_router
 from app.routers.content import router as content_router
 from app.routers.mock_tests import router as mock_tests_router
 from app.routers.progress_sync import router as progress_sync_router
@@ -54,6 +55,7 @@ def create_app() -> FastAPI:
             raise HTTPException(status_code=503, detail="Backend configuration is incomplete")
         return HealthResponse()
 
+    app.include_router(account_router)
     app.include_router(content_router)
     app.include_router(readiness_router)
     app.include_router(mock_tests_router)

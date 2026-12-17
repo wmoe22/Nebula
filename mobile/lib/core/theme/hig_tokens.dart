@@ -1,5 +1,3 @@
-import 'dart:math' as math;
-
 import 'package:flutter/material.dart';
 
 const appFontFallbacks = ['MasterpieceUniRound', 'NotoJapanese'];
@@ -26,6 +24,14 @@ abstract final class AppRadius {
 }
 
 abstract final class AppTypeScale {
+  static const double largeTitleSize = 34;
+  static const double titleSize = 22;
+  static const double bodySize = 17;
+  static const double calloutSize = 16;
+  static const double subheadlineSize = 15;
+  static const double footnoteSize = 13;
+  static const double captionSize = 12;
+
   static TextStyle largeTitle(
     BuildContext context, {
     Color? color,
@@ -33,7 +39,7 @@ abstract final class AppTypeScale {
   }) => _resolve(
     context,
     base: Theme.of(context).textTheme.headlineLarge,
-    fontSize: 34.0,
+    fontSize: largeTitleSize,
     defaultWeight: FontWeight.w700,
     burmeseHeight: 1.55,
     defaultLetterSpacing: -0.4,
@@ -45,10 +51,11 @@ abstract final class AppTypeScale {
     BuildContext context, {
     Color? color,
     FontWeight? fontWeight,
+    double scale = 1,
   }) => _resolve(
     context,
     base: Theme.of(context).textTheme.headlineSmall,
-    fontSize: 22.0,
+    fontSize: titleSize * scale,
     defaultWeight: FontWeight.w700,
     burmeseHeight: 1.55,
     defaultLetterSpacing: -0.25,
@@ -63,7 +70,7 @@ abstract final class AppTypeScale {
   }) => _resolve(
     context,
     base: Theme.of(context).textTheme.titleMedium,
-    fontSize: 17.0,
+    fontSize: bodySize,
     defaultWeight: FontWeight.w600,
     burmeseHeight: 1.55,
     defaultLetterSpacing: -0.2,
@@ -78,7 +85,7 @@ abstract final class AppTypeScale {
   }) => _resolve(
     context,
     base: Theme.of(context).textTheme.bodyLarge,
-    fontSize: 17.0,
+    fontSize: bodySize,
     defaultWeight: FontWeight.w400,
     burmeseHeight: 1.65,
     defaultLetterSpacing: -0.1,
@@ -90,10 +97,11 @@ abstract final class AppTypeScale {
     BuildContext context, {
     Color? color,
     FontWeight? fontWeight,
+    double scale = 1,
   }) => _resolve(
     context,
     base: Theme.of(context).textTheme.bodyMedium,
-    fontSize: 16.0,
+    fontSize: calloutSize * scale,
     defaultWeight: FontWeight.w400,
     burmeseHeight: 1.65,
     defaultLetterSpacing: -0.1,
@@ -105,10 +113,11 @@ abstract final class AppTypeScale {
     BuildContext context, {
     Color? color,
     FontWeight? fontWeight,
+    double scale = 1,
   }) => _resolve(
     context,
     base: Theme.of(context).textTheme.bodyMedium,
-    fontSize: 15.0,
+    fontSize: subheadlineSize * scale,
     defaultWeight: FontWeight.w400,
     burmeseHeight: 1.6,
     defaultLetterSpacing: -0.05,
@@ -123,7 +132,7 @@ abstract final class AppTypeScale {
   }) => _resolve(
     context,
     base: Theme.of(context).textTheme.bodySmall,
-    fontSize: 13.0,
+    fontSize: footnoteSize,
     defaultWeight: FontWeight.w400,
     burmeseHeight: 1.55,
     defaultLetterSpacing: 0.0,
@@ -138,7 +147,7 @@ abstract final class AppTypeScale {
   }) => _resolve(
     context,
     base: Theme.of(context).textTheme.labelSmall,
-    fontSize: 12.0,
+    fontSize: captionSize,
     defaultWeight: FontWeight.w500,
     burmeseHeight: 1.45,
     defaultLetterSpacing: 0.0,
@@ -158,9 +167,8 @@ abstract final class AppTypeScale {
   }) {
     final isBurmese =
         Localizations.maybeLocaleOf(context)?.languageCode == 'my';
-    final effectiveSize = math.max(11.0, fontSize);
     return (base ?? const TextStyle()).copyWith(
-      fontSize: effectiveSize,
+      fontSize: fontSize,
       fontWeight: isBurmese ? FontWeight.w400 : (fontWeight ?? defaultWeight),
       fontFamilyFallback: appFontFallbacks,
       height: isBurmese ? burmeseHeight : base?.height,

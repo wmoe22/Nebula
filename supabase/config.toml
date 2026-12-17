@@ -19,6 +19,10 @@ port = 54323
 enabled = true
 site_url = "http://localhost:3000"
 
+[auth.email.template.recovery]
+subject = "Your JLPT N5 Prep password reset code"
+content_path = "./supabase/templates/recovery.html"
+
 [storage]
 enabled = true
 file_size_limit = "10MiB"

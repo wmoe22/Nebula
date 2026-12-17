@@ -440,6 +440,29 @@ class SupabaseRestClient:
                 normalized.append({"skill": skill, "correct": bool(row.get("correct"))})
         return normalized
 
+    async def restore_progress(self, user_id: UUID) -> dict[str, Any]:
+        return await self._rpc("restore_progress", {"p_user_id": str(user_id)})
+
+    async def delete_auth_user(self, user_id: UUID) -> None:
+        async with httpx.AsyncClient(timeout=15.0) as client:
+            response = await client.request(
+                "DELETE",
+                f"{self._base_url}/auth/v1/admin/users/{user_id}",
+                headers=self._headers,
+                json={"should_soft_delete": False},
+            )
+            if response.status_code == 404:
+                try:
+                    error = response.json()
+                except ValueError:
+                    error = None
+                if isinstance(error, dict) and (
+                    error.get("error_code") == "user_not_found"
+                    or error.get("code") == "user_not_found"
+                ):
+                    return
+            response.raise_for_status()
+
     async def sync_progress(self, user_id: UUID, payload: dict[str, Any]) -> dict[str, Any]:
         return await self._rpc(
             "sync_progress", {"p_user_id": str(user_id), "p_payload": payload}

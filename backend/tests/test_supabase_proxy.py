@@ -160,3 +160,45 @@ def test_proxy_requires_questionbank_schema_for_questions(monkeypatch) -> None:
         "/supabase/rest/v1/questions", headers={"accept-profile": "questionbank"}
     ).status_code == 200
     assert captured["headers"]["accept-profile"] == "questionbank"
+
+
+def test_proxy_forwards_only_public_ged_exposure_reads_and_inserts(monkeypatch) -> None:
+    captured: dict[str, object] = {}
+    client = _client(monkeypatch, captured)
+    resource = "/supabase/rest/v1/ged_exposure"
+    url = f"{resource}?on_conflict=user_id%2Cexposure_key"
+    headers = {
+        "Authorization": "Bearer learner-token",
+        "Prefer": "resolution=ignore-duplicates",
+    }
+    assert client.post(url, json=[{"exposure_key": "math.8"}], headers=headers).status_code == 200
+    assert captured["method"] == "POST"
+    assert captured["headers"]["prefer"] == "resolution=ignore-duplicates"
+    assert captured["headers"]["authorization"] == "Bearer learner-token"
+    assert client.get(resource).status_code == 200
+    for method in ("DELETE", "PATCH", "PUT"):
+        assert client.request(method, resource).status_code == 403
+    assert client.post(resource, headers={"Content-Profile": "questionbank"}).status_code == 403
+    assert client.get(resource, headers={"Accept-Profile": "questionbank"}).status_code == 403
+
+
+def test_online_practice_forwards_learner_credentials_without_caching(monkeypatch) -> None:
+    captured: dict[str, object] = {}
+    client = _client(monkeypatch, captured)
+    auth = {"Authorization": "Bearer learner-token"}
+    for name in ("ged_practice_sets", "ged_practice_available"):
+        path = f"/supabase/rest/v1/rpc/{name}"
+        response = client.post(path, json={}, headers=auth)
+        assert response.status_code == 200
+        assert response.headers["cache-control"] == "private, no-store"
+        assert captured["headers"]["authorization"] == auth["Authorization"]
+        assert client.get(path).status_code == 403
+        assert client.post(path, headers={"Content-Profile": "questionbank"}).status_code == 403
+    figure = "/supabase/storage/v1/object/ged-admin-figures/chart.png"
+    response = client.get(figure, headers=auth)
+    assert response.status_code == 200
+    assert response.headers["cache-control"] == "private, no-store"
+    assert captured["headers"]["authorization"] == auth["Authorization"]
+    assert client.post(figure).status_code == 403
+    assert client.get(figure + "/other.png").status_code == 403
+    assert client.get("/supabase/rest/v1/ged_admin_items").status_code == 403

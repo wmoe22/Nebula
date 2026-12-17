@@ -73,7 +73,10 @@ class _PaywallSheetBody extends ConsumerWidget {
                   Expanded(
                     child: Text(
                       feature,
-                      style: TextStyle(fontSize: 14, color: colors.textPrimary),
+                      style: AppTypeScale.subheadline(
+                        context,
+                        color: colors.textPrimary,
+                      ),
                     ),
                   ),
                 ],
@@ -84,8 +87,8 @@ class _PaywallSheetBody extends ConsumerWidget {
             Text(
               ent.errorMessage!,
               textAlign: TextAlign.center,
-              style: TextStyle(
-                fontSize: 12,
+              style: AppTypeScale.caption1(
+                context,
                 fontWeight: FontWeight.w600,
                 color: colors.error,
               ),

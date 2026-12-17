@@ -5,24 +5,31 @@ import 'package:shared_preferences/shared_preferences.dart';
 const _localePrefKey = 'app_locale';
 
 class LocaleNotifier extends Notifier<Locale> {
+  LocaleNotifier({this.defaultLocale = const Locale('my')});
+
+  final Locale defaultLocale;
+  bool _selected = false;
+
   @override
   Locale build() {
     _loadSavedLocale();
-    return const Locale('my');
+    return defaultLocale;
   }
 
   Future<void> _loadSavedLocale() async {
     final prefs = await SharedPreferences.getInstance();
     final saved = prefs.getString(_localePrefKey);
-    if (saved == 'en' || saved == 'my') {
+    if (ref.mounted && !_selected && (saved == 'en' || saved == 'my')) {
       state = Locale(saved!);
     }
   }
 
-  Future<void> toggle() async {
-    final next = state.languageCode == 'my'
-        ? const Locale('en')
-        : const Locale('my');
+  Future<void> toggle() => setLocale(
+    state.languageCode == 'my' ? const Locale('en') : const Locale('my'),
+  );
+
+  Future<void> setLocale(Locale next) async {
+    _selected = true;
     state = next;
     final prefs = await SharedPreferences.getInstance();
     await prefs.setString(_localePrefKey, next.languageCode);
@@ -31,6 +38,10 @@ class LocaleNotifier extends Notifier<Locale> {
 
 final localeProvider = NotifierProvider<LocaleNotifier, Locale>(
   LocaleNotifier.new,
+);
+
+final gedLocaleProvider = NotifierProvider<LocaleNotifier, Locale>(
+  () => LocaleNotifier(defaultLocale: const Locale('en')),
 );
 
 class AppLocalizations {
@@ -64,6 +75,42 @@ class AppLocalizations {
       _pick('အကောင့်ရှိပြီးလား? ဝင်မည်', 'Have an account? Sign in');
   String get authFieldsRequired =>
       _pick('အီးမေးလ်နှင့် စကားဝှက် ထည့်ပါ။', 'Enter your email and password.');
+  String get forgotPassword =>
+      _pick('စကားဝှက် မေ့နေပါသလား။', 'Forgot password?');
+  String get resetPassword =>
+      _pick('စကားဝှက် ပြန်သတ်မှတ်ရန်', 'Reset password');
+  String get sendResetCode => _pick('ကုဒ် ပို့ရန်', 'Send code');
+  String get resendResetCode => _pick('ကုဒ် ထပ်ပို့ရန်', 'Resend code');
+  String get changeResetEmail => _pick('အီးမေးလ် ပြောင်းရန်', 'Change email');
+  String get resetCodeLabel => _pick('အီးမေးလ်ကုဒ်', 'Email code');
+  String get verifyResetCode => _pick('ကုဒ် စစ်ဆေးရန်', 'Verify code');
+  String get resetCodeSent => _pick(
+    'ဤအီးမေးလ်ဖြင့် အကောင့်ရှိပါက ပြန်သတ်မှတ်ရန် ကုဒ်ရပါမည်။',
+    'If an account exists for this email, you’ll receive a reset code.',
+  );
+  String get invalidResetCode => _pick(
+    'ကုဒ် မှားနေသည် သို့မဟုတ် သက်တမ်းကုန်နေသည်။ ထပ်စမ်းပါ သို့မဟုတ် ကုဒ်အသစ် တောင်းပါ။',
+    'This code is incorrect or expired. Try again or request a new code.',
+  );
+  String get newPasswordLabel => _pick('စကားဝှက်အသစ်', 'New password');
+  String get confirmPasswordLabel =>
+      _pick('စကားဝှက်အသစ် ထပ်ရိုက်ပါ', 'Confirm new password');
+  String get passwordsDoNotMatch =>
+      _pick('စကားဝှက်နှစ်ခု မတူပါ။', 'Passwords don’t match.');
+  String get saveNewPassword =>
+      _pick('စကားဝှက်အသစ် သိမ်းရန်', 'Save new password');
+  String get passwordResetComplete => _pick(
+    'စကားဝှက် ပြောင်းပြီးပါပြီ။ စကားဝှက်အသစ်ဖြင့် ဝင်ပါ။',
+    'Password updated. Sign in with your new password.',
+  );
+  String get passwordResetFailed => _pick(
+    'လုပ်ဆောင်၍ မရပါ။ ထပ်စမ်းကြည့်ပါ။',
+    'Couldn’t complete the request. Try again.',
+  );
+  String get resetRateLimited =>
+      _pick('ခဏစောင့်ပြီး ထပ်စမ်းကြည့်ပါ။', 'Wait a moment and try again.');
+  String get fieldRequired =>
+      _pick('ဤအကွက်ကို ဖြည့်ပါ။', 'Fill in this field.');
   String authFeedback(String? code) => switch (code) {
     'check_email' || 'email_not_confirmed' => _pick(
       'အီးမေးလ်ထဲက လင့်ခ်ကို နှိပ်ပြီးနောက် ဝင်ပါ။',
@@ -101,6 +148,13 @@ class AppLocalizations {
   String get vocabSkill => _pick('ဝေါဟာရ', 'Vocab');
   String get grammarSkill => _pick('သဒ္ဒါ', 'Grammar');
   String get readingSkill => _pick('စာဖတ်', 'Reading');
+  String get readingTextSize => _pick('စာသားအရွယ်အစား', 'Text size');
+  String readingSizeOption(String size) => switch (size) {
+    'XS' => _pick('အလွန်သေး', 'Extra small'),
+    'SM' => _pick('သေး', 'Small'),
+    'MD' => _pick('အလယ်အလတ်', 'Medium'),
+    _ => _pick('ကြီး', 'Large'),
+  };
   String get listeningSkill => _pick('နားထောင်', 'Listen');
   String get allSkillsFilter => _pick('အားလုံး', 'All');
 
@@ -198,6 +252,9 @@ class AppLocalizations {
     'You’ll have to start this session again.',
   );
   String get accuracyLabel => _pick('မှန်ကန်မှု', 'Accuracy');
+  String get recentProgressLabel =>
+      _pick('မကြာသေးမီ တိုးတက်မှု', 'Recent progress');
+  String get todayStudyLabel => _pick('ယနေ့ လေ့လာမှု', 'Today’s study');
   String get xpEarnedLabel => _pick('XP', 'XP');
   String get backToHome => _pick('ပင်မ', 'Home');
   String get noQuestionsInLesson =>
@@ -252,6 +309,8 @@ class AppLocalizations {
   String get pacingAvgSuffix => _pick('စက္ကန့်', 's/Q');
   String get slowLabel => _pick('ခု နှေးသည်', 'slow');
   String get questionNavigatorLabel => _pick('မေးခွန်း', 'Questions');
+  String questionPosition(int number, int total) =>
+      _pick('မေးခွန်း $number / $total', 'Question $number of $total');
   String get questionsLabel => _pick('မေးခွန်း', 'questions');
   String get currentLabel => _pick('လက်ရှိ', 'Current');
   String get flagForReviewLabel => _pick('မှတ်သားရန်', 'Flag');
@@ -259,8 +318,8 @@ class AppLocalizations {
   String get answeredLabel => _pick('ဖြေပြီး', 'Answered');
   String get unansweredLabel => _pick('မဖြေရသေး', 'Unanswered');
   String get mockHistoryTitle => _pick('မှတ်တမ်း', 'History');
-  String get quickMockLabel => _pick('အမြန် · 20Q · 15m', 'Quick · 20Q · 15m');
-  String get fullMockLabel => _pick('အပြည့် · 91Q · 90m', 'Full · 91Q · 90m');
+  String get quickMockLabel => _pick('အမြန် · 20Q · 15m', '20Q (15 min)');
+  String get fullMockLabel => _pick('အပြည့် · 91Q · 90m', '91Q (90 min)');
   String get n5SectionVocab => _pick('ဝေါဟာရ', 'Vocab');
   String get n5SectionGrammarReading =>
       _pick('သဒ္ဒါ + စာဖတ်', 'Grammar & reading');
@@ -294,6 +353,13 @@ class AppLocalizations {
   String get guestAccount => _pick('ဧည့်သည်', 'Guest');
   String get authenticatedAccount => _pick('အကောင့်ဝင်ပြီး', 'Signed in');
   String get preferencesHeader => _pick('ဆက်တင်များ', 'Settings');
+  String get appearanceLabel => _pick('အသွင်အပြင်', 'Appearance');
+  String get themeLabel => _pick('အပြင်အဆင်', 'Theme');
+  String get systemThemeLabel => _pick('စက်အတိုင်း', 'System');
+  String get lightThemeLabel => _pick('အလင်း', 'Light');
+  String get darkThemeLabel => _pick('အမှောင်', 'Dark');
+  String get themeSaveFailed =>
+      _pick('အပြင်အဆင်ကို သိမ်း၍မရပါ။', 'Couldn’t save the theme.');
   String get languageLabel => _pick('ဘာသာစကား', 'Language');
   String get currentLanguageName => _pick('မြန်မာ', 'English');
   String get accountHeader => _pick('အကောင့်', 'Account');
@@ -303,6 +369,41 @@ class AppLocalizations {
     'မှတ်တမ်းကို စက်ထဲတွင် သိမ်းထားမည်။',
     'Progress stays on this device.',
   );
+  String get signOutFailed =>
+      _pick('အကောင့်မှ ထွက်၍မရပါ။', 'Couldn’t sign out. Try again.');
+  String get deleteAccount => _pick('အကောင့် ဖျက်ရန်', 'Delete account');
+  String get deleteAccountConfirmTitle =>
+      _pick('အကောင့်ကို ဖျက်မည်လား။', 'Delete your account?');
+  String get deleteAccountConfirmBody => _pick(
+    'အကောင့်နှင့် လေ့လာမှုမှတ်တမ်းကို အပြီးတိုင် ဖျက်ပါမည်။ အက်ပ်စတိုးတွင် စာရင်းသွင်းထားပါက ထိုစတိုးတွင် သီးခြား ပယ်ဖျက်ပါ။',
+    'This permanently deletes your account and study progress. Cancel any active subscription separately in the store where you subscribed.',
+  );
+  String get deleteStudyAccountConfirmBody => _pick(
+    'အကောင့်နှင့် လေ့လာမှုမှတ်တမ်းကို အပြီးတိုင် ဖျက်ပါမည်။',
+    'This permanently deletes your account and study progress.',
+  );
+  String get deleteAccountFailed => _pick(
+    'အကောင့် ဖျက်၍မရပါ။ ထပ်စမ်းပါ။',
+    'Couldn’t delete your account. Try again.',
+  );
+  String get subscriptionHeader => _pick('စာရင်းသွင်းမှု', 'Subscription');
+  String get subscriptionStatus => _pick('အခြေအနေ', 'Status');
+  String get subscriptionFree => _pick('အခမဲ့', 'Free');
+  String get subscriptionChecking => _pick('စစ်ဆေးနေသည်', 'Checking…');
+  String get subscriptionUnknown =>
+      _pick('စစ်ဆေး၍မရပါ', 'Couldn’t check status');
+  String get manageSubscription =>
+      _pick('စာရင်းသွင်းမှု စီမံရန်', 'Manage subscription');
+  String get supportAndLegal =>
+      _pick('အကူအညီနှင့် မူဝါဒများ', 'Support & Legal');
+  String get contactSupport => _pick('အကူအညီ ရယူရန်', 'Contact support');
+  String get privacyPolicy =>
+      _pick('ကိုယ်ရေးအချက်အလက် မူဝါဒ', 'Privacy policy');
+  String get termsOfService =>
+      _pick('အသုံးပြုမှု စည်းကမ်းချက်များ', 'Terms of service');
+  String get settingsLinkUnavailable => _pick('မရရှိနိုင်သေးပါ', 'Unavailable');
+  String get settingsLinkFailed =>
+      _pick('လင့်ခ်ကို ဖွင့်၍မရပါ။', 'Couldn’t open the link.');
   String get cancelLabel => _pick('မလုပ်ပါ', 'Cancel');
 
   // Report

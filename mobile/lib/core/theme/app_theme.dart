@@ -67,7 +67,7 @@ class AppPalette extends ThemeExtension<AppPalette> {
     primaryContainer: Color(0xFFE3E7E5),
     secondary: Color(0xFF465867),
     streakOrange: Color(0xFF8F5A00),
-    success: Color(0xFF15803D),
+    success: Color(0xFF127437),
     error: Color(0xFFB91C1C),
     errorContainer: Color(0xFFFEE2E2),
     textPrimary: Color(0xFF0B141C),
@@ -93,13 +93,13 @@ class AppPalette extends ThemeExtension<AppPalette> {
     secondary: Color(0xFFB4B4B4),
     streakOrange: Color(0xFFF5C542),
     success: Color(0xFF34D399),
-    error: Color(0xFFFF453A),
+    error: Color(0xFFFF867E),
     errorContainer: Color(0xFF3A1214),
     textPrimary: Color(0xFFF4F4F4),
     textSecondary: Color(0xFFC1C1C1),
     textMuted: Color(0xFFC1C1C1),
     border: Color(0xFF3A3A3A),
-    controlBorder: Color(0xFF808080),
+    controlBorder: Color(0xFF888888),
     focusRing: Color(0xFFB4B4B4),
     disabledFg: Color(0xFFC1C1C1),
   );
@@ -236,7 +236,9 @@ class AppTheme {
             secondary: palette.secondary,
             onSecondary: palette.onPrimary,
             error: palette.error,
-            onError: Colors.white,
+            onError: palette.background,
+            errorContainer: palette.errorContainer,
+            onErrorContainer: palette.error,
             outline: palette.textMuted,
             outlineVariant: palette.border,
           )
@@ -250,7 +252,9 @@ class AppTheme {
             secondary: palette.secondary,
             onSecondary: palette.onPrimary,
             error: palette.error,
-            onError: Colors.white,
+            onError: palette.background,
+            errorContainer: palette.errorContainer,
+            onErrorContainer: palette.error,
             outline: palette.textMuted,
             outlineVariant: palette.border,
           );
@@ -324,9 +328,10 @@ class AppTheme {
       ),
     );
 
-    TextStyle fontFor({TextStyle? style, double? height}) {
+    TextStyle fontFor({TextStyle? style, double? height, double? size}) {
       return (style ?? const TextStyle()).copyWith(
         fontFamily: defaultFontFamily,
+        fontSize: size,
         height: height,
         letterSpacing: isBurmese ? 0 : style?.letterSpacing,
         fontFamilyFallback: appFontFallbacks,
@@ -348,6 +353,7 @@ class AppTheme {
       ),
       headlineLarge: fontFor(
         style: base.textTheme.headlineLarge,
+        size: AppTypeScale.largeTitleSize,
         height: isBurmese ? 1.55 : null,
       ),
       headlineMedium: fontFor(
@@ -356,42 +362,52 @@ class AppTheme {
       ),
       headlineSmall: fontFor(
         style: base.textTheme.headlineSmall,
+        size: AppTypeScale.titleSize,
         height: isBurmese ? 1.55 : null,
       ),
       titleLarge: fontFor(
         style: base.textTheme.titleLarge,
+        size: AppTypeScale.titleSize,
         height: isBurmese ? 1.55 : null,
       ),
       titleMedium: fontFor(
         style: base.textTheme.titleMedium,
+        size: AppTypeScale.bodySize,
         height: isBurmese ? 1.55 : null,
       ),
       titleSmall: fontFor(
         style: base.textTheme.titleSmall,
+        size: AppTypeScale.subheadlineSize,
         height: isBurmese ? 1.5 : null,
       ),
       labelLarge: fontFor(
         style: base.textTheme.labelLarge,
+        size: AppTypeScale.subheadlineSize,
         height: isBurmese ? 1.5 : null,
       ),
       labelMedium: fontFor(
         style: base.textTheme.labelMedium,
+        size: AppTypeScale.footnoteSize,
         height: isBurmese ? 1.45 : null,
       ),
       labelSmall: fontFor(
         style: base.textTheme.labelSmall,
+        size: AppTypeScale.captionSize,
         height: isBurmese ? 1.45 : null,
       ),
       bodyLarge: fontFor(
         style: base.textTheme.bodyLarge,
+        size: AppTypeScale.bodySize,
         height: isBurmese ? 1.65 : null,
       ),
       bodyMedium: fontFor(
         style: base.textTheme.bodyMedium,
+        size: AppTypeScale.calloutSize,
         height: isBurmese ? 1.65 : null,
       ),
       bodySmall: fontFor(
         style: base.textTheme.bodySmall,
+        size: AppTypeScale.footnoteSize,
         height: isBurmese ? 1.6 : null,
       ),
     );
@@ -424,6 +440,17 @@ class AppTheme {
           side: BorderSide(color: palette.border, width: 0.5),
         ),
       ),
+      chipTheme: ChipThemeData(
+        backgroundColor: palette.surfaceLow,
+        selectedColor: palette.primaryContainer,
+        disabledColor: palette.surfaceHigh,
+        side: BorderSide(color: palette.border),
+        shape: const RoundedRectangleBorder(
+          borderRadius: BorderRadius.all(Radius.circular(AppRadius.sm)),
+        ),
+        labelStyle: textTheme.labelMedium,
+        secondaryLabelStyle: textTheme.labelMedium,
+      ),
       elevatedButtonTheme: ElevatedButtonThemeData(
         style: ElevatedButton.styleFrom(
           backgroundColor: palette.primary,
@@ -436,7 +463,7 @@ class AppTheme {
           textStyle: TextStyle(
             fontFamily: defaultFontFamily,
             fontFamilyFallback: appFontFallbacks,
-            fontSize: 16,
+            fontSize: AppTypeScale.calloutSize,
             fontWeight: isBurmese ? FontWeight.w400 : FontWeight.w600,
             letterSpacing: isBurmese ? 0 : -0.2,
           ),
@@ -455,7 +482,7 @@ class AppTheme {
           textStyle: TextStyle(
             fontFamily: defaultFontFamily,
             fontFamilyFallback: appFontFallbacks,
-            fontSize: 15,
+            fontSize: AppTypeScale.calloutSize,
             fontWeight: isBurmese ? FontWeight.w400 : FontWeight.w600,
             letterSpacing: isBurmese ? 0 : -0.2,
           ),
@@ -478,7 +505,9 @@ class AppTheme {
       snackBarTheme: SnackBarThemeData(
         behavior: SnackBarBehavior.floating,
         backgroundColor: palette.surfaceHighest,
-        contentTextStyle: TextStyle(color: palette.textPrimary),
+        contentTextStyle: textTheme.bodyMedium?.copyWith(
+          color: palette.textPrimary,
+        ),
         shape: RoundedRectangleBorder(
           borderRadius: BorderRadius.circular(AppRadius.sm),
         ),
@@ -486,6 +515,7 @@ class AppTheme {
       progressIndicatorTheme: ProgressIndicatorThemeData(
         color: palette.primary,
         linearTrackColor: palette.surfaceHigh,
+        borderRadius: const BorderRadius.all(Radius.circular(AppRadius.pill)),
       ),
       inputDecorationTheme: InputDecorationTheme(
         filled: true,
@@ -498,11 +528,11 @@ class AppTheme {
         ),
         border: OutlineInputBorder(
           borderRadius: BorderRadius.circular(AppRadius.sm),
-          borderSide: BorderSide(color: palette.border),
+          borderSide: BorderSide(color: palette.controlBorder),
         ),
         enabledBorder: OutlineInputBorder(
           borderRadius: BorderRadius.circular(AppRadius.sm),
-          borderSide: BorderSide(color: palette.border),
+          borderSide: BorderSide(color: palette.controlBorder),
         ),
         focusedBorder: OutlineInputBorder(
           borderRadius: BorderRadius.circular(AppRadius.sm),

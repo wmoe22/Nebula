@@ -15,9 +15,12 @@ import '../home/progress_repository.dart';
 import '../mistakes/mistake_bank_repository.dart';
 import '../progress/readiness_repository.dart';
 import '../sync/sync_service.dart';
+import 'concept_coaching.dart';
 import 'lesson_controller.dart';
+import 'practice_pacing.dart';
 import 'question_report_service.dart';
 import 'widgets/exercise_widgets.dart';
+import 'widgets/reading_text_size.dart';
 
 class LessonScreen extends ConsumerStatefulWidget {
   const LessonScreen({
@@ -25,13 +28,21 @@ class LessonScreen extends ConsumerStatefulWidget {
     required this.lessonId,
     this.initialQuestions,
     this.isReviewSession = false,
+    this.isLocalPractice = false,
+    this.allowConceptCoaching = true,
+    this.trackPacing = false,
     this.timeLimitSeconds,
+    this.onFinished,
   });
 
   final String lessonId;
   final List<QuestionItem>? initialQuestions;
   final bool isReviewSession;
+  final bool isLocalPractice;
+  final bool allowConceptCoaching;
+  final bool trackPacing;
   final int? timeLimitSeconds;
+  final VoidCallback? onFinished;
 
   @override
   ConsumerState<LessonScreen> createState() => _LessonScreenState();
@@ -45,6 +56,7 @@ class _LessonScreenState extends ConsumerState<LessonScreen> {
   bool _loading = true;
   bool _loadFailed = false;
   bool _confirmingExit = false;
+  bool _reportingQuestion = false;
   bool _savingResult = false;
   bool _savedResult = false;
   bool _saveFailed = false;
@@ -52,21 +64,73 @@ class _LessonScreenState extends ConsumerState<LessonScreen> {
   Timer? _timer;
   int? _remainingSeconds;
   final Map<String, Set<String>> _eliminatedByQuestion = {};
+  final Set<String> _conceptRetryIds = {};
+  PracticePacing? _pacing;
+  AppLifecycleListener? _appLifecycle;
+  bool _appInForeground = true;
 
   @override
   void initState() {
     super.initState();
     _remainingSeconds = widget.timeLimitSeconds;
+    if (widget.trackPacing) {
+      _pacing = PracticePacing(ref.read(practiceClockProvider));
+      _appInForeground =
+          WidgetsBinding.instance.lifecycleState == null ||
+          WidgetsBinding.instance.lifecycleState == AppLifecycleState.resumed;
+      _appLifecycle = AppLifecycleListener(
+        onStateChange: (state) {
+          _appInForeground = state == AppLifecycleState.resumed;
+          if (_appInForeground) {
+            _resumeAnswerClock();
+          } else {
+            _pacing?.pause();
+          }
+        },
+      );
+    }
     _loadQuestions();
   }
 
   @override
   void dispose() {
     _timer?.cancel();
+    _appLifecycle?.dispose();
     super.dispose();
   }
 
+  void _resumeAnswerClock() {
+    final session = _session;
+    if (_appInForeground &&
+        !_confirmingExit &&
+        !_reportingQuestion &&
+        !_inLearnPhase &&
+        session != null &&
+        !session.hasChecked &&
+        !session.isFinished &&
+        session.currentQuestion != null) {
+      _pacing?.resume();
+    }
+  }
+
+  Future<void> _reportQuestion(String questionId) async {
+    _reportingQuestion = true;
+    _pacing?.pause();
+    try {
+      await showReportProblemSheet(context, questionId: questionId);
+    } finally {
+      _reportingQuestion = false;
+      if (mounted) _resumeAnswerClock();
+    }
+  }
+
+  Duration? get _practiceLimit {
+    final seconds = widget.timeLimitSeconds;
+    return seconds == null ? null : Duration(seconds: seconds);
+  }
+
   void _startTimerIfNeeded() {
+    _resumeAnswerClock();
     final duration = widget.timeLimitSeconds;
     if (_timer != null || duration == null) return;
     if (_inLearnPhase || _session == null || _session!.questions.isEmpty) {
@@ -74,17 +138,21 @@ class _LessonScreenState extends ConsumerState<LessonScreen> {
     }
     if (_session!.isFinished) return;
     final deadline = DateTime.now().add(Duration(seconds: duration));
-    _timer = Timer.periodic(const Duration(seconds: 1), (timer) {
+    final tick = widget.trackPacing
+        ? const Duration(milliseconds: 250)
+        : const Duration(seconds: 1);
+    _timer = Timer.periodic(tick, (timer) {
       if (!mounted || _session == null || _session!.isFinished) {
         timer.cancel();
         return;
       }
       final previous = _remainingSeconds ?? duration;
-      final remaining =
-          (deadline.difference(DateTime.now()).inMilliseconds /
-                  Duration.millisecondsPerSecond)
-              .ceil()
-              .clamp(0, duration);
+      final pacing = _pacing;
+      final remaining = pacingSeconds(
+        pacing == null
+            ? deadline.difference(DateTime.now())
+            : Duration(seconds: duration) - pacing.total,
+      ).clamp(0, duration);
       if (remaining != previous) {
         setState(() => _remainingSeconds = remaining);
       }
@@ -110,10 +178,26 @@ class _LessonScreenState extends ConsumerState<LessonScreen> {
 
   void _updateSession(LessonSessionState Function(LessonSessionState) updater) {
     final prev = _session!;
-    final next = updater(prev);
+    var next = updater(prev);
+    final pacing = _pacing;
+    final question = prev.currentQuestion;
+    if (pacing != null && question != null && !prev.hasChecked) {
+      final limit = _practiceLimit;
+      if (next.hasChecked && limit != null && pacing.total >= limit) {
+        next = prev.finishForTimeout();
+      }
+      if (next.hasChecked || next.timedOut) {
+        pacing.record(
+          question,
+          correct: next.timedOut ? null : next.isCorrect,
+          limit: limit,
+        );
+      }
+    }
     setState(() {
       _session = next;
     });
+    if (next.currentIndex != prev.currentIndex) _resumeAnswerClock();
 
     if (!prev.hasChecked && next.hasChecked && next.currentQuestion != null) {
       if (next.isCorrect) {
@@ -121,11 +205,14 @@ class _LessonScreenState extends ConsumerState<LessonScreen> {
       } else {
         IosHaptics.error();
       }
-      _recordAttempt(next.currentQuestion!, next.isCorrect);
+      if (!widget.isLocalPractice) {
+        _recordAttempt(next.currentQuestion!, next.isCorrect);
+      }
     }
 
     if (next.isFinished) {
       _timer?.cancel();
+      if (!prev.isFinished && !next.timedOut) widget.onFinished?.call();
       unawaited(_persistCompletion(next));
     }
   }
@@ -258,6 +345,7 @@ class _LessonScreenState extends ConsumerState<LessonScreen> {
     if (_hasUnfinishedSession) {
       final l10n = AppLocalizations.of(context);
       _confirmingExit = true;
+      _pacing?.pause();
       final confirmed = await showIosConfirmDialog(
         context,
         title: l10n.leaveLessonTitle,
@@ -267,7 +355,11 @@ class _LessonScreenState extends ConsumerState<LessonScreen> {
         isDestructive: true,
       );
       _confirmingExit = false;
-      if (confirmed != true || !mounted) return;
+      if (!mounted) return;
+      if (confirmed != true) {
+        _resumeAnswerClock();
+        return;
+      }
     }
     _timer?.cancel();
     if (Navigator.of(context).canPop()) {
@@ -303,9 +395,6 @@ class _LessonScreenState extends ConsumerState<LessonScreen> {
               LinearProgressIndicator(
                 value: (_cardIndex + 1) / _studyCards.length,
                 minHeight: 8,
-                borderRadius: BorderRadius.circular(8),
-                color: AppColors.of(context).primary,
-                backgroundColor: AppColors.of(context).surfaceHigh,
               ),
               const SizedBox(height: 16),
               Expanded(
@@ -314,7 +403,7 @@ class _LessonScreenState extends ConsumerState<LessonScreen> {
                     padding: const EdgeInsets.all(20),
                     decoration: BoxDecoration(
                       color: AppColors.of(context).surfaceLow,
-                      borderRadius: BorderRadius.circular(16),
+                      borderRadius: BorderRadius.circular(AppRadius.md),
                       border: Border.all(
                         color: AppColors.of(context).border,
                         width: 0.5,
@@ -325,17 +414,17 @@ class _LessonScreenState extends ConsumerState<LessonScreen> {
                       children: [
                         Text(
                           card.titleJa,
-                          style: TextStyle(
-                            fontSize: 22,
-                            fontWeight: FontWeight.w800,
+                          style: AppTypeScale.title2(
+                            context,
+                            fontWeight: FontWeight.w700,
                             color: AppColors.of(context).textPrimary,
                           ),
                         ),
                         const SizedBox(height: 4),
                         Text(
                           card.titleMy,
-                          style: TextStyle(
-                            fontSize: 15,
+                          style: AppTypeScale.subheadline(
+                            context,
                             fontWeight: FontWeight.w700,
                             color: AppColors.of(context).primary,
                           ),
@@ -350,12 +439,12 @@ class _LessonScreenState extends ConsumerState<LessonScreen> {
                             ),
                             decoration: BoxDecoration(
                               color: AppColors.of(context).primaryContainer,
-                              borderRadius: BorderRadius.circular(12),
+                              borderRadius: BorderRadius.circular(AppRadius.sm),
                             ),
                             child: Text(
                               card.grammarPattern!,
-                              style: TextStyle(
-                                fontSize: 14,
+                              style: AppTypeScale.subheadline(
+                                context,
                                 fontWeight: FontWeight.w600,
                                 color: AppColors.of(context).textPrimary,
                               ),
@@ -365,9 +454,8 @@ class _LessonScreenState extends ConsumerState<LessonScreen> {
                         const SizedBox(height: 14),
                         Text(
                           card.bodyMy,
-                          style: TextStyle(
-                            fontSize: 15,
-                            height: 1.55,
+                          style: AppTypeScale.subheadline(
+                            context,
                             color: AppColors.of(context).textPrimary,
                           ),
                         ),
@@ -383,16 +471,16 @@ class _LessonScreenState extends ConsumerState<LessonScreen> {
                                 children: [
                                   Text(
                                     ex.ja,
-                                    style: TextStyle(
-                                      fontSize: 15,
+                                    style: AppTypeScale.subheadline(
+                                      context,
                                       fontWeight: FontWeight.w700,
                                       color: AppColors.of(context).textPrimary,
                                     ),
                                   ),
                                   Text(
                                     ex.my,
-                                    style: TextStyle(
-                                      fontSize: 13,
+                                    style: AppTypeScale.footnote(
+                                      context,
                                       color: AppColors.of(context).textMuted,
                                     ),
                                   ),
@@ -412,8 +500,8 @@ class _LessonScreenState extends ConsumerState<LessonScreen> {
                                   Expanded(
                                     child: Text(
                                       '${item.ja} (${item.reading})',
-                                      style: TextStyle(
-                                        fontSize: 14,
+                                      style: AppTypeScale.subheadline(
+                                        context,
                                         fontWeight: FontWeight.w700,
                                         color: AppColors.of(
                                           context,
@@ -424,8 +512,8 @@ class _LessonScreenState extends ConsumerState<LessonScreen> {
                                   Expanded(
                                     child: Text(
                                       item.my,
-                                      style: TextStyle(
-                                        fontSize: 13,
+                                      style: AppTypeScale.footnote(
+                                        context,
                                         color: AppColors.of(context).textMuted,
                                       ),
                                     ),
@@ -544,9 +632,10 @@ class _LessonScreenState extends ConsumerState<LessonScreen> {
     if (session.isFinished) {
       return Scaffold(
         body: SafeArea(
-          child: Padding(
+          child: SingleChildScrollView(
             padding: const EdgeInsets.all(28),
             child: Column(
+              mainAxisSize: MainAxisSize.min,
               mainAxisAlignment: MainAxisAlignment.center,
               crossAxisAlignment: CrossAxisAlignment.stretch,
               children: [
@@ -579,16 +668,18 @@ class _LessonScreenState extends ConsumerState<LessonScreen> {
                   child: Row(
                     mainAxisAlignment: MainAxisAlignment.spaceEvenly,
                     children: [
-                      _StatColumn(
-                        label: l10n.xpEarnedLabel,
-                        value: '+${session.xpEarned}',
-                        color: AppColors.of(context).textPrimary,
-                      ),
-                      Container(
-                        width: 1,
-                        height: 44,
-                        color: AppColors.of(context).border,
-                      ),
+                      if (!widget.isLocalPractice) ...[
+                        _StatColumn(
+                          label: l10n.xpEarnedLabel,
+                          value: '+${session.xpEarned}',
+                          color: AppColors.of(context).textPrimary,
+                        ),
+                        Container(
+                          width: 1,
+                          height: 44,
+                          color: AppColors.of(context).border,
+                        ),
+                      ],
                       _StatColumn(
                         label: l10n.accuracyLabel,
                         value: '${session.accuracyPercent}%',
@@ -597,6 +688,11 @@ class _LessonScreenState extends ConsumerState<LessonScreen> {
                     ],
                   ),
                 ),
+                if (_pacing case final pacing?
+                    when pacing.answers.isNotEmpty) ...[
+                  const SizedBox(height: 24),
+                  _PracticePacingSummary(timings: pacing.answers),
+                ],
                 const SizedBox(height: 28),
                 if (_saveFailed) ...[
                   Semantics(
@@ -629,6 +725,13 @@ class _LessonScreenState extends ConsumerState<LessonScreen> {
     }
 
     final question = session.currentQuestion!;
+    final isReading = question.skill == SkillType.reading;
+    final textSizeFactor = isReading
+        ? ref.watch(readingTextSizeProvider).factor
+        : 1.0;
+    final explanation = l10n.isBurmese
+        ? question.explanationMy
+        : question.explanationEn ?? question.explanationMy;
     final colors = AppColors.of(context);
 
     return Scaffold(
@@ -638,14 +741,13 @@ class _LessonScreenState extends ConsumerState<LessonScreen> {
         leading: _buildExitButton(l10n),
         middle: Padding(
           padding: const EdgeInsets.symmetric(horizontal: 12),
-          child: ClipRRect(
-            borderRadius: BorderRadius.circular(6),
-            child: LinearProgressIndicator(
-              value: session.progress,
-              minHeight: 5,
-              backgroundColor: colors.border,
-              color: colors.primary,
+          child: LinearProgressIndicator(
+            value: session.progress,
+            semanticsLabel: l10n.questionPosition(
+              session.currentIndex + 1,
+              session.questions.length,
             ),
+            minHeight: 5,
           ),
         ),
         trailing: Row(
@@ -662,12 +764,14 @@ class _LessonScreenState extends ConsumerState<LessonScreen> {
                   color:
                       (_remainingSeconds! <= 30 ? colors.error : colors.primary)
                           .withValues(alpha: 0.14),
-                  borderRadius: BorderRadius.circular(999),
+                  borderRadius: BorderRadius.circular(AppRadius.pill),
                 ),
                 child: Text(
-                  _formatRemaining(_remainingSeconds!),
-                  style: TextStyle(
-                    fontSize: 13,
+                  widget.trackPacing && session.hasChecked
+                      ? 'Paused'
+                      : _formatRemaining(_remainingSeconds!),
+                  style: AppTypeScale.footnote(
+                    context,
                     fontWeight: FontWeight.w700,
                     color: _remainingSeconds! <= 30
                         ? colors.error
@@ -675,22 +779,23 @@ class _LessonScreenState extends ConsumerState<LessonScreen> {
                   ),
                 ),
               ),
-            CupertinoButton(
-              padding: const EdgeInsets.symmetric(horizontal: 6),
-              onPressed: () =>
-                  showReportProblemSheet(context, questionId: question.id),
-              child: Icon(
-                CupertinoIcons.flag,
-                size: 18,
-                color: colors.textMuted,
+            if (!widget.isLocalPractice)
+              CupertinoButton(
+                padding: const EdgeInsets.symmetric(horizontal: 6),
+                onPressed: () => _reportQuestion(question.id),
+                child: Icon(
+                  CupertinoIcons.flag,
+                  size: 18,
+                  color: colors.textMuted,
+                ),
               ),
-            ),
           ],
         ),
       ),
       body: SafeArea(
         child: Column(
           children: [
+            if (isReading) const ReadingTextSizeControl(),
             Expanded(
               child: SingleChildScrollView(
                 padding: const EdgeInsets.all(20),
@@ -698,25 +803,23 @@ class _LessonScreenState extends ConsumerState<LessonScreen> {
                   crossAxisAlignment: CrossAxisAlignment.stretch,
                   children: [
                     SurfaceCard(
-                      padding: const EdgeInsets.all(20),
                       child: Column(
                         crossAxisAlignment: CrossAxisAlignment.start,
                         children: [
                           Text(
                             question.promptJa,
-                            style: const TextStyle(
-                              fontSize: 22,
-                              fontWeight: FontWeight.w800,
-                              letterSpacing: -0.3,
+                            style: AppTypeScale.title2(
+                              context,
+                              scale: textSizeFactor,
                             ),
                           ),
                           const SizedBox(height: 8),
                           Text(
                             question.promptMy,
-                            style: TextStyle(
-                              fontSize: 15,
-                              height: 1.5,
-                              color: AppColors.of(context).textMuted,
+                            style: AppTypeScale.subheadline(
+                              context,
+                              scale: textSizeFactor,
+                              color: colors.textMuted,
                             ),
                           ),
                           if (question.type == ExerciseType.listening) ...[
@@ -752,6 +855,7 @@ class _LessonScreenState extends ConsumerState<LessonScreen> {
                     else
                       OptionCardList(
                         options: question.options,
+                        textSizeFactor: textSizeFactor,
                         selectedOption: session.selectedAnswer,
                         correctAnswer: question.correctAnswer,
                         hasChecked: session.hasChecked,
@@ -782,7 +886,9 @@ class _LessonScreenState extends ConsumerState<LessonScreen> {
               ),
             ),
             AnimatedSwitcher(
-              duration: const Duration(milliseconds: 220),
+              duration: MediaQuery.disableAnimationsOf(context)
+                  ? Duration.zero
+                  : const Duration(milliseconds: 220),
               child: session.hasChecked
                   ? Container(
                       key: ValueKey('feedback_${session.currentIndex}'),
@@ -802,7 +908,7 @@ class _LessonScreenState extends ConsumerState<LessonScreen> {
                           ),
                         ),
                         borderRadius: const BorderRadius.vertical(
-                          top: Radius.circular(24),
+                          top: Radius.circular(AppRadius.sheet),
                         ),
                       ),
                       child: Column(
@@ -820,27 +926,45 @@ class _LessonScreenState extends ConsumerState<LessonScreen> {
                                     : AppColors.of(context).error,
                               ),
                               const SizedBox(width: 8),
-                              Text(
-                                session.isCorrect
-                                    ? l10n.correctFeedback
-                                    : l10n.wrongFeedback,
-                                style: TextStyle(
-                                  fontWeight: FontWeight.w800,
-                                  fontSize: 16,
-                                  color: session.isCorrect
-                                      ? AppColors.of(context).primaryDark
-                                      : AppColors.of(context).error,
+                              Semantics(
+                                liveRegion: true,
+                                child: Text(
+                                  session.isCorrect
+                                      ? l10n.correctFeedback
+                                      : l10n.wrongFeedback,
+                                  style: AppTypeScale.callout(
+                                    context,
+                                    fontWeight: FontWeight.w700,
+                                    color: session.isCorrect
+                                        ? colors.primaryDark
+                                        : colors.error,
+                                  ),
                                 ),
                               ),
                             ],
                           ),
-                          if (question.explanationMy.trim().isNotEmpty) ...[
+                          if (explanation.trim().isNotEmpty) ...[
                             const SizedBox(height: 8),
                             Text(
-                              question.explanationMy,
-                              style: const TextStyle(fontSize: 14),
+                              explanation,
+                              style: AppTypeScale.subheadline(context),
                             ),
                           ],
+                          if (!session.isCorrect &&
+                              widget.allowConceptCoaching &&
+                              !l10n.isBurmese &&
+                              teachableConcept(question) != null)
+                            ConceptCoachingButton(
+                              question: question,
+                              sessionQuestionIds: {
+                                ...session.questions.map((item) => item.id),
+                                ..._conceptRetryIds,
+                              },
+                              onPractice: (retry) {
+                                setState(() => _conceptRetryIds.add(retry.id));
+                                openConceptPractice(context, retry);
+                              },
+                            ),
                           const SizedBox(height: 14),
                           ElevatedButton(
                             style: ElevatedButton.styleFrom(
@@ -848,8 +972,8 @@ class _LessonScreenState extends ConsumerState<LessonScreen> {
                                   ? AppColors.of(context).primary
                                   : AppColors.of(context).error,
                               foregroundColor: session.isCorrect
-                                  ? AppColors.of(context).onPrimary
-                                  : Colors.white,
+                                  ? colors.onPrimary
+                                  : colors.background,
                             ),
                             onPressed: () => _updateSession((s) => s.advance()),
                             child: Text(
@@ -880,6 +1004,78 @@ class _LessonScreenState extends ConsumerState<LessonScreen> {
   }
 }
 
+Future<void> openConceptPractice(BuildContext context, QuestionItem question) {
+  return Navigator.of(context).push(
+    CupertinoPageRoute<void>(
+      builder: (_) => LessonScreen(
+        lessonId: 'concept_practice',
+        initialQuestions: [question],
+        allowConceptCoaching: false,
+      ),
+    ),
+  );
+}
+
+class _PracticePacingSummary extends StatelessWidget {
+  const _PracticePacingSummary({required this.timings});
+
+  final List<PracticeQuestionTiming> timings;
+
+  @override
+  Widget build(BuildContext context) {
+    final correctOnPace = timings
+        .where((timing) => timing.correct == true && !timing.overTarget)
+        .length;
+    final overTarget = timings.where((timing) => timing.overTarget).length;
+    final total = timings.fold(
+      Duration.zero,
+      (duration, timing) => duration + timing.duration,
+    );
+    final totalSeconds = pacingSeconds(total);
+    final totalLabel = totalSeconds < 60
+        ? '${totalSeconds}s'
+        : '${totalSeconds ~/ 60}m ${totalSeconds % 60}s';
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        Text('Pacing', style: AppTypeScale.headline(context)),
+        const SizedBox(height: AppSpacing.xs),
+        Text('$totalLabel answering'),
+        Text('$correctOnPace correct within target · $overTarget over target'),
+        const Text('Tap a question to review the answer.'),
+        for (final (index, timing) in timings.indexed)
+          ExpansionTile(
+            tilePadding: EdgeInsets.zero,
+            childrenPadding: const EdgeInsets.only(bottom: AppSpacing.sm),
+            title: Text(
+              'Q${index + 1} · ${switch (timing.correct) {
+                true => 'Correct',
+                false => 'Incorrect',
+                null => 'Time ran out',
+              }}',
+            ),
+            subtitle: Text(
+              '${pacingSeconds(timing.duration)}s · '
+              '${practiceTargetSeconds(timing.question)}s practice target'
+              '${timing.overTarget ? ' · Over target' : ''}',
+            ),
+            expandedCrossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              Text(timing.question.promptJa),
+              const SizedBox(height: AppSpacing.xs),
+              Text('Answer: ${timing.question.correctAnswer}'),
+              if (timing.question.explanationEn case final explanation?
+                  when explanation.trim().isNotEmpty) ...[
+                const SizedBox(height: AppSpacing.xs),
+                Text(explanation),
+              ],
+            ],
+          ),
+      ],
+    );
+  }
+}
+
 class _StatColumn extends StatelessWidget {
   const _StatColumn({
     required this.label,
@@ -897,19 +1093,18 @@ class _StatColumn extends StatelessWidget {
       children: [
         Text(
           value,
-          style: TextStyle(
-            fontSize: 32,
-            fontWeight: FontWeight.w800,
+          style: AppTypeScale.largeTitle(
+            context,
+            fontWeight: FontWeight.w700,
             color: color,
-            letterSpacing: -0.5,
           ),
         ),
         const SizedBox(height: 4),
         Text(
           label,
-          style: TextStyle(
+          style: AppTypeScale.footnote(
+            context,
             color: AppColors.of(context).textMuted,
-            fontSize: 13,
           ),
         ),
       ],

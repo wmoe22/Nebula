@@ -8,7 +8,7 @@ import 'package:jlpt_n5_mobile/core/widgets/ios_components.dart';
 import 'package:jlpt_n5_mobile/core/widgets/ios_feedback.dart';
 
 double _linearizeChannel(double channel) {
-  return channel <= 0.03928
+  return channel <= 0.04045
       ? channel / 12.92
       : math.pow((channel + 0.055) / 1.055, 2.4).toDouble();
 }
@@ -34,7 +34,7 @@ void _expectMonochromeDarkTokens(AppPalette palette) {
   expect(palette.surfaceHigh, const Color(0xFF2C2C2C));
   expect(palette.textPrimary, const Color(0xFFF4F4F4));
   expect(palette.textSecondary, const Color(0xFFC1C1C1));
-  expect(palette.controlBorder, const Color(0xFF808080));
+  expect(palette.controlBorder, const Color(0xFF888888));
   expect(palette.primary, const Color(0xFFE5E5E5));
   expect(palette.primaryDark, const Color(0xFFFFFFFF));
   expect(palette.focusRing, const Color(0xFFB4B4B4));
@@ -44,6 +44,21 @@ void _expectMonochromeDarkTokens(AppPalette palette) {
 void main() {
   test('AppPalette.dark matches exact 10 tokens', () {
     _expectMonochromeDarkTokens(AppPalette.dark);
+  });
+
+  test('Input boundaries stay visible in both themes', () {
+    for (final theme in [
+      AppTheme.light(useGoogleFonts: false),
+      AppTheme.dark(useGoogleFonts: false),
+    ]) {
+      final input = theme.inputDecorationTheme;
+      for (final border in [input.enabledBorder, input.focusedBorder]) {
+        expect(
+          _contrastRatio(border!.borderSide.color, input.fillColor!),
+          greaterThanOrEqualTo(3),
+        );
+      }
+    }
   });
 
   test('WCAG AA contrast holds for light semantic colors on white', () {

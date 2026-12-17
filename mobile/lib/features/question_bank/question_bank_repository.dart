@@ -95,6 +95,8 @@ QuestionItem _questionFromBankRow(Map<String, dynamic> row) {
         (row['explanation_my'] as String?) ??
         (row['explanation'] as String?) ??
         '',
+    explanationEn: row['explanation'] as String?,
+    conceptId: row['concept_id'] as String?,
     difficulty: QuestionDifficulty.fromWire(row['difficulty']?.toString()),
     audioUrl: row['audio_url'] as String?,
   );
@@ -109,7 +111,7 @@ Future<List<QuestionItem>> fetchRemoteQuestionBank() async {
       .schema('questionbank')
       .from('questions')
       .select(
-        'id,exam_set_id,order_index,skill,category,difficulty,'
+        'id,exam_set_id,order_index,skill,category,difficulty,concept_id,'
         'instruction_ja,passage_ja,prompt_ja,prompt_my,'
         'choices,correct_answer,explanation,explanation_my,audio_url',
       )

@@ -22,11 +22,7 @@ class AuthController extends Notifier<AuthState> {
       _authSub = client.auth.onAuthStateChange.listen((data) {
         final session = data.session;
         if (session != null) {
-          state = AuthState.authenticated(
-            userId: session.user.id,
-            email: session.user.email,
-            isAdmin: session.user.appMetadata['role'] == 'admin',
-          );
+          state = _authenticated(session.user);
         } else if (state.status == AuthStatus.authenticated) {
           // Signed out / session revoked / expired: drop back to
           // unauthenticated instead of staying authenticated forever.
@@ -36,15 +32,25 @@ class AuthController extends Notifier<AuthState> {
 
       final currentSession = client.auth.currentSession;
       if (currentSession != null) {
-        return AuthState.authenticated(
-          userId: currentSession.user.id,
-          email: currentSession.user.email,
-          isAdmin: currentSession.user.appMetadata['role'] == 'admin',
-        );
+        return _authenticated(currentSession.user);
       }
     }
 
     return const AuthState.unauthenticated();
+  }
+
+  AuthState _authenticated(User user, {String? fallbackEmail}) {
+    final metadata = user.userMetadata;
+    final names = [
+      metadata?['full_name'],
+      metadata?['name'],
+    ].whereType<String>().map((value) => value.trim());
+    return AuthState.authenticated(
+      userId: user.id,
+      email: user.email ?? fallbackEmail,
+      displayName: names.where((name) => name.isNotEmpty).firstOrNull,
+      isAdmin: user.appMetadata['role'] == 'admin',
+    );
   }
 
   Future<void> signInWithEmail(String email, String password) async {
@@ -59,11 +65,7 @@ class AuthController extends Notifier<AuthState> {
       if (user == null) {
         state = const AuthState.unauthenticated();
       } else {
-        state = AuthState.authenticated(
-          userId: user.id,
-          email: user.email,
-          isAdmin: user.appMetadata['role'] == 'admin',
-        );
+        state = _authenticated(user);
       }
     } on AuthException catch (e) {
       state = state.copyWith(
@@ -96,11 +98,7 @@ class AuthController extends Notifier<AuthState> {
         );
         return;
       }
-      state = AuthState.authenticated(
-        userId: user.id,
-        email: user.email ?? email.trim(),
-        isAdmin: user.appMetadata['role'] == 'admin',
-      );
+      state = _authenticated(user, fallbackEmail: email.trim());
     } on AuthException catch (e) {
       state = state.copyWith(
         isSubmitting: false,
@@ -142,6 +140,8 @@ class AuthController extends Notifier<AuthState> {
     }
     state = const AuthState.unauthenticated();
   }
+
+  void clearFeedback() => state = state.copyWith(clearError: true);
 }
 
 final authControllerProvider = NotifierProvider<AuthController, AuthState>(

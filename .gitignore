@@ -4,7 +4,14 @@
 !.env.example
 
 # Archive
-_archive/
+/archive/legacy/
+# Local JLPT archives and the original ignored audio cache
+/archive/jlpt/_local/
+/archive/jlpt/archive.zip
+/archive/jlpt/content/.audio_cache/
+/archive/jlpt/n5books/learn/
+/archive/jlpt/n5books/practice/
+/archive/jlpt/n5books/_work/
 
 # OS & Editors
 .DS_Store
@@ -30,6 +37,7 @@ mobile/android/app/release
 .pytest_cache/
 .ruff_cache/
 backend/.venv/
+/tools/mcp-code-review/.venv/
 
 # Node / Next.js / Web
 node_modules/
@@ -49,14 +57,19 @@ supabase/.temp/
 n5books/learn/
 n5books/practice/
 n5books/_work/
-allfonts/
+/design/fonts/
+/keep/
+/questionbank/MDs/
+/questionbank/* Questions/
+/questionbank/* Questions Copy/
+/questionbank/Missing GED Visuals.md
 work/
 content/.audio_cache/
 
 # Local tooling / scratch
 .mcp.json
 .tmp_gen/
-saved/
+/saved
 mobile/linux/
 /*.zip
 
@@ -64,3 +77,6 @@ mobile/linux/
 mobile/android/key.properties
 *.jks
 *.keystore
+
+# Private GED canonical records, benchmark splits and quarantine
+/datasets/ged/

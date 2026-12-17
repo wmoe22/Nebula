@@ -10,80 +10,11 @@ import '../../core/widgets/ios_feedback.dart';
 import '../auth/auth_controller.dart';
 import '../auth/auth_state.dart';
 import '../onboarding/onboarding_controller.dart';
+import 'profile_sections.dart';
+import 'settings_screen.dart';
 
 class ProfileScreen extends ConsumerWidget {
   const ProfileScreen({super.key});
-
-  String _formatDate(DateTime date) {
-    final y = date.year.toString().padLeft(4, '0');
-    final m = date.month.toString().padLeft(2, '0');
-    final d = date.day.toString().padLeft(2, '0');
-    return '$y-$m-$d';
-  }
-
-  Future<void> _pickExamDate(
-    BuildContext context,
-    WidgetRef ref,
-    DateTime? current,
-  ) async {
-    final now = DateTime.now();
-    final initial = current != null && current.isAfter(now)
-        ? current
-        : now.add(const Duration(days: 60));
-    final picked = await showIosDatePicker(
-      context,
-      initialDate: initial,
-      minimumDate: now,
-      maximumDate: now.add(const Duration(days: 730)),
-    );
-    if (picked != null) {
-      await ref
-          .read(onboardingProvider.notifier)
-          .updateStudyPlan(examDate: picked);
-    }
-  }
-
-  Future<void> _pickDailyGoal(
-    BuildContext context,
-    WidgetRef ref,
-    int currentMinutes,
-  ) async {
-    final l10n = AppLocalizations.of(context);
-    const options = [5, 10, 15, 20, 30];
-    final selected = await showIosSheet<int>(
-      context,
-      title: l10n.dailyGoalLabel,
-      builder: (sheetContext) {
-        return SingleChildScrollView(
-          padding: const EdgeInsets.fromLTRB(20, 8, 20, 24),
-          child: IosGroupedSection(
-            children: [
-              for (final mins in options)
-                IosGroupedRow(
-                  title: Text('$mins ${l10n.minutesUnit}'),
-                  trailing: mins == currentMinutes
-                      ? Icon(
-                          CupertinoIcons.checkmark,
-                          size: 18,
-                          color: AppColors.of(sheetContext).primary,
-                        )
-                      : null,
-                  onTap: () {
-                    IosHaptics.selection();
-                    Navigator.of(sheetContext).pop(mins);
-                  },
-                ),
-            ],
-          ),
-        );
-      },
-    );
-    if (selected != null) {
-      await ref
-          .read(onboardingProvider.notifier)
-          .updateStudyPlan(dailyGoalMinutes: selected);
-    }
-  }
 
   Future<void> _pickLanguage(BuildContext context, WidgetRef ref) async {
     final l10n = AppLocalizations.of(context);
@@ -139,14 +70,10 @@ class ProfileScreen extends ConsumerWidget {
     final colors = AppColors.of(context);
     final auth = ref.watch(authControllerProvider);
     final onboarding = ref.watch(onboardingProvider);
-
     final displayName = auth.email ?? l10n.guestAccount;
     final accountStatus = auth.status == AuthStatus.authenticated
         ? l10n.authenticatedAccount
         : l10n.guestAccount;
-    final initial = (auth.email?.isNotEmpty ?? false)
-        ? auth.email!.trim()[0].toUpperCase()
-        : null;
 
     return Scaffold(
       body: SafeArea(
@@ -163,113 +90,25 @@ class ProfileScreen extends ConsumerWidget {
                   BottomNavGeometry.contentBottomClearance(context),
                 ),
                 children: [
-                  IosGroupedSection(
-                    children: [
-                      Padding(
-                        padding: const EdgeInsets.all(16),
-                        child: Row(
-                          children: [
-                            Container(
-                              width: 44,
-                              height: 44,
-                              decoration: BoxDecoration(
-                                color: colors.surfaceHigh,
-                                shape: BoxShape.circle,
-                              ),
-                              alignment: Alignment.center,
-                              child: initial != null
-                                  ? Text(
-                                      initial,
-                                      style: TextStyle(
-                                        fontSize: 18,
-                                        fontWeight: FontWeight.w700,
-                                        color: colors.primary,
-                                      ),
-                                    )
-                                  : Icon(
-                                      CupertinoIcons.person_fill,
-                                      color: colors.primary,
-                                      size: 20,
-                                    ),
-                            ),
-                            const SizedBox(width: 14),
-                            Expanded(
-                              child: Column(
-                                crossAxisAlignment: CrossAxisAlignment.start,
-                                children: [
-                                  Text(
-                                    displayName,
-                                    maxLines: 1,
-                                    overflow: TextOverflow.ellipsis,
-                                    style: const TextStyle(
-                                      fontSize: 16,
-                                      fontWeight: FontWeight.w600,
-                                    ),
-                                  ),
-                                  const SizedBox(height: 2),
-                                  Text(
-                                    accountStatus,
-                                    style: TextStyle(
-                                      fontSize: 12,
-                                      color: colors.textMuted,
-                                    ),
-                                  ),
-                                ],
-                              ),
-                            ),
-                          ],
-                        ),
-                      ),
-                    ],
+                  ProfileIdentityCard(
+                    displayName: displayName,
+                    accountStatus: accountStatus,
+                    email: auth.email,
+                  ),
+                  const SizedBox(height: AppSpacing.sectionGap),
+                  ProfileStudyPlanSection(
+                    examDate: onboarding.examDate,
+                    dailyGoalMinutes: onboarding.dailyGoalMinutes,
+                    onExamDateChanged: (date) => ref
+                        .read(onboardingProvider.notifier)
+                        .updateStudyPlan(examDate: date),
+                    onDailyGoalChanged: (minutes) => ref
+                        .read(onboardingProvider.notifier)
+                        .updateStudyPlan(dailyGoalMinutes: minutes),
                   ),
                   const SizedBox(height: AppSpacing.sectionGap),
                   IosGroupedSection(
-                    header: l10n.studyPlanHeader,
-                    children: [
-                      IosGroupedRow(
-                        leading: Icon(
-                          CupertinoIcons.calendar,
-                          color: colors.primary,
-                          size: 20,
-                        ),
-                        title: Text(
-                          l10n.examDateLabel,
-                          style: const TextStyle(fontWeight: FontWeight.w500),
-                        ),
-                        trailing: Text(
-                          onboarding.examDate != null
-                              ? _formatDate(onboarding.examDate!)
-                              : l10n.notSetLabel,
-                          style: TextStyle(color: colors.textMuted),
-                        ),
-                        onTap: () =>
-                            _pickExamDate(context, ref, onboarding.examDate),
-                      ),
-                      IosGroupedRow(
-                        leading: Icon(
-                          CupertinoIcons.clock,
-                          color: colors.primary,
-                          size: 20,
-                        ),
-                        title: Text(
-                          l10n.dailyGoalLabel,
-                          style: const TextStyle(fontWeight: FontWeight.w500),
-                        ),
-                        trailing: Text(
-                          '${onboarding.dailyGoalMinutes} ${l10n.minutesUnit}',
-                          style: TextStyle(color: colors.textMuted),
-                        ),
-                        onTap: () => _pickDailyGoal(
-                          context,
-                          ref,
-                          onboarding.dailyGoalMinutes,
-                        ),
-                      ),
-                    ],
-                  ),
-                  const SizedBox(height: AppSpacing.sectionGap),
-                  IosGroupedSection(
-                    header: l10n.preferencesHeader,
+                    header: l10n.languageLabel,
                     children: [
                       IosGroupedRow(
                         leading: Icon(
@@ -295,32 +134,16 @@ class ProfileScreen extends ConsumerWidget {
                     children: [
                       IosGroupedRow(
                         leading: Icon(
-                          CupertinoIcons.square_arrow_right,
-                          color: colors.error,
+                          CupertinoIcons.gear,
+                          color: colors.primary,
                           size: 20,
                         ),
-                        title: Text(
-                          l10n.signOut,
-                          style: TextStyle(
-                            fontWeight: FontWeight.w500,
-                            color: colors.error,
+                        title: Text(l10n.preferencesHeader),
+                        onTap: () => Navigator.of(context).push<void>(
+                          MaterialPageRoute(
+                            builder: (_) => const SettingsScreen(),
                           ),
                         ),
-                        onTap: () async {
-                          final confirmed = await showIosConfirmDialog(
-                            context,
-                            title: l10n.signOutConfirmTitle,
-                            message: l10n.signOutConfirmBody,
-                            confirmLabel: l10n.signOut,
-                            cancelLabel: l10n.cancelLabel,
-                            isDestructive: true,
-                          );
-                          if (confirmed == true) {
-                            await ref
-                                .read(authControllerProvider.notifier)
-                                .signOut();
-                          }
-                        },
                       ),
                     ],
                   ),
