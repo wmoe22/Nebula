@@ -254,6 +254,11 @@ jobs:
             --dart-define=SUPPORT_URL="${SUPPORT_URL}" \
             --dart-define=PRIVACY_POLICY_URL="${PRIVACY_POLICY_URL}" \
             --dart-define=TERMS_OF_SERVICE_URL="${TERMS_OF_SERVICE_URL}"
+      - name: Check Android release contents
+        run: |
+          python3 ../scripts/validation/check_android_artifacts.py \
+            build/app/outputs/flutter-apk/app-release.apk \
+            build/app/outputs/bundle/release/app-release.aab
       - name: Attach to GitHub Release
         uses: softprops/action-gh-release@v2
         with:

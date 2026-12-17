@@ -112,6 +112,45 @@ void main() {
     await tester.tap(find.text('Resume test'));
     await tester.pumpAndSettle();
     expect(find.text('Fixture illustrated choice'), findsOneWidget);
+    final answer = find.widgetWithText(RadioListTile<int>, 'A. Increase');
+    await tester.ensureVisible(answer);
+    await tester.tap(answer);
+    await tester.pumpAndSettle();
+    for (var i = 0; i < 3; i++) {
+      await tester.tap(find.text('Next'));
+      await tester.pumpAndSettle();
+    }
+    final finish = find.text('Finish diagnostic');
+    await tester.ensureVisible(finish);
+    await tester.tap(finish);
+    await tester.pumpAndSettle();
+    expect(find.text('Diagnostic results'), findsOneWidget);
+    expect(find.text('1 of 4 correct'), findsOneWidget);
+  });
+
+  testWidgets('finish a timed test and see the score', (tester) async {
+    SharedPreferences.setMockInitialValues({});
+    await tester.pumpWidget(gedTestApp(bundle: _CatalogBundle()));
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('Full Test'));
+    await tester.pumpAndSettle();
+    await tester.tap(
+      find.descendant(
+        of: find.byType(SimpleDialog),
+        matching: find.text('Science'),
+      ),
+    );
+    await tester.pumpAndSettle();
+    expect(find.textContaining(RegExp(r'^\d+:\d{2}$')), findsOneWidget);
+    await tester.tap(find.byType(DropdownButtonFormField<int>));
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('Beta').last);
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('Finish'));
+    await tester.pumpAndSettle();
+    expect(find.text('Timed practice results'), findsOneWidget);
+    expect(find.text('100% correct'), findsOneWidget);
+    expect(find.text('1 of 1 correct'), findsOneWidget);
   });
 
   testWidgets('practice requires a connection to start and advance', (
