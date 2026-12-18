@@ -4,10 +4,19 @@ import localFont from "next/font/local";
 import { I18nProvider } from "@/lib/i18n";
 import { LOCALE_COOKIE } from "@/lib/i18n/settings";
 import "./globals.css";
+import "./typography.css";
 
-const geist = localFont({
-  src: [{ path: "./fonts/Geist-Variable.woff2", weight: "100 900" }],
-  variable: "--font-geist",
+const instrumentSerif = localFont({
+  src: "./fonts/InstrumentSerif-Regular.woff2",
+  weight: "400",
+  variable: "--font-instrument-serif",
+  display: "swap",
+});
+
+const instrumentSans = localFont({
+  src: "./fonts/InstrumentSans-Variable.woff2",
+  weight: "400 700",
+  variable: "--font-instrument-sans",
   display: "swap",
 });
 
@@ -32,8 +41,13 @@ const myanmar = localFont({
 
 export const metadata: Metadata = {
   title: "Nebula Admin",
-  description: "Administration for Nebula's JLPT N5 content.",
-  icons: { icon: "/nebula-mark.svg" },
+  description: "Administration for Nebula's exam preparation content.",
+  icons: {
+    icon: [
+      { url: "/nebula-white.svg", media: "(prefers-color-scheme: light)" },
+      { url: "/nebula-black.svg", media: "(prefers-color-scheme: dark)" },
+    ],
+  },
   robots: { index: false, follow: false },
 };
 
@@ -44,7 +58,7 @@ export default async function RootLayout({
 }>) {
   const locale = (await cookies()).get(LOCALE_COOKIE)?.value === "en" ? "en" : "my";
   return (
-    <html lang={locale} className={`${geist.variable} ${myanmar.variable} ${japanese.variable}`}>
+    <html lang={locale} className={`${instrumentSerif.variable} ${instrumentSans.variable} ${myanmar.variable} ${japanese.variable}`}>
       <body className="min-h-screen antialiased">
         <I18nProvider initialLocale={locale}>{children}</I18nProvider>
       </body>
