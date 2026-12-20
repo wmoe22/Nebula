@@ -37,7 +37,7 @@ export function SiteFooter() {
           </nav>
         </div>
         <div className={styles.legal}>
-          <span>© {new Date().getFullYear()} Nebula GED Prep</span>
+          <span>© {new Date().getFullYear()} Nebula GED Prep. All rights reserved.</span>
           <a href="#top">Back to top ↑</a>
         </div>
       </div>
