@@ -74,7 +74,7 @@ export default function Home() {
       <a className={styles.skip} href="#main">Skip to content</a>
       <header className={`nav ${styles.header} ${styles.homeHeader}`}>
         <div className={`wrap ${styles.wrap}`}>
-          <Brand />
+          <Brand wordmark />
           <nav aria-label="Main navigation">
             <a href="#subjects">Subjects</a>
             <a href="#how">How it works</a>
@@ -90,7 +90,7 @@ export default function Home() {
           <div className={`wrap ${styles.wrap}`}>
             <div className={`hero-text ${styles.heroGrid}`}>
               <div className={styles.copy}>
-                <h1 id="hero-title">GED prep for Burmese speakers.</h1>
+                <h1 id="hero-title">GED prep for <em>Burmese speakers.</em></h1>
                 <p>Practice all four GED subjects in English. Check your answers instantly or follow a math example step by step in Burmese.</p>
                 <a className={styles.button} href="#practice">Try a free question <span aria-hidden="true">↓</span></a>
                 <div lang="my">

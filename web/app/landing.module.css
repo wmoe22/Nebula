@@ -24,6 +24,7 @@
 .header { background: var(--brand-page); border-bottom: 1px solid var(--brand-line); }
 .header .wrap, .legal { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
 .brand { display: inline-flex; justify-self: start; flex: none; }
+.homeHeader .brand { align-items: center; font-family: var(--font-display); font-size: 32px; line-height: 1; }
 .brand img { display: block; width: 82px; height: 82px; }
 .header nav { display: flex; flex-wrap: wrap; align-items: center; gap: 32px; font-weight: 550; font-size: 14px; }
 .header nav a { display: inline-flex; align-items: center; min-height: 44px; }
@@ -110,12 +111,23 @@
 .copy div a:hover, .pricing p a:hover, .split a:hover, .feedback a:hover { color: var(--brand-muted); }
 .copy div span { font-family: var(--font-sans); }
 .copy p { text-wrap: balance; }
+.hero em { display: block; color: var(--brand-teal); }
+.art::after {
+  content: "";
+  position: absolute;
+  width: min(25%, 22cqh);
+  aspect-ratio: 1;
+  top: 12%;
+  left: 0;
+  background: url(/landing/waving.webp) center / contain no-repeat;
+  pointer-events: none;
+}
 .art {
   position: relative;
   height: clamp(540px, 79.5svh, 824px);
   border-radius: var(--brand-radius-card);
   overflow: hidden;
-  background: var(--brand-selected) url(/nebula-hills.webp) center / cover;
+  background: var(--brand-navy) url(/landing/sky.webp) center / cover;
   container-type: size;
 }
 .device {
@@ -123,7 +135,7 @@
   width: min(74cqw, 59cqh);
   position: absolute;
   top: 8%;
-  left: 54%;
+  left: 59%;
   transform: translateX(-50%);
   font-size: min(3.4cqw, 2.72cqh);
   padding: .8em 1.18em 6em;
@@ -158,17 +170,18 @@
   left: 5%;
   bottom: 7%;
   width: min(52%, 296px);
-  background: var(--brand-surface);
+  background: var(--brand-navy);
+  color: var(--brand-on-banner);
   padding: 1.2em;
   box-shadow: 0 14px 52px var(--brand-shadow);
-  border: 1px solid var(--brand-line);
+  border: 1px solid color-mix(in srgb, currentColor 25%, transparent);
   border-radius: var(--brand-radius-card);
   font-size: clamp(14px, min(2.6cqw, 2.3cqh), 17px);
 }
-.note strong { gap: .55em; font-weight: 650; color: var(--brand-success); }
-.note strong span { background: var(--brand-success); color: var(--brand-surface); }
+.note strong { gap: .55em; font-weight: 650; color: var(--brand-mint); }
+.note strong span { background: var(--brand-mint); color: var(--brand-navy); }
 .note p { margin-block: .65em; line-height: 1.4; }
-.note > div { border-top: 1px solid var(--brand-line); padding-top: .55em; font-size: 1.28em; font-weight: 600; }
+.note > div { border-top: 1px solid color-mix(in srgb, currentColor 25%, transparent); padding-top: .55em; font-size: 1.28em; font-weight: 600; }
 
 .practice { background: var(--brand-action); color: var(--brand-on-action); }
 .landing h2 { font-size: clamp(52px, 5.8vw, 86px); }
@@ -235,7 +248,7 @@
   .hero h1, .landing h2 { max-width: 17ch; font-size: clamp(52px, 9vw, 78px); }
   .landing h2 { font-size: clamp(40px, 7vw, 60px); }
   .copy p, .practice h2 + p, .study h2 + p { max-width: 54ch; margin-block: 18px 24px; }
-  .art { height: 100%; min-height: 410px; max-height: none; }
+  .art { height: clamp(410px, 66vw, 560px); max-height: none; }
   .note { bottom: 4%; width: min(38%, 255px); padding: 1em; }
   .device { left: 58%; }
 
@@ -250,6 +263,7 @@
   .header nav { order: 1; width: 100%; justify-content: space-between; gap: 4px; font-size: clamp(12px, 3.5vw, 15px); }
   .homeHeader .wrap { row-gap: 0; }
   .landing :is(section[id], main, main :is(button, input, a, summary, legend)) { scroll-margin-top: 110px; }
+  .homeHeader .brand { font-size: 25px; }
   .brand img { width: 64px; height: 64px; }
   .navAction { font-size: 14px; gap: 6px; padding-inline: 10px; }
   .heroGrid { padding-block: 24px; gap: 28px; }
@@ -258,8 +272,8 @@
   .copy p { font-size: 17px; margin-block: 16px 20px; }
   .button { width: 100%; min-height: 50px; font-size: 16px; }
   .copy div { font-size: 15px; text-align: center; margin-top: 8px; }
-  .art { min-height: 330px; max-height: 115vw; }
-  .device { top: 8%; left: 50%; width: min(81cqw, 80cqh); font-size: min(3.8cqw, 3.75cqh); }
+  .art { height: clamp(330px, 112vw, 540px); min-height: 0; }
+  .device { top: 8%; left: 59%; width: min(74cqw, 69cqh); font-size: min(3.4cqw, 3.17cqh); }
   .options > div:not(:nth-child(2)) { display: none; }
   .note { display: none; }
   .quiz, .plan { padding: 20px; font-size: 16px; }
@@ -267,7 +281,6 @@
   .practice .wrap, .study { gap: 26px; }
 }
 @media (prefers-color-scheme: dark) {
-  .art { background-blend-mode: multiply; }
   .device { border-color: var(--brand-raised); }
 }
 @media (prefers-reduced-motion: reduce) {
@@ -385,15 +398,18 @@
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
 }
-.steps li span, .ticket strong {
+.ticket strong {
   font-family: var(--font-display); font-weight: 400; font-size: 64px; line-height: 1;
 }
 .pricing, .followup, .steps, .split, .closing { padding-block: clamp(60px, 8vw, 120px); }
 .steps { background: var(--brand-selected); }
 .steps ol { padding-block: 60px; gap: 32px; }
 .steps li a { display: block; border-top: 1px solid var(--brand-control-line); padding-top: 22px; }
-.steps li span { display: inline-block; color: var(--brand-muted); }
-.steps li a:hover span { color: var(--brand-ink); }
+.steps li img { width: 100px; height: auto; }
+@media (prefers-reduced-motion: no-preference) {
+  .steps li img { transition: translate .25s ease; }
+  .steps li a:is(:hover, :focus-visible) img { translate: 0 -5px; }
+}
 .steps h3, .ticket h3 { font-size: clamp(22px, 2vw, 32px); letter-spacing: -.035em; font-weight: 600; }
 .steps h3 { margin: 26px 0 8px; }
 .steps p, .split p:not(.eyebrow), .closing p {
@@ -458,28 +474,25 @@
 .split details[open] summary::after { content: "−"; }
 .split details p { padding-bottom: 24px; }
 .closing {
-  background: var(--brand-action) url(/nebula-hills.webp) center 80% / cover;
-  background-blend-mode: multiply;
-  color: var(--brand-on-action);
+  background: var(--brand-navy) url(/landing/sky.webp) center 35% / cover;
+  color: var(--brand-on-banner);
   text-align: center;
 }
 .closing p { margin: 20px auto 32px; color: inherit; }
-.closing a.button:hover { background: var(--brand-raised); }
-.closing .button:focus-visible { outline-color: var(--brand-on-action); }
-.closing .button { background: var(--brand-on-action); color: var(--brand-action); }
+.closing em { color: var(--brand-mint); }
+.closing a.button:hover { background: var(--brand-on-banner); }
+.closing .button:focus-visible { outline-color: var(--brand-on-banner); }
+.closing .button { background: var(--brand-mint); color: var(--brand-navy); }
 .columns { grid-template-columns: 2fr repeat(3, 1fr); gap: 26px; align-items: start; padding-block: 56px; }
 .columns nav { display: flex; flex-direction: column; align-items: start; font-size: 15px; }
 .columns strong { margin-bottom: 8px; }
 .columns a:not(.brand), .legal { color: var(--brand-muted); }
 .legal { border-top: 1px solid var(--brand-line); font-size: 14px; }
-@media (prefers-color-scheme: dark) {
-  .closing { background-blend-mode: screen; }
-}
 @media (max-width: 880px) {
   .followup .wrap, .split .wrap, .plans { grid-template-columns: minmax(0, 1fr); }
   .steps ol { grid-template-columns: minmax(0, 1fr); padding-block: 36px; gap: 22px; }
   .steps li a { display: grid; grid-template-columns: 48px minmax(0, 1fr); gap: 6px 12px; }
-  .steps li span { grid-row: span 2; font-size: 44px; }
+  .steps li img { grid-row: span 2; width: 100%; }
   .steps h3 { margin: 0; }
   .steps li a > :is(h3, p) { min-width: 0; overflow-wrap: anywhere; }
   .columns { grid-template-columns: 1fr 1fr; }

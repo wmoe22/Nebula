@@ -7,7 +7,10 @@ import "./globals.css";
 import "./typography.css";
 
 const instrumentSerif = localFont({
-  src: "./fonts/InstrumentSerif-Regular.woff2",
+  src: [
+    { path: "./fonts/InstrumentSerif-Regular.woff2", style: "normal" },
+    { path: "./fonts/InstrumentSerif-Italic.woff2", style: "italic" },
+  ],
   weight: "400",
   variable: "--font-instrument-serif",
   display: "swap",

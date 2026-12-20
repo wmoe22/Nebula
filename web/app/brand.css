@@ -1,5 +1,9 @@
 :root, .legacy-jlpt {
   --brand-page: #f9f8f4;
+  --brand-navy: #192750;
+  --brand-mint: #a8f0c6;
+  --brand-on-banner: #f9f8f4;
+  --brand-teal: #00695a;
   --brand-surface: #ffffff;
   --brand-raised: #f0efeb;
   --brand-ink: #0b141c;
@@ -25,6 +29,7 @@
 @media (prefers-color-scheme: dark) {
   :root {
     --brand-page: #141414;
+    --brand-teal: var(--brand-mint);
     --brand-surface: #222222;
     --brand-raised: #2c2c2c;
     --brand-ink: #f4f4f4;

@@ -2,10 +2,11 @@ import { NebulaLogo } from "@/components/NebulaLogo";
 import Link from "next/link";
 import styles from "@/app/landing.module.css";
 
-export function Brand() {
+export function Brand({ wordmark = false }: { wordmark?: boolean }) {
   return (
     <Link className={styles.brand} href="/" aria-label="Nebula home">
       <NebulaLogo size={82} />
+      {wordmark && "Nebula"}
     </Link>
   );
 }

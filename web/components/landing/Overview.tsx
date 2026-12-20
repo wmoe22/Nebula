@@ -1,11 +1,12 @@
+import Image from "next/image";
 import Link from "next/link";
 import { email } from "./Site";
 import styles from "@/app/landing.module.css";
 
 const steps = [
-  ["#subjects", "Pick a subject", "Try a sample here, or take the free diagnostic in the app to find out which skills to practice."],
-  ["#lesson", "Practice a skill", "Try a unit rate question and see how Nebula explains each answer."],
-  ["#study", "Plan your week", "Use your scores to decide what to study first. In the app, you can set reminders for study sessions."],
+  ["#subjects", "globe", "Pick a subject", "Try a sample here, or take the free diagnostic in the app to find out which skills to practice."],
+  ["#lesson", "pencil", "Practice a skill", "Try a unit rate question and see how Nebula explains each answer."],
+  ["#study", "graduation-cap", "Plan your week", "Use your scores to decide what to study first. In the app, you can set reminders for study sessions."],
 ];
 
 export function GettingStarted() {
@@ -14,10 +15,10 @@ export function GettingStarted() {
       <div className={styles.wrap}>
         <h2>How Nebula works.</h2>
         <ol>
-          {steps.map(([href, title, detail], index) => (
+          {steps.map(([href, icon, title, detail]) => (
             <li key={href}>
               <a href={href}>
-                <span aria-hidden="true">0{index + 1}</span>
+                <Image src={`/landing/${icon}.webp`} width={100} height={100} alt="" unoptimized />
                 <h3>{title} ↗</h3>
                 <p>{detail}</p>
               </a>
@@ -103,7 +104,7 @@ export function Closing() {
   return (
     <section className={styles.closing}>
       <div className={styles.wrap}>
-        <h2>Which subject will you try?</h2>
+        <h2>Which subject <em>will you try?</em></h2>
         <p>Pick a question and check your answer. No account needed.</p>
         <a className={styles.button} href="#subjects">Choose a subject ↑</a>
       </div>
