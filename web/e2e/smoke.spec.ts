@@ -2,6 +2,7 @@ import { expect, test } from "@playwright/test";
 
 test("GED Prep admin sign-in is available from its own route", async ({ page }) => {
   await page.goto("/admin/login");
+  await expect(page).toHaveURL(/\/admin\/login$/);
   await expect(page).toHaveTitle("GED Prep Admin");
   await expect(page.getByText("GED Prep", { exact: true })).toBeVisible();
   await expect(page.locator('input[type="email"]')).toBeVisible();
