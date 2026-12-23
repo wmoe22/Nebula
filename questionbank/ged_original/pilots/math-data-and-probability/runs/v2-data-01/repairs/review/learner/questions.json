@@ -1,0 +1,12 @@
+[
+  {
+    "label": "Q001",
+    "prompt": "The table shows how many items each visitor brought to a repair café. What is the median number of items brought per visitor? Enter a number.",
+    "format": "short",
+    "choices": [],
+    "figure": {
+      "file": "Q001.png",
+      "description": "Table with columns Items brought and Number of visitors. One visitor brought 1 item, 3 visitors brought 2 items, 2 visitors brought 3 items, 5 visitors brought 4 items, and 7 visitors brought 5 items."
+    }
+  }
+]

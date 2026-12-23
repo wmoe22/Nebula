@@ -1,0 +1,9 @@
+slot,label,origin,outcome,difficulty,bypass,T,T_hit,T_confidence,U,U_hit,U_confidence
+DP4,P08,draft,weaker,easy,no,T08,True,lean,U06,True,lean
+DP4,P07,reference,weaker,easy,no,T03,True,lean,U08,True,lean
+DP6,P03,draft,stronger,easy,no,T01,False,guess,U04,False,guess
+DP6,P05,reference,stronger,easy,no,T04,False,guess,U02,False,guess
+SA1,P04,draft,weaker,easy,no,T02,True,lean,U07,True,lean
+SA1,P01,reference,weaker,medium,no,T06,True,lean,U05,True,lean
+SA4,P02,draft,stronger,easy,yes,T05,True,decisive,U01,True,decisive
+SA4,P06,reference,stronger,easy,yes,T07,True,decisive,U03,True,decisive

@@ -1,0 +1,5 @@
+00:00 +0: loading /tmp/ged-percent-flutter.Dsv1tX/test/ged_pilot_phone_test.dart
+00:00 +0: HA5 at 320 logical pixels
+HA5 full passage bounds Size(247.0, 598.0)
+HA5 production practice path passed (choice)
+00:01 +1: All tests passed!

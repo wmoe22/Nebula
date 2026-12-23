@@ -1,0 +1,176 @@
+[
+  {
+    "id": "ged.socialstudies.v2-source-01.sa1",
+    "subject": "socialStudies",
+    "skill": "source-analysis",
+    "variantGroup": "v2-source-01-footpath-lamps",
+    "passageGroup": "v2-source-01-footpath-lamps",
+    "passage": "Letter from the Millcross Footpath Committee to the town council, October 1952 (fictional).\n\nThe footpath to the rail station has been open for two years. We ask the council to pay for lamps along the path. By the time the last train arrives, the path is dark.",
+    "figure": null,
+    "difficulty": "easy",
+    "format": "choice",
+    "expectedSeconds": 60,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "source-author-v2-source-01",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "What is the committee’s main purpose in writing the letter?",
+    "choices": [
+      "To inform the council when the last train arrives",
+      "To persuade the council to fund lighting on the path",
+      "To ask the council to keep the path open longer",
+      "To report how long the path has been open"
+    ],
+    "solution": {
+      "answer": "To persuade the council to fund lighting on the path",
+      "explanation": "The committee directly asks the council to pay for lamps. When a letter makes a request, look for the action the writer asks the audience to take. The other details explain the request or give background."
+    }
+  },
+  {
+    "id": "ged.socialstudies.v2-source-01.sa2",
+    "subject": "socialStudies",
+    "skill": "source-analysis",
+    "variantGroup": "v2-source-01-evening-meetings",
+    "passageGroup": "v2-source-01-evening-meetings",
+    "passage": "Minutes of the North Quay Tenants’ Association, May 1971 (fictional).\n\nThe association moved its monthly meeting from noon to 7 p.m. It still meets in the same hall. Four members who had missed the last noon meeting said they could now attend after work. The secretary will continue sending reminders by mail.",
+    "figure": null,
+    "difficulty": "easy",
+    "format": "choice",
+    "expectedSeconds": 60,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "source-author-v2-source-01",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "Which detail best supports the inference that the noon meeting time was hard for some members to attend because of work?",
+    "choices": [
+      "The association kept meeting in the same hall.",
+      "The secretary planned to keep mailing reminders.",
+      "The association chose 7 p.m. as its meeting time.",
+      "Four members who missed the noon meeting said they could now attend after work."
+    ],
+    "solution": {
+      "answer": "Four members who missed the noon meeting said they could now attend after work.",
+      "explanation": "The four members’ account connects their ability to attend with the time they finished work. To support an inference about why something changed, look for a detail that links the change to the specific reason in the question."
+    }
+  },
+  {
+    "id": "ged.socialstudies.v2-source-01.sa3",
+    "subject": "socialStudies",
+    "skill": "source-analysis",
+    "variantGroup": "v2-source-01-metered-parking",
+    "passageGroup": "v2-source-01-metered-parking",
+    "passage": "Handbill from the Wrenford Parking Committee, June 1961 (fictional).\n\nYou see it every afternoon from behind your counter. People circle the block and give up before they can come inside. Under our plan, meters would limit a stay to one hour, so more shoppers could find a space. Put the enclosed card in your front window to show your support.",
+    "figure": null,
+    "difficulty": "medium",
+    "format": "choice",
+    "expectedSeconds": 90,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "source-author-v2-source-01",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "Whom is the handbill primarily trying to persuade?",
+    "choices": [
+      "People who operate shops on the block",
+      "People who drive to the block to shop",
+      "People who live in homes on the block",
+      "People who enforce parking rules on the block"
+    ],
+    "solution": {
+      "answer": "People who operate shops on the block",
+      "explanation": "The handbill speaks to someone behind a counter, describes shoppers as people who might come inside, and asks the reader to display a card in a front window. To infer the audience, look for the role the writer assumes the reader has."
+    }
+  },
+  {
+    "id": "ged.socialstudies.v2-source-01.sa4",
+    "subject": "socialStudies",
+    "skill": "source-analysis",
+    "variantGroup": "v2-source-01-market-bus-service",
+    "passageGroup": "v2-source-01-market-bus-service",
+    "passage": "Hawthorn Transit Board service bulletin to riders, July 1976 (fictional).\n\nEast Bank buses to the market previously ran once an hour. Starting this week, they will leave every 30 minutes on Saturdays. The Saturday route will also make a new stop at Dock Street. On Sundays, East Bank buses to the market will start an hour earlier. West Bank buses to the market will run every 30 minutes on weekdays.",
+    "figure": null,
+    "difficulty": "medium",
+    "format": "choice",
+    "expectedSeconds": 90,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "source-author-v2-source-01",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "Which detail best supports the inference that East Bank riders will have shorter gaps between buses to the market on Saturdays?",
+    "choices": [
+      "On Saturdays, East Bank buses to the market will add a stop at Dock Street.",
+      "On weekdays, West Bank buses to the market will run every 30 minutes.",
+      "On Saturdays, East Bank buses to the market will leave every 30 minutes.",
+      "On Sundays, East Bank buses to the market will start an hour earlier."
+    ],
+    "solution": {
+      "answer": "On Saturdays, East Bank buses to the market will leave every 30 minutes.",
+      "explanation": "The Saturday interval for East Bank buses falls from an hour to 30 minutes. To test a claim about a change, find the evidence that matches the location, time, and kind of change named in the claim."
+    }
+  },
+  {
+    "id": "ged.socialstudies.v2-source-01.sa5",
+    "subject": "socialStudies",
+    "skill": "source-analysis",
+    "variantGroup": "v2-source-01-reading-room-proposal",
+    "passageGroup": "v2-source-01-reading-room-proposal",
+    "passage": "Excerpt from a letter by the Larch Point library director to the library board, March 1948 (fictional). The board was scheduled to vote on the proposal in April.\n\nUnder my plan, the reading room will stay open until nine on Thursdays. I expect the extra hours to draw people who work during the day. The additional cost should be small because a clerk is already on duty to sort returns.",
+    "figure": null,
+    "difficulty": "medium",
+    "format": "choice",
+    "expectedSeconds": 90,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "source-author-v2-source-01",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "Which claim about the proposal can a historian support with this letter?",
+    "choices": [
+      "The board approved the plan to keep the clerk on duty.",
+      "The director expected people with daytime jobs to use the later hours.",
+      "People with daytime jobs began using the reading room on Thursday evenings.",
+      "The clerk reported that extending the hours had cost the library very little."
+    ],
+    "solution": {
+      "answer": "The director expected people with daytime jobs to use the later hours.",
+      "explanation": "The director wrote before the vote and said, “I expect,” when describing who might use the room. A statement made while proposing a change can document the writer’s expectations. To establish a decision or an outcome, look for records from the vote or from after the change."
+    }
+  },
+  {
+    "id": "ged.socialstudies.v2-source-01.sa6",
+    "subject": "socialStudies",
+    "skill": "source-analysis",
+    "variantGroup": "v2-source-01-reservoir-notices",
+    "passageGroup": "v2-source-01-reservoir-notices",
+    "passage": "Source A (fictional). On May 4, 1936, the editor of the Brindle County Gazette wrote in her work diary that she had printed a notice about a reservoir hearing in that day’s issue. She copied the notice into her diary, including the date and place of the hearing.\n\nSource B (fictional). In 1974, a librarian writing a history of the reservoir looked through surviving May 1936 newspapers from five counties. The librarian listed the counties where she found notices announcing the hearing and recorded each issue’s date.",
+    "figure": null,
+    "difficulty": "hard",
+    "format": "choice",
+    "expectedSeconds": 120,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "source-author-v2-source-01",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "A historian wants to compare which counties’ newspapers announced the hearing and how far in advance. Which source offers better evidence for that comparison?",
+    "choices": [
+      "Source A, because it gives an editor’s firsthand account of the notice and includes the hearing date.",
+      "Source B, because the number of notices shows how widely residents knew about the hearing.",
+      "Source A, because the text of the notice shows which county newspapers received it.",
+      "Source B, because it records which counties ran notices and the issue dates of those notices."
+    ],
+    "solution": {
+      "answer": "Source B, because it records which counties ran notices and the issue dates of those notices.",
+      "explanation": "Source B gives the issue dates and identifies the counties, so a historian can compare how early notices appeared across counties. Source A gives firsthand evidence about one county’s newspaper and supplies the hearing date for the comparison. When choosing a source, check that its evidence covers the places and dates the question asks you to compare."
+    }
+  }
+]

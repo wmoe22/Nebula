@@ -1,0 +1,5 @@
+ged.math.v3-confirm-01.dp4a	77	human check
+ged.math.v3-confirm-01.dp4b	80	human check
+ged.math.v3-confirm-01.dp6a	—	block
+ged.math.v3-confirm-01.dp6b	—	block
+{'human check': 2, 'block': 2}

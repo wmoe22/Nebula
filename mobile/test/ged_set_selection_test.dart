@@ -15,6 +15,45 @@ void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
 
   test(
+    'practice stays on topic and reviews mistakes after unseen questions',
+    () async {
+      final template = (await loadGedSets()).first.questions.first;
+      GedQuestion item(String id, String topic) => GedWrittenQuestion(
+        id: id,
+        topic: topic,
+        number: 1,
+        prompt: template.prompt,
+        solution: template.solution,
+        stimulus: null,
+      );
+      final set = GedSet(
+        subject: GedSubject.math,
+        questions: [
+          item('unseen', 'Rates'),
+          item('missed', 'Rates'),
+          item('correct', 'Rates'),
+          item('other', 'Algebra'),
+        ],
+      );
+      for (var seed = 0; seed < 10; seed++) {
+        final seen = {'missed', 'correct'};
+        String pick() => nextPracticeGroup(
+          set,
+          topic: 'Rates',
+          exposed: seen,
+          assigned: {},
+          responses: {'missed': 'wrong', 'correct': template.solution.answer},
+          previous: [],
+          random: Random(seed),
+        ).single.id;
+        expect(pick(), 'unseen');
+        seen.add('unseen');
+        expect(pick(), 'missed');
+      }
+    },
+  );
+
+  test(
     'reserve, seen variants, passages and other assignments stay outside fresh sets',
     () async {
       final template = (await loadGedSets()).first.questions.first;
@@ -150,7 +189,7 @@ void main() {
         before.runs.keys,
         contains('timed/science/'),
         reason: (await SharedPreferences.getInstance()).getString(
-          'ged_practice_v1.guest',
+          'ged_practice_v1.fixture',
         ),
       );
       final original = before.runs['timed/science/']!;
@@ -164,7 +203,7 @@ void main() {
         find.text('2 of ${original.ids.length} in this set'),
         findsOneWidget,
       );
-      final resumed = (await loadGedProgress(null)).runs['timed/science/']!;
+      final resumed = (await loadGedProgress('fixture')).runs['timed/science/']!;
       expect(resumed.deadline, original.deadline);
       expect(resumed.ids, original.ids);
       await tester.pageBack();
@@ -188,7 +227,7 @@ void main() {
               ),
             },
           )
-          .save(null);
+          .save('fixture');
       await boot();
       await openSet();
       expect(find.text('Time is up'), findsOneWidget);

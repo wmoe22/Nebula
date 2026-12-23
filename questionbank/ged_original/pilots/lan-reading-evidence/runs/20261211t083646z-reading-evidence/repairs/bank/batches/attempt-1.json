@@ -1,0 +1,60 @@
+[
+  {
+    "id": "ged.languagearts.reading-evidence-photograph-intake",
+    "subject": "languageArts",
+    "skill": "reading-evidence",
+    "variantGroup": "reading-evidence-photograph-intake",
+    "passageGroup": "reading-evidence-photograph-intake-passage",
+    "passage": "At the neighborhood archive’s first photograph collection, visitors were asked to record the street and year for each image. Mae could name the street but only guess a decade, so she put the envelope back in her bag. Several other visitors asked the volunteers how exact a year had to be.\n\nAt the next collection, volunteers let donors give a rough date or leave the year blank. They collected more envelopes during the first hour than they had the week before. Mae brought back the same envelope and left it at the table with only the street written on the form.",
+    "figure": null,
+    "difficulty": "medium",
+    "format": "choice",
+    "expectedSeconds": 90,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "GPT-6.2 Sol medium (reading-evidence pilot)",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "Which detail most strongly supports the inference that the new rule helped someone donate photographs that she had held back at the first collection?",
+    "choices": [
+      "“Mae could name the street but only guess a decade, so she put the envelope back in her bag.”",
+      "“At the next collection, volunteers let donors give a rough date or leave the year blank.”",
+      "“They collected more envelopes during the first hour than they had the week before.”",
+      "“Mae brought back the same envelope and left it at the table with only the street written on the form.”"
+    ],
+    "solution": {
+      "answer": "“Mae brought back the same envelope and left it at the table with only the street written on the form.”",
+      "explanation": "In paragraph 1, Mae takes her photos home because she can only guess the date. The last sentence of paragraph 2 shows that she brings those same photos back and gives them to the archive without adding a date. The other details establish the earlier barrier, the new rule, or increased donations overall. Mae’s return links the change to one person’s donation."
+    }
+  },
+  {
+    "id": "ged.languagearts.reading-evidence-cal-photo-display",
+    "subject": "languageArts",
+    "skill": "reading-evidence",
+    "variantGroup": "reading-evidence-cal-photo-display",
+    "passageGroup": "reading-evidence-cal-photo-display-passage",
+    "passage": "Cal had spent a week making captions for the neighborhood photographs. His niece offered to write something about a wooden fence that appeared in one picture. He thanked her and slid her card back across the table. He checked the street name on a city map, typed it on a fresh card, and set it under the frame. The row of typed cards looked as even as the frames.\n\nThat afternoon, a man stopped at the fence picture. “We put those rails up after the alley flooded,” he told the girl beside him. She pointed to a pale square on one board and asked what had been there. Cal had studied the photo for days, but he had never noticed the square. Before leaving, the man wrote the year of the flood on a slip from his pocket.\n\nCal unlocked the display case before closing. He drew the typed card a little to the left beneath the fence picture and propped the man’s slip beside it. From the door, it was the only photograph in the row with two cards.",
+    "figure": null,
+    "difficulty": "hard",
+    "format": "choice",
+    "expectedSeconds": 120,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "GPT-6.2 Sol medium (reading-evidence pilot)",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "What does Cal’s decision to leave both cards under the photograph suggest about how his approach has changed?",
+    "choices": [
+      "He starts to use visitors’ memories to confirm the details he has already found.",
+      "He starts to include details learned from other people alongside the details he has checked himself.",
+      "He becomes willing to show both versions of an event when he cannot decide which is right.",
+      "He begins to give visitors’ memories more authority than the information he finds on his own."
+    ],
+    "solution": {
+      "answer": "He starts to include details learned from other people alongside the details he has checked himself.",
+      "explanation": "In paragraph 1, Cal returns his niece’s card and supplies one with the street name he checked. In paragraph 2, the visitor knows when the fence went up and leaves information about the flood. In paragraph 3, Cal keeps his own card and includes the new information beside it. The two details complement each other, so the visitor’s note is an addition rather than a confirmation, a conflicting version, or a replacement."
+    }
+  }
+]

@@ -1,0 +1,127 @@
+00:00 +0: loading /tmp/ged-percent-flutter.Dsv1tX/test/phone_test.dart
+00:00 +0: PC1 at 320 logical pixels
+PC1 scoring "-15" → correct
+PC1 scoring "−15.0%" → correct
+PC1 scoring "15" → incorrect
+PC1 scoring "-17.6%" → incorrect
+PC1 practice submission reached 1 of 1 correct
+00:01 +1: PC2 at 320 logical pixels
+PC2 full passage bounds Size(247.0, 182.0)
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.element (package:flutter_test/src/controller.dart:888:30)
+#2      WidgetController.ensureVisible (package:flutter_test/src/controller.dart:2389:32)
+#3      main.<anonymous closure>.tap (file:///tmp/ged-percent-flutter.Dsv1tX/test/phone_test.dart:71:22)
+#4      main.<anonymous closure> (file:///tmp/ged-percent-flutter.Dsv1tX/test/phone_test.dart:125:15)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1952:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  PC2 at 320 logical pixels
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:02 +1 -1: PC2 at 320 logical pixels [E]
+  Test failed. See exception logs above.
+  The test description was: PC2 at 320 logical pixels
+  
+00:02 +1 -1: PC3 at 320 logical pixels
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.element (package:flutter_test/src/controller.dart:888:30)
+#2      WidgetController.ensureVisible (package:flutter_test/src/controller.dart:2389:32)
+#3      main.<anonymous closure>.tap (file:///tmp/ged-percent-flutter.Dsv1tX/test/phone_test.dart:71:22)
+#4      main.<anonymous closure> (file:///tmp/ged-percent-flutter.Dsv1tX/test/phone_test.dart:125:15)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1952:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  PC3 at 320 logical pixels
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:02 +1 -2: PC3 at 320 logical pixels [E]
+  Test failed. See exception logs above.
+  The test description was: PC3 at 320 logical pixels
+  
+00:02 +1 -2: PC4 at 320 logical pixels
+PC4 scoring "800" → correct
+PC4 scoring "800.00" → correct
+PC4 scoring "800 gallons" → correct
+PC4 scoring "774.74" → incorrect
+PC4 scoring "920" → incorrect
+PC4 practice submission reached 1 of 1 correct
+00:03 +2 -2: PC5 at 320 logical pixels
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.element (package:flutter_test/src/controller.dart:888:30)
+#2      WidgetController.ensureVisible (package:flutter_test/src/controller.dart:2389:32)
+#3      main.<anonymous closure>.tap (file:///tmp/ged-percent-flutter.Dsv1tX/test/phone_test.dart:71:22)
+#4      main.<anonymous closure> (file:///tmp/ged-percent-flutter.Dsv1tX/test/phone_test.dart:125:15)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1952:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  PC5 at 320 logical pixels
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:03 +2 -3: PC5 at 320 logical pixels [E]
+  Test failed. See exception logs above.
+  The test description was: PC5 at 320 logical pixels
+  
+00:03 +2 -3: PC6 at 320 logical pixels
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: a value less than or equal to <281.0>
+  Actual: <282.9291687011719>
+   Which: is not a value less than or equal to <281.0>
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure>.checkText (file:///tmp/ged-percent-flutter.Dsv1tX/test/phone_test.dart:99:11)
+#5      main.<anonymous closure> (file:///tmp/ged-percent-flutter.Dsv1tX/test/phone_test.dart:105:7)
+<asynchronous suspension>
+#6      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#7      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1952:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/ged-percent-flutter.Dsv1tX/test/phone_test.dart line 99
+The test description was:
+  PC6 at 320 logical pixels
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:04 +2 -4: PC6 at 320 logical pixels [E]
+  Test failed. See exception logs above.
+  The test description was: PC6 at 320 logical pixels
+  
+00:04 +2 -4: Some tests failed.
+
+Failing tests:
+  /tmp/ged-percent-flutter.Dsv1tX/test/phone_test.dart: PC2 at 320 logical pixels
+  /tmp/ged-percent-flutter.Dsv1tX/test/phone_test.dart: PC3 at 320 logical pixels
+  /tmp/ged-percent-flutter.Dsv1tX/test/phone_test.dart: PC5 at 320 logical pixels
+  /tmp/ged-percent-flutter.Dsv1tX/test/phone_test.dart: PC6 at 320 logical pixels

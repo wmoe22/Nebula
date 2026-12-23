@@ -98,10 +98,9 @@ class _GedImage extends ConsumerWidget {
           error: (_, _) => TextButton(
             onPressed: () => ref.invalidate(provider),
             child: Text(
-              AppLocalizations.of(context)._gedCopy(
-                'Retry figure download',
-                'ပုံကို ထပ်မံဒေါင်းလုဒ်လုပ်ပါ',
-              ),
+              AppLocalizations.of(
+                context,
+              )._gedCopy('Retry loading figure', 'ပုံကို ပြန်ဖွင့်ပါ'),
             ),
           ),
         );

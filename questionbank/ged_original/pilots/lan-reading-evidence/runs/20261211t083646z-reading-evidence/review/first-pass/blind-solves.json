@@ -1,0 +1,56 @@
+{
+  "reviewer": "Codex GPT-6.2 Sol independent reviewer (reading-evidence)",
+  "model": "GPT-6.2 Sol",
+  "settings": {
+    "modelSelection": "explicit dispatch override",
+    "reasoningEffort": "medium",
+    "reviewInputs": "Learner packet only"
+  },
+  "startedUtc": "2026-12-11T08:40:11Z",
+  "endedUtc": "2026-12-11T08:40:31Z",
+  "cost": null,
+  "solves": [
+    {
+      "slot": "RE1",
+      "response": "A change in how supplies are stored lets visitors get started on their own.",
+      "choice": "B",
+      "difficulty": "easy",
+      "calculation": "The old routine required waiting for staff, but open labeled shelves now let visitors choose their own materials when they arrive. The storage change and resulting independence cover the passage."
+    },
+    {
+      "slot": "RE2",
+      "response": "“At the first junction, a separate path leads straight back to the entrance.”",
+      "choice": "D",
+      "difficulty": "easy",
+      "calculation": "The path at the first junction returns visitors directly to the entrance, which gives them a way to walk part of the route without finishing the circuit."
+    },
+    {
+      "slot": "RE3",
+      "response": "The crew used a rehearsal to learn which scenery needed a different way offstage.",
+      "choice": "A",
+      "difficulty": "medium",
+      "calculation": "The first rehearsal reveals that wheels work on the small scenery but the wall cannot pass through the exit. The crew keeps what works and changes the wall plan. The central idea integrates the trial with the response."
+    },
+    {
+      "slot": "RE4",
+      "response": "She wants him to feel that the group still needs his help.",
+      "choice": "C",
+      "difficulty": "medium",
+      "calculation": "Rafi withdraws after spilling the tickets, and Nia hides counts the tags already provide. Giving him an apparently needed counting job is best read as a way to restore his sense of being useful."
+    },
+    {
+      "slot": "RE5",
+      "response": "“Three residents who said they did not know the year of their photographs turned in envelopes after the change.”",
+      "choice": "B",
+      "difficulty": "easy",
+      "calculation": "Three people who lacked a date still submitted photos after the rule changed. This choice names both the missing information and the resulting participation directly. The other details do not show someone submitting despite missing information."
+    },
+    {
+      "slot": "RE6",
+      "response": "He goes from writing the account himself to inviting others to add what they know.",
+      "choice": "D",
+      "difficulty": "medium",
+      "calculation": "Early on, Cal replaces his niece’s offered help with his own caption. At the end, he keeps his caption, posts a visitor’s note beside it, and leaves writing materials for others. Comparing those actions supports a shift to shared contributions. The final gesture makes the inference relatively direct."
+    }
+  ]
+}

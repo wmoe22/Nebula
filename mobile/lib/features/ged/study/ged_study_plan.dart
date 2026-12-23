@@ -112,14 +112,14 @@ class _StudyGrid extends StatelessWidget {
 
 class _StudyTile extends StatelessWidget {
   const _StudyTile({
-    required this.icon,
+    required this.badge,
     required this.label,
     required this.value,
     required this.onTap,
     this.detail,
     this.editable = false,
   });
-  final IconData icon;
+  final Widget badge;
   final String label;
   final String value;
   final String? detail;
@@ -130,12 +130,8 @@ class _StudyTile extends StatelessWidget {
   Widget build(BuildContext context) {
     final colors = AppColors.of(context);
     final radius = BorderRadius.circular(AppRadius.card);
-    return Material(
-      color: colors.surfaceLow,
-      shape: RoundedRectangleBorder(
-        borderRadius: radius,
-        side: BorderSide(color: colors.border),
-      ),
+    return SurfaceCard(
+      padding: EdgeInsets.zero,
       child: Semantics(
         button: true,
         child: InkWell(
@@ -149,7 +145,7 @@ class _StudyTile extends StatelessWidget {
                 Row(
                   mainAxisAlignment: MainAxisAlignment.spaceBetween,
                   children: [
-                    Icon(icon, size: 24, color: colors.primary),
+                    badge,
                     Icon(
                       editable
                           ? Icons.edit_outlined
@@ -201,8 +197,7 @@ class _StudyPlanCard extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context);
-    final colors = AppColors.of(context);
-    final ink = colors.onPrimary;
+    const ink = NebulaTheme.onBanner;
     final scores = progress.officialScores;
     final count = GedSubject.values.length;
     final passed = scores.values
@@ -253,7 +248,7 @@ class _StudyPlanCard extends StatelessWidget {
       child: SizedBox.square(
         dimension: 88,
         child: CustomPaint(
-          painter: _SubjectRing(passed, count, ink),
+          painter: _SubjectRing(passed, count, NebulaTheme.mint),
           child: Center(
             child: Text(
               '$passed/$count',
@@ -308,9 +303,9 @@ class _StudyPlanCard extends StatelessWidget {
         ],
       ),
     );
-    return Material(
-      color: colors.primary,
-      borderRadius: radius,
+    return SurfaceCard(
+      padding: EdgeInsets.zero,
+      featured: true,
       child: onTap == null
           ? content
           : Semantics(
@@ -479,16 +474,16 @@ class _StudyPlanPageState extends State<_StudyPlanPage> {
   }
 
   Future<void> _pickExamDate() async {
-    final now = DateTime.now();
-    final limit = now.add(const Duration(days: 730));
+    final now = DateUtils.dateOnly(DateTime.now());
+    final limit = DateUtils.addDaysToDate(now, 730);
     final date = await showIosDatePicker(
       context,
       initialDate:
           _examDate != null &&
-              _examDate!.isAfter(now) &&
-              _examDate!.isBefore(limit)
+              !_examDate!.isBefore(now) &&
+              !_examDate!.isAfter(limit)
           ? _examDate!
-          : now.add(const Duration(days: 60)),
+          : DateUtils.addDaysToDate(now, 60),
       minimumDate: now,
       maximumDate: limit,
       cancelLabel: AppLocalizations.of(context).cancelLabel,
@@ -514,7 +509,7 @@ class _StudyPlanPageState extends State<_StudyPlanPage> {
         ),
     ];
     return _StudyTile(
-      icon: _subjectSymbol(subject),
+      badge: _SubjectBadge(subject),
       label: subject.shortTitle,
       value: official == null
           ? l10n._gedCopy('Add score', 'ရမှတ်ထည့်ပါ')
@@ -609,7 +604,10 @@ class _StudyPlanPageState extends State<_StudyPlanPage> {
                     _StudyGrid(
                       tiles: [
                         _StudyTile(
-                          icon: Icons.calendar_month_outlined,
+                          badge: AccentIcon(
+                            Icons.calendar_month_outlined,
+                            color: NebulaTheme.accents(context).coral,
+                          ),
                           label: l10n.examDateLabel,
                           value: days == null
                               ? l10n._gedCopy('Set date', 'ရက်ရွေးပါ')
@@ -621,7 +619,10 @@ class _StudyPlanPageState extends State<_StudyPlanPage> {
                           onTap: _pickExamDate,
                         ),
                         _StudyTile(
-                          icon: Icons.flag_outlined,
+                          badge: AccentIcon(
+                            Icons.flag_outlined,
+                            color: NebulaTheme.accents(context).teal,
+                          ),
                           label: _goalScoreLabel(l10n),
                           value:
                               _goalScore?.toString() ??

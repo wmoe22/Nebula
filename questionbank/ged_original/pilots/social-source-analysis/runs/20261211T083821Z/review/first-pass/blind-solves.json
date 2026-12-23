@@ -1,0 +1,49 @@
+{
+  "reviewer": "Pilot B independent reviewer",
+  "model": "GPT-6.2 Sol",
+  "settings": {
+    "reasoningEffort": "medium",
+    "context": "Learner packet only",
+    "cost": null
+  },
+  "started_at": "2026-12-11T08:43:20Z",
+  "completed_at": "2026-12-11T08:43:39Z",
+  "solves": [
+    {
+      "slot": "SA1",
+      "response": "To tell passengers where to board during the work",
+      "difficulty": "easy",
+      "reasoning": "The notice asks passengers to use the temporary post office stop until resurfacing finishes. The schedule stays the same."
+    },
+    {
+      "slot": "SA2",
+      "response": "The clerk compared crate weights with the farms’ bills.",
+      "difficulty": "easy",
+      "reasoning": "The comparison checks the recorded deliveries against the amounts billed. The ledger and receipt alone only show recordkeeping."
+    },
+    {
+      "slot": "SA3",
+      "response": "The writer favors a bridge that pedestrians can cross without a toll.",
+      "difficulty": "medium",
+      "reasoning": "The writer values the shorter walk, questions charging twice per workday, and asks that pedestrians be allowed to cross on the same terms as wagon drivers who pay no fee."
+    },
+    {
+      "slot": "SA4",
+      "response": "Most Tuesday evening visitors had no daytime sign-ins in the previous three months.",
+      "difficulty": "easy",
+      "reasoning": "The attendance records match evening users to an absence of earlier daytime use. The other details establish opening hours, circulation, or continuation without identifying who used the room."
+    },
+    {
+      "slot": "SA5",
+      "response": "The manager expected that wagons could unload without blocking the passenger entrance.",
+      "difficulty": "medium",
+      "reasoning": "This June 3 report predates the scheduled July 1 opening. The manager’s forecast describes an expected effect. It supplies neither drivers’ views nor evidence of an observed result."
+    },
+    {
+      "slot": "SA6",
+      "response": "Source A, because the worker describes what happened in both departments during that week.",
+      "difficulty": "medium",
+      "reasoning": "The March 7 letter reports personal observations from the first week in both departments. The June inspection establishes consistency months later. The date on which the rule began cannot by itself establish that foremen followed it."
+    }
+  ]
+}

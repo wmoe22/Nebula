@@ -1,0 +1,56 @@
+{
+  "reviewer": "Codex GPT-6.2 Sol independent reviewer (editing-and-revision)",
+  "model": "GPT-6.2 Sol",
+  "settings": {
+    "modelSelection": "explicit dispatch override",
+    "reasoningEffort": "medium",
+    "reviewInputs": "Learner packet only"
+  },
+  "startedUtc": "2026-12-11T08:56:03Z",
+  "endedUtc": "2026-12-11T08:56:22Z",
+  "cost": null,
+  "solves": [
+    {
+      "slot": "ER1",
+      "response": "We currently accept used winter coats on weekday mornings.",
+      "choice": "B",
+      "difficulty": "easy",
+      "calculation": "At the present time and currently express the same time reference. Removing the first phrase keeps the current practice, used-coat requirement and weekday-morning schedule."
+    },
+    {
+      "slot": "ER2",
+      "response": "As a result",
+      "choice": "D",
+      "difficulty": "easy",
+      "calculation": "The west-gate instruction follows from the east-gate closure. As a result expresses that relationship."
+    },
+    {
+      "slot": "ER3",
+      "response": "After Iris updated the room numbers, she sent the revised plan to Layla.",
+      "choice": "A",
+      "difficulty": "medium",
+      "calculation": "Earlier sentences assign the updating and return to Iris, with Layla checking. Naming Iris in the introductory clause makes the updater clear. The revised plan is sent afterward to Layla."
+    },
+    {
+      "slot": "ER4",
+      "response": "After sentence 3",
+      "choice": "C",
+      "difficulty": "medium",
+      "calculation": "The added sentence refers back to the coordinator’s walk-through in sentence 3. It also has to introduce the photographs before sentence 4 refers to them. It belongs between the two sentences."
+    },
+    {
+      "slot": "ER5",
+      "response": "If the seal is torn, put the tray in the hold bin and record the torn seal on the clipboard.",
+      "choice": "A",
+      "difficulty": "medium",
+      "calculation": "Cold storage requires passing both checks. The hold bin is where a torn-seal tray would go, and the torn seal is the reason to record, regardless of the date."
+    },
+    {
+      "slot": "ER6",
+      "response": "Revision B. It leads with the deadline, keeps the code with counter pickup, and keeps the plate message tied to arrival.",
+      "choice": "D",
+      "difficulty": "medium",
+      "calculation": "Both versions move the deadline first and organize information by pickup method. A changes the required curbside timing to before leaving home. B retains arrival timing and the counter code. This is primarily one substantive revision difference."
+    }
+  ]
+}

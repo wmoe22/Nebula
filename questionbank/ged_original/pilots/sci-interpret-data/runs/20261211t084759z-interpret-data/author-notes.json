@@ -1,0 +1,48 @@
+{
+  "author": "Codex GPT-6.2 Sol author (interpret-data pilot)",
+  "model": "GPT-6.2 Sol",
+  "settings": {
+    "modelSelection": "explicit dispatch override",
+    "reasoningEffort": "medium",
+    "temperature": null,
+    "seed": null
+  },
+  "startedUtc": "2026-12-11T08:47:59Z",
+  "briefFrozenUtc": "2026-12-11T08:48:54Z",
+  "originalSubmissionUtc": "2026-12-11T08:50:40Z",
+  "retriesBeforeSubmission": 0,
+  "cost": null,
+  "provenance": {
+    "authoringInputs": [
+      "agent_prompts/sci/interpret-data.md",
+      "agent_prompts/README.md",
+      "questionbank/ged_original/BLUEPRINT.md",
+      "questionbank/ged_original/GENERATION_PILOT.md",
+      "questionbank/ged_original/README.md",
+      "questionbank/ged_original/item_template.json"
+    ],
+    "textAndData": "All physical settings, data, passages, figures, choices, and explanations were authored for this run. Measurements are invented instructional data and represent no external experiment.",
+    "privateCalibrationMaterialsConsulted": false,
+    "figures": {
+      "source": "figure-sources/render_charts.py",
+      "renderCommandFromRepoRoot": "python3 questionbank/ged_original/pilots/sci-interpret-data/runs/20261211t084759z-interpret-data/figure-sources/render_charts.py",
+      "dependencies": [
+        "Pillow 10.2.0",
+        "DejaVu Sans"
+      ],
+      "packetFigureBase": "bank/media",
+      "assets": [
+        "sample-bin-mass.png",
+        "slider-force.png"
+      ]
+    }
+  },
+  "checks": {
+    "ID1": "360 and 360.0 are equivalent. 160 selects the wrong row.",
+    "ID2": "A selects the first bin, C retains the number with the wrong unit, and D reads the next gridline.",
+    "ID3": "A swaps the two series, B carries minute 10's equality to minute 15, and C carries minute 5's ordering through the middle reading.",
+    "ID4": "The decrease is positive 3.66 °C, which rounds to 3.7 °C. 3.70 is an equal decimal. 3.66 and −3.7 are wrong for the requested precision and direction, respectively.",
+    "ID5": "B uses the wrong maximum gap. C projects the finding to unmeasured dates. D asserts uncontrolled causality.",
+    "ID6": "A selects the lower observed force at most loads and misses one threshold failure. B infers the outcome for all loads from one. D extrapolates a flat final segment to unmeasured loads."
+  }
+}

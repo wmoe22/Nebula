@@ -1,0 +1,222 @@
+[
+  {
+    "slot": "ER6",
+    "catalog": [
+      {
+        "subject": "math",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.math.fixture-diagnostic",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 120,
+            "variantGroup": "math-fixture-diagnostic",
+            "difficulty": "hard",
+            "topic": "Rates and percentages",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.math.fixture-practice",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 120,
+            "variantGroup": "math-fixture-practice",
+            "difficulty": "hard",
+            "topic": "Rates and percentages",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "languageArts",
+        "stimuli": {
+          "editing-and-revision-pickup-instructions-dual-audience-passage": "Original memo\nIf you are collecting inside, show your order code at the service counter. All orders must be picked up by 6 p.m. Friday. For curbside pickup, park at the loading door, then send your plate number and wait in your car until the clerk arrives. The clerk will ask for the order code. At either location, someone else can collect the order using your code.\n\nRevision A\nClaim your order by 6 p.m. Friday.\nCounter pickup: Show your code at the counter. If someone collects for you, give them your code to show at the counter.\nCurbside pickup: Send your plate number on your way. Park by the loading door and stay in your car until the clerk arrives. Show the clerk your order code.\n\nRevision B\nClaim your order by 6 p.m. Friday. At either location, you or the person collecting for you will need your order code.\nCounter pickup: Show the code at the service counter.\nCurbside pickup: Park at the loading door, send your plate number, and stay in your car until the clerk arrives. Show the clerk your order code."
+        },
+        "questions": [
+          {
+            "id": "ged.languagearts.editing-and-revision-pickup-instructions-dual-audience",
+            "skill": "editing-and-revision",
+            "format": "choice",
+            "prompt": "The writer wants to put shared instructions first, then give each group the steps for its pickup method. The revision must preserve who can collect the order and the order of the curbside steps. Which evaluation correctly compares the revisions?",
+            "expectedSeconds": 120,
+            "variantGroup": "editing-and-revision-pickup-instructions-dual-audience",
+            "difficulty": "hard",
+            "topic": "Editing and revision",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "Revision B works best. It leads with the shared deadline and code rule, includes substitute collectors at both locations, and keeps the plate message after parking.",
+              "explanation": "Revision A has a clear deadline and useful pickup labels. But it explains substitute collection only under counter pickup and moves the plate message ahead of parking. Revision B places the deadline and code rule before the two pickup sections, keeps substitute pickup available at both locations, and tells curbside customers to park before sending the message. Those are all the constraints in the prompt."
+            },
+            "number": 1,
+            "choices": [
+              "Revision A works best. It states the common deadline first and repeats the code requirement in each section, so either pickup method clearly allows someone else to collect.",
+              "Revision B works best. It leads with the shared deadline and code rule, includes substitute collectors at both locations, and keeps the plate message after parking.",
+              "Revision A works best. Its separate sections make each process easy to scan, and sending the plate number early preserves the original curbside sequence.",
+              "Revision B works best. Its opening covers the shared instructions and allows either person to collect inside, while leaving curbside pickup for the original customer."
+            ],
+            "passageGroup": "languageArts.editing-and-revision-pickup-instructions-dual-audience-passage",
+            "stimulus": "editing-and-revision-pickup-instructions-dual-audience-passage"
+          },
+          {
+            "id": "ged.languagearts.fixture-diagnostic",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 120,
+            "variantGroup": "languagearts-fixture-diagnostic",
+            "difficulty": "hard",
+            "topic": "Reading comprehension",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "science",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.science.fixture-diagnostic",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 120,
+            "variantGroup": "science-fixture-diagnostic",
+            "difficulty": "hard",
+            "topic": "Experiments and data",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.science.fixture-practice",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 120,
+            "variantGroup": "science-fixture-practice",
+            "difficulty": "hard",
+            "topic": "Experiments and data",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "socialStudies",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.socialstudies.fixture-diagnostic",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 120,
+            "variantGroup": "socialstudies-fixture-diagnostic",
+            "difficulty": "hard",
+            "topic": "Historical sources",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.socialstudies.fixture-practice",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 120,
+            "variantGroup": "socialstudies-fixture-practice",
+            "difficulty": "hard",
+            "topic": "Historical sources",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      }
+    ],
+    "id": "ged.languagearts.editing-and-revision-pickup-instructions-dual-audience",
+    "subject": "languageArts",
+    "format": "choice",
+    "prompt": "The writer wants to put shared instructions first, then give each group the steps for its pickup method. The revision must preserve who can collect the order and the order of the curbside steps. Which evaluation correctly compares the revisions?",
+    "passage": "Original memo\nIf you are collecting inside, show your order code at the service counter. All orders must be picked up by 6 p.m. Friday. For curbside pickup, park at the loading door, then send your plate number and wait in your car until the clerk arrives. The clerk will ask for the order code. At either location, someone else can collect the order using your code.\n\nRevision A\nClaim your order by 6 p.m. Friday.\nCounter pickup: Show your code at the counter. If someone collects for you, give them your code to show at the counter.\nCurbside pickup: Send your plate number on your way. Park by the loading door and stay in your car until the clerk arrives. Show the clerk your order code.\n\nRevision B\nClaim your order by 6 p.m. Friday. At either location, you or the person collecting for you will need your order code.\nCounter pickup: Show the code at the service counter.\nCurbside pickup: Park at the loading door, send your plate number, and stay in your car until the clerk arrives. Show the clerk your order code.",
+    "choices": [
+      "Revision A works best. It states the common deadline first and repeats the code requirement in each section, so either pickup method clearly allows someone else to collect.",
+      "Revision B works best. It leads with the shared deadline and code rule, includes substitute collectors at both locations, and keeps the plate message after parking.",
+      "Revision A works best. Its separate sections make each process easy to scan, and sending the plate number early preserves the original curbside sequence.",
+      "Revision B works best. Its opening covers the shared instructions and allows either person to collect inside, while leaving curbside pickup for the original customer."
+    ],
+    "entry": "Revision B works best. It leads with the shared deadline and code rule, includes substitute collectors at both locations, and keeps the plate message after parking.",
+    "asset": null,
+    "figurePath": null,
+    "description": null,
+    "explanation": "Revision A has a clear deadline and useful pickup labels. But it explains substitute collection only under counter pickup and moves the plate message ahead of parking. Revision B places the deadline and code rule before the two pickup sections, keeps substitute pickup available at both locations, and tells curbside customers to park before sending the message. Those are all the constraints in the prompt.",
+    "probes": {}
+  }
+]

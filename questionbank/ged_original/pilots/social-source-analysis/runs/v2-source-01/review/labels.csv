@@ -1,0 +1,13 @@
+label,answer,confidence,reason
+Q01,B,lean,"A market shuttle notice is likely to give passengers boarding directions. A is also plausible because the notice could mainly explain the schedule change."
+Q02,C,guess,"Residents are a plausible audience for a block parking handbill. A and B are equally plausible without the handbill's appeal or distribution context."
+Q03,D,decisive,"D alone gives both parts of the comparison in the prompt: which counties ran notices and the dates needed to calculate notice lead time."
+Q04,B,guess,"B and C both ask the council for a change within the footpath committee's remit. I chose B as a guess because the attribution supplies no basis to distinguish funding lighting from extending hours."
+Q05,D,decisive,"Only D gives observed practice in both named departments during the specified week. A's rule date cannot establish compliance, and B's report dates to June."
+Q06,A,guess,"Three choices concern the toll, but the editorial attribution gives no signal about whether the writer rejects it, accepts it, or wants an exemption. B also remains possible."
+Q07,D,decisive,"D links the same members' missed noon meeting to their ability to attend after work. C only gives the new meeting time."
+Q08,D,decisive,"D directly connects what arrived to what the farms billed. B records the weights without connecting them to the amount owed."
+Q09,C,decisive,"C compares evening visitors with previous daytime sign-ins, directly addressing whether the trial reached people absent during regular hours."
+Q10,C,decisive,"C alone gives a departure interval for the specified route and day. The previous interval is missing from the visible input, so the comparison itself cannot be verified."
+Q11,B,lean,"The attribution favors a claim about the manager. C remains plausible because the visible date does not establish whether the report predates the platform opening."
+Q12,B,decisive,"The word proposal and the director's authorship point to B, the only option describing the director's expectation. The alternatives assert an approval, usage, or a clerk's cost report."

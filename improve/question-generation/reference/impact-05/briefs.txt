@@ -1,0 +1,24 @@
+M1 Maximum complete lengths of cable for stage lighting after joining two spools and deducting slack. Give common units and nonintegral quotient.
+M2 Joint probability of independent uniform selections from a bin of mosaic tiles and a stack of pattern cards. Give both totals and nontrivial favorable counts explicitly. Exact fractions. Retain rivals when either count hidden even with known totals.
+M3 Find original wholesale price of a jacket given two successive percentage increases and final price.
+M4 Find missing number of parcels in a daily series using a stated mean and every other day's count.
+M5 Compute difference in total cost between two kiln rental plans with base fees and hourly rates at a specified duration.
+M6 Use a supplied map scale and two perpendicular path lengths to find straight-line distance between endpoints. Pythagorean triple.
+S1 Compare simulated water absorption as a fraction of unequal starting volumes for two sponge materials. Require both rates.
+S2 Identify a confound in a simulated comparison of fan speed and clay drying time and select a rerun that controls it.
+S3 Use two simulated measurements bracketing a time to linearly interpolate the height of expanding dough under stated constant growth.
+S4 Infer a cause of a fictional species decline supported by two short field records. Require both and avoid certainty.
+S5 Use a supplied food energy transfer model with two different percentage efficiencies to calculate energy reaching a predator.
+S6 Compare mean oscillation periods from repeated simulated trials of two pendulums. Require both data sets.
+L1 Identify a shared concern in two original short letters disagreeing on a tool library deposit rule.
+L2 Infer how a narrator changes her opinion of a substitute conductor using two contrasting moments in an original scene.
+L3 Choose evidence most directly supporting a specified claim in a short editorial about extending ferry service to weekends.
+L4 Select the best revision fixing a misplaced modifier in a bike workshop notice while preserving the specified agent and timing.
+L5 Determine a word's meaning in context from competing senses in a short original account of a quilt exhibition.
+L6 Explain how the second paragraph develops a point made in the first in a two-paragraph original speech on saving a wetland.
+H1 Apply two stated residency and service rules to select an eligible member of a fictional harbor commission.
+H2 Compare fictional counties' library expenditures per resident given budgets and populations. Ask numeric difference.
+H3 Apply a fictional committee quorum rule and vote threshold to decide whether a proposal passes. Require both checks.
+H4 Identify a claim supported by both a fictional mill worker diary and a manager report about a schedule change.
+H5 Evaluate a fictional trade group's stated economic claim against a supplied short series of local employment figures. Separate correlation from cause.
+H6 Compare changes in fictional city transit ridership before and after a fare change using a second city's change as a comparison. Ask difference of changes.

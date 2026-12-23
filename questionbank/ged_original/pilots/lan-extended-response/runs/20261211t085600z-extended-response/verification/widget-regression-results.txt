@@ -1,0 +1,7 @@
+00:00 +0: loading /tmp/ged-percent-flutter.Dsv1tX/test/ged_interactive_test.dart
+00:00 +0: /tmp/ged-percent-flutter.Dsv1tX/test/ged_interactive_test.dart: authored dropdown, ordering and figure responses are scored
+00:02 +1: /tmp/ged-percent-flutter.Dsv1tX/test/ged_interactive_test.dart: authored dropdown, ordering and figure responses are scored
+00:02 +2: /tmp/ged-percent-flutter.Dsv1tX/test/ged_practice_page_test.dart: practice progress updates and subject selection survives dock navigation
+00:03 +3: /tmp/ged-percent-flutter.Dsv1tX/test/ged_practice_page_test.dart: a missed diagnostic-only topic opens the exact question for review
+00:03 +4: /tmp/ged-percent-flutter.Dsv1tX/test/ged_practice_page_test.dart: test cards reflow at a narrow width with large text
+00:03 +5: All tests passed!

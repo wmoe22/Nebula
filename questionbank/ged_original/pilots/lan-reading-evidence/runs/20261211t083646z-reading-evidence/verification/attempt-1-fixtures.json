@@ -1,0 +1,442 @@
+[
+  {
+    "slot": "RE5",
+    "catalog": [
+      {
+        "subject": "math",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.math.fixture-diagnostic",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "math-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Rates and percentages",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.math.fixture-practice",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "math-fixture-practice",
+            "difficulty": "medium",
+            "topic": "Rates and percentages",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "languageArts",
+        "stimuli": {
+          "reading-evidence-photograph-intake-passage": "At the neighborhood archive’s first photograph collection, visitors were asked to record the street and year for each image. Mae could name the street but only guess a decade, so she put the envelope back in her bag. Several other visitors asked the volunteers how exact a year had to be.\n\nAt the next collection, volunteers let donors give a rough date or leave the year blank. They collected more envelopes during the first hour than they had the week before. Mae brought back the same envelope and left it at the table with only the street written on the form."
+        },
+        "questions": [
+          {
+            "id": "ged.languagearts.fixture-diagnostic",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "languagearts-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Reading comprehension",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.languagearts.reading-evidence-photograph-intake",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Which detail most strongly supports the inference that the new rule helped someone donate photographs that she had held back at the first collection?",
+            "expectedSeconds": 90,
+            "variantGroup": "reading-evidence-photograph-intake",
+            "difficulty": "medium",
+            "topic": "Reading comprehension",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "“Mae brought back the same envelope and left it at the table with only the street written on the form.”",
+              "explanation": "In paragraph 1, Mae takes her photos home because she can only guess the date. The last sentence of paragraph 2 shows that she brings those same photos back and gives them to the archive without adding a date. The other details establish the earlier barrier, the new rule, or increased donations overall. Mae’s return links the change to one person’s donation."
+            },
+            "number": 2,
+            "choices": [
+              "“Mae could name the street but only guess a decade, so she put the envelope back in her bag.”",
+              "“At the next collection, volunteers let donors give a rough date or leave the year blank.”",
+              "“They collected more envelopes during the first hour than they had the week before.”",
+              "“Mae brought back the same envelope and left it at the table with only the street written on the form.”"
+            ],
+            "passageGroup": "languageArts.reading-evidence-photograph-intake-passage",
+            "stimulus": "reading-evidence-photograph-intake-passage"
+          }
+        ]
+      },
+      {
+        "subject": "science",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.science.fixture-diagnostic",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "science-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Experiments and data",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.science.fixture-practice",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "science-fixture-practice",
+            "difficulty": "medium",
+            "topic": "Experiments and data",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "socialStudies",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.socialstudies.fixture-diagnostic",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "socialstudies-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Historical sources",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.socialstudies.fixture-practice",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "socialstudies-fixture-practice",
+            "difficulty": "medium",
+            "topic": "Historical sources",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      }
+    ],
+    "id": "ged.languagearts.reading-evidence-photograph-intake",
+    "subject": "languageArts",
+    "format": "choice",
+    "prompt": "Which detail most strongly supports the inference that the new rule helped someone donate photographs that she had held back at the first collection?",
+    "passage": "At the neighborhood archive’s first photograph collection, visitors were asked to record the street and year for each image. Mae could name the street but only guess a decade, so she put the envelope back in her bag. Several other visitors asked the volunteers how exact a year had to be.\n\nAt the next collection, volunteers let donors give a rough date or leave the year blank. They collected more envelopes during the first hour than they had the week before. Mae brought back the same envelope and left it at the table with only the street written on the form.",
+    "choices": [
+      "“Mae could name the street but only guess a decade, so she put the envelope back in her bag.”",
+      "“At the next collection, volunteers let donors give a rough date or leave the year blank.”",
+      "“They collected more envelopes during the first hour than they had the week before.”",
+      "“Mae brought back the same envelope and left it at the table with only the street written on the form.”"
+    ],
+    "entry": "“Mae brought back the same envelope and left it at the table with only the street written on the form.”",
+    "asset": null,
+    "figurePath": null,
+    "description": null,
+    "explanation": "In paragraph 1, Mae takes her photos home because she can only guess the date. The last sentence of paragraph 2 shows that she brings those same photos back and gives them to the archive without adding a date. The other details establish the earlier barrier, the new rule, or increased donations overall. Mae’s return links the change to one person’s donation.",
+    "probes": {}
+  },
+  {
+    "slot": "RE6",
+    "catalog": [
+      {
+        "subject": "math",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.math.fixture-diagnostic",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 120,
+            "variantGroup": "math-fixture-diagnostic",
+            "difficulty": "hard",
+            "topic": "Rates and percentages",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.math.fixture-practice",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 120,
+            "variantGroup": "math-fixture-practice",
+            "difficulty": "hard",
+            "topic": "Rates and percentages",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "languageArts",
+        "stimuli": {
+          "reading-evidence-cal-photo-display-passage": "Cal had spent a week making captions for the neighborhood photographs. His niece offered to write something about a wooden fence that appeared in one picture. He thanked her and slid her card back across the table. He checked the street name on a city map, typed it on a fresh card, and set it under the frame. The row of typed cards looked as even as the frames.\n\nThat afternoon, a man stopped at the fence picture. “We put those rails up after the alley flooded,” he told the girl beside him. She pointed to a pale square on one board and asked what had been there. Cal had studied the photo for days, but he had never noticed the square. Before leaving, the man wrote the year of the flood on a slip from his pocket.\n\nCal unlocked the display case before closing. He drew the typed card a little to the left beneath the fence picture and propped the man’s slip beside it. From the door, it was the only photograph in the row with two cards."
+        },
+        "questions": [
+          {
+            "id": "ged.languagearts.fixture-diagnostic",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 120,
+            "variantGroup": "languagearts-fixture-diagnostic",
+            "difficulty": "hard",
+            "topic": "Reading comprehension",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.languagearts.reading-evidence-cal-photo-display",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "What does Cal’s decision to leave both cards under the photograph suggest about how his approach has changed?",
+            "expectedSeconds": 120,
+            "variantGroup": "reading-evidence-cal-photo-display",
+            "difficulty": "hard",
+            "topic": "Reading comprehension",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "He starts to include details learned from other people alongside the details he has checked himself.",
+              "explanation": "In paragraph 1, Cal returns his niece’s card and supplies one with the street name he checked. In paragraph 2, the visitor knows when the fence went up and leaves information about the flood. In paragraph 3, Cal keeps his own card and includes the new information beside it. The two details complement each other, so the visitor’s note is an addition rather than a confirmation, a conflicting version, or a replacement."
+            },
+            "number": 2,
+            "choices": [
+              "He starts to use visitors’ memories to confirm the details he has already found.",
+              "He starts to include details learned from other people alongside the details he has checked himself.",
+              "He becomes willing to show both versions of an event when he cannot decide which is right.",
+              "He begins to give visitors’ memories more authority than the information he finds on his own."
+            ],
+            "passageGroup": "languageArts.reading-evidence-cal-photo-display-passage",
+            "stimulus": "reading-evidence-cal-photo-display-passage"
+          }
+        ]
+      },
+      {
+        "subject": "science",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.science.fixture-diagnostic",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 120,
+            "variantGroup": "science-fixture-diagnostic",
+            "difficulty": "hard",
+            "topic": "Experiments and data",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.science.fixture-practice",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 120,
+            "variantGroup": "science-fixture-practice",
+            "difficulty": "hard",
+            "topic": "Experiments and data",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "socialStudies",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.socialstudies.fixture-diagnostic",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 120,
+            "variantGroup": "socialstudies-fixture-diagnostic",
+            "difficulty": "hard",
+            "topic": "Historical sources",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.socialstudies.fixture-practice",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 120,
+            "variantGroup": "socialstudies-fixture-practice",
+            "difficulty": "hard",
+            "topic": "Historical sources",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      }
+    ],
+    "id": "ged.languagearts.reading-evidence-cal-photo-display",
+    "subject": "languageArts",
+    "format": "choice",
+    "prompt": "What does Cal’s decision to leave both cards under the photograph suggest about how his approach has changed?",
+    "passage": "Cal had spent a week making captions for the neighborhood photographs. His niece offered to write something about a wooden fence that appeared in one picture. He thanked her and slid her card back across the table. He checked the street name on a city map, typed it on a fresh card, and set it under the frame. The row of typed cards looked as even as the frames.\n\nThat afternoon, a man stopped at the fence picture. “We put those rails up after the alley flooded,” he told the girl beside him. She pointed to a pale square on one board and asked what had been there. Cal had studied the photo for days, but he had never noticed the square. Before leaving, the man wrote the year of the flood on a slip from his pocket.\n\nCal unlocked the display case before closing. He drew the typed card a little to the left beneath the fence picture and propped the man’s slip beside it. From the door, it was the only photograph in the row with two cards.",
+    "choices": [
+      "He starts to use visitors’ memories to confirm the details he has already found.",
+      "He starts to include details learned from other people alongside the details he has checked himself.",
+      "He becomes willing to show both versions of an event when he cannot decide which is right.",
+      "He begins to give visitors’ memories more authority than the information he finds on his own."
+    ],
+    "entry": "He starts to include details learned from other people alongside the details he has checked himself.",
+    "asset": null,
+    "figurePath": null,
+    "description": null,
+    "explanation": "In paragraph 1, Cal returns his niece’s card and supplies one with the street name he checked. In paragraph 2, the visitor knows when the fence went up and leaves information about the flood. In paragraph 3, Cal keeps his own card and includes the new information beside it. The two details complement each other, so the visitor’s note is an addition rather than a confirmation, a conflicting version, or a replacement.",
+    "probes": {}
+  }
+]

@@ -1,0 +1,3 @@
+# Reading retry · RE6A/B
+
+Preserve IDs and target. One scene alone points to the broadest principle in each original. Use two independent clues that constrain different aspects of a single inference. Write four similarly specific interpretations crossing two plausible readings of each clue. Each scene must leave two equally well-supported options after elimination, even if the reader favors the broadest theme or the most positive motive. Require an inference about purpose, character or implication. Avoid merely restating events. Keep scenes natural and connected. Retain scenarios if possible. Verify alternatives with each scene withheld. Same two-paragraph formatting.

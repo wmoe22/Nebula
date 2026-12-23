@@ -1,0 +1,3 @@
+label,answer,difficulty,reason
+Q1,B,easy,"Match 'actually left' in the prompt to 'requested when booking' at the end of Record 2. B is the only choice that identifies the mismatch. Record 1 verifies actual departures for East only, so it is more useful for this measurement but cannot establish the two-terminal share by itself."
+Q2,C,easy,"Match 'North Ward households' in the prompt to 'three wards combined' at the end of Record 1. C identifies the limitation and the source with matching ward and flood dates. A reader can select C by checking the geographic scope without evaluating the random sampling method. The sample supports an estimate of the share."

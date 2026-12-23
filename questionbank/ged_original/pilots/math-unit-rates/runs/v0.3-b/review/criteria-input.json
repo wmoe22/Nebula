@@ -1,0 +1,74 @@
+{
+  "notes": {
+    "C1": {
+      "finding": "Reciprocal, subtraction and simplifying to 5 labels in 2 seconds before forgetting to normalize are distinct errors from given measurements."
+    },
+    "C2": {
+      "finding": "A single direct distance-over-time division, explicit whole number instruction, and app support for the requested unit string."
+    },
+    "C3": {
+      "fails": [
+        "stimulusFormat"
+      ],
+      "causes": [
+        "markdown-table-in-plain-text"
+      ],
+      "finding": "The GED practice screen renders passage as plain Text. Markdown alignment markers are displayed literally and the four-column header wraps (about 385 px at the app's 17 px font versus 248 px available). Its units and row data remain recoverable, so the defect is editorial rather than critical."
+    },
+    "C4": {
+      "finding": "The half-hour break must be removed and completed costumes selected. Units, precision and answer match the blind solve."
+    },
+    "P1": {
+      "finding": "Comparing batch totals reverses the correct decision. The other options trace to reusing one elapsed time and subtracting heterogeneous quantities."
+    },
+    "P2": {
+      "finding": "The seconds-to-minute conversion reverses the raw-volume ranking. The distinct distractors arise from confusing the two 40 values, adding elapsed seconds, and comparing raw volumes."
+    },
+    "P3": {
+      "finding": "The minute conversion and both rates are necessary; the 0.75-hour and mixed-time options are specific and distinct."
+    },
+    "P4": {
+      "finding": "Two versus three blocks create asymmetric constraint effects. Nominal per-slot rates choose the wrong plan. The six-appointment denominator is explicit."
+    },
+    "I1": {
+      "finding": "Time, total output and reversal are distinct distractors. Each keeps the same orchard collection context."
+    },
+    "I2": {
+      "finding": "Non-unit graph scales and a noninteger rate are readable at phone width. The distractors trace to the plotted total, grid interval count and adding endpoints."
+    },
+    "I3": {
+      "fails": [
+        "stimulusFormat"
+      ],
+      "causes": [
+        "markdown-table-in-plain-text"
+      ],
+      "finding": "The passage is a Markdown table rendered as raw text with a stripe of alignment punctuation. Its unit header spans about 353 px at 17 px against 248 px available, splitting the headers. Values and labels can be reconstructed, so the defect is editorial rather than critical."
+    },
+    "I4": {
+      "finding": "Unplotted baseline and non-unit grid spacing require reading two observations. Both the rate and its negative direction are assessed."
+    }
+  },
+  "pairs": {
+    "C1": [
+      "CCSC",
+      "Same one-division task. A reciprocal and the correctly reduced two-second ratio test distinct unit-rate misconceptions that the anchor's three generic operation errors do not distinguish."
+    ],
+    "C2": [
+      "CCSC",
+      "Both use direct division. The draft clearly states the whole-number format and the parser accepts valid numeric and unit-bearing responses."
+    ],
+    "C3": [
+      "SWSC",
+      "The delivery-fee column adds relevant selection demand, and the choices target the fee, wrong column and wrong row. However, visible Markdown syntax and a wrapping four-column header make the actual narrow-screen stimulus harder to parse than the anchor's labeled table."
+    ],
+    "I2": [
+      "CSCS",
+      "Both require a graphed noninteger unit rate. The accessible axis and point information improves clarity, and the solution works both changes and names the resulting units."
+    ],
+    "I4": [
+      "CSSS",
+      "Both use non-origin observations in an affine relationship. The draft checks direction, supplies a matching text equivalent, and works the actual interval. The ending-total and scaled-interval distractors test the intended graph errors."
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "Q1": {
+    "prompt": "A historian asks what share of mill workers’ ferry trips from Larkport’s two terminals actually left after 8 p.m. during the first week of the new timetable. Which record is more useful for answering that question, and why?",
+    "passage": "Record 1 · Fictional ferry log · Larkport East Terminal, October 8, 1912 · Clerk Ada Moss to the ferry superintendent\n\nRecord 2 · Fictional weekly report · Larkport ferry office, October 9, 1912 · Manager Felix Reed to the harbor board",
+    "choices": [
+      "Record 1, because it gives separate totals for each day under the new timetable, while Record 2 groups days together.",
+      "Record 2, because it tracks actual departures under the new timetable at both terminals, while Record 1 covers only one.",
+      "Record 1, because it tracks actual departures under the new timetable, while Record 2 tracks the times workers requested.",
+      "Record 2, because its bookings cover both terminals under the new timetable, while Record 1 describes trips before the change."
+    ]
+  },
+  "Q2": {
+    "prompt": "A historian asks what share of North Ward households spent at least one night away from home during Briarton’s April 4–6 flood. Which record is more useful for answering that question, and why?",
+    "passage": "Record 1 · Fictional municipal summary · Briarton welfare office, April 12, 1936 · Officer Nell Shaw to the town council\n\nRecord 2 · Fictional relief circular · Briarton North Ward, April 16, 1936 · Organizer Hugh Vale to relief committee volunteers",
+    "choices": [
+      "Record 2, because it counts overnight absences during the flood in a sample of North Ward households, while Record 1 combines wards.",
+      "Record 1, because its combined totals cover the flood nights, while Record 2 asks about nights after the flood.",
+      "Record 2, because it shows who was still away on April 16, while Record 1 includes households that had returned.",
+      "Record 1, because it gives separate totals for each ward for the flood nights, while Record 2 uses a sample."
+    ]
+  }
+}

@@ -3,6 +3,7 @@ import 'dart:io';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:jlpt_n5_mobile/features/entitlements/entitlement_repository.dart';
 import 'package:jlpt_n5_mobile/features/ged/ged_app.dart';
 import 'package:jlpt_n5_mobile/features/ged/catalog/ged_catalog.dart';
 import 'package:jlpt_n5_mobile/features/ged/catalog/ged_source.dart';
@@ -13,14 +14,14 @@ Future<GedProgress> waitForGedProgress(
   WidgetTester tester,
   bool Function(GedProgress) isReady,
 ) async {
-  var progress = await loadGedProgress(null);
+  var progress = await loadGedProgress('fixture');
   for (var i = 0; i < 50 && !isReady(progress); i++) {
     // Initial asset reads and platform writes can complete outside fake time.
     await tester.runAsync(
       () => Future<void>.delayed(const Duration(milliseconds: 10)),
     );
     await tester.pump();
-    progress = await loadGedProgress(null);
+    progress = await loadGedProgress('fixture');
   }
   return progress;
 }
@@ -70,11 +71,26 @@ class FixtureSource extends GedSource {
       : (await bundle!.load(path)).buffer.asUint8List();
 }
 
-Widget gedTestApp({Key? key, AssetBundle? bundle, GedSource? source}) =>
-    ProviderScope(
-      key: key,
-      overrides: [
-        gedSourceProvider.overrideWithValue(source ?? FixtureSource(bundle)),
-      ],
-      child: const GedPrepApp(),
-    );
+class FixturePro extends EntitlementController {
+  @override
+  EntitlementState build() => const EntitlementState(isPro: true);
+}
+
+class FixtureFree extends EntitlementController {
+  @override
+  EntitlementState build() => const EntitlementState();
+}
+
+Widget gedTestApp({
+  bool pro = true,
+  Key? key,
+  AssetBundle? bundle,
+  GedSource? source,
+}) => ProviderScope(
+  key: key,
+  overrides: [
+    entitlementProvider.overrideWith(pro ? FixturePro.new : FixtureFree.new),
+    gedSourceProvider.overrideWithValue(source ?? FixtureSource(bundle)),
+  ],
+  child: const GedPrepApp(home: GedHomePage(accountId: 'fixture')),
+);

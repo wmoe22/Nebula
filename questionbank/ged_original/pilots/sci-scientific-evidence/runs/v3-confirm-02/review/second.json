@@ -1,0 +1,24 @@
+[
+  {
+    "label": "Q002",
+    "prompt": "A greenhouse trial compared a new seed mix on a fiber mat with the usual seed mix on bare soil. Within each watering schedule, researchers randomly assigned trays to one of those two setups. They counted trays with at least 20 sprouts after two weeks.\n\n[withheld]\n\nSet 2 · Watering every other day\nNew setup: 3 of 10 trays met the goal.\nUsual setup: 8 of 20 trays met the goal.\n\nFor a greenhouse using the two watering schedules equally often, which conclusion is supported by the results and the trial design?",
+    "format": "choice",
+    "choices": [
+      "The new setup has the higher success rate. The trial can estimate the effect of changing both the mix and the mat together, though it cannot isolate the mat's effect.",
+      "The new setup has the higher success rate. The trial can estimate the effect of adding the mat alone, though it cannot isolate the seed mix's effect.",
+      "The usual setup has the higher success rate. The trial can estimate the effect of changing both the mix and the mat together, though it cannot isolate the mat's effect.",
+      "The usual setup has the higher success rate. The trial can estimate the effect of adding the mat alone, though it cannot isolate the seed mix's effect."
+    ]
+  },
+  {
+    "label": "Q001",
+    "prompt": "A school painted the roofs of two classrooms white. Both rooms added a scheduled afternoon class when the trial began. More occupants can warm a room. Each painted room had an unpainted reference room whose schedule stayed the same. The readings are average afternoon temperatures from the same before and after periods.\n\n[withheld]\n\nSet 2 · Second pair\nPainted room: 29°C before, 26°C after.\nReference room: 33°C before, 32°C after.\n\nGive the two pairs equal weight. How did the painted rooms' cooling compare with the reference rooms' cooling, and what limits the causal conclusion?",
+    "format": "choice",
+    "choices": [
+      "The painted rooms cooled less. Comparing changes accounts for fixed temperature gaps between rooms, but the added classes could affect the result.",
+      "The painted rooms cooled more. Comparing changes accounts for fixed temperature gaps between rooms, but the added classes could affect the result.",
+      "The painted rooms cooled more. Comparing changes accounts for the added classes, but fixed temperature gaps between rooms could affect the result.",
+      "The painted rooms cooled less. Comparing changes accounts for the added classes, but fixed temperature gaps between rooms could affect the result."
+    ]
+  }
+]

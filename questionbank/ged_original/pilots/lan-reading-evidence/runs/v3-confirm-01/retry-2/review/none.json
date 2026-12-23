@@ -1,0 +1,13 @@
+[
+  {
+    "label": "Q001",
+    "prompt": "What do the two scenes suggest about how Mina guides people at the repair café?",
+    "format": "choice",
+    "choices": [
+      "She starts with the fault the owner reports and helps the owner work out its cause.",
+      "She starts with the fault she notices and helps the owner work out its cause.",
+      "She starts with the fault she notices and helps the owner practice fixing it.",
+      "She starts with the fault the owner reports and helps the owner practice fixing it."
+    ]
+  }
+]

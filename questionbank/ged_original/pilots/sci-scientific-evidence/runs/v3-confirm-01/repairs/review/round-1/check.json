@@ -1,0 +1,35 @@
+[
+  {
+    "label": "Q001",
+    "prompt": "Fictional study: Two sheds had different amounts of insulation. One roof had a new coating and the other was uncoated. Researchers took simultaneous indoor readings, then placed both sensors next to a reference thermometer. An offset is how far a sensor reads above or below the reference. For this study assume each sensor’s offset stayed the same throughout.\n\nSet 1. Indoor readings (°C)\nCoated shed’s sensor | Uncoated shed’s sensor\n30 | 27\n\nSet 2. Sensor readings (°C) at a 25°C reference\nCoated shed’s sensor | Uncoated shed’s sensor\n30 | 25\n\nHow does correcting for the offsets change the size of the temperature gap, and what can the study conclude about the coating?",
+    "format": "choice",
+    "choices": [
+      "The gap gets smaller after correction. The corrected readings establish whether the coating warms or cools a shed, though insulation could change the size of that effect.",
+      "The gap gets larger after correction. The corrected readings establish whether the coating warms or cools a shed, though insulation could change the size of that effect.",
+      "The gap gets smaller after correction. The corrected readings compare the sheds, and the insulation difference could explain the gap.",
+      "The gap gets larger after correction. The corrected readings compare the sheds, and the insulation difference could explain the gap."
+    ]
+  },
+  {
+    "label": "Q003",
+    "prompt": "Fictional study: In two timed conveyor runs, the crew fed 40 boxes onto the belt at the same rate. Only a side guide was added for the second run. The end counter recorded 28 hits without the guide and 35 with it. A worker claimed that fewer boxes fell off before reaching the counter, raising the count. Another worker suggested that the guide made some boxes trigger the counter twice.\n\nVideo showed that every box that reached the counter was counted exactly once in both runs. Falls before the counter dropped from 8 to 3. Some boxes were still on the belt when time ran out.\n\nWhat does the video show about the higher count and how much of the increase in arrivals fewer falls could account for?",
+    "format": "choice",
+    "choices": [
+      "Some of the added hits were repeat counts. Fewer falls could account for only part of the increase in arrivals.",
+      "The added hits were from distinct boxes. Fewer falls could account for only part of the increase in arrivals.",
+      "The added hits were from distinct boxes. Fewer falls could account for the entire increase in arrivals.",
+      "Some of the added hits were repeat counts. Fewer falls could account for the entire increase in arrivals."
+    ]
+  },
+  {
+    "label": "Q002",
+    "prompt": "Fictional study: Researchers compared the sediment in outlet samples on days with and without an intake screen. An operator chose when to use the screen. They recorded stream flow as fast or slow.\n\nSet 1. All days together\nScreen | Fast-flow days | Mean sediment (g)\nUsed | 8 of 10 | 11\nAbsent | 2 of 10 | 7.6\n\nSet 2. Mean sediment by flow (g)\nScreen | Fast flow | Slow flow\nUsed | 13 | 3\nAbsent | 14 | 6\n\nHow does comparing days at the same flow affect the result, and what can the study conclude about the screen?",
+    "format": "choice",
+    "choices": [
+      "The overall and same-flow comparisons point in opposite directions. Other conditions could account for the differences even within a flow group.",
+      "The overall and same-flow comparisons point in the same direction. Other conditions could account for the differences even within a flow group.",
+      "The overall and same-flow comparisons point in the same direction. The same-flow means establish the direction of the screen’s effect, though other conditions could change its size.",
+      "The overall and same-flow comparisons point in opposite directions. The same-flow means establish the direction of the screen’s effect, though other conditions could change its size."
+    ]
+  }
+]

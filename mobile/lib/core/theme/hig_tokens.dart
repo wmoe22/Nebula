@@ -32,6 +32,11 @@ abstract final class AppTypeScale {
   static const double footnoteSize = 13;
   static const double captionSize = 12;
 
+  static TextStyle pageTitle(BuildContext context) =>
+      Localizations.localeOf(context).languageCode == 'my'
+      ? largeTitle(context)
+      : largeTitle(context).copyWith(fontSize: 48, height: 1.1);
+
   static TextStyle largeTitle(
     BuildContext context, {
     Color? color,
@@ -40,7 +45,7 @@ abstract final class AppTypeScale {
     context,
     base: Theme.of(context).textTheme.headlineLarge,
     fontSize: largeTitleSize,
-    defaultWeight: FontWeight.w700,
+    defaultWeight: FontWeight.w400,
     burmeseHeight: 1.55,
     defaultLetterSpacing: -0.4,
     color: color,

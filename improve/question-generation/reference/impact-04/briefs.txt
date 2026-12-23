@@ -1,0 +1,32 @@
+M1 Maximum complete ceramic glaze batches after mixing two supplies and reserving a stated amount. Use mL, nonintegral quotient, whole number choices.
+M2 Exact joint probability of independent uniform draws of one fabric swatch and one fastener, each meeting a property. State both totals and both favorable counts explicitly, all nontrivial. Fraction choices.
+M3 Sum of both real roots of a nonmonic quadratic in d with distinct real roots. Sum alone is sufficient. Use integer coefficients and rational number choices.
+M4 Identify the positive solution of a quadratic in b with opposite-sign rational roots for a physical dimension. Substitution of one candidate suffices. Positive rational choices.
+M5 Compare two bicycle courier fee plans at a specified distance. Ask exact savings using both rates and base charges. Numeric dollar choices.
+M6 Percent change in a theater's average attendance per performance between two runs. Use both totals and both show counts. Exact percent increase.
+M7 Area of an L-shaped community mural after removing a rectangular corner. Give dimensions in words. Require subtraction of areas or equivalent decomposition.
+M8 Infer the missing score in an archery series from a stated mean and the other scores. Require sum and count.
+S1 Identify a confound and select a controlled comparison for simulated moss growth under two humidity levels with light initially varying too.
+S2 Interpret simulated pond oxygen readings before and after aeration against an untreated pond. Ask difference of changes with units.
+S3 Select the conclusion supported by simulated replicated germination counts at two salinities. Account for different sample sizes, avoid causal overreach.
+S4 Predict a model cart's travel distance from a simulated speed and time record with two successive constant speeds. Combine both intervals.
+S5 Use a supplied simple dominant inheritance rule and two parental genotypes in fictional beetles to predict recessive phenotype probability.
+S6 Compare insulating materials using repeated simulated cooling trials. Identify greatest average temperature drop despite a conflicting single trial.
+S7 Infer food web consequences from supplied links in a fictional marsh and a stated single change. Require a two-link chain under explicit assumptions.
+S8 Evaluate a simulated claim about filter performance using input and output particle counts for unequal starting loads. Compare removal fractions.
+L1 Infer a narrator's changing attitude from an original short passage about closing a repair shop. Require contrasting details.
+L2 Choose evidence best supporting a stated claim in a short argument about extending laundromat hours. Distinguish relevance from topic.
+L3 Select the transition expressing the logical relationship between two sentences in a neighborhood seed exchange notice. Avoid synonymous alternatives.
+L4 Resolve ambiguous pronoun reference in a short stage crew memo using an explicit intended meaning. Preserve meaning and grammar.
+L5 Infer a word's contextual meaning from an original paragraph about restoring a clock. Use competing senses of the same word.
+L6 Compare two short original letters on evening freight deliveries. Find shared ground using evidence from both.
+L7 Revise a dangling introductory modifier in a report on inspecting a footbridge. Preserve intended actor and action.
+L8 Identify how a paragraph about an abandoned cinema supports the purpose of an original two-paragraph appeal.
+H1 Apply two eligibility conditions from a fictional city charter to council candidates. Require both rules.
+H2 Interpret change in turnout rates using voter counts and eligible populations for two fictional county elections. Ask percentage-point change.
+H3 Compare two fictional primary accounts of a dock strike. Identify a corroborated detail using both sources.
+H4 Identify a limitation of a fictional developer's pamphlet as evidence for the effects of a proposed rail stop. Use source purpose and claim.
+H5 Calculate opportunity cost from a fictional parks budget with mutually exclusive proposals. Identify highest valued forgone alternative under explicit priorities.
+H6 Apply a supplied fictional checks-and-balances procedure to a veto and recorded override vote. Use the correct threshold base.
+H7 Distinguish sequence from causation using a fictional timeline of migration, rent and factory openings. Require chronology and limits of evidence.
+H8 Compare population densities of two fictional districts using areas and populations. Ask exact difference per square mile.

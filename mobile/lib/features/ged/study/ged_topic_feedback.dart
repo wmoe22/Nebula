@@ -3,12 +3,14 @@ part of '../ged_app.dart';
 class _GedTopicFeedbackPage extends StatelessWidget {
   const _GedTopicFeedbackPage({
     required this.set,
+    required this.onStart,
     required this.topic,
     required this.progress,
     required this.onSkillCheck,
   });
 
   final GedSet set;
+  final VoidCallback onStart;
   final String topic;
   final _StartSkillCheck onSkillCheck;
   final GedProgress progress;
@@ -40,7 +42,7 @@ class _GedTopicFeedbackPage extends StatelessWidget {
             GedSessionAnswer(
               questionId: question.id,
               response: response,
-              outcome: question.solution.assess(response),
+              outcome: progress.outcomeFor(question),
               time: null,
             ),
       ];
@@ -62,7 +64,7 @@ class _GedTopicFeedbackPage extends StatelessWidget {
               '${MaterialLocalizations.of(context).formatShortDate(source.completedAt.toLocal())}';
 
     return Scaffold(
-      appBar: AppBar(title: Text(topic)),
+      appBar: AppBar(title: Text(gedTopicLabel(topic))),
       body: SafeArea(
         bottom: false,
         child: _PageWidth(
@@ -167,7 +169,7 @@ class _GedTopicFeedbackPage extends StatelessWidget {
             child: SizedBox(
               width: double.infinity,
               child: FilledButton(
-                onPressed: () => Navigator.of(context).pop(true),
+                onPressed: onStart,
                 child: Text(l10n._gedCopy('Start practice', 'စလေ့ကျင့်မည်')),
               ),
             ),

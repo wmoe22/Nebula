@@ -1,0 +1,366 @@
+[
+  {
+    "id": "ged.math.ur01.c1",
+    "subject": "math",
+    "skill": "unit-rates",
+    "variantGroup": "ged.math.ur01.keys",
+    "passageGroup": null,
+    "passage": null,
+    "figure": null,
+    "difficulty": "easy",
+    "format": "choice",
+    "expectedSeconds": 60,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "GPT-6.2 Sol (medium)",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "A hardware store charges $27 to make 6 copies of a key. Each copy costs the same. How much does the store charge per copy?",
+    "choices": [
+      "$3.00",
+      "$4.50",
+      "$4.30",
+      "$5.00"
+    ],
+    "solution": {
+      "answer": "$4.50",
+      "explanation": "To find dollars per copy, divide the total cost by the number of copies. $27 ÷ 6 = $4.50 per copy."
+    }
+  },
+  {
+    "id": "ged.math.ur01.c2",
+    "subject": "math",
+    "skill": "unit-rates",
+    "variantGroup": "ged.math.ur01.seedling-trays",
+    "passageGroup": null,
+    "passage": null,
+    "figure": null,
+    "difficulty": "easy",
+    "format": "short",
+    "expectedSeconds": 60,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "GPT-6.2 Sol (medium)",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "A greenhouse worker plants 126 seeds and puts the same number in each of 9 seedling trays. How many seeds does the worker put in each tray? Enter a whole number.",
+    "choices": [],
+    "solution": {
+      "answer": "14",
+      "explanation": "To find seeds per tray, divide the total number of seeds by the number of trays. 126 ÷ 9 = 14 seeds per tray.",
+      "accepted": [
+        "14",
+        "14.0",
+        "14 seeds",
+        "14 seeds per tray"
+      ]
+    }
+  },
+  {
+    "id": "ged.math.ur01.c3",
+    "subject": "math",
+    "skill": "unit-rates",
+    "variantGroup": "ged.math.ur01.trail-resurfacing",
+    "passageGroup": null,
+    "passage": null,
+    "figure": null,
+    "difficulty": "medium",
+    "format": "choice",
+    "expectedSeconds": 90,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "GPT-6.2 Sol (medium)",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "A trail crew records the distance it resurfaced and the time it worked on each section.\n\nSection | Meters | Hours\nCreek | 120 | 8\nRidge | 108 | 6\nGrove | 99 | 9\n\nOn the Ridge section, how many meters did the crew resurface per hour?",
+    "choices": [
+      "13.5 meters per hour",
+      "15.0 meters per hour",
+      "14.2 meters per hour",
+      "18.0 meters per hour"
+    ],
+    "solution": {
+      "answer": "18.0 meters per hour",
+      "explanation": "Use the Ridge row, which gives 108 meters and 6 hours. Divide meters by hours to get 108 ÷ 6 = 18 meters per hour."
+    }
+  },
+  {
+    "id": "ged.math.ur01.c4",
+    "subject": "math",
+    "skill": "unit-rates",
+    "variantGroup": "ged.math.ur01.aquarium-testing",
+    "passageGroup": null,
+    "passage": null,
+    "figure": null,
+    "difficulty": "medium",
+    "format": "short",
+    "expectedSeconds": 90,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "GPT-6.2 Sol (medium)",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "An aquarium holds 96 liters of water. For a water quality test, a technician takes a 240-milliliter sample from the aquarium. The test kit has 12 tubes, and the technician divides the entire sample equally among 8 of them. How many milliliters of water are in each filled tube? Enter a whole number.",
+    "choices": [],
+    "solution": {
+      "answer": "30",
+      "explanation": "Use the 240 milliliters in the sample and the 8 tubes that receive water. Divide the sample volume by the number of filled tubes. 240 ÷ 8 = 30 milliliters per tube.",
+      "accepted": [
+        "30",
+        "30.0",
+        "30 mL",
+        "30 milliliters",
+        "30 mL per tube",
+        "30 milliliters per tube"
+      ]
+    }
+  },
+  {
+    "id": "ged.math.ur01.p1",
+    "subject": "math",
+    "skill": "unit-rates",
+    "variantGroup": "ged.math.ur01.pottery-firing",
+    "passageGroup": null,
+    "passage": null,
+    "figure": null,
+    "difficulty": "easy",
+    "format": "choice",
+    "expectedSeconds": 60,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "GPT-6.2 Sol (medium)",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "A potter compares two kilns that take the same time to fire a batch. Kiln A uses 3.6 kilowatt-hours of electricity per hour. Kiln B uses 4.2 kilowatt-hours of electricity per hour. Which kiln uses less electricity per hour, and what is its rate?",
+    "choices": [
+      "Kiln A at 3.6 kilowatt-hours per hour",
+      "Kiln B at 4.2 kilowatt-hours per hour",
+      "Kiln B at 3.6 kilowatt-hours per hour",
+      "Kiln A at 4.2 kilowatt-hours per hour"
+    ],
+    "solution": {
+      "answer": "Kiln A at 3.6 kilowatt-hours per hour",
+      "explanation": "Both rates measure kilowatt-hours used per one hour. Since 3.6 is less than 4.2, choose Kiln A."
+    }
+  },
+  {
+    "id": "ged.math.ur01.p2",
+    "subject": "math",
+    "skill": "unit-rates",
+    "variantGroup": "ged.math.ur01.film-digitization",
+    "passageGroup": null,
+    "passage": null,
+    "figure": null,
+    "difficulty": "medium",
+    "format": "choice",
+    "expectedSeconds": 90,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "GPT-6.2 Sol (medium)",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "Studio A digitizes 360 feet of film per hour. Studio B digitizes 7 feet of film per minute. At these rates, which studio digitizes more film per minute, and how many more feet does it digitize in one minute?",
+    "choices": [
+      "Studio A digitizes 1 more foot per minute.",
+      "Studio A digitizes 353 more feet per minute.",
+      "Studio B digitizes 1 more foot per minute.",
+      "Studio B digitizes 60 more feet per minute."
+    ],
+    "solution": {
+      "answer": "Studio B digitizes 1 more foot per minute.",
+      "explanation": "An hour has 60 minutes. Divide 360 feet by 60 minutes to get 6 feet per minute for Studio A. Studio B digitizes 7 feet per minute, so it digitizes 7 − 6 = 1 more foot per minute."
+    }
+  },
+  {
+    "id": "ged.math.ur01.p3",
+    "subject": "math",
+    "skill": "unit-rates",
+    "variantGroup": "ged.math.ur01.insulation-rolls",
+    "passageGroup": null,
+    "passage": null,
+    "figure": null,
+    "difficulty": "medium",
+    "format": "choice",
+    "expectedSeconds": 90,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "GPT-6.2 Sol (medium)",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "A builder compares two rolls of insulation with the same width and thickness. Roll A costs $36 for 12 yards. Roll B costs $27 for 30 feet. There are 3 feet in 1 yard. Which roll costs less per yard, and what is its cost per yard?",
+    "choices": [
+      "Roll B at $0.90 per yard",
+      "Roll B at $2.70 per yard",
+      "Roll A at $3.00 per yard",
+      "Roll B at $0.30 per yard"
+    ],
+    "solution": {
+      "answer": "Roll B at $2.70 per yard",
+      "explanation": "Divide each price by the length in yards. Roll A costs $36 ÷ 12 = $3.00 per yard. Roll B is 30 ÷ 3 = 10 yards long, so it costs $27 ÷ 10 = $2.70 per yard. Roll B has the lower cost per yard."
+    }
+  },
+  {
+    "id": "ged.math.ur01.p4",
+    "subject": "math",
+    "skill": "unit-rates",
+    "variantGroup": "ged.math.ur01.ice-delivery",
+    "passageGroup": null,
+    "passage": null,
+    "figure": null,
+    "difficulty": "hard",
+    "format": "short",
+    "expectedSeconds": 120,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "GPT-6.2 Sol (medium)",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "A festival needs at least 150 pounds of ice from one supplier. Supplier A sells 40-pound bags for $16 each and charges a $16 delivery fee per order. Supplier B sells 30-pound bags for $15 each and charges a $6 delivery fee per order.\n\nFor each supplier, use the fewest whole bags that meet the festival's needs. What is the difference between the suppliers’ total delivered costs per pound of ice purchased? Give your answer in dollars per pound to the nearest cent.",
+    "choices": [],
+    "solution": {
+      "answer": "0.04",
+      "explanation": "Supplier A needs 4 bags because 3 bags weigh only 120 pounds. Four bags weigh 160 pounds and cost 4 × $16 + $16 = $80 with delivery. The delivered rate is $80 ÷ 160 = $0.50 per pound. Supplier B needs 5 bags, which weigh 150 pounds and cost 5 × $15 + $6 = $81 with delivery. The delivered rate is $81 ÷ 150 = $0.54 per pound. The difference is $0.54 − $0.50 = $0.04 per pound.",
+      "accepted": [
+        "0.04",
+        ".04",
+        "$0.04",
+        "0.04 dollars per pound",
+        "$0.04 per pound",
+        "$0.04/lb"
+      ]
+    }
+  },
+  {
+    "id": "ged.math.ur01.i1",
+    "subject": "math",
+    "skill": "unit-rates",
+    "variantGroup": "ged.math.ur01.audio-playback",
+    "passageGroup": null,
+    "passage": null,
+    "figure": null,
+    "difficulty": "easy",
+    "format": "choice",
+    "expectedSeconds": 60,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "GPT-6.2 Sol (medium)",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "An audio player plays 1.25 minutes of a recording per minute of listening. What does this rate mean?",
+    "choices": [
+      "In 1.25 minutes of listening, you hear 1 minute of the recording.",
+      "In 1 minute of listening, you hear 0.25 minute of the recording.",
+      "In 1 minute of listening, you hear 2.25 minutes of the recording.",
+      "In 1 minute of listening, you hear 1.25 minutes of the recording."
+    ],
+    "solution": {
+      "answer": "In 1 minute of listening, you hear 1.25 minutes of the recording.",
+      "explanation": "Minutes of the recording come first in the rate. For every 1 minute you listen at this setting, the player moves through 1.25 minutes of the recording."
+    }
+  },
+  {
+    "id": "ged.math.ur01.i2",
+    "subject": "math",
+    "skill": "unit-rates",
+    "variantGroup": "ged.math.ur01.rain-barrel",
+    "passageGroup": "ged.math.ur01.rain-barrel-graph",
+    "passage": null,
+    "figure": {
+      "file": "ur01-rain-barrel.png",
+      "description": "Line graph with Time (hours) on the horizontal axis, marked from 0 to 8 by 2, and Water collected (gallons) on the vertical axis, marked from 0 to 30 by 6. The straight line connects marked points at (0, 0), (2, 6), (4, 12), (6, 18), and (8, 24)."
+    },
+    "difficulty": "medium",
+    "format": "choice",
+    "expectedSeconds": 90,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "GPT-6.2 Sol (medium)",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "The graph shows the total amount of water a rain barrel collects during steady rain. How much water does the barrel collect per hour?",
+    "choices": [
+      "3 gallons per hour",
+      "6 gallons per hour",
+      "8 gallons per hour",
+      "24 gallons per hour"
+    ],
+    "solution": {
+      "answer": "3 gallons per hour",
+      "explanation": "The graph goes from 0 gallons at 0 hours to 12 gallons at 4 hours. Divide the increase in gallons by the elapsed hours. 12 ÷ 4 = 3 gallons per hour."
+    }
+  },
+  {
+    "id": "ged.math.ur01.i3",
+    "subject": "math",
+    "skill": "unit-rates",
+    "variantGroup": "ged.math.ur01.proofing-cabinet",
+    "passageGroup": null,
+    "passage": null,
+    "figure": null,
+    "difficulty": "medium",
+    "format": "short",
+    "expectedSeconds": 90,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "GPT-6.2 Sol (medium)",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "The temperature inside a bakery's proofing cabinet rises at a constant rate while it warms up. The table shows the temperature at different times.\n\nTime (min) | Temperature (°F)\n2 | 72\n6 | 78\n10 | 84\n14 | 90\n\nBy how many degrees Fahrenheit does the temperature rise per minute? Give your answer to the nearest tenth.",
+    "choices": [],
+    "solution": {
+      "answer": "1.5",
+      "explanation": "From minute 2 to minute 6, the temperature rises by 78 − 72 = 6°F in 6 − 2 = 4 minutes. Divide the temperature change by the time change. 6 ÷ 4 = 1.5°F per minute.",
+      "accepted": [
+        "1.5",
+        "1.50",
+        "1.5°F per minute",
+        "1.5 °F per minute",
+        "1.5 °F/min",
+        "1.5 degrees Fahrenheit per minute"
+      ]
+    }
+  },
+  {
+    "id": "ged.math.ur01.i4",
+    "subject": "math",
+    "skill": "unit-rates",
+    "variantGroup": "ged.math.ur01.transit-card",
+    "passageGroup": "ged.math.ur01.transit-card-graph",
+    "passage": null,
+    "figure": {
+      "file": "ur01-transit-card.png",
+      "description": "Line graph with Rides taken on the horizontal axis, marked from 0 to 8 by 2, and Card balance (dollars) on the vertical axis, marked from 0 to 32 by 4. The straight line connects marked points at (0, 28), (2, 23), (4, 18), (6, 13), and (8, 8)."
+    },
+    "difficulty": "hard",
+    "format": "choice",
+    "expectedSeconds": 120,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "GPT-6.2 Sol (medium)",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "The graph shows the balance on a prepaid transit card after several rides. Each ride costs the same fare. How does the card balance change per ride?",
+    "choices": [
+      "It decreases by $8.00 per ride.",
+      "It decreases by $5.00 per ride.",
+      "It decreases by $2.50 per ride.",
+      "It decreases by $3.50 per ride."
+    ],
+    "solution": {
+      "answer": "It decreases by $2.50 per ride.",
+      "explanation": "The balance changes from $28 before any rides to $8 after 8 rides. The change is $8 − $28 = −$20. Divide the balance change by the number of rides. −$20 ÷ 8 = −$2.50 per ride, so the balance decreases by $2.50 each ride."
+    }
+  }
+]

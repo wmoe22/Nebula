@@ -1,0 +1,20 @@
+{
+  "id": "",
+  "subject": "math",
+  "skill": "unit-rates",
+  "variantGroup": "",
+  "passageGroup": null,
+  "passage": null,
+  "figure": null,
+  "format": "choice",
+  "expectedSeconds": 120,
+  "placement": "practice",
+  "origin": "in-house",
+  "author": "",
+  "status": "draft",
+  "reviewer": null,
+  "independentAnswer": null,
+  "prompt": "",
+  "choices": [],
+  "solution": {"answer": "", "explanation": ""}
+}

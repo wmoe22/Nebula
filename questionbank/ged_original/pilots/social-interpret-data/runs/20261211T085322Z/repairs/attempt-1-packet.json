@@ -1,0 +1,18 @@
+[
+  {
+    "slot": "ID3",
+    "format": "choice",
+    "passage": "Stalls occupied on the first Saturday of each month, 2025 (fictional instructional data)\n\nMay — Cedar Market: 18 stalls; Moss Market: 34 stalls\nJune — Cedar Market: 23 stalls; Moss Market: 30 stalls\nJuly — Cedar Market: 28 stalls; Moss Market: 27 stalls",
+    "prompt": "How did the gap in occupied stalls between the markets change from May to July?",
+    "choices": [
+      "It narrowed from 16 stalls to 10 stalls, with Cedar Market moving ahead.",
+      "It narrowed from 7 stalls to 1 stall, with Cedar Market moving ahead.",
+      "It narrowed from 16 stalls to 1 stall, with Moss Market still ahead.",
+      "It narrowed from 16 stalls to 1 stall, with Cedar Market moving ahead."
+    ],
+    "tools": {
+      "calculator": "basic",
+      "formulaSheet": false
+    }
+  }
+]

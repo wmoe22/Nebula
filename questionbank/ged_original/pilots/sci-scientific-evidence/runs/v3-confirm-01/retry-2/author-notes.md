@@ -1,0 +1,7 @@
+# SE5B author notes
+
+- **Provenance and context.** Adapted from the in-house clarification draft for this run. The conveyor setup, workers’ explanations, and measurements are fictional. The context is a physical science study of motion and measurement.
+- **Revision.** The final question and choices compare differences between the two run totals. The initial rival explanations and video evidence are unchanged. The worked solution explains the accounting across runs using totals for arrivals, falls, and boxes still on the belt.
+- **Indispensable evidence.** The video’s one-hit-per-arrival observation is needed to translate the recorded hit change into an arrival change and rule out repeat counts. If that observation is omitted, repeat counts could explain one extra hit, leaving a rise of six arrivals, or two extra hits, leaving a rise of five arrivals. The fall figures are needed to compare the changes. If those figures are omitted, either five or seven fewer falls would fit the other facts.
+- **Shortest route.** Use one hit per arrival to get a rise of seven arrivals from 35 − 28. Compare that with the drop of five falls from 8 − 3. The first choice gives both comparisons.
+- **Distractors.** The second choice accepts the video’s counting check and equates the two changes. The third credits repeat counts and equates the changes. The fourth credits repeat counts while accepting that the drop in falls is smaller.

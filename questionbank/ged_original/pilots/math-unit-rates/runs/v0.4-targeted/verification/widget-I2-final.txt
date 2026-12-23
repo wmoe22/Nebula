@@ -1,0 +1,6 @@
+00:00 +0: loading targeted_test.dart --plain-name 'I2 at 320 logical pixels'
+00:00 +0: I2 at 320 logical pixels
+I2 graph bounds Size(239.0, 215.1)
+I2 rendering, description expansion and correct-answer submission passed.
+I2 existing Flutter ListTile ink diagnostics: 8.
+00:01 +1: All tests passed!

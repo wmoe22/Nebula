@@ -1,0 +1,1290 @@
+[
+  {
+    "slot": "NO1",
+    "catalog": [
+      {
+        "subject": "math",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.math.fixture-diagnostic",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "math-fixture-diagnostic",
+            "difficulty": "easy",
+            "topic": "Rates and percentages",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.math.number-operations.freight-lift-levels",
+            "skill": "number-operations",
+            "format": "choice",
+            "prompt": "A freight lift displays negative level numbers below street level and positive level numbers above it. The lift makes stops at levels −3, 5, and −12. Which list puts the stops in order from lowest to highest?",
+            "expectedSeconds": 60,
+            "variantGroup": "number-operations.freight-lift-levels",
+            "difficulty": "easy",
+            "topic": "Number operations",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "−12, −3, 5",
+              "explanation": "Level −12 is 12 levels below street level, so it is lower than level −3. Level 5 is above street level. From lowest to highest, the order is −12, −3, 5."
+            },
+            "number": 2,
+            "choices": [
+              "−3, 5, −12",
+              "−3, −12, 5",
+              "5, −3, −12",
+              "−12, −3, 5"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "languageArts",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.languagearts.fixture-diagnostic",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "languagearts-fixture-diagnostic",
+            "difficulty": "easy",
+            "topic": "Reading comprehension",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.languagearts.fixture-practice",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "languagearts-fixture-practice",
+            "difficulty": "easy",
+            "topic": "Reading comprehension",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "science",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.science.fixture-diagnostic",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "science-fixture-diagnostic",
+            "difficulty": "easy",
+            "topic": "Experiments and data",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.science.fixture-practice",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "science-fixture-practice",
+            "difficulty": "easy",
+            "topic": "Experiments and data",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "socialStudies",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.socialstudies.fixture-diagnostic",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "socialstudies-fixture-diagnostic",
+            "difficulty": "easy",
+            "topic": "Historical sources",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.socialstudies.fixture-practice",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "socialstudies-fixture-practice",
+            "difficulty": "easy",
+            "topic": "Historical sources",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      }
+    ],
+    "id": "ged.math.number-operations.freight-lift-levels",
+    "subject": "math",
+    "format": "choice",
+    "prompt": "A freight lift displays negative level numbers below street level and positive level numbers above it. The lift makes stops at levels −3, 5, and −12. Which list puts the stops in order from lowest to highest?",
+    "passage": null,
+    "choices": [
+      "−3, 5, −12",
+      "−3, −12, 5",
+      "5, −3, −12",
+      "−12, −3, 5"
+    ],
+    "entry": "−12, −3, 5",
+    "asset": null,
+    "figurePath": null,
+    "description": null,
+    "explanation": "Level −12 is 12 levels below street level, so it is lower than level −3. Level 5 is above street level. From lowest to highest, the order is −12, −3, 5.",
+    "probes": {}
+  },
+  {
+    "slot": "NO2",
+    "catalog": [
+      {
+        "subject": "math",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.math.fixture-diagnostic",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "math-fixture-diagnostic",
+            "difficulty": "easy",
+            "topic": "Rates and percentages",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.math.number-operations.rain-barrel-water-used",
+            "skill": "number-operations",
+            "format": "short",
+            "prompt": "A rain barrel held 18.5 liters of water. A gardener used 6.2 liters. How many liters are left in the barrel? Enter the number only.",
+            "expectedSeconds": 60,
+            "variantGroup": "number-operations.rain-barrel-water-used",
+            "difficulty": "easy",
+            "topic": "Number operations",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "12.3",
+              "explanation": "Subtract the liters used from the starting amount. Line up the decimal points to subtract tenths from tenths. 18.5 − 6.2 = 12.3 liters.",
+              "accepted": [
+                "12.3"
+              ]
+            },
+            "number": 2
+          }
+        ]
+      },
+      {
+        "subject": "languageArts",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.languagearts.fixture-diagnostic",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "languagearts-fixture-diagnostic",
+            "difficulty": "easy",
+            "topic": "Reading comprehension",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.languagearts.fixture-practice",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "languagearts-fixture-practice",
+            "difficulty": "easy",
+            "topic": "Reading comprehension",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "science",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.science.fixture-diagnostic",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "science-fixture-diagnostic",
+            "difficulty": "easy",
+            "topic": "Experiments and data",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.science.fixture-practice",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "science-fixture-practice",
+            "difficulty": "easy",
+            "topic": "Experiments and data",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "socialStudies",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.socialstudies.fixture-diagnostic",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "socialstudies-fixture-diagnostic",
+            "difficulty": "easy",
+            "topic": "Historical sources",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.socialstudies.fixture-practice",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "socialstudies-fixture-practice",
+            "difficulty": "easy",
+            "topic": "Historical sources",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      }
+    ],
+    "id": "ged.math.number-operations.rain-barrel-water-used",
+    "subject": "math",
+    "format": "short",
+    "prompt": "A rain barrel held 18.5 liters of water. A gardener used 6.2 liters. How many liters are left in the barrel? Enter the number only.",
+    "passage": null,
+    "choices": [],
+    "entry": "12.30",
+    "asset": null,
+    "figurePath": null,
+    "description": null,
+    "explanation": "Subtract the liters used from the starting amount. Line up the decimal points to subtract tenths from tenths. 18.5 − 6.2 = 12.3 liters.",
+    "probes": {
+      "12.3": "correct",
+      "12.30": "correct",
+      "13.3": "incorrect"
+    }
+  },
+  {
+    "slot": "NO3",
+    "catalog": [
+      {
+        "subject": "math",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.math.fixture-diagnostic",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "math-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Rates and percentages",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.math.number-operations.clay-sample-weight-window",
+            "skill": "number-operations",
+            "format": "choice",
+            "prompt": "A clay sample must weigh more than 3/8 kilogram and less than 2/5 kilogram. Which sample meets both requirements?",
+            "expectedSeconds": 90,
+            "variantGroup": "number-operations.clay-sample-weight-window",
+            "difficulty": "medium",
+            "topic": "Number operations",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "0.38 kilogram",
+              "explanation": "Convert the limits to decimals. Since 3/8 = 375/1,000 = 0.375 and 2/5 = 4/10 = 0.4, the sample must weigh more than 0.375 kilogram and less than 0.4 kilogram. Only 0.38 kilogram fits. A sample weighing 0.40 kilogram is exactly at the upper limit."
+            },
+            "number": 2,
+            "choices": [
+              "0.35 kilogram",
+              "0.40 kilogram",
+              "0.38 kilogram",
+              "0.48 kilogram"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "languageArts",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.languagearts.fixture-diagnostic",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "languagearts-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Reading comprehension",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.languagearts.fixture-practice",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "languagearts-fixture-practice",
+            "difficulty": "medium",
+            "topic": "Reading comprehension",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "science",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.science.fixture-diagnostic",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "science-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Experiments and data",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.science.fixture-practice",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "science-fixture-practice",
+            "difficulty": "medium",
+            "topic": "Experiments and data",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "socialStudies",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.socialstudies.fixture-diagnostic",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "socialstudies-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Historical sources",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.socialstudies.fixture-practice",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "socialstudies-fixture-practice",
+            "difficulty": "medium",
+            "topic": "Historical sources",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      }
+    ],
+    "id": "ged.math.number-operations.clay-sample-weight-window",
+    "subject": "math",
+    "format": "choice",
+    "prompt": "A clay sample must weigh more than 3/8 kilogram and less than 2/5 kilogram. Which sample meets both requirements?",
+    "passage": null,
+    "choices": [
+      "0.35 kilogram",
+      "0.40 kilogram",
+      "0.38 kilogram",
+      "0.48 kilogram"
+    ],
+    "entry": "0.38 kilogram",
+    "asset": null,
+    "figurePath": null,
+    "description": null,
+    "explanation": "Convert the limits to decimals. Since 3/8 = 375/1,000 = 0.375 and 2/5 = 4/10 = 0.4, the sample must weigh more than 0.375 kilogram and less than 0.4 kilogram. Only 0.38 kilogram fits. A sample weighing 0.40 kilogram is exactly at the upper limit.",
+    "probes": {}
+  },
+  {
+    "slot": "NO4",
+    "catalog": [
+      {
+        "subject": "math",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.math.fixture-diagnostic",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "math-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Rates and percentages",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.math.number-operations.ribbon-length-remaining",
+            "skill": "number-operations",
+            "format": "short",
+            "prompt": "A roll holds 2 1/8 meters of ribbon. Maya cuts off 3/4 meter. How many meters of ribbon remain? Enter the exact amount as a decimal, without units.",
+            "expectedSeconds": 90,
+            "variantGroup": "number-operations.ribbon-length-remaining",
+            "difficulty": "medium",
+            "topic": "Number operations",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "1.375",
+              "explanation": "Write 3/4 as 6/8. Regroup 2 1/8 as 1 9/8, then subtract 6/8 to get 1 3/8 meters. Since 3/8 = 0.375, the exact decimal amount is 1.375 meters.",
+              "accepted": [
+                "1.375"
+              ]
+            },
+            "number": 2
+          }
+        ]
+      },
+      {
+        "subject": "languageArts",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.languagearts.fixture-diagnostic",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "languagearts-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Reading comprehension",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.languagearts.fixture-practice",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "languagearts-fixture-practice",
+            "difficulty": "medium",
+            "topic": "Reading comprehension",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "science",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.science.fixture-diagnostic",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "science-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Experiments and data",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.science.fixture-practice",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "science-fixture-practice",
+            "difficulty": "medium",
+            "topic": "Experiments and data",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "socialStudies",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.socialstudies.fixture-diagnostic",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "socialstudies-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Historical sources",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.socialstudies.fixture-practice",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "socialstudies-fixture-practice",
+            "difficulty": "medium",
+            "topic": "Historical sources",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      }
+    ],
+    "id": "ged.math.number-operations.ribbon-length-remaining",
+    "subject": "math",
+    "format": "short",
+    "prompt": "A roll holds 2 1/8 meters of ribbon. Maya cuts off 3/4 meter. How many meters of ribbon remain? Enter the exact amount as a decimal, without units.",
+    "passage": null,
+    "choices": [],
+    "entry": "1.3750",
+    "asset": null,
+    "figurePath": null,
+    "description": null,
+    "explanation": "Write 3/4 as 6/8. Regroup 2 1/8 as 1 9/8, then subtract 6/8 to get 1 3/8 meters. Since 3/8 = 0.375, the exact decimal amount is 1.375 meters.",
+    "probes": {
+      "1.375": "correct",
+      "1.3750": "correct",
+      "2.375": "incorrect"
+    }
+  },
+  {
+    "slot": "NO5",
+    "catalog": [
+      {
+        "subject": "math",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.math.fixture-diagnostic",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "math-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Rates and percentages",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.math.number-operations.bike-tune-up-member-price",
+            "skill": "number-operations",
+            "format": "choice",
+            "prompt": "A bike shop charges $18.50 for a tune-up and $6.25 for a bike light. Members get $4.75 off a tune-up. Sam is a member and buys only a tune-up. Which calculation shows how much Sam pays?",
+            "expectedSeconds": 90,
+            "variantGroup": "number-operations.bike-tune-up-member-price",
+            "difficulty": "medium",
+            "topic": "Number operations",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "$18.50 − $4.75 = $13.75",
+              "explanation": "Sam pays for the tune-up, so start with $18.50. The member discount reduces that price by $4.75. Subtract to get $13.75. Sam does not buy the light, so its price does not enter the calculation."
+            },
+            "number": 2,
+            "choices": [
+              "$18.50 − $4.75 = $13.75",
+              "$18.50 + $4.75 = $23.25",
+              "$18.50 − $6.25 = $12.25",
+              "$18.50 + $6.25 − $4.75 = $20.00"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "languageArts",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.languagearts.fixture-diagnostic",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "languagearts-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Reading comprehension",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.languagearts.fixture-practice",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "languagearts-fixture-practice",
+            "difficulty": "medium",
+            "topic": "Reading comprehension",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "science",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.science.fixture-diagnostic",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "science-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Experiments and data",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.science.fixture-practice",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "science-fixture-practice",
+            "difficulty": "medium",
+            "topic": "Experiments and data",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "socialStudies",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.socialstudies.fixture-diagnostic",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "socialstudies-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Historical sources",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.socialstudies.fixture-practice",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "socialstudies-fixture-practice",
+            "difficulty": "medium",
+            "topic": "Historical sources",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      }
+    ],
+    "id": "ged.math.number-operations.bike-tune-up-member-price",
+    "subject": "math",
+    "format": "choice",
+    "prompt": "A bike shop charges $18.50 for a tune-up and $6.25 for a bike light. Members get $4.75 off a tune-up. Sam is a member and buys only a tune-up. Which calculation shows how much Sam pays?",
+    "passage": null,
+    "choices": [
+      "$18.50 − $4.75 = $13.75",
+      "$18.50 + $4.75 = $23.25",
+      "$18.50 − $6.25 = $12.25",
+      "$18.50 + $6.25 − $4.75 = $20.00"
+    ],
+    "entry": "$18.50 − $4.75 = $13.75",
+    "asset": null,
+    "figurePath": null,
+    "description": null,
+    "explanation": "Sam pays for the tune-up, so start with $18.50. The member discount reduces that price by $4.75. Subtract to get $13.75. Sam does not buy the light, so its price does not enter the calculation.",
+    "probes": {}
+  },
+  {
+    "slot": "NO6",
+    "catalog": [
+      {
+        "subject": "math",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.math.fixture-diagnostic",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 120,
+            "variantGroup": "math-fixture-diagnostic",
+            "difficulty": "hard",
+            "topic": "Rates and percentages",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.math.number-operations.bakery-flour-full-bags",
+            "skill": "number-operations",
+            "format": "choice",
+            "prompt": "A bakery starts with 8.5 kilograms of flour, uses 2 3/4 kilograms, then receives 1.5 kilograms. It must keep at least 2.5 kilograms for later. The bakery packs any extra flour into bags that each hold 0.75 kilogram. What is the greatest number of full bags it can pack?",
+            "expectedSeconds": 120,
+            "variantGroup": "number-operations.bakery-flour-full-bags",
+            "difficulty": "hard",
+            "topic": "Number operations",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "6 bags",
+              "explanation": "After using 2.75 kilograms and receiving 1.5 kilograms, the bakery has 8.5 − 2.75 + 1.5 = 7.25 kilograms. Set aside 2.5 kilograms, leaving 4.75 kilograms for bags. Six bags use 4.5 kilograms, while seven bags would need 5.25 kilograms. The bakery can fill at most 6 bags."
+            },
+            "number": 2,
+            "choices": [
+              "4 bags",
+              "6 bags",
+              "7 bags",
+              "9 bags"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "languageArts",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.languagearts.fixture-diagnostic",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 120,
+            "variantGroup": "languagearts-fixture-diagnostic",
+            "difficulty": "hard",
+            "topic": "Reading comprehension",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.languagearts.fixture-practice",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 120,
+            "variantGroup": "languagearts-fixture-practice",
+            "difficulty": "hard",
+            "topic": "Reading comprehension",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "science",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.science.fixture-diagnostic",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 120,
+            "variantGroup": "science-fixture-diagnostic",
+            "difficulty": "hard",
+            "topic": "Experiments and data",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.science.fixture-practice",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 120,
+            "variantGroup": "science-fixture-practice",
+            "difficulty": "hard",
+            "topic": "Experiments and data",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "socialStudies",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.socialstudies.fixture-diagnostic",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 120,
+            "variantGroup": "socialstudies-fixture-diagnostic",
+            "difficulty": "hard",
+            "topic": "Historical sources",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.socialstudies.fixture-practice",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 120,
+            "variantGroup": "socialstudies-fixture-practice",
+            "difficulty": "hard",
+            "topic": "Historical sources",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      }
+    ],
+    "id": "ged.math.number-operations.bakery-flour-full-bags",
+    "subject": "math",
+    "format": "choice",
+    "prompt": "A bakery starts with 8.5 kilograms of flour, uses 2 3/4 kilograms, then receives 1.5 kilograms. It must keep at least 2.5 kilograms for later. The bakery packs any extra flour into bags that each hold 0.75 kilogram. What is the greatest number of full bags it can pack?",
+    "passage": null,
+    "choices": [
+      "4 bags",
+      "6 bags",
+      "7 bags",
+      "9 bags"
+    ],
+    "entry": "6 bags",
+    "asset": null,
+    "figurePath": null,
+    "description": null,
+    "explanation": "After using 2.75 kilograms and receiving 1.5 kilograms, the bakery has 8.5 − 2.75 + 1.5 = 7.25 kilograms. Set aside 2.5 kilograms, leaving 4.75 kilograms for bags. Six bags use 4.5 kilograms, while seven bags would need 5.25 kilograms. The bakery can fill at most 6 bags.",
+    "probes": {}
+  }
+]

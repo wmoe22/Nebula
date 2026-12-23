@@ -1,0 +1,50 @@
+{
+  "reviewer": "OpenAI Codex, independent reviewer",
+  "model": "GPT-6.2 Sol",
+  "settings": {
+    "reasoningEffort": "medium",
+    "sampling": "Inherited, exact values unavailable",
+    "calculator": "basic allowed",
+    "formulaSheet": false
+  },
+  "started_at": "2026-12-11T08:55:15Z",
+  "completed_at": "2026-12-11T08:55:41Z",
+  "solves": [
+    {
+      "slot": "ID1",
+      "response": "360",
+      "difficulty": "easy",
+      "calculation": "The row for 30 centimeters gives 360 lux."
+    },
+    {
+      "slot": "ID2",
+      "response": "45 grams",
+      "difficulty": "easy",
+      "calculation": "Bin B's bar ends halfway between the 40 and 50 gridlines on the grams axis, or 45 grams. The accessible description gives the same value."
+    },
+    {
+      "slot": "ID3",
+      "response": "Tray P had more water at minute 5, the same amount at minute 10, and less at minute 15.",
+      "difficulty": "medium",
+      "calculation": "Compare the readings at each time: 26 > 22, 19 = 19, and 12 < 15."
+    },
+    {
+      "slot": "ID4",
+      "response": "3.7",
+      "difficulty": "medium",
+      "calculation": "Subtract the later (lower) value from the earlier one to get −2.46 − (−6.12) = 3.66 °C. Round the positive amount lower to 3.7 °C."
+    },
+    {
+      "slot": "ID5",
+      "response": "The sunny spot was warmer at all three readings, with the largest measured difference at 2 p.m.",
+      "difficulty": "medium",
+      "calculation": "Sunny minus shaded yields 8 °C at noon, 10 °C at 2 p.m., and 4 °C at 4 p.m. The single afternoon leaves other days and cause untested."
+    },
+    {
+      "slot": "ID6",
+      "response": "Only Material B meets the limit for all four tested loads. Loads above 4 kilograms would require further testing.",
+      "difficulty": "medium",
+      "calculation": "At the 4 kg load, A needs 30 N, so the maximum-load point alone rules it out. The graph puts every B point at or below the 25 N gridline. The flat final segment gives no observations past 4 kg."
+    }
+  ]
+}

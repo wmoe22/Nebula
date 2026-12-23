@@ -1,11 +1,15 @@
-# JLPT N5 Prep (Burmese)
+# Nebula GED Prep
 
-Offline-first JLPT N5 exam-prep product for Burmese speakers.
+[Project map](docs/PROJECT_STRUCTURE.md) · [Setup](docs/development/SETUP.md) · [Commands](docs/development/COMMANDS.md) · [GED data workflow](docs/development/DATA_PIPELINE.md)
 
-## Monorepo Layout
+For product context see the [GED product plan](docs/product/GED_PREP_PRODUCT_PLAN.md), [project review](docs/reviews/PROJECT_REVIEW.md) and [improvement history](improve/README.md).
 
-- `/mobile` - Flutter app (Android first, iOS compatible)
-- `/backend` - Python 3.12 + FastAPI API
-- `/web` - Next.js (App Router + Tailwind) landing page and admin site
-- `/supabase` - Postgres migrations, RLS policies, and seed data
-# Nebula
+- [Mobile](mobile/) contains the Flutter app. The default entry point opens GED Prep.
+- [Backend](backend/) provides the FastAPI services.
+- [Web](web/) contains the Next.js site and admin workspace.
+- [Supabase](supabase/) contains database migrations and seed data.
+- [Question bank](questionbank/ged_original/README.md) documents original GED items and practice bundles.
+
+The private source library lives locally under `keep/library/`. Do not publish the source books or chapter exports.
+
+The [JLPT archive](archive/README.md) preserves the earlier curriculum, test sets, tools and planning files. The shared application still supports JLPT.

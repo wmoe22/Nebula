@@ -1,0 +1,36 @@
+[
+  {
+    "slot": "SA4",
+    "format": "choice",
+    "passage": "Garnett Street Library · Board meeting minutes · May 28, 1937 (fictional)\n\nDuring a trial last month, the reading room stayed open on Tuesday evenings. A few visitors at the first evening session said they had never used the room before. Several people whose cards were already on file also signed in at evening sessions. Most evening visitors asked about their schedules said Tuesday evenings were easier for them. In a comparison with the prior three months of daytime sign-ins, more than half of the names on the evening sheets did not appear in the daytime records.",
+    "prompt": "Which detail best supports the board’s inference that the trial brought in a substantial share of visitors from outside the room’s usual daytime audience?",
+    "choices": [
+      "A few people at the first evening session said it was their first visit to the room.",
+      "Several evening visitors already had cards on file at the library.",
+      "Most evening visitors asked about their schedules said Tuesday evenings were easier.",
+      "More than half of the evening visitors had no sign-ins in the prior daytime records."
+    ],
+    "tools": {
+      "calculator": false,
+      "formulaSheet": false,
+      "scratchPaper": true
+    }
+  },
+  {
+    "slot": "SA6",
+    "format": "choice",
+    "passage": "Source A · Cannery payroll clerk Ida Venn’s letter to her sister · March 8, 1912 (fictional)\nThe March 1 rule said workers were to sign in when they began setting up. I checked time sheets in packing and labeling on Tuesday and Thursday. Both days, I saw workers in packing sign in as they began stacking trays. In labeling, the sheets went around after workers had set out the jars.\n\nSource B · Cannery inspector’s report to the owners · March 11, 1912 (fictional)\nI reviewed the foremen’s first-week summaries from all four departments. Packing and labeling both checked the box labeled “New sign-in rule in use.” Each summary also listed the crew’s total hours that week.",
+    "prompt": "A historian is comparing how packing and labeling implemented the sign-in rule in its first week. Which source is more useful, and why?",
+    "choices": [
+      "The letter, because it describes when each crew signed in, even though the clerk observed only two days.",
+      "The report, because it records the foremen’s compliance claims across all four departments for the full week.",
+      "The letter, because the clerk’s two days of observations establish how each crew signed in for the entire week.",
+      "The report, because the crews’ total hours reveal when workers signed in relative to setup."
+    ],
+    "tools": {
+      "calculator": false,
+      "formulaSheet": false,
+      "scratchPaper": true
+    }
+  }
+]

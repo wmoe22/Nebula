@@ -1,0 +1,282 @@
+[
+  {
+    "slot": "C1",
+    "itemId": "ged.math.ur01.c1",
+    "variantGroup": "ged.math.ur01.keys",
+    "blindSolve": [
+      "$4.50",
+      "27 dollars ÷ 6 copies."
+    ],
+    "timedSolve": "pending",
+    "rules": {
+      "skill": "pass",
+      "correctness": "pass",
+      "answerDesign": "fail",
+      "stimulusFormat": "pass",
+      "explanation": "pass",
+      "originality": "pass"
+    },
+    "validated": true,
+    "accepted": false,
+    "critical": false,
+    "finding": "Correct division and parallel money choices. Two wrong choices depend on handling the same remainder, and $5.00 relies on rounding to an unstated whole-dollar precision. Replace the weak alternatives with separate rate mistakes.",
+    "causes": [
+      "diagnostic-options"
+    ]
+  },
+  {
+    "slot": "C2",
+    "itemId": "ged.math.ur01.c2",
+    "variantGroup": "ged.math.ur01.seedling-trays",
+    "blindSolve": [
+      "14",
+      "126 seeds ÷ 9 trays."
+    ],
+    "timedSolve": "pending",
+    "rules": {
+      "skill": "pass",
+      "correctness": "pass",
+      "answerDesign": "pass",
+      "stimulusFormat": "pass",
+      "explanation": "pass",
+      "originality": "pass"
+    },
+    "validated": true,
+    "accepted": true,
+    "critical": false,
+    "finding": "Clear equal allocation, whole-number input and worked seeds-per-tray result.",
+    "causes": []
+  },
+  {
+    "slot": "C3",
+    "itemId": "ged.math.ur01.c3",
+    "variantGroup": "ged.math.ur01.trail-resurfacing",
+    "blindSolve": [
+      "18.0 meters per hour",
+      "Ridge row supplies 108 m and 6 h. Divide 108 by 6."
+    ],
+    "timedSolve": "pending",
+    "rules": {
+      "skill": "pass",
+      "correctness": "pass",
+      "answerDesign": "pass",
+      "stimulusFormat": "pass",
+      "explanation": "pass",
+      "originality": "pass"
+    },
+    "validated": true,
+    "accepted": true,
+    "critical": false,
+    "finding": "Correct row selection and rate. Wrong-row, mixed-row and pooled-rate choices calculate as documented. Labeled text rows remain readable.",
+    "causes": []
+  },
+  {
+    "slot": "C4",
+    "itemId": "ged.math.ur01.c4",
+    "variantGroup": "ged.math.ur01.aquarium-testing",
+    "blindSolve": [
+      "30",
+      "Only 240 mL and 8 filled tubes enter the calculation. 240 ÷ 8."
+    ],
+    "timedSolve": "pending",
+    "rules": {
+      "skill": "pass",
+      "correctness": "pass",
+      "answerDesign": "pass",
+      "stimulusFormat": "pass",
+      "explanation": "pass",
+      "originality": "pass"
+    },
+    "validated": true,
+    "accepted": true,
+    "critical": false,
+    "finding": "Sample volume and filled tube count are clearly distinguished from capacity and unused tubes.",
+    "causes": []
+  },
+  {
+    "slot": "P1",
+    "itemId": "ged.math.ur01.p1",
+    "variantGroup": "ged.math.ur01.pottery-firing",
+    "blindSolve": [
+      "Kiln A at 3.6 kilowatt-hours per hour",
+      "Both rates already per hour. 3.6 < 4.2."
+    ],
+    "timedSolve": "pending",
+    "rules": {
+      "skill": "pass",
+      "correctness": "pass",
+      "answerDesign": "fail",
+      "stimulusFormat": "pass",
+      "explanation": "pass",
+      "originality": "pass"
+    },
+    "validated": true,
+    "accepted": false,
+    "critical": false,
+    "finding": "The already-normalized comparison is solvable by picking 3.6. Two distractors merely attach a number in the stem to the other kiln. Neither tests rate normalization or what makes the comparison valid.",
+    "causes": [
+      "diagnostic-options"
+    ]
+  },
+  {
+    "slot": "P2",
+    "itemId": "ged.math.ur01.p2",
+    "variantGroup": "ged.math.ur01.film-digitization",
+    "blindSolve": [
+      "Studio B digitizes 1 more foot per minute.",
+      "360 ft/h ÷ 60 = 6 ft/min. 7 − 6 = 1 ft/min."
+    ],
+    "timedSolve": "pending",
+    "rules": {
+      "skill": "pass",
+      "correctness": "pass",
+      "answerDesign": "pass",
+      "stimulusFormat": "pass",
+      "explanation": "pass",
+      "originality": "pass"
+    },
+    "validated": true,
+    "accepted": true,
+    "critical": false,
+    "finding": "The hour-to-minute conversion reverses the raw-number ranking. The 60 ft/hr difference and 353 unit mismatch are credible error paths.",
+    "causes": []
+  },
+  {
+    "slot": "P3",
+    "itemId": "ged.math.ur01.p3",
+    "variantGroup": "ged.math.ur01.insulation-rolls",
+    "blindSolve": [
+      "Roll B at $2.70 per yard",
+      "30 feet is 10 yards. B costs 27 ÷ 10 = 2.7 dollars/yd and A 36 ÷ 12 = 3 dollars/yd."
+    ],
+    "timedSolve": "pending",
+    "rules": {
+      "skill": "pass",
+      "correctness": "pass",
+      "answerDesign": "pass",
+      "stimulusFormat": "pass",
+      "explanation": "pass",
+      "originality": "pass"
+    },
+    "validated": true,
+    "accepted": true,
+    "critical": false,
+    "finding": "Converting feet to yards changes the numerical rate. The numeric part of each choice requires evaluating the rate even though the lower total price is on the winning roll.",
+    "causes": []
+  },
+  {
+    "slot": "P4",
+    "itemId": "ged.math.ur01.p4",
+    "variantGroup": "ged.math.ur01.ice-delivery",
+    "blindSolve": [
+      "0.04",
+      "4 bags of A are 160 lb and cost 64+16=80. 5 bags of B are 150 lb and cost 75+6=81. 0.54−0.50 dollars/lb."
+    ],
+    "timedSolve": "pending",
+    "rules": {
+      "skill": "pass",
+      "correctness": "pass",
+      "answerDesign": "pass",
+      "stimulusFormat": "pass",
+      "explanation": "pass",
+      "originality": "pass"
+    },
+    "validated": true,
+    "accepted": true,
+    "critical": false,
+    "finding": "Whole bags, fixed fees and the purchased-weight denominator are explicit. Rates and rounding check out.",
+    "causes": []
+  },
+  {
+    "slot": "I1",
+    "itemId": "ged.math.ur01.i1",
+    "variantGroup": "ged.math.ur01.audio-playback",
+    "blindSolve": [
+      "In 1 minute of listening, you hear 1.25 minutes of the recording.",
+      "The denominator is a real minute, numerator elapsed recording."
+    ],
+    "timedSolve": "pending",
+    "rules": {
+      "skill": "pass",
+      "correctness": "pass",
+      "answerDesign": "pass",
+      "stimulusFormat": "pass",
+      "explanation": "pass",
+      "originality": "pass"
+    },
+    "validated": true,
+    "accepted": true,
+    "critical": false,
+    "finding": "Distinct reciprocal, incremental-only and full-rate-plus-base interpretations.",
+    "causes": []
+  },
+  {
+    "slot": "I2",
+    "itemId": "ged.math.ur01.i2",
+    "variantGroup": "ged.math.ur01.rain-barrel",
+    "blindSolve": [
+      "3 gallons per hour",
+      "(24−0) gal ÷ (8−0) h."
+    ],
+    "timedSolve": "pending",
+    "rules": {
+      "skill": "pass",
+      "correctness": "pass",
+      "answerDesign": "pass",
+      "stimulusFormat": "pass",
+      "explanation": "pass",
+      "originality": "pass"
+    },
+    "validated": true,
+    "accepted": true,
+    "critical": false,
+    "finding": "Figure and text match, including non-unit time increments. Units and solution clear. Simple integer scaling lowers the demand relative to the anchor.",
+    "causes": []
+  },
+  {
+    "slot": "I3",
+    "itemId": "ged.math.ur01.i3",
+    "variantGroup": "ged.math.ur01.proofing-cabinet",
+    "blindSolve": [
+      "1.5",
+      "(78−72)°F ÷ (6−2) min."
+    ],
+    "timedSolve": "pending",
+    "rules": {
+      "skill": "pass",
+      "correctness": "pass",
+      "answerDesign": "pass",
+      "stimulusFormat": "pass",
+      "explanation": "pass",
+      "originality": "pass"
+    },
+    "validated": true,
+    "accepted": true,
+    "critical": false,
+    "finding": "Nonzero baseline requires changes across rows. Unit order, signs and decimal entry are clear.",
+    "causes": []
+  },
+  {
+    "slot": "I4",
+    "itemId": "ged.math.ur01.i4",
+    "variantGroup": "ged.math.ur01.transit-card",
+    "blindSolve": [
+      "It decreases by $2.50 per ride.",
+      "(8−28) dollars ÷ (8−0) rides."
+    ],
+    "timedSolve": "pending",
+    "rules": {
+      "skill": "pass",
+      "correctness": "pass",
+      "answerDesign": "pass",
+      "stimulusFormat": "pass",
+      "explanation": "pass",
+      "originality": "pass"
+    },
+    "validated": true,
+    "accepted": true,
+    "critical": false,
+    "finding": "Initial amount and negative slope are visible. Text supplies exact points without interpreting them. Uniform two-ride steps and the displayed intercept simplify the graph math.",
+    "causes": []
+  }
+]

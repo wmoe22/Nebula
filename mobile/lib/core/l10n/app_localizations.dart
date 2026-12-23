@@ -61,6 +61,16 @@ class AppLocalizations {
   // Auth
   String get appName => _pick('JLPT N5 မြန်မာ', 'JLPT N5 Prep');
   String get toggleLanguageLabel => _pick('EN', 'မြန်မာ');
+  String get welcome => _pick('ကြိုဆိုပါတယ်', 'Welcome');
+  String get welcomeBack => _pick('ပြန်လည်ကြိုဆိုပါတယ်', 'Welcome back');
+  String get gedSignUpIntro => _pick(
+    'အကောင့်ဖွင့်ပြီး အရည်အချင်းစစ်ကို အခမဲ့ ဖြေဆိုပါ။',
+    'Create an account to take your free diagnostic.',
+  );
+  String get gedSignInIntro => _pick(
+    'သင်၏ လေ့လာမှုကို ဆက်လုပ်ရန် အကောင့်ဝင်ပါ။',
+    'Sign in to pick up where you left off.',
+  );
   String get emailLabel => _pick('အီးမေးလ်', 'Email');
   String get passwordLabel => _pick('စကားဝှက်', 'Password');
   String get showPasswordLabel => _pick('စကားဝှက်ပြ', 'Show password');
@@ -111,10 +121,22 @@ class AppLocalizations {
       _pick('ခဏစောင့်ပြီး ထပ်စမ်းကြည့်ပါ။', 'Wait a moment and try again.');
   String get fieldRequired =>
       _pick('ဤအကွက်ကို ဖြည့်ပါ။', 'Fill in this field.');
+  String get resendConfirmation => _pick(
+    'အတည်ပြုအီးမေးလ် ထပ်ပို့ရန်',
+    'Resend confirmation email',
+  );
   String authFeedback(String? code) => switch (code) {
     'check_email' || 'email_not_confirmed' => _pick(
       'အီးမေးလ်ထဲက လင့်ခ်ကို နှိပ်ပြီးနောက် ဝင်ပါ။',
       'Check your email for the confirmation link, then sign in.',
+    ),
+    'over_email_send_rate_limit' || 'over_request_rate_limit' => _pick(
+      'တောင်းဆိုမှု များလွန်းနေပါသည်။ ခဏစောင့်ပြီး ထပ်စမ်းပါ။',
+      'Too many requests. Wait a while before trying again.',
+    ),
+    'email_address_not_authorized' || 'confirmation_failed' => _pick(
+      'အတည်ပြုအီးမေးလ် ပို့မရပါ။ အကူအညီ တောင်းပါ။',
+      'We couldn’t send the confirmation email. Please contact support.',
     ),
     'invalid_credentials' => _pick(
       'အီးမေးလ် သို့မဟုတ် စကားဝှက် မမှန်ပါ။',

@@ -1,0 +1,14 @@
+[
+  {
+    "label": "Q001",
+    "prompt": "Which decision is supported by the evidence and the panel’s rule?",
+    "format": "choice",
+    "passage": "Dunwick City grant panel · Decision rule and proposal evidence (fictional)\n\nFund the lowest-cost eligible plan. An eligible plan must cost at most $24,000 in its first year and offer weekly pantry pickup after 6 p.m. to at least 50 households that cannot use current pickup hours.\n\nMobile plan: The organizer argues it reaches more households overall. Its $22,000 proposal provides weekly pickup from 6:30 to 7:30 p.m. It serves 78 households, including 47 that cannot use current hours.\n\nLibrary plan: The organizer argues it reaches more households shut out by current hours. Its $23,400 proposal provides weekly pickup from 6:30 to 7:30 p.m. It serves 68 households, including 14 that can already use current hours. The other households cannot.",
+    "choices": [
+      "Fund the mobile plan because it costs less and reaches more households overall.",
+      "Fund the library plan because it has the lower first-year cost.",
+      "Fund neither plan because the mobile plan reaches too few qualifying households and the library plan costs more than the mobile plan.",
+      "Fund the library plan because it reaches 54 households that cannot use current hours and stays within the cost cap."
+    ]
+  }
+]

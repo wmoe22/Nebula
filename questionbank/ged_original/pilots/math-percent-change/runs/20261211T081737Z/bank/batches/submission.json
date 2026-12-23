@@ -1,0 +1,174 @@
+[
+  {
+    "id": "ged.math.pc-20261211t081737z-1",
+    "subject": "math",
+    "skill": "percent-change",
+    "variantGroup": "seed-exchange-packet-count",
+    "passageGroup": null,
+    "passage": null,
+    "figure": null,
+    "difficulty": "easy",
+    "format": "short",
+    "expectedSeconds": 60,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "codex-gpt-6-pc-author",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "A seed exchange started the day with 240 packets and ended the day with 204 packets. What was the signed percent change in the number of packets? Use a minus sign for a decrease or a plus sign for an increase. Enter the exact number. The % sign is optional.",
+    "choices": [],
+    "solution": {
+      "answer": "-15",
+      "explanation": "Subtract the starting count from the ending count: 204 − 240 = −36. Divide by the starting count, 240, to get −0.15. Multiply by 100 to get a signed change of −15%.",
+      "accepted": [
+        "-15",
+        "-15%"
+      ]
+    }
+  },
+  {
+    "id": "ged.math.pc-20261211t081737z-2",
+    "subject": "math",
+    "skill": "percent-change",
+    "variantGroup": "ceramics-kiln-weekly-gas-use",
+    "passageGroup": "ceramics-kiln-weekly-gas-use",
+    "passage": "Week 1 — Large kiln: 150 therms\nWeek 1 — Small kiln: 144 therms\nWeek 2 — Large kiln: 120 therms\nWeek 2 — Small kiln: 108 therms",
+    "figure": null,
+    "difficulty": "medium",
+    "format": "choice",
+    "expectedSeconds": 90,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "codex-gpt-6-pc-author",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "The rows show how much gas two kilns used. What was the percent decrease in gas use for the small kiln from Week 1 to Week 2? Choose the positive amount of the decrease, rounded to the nearest tenth of a percent.",
+    "choices": [
+      "20.0%",
+      "33.3%",
+      "25.0%",
+      "75.0%"
+    ],
+    "solution": {
+      "answer": "25.0%",
+      "explanation": "For the small kiln, start with 144 therms in Week 1 and end with 108 therms in Week 2. The decrease is 144 − 108 = 36 therms. Divide by the Week 1 use: 36 ÷ 144 = 0.25. The percent decrease is 25.0%."
+    }
+  },
+  {
+    "id": "ged.math.pc-20261211t081737z-3",
+    "subject": "math",
+    "skill": "percent-change",
+    "variantGroup": "rehearsal-room-rental-fee",
+    "passageGroup": null,
+    "passage": null,
+    "figure": null,
+    "difficulty": "medium",
+    "format": "choice",
+    "expectedSeconds": 90,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "codex-gpt-6-pc-author",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "A rehearsal room rental fee increased by 18% to $295. What was the fee before the increase?",
+    "choices": [
+      "$250.00",
+      "$241.90",
+      "$277.00",
+      "$348.10"
+    ],
+    "solution": {
+      "answer": "$250.00",
+      "explanation": "After the increase, the fee is 118% of the original fee. Divide $295 by 1.18 to get $250.00. An 18% increase on $250.00 adds $45.00, giving $295.00."
+    }
+  },
+  {
+    "id": "ged.math.pc-20261211t081737z-4",
+    "subject": "math",
+    "skill": "percent-change",
+    "variantGroup": "orchard-two-day-water-use",
+    "passageGroup": null,
+    "passage": null,
+    "figure": null,
+    "difficulty": "hard",
+    "format": "short",
+    "expectedSeconds": 120,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "codex-gpt-6-pc-author",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "An orchard used 15% more water on Tuesday than on Monday. On Wednesday it used 20% less water than on Tuesday, so the second change applied to Tuesday’s updated amount. It used 736 gallons on Wednesday. How many gallons did it use on Monday? Enter the exact number of gallons.",
+    "choices": [],
+    "solution": {
+      "answer": "800",
+      "explanation": "Wednesday’s use is 80% of Tuesday’s, so Tuesday’s use was 736 ÷ 0.80 = 920 gallons. Tuesday’s use is 115% of Monday’s, so Monday’s use was 920 ÷ 1.15 = 800 gallons. Check: 800 × 1.15 = 920 and 920 × 0.80 = 736.",
+      "accepted": [
+        "800",
+        "800 gallons"
+      ]
+    }
+  },
+  {
+    "id": "ged.math.pc-20261211t081737z-5",
+    "subject": "math",
+    "skill": "percent-change",
+    "variantGroup": "radio-members-auto-renewal-share",
+    "passageGroup": null,
+    "passage": null,
+    "figure": null,
+    "difficulty": "easy",
+    "format": "choice",
+    "expectedSeconds": 60,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "codex-gpt-6-pc-author",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "At a community radio station, 47% of members used automatic renewal in spring and 58% used it in fall. By how many percentage points did the share rise from spring to fall?",
+    "choices": [
+      "19.0 percentage points",
+      "23.4 percentage points",
+      "58.0 percentage points",
+      "11.0 percentage points"
+    ],
+    "solution": {
+      "answer": "11.0 percentage points",
+      "explanation": "Subtract the two percentages: 58 − 47 = 11. The share rose by 11 percentage points."
+    }
+  },
+  {
+    "id": "ged.math.pc-20261211t081737z-6",
+    "subject": "math",
+    "skill": "percent-change",
+    "variantGroup": "repair-cafe-repeat-visitor-share",
+    "passageGroup": null,
+    "passage": null,
+    "figure": null,
+    "difficulty": "medium",
+    "format": "choice",
+    "expectedSeconds": 90,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "codex-gpt-6-pc-author",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "In May, 32% of visitors to a repair café had visited before. In June, 24% had visited before. Which statement correctly describes both decreases from May to June? Report positive amounts for both decreases and use the May share as the base for the relative percent decrease. Round the relative percent decrease to the nearest tenth of a percent.",
+    "choices": [
+      "8 percentage points and 33.3%",
+      "8 percentage points and 25.0%",
+      "8 percentage points and 8.0%",
+      "25 percentage points and 8.0%"
+    ],
+    "solution": {
+      "answer": "8 percentage points and 25.0%",
+      "explanation": "Subtract 24 from 32 to get a decrease of 8 percentage points. For the relative decrease, divide the 8-point drop by the starting share of 32: 8 ÷ 32 = 0.25. That is a 25.0% relative decrease."
+    }
+  }
+]

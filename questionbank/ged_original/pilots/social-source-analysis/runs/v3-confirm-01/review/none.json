@@ -1,0 +1,46 @@
+[
+  {
+    "label": "Q002",
+    "prompt": "Which conclusion correctly explains the higher August bulletin total and compares the observed number of unloadings per morning at South Gate?",
+    "format": "choice",
+    "choices": [
+      "The bulletin added renewals in August. Unloadings per observation morning rose.",
+      "The bulletin counted only new registrations in August. Unloadings per observation morning stayed the same.",
+      "The bulletin counted only new registrations in August. Unloadings per observation morning rose.",
+      "The bulletin added renewals in August. Unloadings per observation morning stayed the same."
+    ]
+  },
+  {
+    "label": "Q001",
+    "prompt": "Which reading of the two sources correctly addresses whether the public crossed the west-bank footbridge on June 12 and whether the petition count reflects detour requests gathered after June 12?",
+    "format": "choice",
+    "choices": [
+      "A shows only permission to cross on June 12. B counts requests gathered before June 12.",
+      "A shows only permission to cross on June 12. B counts requests gathered after June 12.",
+      "A verifies public crossings on June 12. B counts requests gathered after June 12.",
+      "A verifies public crossings on June 12. B counts requests gathered before June 12."
+    ]
+  },
+  {
+    "label": "Q004",
+    "prompt": "Which finding best supports the inference that the September timetable change for travel to the early shift helped more workers arrive before their shift began?",
+    "format": "choice",
+    "choices": [
+      "On Route 3, 14 more riders reached the mill before their shift bell in September than in August.",
+      "On Route 2, 14 more riders reached the mill before their shift bell in September than in August.",
+      "On Route 5, 14 more riders reached the mill before their shift bell in September than in August.",
+      "On Route 4, 14 more riders reached the mill before their shift bell in September than in August."
+    ]
+  },
+  {
+    "label": "Q003",
+    "prompt": "Which finding best supports the inference that the trial of evening pickup helped more households collect water as soon as evening service began?",
+    "format": "choice",
+    "choices": [
+      "Nineteen more households collected water during September 27–October 3 than during the previous week.",
+      "Nineteen more households collected water during September 20–26 than during the previous week.",
+      "Thirty-one more households collected water during September 13–19 than during the previous week.",
+      "Twenty-four more households collected water during September 6–12 than during the previous week."
+    ]
+  }
+]

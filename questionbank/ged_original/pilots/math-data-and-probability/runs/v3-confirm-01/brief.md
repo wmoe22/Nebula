@@ -1,0 +1,9 @@
+# Math · V3 confirmation 01
+
+math / data-and-probability. IDs ged.math.v3-confirm-01.dp4a, dp4b, dp6a, dp6b (repeat prefix). Basic calculator allowed.
+
+DP4A/B medium short 90 seconds. Ask for exact numerical median from a compact labeled frequency table in passage, one odd total, one tricky even total with distinct center observations. Use five ordered rows. Ensure the middle label, middle count, median of frequencies, mode, unweighted middle, mean and midrange all miss. Numeric answer string and solution.accepted string list including exact answer. No units in response. Empty choices. Record every wrong route and expanded ranks.
+
+DP6A/B hard choice 120 seconds. Compare probabilities in two groups after changes. Supply all equal-likelihood conditions. Make both denominators essential. Verify keeping either old total separately or both together misses the key. Cross both calculations in the choices so shortcuts point to specific alternatives. Require comparing probabilities, avoid a choice based only on counts or option pattern. Vary mechanism between cases. Include a tricky case. Record exact event numerators and old and updated group totals and results for all four routes.
+
+Submit four distinct fictional scenarios, in order, bank template fields, practice / draft / in-house / author Codex. Null reviewer and independentAnswer. Unique descriptive variantGroup and unique passageGroup where passage provided, figure null. Phone-readable plain text. For choice items write four distinct plausible options and use exact answer text. Explain decisive reasoning, a likely error and a reusable principle. Private notes include provenance, shortest method, distractor errors and targeted checks. Preserve original and all retries. Require both fresh keys, targeted skill and no critical failures per task for expansion. Track difficulty separately. Stop after two failed targeted retries. No intake.

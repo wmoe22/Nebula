@@ -1,0 +1,24 @@
+[
+  {
+    "label": "Q001",
+    "prompt": "What do the two scenes suggest about how Mina guides people at the repair café?",
+    "format": "choice",
+    "choices": [
+      "She starts with the fault the owner reports and helps the owner practice fixing it.",
+      "She starts with the fault she notices and helps the owner work out its cause.",
+      "She starts with the fault she notices and helps the owner practice fixing it.",
+      "She starts with the fault the owner reports and helps the owner work out its cause."
+    ]
+  },
+  {
+    "label": "Q002",
+    "prompt": "What approach to revising directions do Eddie’s edits in both scenes suggest?",
+    "format": "choice",
+    "choices": [
+      "He compares written directions to find trouble spots and adds cues that help people confirm they have arrived.",
+      "He uses walk-throughs to find trouble spots and adds cues that help people catch a wrong turn early.",
+      "He compares written directions to find trouble spots and adds cues that help people catch a wrong turn early.",
+      "He uses walk-throughs to find trouble spots and adds cues that help people confirm they have arrived."
+    ]
+  }
+]

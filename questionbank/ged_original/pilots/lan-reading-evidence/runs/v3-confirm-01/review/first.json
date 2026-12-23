@@ -1,0 +1,26 @@
+[
+  {
+    "label": "Q003",
+    "prompt": "What do Eddie's edits in the two scenes suggest about how he gives directions?",
+    "format": "choice",
+    "passage": "During his first week at a neighborhood radio station, Eddie read the temporary bus stops on air. The notes he inherited named each stop by the store it stood beside. After one bulletin a caller asked which street to look for. The name of the bakery meant nothing to her. For the next bulletin Eddie read out the street names in place of the store names. He tucked the old notes behind the new sheet. The caller phoned again to say she had found her stop.",
+    "choices": [
+      "He gives people two ways to recognize a location so they can confirm where they are.",
+      "He chooses details that address a specific difficulty someone has finding a place.",
+      "He looks for a nearby landmark that can distinguish one location from another.",
+      "He favors details people can check on a street map."
+    ]
+  },
+  {
+    "label": "Q004",
+    "prompt": "What principle best explains the different roles Mina takes in the two repairs?",
+    "format": "choice",
+    "passage": "At the repair café, Mina watched a visitor fit each piece of a desk fan correctly, then wait for Cal to tell him which piece came next. When Cal went to answer the door, the visitor stopped. He told Mina he had taken the fan apart the night before and had mixed up the pieces on the way over. Mina set the pieces in a row in the order they would go back in. She moved down the bench to sort spare parts. The visitor finished the row and called Mina back to look at a cord that had slipped out of its groove.",
+    "choices": [
+      "A helper can give people a chance to try a repair alone before joining in.",
+      "A helper can rely on the person who took an object apart to decide how to reassemble it.",
+      "A helper can prevent mistakes by setting out the order of the steps in advance.",
+      "A helper can give people enough support to make their next move on their own."
+    ]
+  }
+]

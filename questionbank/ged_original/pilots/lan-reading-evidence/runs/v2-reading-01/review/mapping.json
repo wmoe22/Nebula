@@ -1,0 +1,110 @@
+{
+  "1A": {
+    "slot": "RE5",
+    "version": 2,
+    "id": "ged.languagearts.v2-reading-01-tool-library-first-visit",
+    "solution": {
+      "answer": "Some new members walked past the rack and waited by the desk until a volunteer walked them back to get a card.",
+      "explanation": "The members who waited at the desk started using the rack after a volunteer led them back to it. That sequence shows uncertainty about when to use the rack. The new members who read or compared cards had already started using it and were deciding which tool to borrow. When several details concern the same object, ask which one shows the specific difficulty named in the inference."
+    }
+  },
+  "1B": {
+    "slot": "RE5",
+    "version": 1,
+    "id": "ged.languagearts.reading-evidence-photograph-intake",
+    "solution": {
+      "answer": "“Three residents who said they did not know the year of their photographs turned in envelopes after the change.”",
+      "explanation": "The third sentence of paragraph 2 reports that people who lacked a particular detail still made donations after the change. The first form, the sample envelopes, and the shop photo are relevant details about the event, but none shows that residents contributed without complete information."
+    }
+  },
+  "2A": {
+    "slot": "RE2",
+    "version": 1,
+    "id": "ged.languagearts.reading-evidence-short-trail-route",
+    "solution": {
+      "answer": "“At the first junction, a separate path leads straight back to the entrance.”",
+      "explanation": "The sentence about the first junction in paragraph 1 identifies a route that takes visitors back to the entrance before they finish the circuit. The distance sign describes the full walk. It does not show that a shorter route exists."
+    }
+  },
+  "2B": {
+    "slot": "RE2",
+    "version": 2,
+    "id": "ged.languagearts.v2-reading-01-dark-path-log",
+    "solution": {
+      "answer": "A runner reported that Lamp 12 repeatedly went out at night.",
+      "explanation": "The runner’s call gave the town a specific report of a lamp failing while it was supposed to be on. Morning crews checked the path while the lamps were off. The signs explain how the town collected reports. For direct evidence, choose a detail that shows the claimed result actually occurring."
+    }
+  },
+  "3A": {
+    "slot": "RE4",
+    "version": 1,
+    "id": "ged.languagearts.reading-evidence-folding-chair-count",
+    "solution": {
+      "answer": "She wants him to feel that the group still needs his help.",
+      "explanation": "In paragraph 1, Rafi withdraws after another volunteer takes over his task. In paragraph 2, Nia sees him standing apart, hides totals she already has, and tells him that his count will help her finish. These details suggest she is giving him a way to contribute again."
+    }
+  },
+  "3B": {
+    "slot": "RE4",
+    "version": 2,
+    "id": "ged.languagearts.v2-reading-01-station-bench",
+    "solution": {
+      "answer": "She wants to give her father a reason to sit without offering help directly.",
+      "explanation": "Ana remembers that her father turned down her offer of help when he needed to rest. She uses the phone as a reason to stop even though its screen is already in shade, and she never opens the route. Her father joins her and takes a long breath. To infer motive, compare what the character says with what the character actually does and what those actions make possible."
+    }
+  },
+  "4A": {
+    "slot": "RE3",
+    "version": 2,
+    "id": "ged.languagearts.v2-reading-01-pool-class-schedule",
+    "solution": {
+      "answer": "Learning why people stayed away helped the pool design lessons they could attend.",
+      "explanation": "The first paragraph raises a problem that an extra class at the same time could not solve. The second explains what the pool learned and changed. The third shows how beginners used the new options. Saturday attendance is one result of that change. When two choices are true, check which one also explains the problem and the response."
+    }
+  },
+  "4B": {
+    "slot": "RE3",
+    "version": 1,
+    "id": "ged.languagearts.reading-evidence-theater-scene-changes",
+    "solution": {
+      "answer": "The crew used a rehearsal to learn which scenery needed a different way offstage.",
+      "explanation": "Paragraph 1 establishes the plan to move all the scenery on platforms. Paragraph 2 shows what the trial revealed and how the plan changed. The two details about the bench and the wall each cover only one part of that result."
+    }
+  },
+  "5A": {
+    "slot": "RE1",
+    "version": 2,
+    "id": "ged.languagearts.v2-reading-01-market-crates",
+    "solution": {
+      "answer": "The market lends reusable crates to make shoppers’ purchases easier to carry.",
+      "explanation": "The first paragraph explains what the crates help shoppers do. The second shows how returning them makes that service possible each week. The detail about volunteers explains one step in the process. To find a central idea, look for a statement that accounts for the main work of every paragraph."
+    }
+  },
+  "5B": {
+    "slot": "RE1",
+    "version": 1,
+    "id": "ged.languagearts.reading-evidence-art-room-supplies",
+    "solution": {
+      "answer": "A change in how supplies are stored lets visitors get started on their own.",
+      "explanation": "Paragraph 1 contrasts the old wait at the desk with the new shelves and labels. Those changes let visitors gather materials on their own as soon as they arrive. Returning supplies is one benefit of the labels within the larger change."
+    }
+  },
+  "6A": {
+    "slot": "RE6",
+    "version": 1,
+    "id": "ged.languagearts.reading-evidence-cal-photo-display",
+    "solution": {
+      "answer": "He goes from writing the account himself to inviting others to add what they know.",
+      "explanation": "In paragraph 1, Cal writes his own card after his niece offers to help. The visitor raises details Cal missed in paragraph 2. In paragraph 3, Cal keeps the original caption, adds the visitor’s note, and puts blank cards and pencils within reach. The contrast shows that Cal now welcomes other people’s information as part of the display."
+    }
+  },
+  "6B": {
+    "slot": "RE6",
+    "version": 2,
+    "id": "ged.languagearts.v2-reading-01-print-room-proofs",
+    "solution": {
+      "answer": "She wanted visitors to see how earlier attempts can guide changes to a print.",
+      "explanation": "The wall shows successive versions of one poster, including versions where some details worked and others did not. At the table, Nessa brings earlier flyers back into view and asks what changed between two copies. Her question shows what she wants the visitors to look for in the four posters. When a later action sheds light on an earlier one, identify what the actions have in common and what the later action adds."
+    }
+  }
+}

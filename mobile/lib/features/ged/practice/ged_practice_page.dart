@@ -1,7 +1,5 @@
 part of '../ged_app.dart';
 
-String _percent(double fraction) => '${(fraction * 100).round()}%';
-
 typedef _PracticeFocus = ({
   GedSet set,
   String topic,
@@ -15,15 +13,14 @@ _PracticeFocus? _practiceFocus(List<GedSet> sets, GedProgress progress) {
   final missed = <(GedSet, String), GedQuestion>{};
   for (final set in sets) {
     for (final question in set.questions) {
-      if (question.solution.assess(progress.responses[question.id]) ==
-          GedAnswerOutcome.incorrect) {
+      if (progress.outcomeFor(question) == GedAnswerOutcome.incorrect) {
         final key = (set, question.topic);
         counts.update(key, (n) => n + 1, ifAbsent: () => 1);
         missed[key] = question;
       }
     }
   }
-  final assigned = {for (final run in progress.runs.values) ...run.ids};
+  final assigned = {for (final run in progress.runs.values) ...run.assignedIds};
   final freshBySubject = <GedSet, Set<String>>{};
   Set<String> freshTopics(GedSet set) => freshBySubject.putIfAbsent(
     set,
@@ -90,17 +87,17 @@ class _GedPracticePage extends StatelessWidget {
     required this.onPractice,
     required this.onRetryQuestion,
     required this.onSkillCheck,
-    required this.onDiagnostic,
+    required this.onReviewDiagnostic,
     required this.onFullTest,
     required this.onRetrySave,
   });
 
   final List<GedSet> sets;
   final GedProgress progress;
-  final void Function(GedSet, String?) onPractice;
+  final void Function(GedSet, String?, {BuildContext? fromTopic}) onPractice;
   final void Function(GedSet, GedQuestion) onRetryQuestion;
   final _StartSkillCheck onSkillCheck;
-  final VoidCallback? onDiagnostic;
+  final VoidCallback? onReviewDiagnostic;
   final VoidCallback onFullTest;
   final VoidCallback? onRetrySave;
 
@@ -109,9 +106,10 @@ class _GedPracticePage extends StatelessWidget {
     GedSet set,
     String topic,
   ) async {
-    final start = await Navigator.of(context).push<bool>(
+    await Navigator.of(context).push<void>(
       MaterialPageRoute(
-        builder: (_) => _GedTopicFeedbackPage(
+        builder: (source) => _GedTopicFeedbackPage(
+          onStart: () => onPractice(set, topic, fromTopic: source),
           set: set,
           topic: topic,
           progress: progress,
@@ -119,7 +117,6 @@ class _GedPracticePage extends StatelessWidget {
         ),
       ),
     );
-    if (context.mounted && start == true) onPractice(set, topic);
   }
 
   @override
@@ -164,27 +161,6 @@ class _GedPracticePage extends StatelessWidget {
     final correctOnDiagnostic = progress.diagnosticCorrect;
     // The original diagnostic always had 12 items. Later catalogs can vary.
     final diagnosticTotal = progress.diagnosticTotal ?? 12;
-    final diagnosticScore = correctOnDiagnostic == null
-        ? null
-        : _percent(correctOnDiagnostic / diagnosticTotal);
-
-    final diagnostic = onDiagnostic;
-    final diagnosticHint = diagnostic == null
-        ? l10n._gedCopy(
-            'No diagnostic questions available.',
-            'အရည်အချင်းစစ် မေးခွန်းများ မရရှိနိုင်သေးပါ။',
-          )
-        : progress.runs.containsKey('diagnostic')
-        ? l10n._gedCopy('Resume test', 'ဆက်ဖြေမည်')
-        : diagnosticScore != null
-        ? l10n._gedCopy(
-            'Last score · $diagnosticScore',
-            'နောက်ဆုံးရမှတ် · $diagnosticScore',
-          )
-        : l10n._gedCopy(
-            'Find what to review. No timer.',
-            'အားနည်းချက်များကို အချိန်မကန့်သတ်ဘဲ ရှာပါ။',
-          );
     return ColoredBox(
       color: palette.background,
       child: SafeArea(
@@ -206,22 +182,12 @@ class _GedPracticePage extends StatelessWidget {
                     header: true,
                     child: Text(
                       l10n.tabPractice,
-                      style: AppTypeScale.largeTitle(context),
+                      style: AppTypeScale.pageTitle(context),
                     ),
                   ),
                   const SizedBox(height: AppSpacing.sectionGap),
                   _PracticeAction(
-                    icon: Icons.assignment_turned_in_outlined,
-                    title: l10n._gedCopy(
-                      'Diagnostic Test',
-                      'အရည်အချင်းစစ် စာမေးပွဲ',
-                    ),
-                    description: diagnosticHint,
-                    primary: diagnostic != null,
-                    onTap: diagnostic,
-                  ),
-                  const SizedBox(height: AppSpacing.md),
-                  _PracticeAction(
+                    primary: true,
                     icon: Icons.timer_outlined,
                     title: l10n._gedCopy('Full Test', 'စာမေးပွဲ အပြည့်အစုံ'),
                     description: l10n._gedCopy(
@@ -239,7 +205,7 @@ class _GedPracticePage extends StatelessWidget {
                         spacing: AppSpacing.sm,
                         children: [
                           Text(
-                            '${resume.set.subject.shortTitle} · ${l10n._gedCopy("Question ${resume.run.position + 1} of ${resume.run.ids.length}", "${resume.run.ids.length} ခုအနက် ${resume.run.position + 1}")}',
+                            '${resume.set.subject.shortTitle} · ${l10n._gedCopy("Question ${resume.run.position + 1}", "မေးခွန်း ${resume.run.position + 1}")}',
                             style: AppTypeScale.subheadline(
                               context,
                               color: palette.textSecondary,
@@ -256,8 +222,8 @@ class _GedPracticePage extends StatelessWidget {
                                       'ခေါင်းစဉ်စုံ ဆက်လေ့ကျင့်ရန်',
                                     )
                                   : l10n._gedCopy(
-                                      'Resume ${resume.topic}',
-                                      '${resume.topic} ဆက်လေ့ကျင့်ရန်',
+                                      'Resume ${gedTopicLabel(resume.topic!)}',
+                                      '${gedTopicLabel(resume.topic!)} ဆက်လေ့ကျင့်ရန်',
                                     ),
                             ),
                           ),
@@ -300,12 +266,12 @@ class _GedPracticePage extends StatelessWidget {
                             label: Text(
                               focus.retry == null
                                   ? l10n._gedCopy(
-                                      'Practice ${focus.topic}',
-                                      '${focus.topic} လေ့ကျင့်ရန်',
+                                      'Practice ${gedTopicLabel(focus.topic)}',
+                                      '${gedTopicLabel(focus.topic)} လေ့ကျင့်ရန်',
                                     )
                                   : l10n._gedCopy(
-                                      'Review ${focus.topic}',
-                                      '${focus.topic} ပြန်လေ့ကျင့်ရန်',
+                                      'Review ${gedTopicLabel(focus.topic)}',
+                                      '${gedTopicLabel(focus.topic)} ပြန်လေ့ကျင့်ရန်',
                                     ),
                               textAlign: TextAlign.center,
                             ),
@@ -314,6 +280,24 @@ class _GedPracticePage extends StatelessWidget {
                       ),
                     ),
                   ],
+                  if (correctOnDiagnostic != null) ...[
+                    const SizedBox(height: AppSpacing.md),
+                    _BaselineCard(
+                      correct: correctOnDiagnostic,
+                      total: diagnosticTotal,
+                    ),
+                  ],
+                  if (onReviewDiagnostic != null)
+                    TextButton.icon(
+                      onPressed: onReviewDiagnostic,
+                      icon: const Icon(Icons.assignment_outlined),
+                      label: Text(
+                        l10n._gedCopy(
+                          'Review answers',
+                          'အဖြေများ ပြန်ကြည့်ရန်',
+                        ),
+                      ),
+                    ),
                   if (onRetrySave != null)
                     TextButton(
                       onPressed: onRetrySave,
@@ -325,11 +309,34 @@ class _GedPracticePage extends StatelessWidget {
                       ),
                     ),
                   const SizedBox(height: AppSpacing.sectionGap),
-                  _PracticeHeading(
-                    l10n._gedCopy(
-                      'Practice by subject',
-                      'ဘာသာရပ်အလိုက် လေ့ကျင့်ရန်',
-                    ),
+                  Wrap(
+                    alignment: WrapAlignment.spaceBetween,
+                    crossAxisAlignment: WrapCrossAlignment.center,
+                    spacing: AppSpacing.sm,
+                    children: [
+                      Semantics(
+                        header: true,
+                        child: Text(
+                          l10n._gedCopy(
+                            'Practice by subject',
+                            'ဘာသာရပ်အလိုက် လေ့ကျင့်ရန်',
+                          ),
+                          style: AppTypeScale.title2(context, scale: 0.9),
+                        ),
+                      ),
+                      Text(
+                        l10n._gedCopy(
+                          subjects.length == 1
+                              ? '1 subject'
+                              : '${subjects.length} subjects',
+                          'ဘာသာရပ် ${subjects.length} ခု',
+                        ),
+                        style: AppTypeScale.footnote(
+                          context,
+                          color: palette.textSecondary,
+                        ),
+                      ),
+                    ],
                   ),
                   const SizedBox(height: AppSpacing.md),
                   _StudyGrid(
@@ -346,15 +353,11 @@ class _GedPracticePage extends StatelessWidget {
                                 mainAxisAlignment:
                                     MainAxisAlignment.spaceBetween,
                                 children: [
-                                  Icon(
-                                    _subjectSymbol(subject),
-                                    size: 28,
-                                    color: ink,
-                                  ),
+                                  _SubjectBadge(subject),
                                   Icon(
                                     Icons.chevron_right_rounded,
-                                    size: 24,
-                                    color: palette.textSecondary,
+                                    size: 18,
+                                    color: palette.controlBorder,
                                   ),
                                 ],
                               ),
@@ -506,17 +509,17 @@ class _SubjectPractice extends StatelessWidget {
                     : l10n._gedCopy('Start practice', 'စတင်လေ့ကျင့်ရန်'),
                 description: mixed != null
                     ? l10n._gedCopy(
-                        'Question ${mixed.position + 1} of ${mixed.ids.length}',
-                        '${mixed.ids.length} ခုအနက် ${mixed.position + 1}',
+                        'Question ${mixed.position + 1}',
+                        'မေးခွန်း ${mixed.position + 1}',
                       )
                     : multiple
                     ? l10n._gedCopy(
-                        'Choose how many questions to try from different topics.',
-                        'မေးခွန်းအရေအတွက် ရွေးပါ။ ရရှိနိုင်သော ခေါင်းစဉ်များမှ မေးခွန်းများကို ရောစပ်ပေးမည်။',
+                        'See your time per question when you finish.',
+                        'ပြီးဆုံးချိန်တွင် မေးခွန်းတစ်ခုစီအတွက် ဖြေဆိုချိန်ကို ကြည့်ပါ။',
                       )
                     : l10n._gedCopy(
-                        'Choose how many questions to answer.',
-                        'မေးခွန်းအရေအတွက် ရွေးပါ။',
+                        'Get feedback after each answer.',
+                        'အဖြေတိုင်းအတွက် ရှင်းလင်းချက်ကို ချက်ချင်းကြည့်ပါ။',
                       ),
                 onTap: onPractice,
               ),
@@ -528,13 +531,8 @@ class _SubjectPractice extends StatelessWidget {
                 ),
               ),
               const SizedBox(height: AppSpacing.lg),
-              Material(
-                color: colors.surfaceLow,
-                shape: RoundedRectangleBorder(
-                  borderRadius: BorderRadius.circular(AppRadius.card),
-                  side: BorderSide(color: colors.border),
-                ),
-                clipBehavior: Clip.antiAlias,
+              SurfaceCard(
+                padding: EdgeInsets.zero,
                 child: Column(
                   children: [
                     for (final entry in topics.entries) ...[
@@ -588,8 +586,7 @@ class _TopicRow extends StatelessWidget {
     final colors = AppColors.of(context);
     final outcomes = [
       for (final q in questions)
-        if (progress.responses[q.id] case final response?)
-          q.solution.assess(response),
+        if (progress.responses.containsKey(q.id)) progress.outcomeFor(q),
     ];
     final correct = outcomes.where((o) => o == GedAnswerOutcome.correct).length;
     final missed = outcomes
@@ -618,7 +615,7 @@ class _TopicRow extends StatelessWidget {
         horizontal: AppSpacing.lg,
         vertical: AppSpacing.sm,
       ),
-      title: Text(topic, style: AppTypeScale.headline(context)),
+      title: Text(gedTopicLabel(topic), style: AppTypeScale.headline(context)),
       subtitle: Text(
         detail.isEmpty
             ? _subjectProgress(l10n, 0, questions.length)
@@ -632,6 +629,27 @@ class _TopicRow extends StatelessWidget {
       ),
     );
   }
+}
+
+Color _subjectAccent(BuildContext context, GedSubject subject) {
+  final accents = NebulaTheme.accents(context);
+  return switch (subject) {
+    GedSubject.math => accents.violet,
+    GedSubject.languageArts => accents.coral,
+    GedSubject.science => accents.teal,
+    GedSubject.socialStudies => accents.amber,
+  };
+}
+
+class _SubjectBadge extends StatelessWidget {
+  const _SubjectBadge(this.subject);
+  final GedSubject subject;
+
+  @override
+  Widget build(BuildContext context) => AccentIcon(
+    _subjectSymbol(subject),
+    color: _subjectAccent(context, subject),
+  );
 }
 
 class _PracticeAction extends StatelessWidget {
@@ -651,7 +669,10 @@ class _PracticeAction extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final colors = AppColors.of(context);
-    final ink = primary ? colors.onPrimary : colors.textPrimary;
+    final ink = primary ? NebulaTheme.onBanner : colors.textPrimary;
+    final inset = primary
+        ? NebulaTheme.mint.withValues(alpha: 0.14)
+        : colors.surfaceHigh;
     final largeText = MediaQuery.textScalerOf(context).scale(17) > 22;
     return _PracticeButton(
       onTap: onTap,
@@ -659,28 +680,58 @@ class _PracticeAction extends StatelessWidget {
       child: Row(
         children: [
           if (!largeText) ...[
-            Icon(icon, size: 28, color: ink),
-            const SizedBox(width: AppSpacing.lg),
+            Container(
+              width: 40,
+              height: 40,
+              decoration: BoxDecoration(
+                color: inset,
+                borderRadius: BorderRadius.circular(AppRadius.md),
+              ),
+              child: Icon(
+                icon,
+                size: 22,
+                color: primary ? NebulaTheme.mint : ink,
+              ),
+            ),
+            const SizedBox(width: AppSpacing.md),
           ],
           Expanded(
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               spacing: AppSpacing.xs,
               children: [
-                Text(title, style: AppTypeScale.title2(context, color: ink)),
+                Text(
+                  title,
+                  style: AppTypeScale.title2(
+                    context,
+                    color: ink,
+                    scale: 0.95,
+                    fontWeight: FontWeight.w600,
+                  ),
+                ),
                 Text(
                   description,
                   style: AppTypeScale.subheadline(
                     context,
-                    color: primary ? ink : colors.textSecondary,
+                    color: primary
+                        ? ink.withValues(alpha: 0.8)
+                        : colors.textSecondary,
                   ),
                 ),
               ],
             ),
           ),
-          if (!largeText && onTap != null) ...[
+          if (!largeText &&
+              MediaQuery.sizeOf(context).width >= 360 &&
+              onTap != null) ...[
             const SizedBox(width: AppSpacing.sm),
-            Icon(Icons.chevron_right_rounded, size: 24, color: ink),
+            DecoratedBox(
+              decoration: BoxDecoration(shape: BoxShape.circle, color: inset),
+              child: Padding(
+                padding: const EdgeInsets.all(6),
+                child: Icon(Icons.chevron_right_rounded, size: 18, color: ink),
+              ),
+            ),
           ],
         ],
       ),
@@ -701,31 +752,36 @@ class _PracticeButton extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final colors = AppColors.of(context);
-    return TextButton(
-      onPressed: onTap,
-      style:
-          TextButton.styleFrom(
-            padding: const EdgeInsets.all(AppSpacing.lg),
-            alignment: Alignment.centerLeft,
-            foregroundColor: primary ? colors.onPrimary : colors.primary,
-            backgroundColor: primary ? colors.primary : colors.surfaceLow,
-            shape: RoundedRectangleBorder(
-              borderRadius: BorderRadius.circular(AppRadius.card),
+    final radius = BorderRadius.circular(AppRadius.card);
+    final ink = primary ? NebulaTheme.onBanner : colors.primary;
+    return SurfaceCard(
+      featured: primary,
+      padding: EdgeInsets.zero,
+      child: TextButton(
+        onPressed: onTap,
+        style:
+            TextButton.styleFrom(
+              padding: EdgeInsets.all(
+                MediaQuery.sizeOf(context).width < 360
+                    ? AppSpacing.md
+                    : AppSpacing.lg,
+              ),
+              alignment: Alignment.centerLeft,
+              foregroundColor: ink,
+              shape: RoundedRectangleBorder(borderRadius: radius),
+            ).copyWith(
+              side: WidgetStateProperty.resolveWith((states) {
+                if (states.contains(WidgetState.focused)) {
+                  return BorderSide(
+                    color: primary ? ink : colors.focusRing,
+                    width: 2,
+                  );
+                }
+                return BorderSide.none;
+              }),
             ),
-          ).copyWith(
-            side: WidgetStateProperty.resolveWith((states) {
-              if (states.contains(WidgetState.focused)) {
-                return BorderSide(
-                  color: primary ? colors.onPrimary : colors.focusRing,
-                  width: 2,
-                );
-              }
-              return BorderSide(
-                color: primary ? colors.primary : colors.border,
-              );
-            }),
-          ),
-      child: child,
+        child: child,
+      ),
     );
   }
 }

@@ -1,0 +1,26 @@
+[
+  {
+    "label": "Q001",
+    "prompt": "Which finding best supports the claim that the Saturday trial reached the residents it was designed to serve?",
+    "format": "choice",
+    "choices": [
+      "Applications from Fern residents increased from 8 to 15.",
+      "Applications from Lark residents increased from 9 to 17.",
+      "Applications from Slate residents increased from 10 to 16.",
+      "Applications from Birch residents increased from 11 to 18."
+    ],
+    "attribution": "Marrow Bay permit office report to the harbor board, June 1973 (fictional)."
+  },
+  {
+    "label": "Q002",
+    "prompt": "Which source gives better evidence for comparing when the three ward offices began keeping late hours in 1962?",
+    "format": "choice",
+    "choices": [
+      "Source A, because it dates the first application made during late hours at each office.",
+      "Source B, because it dates the first application made during late hours at each office.",
+      "Source A, because it dates the first evening the counter was open at each office.",
+      "Source B, because it dates the first evening the counter was open at each office."
+    ],
+    "attribution": "A · December 1962 ward clerks’ report to the Dunmere council. B · Researcher’s 1979 history of Dunmere. Both fictional."
+  }
+]

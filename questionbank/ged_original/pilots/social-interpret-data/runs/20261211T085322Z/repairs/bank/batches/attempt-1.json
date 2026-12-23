@@ -1,0 +1,31 @@
+[
+  {
+    "id": "ged.socialstudies.seasonal-market-stall-gap",
+    "subject": "socialStudies",
+    "skill": "interpret-data",
+    "variantGroup": "interpret-data.seasonal-market-stall-gap",
+    "passageGroup": "interpret-data.seasonal-market-stall-gap",
+    "passage": "Stalls occupied on the first Saturday of each month, 2025 (fictional instructional data)\n\nMay — Cedar Market: 18 stalls; Moss Market: 34 stalls\nJune — Cedar Market: 23 stalls; Moss Market: 30 stalls\nJuly — Cedar Market: 28 stalls; Moss Market: 27 stalls",
+    "figure": null,
+    "difficulty": "medium",
+    "format": "choice",
+    "expectedSeconds": 90,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "OpenAI Codex (GPT-6.2 Sol, medium)",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "How did the gap in occupied stalls between the markets change from May to July?",
+    "choices": [
+      "It narrowed from 16 stalls to 10 stalls, with Cedar Market moving ahead.",
+      "It narrowed from 7 stalls to 1 stall, with Cedar Market moving ahead.",
+      "It narrowed from 16 stalls to 1 stall, with Moss Market still ahead.",
+      "It narrowed from 16 stalls to 1 stall, with Cedar Market moving ahead."
+    ],
+    "solution": {
+      "answer": "It narrowed from 16 stalls to 1 stall, with Cedar Market moving ahead.",
+      "explanation": "In May, Moss led by 34 − 18 = 16 stalls. In July, Cedar had 28 stalls and Moss had 27, so Cedar led by 1 stall. The gap narrowed and the market in front changed."
+    }
+  }
+]

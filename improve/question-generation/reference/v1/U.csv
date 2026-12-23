@@ -1,0 +1,9 @@
+label,answer,confidence,reason
+U01,C,decisive,Attendance supports demand for access
+U02,C,guess,Complementary odds suggest C or D
+U03,A,decisive,Only factual choice about Greece
+U04,A,guess,C is plausible if the tile count is five
+U05,D,lean,Financial burden is the likely focus
+U06,C,lean,Average of two offered values
+U07,C,lean,Morning window accommodates both uses
+U08,D,lean,Average of two offered counts

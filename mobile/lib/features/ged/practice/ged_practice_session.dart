@@ -14,16 +14,20 @@ class _PracticeSession {
     this.timeLimit,
     this.diagnostic,
   }) : topic = null,
-       reportsPacing = false;
+       nextGroup = null,
+       trackTime = false,
+       recordsPractice = false;
 
   const _PracticeSession.practice({
     required this.title,
     required this.questions,
     required this.subject,
     required this.topic,
+    this.nextGroup,
+    this.trackTime = true,
   }) : timeLimit = null,
        diagnostic = null,
-       reportsPacing = true;
+       recordsPractice = true;
 
   final String title;
   final List<GedQuestion> questions;
@@ -31,24 +35,32 @@ class _PracticeSession {
   final String? topic;
   final Duration? timeLimit;
   final List<GedDiagnosticItem>? diagnostic;
-  final bool reportsPacing;
+  final bool recordsPractice;
+  final List<GedQuestion> Function()? nextGroup;
+  final bool trackTime;
+  bool get continuous => nextGroup != null;
 
-  bool get isTimed => timeLimit != null && !reportsPacing;
+  bool get isTimed => timeLimit != null;
   bool get isPractice => !isTimed && diagnostic == null;
 
-  GedSessionResult? snapshot(_PracticeAttempt attempt, bool timeExpired) {
+  GedSessionResult? snapshot(_PracticeAttempt attempt, DateTime submittedAt) {
     final subject = this.subject;
-    if (subject == null || (!reportsPacing && !isTimed)) return null;
+    if (subject == null || (!recordsPractice && !isTimed)) return null;
     final answers = <GedSessionAnswer>[];
     for (final (index, question) in questions.indexed) {
       final response = attempt.answerFor(index, question);
-      final time = attempt.questionTimes[index];
-      if (reportsPacing && response == null && time == null) continue;
+      if (continuous && index > attempt.position) break;
+      final time = trackTime || isTimed ? attempt.questionTimes[index] : null;
+      if (continuous && !attempt.checked && index == attempt.position) continue;
+      if (recordsPractice && !continuous && response == null && time == null) {
+        continue;
+      }
       answers.add(
         GedSessionAnswer(
           questionId: question.id,
+          isScored: question.solution.isScored,
           response: response,
-          outcome: reportsPacing && response == null
+          outcome: recordsPractice && response == null
               ? GedAnswerOutcome.unanswered
               : question.solution.assess(response),
           time: time,
@@ -59,8 +71,8 @@ class _PracticeSession {
       kind: isTimed ? GedSessionKind.timedPractice : GedSessionKind.practice,
       subject: subject,
       topic: topic,
-      completedAt: DateTime.now().toUtc(),
-      timeExpired: timeExpired,
+      completedAt: submittedAt,
+      timeExpired: attempt.deadline?.isAfter(submittedAt) == false,
       answers: answers,
     );
   }
@@ -73,48 +85,59 @@ class _PracticeCompletion {
 }
 
 class _PracticeAttempt {
-  _PracticeAttempt({this.deadline, this.review = false});
+  _PracticeAttempt({this.review = false});
   DateTime? deadline;
   final bool review;
   final elapsed = Stopwatch();
   int position = 0;
+  bool checked = false;
+  Set<String>? originalCorrectIds;
   final choices = <int, int>{};
   final drafts = <int, String>{};
   final questionTimes = <int, Duration>{};
 
-  factory _PracticeAttempt.restore(
-    GedSavedRun run,
-    List<GedQuestion> questions,
-  ) {
-    final attempt = _PracticeAttempt(deadline: run.deadline, review: run.review)
-      ..position = run.position;
+  void restore(GedSavedRun run, List<GedQuestion> questions) {
+    deadline = run.deadline;
+    originalCorrectIds = run.correctIds;
+    position = run.position;
+    checked = run.checked;
     for (final (index, question) in questions.indexed) {
-      final response = run.responses[question.id];
+      final response = run.responses[run.answerKey(index)];
       if (question is GedChoiceQuestion && response != null) {
-        for (final (i, choice) in question.choices.indexed) {
-          if (gedChoiceLabel(i, choice) == response) attempt.choices[index] = i;
-        }
+        final selected = question.savedChoiceIndex(response);
+        if (selected != null) choices[index] = selected;
       } else if (response != null) {
-        attempt.drafts[index] = response;
+        drafts[index] = response;
       }
-      final micros = run.timeMicros[question.id];
+      final micros = run.timeMicros[run.answerKey(index)];
       if (micros != null) {
-        attempt.questionTimes[index] = Duration(microseconds: micros);
+        questionTimes[index] = Duration(microseconds: micros);
       }
     }
-    return attempt;
+    if (answerFor(run.position, questions[run.position]) == null) {
+      checked = false;
+    }
   }
 
-  GedSavedRun snapshot(List<GedQuestion> questions) => GedSavedRun(
+  GedSavedRun snapshot(
+    List<GedQuestion> questions, {
+    required bool indexed,
+    Set<String>? correctIds,
+  }) => GedSavedRun(
+    indexed: indexed,
+    correctIds: correctIds,
+    checked: checked,
     ids: [for (final q in questions) q.id],
     position: position,
     responses: {
       for (final (index, q) in questions.indexed)
-        if (answerFor(index, q) case final String value) q.id: value,
+        if ((drafts[index] ?? answerFor(index, q)) case final String value)
+          (indexed ? '$index' : q.id): value,
     },
     timeMicros: {
       for (final entry in questionTimes.entries)
-        questions[entry.key].id: entry.value.inMicroseconds,
+        (indexed ? '${entry.key}' : questions[entry.key].id):
+            entry.value.inMicroseconds,
     },
     deadline: deadline,
     review: review,
@@ -160,36 +183,59 @@ class _PracticeScreenState extends State<_PracticeScreen> {
   late final AppLifecycleListener _lifecycle;
   Duration _questionStartedAt = Duration.zero;
   bool _finished = false;
+  DateTime? _submittedAt;
 
   Stopwatch get _elapsed => widget.attempt.elapsed;
 
+  // Only deltas are used for pacing. The original deadline can outlast
+  // the nominal duration of a smaller catalog after resuming.
   Duration get _sessionElapsed {
-    final limit = widget.session.timeLimit;
-    final deadline = widget.attempt.deadline;
-    if (deadline == null || limit == null) return _elapsed.elapsed;
-    final left = deadline.difference(DateTime.now());
-    if (left <= Duration.zero) return limit;
-    if (left >= limit) return Duration.zero;
-    return limit - left;
+    final remaining = _remaining;
+    return remaining == null ? _elapsed.elapsed : -remaining;
   }
 
   Duration? get _remaining {
-    final limit = widget.session.timeLimit;
-    return limit == null ? null : limit - _sessionElapsed;
+    final deadline = widget.attempt.deadline;
+    if (deadline == null) return null;
+    final left = deadline.difference(_submittedAt ?? DateTime.now());
+    return left.isNegative ? Duration.zero : left;
   }
 
-  bool get _locked => _finished || _remaining == Duration.zero;
+  bool get _locked =>
+      _finished || _submittedAt != null || _remaining == Duration.zero;
 
   @override
   void initState() {
     super.initState();
     _lifecycle = AppLifecycleListener(
-      onResume: () {
-        if (ModalRoute.of(context)?.isCurrent == true) _canContinue();
+      onHide: () {
+        if (!widget.session.continuous || _finished) return;
+        _elapsed.stop();
+        _recordQuestionTime();
+        widget.onCheckpoint();
+      },
+      onResume: () async {
+        final route = ModalRoute.of(context);
+        if (route == null || !route.isActive) return;
+        if (!route.isCurrent && !widget.session.continuous) return;
+        if (await _canContinue(resuming: true) &&
+            mounted &&
+            WidgetsBinding.instance.lifecycleState ==
+                AppLifecycleState.resumed &&
+            widget.session.continuous &&
+            !widget.attempt.checked &&
+            !_finished) {
+          _elapsed.start();
+        }
       },
     );
     final remaining = _remaining;
-    _elapsed.start();
+    if (!widget.attempt.checked) _elapsed.start();
+    if (widget.session.continuous && widget.session.trackTime) {
+      _clock = Timer.periodic(const Duration(seconds: 1), (_) {
+        if (_elapsed.isRunning) setState(() {});
+      });
+    }
     _questionStartedAt = _sessionElapsed;
     if (remaining == null) return;
     _clock = Timer.periodic(const Duration(seconds: 1), (_) => _tickTimer());
@@ -205,17 +251,12 @@ class _PracticeScreenState extends State<_PracticeScreen> {
     _clock?.cancel();
     _expiry?.cancel();
     _elapsed.stop();
-    if (widget.session.reportsPacing &&
-        ModalRoute.of(context)?.isCurrent == true) {
-      _finish();
-      return;
-    }
     FocusScope.of(context).unfocus();
     setState(() {});
   }
 
   void _recordQuestionTime() {
-    if (!widget.session.reportsPacing && !widget.session.isTimed) return;
+    if (!widget.session.trackTime && !widget.session.isTimed) return;
     final elapsed = _sessionElapsed;
     final time = elapsed - _questionStartedAt;
     _questionStartedAt = elapsed;
@@ -240,20 +281,37 @@ class _PracticeScreenState extends State<_PracticeScreen> {
   }
 
   void _choose(int? choice) {
-    if (_locked || choice == null) return;
+    if (_locked || choice == null || widget.attempt.checked) return;
     setState(() => widget.attempt.choices[widget.attempt.position] = choice);
+    widget.onCheckpoint();
+  }
+
+  void _checkAnswer() {
+    if (_locked || _checking || widget.attempt.checked) return;
+    FocusScope.of(context).unfocus();
+    _elapsed.stop();
+    _recordQuestionTime();
+    if (_scroll.hasClients) _scroll.jumpTo(0);
+    setState(() => widget.attempt.checked = true);
     widget.onCheckpoint();
   }
 
   bool _checking = false;
 
-  Future<bool> _canContinue() async {
+  Future<bool> _canContinue({bool resuming = false}) async {
     if (_checking || _finished) return false;
     _checking = true;
     try {
       final online = await _requireConnection(context);
-      if (!mounted || ModalRoute.of(context)?.isCurrent != true) return false;
-      if (!online) Navigator.of(context).pop();
+      if (!mounted) return false;
+      final route = ModalRoute.of(context);
+      if (route == null || !route.isActive) return false;
+      if (!route.isCurrent && !resuming) return false;
+      if (!online) {
+        final navigator = Navigator.of(context);
+        if (!route.isCurrent) navigator.popUntil((r) => r == route);
+        navigator.pop();
+      }
       return online;
     } finally {
       _checking = false;
@@ -262,8 +320,29 @@ class _PracticeScreenState extends State<_PracticeScreen> {
 
   Future<void> _showQuestion(int index) async {
     if (index == widget.attempt.position) return;
-    if (_locked || !await _canContinue() || !mounted || _locked) return;
+    if (_locked || _checking) return;
+    final session = widget.session;
+    if (session.continuous) _elapsed.stop();
+    if (!await _canContinue() || !mounted || _locked) return;
     _recordQuestionTime();
+    if (session.continuous) {
+      if (index == session.questions.length) {
+        _checking = true;
+        try {
+          final group = await _onlineQuestions(context, session.nextGroup!());
+          if (!mounted || _locked || group == null) return;
+          session.questions.addAll(group);
+        } finally {
+          _checking = false;
+        }
+        if (index == session.questions.length) {
+          await _finish();
+          return;
+        }
+      }
+      widget.attempt.checked = false;
+      _elapsed.start();
+    }
     FocusScope.of(context).unfocus();
     if (_scroll.hasClients) _scroll.jumpTo(0);
     setState(() => widget.attempt.position = index);
@@ -285,8 +364,15 @@ class _PracticeScreenState extends State<_PracticeScreen> {
   }
 
   Future<void> _finish() async {
-    if (!await _canContinue() || !mounted) return;
-    final timeExpired = _remaining == Duration.zero;
+    if (_checking || _finished) return;
+    // Freeze responses and pacing at Finish, including during connection retries.
+    final submittedAt = DateTime.now().toUtc();
+    setState(() => _submittedAt = submittedAt);
+    if (widget.session.continuous) _elapsed.stop();
+    if (!await _canContinue() || !mounted) {
+      if (mounted) setState(() => _submittedAt = null);
+      return;
+    }
     _finished = true;
     _clock?.cancel();
     _expiry?.cancel();
@@ -295,7 +381,7 @@ class _PracticeScreenState extends State<_PracticeScreen> {
     FocusScope.of(context).unfocus();
     final session = widget.session;
     final attempt = widget.attempt;
-    final report = session.snapshot(attempt, timeExpired);
+    final report = session.snapshot(attempt, submittedAt);
     final skillCheck = widget.onSkillCheck;
     Navigator.of(context).pushReplacement<void, _PracticeCompletion>(
       MaterialPageRoute(
@@ -326,9 +412,31 @@ class _PracticeScreenState extends State<_PracticeScreen> {
     final atEnd = index == questions.length - 1;
     final stimulus = question.stimulus;
     final remaining = _remaining;
-    final seconds = remaining == null ? null : _displaySeconds(remaining);
+    final drill = session.continuous;
+    final showClock = drill && session.trackTime;
+    final seconds = showClock
+        ? attempt.checked
+              ? _displaySeconds(attempt.questionTimes[index] ?? Duration.zero)
+              : ((attempt.questionTimes[index] ?? Duration.zero) +
+                        (_sessionElapsed - _questionStartedAt))
+                    .inSeconds
+        : remaining == null
+        ? null
+        : _displaySeconds(remaining);
+    final response = attempt.answerFor(index, question);
+    final checked = session.continuous && attempt.checked && response != null;
     final diagnostic = session.diagnostic;
+    final subject = diagnostic?[index].subject ?? session.subject;
     final canAdvance = !atEnd && !_locked;
+    final accent = subject == null
+        ? NebulaTheme.accents(context).violet
+        : _subjectAccent(context, subject);
+    final title = drill && subject != null
+        ? l10n._gedCopy(
+            '${subject.shortTitle} practice',
+            '${subject.shortTitle} လေ့ကျင့်ရန်',
+          )
+        : gedTopicLabel(session.title);
     return PopScope<_PracticeCompletion>(
       onPopInvokedWithResult: (didPop, _) {
         if (didPop && !_finished) {
@@ -338,20 +446,45 @@ class _PracticeScreenState extends State<_PracticeScreen> {
       },
       child: Scaffold(
         appBar: AppBar(
-          title: Text(session.title, overflow: TextOverflow.ellipsis),
+          centerTitle: drill ? false : null,
+          titleSpacing: drill ? 0 : null,
+          title: Text(
+            title,
+            style: drill ? AppTypeScale.title2(context) : null,
+            overflow: TextOverflow.ellipsis,
+          ),
           actions: [
             if (seconds != null)
               Padding(
                 padding: const EdgeInsetsDirectional.only(end: AppSpacing.md),
                 child: Semantics(
-                  label:
-                      '${seconds ~/ 60} minutes and ${seconds % 60} seconds remaining',
+                  label: showClock
+                      ? l10n._gedCopy(
+                          'Time on this question: ${_formatClock(seconds)}',
+                          'ဖြေဆိုချိန် ${_formatClock(seconds)}',
+                        )
+                      : '${seconds ~/ 60} minutes and ${seconds % 60} seconds remaining',
                   excludeSemantics: true,
-                  child: Text(
-                    _formatClock(seconds),
-                    style: AppTypeScale.callout(
-                      context,
-                      fontWeight: FontWeight.w600,
+                  child: Container(
+                    padding: showClock
+                        ? const EdgeInsets.symmetric(
+                            horizontal: AppSpacing.md,
+                            vertical: AppSpacing.xs,
+                          )
+                        : null,
+                    decoration: showClock
+                        ? BoxDecoration(
+                            color: accent.withValues(alpha: .1),
+                            borderRadius: BorderRadius.circular(AppRadius.pill),
+                          )
+                        : null,
+                    child: Text(
+                      _formatClock(seconds),
+                      style: AppTypeScale.callout(
+                        context,
+                        color: showClock ? accent : null,
+                        fontWeight: FontWeight.w600,
+                      ),
                     ),
                   ),
                 ),
@@ -365,7 +498,27 @@ class _PracticeScreenState extends State<_PracticeScreen> {
               controller: _scroll,
               padding: const EdgeInsets.fromLTRB(20, 10, 20, 24),
               children: [
-                if (!session.isPractice || questions.length > 1) ...[
+                if (drill) ...[
+                  const SizedBox(height: AppSpacing.md),
+                  Text(
+                    l10n._gedCopy(
+                      'Question ${index + 1}',
+                      'မေးခွန်း ${index + 1}',
+                    ),
+                    style: AppTypeScale.headline(context, color: accent),
+                  ),
+                  const SizedBox(height: AppSpacing.sm),
+                  if (!checked) ...[
+                    Semantics(
+                      header: true,
+                      child: Text(
+                        gedTopicLabel(question.topic),
+                        style: AppTypeScale.pageTitle(context),
+                      ),
+                    ),
+                    const SizedBox(height: AppSpacing.xxl),
+                  ],
+                ] else if (!session.isPractice || questions.length > 1) ...[
                   Text(
                     l10n._gedCopy(
                       '${index + 1} of ${questions.length} in this set',
@@ -380,6 +533,9 @@ class _PracticeScreenState extends State<_PracticeScreen> {
                   ExcludeSemantics(
                     child: LinearProgressIndicator(
                       value: (index + 1) / questions.length,
+                      color: subject == null
+                          ? null
+                          : _subjectAccent(context, subject),
                       minHeight: AppSpacing.xs,
                       borderRadius: BorderRadius.circular(AppRadius.pill),
                     ),
@@ -390,7 +546,9 @@ class _PracticeScreenState extends State<_PracticeScreen> {
                   Semantics(liveRegion: true, child: const Text('Time is up')),
                   const SizedBox(height: 12),
                 ],
-                if (session.reportsPacing && atEnd) ...[
+                if (session.recordsPractice &&
+                    !session.continuous &&
+                    atEnd) ...[
                   Text(
                     l10n._gedCopy(
                       'Last available question',
@@ -411,10 +569,12 @@ class _PracticeScreenState extends State<_PracticeScreen> {
                       color: palette.textSecondary,
                     ),
                   ),
-                if (!session.isPractice || session.title != question.topic) ...[
+                if (!drill &&
+                    (!session.isPractice ||
+                        session.title != question.topic)) ...[
                   Text(
                     session.isPractice
-                        ? question.topic
+                        ? gedTopicLabel(question.topic)
                         : diagnostic == null
                         ? question.label
                         : 'Question ${index + 1}',
@@ -422,120 +582,140 @@ class _PracticeScreenState extends State<_PracticeScreen> {
                   ),
                   const SizedBox(height: 12),
                 ],
-                if (question.figure case final figure?
-                    when question is! GedChoiceQuestion ||
-                        question.regions.isEmpty) ...[
-                  _GedFigure(
-                    asset: figure.asset,
-                    description: figure.description,
-                  ),
-                  const SizedBox(height: 12),
-                ],
-                if (stimulus != null) ...[
-                  SurfaceCard(
-                    padding: const EdgeInsets.all(16),
-                    child: Align(
-                      alignment: Alignment.centerLeft,
-                      child: GedPassage(stimulus),
+                if (checked)
+                  _InstantFeedback(question: question, response: response)
+                else ...[
+                  if (question.figure case final figure?
+                      when question is! GedChoiceQuestion ||
+                          question.regions.isEmpty) ...[
+                    _GedFigure(
+                      asset: figure.asset,
+                      description: figure.description,
                     ),
-                  ),
-                  const SizedBox(height: 18),
-                ],
-                Text(
-                  question.prompt,
-                  style: AppTypeScale.headline(context).copyWith(height: 1.45),
-                ),
-                const SizedBox(height: 18),
-                switch (question) {
-                  GedChoiceQuestion(:final choices, :final dropdown)
-                      when dropdown =>
-                    DropdownButtonFormField<int>(
-                      key: ValueKey(question.id),
-                      initialValue: attempt.choices[index],
-                      isExpanded: true,
-                      decoration: InputDecoration(
-                        labelText: l10n.yourAnswerLabel,
+                    const SizedBox(height: 12),
+                  ],
+                  if (stimulus != null) ...[
+                    SurfaceCard(
+                      padding: const EdgeInsets.all(16),
+                      child: Align(
+                        alignment: Alignment.centerLeft,
+                        child: GedPassage(stimulus),
                       ),
-                      items: [
-                        for (final (i, choice) in choices.indexed)
-                          DropdownMenuItem(value: i, child: Text(choice)),
-                      ],
-                      onChanged: _locked ? null : _choose,
                     ),
-                  GedChoiceQuestion(:final regions) when regions.isNotEmpty =>
-                    _AreaResponse(
-                      question: question,
-                      selected: attempt.choices[index],
-                      onChanged: _locked ? null : _choose,
-                    ),
-                  GedChoiceQuestion(:final choices) => RadioGroup<int>(
-                    groupValue: attempt.choices[index],
-                    onChanged: _choose,
-                    child: Column(
-                      children: [
-                        for (final (i, choice) in choices.indexed)
-                          Padding(
-                            padding: const EdgeInsets.only(bottom: 8),
-                            child: Card(
-                              margin: EdgeInsets.zero,
-                              clipBehavior: Clip.antiAlias,
-                              color: attempt.choices[index] == i
-                                  ? palette.primaryContainer
-                                  : palette.surfaceLow,
-                              shape: RoundedRectangleBorder(
-                                borderRadius: BorderRadius.circular(
-                                  AppRadius.md,
+                    const SizedBox(height: 18),
+                  ],
+                  Text(
+                    question.prompt,
+                    style: drill
+                        ? AppTypeScale.title2(context).copyWith(height: 1.32)
+                        : AppTypeScale.headline(context).copyWith(height: 1.45),
+                  ),
+                  SizedBox(height: drill ? AppSpacing.xxl : AppSpacing.lg + 2),
+                  switch (question) {
+                    GedChoiceQuestion(:final choices, :final dropdown)
+                        when dropdown =>
+                      DropdownButtonFormField<int>(
+                        key: ValueKey(index),
+                        initialValue: attempt.choices[index],
+                        isExpanded: true,
+                        decoration: InputDecoration(
+                          labelText: l10n.yourAnswerLabel,
+                        ),
+                        items: [
+                          for (final (i, choice) in choices.indexed)
+                            DropdownMenuItem(value: i, child: Text(choice)),
+                        ],
+                        onChanged: _locked ? null : _choose,
+                      ),
+                    GedChoiceQuestion(:final regions) when regions.isNotEmpty =>
+                      _AreaResponse(
+                        question: question,
+                        selected: attempt.choices[index],
+                        onChanged: _locked ? null : _choose,
+                      ),
+                    GedChoiceQuestion(:final choices) => RadioGroup<int>(
+                      groupValue: attempt.choices[index],
+                      onChanged: _choose,
+                      child: Column(
+                        children: [
+                          for (final (i, choice) in choices.indexed)
+                            if (drill)
+                              Padding(
+                                padding: const EdgeInsets.only(
+                                  bottom: AppSpacing.md,
                                 ),
-                                side: BorderSide(
+                                child: _DrillChoice(
+                                  index: i,
+                                  choice: choice,
+                                  selected: attempt.choices[index] == i,
+                                  enabled: !_locked,
+                                ),
+                              )
+                            else
+                              Padding(
+                                padding: const EdgeInsets.only(bottom: 8),
+                                child: Card(
+                                  margin: EdgeInsets.zero,
+                                  clipBehavior: Clip.antiAlias,
                                   color: attempt.choices[index] == i
-                                      ? palette.primary
-                                      : palette.controlBorder,
+                                      ? palette.primaryContainer
+                                      : palette.surfaceLow,
+                                  shape: RoundedRectangleBorder(
+                                    borderRadius: BorderRadius.circular(
+                                      AppRadius.md,
+                                    ),
+                                    side: BorderSide(
+                                      color: attempt.choices[index] == i
+                                          ? palette.primary
+                                          : palette.controlBorder,
+                                    ),
+                                  ),
+                                  child: RadioListTile<int>(
+                                    value: i,
+                                    enabled: !_locked,
+                                    selected: attempt.choices[index] == i,
+                                    contentPadding: const EdgeInsets.symmetric(
+                                      horizontal: AppSpacing.md,
+                                      vertical: AppSpacing.xs,
+                                    ),
+                                    title: Text(gedChoiceLabel(i, choice)),
+                                  ),
                                 ),
                               ),
-                              child: RadioListTile<int>(
-                                value: i,
-                                enabled: !_locked,
-                                selected: attempt.choices[index] == i,
-                                contentPadding: const EdgeInsets.symmetric(
-                                  horizontal: AppSpacing.md,
-                                  vertical: AppSpacing.xs,
-                                ),
-                                title: Text(gedChoiceLabel(i, choice)),
-                              ),
-                            ),
-                          ),
-                      ],
-                    ),
-                  ),
-                  GedWrittenQuestion(:final orderOptions)
-                      when orderOptions.isNotEmpty =>
-                    _OrderResponse(
-                      options: orderOptions,
-                      response: attempt.drafts[index],
-                      onChanged: _locked
-                          ? null
-                          : (value) {
-                              setState(() => attempt.drafts[index] = value);
-                              widget.onCheckpoint();
-                            },
-                    ),
-                  GedWrittenQuestion(:final isExtendedResponse) =>
-                    TextFormField(
-                      key: ValueKey(index),
-                      initialValue: attempt.drafts[index],
-                      readOnly: _locked,
-                      minLines: isExtendedResponse ? 6 : 2,
-                      maxLines: 10,
-                      decoration: InputDecoration(
-                        labelText: l10n._gedCopy('Your answer', 'သင့်အဖြေ'),
+                        ],
                       ),
-                      onChanged: (value) {
-                        if (_locked) return;
-                        attempt.drafts[index] = value;
-                        widget.onCheckpoint();
-                      },
                     ),
-                },
+                    GedWrittenQuestion(:final orderOptions)
+                        when orderOptions.isNotEmpty =>
+                      _OrderResponse(
+                        options: orderOptions,
+                        response: attempt.drafts[index],
+                        onChanged: _locked
+                            ? null
+                            : (value) {
+                                if (_locked) return;
+                                setState(() => attempt.drafts[index] = value);
+                                widget.onCheckpoint();
+                              },
+                      ),
+                    GedWrittenQuestion(:final isExtendedResponse) =>
+                      TextFormField(
+                        key: ValueKey(index),
+                        initialValue: attempt.drafts[index],
+                        readOnly: _locked,
+                        minLines: isExtendedResponse ? 6 : 2,
+                        maxLines: 10,
+                        decoration: InputDecoration(
+                          labelText: l10n._gedCopy('Your answer', 'သင့်အဖြေ'),
+                        ),
+                        onChanged: (value) {
+                          if (_locked) return;
+                          setState(() => attempt.drafts[index] = value);
+                          widget.onCheckpoint();
+                        },
+                      ),
+                  },
+                ],
               ],
             ),
           ),
@@ -554,45 +734,79 @@ class _PracticeScreenState extends State<_PracticeScreen> {
                   vertical: 8,
                 ),
                 child: OverflowBar(
-                  alignment: index == 0
+                  alignment: index == 0 && !session.continuous
                       ? MainAxisAlignment.end
                       : MainAxisAlignment.spaceBetween,
                   spacing: 8,
                   overflowSpacing: 4,
                   overflowAlignment: OverflowBarAlignment.center,
                   children: [
-                    if (index > 0)
+                    if (session.continuous) ...[
                       TextButton(
-                        onPressed: () => _showQuestion(index - 1),
-                        child: Text(l10n._gedCopy('Previous', 'နောက်သို့')),
-                      ),
-                    if (session.isTimed)
-                      TextButton(
-                        onPressed: _openQuestionList,
-                        child: Text(
-                          l10n._gedCopy('Question list', 'မေးခွန်းစာရင်း'),
-                        ),
-                      ),
-                    if (diagnostic == null && canAdvance)
-                      OutlinedButton(
                         onPressed: _finish,
+                        style: TextButton.styleFrom(
+                          textStyle: AppTypeScale.headline(context),
+                        ),
                         child: Text(l10n.finishLesson),
                       ),
-                    FilledButton(
-                      onPressed: canAdvance
-                          ? () => _showQuestion(index + 1)
-                          : _finish,
-                      child: Text(
-                        canAdvance
-                            ? l10n._gedCopy('Next', 'ဆက်မည်')
-                            : diagnostic == null
-                            ? l10n.finishLesson
-                            : l10n._gedCopy(
-                                'Finish diagnostic',
-                                'အရည်အချင်းစစ် ပြီးမည်',
-                              ),
+                      if (!checked && response == null)
+                        TextButton(
+                          onPressed: () => _showQuestion(index + 1),
+                          child: Text(l10n._gedCopy('Skip', 'ကျော်မည်')),
+                        ),
+                      FilledButton(
+                        style: FilledButton.styleFrom(
+                          minimumSize: Size(response == null ? 96 : 190, 56),
+                          textStyle: AppTypeScale.headline(context),
+                          shape: RoundedRectangleBorder(
+                            borderRadius: BorderRadius.circular(AppRadius.lg),
+                          ),
+                        ),
+                        onPressed: checked
+                            ? () => _showQuestion(index + 1)
+                            : response == null
+                            ? null
+                            : _checkAnswer,
+                        child: Text(
+                          checked
+                              ? l10n._gedCopy('Next', 'ဆက်မည်')
+                              : l10n._gedCopy('Enter', 'အဖြေတင်မည်'),
+                        ),
                       ),
-                    ),
+                    ] else ...[
+                      if (index > 0)
+                        TextButton(
+                          onPressed: () => _showQuestion(index - 1),
+                          child: Text(l10n._gedCopy('Previous', 'နောက်သို့')),
+                        ),
+                      if (session.isTimed)
+                        TextButton(
+                          onPressed: _openQuestionList,
+                          child: Text(
+                            l10n._gedCopy('Question list', 'မေးခွန်းစာရင်း'),
+                          ),
+                        ),
+                      if (diagnostic == null && canAdvance)
+                        OutlinedButton(
+                          onPressed: _finish,
+                          child: Text(l10n.finishLesson),
+                        ),
+                      FilledButton(
+                        onPressed: canAdvance
+                            ? () => _showQuestion(index + 1)
+                            : _finish,
+                        child: Text(
+                          canAdvance
+                              ? l10n._gedCopy('Next', 'ဆက်မည်')
+                              : diagnostic == null
+                              ? l10n.finishLesson
+                              : l10n._gedCopy(
+                                  'Finish diagnostic',
+                                  'အရည်အချင်းစစ် ပြီးမည်',
+                                ),
+                        ),
+                      ),
+                    ],
                   ],
                 ),
               ),
@@ -604,8 +818,125 @@ class _PracticeScreenState extends State<_PracticeScreen> {
   }
 }
 
+class _InstantFeedback extends StatelessWidget {
+  const _InstantFeedback({required this.question, required this.response});
+  final GedQuestion question;
+  final String response;
+
+  @override
+  Widget build(BuildContext context) {
+    final l10n = AppLocalizations.of(context);
+    final solution = question.solution;
+    final outcome = solution.assess(response);
+    final palette = AppColors.of(context);
+    final correct = outcome == GedAnswerOutcome.correct;
+    final selfReview = !solution.isScored;
+    final reason = solution.wrongReasons[response];
+
+    Widget answerBlock(
+      String title,
+      String answer,
+      String? explanation,
+      Color color,
+      IconData icon,
+    ) => Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      spacing: AppSpacing.sm,
+      children: [
+        Row(
+          children: [
+            Icon(icon, color: color, size: 21),
+            const SizedBox(width: AppSpacing.sm),
+            Expanded(
+              child: Text(
+                title,
+                style: AppTypeScale.callout(
+                  context,
+                  color: color,
+                  fontWeight: FontWeight.w600,
+                ),
+              ),
+            ),
+          ],
+        ),
+        Text(answer, style: AppTypeScale.headline(context)),
+        if (explanation != null && explanation.isNotEmpty)
+          GedPassage(explanation),
+      ],
+    );
+
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      spacing: AppSpacing.lg,
+      children: [
+        Semantics(
+          header: true,
+          child: Text(
+            question.prompt,
+            style: AppTypeScale.headline(context).copyWith(height: 1.4),
+          ),
+        ),
+        Semantics(
+          liveRegion: true,
+          child: SurfaceCard(
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: [
+                if (!correct) ...[
+                  answerBlock(
+                    selfReview
+                        ? l10n._gedCopy('Your answer', 'သင့်အဖြေ')
+                        : l10n._gedCopy(
+                            'Your answer · Incorrect',
+                            'သင့်အဖြေ · မှားသည်',
+                          ),
+                    response,
+                    reason,
+                    selfReview ? palette.textSecondary : palette.error,
+                    selfReview
+                        ? CupertinoIcons.pencil
+                        : CupertinoIcons.xmark_circle_fill,
+                  ),
+                  Divider(height: AppSpacing.lg * 2, color: palette.border),
+                ],
+                answerBlock(
+                  selfReview
+                      ? l10n._gedCopy('Suggested answer', 'နမူနာအဖြေ')
+                      : correct
+                      ? l10n._gedCopy(
+                          'Your answer · Correct',
+                          'သင့်အဖြေ · မှန်သည်',
+                        )
+                      : l10n._gedCopy('Correct answer', 'အဖြေမှန်'),
+                  correct ? response : solution.answer,
+                  solution.explanation,
+                  selfReview ? palette.textSecondary : palette.success,
+                  selfReview
+                      ? CupertinoIcons.book
+                      : CupertinoIcons.check_mark_circled_solid,
+                ),
+              ],
+            ),
+          ),
+        ),
+        _TeachingNotes(
+          key: ValueKey(question.id),
+          question: question,
+          response: response,
+          practice: true,
+        ),
+      ],
+    );
+  }
+}
+
 class _SessionSummary extends StatelessWidget {
-  const _SessionSummary({required this.session, required this.attempt});
+  const _SessionSummary({
+    required this.session,
+    required this.attempt,
+    this.originalCorrect,
+  });
+  final int? originalCorrect;
 
   final _PracticeSession session;
   final _PracticeAttempt attempt;
@@ -613,16 +944,41 @@ class _SessionSummary extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final diagnostic = session.diagnostic;
+    final grades = attempt.originalCorrectIds;
+    final currentCorrect = {
+      if (originalCorrect != null)
+        for (final (index, question) in session.questions.indexed)
+          if (attempt.outcomeFor(index, question) == GedAnswerOutcome.correct)
+            question.id,
+    };
+    // Older results stored only the total. If it conflicts with today's key,
+    // there is no reliable way to attribute mistakes to individual questions.
+    final legacyMismatch =
+        originalCorrect != null &&
+        grades == null &&
+        originalCorrect != currentCorrect.length;
+    final changed =
+        legacyMismatch ||
+        (grades != null &&
+            (grades.length != currentCorrect.length ||
+                !grades.containsAll(currentCorrect)));
     return _SessionResultsPage(
       title: diagnostic == null ? 'Practice complete' : 'Diagnostic results',
-      mistakes: _AnswerReview.forSession(
-        session: session,
-        attempt: attempt,
-        finished: true,
-      ).entries,
+      gradingChanged: changed,
+      mistakes: legacyMismatch
+          ? const []
+          : _AnswerReview.forSession(
+              session: session,
+              attempt: attempt,
+              finished: true,
+            ).entries,
       children: [
         if (diagnostic != null)
-          _DiagnosticSummary(diagnostic: diagnostic, attempt: attempt)
+          _DiagnosticSummary(
+            diagnostic: diagnostic,
+            attempt: attempt,
+            legacyScore: legacyMismatch ? originalCorrect : null,
+          )
         else
           _PracticeSummary(session: session, attempt: attempt),
       ],
@@ -753,6 +1109,7 @@ class _SavedSessionSummary extends StatelessWidget {
             answers: result.answers,
             questionsById: questionsById,
             timeExpired: result.timeExpired,
+            acrossTopics: !timedPractice && topic == null,
           ),
         ],
       ],
@@ -781,25 +1138,33 @@ List<_ReviewEntry> _savedMistakes(
             questionsById[answer.questionId]?.label ?? 'Unavailable question',
         question: questionsById[answer.questionId],
         subject: subject,
-        response: answer.response,
+        response: switch ((questionsById[answer.questionId], answer.response)) {
+          (final GedChoiceQuestion question, final String response) =>
+            question.currentLabel(response) ?? response,
+          _ => answer.response,
+        },
         detailTitle: null,
         index: null,
       ),
 ];
 
-class _SessionResultsPage extends StatelessWidget {
+class _SessionResultsPage extends ConsumerWidget {
   const _SessionResultsPage({
     required this.title,
     required this.children,
     required this.mistakes,
+    this.gradingChanged = false,
   });
+
+  final bool gradingChanged;
 
   final String title;
   final List<Widget> children;
   final List<_ReviewEntry> mistakes;
 
   @override
-  Widget build(BuildContext context) {
+  Widget build(BuildContext context, WidgetRef ref) {
+    final canReview = ref.watch(_gedProProvider);
     return Scaffold(
       appBar: AppBar(title: Text(title)),
       body: SafeArea(
@@ -809,9 +1174,13 @@ class _SessionResultsPage extends StatelessWidget {
             children: [
               ...children,
               const SizedBox(height: AppSpacing.lg),
-              if (mistakes.isEmpty)
+              if (canReview && gradingChanged)
+                const Text(
+                  'The answer key changed. Your original score is shown. Review excludes questions with conflicting grades.',
+                ),
+              if (canReview && mistakes.isEmpty && !gradingChanged)
                 const Text('No mistakes to review')
-              else
+              else if (canReview && mistakes.isNotEmpty)
                 FilledButton(
                   onPressed: () => Navigator.of(context).push<void>(
                     MaterialPageRoute(
@@ -846,6 +1215,10 @@ class _AnswerReview extends StatelessWidget {
     final diagnostic = finished ? session.diagnostic : null;
     for (final (index, question) in session.questions.indexed) {
       final response = attempt.answerFor(index, question);
+      if (finished &&
+          attempt.originalCorrectIds?.contains(question.id) == true) {
+        continue;
+      }
       if (finished &&
           question.solution.assess(response) != GedAnswerOutcome.incorrect) {
         continue;
@@ -934,16 +1307,20 @@ class _AnswerReview extends StatelessWidget {
                         : const Icon(Icons.chevron_right),
                     onTap: question == null
                         ? null
-                        : () {
+                        : () async {
                             if (!finished) {
                               Navigator.of(context).pop(entry.index);
                               return;
                             }
+                            final loaded = await _onlineQuestions(context, [
+                              question,
+                            ]);
+                            if (!context.mounted || loaded == null) return;
                             Navigator.of(context).push<void>(
                               MaterialPageRoute(
                                 builder: (_) => _GedResponsePage(
                                   subject: entry.subject,
-                                  question: question,
+                                  question: loaded.single,
                                   response: entry.response,
                                   title: entry.detailTitle,
                                   outcome: GedAnswerOutcome.incorrect,
@@ -1057,11 +1434,13 @@ class _PracticePacingSummary extends StatelessWidget {
     required this.answers,
     required this.questionsById,
     this.timeExpired = false,
+    this.acrossTopics = false,
   });
 
   final List<GedSessionAnswer> answers;
   final Map<String, GedQuestion> questionsById;
   final bool timeExpired;
+  final bool acrossTopics;
 
   @override
   Widget build(BuildContext context) {
@@ -1078,10 +1457,15 @@ class _PracticePacingSummary extends StatelessWidget {
     var total = Duration.zero;
     var overTarget = 0;
     for (final answer in answers) {
-      final duration = answer.time;
-      if (duration == null) continue;
+      final recorded = answer.time;
+      if (recorded == null) continue;
+      final duration = acrossTopics
+          ? Duration(seconds: _displaySeconds(recorded))
+          : recorded;
       final question = questionsById[answer.questionId];
-      final target = question == null ? null : gedQuestionTimeTarget(question);
+      final target = question == null || acrossTopics
+          ? null
+          : gedQuestionTimeTarget(question);
       if (target != null && duration > target) overTarget++;
       total += duration;
       timings.add((
@@ -1091,7 +1475,7 @@ class _PracticePacingSummary extends StatelessWidget {
         outcome: answer.outcome,
       ));
     }
-    timings.sort((a, b) => b.duration.compareTo(a.duration));
+    if (!acrossTopics) timings.sort((a, b) => b.duration.compareTo(a.duration));
     final average = timings.isEmpty ? Duration.zero : total ~/ timings.length;
 
     return Column(
@@ -1134,23 +1518,32 @@ class _PracticePacingSummary extends StatelessWidget {
           SurfaceCard(
             padding: EdgeInsets.zero,
             child: ExpansionTile(
+              initiallyExpanded: acrossTopics,
               title: Text(
                 l10n._gedCopy('Question times', 'မေးခွန်းအလိုက် ဖြေဆိုချိန်'),
               ),
-              subtitle: Text(
-                '${l10n._gedCopy('Longest', 'အကြာဆုံး')} · '
-                '${timings.first.question?.label ?? 'Unavailable question'} · '
-                '${_formatClock(_displaySeconds(timings.first.duration))}',
-              ),
+              subtitle: acrossTopics
+                  ? null
+                  : Text(
+                      '${l10n._gedCopy('Longest', 'အကြာဆုံး')} · '
+                      '${timings.first.question?.label ?? 'Unavailable question'} · '
+                      '${_formatClock(_displaySeconds(timings.first.duration))}',
+                    ),
               shape: const Border(),
               collapsedShape: const Border(),
               children: [
-                for (final (:question, :duration, :target, :outcome) in timings)
+                for (final (i, (:question, :duration, :target, :outcome))
+                    in timings.indexed)
                   ListTile(
                     title: Text(
                       question == null
                           ? 'Unavailable question'
-                          : '${question.label} · ${question.topic}',
+                          : acrossTopics
+                          ? l10n._gedCopy(
+                              'Question ${i + 1} · ${gedTopicLabel(question.topic)}',
+                              'မေးခွန်း ${i + 1} · ${gedTopicLabel(question.topic)}',
+                            )
+                          : '${question.label} · ${gedTopicLabel(question.topic)}',
                     ),
                     subtitle: Column(
                       crossAxisAlignment: CrossAxisAlignment.start,
@@ -1189,7 +1582,12 @@ class _PracticePacingSummary extends StatelessWidget {
 }
 
 class _DiagnosticSummary extends StatelessWidget {
-  const _DiagnosticSummary({required this.diagnostic, required this.attempt});
+  const _DiagnosticSummary({
+    required this.diagnostic,
+    required this.attempt,
+    this.legacyScore,
+  });
+  final int? legacyScore;
 
   final List<GedDiagnosticItem> diagnostic;
   final _PracticeAttempt attempt;
@@ -1200,16 +1598,17 @@ class _DiagnosticSummary extends StatelessWidget {
     for (final (index, item) in diagnostic.indexed) {
       final previous = scores[item.subject] ?? (correct: 0, total: 0);
       final right =
-          attempt.outcomeFor(index, item.question) == GedAnswerOutcome.correct;
+          attempt.originalCorrectIds?.contains(item.question.id) ??
+          (attempt.outcomeFor(index, item.question) ==
+              GedAnswerOutcome.correct);
       scores[item.subject] = (
         correct: previous.correct + (right ? 1 : 0),
         total: previous.total + 1,
       );
     }
-    final correct = scores.values.fold(
-      0,
-      (total, subject) => total + subject.correct,
-    );
+    final correct =
+        legacyScore ??
+        scores.values.fold<int>(0, (total, subject) => total + subject.correct);
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
@@ -1217,16 +1616,21 @@ class _DiagnosticSummary extends StatelessWidget {
           '$correct of ${diagnostic.length} correct',
           style: AppTypeScale.title2(context),
         ),
+        if (diagnostic.isNotEmpty) ...[
+          const SizedBox(height: AppSpacing.md),
+          _BaselineCard(correct: correct, total: diagnostic.length),
+        ],
         const SizedBox(height: AppSpacing.sm),
-        IosGroupedSection(
-          children: [
-            for (final MapEntry(key: subject, value: score) in scores.entries)
-              IosGroupedRow(
-                title: Text(subject.shortTitle),
-                subtitle: Text('${score.correct} of ${score.total} correct'),
-              ),
-          ],
-        ),
+        if (legacyScore == null)
+          IosGroupedSection(
+            children: [
+              for (final MapEntry(key: subject, value: score) in scores.entries)
+                IosGroupedRow(
+                  title: Text(subject.shortTitle),
+                  subtitle: Text('${score.correct} of ${score.total} correct'),
+                ),
+            ],
+          ),
       ],
     );
   }

@@ -44,11 +44,12 @@ class _GedAccountGateState extends ConsumerState<GedAccountGate> {
       key: ValueKey((auth.status, accountId)),
       home: switch ((auth.status, accountId)) {
         (AuthStatus.loading, _) => const Scaffold(body: IosStateView.loading()),
-        (AuthStatus.authenticated, final String id) => GedHomePage(
-          accountId: id,
-          email: auth.email,
-          displayName: auth.displayName,
-        ),
+        (AuthStatus.authenticated, final String id) when id.trim().isNotEmpty =>
+          GedHomePage(
+            accountId: id,
+            email: auth.email,
+            displayName: auth.displayName,
+          ),
         _ => const AuthScreen(presentation: AuthPresentation.ged),
       },
     );

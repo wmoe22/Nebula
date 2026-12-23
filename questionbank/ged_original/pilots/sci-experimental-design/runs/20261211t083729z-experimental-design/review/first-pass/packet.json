@@ -1,0 +1,98 @@
+[
+  {
+    "slot": "ED1",
+    "format": "choice",
+    "passage": null,
+    "prompt": "Four strips cut from the same sheet of cardstock have equal widths but different lengths. A student clamps 2 centimeters of each strip to a table, hangs the same small weight from its free end, and measures how far the end bends downward. Which variable does the student intentionally change?",
+    "choices": [
+      "The width of the strip",
+      "The length of the strip",
+      "The weight hung from the strip",
+      "The distance the end bends downward"
+    ],
+    "tools": {
+      "calculator": false,
+      "formulaSheet": false
+    }
+  },
+  {
+    "slot": "ED2",
+    "format": "choice",
+    "passage": null,
+    "prompt": "Students test different insulating sleeves on identical cups of warm water. Each cup starts with the same amount of water at the same temperature. After 10 minutes in the same room, students subtract each cup's final water temperature from its starting water temperature. Which outcome do the students compare across sleeves?",
+    "choices": [
+      "The starting temperature of the water",
+      "The temperature of the air around the cups",
+      "The difference between the final water temperature and the air temperature",
+      "The decrease in water temperature over 10 minutes"
+    ],
+    "tools": {
+      "calculator": false,
+      "formulaSheet": false
+    }
+  },
+  {
+    "slot": "ED3",
+    "format": "choice",
+    "passage": "A class uses the same toy car body, ramp, and floor in four setups. The car is released without a push. In each trial the class measures how far it rolls across the floor after leaving the ramp.\n\nSetup 1: Rubber wheels, 3 cm in diameter, lower start mark.\nSetup 2: Rubber wheels, 5 cm in diameter, higher start mark.\nSetup 3: Plastic wheels, 3 cm in diameter, lower start mark.\nSetup 4: Plastic wheels, 5 cm in diameter, lower start mark.",
+    "prompt": "Which two setups should the class compare to test the effect of wheel material on the distance the car rolls?",
+    "choices": [
+      "Setups 1 and 3",
+      "Setups 1 and 4",
+      "Setups 2 and 3",
+      "Setups 2 and 4"
+    ],
+    "tools": {
+      "calculator": false,
+      "formulaSheet": false
+    }
+  },
+  {
+    "slot": "ED4",
+    "format": "choice",
+    "passage": null,
+    "prompt": "A class tests which brand of paper towel holds the most water after dripping. Students cut equal-size sheets from each brand and record each sheet's dry mass. They soak each sheet for 5 seconds, hold it above the water for 5 seconds, and then measure its wet mass on the same scale. They rank the brands by wet mass alone. What is the main problem with their comparison?",
+    "choices": [
+      "It favors sheets with more surface area because the students used different sheet sizes.",
+      "It includes the water that dripped out before the wet mass was measured.",
+      "It counts each sheet's starting mass along with the mass of water it still holds.",
+      "It favors sheets that absorbed water over a longer time because the soak times differed."
+    ],
+    "tools": {
+      "calculator": false,
+      "formulaSheet": false
+    }
+  },
+  {
+    "slot": "ED5",
+    "format": "choice",
+    "passage": null,
+    "prompt": "Students want to test whether felt pads on chair legs change the sound level when a chair slides. They pull the same chair along the same marked path with and without pads. A sound meter stays in one place. During the first trials, the students notice that the chair moves at different speeds. Which change best addresses that weakness while preserving the outcome they want to measure?",
+    "choices": [
+      "Use evenly spaced floor marks and a steady beat to guide the chair at the same pace in both conditions.",
+      "Move the sound meter closer to the path so it picks up the sound of each trial more clearly.",
+      "Give each condition its own volunteer and ask the volunteers to choose a comfortable pace.",
+      "Record the time it takes the chair to slide along the path instead of recording the sound level."
+    ],
+    "tools": {
+      "calculator": false,
+      "formulaSheet": false
+    }
+  },
+  {
+    "slot": "ED6",
+    "format": "choice",
+    "passage": "A class wants to find out whether a layer of cardboard under a tray changes how much ice melts in the tray after 12 minutes. The class has two identical trays and two windowsill spots that each hold one tray. One spot receives more direct sunlight than the other, and the amount of sunshine can differ from day to day. The class can test for one 12-minute period on each of two days. It uses equal starting masses of ice and weighs the liquid water after each trial.\n\nProcedure 1: Use the same spot on both days. Test a tray with cardboard on the first day and a tray without cardboard on the second day.\n\nProcedure 2: Test one tray with cardboard and one without it at the same time each day. Switch which spot has the cardboard tray on the second day.",
+    "prompt": "Which procedure better isolates the effect of the cardboard, and why?",
+    "choices": [
+      "Procedure 1, because using the same spot means both trials get the same amount of sunshine.",
+      "Procedure 2, because both conditions are tested each day and each condition uses both spots.",
+      "Procedure 1, because using equal masses of ice accounts for sunlight differences between the two days.",
+      "Procedure 2, because switching spots makes the spots receive the same amount of sunshine."
+    ],
+    "tools": {
+      "calculator": false,
+      "formulaSheet": false
+    }
+  }
+]

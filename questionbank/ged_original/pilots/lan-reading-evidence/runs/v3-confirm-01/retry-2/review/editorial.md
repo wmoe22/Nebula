@@ -1,0 +1,21 @@
+# Reading evidence final retry · independent editorial review
+
+**RE6A passes as medium practice. The hard slot remains open.** The original bypass blocked the item, and the first retry gave the owner’s report undue weight in the clock scene. This revision makes the clock observation simultaneous and leaves two credible choices in each single-scene review. The full answer is unique. The reported dial versus the marked foot and Mina’s final question are direct enough to make the inference medium. The frozen draft still says hard and 120 seconds. [Original review](../../review/editorial.md) · [First retry](../../repairs/review/editorial.md) · [Final brief](../brief.md)
+
+**Identity and reasoning.** Run `v3-confirm-01`, final retry of `ged.languagearts.v3-confirm-01.re6a`. The author used GPT-6.2 Sol at medium reasoning. Separate blind full and masked reviewers used GPT-6.2 Sol at high reasoning. The locked full answer Q001 D matches bank option C. Mina leaves the sticking dial alone and directs the visitor to the foot she sees lift. The clock comparison and her question help the neighbor infer a cause before he tries a repair. Simultaneous observation establishes no general preference for owner reports in the clock scene. [Bank](../bank/batches/submission.json) · [Full solve](full.md)
+
+| View | Forced choice | Evidence and remaining options |
+| --- | --- | --- |
+| No passage | A, 25% | All four choices remain plausible. The matched wording supplies no evidence about how Mina chooses a starting point or what she wants the owners to learn. |
+| Fan only | B, low | B and D share the observed starting fault. The tools and marked foot support either inspecting it or trying a fix. |
+| Clock only | D, 55% | A and D share the diagnostic purpose. Both people see the jam, and the absence of a report gives D a slight edge. The reader retained A and found neither choice uniquely justified. |
+
+The clock-only guess reached the full key with low confidence, while the fan-only guess favored a rival. The full passage resolves both distinctions. [No passage](none.md) · [Fan only](first.md) · [Clock only](second.md)
+
+**Choices and explanation.** In bank order, A treats the tools as a repair lesson. Check what Mina asks the clock owner to infer. B generalizes the owner-report route. Compare the dial the fan owner describes with the foot Mina marks. D combines those mistakes. The explanation uses both scenes, addresses why the screwdriver tempts a reader toward a repair lesson, and gives a transferable check of what Mina focuses on and what she helps each owner learn.
+
+**Originality.** The passage is in-house repair café fiction. The closest match is the prior RE6A revision, which has the same fan and clock sequence and crossed choices. Preserve that item’s revision and family history. The nearest separate reviewed design is the V2 theater retry, which also joins clues across scenes but uses program selection and recollections with different distractors. The main bank has no learner items to match. [Author notes](../author-notes.md) · [V2 theater retry](../../../v2-reading-01/repairs/retry-2/bank/batches/attempt-2.json)
+
+**Calibration.** The locked answers C1 = 2, C2 = D, C3 = A and C4 = 3 match the controls. C1’s frequencies make the middle-row shortcut fail. In C4, the shortcut returns the key. C3 uniquely identifies A from Cedar’s July lead alone. For C2, the July gap and leader leave B and D, while the May gap alone leaves A, C and D. C2 also has a passage-free cue. D combines the most frequent initial gap, final gap and July leader across the options. [Locked calibration](calibration.md) · [Defect register](../../../../../../../../improve/question-generation/DEFECT_REGISTER.md)
+
+**Validation and app.** The bank validator reports one isolated practice draft. The 320 × 720 Flutter simulation found the passage and all four controls, selected the keyed choice and showed 1 of 1 correct. Wrong-choice submission and physical-device behavior remain unverified here. Learner difficulty and pacing, intake, and human sign-off remain pending. [Validator](../verification/validator.txt) · [Widget evidence](../verification/widget.txt) · [Ratings](ratings.csv)

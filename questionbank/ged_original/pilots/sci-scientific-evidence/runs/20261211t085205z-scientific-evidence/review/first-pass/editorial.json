@@ -1,0 +1,45 @@
+{
+  "reviewer": "Pilot B independent reviewer",
+  "model": "GPT-6.2 Sol medium",
+  "started_at": "2026-12-11T08:57:37Z",
+  "completed_at": "2026-12-11T08:58:22Z",
+  "reviewed_at": "2026-12-11T08:58:22Z",
+  "verdicts": [
+    {
+      "slot": "SE1",
+      "verdict": "pass",
+      "critical": false,
+      "reason": "Before and after observations of the same stems directly support new leaf production."
+    },
+    {
+      "slot": "SE2",
+      "verdict": "pass",
+      "critical": false,
+      "reason": "The 5-to-1 centimeter local comparison follows and the wider conclusions are unsupported."
+    },
+    {
+      "slot": "SE3",
+      "verdict": "pass",
+      "critical": false,
+      "reason": "Color evidence bears more directly on source and the key qualifies its scope."
+    },
+    {
+      "slot": "SE4",
+      "verdict": "repair",
+      "critical": false,
+      "reason": "Reviewed easy because the key directly repeats all explicitly stated conditions and the prediction."
+    },
+    {
+      "slot": "SE5",
+      "verdict": "repair",
+      "critical": false,
+      "reason": "Reviewed easy because every distractor is contradicted by an explicit control, so identifying the missing baseline is unnecessary."
+    },
+    {
+      "slot": "SE6",
+      "verdict": "repair",
+      "critical": false,
+      "reason": "Reviewed medium because all replicates agree within each gate and the key is the only observed and qualified result."
+    }
+  ]
+}

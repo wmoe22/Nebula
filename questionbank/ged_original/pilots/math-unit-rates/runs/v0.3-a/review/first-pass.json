@@ -1,0 +1,280 @@
+[
+  {
+    "slot": "C1",
+    "itemId": "ged.math.ur03a.c1",
+    "variantGroup": "ur03a-meteor-count",
+    "blindSolve": [
+      "2.0 meteors per hour",
+      "8 meteors ÷ 4 hours."
+    ],
+    "timedSolve": "pending",
+    "rules": {
+      "skill": "pass",
+      "correctness": "pass",
+      "answerDesign": "pass",
+      "stimulusFormat": "pass",
+      "explanation": "pass",
+      "originality": "pass"
+    },
+    "validated": true,
+    "accepted": true,
+    "critical": false,
+    "finding": "Direct division and independent reciprocal, subtraction and multiplication errors. All alternatives follow from the two measurements.",
+    "causes": []
+  },
+  {
+    "slot": "C2",
+    "itemId": "ged.math.ur03a.c2",
+    "variantGroup": "ur03a-dishwasher-water",
+    "blindSolve": [
+      "6.5",
+      "39 gallons ÷ 6 cycles."
+    ],
+    "timedSolve": "pending",
+    "rules": {
+      "skill": "pass",
+      "correctness": "pass",
+      "answerDesign": "pass",
+      "stimulusFormat": "pass",
+      "explanation": "pass",
+      "originality": "pass"
+    },
+    "validated": true,
+    "accepted": true,
+    "critical": false,
+    "finding": "Clear equal cycles, numeric precision and canonical/equivalent grading.",
+    "causes": []
+  },
+  {
+    "slot": "C3",
+    "itemId": "ged.math.ur03a.c3",
+    "variantGroup": "ur03a-fabric-price",
+    "blindSolve": [
+      "$7.50 per yard",
+      "Linen row is $90 for 12 yards. Divide 90 by 12."
+    ],
+    "timedSolve": "pending",
+    "rules": {
+      "skill": "pass",
+      "correctness": "pass",
+      "answerDesign": "pass",
+      "stimulusFormat": "pass",
+      "explanation": "pass",
+      "originality": "pass"
+    },
+    "validated": true,
+    "accepted": true,
+    "critical": false,
+    "finding": "Compact three-row table fits at phone width. Wrong row, pooled rates and using three listed bolts as the divisor give distinct values.",
+    "causes": []
+  },
+  {
+    "slot": "C4",
+    "itemId": "ged.math.ur03a.c4",
+    "variantGroup": "ur03a-survey-callbacks",
+    "blindSolve": [
+      "3.75",
+      "45 reached residents and 12 total calling hours. 45 ÷ 12."
+    ],
+    "timedSolve": "pending",
+    "rules": {
+      "skill": "pass",
+      "correctness": "pass",
+      "answerDesign": "pass",
+      "stimulusFormat": "pass",
+      "explanation": "pass",
+      "originality": "pass"
+    },
+    "validated": true,
+    "accepted": true,
+    "critical": false,
+    "finding": "Identifies reached residents and total calling hours without including messages or using volunteer headcount. No rounding ambiguity.",
+    "causes": []
+  },
+  {
+    "slot": "P1",
+    "itemId": "ged.math.ur03a.p1",
+    "variantGroup": "ur03a-arena-scanning",
+    "blindSolve": [
+      "Gate B, 13 tickets per minute",
+      "A 72 ÷ 6 = 12, B 65 ÷ 5 = 13."
+    ],
+    "timedSolve": "pending",
+    "rules": {
+      "skill": "pass",
+      "correctness": "pass",
+      "answerDesign": "pass",
+      "stimulusFormat": "pass",
+      "explanation": "pass",
+      "originality": "pass"
+    },
+    "validated": true,
+    "accepted": true,
+    "critical": false,
+    "finding": "Total throughput and unit-rate rankings disagree. Each distractor represents a different operation or decision error.",
+    "causes": []
+  },
+  {
+    "slot": "P2",
+    "itemId": "ged.math.ur03a.p2",
+    "variantGroup": "ur03a-plotter-ink",
+    "blindSolve": [
+      "Plotter A, 0.80 milliliters per copy",
+      "A 4 ÷ 5 = .80, B .95 ÷ 1 = .95."
+    ],
+    "timedSolve": "pending",
+    "rules": {
+      "skill": "fail",
+      "correctness": "pass",
+      "answerDesign": "pass",
+      "stimulusFormat": "pass",
+      "explanation": "pass",
+      "originality": "pass"
+    },
+    "validated": true,
+    "accepted": false,
+    "critical": false,
+    "finding": "Ink per five copies is normalized to ink per copy by division, using milliliters and copies on both sides throughout. This measures unit-rate comparison but omits the required unit conversion, making it closer to P1 demand. The numerical key is correct.",
+    "causes": [
+      "medium-comparison-no-unit-conversion"
+    ]
+  },
+  {
+    "slot": "P3",
+    "itemId": "ged.math.ur03a.p3",
+    "variantGroup": "ur03a-ferry-fuel",
+    "blindSolve": [
+      "Ferry B, 52 liters per hour",
+      "An hour has four 15 minute intervals. A 16×4=64 L/h, B 52 L/h."
+    ],
+    "timedSolve": "pending",
+    "rules": {
+      "skill": "pass",
+      "correctness": "pass",
+      "answerDesign": "pass",
+      "stimulusFormat": "pass",
+      "explanation": "pass",
+      "originality": "pass"
+    },
+    "validated": true,
+    "accepted": true,
+    "critical": false,
+    "finding": "Quarter-hour-to-hour conversion reverses the raw amount ranking. Each choice can be traced to distinct use of the conversion factor.",
+    "causes": []
+  },
+  {
+    "slot": "P4",
+    "itemId": "ged.math.ur03a.p4",
+    "variantGroup": "ur03a-stage-power",
+    "blindSolve": [
+      "0.5",
+      "Fit 4 A bars (800 W), 2 B bars (640 W). The outputs are 5600 and 5200 lumens. 400 ÷ 800 = 0.5 lumens per supplied watt."
+    ],
+    "timedSolve": "pending",
+    "rules": {
+      "skill": "pass",
+      "correctness": "pass",
+      "answerDesign": "pass",
+      "stimulusFormat": "pass",
+      "explanation": "pass",
+      "originality": "pass"
+    },
+    "validated": true,
+    "accepted": true,
+    "critical": false,
+    "finding": "Asymmetric four-bar versus two-bar feasibility changes the model ranking from per-bar efficiency. The supplied denominator is explicit and the short-answer grader accepts equivalents.",
+    "causes": []
+  },
+  {
+    "slot": "I1",
+    "itemId": "ged.math.ur03a.i1",
+    "variantGroup": "ur03a-audiobook-royalties",
+    "blindSolve": [
+      "The narrator earns $1.25 for each paid download.",
+      "Paid downloads are the denominator; neither free samples nor length counts."
+    ],
+    "timedSolve": "pending",
+    "rules": {
+      "skill": "pass",
+      "correctness": "pass",
+      "answerDesign": "pass",
+      "stimulusFormat": "pass",
+      "explanation": "pass",
+      "originality": "pass"
+    },
+    "validated": true,
+    "accepted": true,
+    "critical": false,
+    "finding": "Three parallel royalty statements trace to duration, paid-status scope, and reversed rate. The prompt supplies all three cues.",
+    "causes": []
+  },
+  {
+    "slot": "I2",
+    "itemId": "ged.math.ur03a.i2",
+    "variantGroup": "ur03a-ice-melt",
+    "blindSolve": [
+      "1.50 liters of meltwater per hour",
+      "(9−3) liters ÷ (6−2) hours = 1.5."
+    ],
+    "timedSolve": "pending",
+    "rules": {
+      "skill": "pass",
+      "correctness": "pass",
+      "answerDesign": "pass",
+      "stimulusFormat": "pass",
+      "explanation": "pass",
+      "originality": "pass"
+    },
+    "validated": true,
+    "accepted": true,
+    "critical": false,
+    "finding": "Two non-origin points, equal screen increments with different unit scales, correct plotted values and a matching accessible description. Scale and final-total distractors measure meaningful misreadings.",
+    "causes": []
+  },
+  {
+    "slot": "I3",
+    "itemId": "ged.math.ur03a.i3",
+    "variantGroup": "ur03a-greenhouse-vine",
+    "blindSolve": [
+      "4",
+      "(46−34) cm ÷ (5−2) days."
+    ],
+    "timedSolve": "pending",
+    "rules": {
+      "skill": "pass",
+      "correctness": "pass",
+      "answerDesign": "pass",
+      "stimulusFormat": "pass",
+      "explanation": "pass",
+      "originality": "pass"
+    },
+    "validated": true,
+    "accepted": true,
+    "critical": false,
+    "finding": "Observed starting length is nonzero, and unequal day intervals support the same difference quotient. Compact table and input direction are clear.",
+    "causes": []
+  },
+  {
+    "slot": "I4",
+    "itemId": "ged.math.ur03a.i4",
+    "variantGroup": "ur03a-hoist-margin",
+    "blindSolve": [
+      "It decreases by 1.5 kilograms per crate.",
+      "(42−54) kg ÷ (12−4) crates = −1.5."
+    ],
+    "timedSolve": "pending",
+    "rules": {
+      "skill": "pass",
+      "correctness": "pass",
+      "answerDesign": "pass",
+      "stimulusFormat": "pass",
+      "explanation": "pass",
+      "originality": "pass"
+    },
+    "validated": true,
+    "accepted": true,
+    "critical": false,
+    "finding": "Exact graph points have no marked origin or one-grid-step pair. Wrong options represent absolute endpoint ratio, signed-direction reversal and unnormalized change. The accessible description matches the figure.",
+    "causes": []
+  }
+]

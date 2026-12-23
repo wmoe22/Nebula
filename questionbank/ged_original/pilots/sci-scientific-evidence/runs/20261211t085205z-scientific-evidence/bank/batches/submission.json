@@ -1,0 +1,176 @@
+[
+  {
+    "id": "ged.science.scientific-evidence-mint-stem-new-leaves",
+    "subject": "science",
+    "skill": "scientific-evidence",
+    "variantGroup": "scientific-evidence-mint-stem-new-leaves",
+    "passageGroup": null,
+    "passage": null,
+    "figure": null,
+    "difficulty": "easy",
+    "format": "choice",
+    "expectedSeconds": 60,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "Codex GPT-6.2 Sol author (scientific-evidence pilot)",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "In a fictional classroom study, students check potted mint plants over one week. They claim that the plants produced new leaves during that week. Which observation most directly supports the claim?",
+    "choices": [
+      "The soil was drier at the end of the week than at the start.",
+      "Several leaves that were present at the start became darker.",
+      "Photos of the same stems show pairs of leaves on day 7 that were absent on day 1.",
+      "Several stems grew longer between the first and last day."
+    ],
+    "solution": {
+      "answer": "Photos of the same stems show pairs of leaves on day 7 that were absent on day 1.",
+      "explanation": "The photos compare the same stems at the start and end of the week. Leaves appear on day 7 that were absent on day 1. This directly shows that those stems produced leaves during the observation period."
+    }
+  },
+  {
+    "id": "ged.science.scientific-evidence-lakeshore-water-posts",
+    "subject": "science",
+    "skill": "scientific-evidence",
+    "variantGroup": "scientific-evidence-lakeshore-water-posts",
+    "passageGroup": "scientific-evidence-lakeshore-water-posts",
+    "passage": "In a fictional lakeshore study, students measure water heights relative to a reference mark on each of two posts. The posts stand at different locations on the shore.\n\n1:00 p.m.: East 0 cm. West 0 cm.\n1:10 p.m.: East 4 cm above its mark. West 0 cm.\n1:20 p.m.: East 5 cm above its mark. West 1 cm above its mark.",
+    "figure": null,
+    "difficulty": "easy",
+    "format": "choice",
+    "expectedSeconds": 60,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "Codex GPT-6.2 Sol author (scientific-evidence pilot)",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "Which conclusion follows from these observations?",
+    "choices": [
+      "During the recorded period, the water rose more at the east post than at the west post.",
+      "During the recorded period, the water rose more at the west post than at the east post.",
+      "The water rose by at least 5 centimeters at every point along the shore.",
+      "The rise at the east post proves that the total amount of water in the lake increased."
+    ],
+    "solution": {
+      "answer": "During the recorded period, the water rose more at the east post than at the west post.",
+      "explanation": "The recorded height rose 5 centimeters at the east post and 1 centimeter at the west post. The readings show a greater rise at the east post. Two post readings cannot show what happened at every point on the shore or establish a change in total lake volume."
+    }
+  },
+  {
+    "id": "ged.science.scientific-evidence-runoff-model-sand-source",
+    "subject": "science",
+    "skill": "scientific-evidence",
+    "variantGroup": "scientific-evidence-runoff-model-sand-source",
+    "passageGroup": "scientific-evidence-runoff-model-sand-source",
+    "passage": "In a fictional runoff model, students place orange sand on the floor of a sloping channel. Water enters the channel from a tank. A cup below the channel collects the runoff. A student suggests that all grains found in the cup entered the channel with the tank water.\n\nObservation 1: The cup contains about twice as many grains after two minutes as after one minute.\n\nObservation 2: Some grains in the cup match the orange sand on the channel floor. A sample of water entering from the tank has no orange grains.",
+    "figure": null,
+    "difficulty": "medium",
+    "format": "choice",
+    "expectedSeconds": 90,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "Codex GPT-6.2 Sol author (scientific-evidence pilot)",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "Which statement best compares the observations as evidence against the student’s explanation?",
+    "choices": [
+      "Observation 1 is stronger because grains entering from the tank would stop collecting after one minute.",
+      "Observation 1 is stronger because an increase in grain count establishes that the grains came from the channel floor.",
+      "Observation 2 is stronger because it proves that every grain in the cup came from the channel floor.",
+      "Observation 2 is stronger because grain color helps trace a source, while the count alone does not."
+    ],
+    "solution": {
+      "answer": "Observation 2 is stronger because grain color helps trace a source, while the count alone does not.",
+      "explanation": "Either source could supply grains over time, so an increasing count alone cannot distinguish them. The colored grains match the sand placed in the channel, and the sampled incoming water contained no orange grains. This is evidence against the idea that all grains came from the tank. The color check only identifies a possible source for the orange grains."
+    }
+  },
+  {
+    "id": "ged.science.scientific-evidence-smooth-track-cart-model",
+    "subject": "science",
+    "skill": "scientific-evidence",
+    "variantGroup": "scientific-evidence-smooth-track-cart-model",
+    "passageGroup": "scientific-evidence-smooth-track-cart-model",
+    "passage": "A fictional classroom model describes how a cart speeds up on a smooth track. The model says that for the same pushing force, a cart with a heavier load speeds up more slowly. The model does not predict whether a change in load outweighs a change in pushing force. It applies only on the smooth track.\n\nIn the first test, a student uses a light load and a small pushing force on the smooth track.",
+    "figure": null,
+    "difficulty": "medium",
+    "format": "choice",
+    "expectedSeconds": 90,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "Codex GPT-6.2 Sol author (scientific-evidence pilot)",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "For which next test does the model predict that the cart will speed up more slowly than in the first test?",
+    "choices": [
+      "Use a heavier load and the same small pushing force on a rough track.",
+      "Use a heavier load and the same small pushing force on the smooth track.",
+      "Use a lighter load and the same small pushing force on the smooth track.",
+      "Use a heavier load and a larger pushing force on the smooth track."
+    ],
+    "solution": {
+      "answer": "Use a heavier load and the same small pushing force on the smooth track.",
+      "explanation": "The relationship applies on the smooth track with pushing force held constant. With those conditions met, a heavier load means the cart speeds up more slowly. The model does not cover rough tracks or determine the combined effect of increasing the load and the force."
+    }
+  },
+  {
+    "id": "ged.science.scientific-evidence-marigold-watering-schedule",
+    "subject": "science",
+    "skill": "scientific-evidence",
+    "variantGroup": "scientific-evidence-marigold-watering-schedule",
+    "passageGroup": "scientific-evidence-marigold-watering-schedule",
+    "passage": "In a fictional classroom study, a class compares two groups of potted marigold seedlings. One group comes from a bench near the window and the other from a bench by the door. The class puts both groups on one shelf. Each day, they water the first group in the morning and the other in the afternoon, using the same amount of water. They measure height on day 10. The morning group is taller on average. A student concludes that morning watering made the seedlings grow more.",
+    "figure": null,
+    "difficulty": "medium",
+    "format": "choice",
+    "expectedSeconds": 90,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "Codex GPT-6.2 Sol author (scientific-evidence pilot)",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "Which plausible alternative explanation is left open by the measurements?",
+    "choices": [
+      "The afternoon group received water on fewer days than the morning group.",
+      "The morning group could already have been taller when the schedule began.",
+      "The morning group received more water at each watering than the afternoon group.",
+      "The afternoon group could have been measured on an earlier day than the morning group."
+    ],
+    "solution": {
+      "answer": "The morning group could already have been taller when the schedule began.",
+      "explanation": "The groups came from different benches and the class gives heights only for day 10. The morning group could have started taller even if both groups grew by the same amount. Initial heights would be needed to compare how much each group grew."
+    }
+  },
+  {
+    "id": "ged.science.scientific-evidence-tabletop-gate-seal-trials",
+    "subject": "science",
+    "skill": "scientific-evidence",
+    "variantGroup": "scientific-evidence-tabletop-gate-seal-trials",
+    "passageGroup": "scientific-evidence-tabletop-gate-seal-trials",
+    "passage": "In a fictional test of two seals, a group pours the same amount of water behind each tabletop gate and measures how much leaks past the seal in one minute. They test both seals twice at Gate 1, which has a narrow gap, and at Gate 2, which has a wider gap.\n\nGate 1 leakage: Foam seal 6 and 7 mL. Brush seal 10 and 11 mL.\nGate 2 leakage: Foam seal 14 and 15 mL. Brush seal 8 and 9 mL.",
+    "figure": null,
+    "difficulty": "hard",
+    "format": "choice",
+    "expectedSeconds": 120,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "Codex GPT-6.2 Sol author (scientific-evidence pilot)",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "Which conclusion best accounts for the findings and the limits of the comparison?",
+    "choices": [
+      "Foam leaked less at Gate 1 and brush leaked less at Gate 2. The tests leave open which gate features explain the different results.",
+      "Foam leaked less at Gate 1 and brush leaked less at Gate 2. The tests show that gap width alone caused the change.",
+      "Brush leaked less at Gate 2, so it should leak less at every gate with a wider gap than Gate 1.",
+      "Foam leaked less at Gate 1, so it was more effective across the two gates."
+    ],
+    "solution": {
+      "answer": "Foam leaked less at Gate 1 and brush leaked less at Gate 2. The tests leave open which gate features explain the different results.",
+      "explanation": "At Gate 1, both foam readings are lower than both brush readings. At Gate 2, both brush readings are lower than both foam readings. This reversal supports judging performance for each tested gate. Because there is only one gate of each gap width, another difference between the gates could explain why the seals performed differently."
+    }
+  }
+]

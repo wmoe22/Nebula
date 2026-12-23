@@ -1,0 +1,37 @@
+{
+  "Item 1": {
+    "run": "v0.1-baseline",
+    "bank": "repairs/bank",
+    "id": "ged.math.ur01.c1"
+  },
+  "Item 2": {
+    "run": "v0.1-baseline",
+    "bank": "repairs/bank",
+    "id": "ged.math.ur01.p1"
+  },
+  "Item 3": {
+    "run": "v0.2-development",
+    "bank": "repairs/bank",
+    "id": "ged.math.ur02.wax-pouring"
+  },
+  "Item 4": {
+    "run": "v0.2-development",
+    "bank": "repairs/bank",
+    "id": "ged.math.ur02.sign-language-captioning"
+  },
+  "Item 5": {
+    "run": "v0.3-a",
+    "bank": "repairs/bank",
+    "id": "ged.math.ur03a.p2"
+  },
+  "Item 6": {
+    "run": "v0.3-b",
+    "bank": "repairs/bank",
+    "id": "ged.math.ur03b.c3.stamp-pads"
+  },
+  "Item 7": {
+    "run": "v0.3-b",
+    "bank": "repairs/bank",
+    "id": "ged.math.ur03b.i3.diving-tank"
+  }
+}

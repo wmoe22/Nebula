@@ -1,0 +1,24 @@
+[
+  {
+    "label": "Q001",
+    "prompt": "Students put a divider between a speaker and a sound meter across the room. A display on the speaker measured its sound output. One student says the room reading fell because the speaker put out less sound. The class recorded the changes after putting up the divider.\n\nTest 1: Speaker output fell 10 decibels. The room reading fell 10 decibels.\nTest 2: Speaker output stayed steady. The room reading fell 5 decibels.\n\nWhich comparison best evaluates the student's explanation?",
+    "format": "choice",
+    "choices": [
+      "Test 1 challenges it more because the room reading fell farther, even though speaker output also fell.",
+      "Both tests challenge it equally because speaker output stayed steady each time the room reading fell.",
+      "Test 2 challenges it more because speaker output stayed steady in that test and fell in Test 1.",
+      "Neither test challenges it because speaker output fell each time the room reading fell."
+    ]
+  },
+  {
+    "label": "Q002",
+    "prompt": "Students made 12 pairs of bean seedlings matched by starting height. They put one seedling from each pair in a cool room and the other in a warm room. All seedlings got the same amount of water and the same kind of soil. The warm room's lamps stayed on four hours longer each day. After two weeks, the seedlings in the warm room had gained more height on average. The students attributed the extra growth to the higher temperature. What else could explain why that group grew more?",
+    "format": "choice",
+    "choices": [
+      "The warm-room seedlings may have had a head start because they were taller at the beginning.",
+      "The warm-room seedlings may have grown more because they got more hours of light each day.",
+      "The cool-room seedlings may have grown less because they received less water per plant.",
+      "Other kinds of seedlings might respond to higher temperatures differently than bean seedlings do."
+    ]
+  }
+]

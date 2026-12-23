@@ -1,0 +1,167 @@
+{
+  "tool": "Basic calculator allowed",
+  "slots": {
+    "C1": {
+      "Item 1": {
+        "prompt": "A truck travels 275 miles in 5 hours. What is its average speed in miles per hour? Choices: 1375, 280, 270, 55.",
+        "response": "choice"
+      },
+      "Item 2": {
+        "prompt": "A candle maker pours 150 grams of wax in 5 minutes. On average, how many grams of wax does the candle maker pour per minute?",
+        "passage": null,
+        "choices": [
+          "30 grams per minute",
+          "25 grams per minute",
+          "145 grams per minute",
+          "750 grams per minute"
+        ],
+        "response": "choice"
+      }
+    },
+    "C2": {
+      "Item 1": {
+        "prompt": "A shopper gets $6.30 back for returning 18 bottles. Every bottle has the same deposit. What is the deposit per bottle? Enter the amount in dollars to the nearest cent.",
+        "passage": null,
+        "choices": [],
+        "response": "short"
+      },
+      "Item 2": {
+        "prompt": "A driver goes 248 miles in 4 hours. Give the average speed in miles per hour as a written response.",
+        "response": "short"
+      }
+    },
+    "C3": {
+      "Item 1": {
+        "prompt": "Cereal | Net weight (oz) | Servings per box\nToasted Oats | 22.8 | 19\nCrisp Rice | 16.9 | 13\nHoney Mix | 12.5 | 10\nToasted Oats costs $4.94 a box. What is the cost per serving? Hint: divide price by servings. Choices: $0.49, $0.29, $0.26, $0.22.",
+        "response": "choice"
+      },
+      "Item 2": {
+        "prompt": "The table lists three tile colors for a mural. What is the price per tile for the Moss tiles?",
+        "passage": "Color | Tiles per box | Price per box\nRiver | 16 | $24\nMoss | 24 | $30\nClay | 12 | $21",
+        "choices": [
+          "$0.80 per tile",
+          "$1.25 per tile",
+          "$1.50 per tile",
+          "$2.50 per tile"
+        ],
+        "response": "choice"
+      }
+    },
+    "C4": {
+      "Item 1": {
+        "prompt": "A community bike workshop received 36 bikes and repaired 27 of them during a 4.5-hour work session. On average, how many bikes did the workshop repair per hour? Enter a whole number.",
+        "passage": null,
+        "choices": [],
+        "response": "short"
+      }
+    },
+    "P1": {
+      "Item 1": {
+        "prompt": "At a vegetable-box packing station, Team A packs 18 boxes in 3 minutes. Team B packs 24 boxes in 6 minutes. Which team packs more boxes per minute, and what is its rate?",
+        "passage": null,
+        "choices": [
+          "Team B at 4 boxes per minute",
+          "Team A at 108 boxes per minute",
+          "Team A at 6 boxes per minute",
+          "Team B at 24 boxes per minute"
+        ],
+        "response": "choice"
+      }
+    },
+    "P2": {
+      "Item 1": {
+        "prompt": "An electric vehicle gains 48 miles of driving range in 30 minutes at Station A and 84 miles of driving range in 1 hour at Station B. Which station adds more driving range per hour, and at what rate?",
+        "passage": null,
+        "choices": [
+          "Station B at 84 miles of range per hour",
+          "Station A at 160 miles of range per hour",
+          "Station B at 168 miles of range per hour",
+          "Station A at 96 miles of range per hour"
+        ],
+        "response": "choice"
+      }
+    },
+    "P3": {
+      "Item 1": {
+        "prompt": "A catalog needs product photos. Studio East charges $24 for a set of 6 photos. Studio West charges $36 per dozen photos. Which studio charges less per photo, and what is its price per photo rounded to the nearest cent?",
+        "passage": null,
+        "choices": [
+          "Studio West at $3.00 per photo",
+          "Studio East at $4.00 per photo",
+          "Studio East at $2.00 per photo",
+          "Studio West at $0.33 per photo"
+        ],
+        "response": "choice"
+      }
+    },
+    "P4": {
+      "Item 1": {
+        "prompt": "A market crew needs refrigerated storage for 8 hours at one location. Cooler A rents 6-hour blocks for $42 each. Cooler B rents 4-hour blocks for $32 each. The crew must buy whole blocks and pay for any unused hours in those blocks. How much less does the cheaper option cost per hour of actual use? Enter the amount in dollars to the nearest cent.",
+        "passage": null,
+        "choices": [],
+        "response": "short"
+      }
+    },
+    "I1": {
+      "Item 1": {
+        "prompt": "A team adds captions to sign-language videos at a rate of 4 minutes of video per hour of editing. What does this rate mean?",
+        "passage": null,
+        "choices": [
+          "In one hour of editing, the team leaves 4 minutes of video waiting for captions.",
+          "In one hour of editing, the team captions 4 minutes of video.",
+          "In one hour of editing, the team spends 4 minutes working on captions.",
+          "In one hour of editing, the team cuts 4 minutes from the video."
+        ],
+        "response": "choice"
+      }
+    },
+    "I2": {
+      "Item 1": {
+        "prompt": "The graph shows the area of reclaimed timber sanded over time. Use the two marked points. How much area does the worker sand each hour?",
+        "passage": null,
+        "choices": [
+          "0.4 square feet each hour",
+          "5.0 square feet each hour",
+          "2.5 square feet each hour",
+          "10.0 square feet each hour"
+        ],
+        "response": "choice",
+        "figure": "I2-1.png",
+        "description": "Line graph titled Reclaimed Timber Sanding. Sanding time in hours is labeled from 0 to 8 in steps of 2. Area sanded in square feet is labeled from 0 to 20 in steps of 5. The line starts at the origin and has marked points at 2 hours and 5 square feet, and at 6 hours and 15 square feet."
+      },
+      "Item 2": {
+        "prompt": "Find calls made per hour of work from the graph. Horizontal axis: hours. Vertical axis: calls. Plotted points: (0, 0), (4, 73). Choices in calls per hour: 0.055, 17.25, 18.25, 69.",
+        "response": "choice",
+        "figure": "I2-2.png"
+      }
+    },
+    "I3": {
+      "Item 1": {
+        "prompt": "The table shows relative humidity in a seed bank storage room during a test. The humidity decreases at a constant rate. By how many percentage points does the relative humidity decrease per hour? Enter a whole number.",
+        "passage": "Time (hours) | Relative humidity (%)\n0.5 | 44\n2 | 41\n3.5 | 38",
+        "choices": [],
+        "response": "short"
+      }
+    },
+    "I4": {
+      "Item 1": {
+        "prompt": "The graph shows the total charge for storing freight in a locker. The charge changes at a constant rate. Use two marked observations to determine how the total charge changes with each additional day of storage.",
+        "passage": null,
+        "choices": [
+          "The total charge increases by $6 each day.",
+          "The total charge decreases by $5 each day.",
+          "The total charge increases by $4 each day.",
+          "The total charge increases by $5 each day."
+        ],
+        "response": "choice",
+        "figure": "I4-1.png",
+        "description": "Line graph titled Freight Locker Charges. Storage time in days is labeled from 0 to 12 in steps of 2. Total charge in dollars is labeled from 0 to 70 in steps of 10. The plotted segment connects observations at 2 days and $20, 4 days and $30, and 10 days and $60."
+      },
+      "Item 2": {
+        "prompt": "A carpet installer takes 1 hour to gather tools and travel to each job. Use the graph to find her installation time per unit area. Horizontal axis: square yards installed. Vertical axis: total hours. Points: (40, 1.5), (100, 2.25), (300, 4.75). Choices in hours per square yard: 0.0125, 0.01625, 0.0375, 80.",
+        "response": "choice",
+        "figure": "I4-2.png"
+      }
+    }
+  }
+}

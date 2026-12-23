@@ -1,0 +1,5 @@
+320 px screen. GedPracticeSession uses Text at 17 px in the stimulus card.
+Outer horizontal padding is 20 px per side. The card adds 16 px per side.
+Measurements and wrapping approximate the app at default text size using the bundled Geist font.
+C3: available 280 px, line widths [183, 117, 118, 136] px.
+I3: available 280 px, line widths [232, 44, 44, 43] px.

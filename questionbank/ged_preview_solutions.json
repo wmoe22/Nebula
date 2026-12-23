@@ -1,0 +1,565 @@
+{
+  "math": {
+    "1": {
+      "answer": "$410",
+      "explanation": "Six months is half a year, so the simple interest is $400 × 0.05 × 0.5 = $10. Add that interest to the $400 borrowed to get $410."
+    },
+    "2": {
+      "answer": "58",
+      "explanation": "Substitute 4 for x and 5 for y. The first term becomes 3(8 − 5) = 9, and the squared term becomes 7² = 49. Their sum is 58."
+    },
+    "7": {
+      "answer": "77",
+      "accepted": [
+        "77",
+        "77 strokes"
+      ],
+      "explanation": "Six rounds with an average of 81 must total 486 strokes. The five listed scores sum to 409, leaving 486 − 409 = 77 strokes for the last round."
+    },
+    "8": {
+      "answer": "4 mph",
+      "explanation": "The kayaker travels 6 miles in each direction, for 12 miles total. Divide by the 3 hours for both legs to find the average speed of 4 mph."
+    },
+    "11": {
+      "answer": "−1 °F",
+      "accepted": [
+        "-1",
+        "-1 °F",
+        "-1°F",
+        "-1 F",
+        "-1F",
+        "-1 degree Fahrenheit",
+        "-1 degrees Fahrenheit",
+        "-1 Fahrenheit"
+      ],
+      "explanation": "The three readings add to −1 + 2 − 4 = −3 °F. Divide by three to get an average of −1 °F."
+    },
+    "12": {
+      "answer": "16,384",
+      "accepted": [
+        "16384",
+        "16,384"
+      ],
+      "explanation": "The exponent means multiplying seven factors of 4. Since 4⁵ = 1,024 and 4² = 16, their product is 16,384."
+    },
+    "19": {
+      "answer": "63",
+      "explanation": "Each term is twice the previous term plus 1. This gives 31 × 2 + 1 = 63, followed by 63 × 2 + 1 = 127."
+    },
+    "20": {
+      "answer": "6 × ($24.50 − $19.00)",
+      "explanation": "Subtract the afternoon price from the evening price to get the savings per ticket, then multiply by six. Subtracting the two total costs, 6 × $24.50 − 6 × $19.00, gives the same $33 savings."
+    },
+    "21": {
+      "answer": "2 seats",
+      "accepted": [
+        "2",
+        "2 seats",
+        "two seats",
+        "two"
+      ],
+      "explanation": "Party X ends with 54 + 2 − 6 + 2 = 52 seats. The absolute change is the size of the difference between 52 and 54, which is 2 seats."
+    },
+    "28": {
+      "answer": "6 combinations",
+      "accepted": [
+        "6",
+        "six",
+        "6 combinations",
+        "six combinations",
+        "6 pairs",
+        "six pairs"
+      ],
+      "explanation": "There are four choices for the first chair and three for the second. Each pair is counted twice because choosing the same two chairs in the opposite order gives the same combination. Divide 4 × 3 by 2 to get 6."
+    },
+    "30": {
+      "answer": "$7.50",
+      "accepted": [
+        "7.50",
+        "7.5",
+        "$7.50",
+        "$7.5",
+        "7.50 dollars",
+        "7.5 dollars",
+        "750 cents"
+      ],
+      "explanation": "The $5 price for four boxes is $1.25 per box. Jennifer needs six boxes, so she spends 6 × $1.25 = $7.50."
+    },
+    "32": {
+      "answer": "12",
+      "explanation": "Using A = πr², the area 36π gives r² = 36, so the radius is 6. The diameter is twice the radius, or 12."
+    },
+    "33": {
+      "answer": "2.8% increase",
+      "accepted": [
+        "2.8%",
+        "2.8 percent",
+        "+2.8%",
+        "2.8% increase",
+        "2.8 percent increase",
+        "increase of 2.8%",
+        "increase of 2.8 percent",
+        "increased by 2.8%",
+        "increased by 2.8 percent"
+      ],
+      "explanation": "Total earnings were $58,750 in 2011 and $60,400 in 2012. Divide the $1,650 increase by the original $58,750, then multiply by 100 and round to the nearest tenth to get a 2.8% increase."
+    },
+    "34": {
+      "answer": "b = 0.50d for d ≥ 10",
+      "explanation": "The bonus is $0.50 per dinner special once the server qualifies. Multiply $0.50 by all d orders when d is at least 10. Below 10 orders, the server receives no bonus."
+    },
+    "36": {
+      "answer": "28%",
+      "explanation": "There are 3 blue and 4 yellow marbles out of 25 marbles total. The probability is 7 ÷ 25, which is 0.28 or 28%."
+    },
+    "38": {
+      "answer": "720 ways",
+      "accepted": [
+        "720",
+        "720 ways"
+      ],
+      "explanation": "Ten artists could win first prize, nine remain for second, and eight remain for third. The prizes are distinct, so multiply 10 × 9 × 8 to get 720 outcomes."
+    },
+    "40": {
+      "answer": "240",
+      "explanation": "The 12 children chosen represent 0.05 of the total enrollment. Divide 12 by 0.05 to get 240 children."
+    },
+    "44": {
+      "answer": "−8 and −12",
+      "explanation": "If one number is x, the other is 3x + 12. Their sum gives 4x + 12 = −20, so x = −8 and 3x + 12 = −12."
+    }
+  },
+  "languageArts": {
+    "1": {
+      "answer": "describe types of interviewers and how to approach them",
+      "explanation": "The authors describe what interviewers’ messages and offices reveal about their personalities. They then suggest how applicants can adjust their tone for different interviewers."
+    },
+    "2": {
+      "answer": "Our ability to “read” others makes us form instant, lifelong relationships with some people.",
+      "explanation": "Paragraph 1 asserts that instinct can produce immediate, lasting relationships. The later examples explain how to assess interviewers, so they leave that relationship claim unsupported."
+    },
+    "3": {
+      "answer": "interviewers with homey, comfortable offices and interviewers whose offices seem less welcoming",
+      "explanation": "Paragraphs 3 and 4 contrast the large desk and rigid chair of a formal office with softer seating and personal objects in a welcoming office."
+    },
+    "4": {
+      "answer": "Interviewers have some influence or control over their office arrangements.",
+      "explanation": "The authors read the desk and seating as clues to the interviewer’s preferences. That inference assumes the interviewer has some say in how the office is arranged."
+    },
+    "5": {
+      "answer": "C → A → D → B",
+      "explanation": "The introduction first says that reading people can help in interviews. The email section then makes its claim and gives examples. The discussion of the office comes after that.",
+      "accepted": [
+        "CADB",
+        "C A D B",
+        "C, A, D, B",
+        "C,A,D,B",
+        "C-A-D-B",
+        "C → A → D → B"
+      ]
+    },
+    "6": {
+      "answer": "You should try to understand your interviewer’s personality and tailor your responses to him or her accordingly.",
+      "explanation": "The email and office examples both help applicants read the interviewer’s style. The authors recommend brief, formal responses in one setting and a more relaxed manner in another."
+    },
+    "7": {
+      "answer": "jumping from a roof before an audience",
+      "explanation": "Cleo challenges her sisters to watch her swing upside down from a tall oak. Jumping from a roof before an audience fits her taste for daring stunts and attention."
+    },
+    "8": {
+      "answer": "Pa’s",
+      "explanation": "Paragraph 2 explains Pa’s special affection for his first child and his reluctance to tell Mama that Cleo asked for the coins. The narrator is describing Pa’s point of view."
+    },
+    "9": {
+      "answer": "C → D → A → B",
+      "explanation": "Cleo first asks Pa for a coin in place of a kiss. Later she challenges her sisters at the oak, imagines her funeral, and gets offers of coins from Lily and Serena.",
+      "accepted": [
+        "CDAB",
+        "C D A B",
+        "C, D, A, B",
+        "C,D,A,B",
+        "C-D-A-B",
+        "C → D → A → B"
+      ]
+    },
+    "10": {
+      "answer": "Serena felt that she had no choice but to give Cleo her copper to stop Cleo from doing something unsafe.",
+      "explanation": "Lily offers her coin to stop Cleo from hanging upside down, and Serena joins her despite resenting the sacrifice. Serena feels pressured to give up the coin because Cleo might hurt herself."
+    },
+    "11": {
+      "answer": "Pa could not really afford to give Cleo and her sisters money.",
+      "explanation": "Pa can barely spare the coins, and the four daily payments add up to half a day’s pay each week. Digging deep refers to the financial strain."
+    },
+    "12": {
+      "answer": "Cleo’s boldness and her family’s love for her sometimes make them feel powerless to resist her.",
+      "explanation": "Pa keeps paying Cleo because he favors her, and her sisters offer her their coins to stop the stunt. Her family’s affection makes it hard for them to refuse her."
+    },
+    "13": {
+      "answer": "is a fast and inexpensive way to give that room a whole",
+      "explanation": "The activity described by ‘painting’ takes the singular verb ‘is.’ The passage means an entirely new look, so ‘whole’ is the right spelling, and ‘a way to give’ uses the base form of the verb."
+    },
+    "14": {
+      "answer": "stripping paint and wallpaper, filling cracks, and adding",
+      "explanation": "After ‘by,’ the three preparation steps are parallel. The verbs all use the same form in ‘stripping,’ ‘filling,’ and ‘adding.’"
+    },
+    "15": {
+      "answer": "is",
+      "explanation": "The passage gives instructions in the present. The singular subject ‘the next step’ takes ‘is,’ which links it to what the reader should do."
+    },
+    "16": {
+      "answer": "missed, and go",
+      "explanation": "The sentence directs the reader to look for missed spots and then go over them. ‘Look’ and ‘go’ are parallel commands, and ‘and’ connects the two related actions."
+    },
+    "17": {
+      "answer": "are an ideal way for both children and adults",
+      "explanation": "The plural subject ‘these gardens’ takes ‘are.’ ‘Both children and adults’ is a single paired phrase and needs no comma between its two parts."
+    },
+    "18": {
+      "answer": "would like to start a community garden, first determine whether",
+      "explanation": "‘Would like’ makes the condition natural, and the comma separates that opening condition from the instruction. ‘Whether’ introduces an indirect yes-or-no question about people’s interest."
+    },
+    "19": {
+      "answer": "Next, choose a site for the garden.",
+      "explanation": "Paragraph C covers choosing a safe site with suitable sunlight and water, then securing access. ‘Next’ signals the new step, and the rest of the sentence introduces the entire paragraph."
+    },
+    "20": {
+      "answer": "Start a new paragraph before sentence 3.",
+      "explanation": "Sentences 1 and 2 introduce community gardens and their benefits. Sentence 3 shifts to actions the reader can take, so it is a natural place to begin a new paragraph."
+    },
+    "essay": {
+      "answer": "Sample thesis: The parent makes the stronger case for keeping physical education by citing a local obesity figure and explaining the health risks, although the letter leaves the effect of mandatory classes unproven.",
+      "explanation": "Compare the quality of both arguments. Sanchez uses below-average math and reading scores to argue for more time in core classes, but she gives no evidence that replacing PE will raise scores. The parent cites the local obesity rate and links fitness to students’ health, though the letter does not show how the requirement affects that rate. A strong response can favor either passage if it evaluates both and supports its judgment with specific evidence."
+    },
+    "21": {
+      "answer": "short-term profitability",
+      "explanation": "Paragraph 2 says the automakers focused on short-term profits. They overlooked what it would cost to service and repair products after the sale."
+    },
+    "22": {
+      "answer": "Getting your product right the first time is more profitable than fixing mistakes later.",
+      "explanation": "Paragraph 4 says that building a good product from the start costs less and earns more over time. Repeated failures drive customers away and damage the company’s reputation."
+    },
+    "23": {
+      "answer": "wanted to build quality cars with few repair problems",
+      "explanation": "The authors contrast American cars with foreign models that developed fewer problems in use. The comparison supports the inference that foreign automakers aimed for quality and reliability."
+    },
+    "24": {
+      "answer": "emphasize U.S. automakers’ preoccupation with keeping costs low and profits high in the short term, at the expense of their long-term outlook",
+      "explanation": "‘Chief bean counters’ points to managers’ focus on the figures in their financial statements. Their emphasis on short-term savings kept them from considering the later cost of repairs and customer dissatisfaction."
+    },
+    "25": {
+      "answer": "A and C are causes. B and D are effects.",
+      "explanation": "The passage traces poor products and a bad customer experience to customers leaving and the automakers losing business. A bad experience is also an intermediate effect of poor quality, so explain which link in the chain you mean."
+    },
+    "26": {
+      "answer": "critical",
+      "explanation": "The authors call the cars subpar, criticize the poor service, and attribute the losses to management’s approach. Those judgments establish a critical tone."
+    },
+    "27": {
+      "answer": "U.S. automakers",
+      "explanation": "Chrysler survived through a government bailout, and paragraph 5 says major U.S. automakers improved and stopped losing market share in the 1990s. They had a chance to recover."
+    },
+    "28": {
+      "answer": "is hoping her mother won’t hear her asking for money",
+      "explanation": "Marjie whispers and keeps checking behind her. The narrator explicitly imagines that she is afraid her mother might come in and hear the request."
+    },
+    "29": {
+      "answer": "Jennie can’t believe that the narrator wouldn’t lend her the money.",
+      "explanation": "Jennie arrives visibly upset after hearing Marjie report the refusal. Her doubtful look when the narrator explains the mix-up suggests that the refusal surprised her and is still hard to account for."
+    },
+    "30": {
+      "answer": "discuss it defensively",
+      "explanation": "When the narrator raises the possibility that Marjie was asking for herself, Jennie repeatedly insists that her children never ask for money. She responds to the implied criticism by defending her family."
+    },
+    "31": {
+      "answer": "the narrator’s thoughts",
+      "explanation": "The story is told by the person writing the letter. Readers hear that narrator’s private thoughts about Marjie and Jennie, while the other characters’ thoughts are inferred from their words and actions."
+    },
+    "32": {
+      "answer": "They know each other but are not close.",
+      "explanation": "Jennie is comfortable enough to ask for a small loan but anxious about offending the narrator. The narrator is equally careful about embarrassing Jennie, which suggests a polite acquaintance without much familiarity."
+    },
+    "33": {
+      "answer": "uncomfortable",
+      "explanation": "The misunderstanding leaves Jennie upset and the narrator flustered. Both try to explain themselves without embarrassing the child or offending each other."
+    },
+    "34": {
+      "answer": "Marjie is obedient, Jennie is proud, and the narrator is diplomatic.",
+      "explanation": "Marjie attempts to carry out her mother’s request for change. Jennie emphasizes that she avoids borrowing and that her children do not ask for money. The narrator chooses words carefully to avoid blaming Marjie or embarrassing Jennie."
+    },
+    "36": {
+      "answer": "The rate of poverty rose each year from 2007 to 2011.",
+      "explanation": "The yearly rise from 2007 through 2011 is specific evidence for the paragraph’s broader claim that poverty appears to be increasing."
+    },
+    "38": {
+      "answer": "Higher rents can cause people to have less money for food.",
+      "explanation": "Paragraph 3 gives high city rents as an example of a living cost that can leave people with less money to buy food."
+    },
+    "41": {
+      "answer": "wants governmental actions to be based on an accurate estimate of the rate of poverty",
+      "explanation": "The author explains why the official measure might underestimate poverty and why the estimate matters. Governments use it to allocate resources and decide who can receive help."
+    },
+    "42": {
+      "answer": "how best to spend public money",
+      "explanation": "The council member favors spending public money on parks, while the business owner favors spending it downtown. Both discuss which use of local funds would help Glenwood most."
+    },
+    "43": {
+      "answer": "Improving them is a good use of funds right now.",
+      "explanation": "The council member wants to spend money on the parks now. The business owner wants downtown to receive the investment first, leaving any park spending for later."
+    },
+    "44": {
+      "answer": "They are good when done in the best locations.",
+      "explanation": "The owner explicitly supports beautification when it targets the areas that matter most for economic growth. In this case, that means the downtown business district."
+    },
+    "45": {
+      "answer": "Investing in our community is important for the future of Glenwood.",
+      "explanation": "Both writers want public investments that will attract and support local businesses. They disagree about where the money should go first."
+    },
+    "46": {
+      "answer": "often feel sick when at your workplace?",
+      "explanation": "‘Do you’ takes the base form ‘feel,’ and ‘your’ is the possessive form needed before ‘workplace.’ ‘Feel sick’ is the natural phrasing for the symptoms described."
+    },
+    "47": {
+      "answer": "symptoms seem to disappear magically once you leave work?",
+      "explanation": "The plural subject ‘symptoms’ takes ‘seem.’ Placing ‘magically’ next to ‘disappear’ makes clear that the symptoms seem to vanish, while leaving work marks when that happens."
+    },
+    "48": {
+      "answer": "an older building isn’t necessarily immune to",
+      "explanation": "The sentence needs a complete subject, ‘an older building,’ and the expression is ‘immune to.’ The contrast adds that the syndrome can affect older buildings too."
+    },
+    "49": {
+      "answer": "the windows",
+      "explanation": "The thing that could originally be opened to let in fresh air was the windows. Naming them directly makes the sentence clear and connects to ‘the windows airtight’ at the end."
+    },
+    "50": {
+      "answer": "Tourism increases both air pollution and litter, which will further reduce the animals’ chances for survival.",
+      "explanation": "The paragraph explains how the project threatens animals. The concise sentence about added air pollution and litter continues that argument. The option beginning ‘Tourism will further reduce’ makes nearly the same point with wordier phrasing, so compare the options for clarity.",
+      "selfReview": true
+    },
+    "51": {
+      "answer": "remove sentence 7",
+      "explanation": "Sentence 7 shifts attention to other natural parklands. Deleting it keeps the paragraph focused on Compton Point’s zoning and the threat that zoning may change."
+    },
+    "52": {
+      "answer": "and influx of tourism resulting from their development would boost the region’s sagging economy.",
+      "explanation": "The phrase joins jobs and tourism into one compound subject with a shared verb. Both benefits clearly fall within what the developers claim would boost the economy."
+    },
+    "53": {
+      "answer": "Saturday, May 7, in front of the mayor’s office, 34 Wilton Road.",
+      "explanation": "Both the weekday and month are capitalized, as are the words in the proper street name ‘Wilton Road.’ The comma after the office name separates it from the street address."
+    }
+  },
+  "socialStudies": {
+    "2": {
+      "answer": "39%",
+      "explanation": "Use the six independent percentages because the sample sizes are equal. Their sum is 232, and 232 ÷ 6 is about 38.67%, which rounds to 39%.",
+      "accepted": [
+        "39%",
+        "39",
+        "39 percent",
+        "39 per cent",
+        "0.39"
+      ]
+    },
+    "5": {
+      "answer": "2.1%",
+      "explanation": "The percentage changes in ascending order are −0.4%, 1.6%, 2.1%, 3.2%, and 3.8%. With five values, the median is the third value, 2.1%.",
+      "accepted": [
+        "2.1%",
+        "2.1",
+        "2.1 percent",
+        "2.1 per cent",
+        "0.021"
+      ]
+    },
+    "6": {
+      "answer": "1870 and 1965",
+      "explanation": "The Fifteenth Amendment was ratified in 1870 and prohibited denying the vote on the basis of race. The Voting Rights Act of 1965 addressed barriers that states had used to restrict voting.",
+      "accepted": [
+        "1870 and 1965",
+        "1870, 1965",
+        "1870 & 1965",
+        "1870 1965",
+        "1965 and 1870",
+        "1965, 1870",
+        "1965 & 1870",
+        "1965 1870",
+        "1870/1965",
+        "1965/1870"
+      ]
+    },
+    "7": {
+      "answer": "Both valued a stable political framework for society.",
+      "explanation": "The opening sentence identifies a shared belief. Both societies saw a sound political system as necessary for stability."
+    },
+    "8": {
+      "answer": "The war created a huge demand for military equipment and supplies.",
+      "explanation": "Demand for military equipment and supplies gave factories more orders to fill. That increase in demand helps explain the rise in manufacturing output and corporate profits."
+    },
+    "9": {
+      "answer": "patriotism",
+      "explanation": "The passage describes people rallying around their national leader in a foreign crisis. Patriotism, or loyalty to one’s country, best explains that initial support."
+    },
+    "10": {
+      "answer": "problems with consistently enforcing the Sherman Antitrust Act led to further legislation to prevent monopolies",
+      "explanation": "The Sherman Act’s broad wording led courts to interpret it inconsistently. Congress responded with the Clayton Act, which targeted specific practices used to create monopolies."
+    },
+    "11": {
+      "answer": "A. Disagree\nB. Agree\nC. Not addressed\nD. Disagree",
+      "explanation": "The author gives EPA partnerships as an example of action and says the dangers outweigh the possible benefits. The passage leaves the choice between wind and solar open and lists reduced food production as a risk."
+    },
+    "15": {
+      "answer": "Industrialization and urbanization caused many changes in family life in the late 1800s.",
+      "explanation": "The passage links industrialization and the movement to cities to several changes in families. It describes lost support from extended family, changes in the economic role of children, and smaller families."
+    },
+    "16": {
+      "answer": "It did not impose direct economic costs on the colonists.",
+      "explanation": "The Declaratory Act asserted Parliament’s authority to make laws for the colonies. The other acts imposed duties, required paid stamps, or required colonists to provide food and shelter."
+    },
+    "17": {
+      "answer": "the Declaration of Independence, which explained why the colonies broke away from Great Britain",
+      "explanation": "The chart lists British laws that burdened the colonies and asserted Parliament’s authority. Those laws provide background for the grievances used to explain independence."
+    },
+    "20": {
+      "answer": "Both established methods of self-government in English colonies.",
+      "explanation": "The Mayflower Compact set rules for colonists to govern themselves, and the Great Fundamentals laid out laws for a colonial government. Both organized government in English colonies."
+    },
+    "21": {
+      "answer": "the English Bill of Rights",
+      "explanation": "The chart links the English Bill of Rights to both representative consent and individual rights. The colonists’ complaints about taxation and rights draw on those same principles."
+    },
+    "22": {
+      "answer": "the Magna Carta",
+      "explanation": "The chart dates the Magna Carta to 1215 and says it limited the king’s power. The Petition of Right and English Bill of Rights came later."
+    },
+    "23": {
+      "answer": "Slavery destroyed the culture of the slaves, diminishing their self-respect.",
+      "explanation": "The passage presents the claim about the destruction of culture and self-respect as one group of historians’ interpretation. It also describes a competing interpretation about the development of African American culture."
+    },
+    "28": {
+      "answer": "The volume and variety of federal cases were too great for a single court to handle.",
+      "explanation": "Lower courts divide the workload of federal cases. The passage also describes several levels of courts through which cases can be appealed."
+    },
+    "34": {
+      "answer": "The Fifth Amendment applies to the federal government, and the Fourteenth Amendment, to state governments.",
+      "explanation": "Both amendments protect due process. The Fifth restricts the federal government, and the Fourteenth restricts state governments."
+    }
+  },
+  "science": {
+    "2": {
+      "answer": "“Why We Sleep”",
+      "explanation": "The paragraph lists several possible reasons humans sleep, including conserving energy, making repairs, and supporting growth. The other titles cover individual details rather than the whole paragraph."
+    },
+    "3": {
+      "answer": "17°",
+      "accepted": [
+        "17",
+        "17°",
+        "17 degrees",
+        "17 degree"
+      ],
+      "explanation": "Six measurements with a mean of 23° must sum to 138°. The five known measurements sum to 121°, so the missing angle is 138° − 121° = 17°."
+    },
+    "8": {
+      "answer": "B, C, E, A, D",
+      "accepted": [
+        "B, C, E, A, D",
+        "B,C,E,A,D",
+        "B C E A D",
+        "BCEAD",
+        "B-C-E-A-D"
+      ],
+      "explanation": "B asks the question and C gathers background observations. E gives a prediction, A tests that prediction using two groups, and D draws a conclusion from the results."
+    },
+    "9": {
+      "answer": "Its charge would become positive.",
+      "explanation": "Removing a negatively charged electron leaves the atom with one more proton than electron. The excess positive charge makes it a positive ion."
+    },
+    "10": {
+      "answer": "the cracking of granite from the expansion of freezing water",
+      "explanation": "Water expands when it freezes, and the pressure can split the granite in place. That breaks the rock mechanically without a chemical reaction or movement to a new location."
+    },
+    "11": {
+      "answer": "how special fluids keep insects alive during subfreezing weather",
+      "explanation": "The passage identifies freezing damage as the specific obstacle. Learning how organisms survive subfreezing temperatures could suggest ways to protect cells when they freeze."
+    },
+    "14": {
+      "answer": "Mercury and bromine are liquids at room temperature.",
+      "explanation": "Ordinary room temperature lies above the melting point and below the boiling point of both mercury and bromine in the table. In that temperature range, both substances are liquid."
+    },
+    "15": {
+      "answer": "Bacteria quickly evolved resistance to antibiotic drugs.",
+      "explanation": "The prediction assumed antibiotics would continue to work against bacterial infections. The passage explains that resistant bacteria evolved, so some infections no longer respond to those treatments."
+    },
+    "16": {
+      "answer": "The student should have used books of the same height for all of the ramps.",
+      "explanation": "A thinner book changes the height and angle of one ramp. To compare surfaces fairly, keep ramp height the same and change only the surface."
+    },
+    "17": {
+      "answer": "Both balls will have the same speed.",
+      "explanation": "In a vacuum, air resistance is absent and gravity accelerates both balls equally. Starting from rest and falling the same distance gives them the same speed."
+    },
+    "21": {
+      "answer": "The five largest asteroids are all farther from the sun than Earth is.",
+      "explanation": "The table expresses distance relative to Earth, whose value is 1. Every listed asteroid has a distance greater than 1, even Vesta at 2.36."
+    },
+    "22": {
+      "answer": "less than",
+      "explanation": "At about 1–9 pounds each, 220 million pounds represents tens of millions of lobsters or more. Two reported blue lobsters among that many is a smaller observed proportion than one in two million."
+    },
+    "24": {
+      "answer": "when food is digested, as when an enzyme in saliva called ptyalin breaks down starch into sugars without itself changing",
+      "explanation": "Ptyalin accelerates the breakdown of starch and is unchanged by the reaction. That matches the passage’s definition of a catalyst."
+    },
+    "25": {
+      "answer": "People can reduce their chances of developing age-related hearing loss by not smoking.",
+      "explanation": "The hypothesis is a testable prediction about how smoking status relates to hearing loss. The 1.7-times figure is a result the researchers found after gathering data."
+    },
+    "28": {
+      "answer": "During an ice age, temperatures drop and ice covers vast areas of Earth.",
+      "explanation": "The passage describes falling temperatures and widespread ice as observed features of an ice age. It introduces the other choices as proposed explanations for why ice ages occur."
+    },
+    "30": {
+      "answer": "Observation is useful as long as the results are used to support or disprove a hypothesis.",
+      "explanation": "Darwin says observations should count for or against a view. He uses the example of counting pebbles to show why collecting facts without a question can be unhelpful."
+    },
+    "31": {
+      "answer": "B, C, D, A",
+      "accepted": [
+        "B, C, D, A",
+        "B,C,D,A",
+        "B C D A",
+        "BCDA",
+        "B-C-D-A"
+      ],
+      "explanation": "B involves heating and cooling in the mantle, while C involves underground water. D describes heat and pressure acting on existing rock, and A is erosion at the surface."
+    },
+    "32": {
+      "answer": "Crescent City",
+      "accepted": [
+        "Crescent City",
+        "Crescent City, California",
+        "Crescent City, CA"
+      ],
+      "explanation": "The rainfall increases in order are 4.41, 6.74, 13.42, 14.76, and 17.84 inches. The middle value is 13.42 inches, the increase for Crescent City."
+    },
+    "33": {
+      "answer": "D, B, E, A, C",
+      "accepted": [
+        "D, B, E, A, C",
+        "D,B,E,A,C",
+        "D B E A C",
+        "DBEAC",
+        "D-B-E-A-C"
+      ],
+      "explanation": "D asks the question, B records a related observation, and E predicts the result. A tests the prediction with different cubes, and C states Brock’s conclusion."
+    },
+    "35": {
+      "answer": "A teacher’s perfume can be detected at the back of the classroom.",
+      "explanation": "Perfume vapor spreads through the surrounding air from its source. Reaching the back of the room illustrates how gas molecules spread to fill the available space."
+    },
+    "36": {
+      "answer": "3.56 × 10²² N",
+      "explanation": "Multiply G by the two masses, then divide by the square of the distance. Using the numbers given, (6.67 × 10⁻¹¹)(2 × 10³⁰)(6 × 10²⁴) ÷ (1.5 × 10¹¹)² is about 3.56 × 10²² N."
+    }
+  }
+}

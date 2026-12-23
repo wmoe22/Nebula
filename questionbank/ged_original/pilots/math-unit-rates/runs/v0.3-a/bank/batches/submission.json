@@ -1,0 +1,366 @@
+[
+  {
+    "id": "ged.math.ur03a.c1",
+    "subject": "math",
+    "skill": "unit-rates",
+    "variantGroup": "ur03a-meteor-count",
+    "passageGroup": null,
+    "passage": null,
+    "figure": null,
+    "difficulty": "easy",
+    "format": "choice",
+    "expectedSeconds": 60,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "GPT-6.2 Sol (medium)",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "During a meteor shower, a volunteer recorded 8 meteors in 4 hours. On average, how many meteors did the volunteer record per hour?",
+    "choices": [
+      "0.5 meteors per hour",
+      "2.0 meteors per hour",
+      "4.0 meteors per hour",
+      "32.0 meteors per hour"
+    ],
+    "solution": {
+      "answer": "2.0 meteors per hour",
+      "explanation": "Divide the number of meteors by the number of hours to get meteors per hour. The volunteer recorded 8 ÷ 4 = 2 meteors per hour on average."
+    }
+  },
+  {
+    "id": "ged.math.ur03a.c2",
+    "subject": "math",
+    "skill": "unit-rates",
+    "variantGroup": "ur03a-dishwasher-water",
+    "passageGroup": null,
+    "passage": null,
+    "figure": null,
+    "difficulty": "easy",
+    "format": "short",
+    "expectedSeconds": 60,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "GPT-6.2 Sol (medium)",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "A café dishwasher uses 39 gallons of water in 6 identical wash cycles. How many gallons does it use per cycle? Give your answer to the nearest tenth.",
+    "choices": [],
+    "solution": {
+      "answer": "6.5",
+      "explanation": "Divide the gallons of water by the number of wash cycles. The dishwasher uses 39 ÷ 6 = 6.5 gallons per cycle.",
+      "accepted": [
+        "6.5",
+        "6.50",
+        "6.500",
+        "6.5 gallons per cycle",
+        "6.5 gal/cycle"
+      ]
+    }
+  },
+  {
+    "id": "ged.math.ur03a.c3",
+    "subject": "math",
+    "skill": "unit-rates",
+    "variantGroup": "ur03a-fabric-price",
+    "passageGroup": null,
+    "passage": null,
+    "figure": null,
+    "difficulty": "medium",
+    "format": "choice",
+    "expectedSeconds": 90,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "GPT-6.2 Sol (medium)",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "The table shows the length and price of three fabric bolts. How much does the linen cost per yard?\n\nBolt | Length (yd) | Price\nLinen | 12 | $90\nDenim | 8 | $64\nCanvas | 10 | $101",
+    "choices": [
+      "$8.00 per yard",
+      "$8.50 per yard",
+      "$30.00 per yard",
+      "$7.50 per yard"
+    ],
+    "solution": {
+      "answer": "$7.50 per yard",
+      "explanation": "Use the linen row. Divide its price by its length to get dollars per yard. The linen costs $90 ÷ 12 = $7.50 per yard."
+    }
+  },
+  {
+    "id": "ged.math.ur03a.c4",
+    "subject": "math",
+    "skill": "unit-rates",
+    "variantGroup": "ur03a-survey-callbacks",
+    "passageGroup": null,
+    "passage": null,
+    "figure": null,
+    "difficulty": "medium",
+    "format": "short",
+    "expectedSeconds": 90,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "GPT-6.2 Sol (medium)",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "Five volunteers make callbacks for a community survey. The volunteers spend 12 hours making calls in total. They reach 45 residents and leave messages for 27 others. On average, how many residents do the volunteers reach per hour of calling time? Give your answer to the nearest hundredth.",
+    "choices": [],
+    "solution": {
+      "answer": "3.75",
+      "explanation": "The rate counts residents reached, so use 45. Use the total calling time of 12 hours as the denominator. The average is 45 ÷ 12 = 3.75 residents reached per hour.",
+      "accepted": [
+        "3.75",
+        "3.750",
+        "3.7500",
+        "3.75 residents per hour",
+        "3.75 residents reached per hour"
+      ]
+    }
+  },
+  {
+    "id": "ged.math.ur03a.p1",
+    "subject": "math",
+    "skill": "unit-rates",
+    "variantGroup": "ur03a-arena-scanning",
+    "passageGroup": null,
+    "passage": null,
+    "figure": null,
+    "difficulty": "easy",
+    "format": "choice",
+    "expectedSeconds": 60,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "GPT-6.2 Sol (medium)",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "At a sports arena, Gate A scans 72 tickets in 6 minutes and Gate B scans 65 tickets in 5 minutes. Which gate scans more tickets per minute, and what is that gate’s rate?",
+    "choices": [
+      "Gate B, 13 tickets per minute",
+      "Gate A, 12 tickets per minute",
+      "Gate B, 1 ticket per minute",
+      "Gate A, 66 tickets per minute"
+    ],
+    "solution": {
+      "answer": "Gate B, 13 tickets per minute",
+      "explanation": "Divide tickets by minutes for each gate. Gate A scans 72 ÷ 6 = 12 tickets per minute. Gate B scans 65 ÷ 5 = 13 tickets per minute, so Gate B has the higher rate."
+    }
+  },
+  {
+    "id": "ged.math.ur03a.p2",
+    "subject": "math",
+    "skill": "unit-rates",
+    "variantGroup": "ur03a-plotter-ink",
+    "passageGroup": null,
+    "passage": null,
+    "figure": null,
+    "difficulty": "medium",
+    "format": "choice",
+    "expectedSeconds": 90,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "GPT-6.2 Sol (medium)",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "Plotter A uses 4 milliliters of ink for every 5 copies of a map. Plotter B uses 0.95 milliliters for one copy of the same map. Which plotter uses less ink per copy, and what is its rate in milliliters per copy? Round to the nearest hundredth if needed.",
+    "choices": [
+      "Plotter B, 0.95 milliliters per copy",
+      "Plotter A, 0.15 milliliters per copy",
+      "Plotter A, 0.80 milliliters per copy",
+      "Plotter B, 1.05 milliliters per copy"
+    ],
+    "solution": {
+      "answer": "Plotter A, 0.80 milliliters per copy",
+      "explanation": "Divide Plotter A’s ink by its number of copies: 4 ÷ 5 = 0.80 milliliters per copy. Plotter B’s rate is already for one copy. Compare 0.80 and 0.95 milliliters per copy. Plotter A uses less ink."
+    }
+  },
+  {
+    "id": "ged.math.ur03a.p3",
+    "subject": "math",
+    "skill": "unit-rates",
+    "variantGroup": "ur03a-ferry-fuel",
+    "passageGroup": null,
+    "passage": null,
+    "figure": null,
+    "difficulty": "medium",
+    "format": "choice",
+    "expectedSeconds": 90,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "GPT-6.2 Sol (medium)",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "At cruising speed, Ferry A uses 16 liters of fuel every 15 minutes. Ferry B uses 52 liters every hour. Which ferry uses less fuel per hour, and what is its rate?",
+    "choices": [
+      "Ferry A, 16 liters per hour",
+      "Ferry A, 4 liters per hour",
+      "Ferry B, 13 liters per hour",
+      "Ferry B, 52 liters per hour"
+    ],
+    "solution": {
+      "answer": "Ferry B, 52 liters per hour",
+      "explanation": "An hour has 60 minutes, or 60 ÷ 15 = 4 intervals of 15 minutes. Ferry A uses 16 × 4 = 64 liters per hour. Ferry B uses 52 liters per hour, so it uses less fuel per hour."
+    }
+  },
+  {
+    "id": "ged.math.ur03a.p4",
+    "subject": "math",
+    "skill": "unit-rates",
+    "variantGroup": "ur03a-stage-power",
+    "passageGroup": null,
+    "passage": null,
+    "figure": null,
+    "difficulty": "hard",
+    "format": "short",
+    "expectedSeconds": 120,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "GPT-6.2 Sol (medium)",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "A stage has an 800-watt power supply for lights. A bar of Model A draws 200 watts and produces 1,400 lumens. A bar of Model B draws 320 watts and produces 2,600 lumens. For each model, consider the setup with the greatest number of whole bars of that model that can run at the same time on the supply.\n\nBy how many lumens per watt of supplied capacity does the brighter setup exceed the other? Use 800 watts as the denominator for each setup, even when some capacity is unused. Give your answer to the nearest tenth.",
+    "choices": [],
+    "solution": {
+      "answer": "0.5",
+      "explanation": "Four Model A bars draw 800 watts and produce 5,600 lumens. Two Model B bars draw 640 watts and produce 5,200 lumens. A fifth Model A bar or a third Model B bar would exceed 800 watts. Divide each total by the supplied capacity of 800 watts. Model A gives 7 lumens per watt of supplied capacity and Model B gives 6.5. The difference is 7 − 6.5 = 0.5 lumen per watt of supplied capacity.",
+      "accepted": [
+        "0.5",
+        "0.50",
+        "0.500",
+        "0.5 lumen per watt",
+        "0.5 lumens per watt",
+        "0.5 lumen per watt of supplied capacity",
+        "0.5 lumens per watt of supplied capacity"
+      ]
+    }
+  },
+  {
+    "id": "ged.math.ur03a.i1",
+    "subject": "math",
+    "skill": "unit-rates",
+    "variantGroup": "ur03a-audiobook-royalties",
+    "passageGroup": null,
+    "passage": null,
+    "figure": null,
+    "difficulty": "easy",
+    "format": "choice",
+    "expectedSeconds": 60,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "GPT-6.2 Sol (medium)",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "Customers can buy a 6-hour audiobook as a paid download or download a free sample. The narrator receives $1.25 in royalties per paid download. What does that rate mean?",
+    "choices": [
+      "The narrator earns $1.25 for each hour of the audiobook.",
+      "The narrator earns $1.25 for each download, including free samples.",
+      "The narrator earns $1.25 for each paid download.",
+      "The narrator earns $1 for each 1.25 paid downloads."
+    ],
+    "solution": {
+      "answer": "The narrator earns $1.25 for each paid download.",
+      "explanation": "The numerator is dollars in royalties. The denominator is paid downloads. Each paid download therefore earns the narrator $1.25."
+    }
+  },
+  {
+    "id": "ged.math.ur03a.i2",
+    "subject": "math",
+    "skill": "unit-rates",
+    "variantGroup": "ur03a-ice-melt",
+    "passageGroup": "ur03a-ice-melt-graph",
+    "passage": null,
+    "figure": {
+      "file": "ur03a-ice-melt.png",
+      "description": "The horizontal axis is Time (hours), labeled 0, 2, 4, 6, and 8. The vertical axis is Total meltwater (liters), labeled 0, 3, 6, 9, and 12. A straight line connects points at (0 hours, 0 liters), (2 hours, 3 liters), (6 hours, 9 liters), and (8 hours, 12 liters)."
+    },
+    "difficulty": "medium",
+    "format": "choice",
+    "expectedSeconds": 90,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "GPT-6.2 Sol (medium)",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "The graph shows how much meltwater an ice sculpture has produced since it began melting. Use the points at 2 hours and 6 hours. What was the average rate of melting during that time?",
+    "choices": [
+      "1.00 liter of meltwater per hour",
+      "1.50 liters of meltwater per hour",
+      "2.25 liters of meltwater per hour",
+      "6.00 liters of meltwater per hour"
+    ],
+    "solution": {
+      "answer": "1.50 liters of meltwater per hour",
+      "explanation": "The meltwater volume rises from 3 to 9 liters between hour 2 and hour 6. Divide the change in volume by the elapsed time to get liters per hour: (9 − 3) ÷ (6 − 2) = 6 ÷ 4 = 1.5 liters per hour."
+    }
+  },
+  {
+    "id": "ged.math.ur03a.i3",
+    "subject": "math",
+    "skill": "unit-rates",
+    "variantGroup": "ur03a-greenhouse-vine",
+    "passageGroup": null,
+    "passage": null,
+    "figure": null,
+    "difficulty": "medium",
+    "format": "short",
+    "expectedSeconds": 90,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "GPT-6.2 Sol (medium)",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "A greenhouse worker measures the length of a vine after tying it to a support. The vine grows at a constant rate. How many centimeters does it grow per day? Enter a whole number.\n\nDays since tying | Length (cm)\n2 | 34\n5 | 46\n9 | 62",
+    "choices": [],
+    "solution": {
+      "answer": "4",
+      "explanation": "From day 2 to day 5, the vine’s length increases by 46 − 34 = 12 centimeters over 5 − 2 = 3 days. Divide the change in length by the change in time: 12 ÷ 3 = 4 centimeters per day.",
+      "accepted": [
+        "4",
+        "4.0",
+        "4.00",
+        "4 centimeters per day",
+        "4 cm/day"
+      ]
+    }
+  },
+  {
+    "id": "ged.math.ur03a.i4",
+    "subject": "math",
+    "skill": "unit-rates",
+    "variantGroup": "ur03a-hoist-margin",
+    "passageGroup": "ur03a-hoist-margin-graph",
+    "passage": null,
+    "figure": {
+      "file": "ur03a-hoist-margin.png",
+      "description": "The horizontal axis is Number of crates, labeled 0, 4, 8, 12, 16, 20, and 24. The vertical axis is Cargo margin (kilograms), labeled from 0 to 60 by sixes. The three marked points show these observations: 4 crates and 54 kilograms, 12 crates and 42 kilograms, and 24 crates and 24 kilograms."
+    },
+    "difficulty": "hard",
+    "format": "choice",
+    "expectedSeconds": 120,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "GPT-6.2 Sol (medium)",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "A warehouse hoist lifts identical crates together on a platform. The cargo margin is how many more kilograms the hoist can carry before reaching its load limit. The graph shows the margin for three loads. How does the cargo margin change for each additional crate?",
+    "choices": [
+      "It decreases by 1.5 kilograms per crate.",
+      "It decreases by 1.0 kilogram per crate.",
+      "It increases by 1.5 kilograms per crate.",
+      "It decreases by 12.0 kilograms per crate."
+    ],
+    "solution": {
+      "answer": "It decreases by 1.5 kilograms per crate.",
+      "explanation": "From 4 crates to 12 crates, the margin falls from 54 kilograms to 42 kilograms. The margin decreases by 54 − 42 = 12 kilograms over 12 − 4 = 8 crates. The decrease per additional crate is 12 ÷ 8 = 1.5 kilograms."
+    }
+  }
+]

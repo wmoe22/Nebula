@@ -1,0 +1,7 @@
+ged.science.v3-confirm-01.se4a	86	human review
+ged.science.v3-confirm-01.se4b	86	human review
+ged.science.v3-confirm-01.se5a	82	human check
+ged.science.v3-confirm-01.se5b	69	revise
+ged.science.v3-confirm-01.se6a	67	revise
+ged.science.v3-confirm-01.se6b	68	revise
+{'human review': 2, 'human check': 1, 'revise': 3}

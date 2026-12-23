@@ -1,0 +1,26 @@
+[
+  {
+    "label": "Q002",
+    "prompt": "Which conclusion correctly explains the higher August bulletin total and compares the observed number of unloadings per morning at South Gate?",
+    "format": "choice",
+    "passage": "Fictional record A | 4 September 1936 | Levett market office | Clerk Nora Buck’s bulletin worksheet for the market board\nThe bulletin labels its July and August totals “Delivery carts.” The worksheet records 24 new cart registrations in each month. The July bulletin total came from that column alone. For August the clerk also added the 18 renewals from the separate renewal column. The office entered registrations and renewals when the papers were filed, whether the cart came to the market or not.",
+    "choices": [
+      "The bulletin counted only new registrations in August. Unloadings per observation morning stayed the same.",
+      "The bulletin added renewals in August. Unloadings per observation morning rose.",
+      "The bulletin counted only new registrations in August. Unloadings per observation morning rose.",
+      "The bulletin added renewals in August. Unloadings per observation morning stayed the same."
+    ]
+  },
+  {
+    "label": "Q001",
+    "prompt": "Which reading of the two sources correctly addresses whether the public crossed the west-bank footbridge on June 12 and whether the petition count reflects detour requests gathered after June 12?",
+    "format": "choice",
+    "passage": "Fictional record A | 20 June 1912 | Marlet Ward works office | Bridge attendant Ira Penn’s tally instructions and extract for the works committee\nAt the start of each day, the attendant turned to a clean page. For the west-bank footbridge, the attendant entered one stroke whenever someone from the public reached the far bank. Staff and contractors were left out. The page headed June 12 shows 31 strokes in the west-bank column.",
+    "choices": [
+      "A shows only permission to cross on June 12. B counts requests gathered after June 12.",
+      "A verifies public crossings on June 12. B counts requests gathered after June 12.",
+      "A verifies public crossings on June 12. B counts requests gathered before June 12.",
+      "A shows only permission to cross on June 12. B counts requests gathered before June 12."
+    ]
+  }
+]

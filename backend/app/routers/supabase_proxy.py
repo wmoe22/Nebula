@@ -82,7 +82,12 @@ def _is_path_allowed(path: str, method: str, schema: str) -> bool:
             return method in _AUTH_READ_ENDPOINTS.get(endpoint, ())
         case ["rest", "v1", "ged_exposure"]:
             return schema == "public" and method in ("GET", "HEAD", "POST")
-        case ["rest", "v1", "rpc", "ged_practice_sets" | "ged_practice_available"]:
+        case [
+            "rest",
+            "v1",
+            "rpc",
+            "ged_practice_sets" | "ged_practice_available" | "ged_practice_index" | "ged_practice_questions",
+        ]:
             return schema == "public" and method == "POST"
         case ["storage", "v1", "object", "ged-admin-figures", name]:
             return method == "GET" and name.endswith(".png")

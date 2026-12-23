@@ -107,17 +107,18 @@ class _PaywallSheetBody extends ConsumerWidget {
                 : Text(ctaLabel),
           ),
           const SizedBox(height: 8),
-          TextButton(
-            onPressed: ent.isPurchasing
-                ? null
-                : () async {
-                    IosHaptics.selection();
-                    await ref
-                        .read(entitlementProvider.notifier)
-                        .restorePurchases();
-                  },
-            child: Text(l10n.restorePurchasesLabel),
-          ),
+          if (ent.showRestoreOnOffer)
+            TextButton(
+              onPressed: ent.isPurchasing
+                  ? null
+                  : () async {
+                      IosHaptics.selection();
+                      await ref
+                          .read(entitlementProvider.notifier)
+                          .restorePurchases();
+                    },
+              child: Text(l10n.restorePurchasesLabel),
+            ),
           TextButton(
             onPressed: ent.isPurchasing
                 ? null

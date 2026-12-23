@@ -1,0 +1,43 @@
+{
+  "started_at": "2026-12-11T08:41:32Z",
+  "completed_at": "2026-12-11T08:42:26Z",
+  "reviewed_at": "2026-12-11T08:42:26Z",
+  "verdicts": [
+    {
+      "slot": "ED1",
+      "verdict": "pass",
+      "critical": false,
+      "reason": "Correctly distinguishes the manipulated length from the constants and measured free-end deflection."
+    },
+    {
+      "slot": "ED2",
+      "verdict": "pass",
+      "critical": false,
+      "reason": "Correctly interprets the stated start-minus-final water temperature as the outcome over ten minutes."
+    },
+    {
+      "slot": "ED3",
+      "verdict": "pass",
+      "critical": false,
+      "reason": "One pair isolates material with wheel diameter and release height held fixed; all alternatives also vary a control."
+    },
+    {
+      "slot": "ED4",
+      "verdict": "pass",
+      "critical": false,
+      "reason": "Correctly identifies why wet mass alone is a poor proxy for retained water mass and gives the subtraction correction."
+    },
+    {
+      "slot": "ED5",
+      "verdict": "repair",
+      "critical": false,
+      "reason": "Blind difficulty easy versus intended medium: speed is directly named and the only speed-matching procedure is also the one that preserves the sound measure. Strengthen competing procedures."
+    },
+    {
+      "slot": "ED6",
+      "verdict": "pass",
+      "critical": false,
+      "reason": "Paired days and balanced spots better isolate cardboard use under the practical constraints; rationale and outcome remain sound."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+[
+  {
+    "id": "ged.science.v3-confirm-02.se6a",
+    "subject": "science",
+    "skill": "scientific-evidence",
+    "variantGroup": "ged.science.v3-confirm-02.greenhouse-trays",
+    "passageGroup": null,
+    "passage": null,
+    "figure": null,
+    "difficulty": "hard",
+    "format": "choice",
+    "expectedSeconds": 120,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "Codex",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "In a fictional greenhouse trial, researchers randomly assigned trays within each watering schedule to two setups. The new setup used a new seed mix on a fiber mat. The usual setup used the usual seed mix on bare soil. All trays received the same dose of the same fertilizer. Researchers counted trays with at least 20 sprouts after two weeks.\n\nSet 1 · Daily watering\nNew setup: 18 of 20 trays met the goal.\nUsual setup: 7 of 10 trays met the goal.\n\nSet 2 · Watering every other day\nNew setup: 3 of 10 trays met the goal.\nUsual setup: 8 of 20 trays met the goal.\n\nGive the two watering schedules equal weight. How do the success rates compare, and what besides the seed mix could account for some of the difference?",
+    "choices": [
+      "The new setup led by 2.5 percentage points. A difference in fertilizer could explain some of the gap.",
+      "The new setup led by 5 percentage points. A difference in fertilizer could explain some of the gap.",
+      "The new setup led by 5 percentage points. A difference in growing surface could explain some of the gap.",
+      "The new setup led by 2.5 percentage points. A difference in growing surface could explain some of the gap."
+    ],
+    "solution": {
+      "answer": "The new setup led by 5 percentage points. A difference in growing surface could explain some of the gap.",
+      "explanation": "With daily watering, the new setup led 90% to 70%. With watering every other day, it trailed 30% to 40%. Weighting the schedules equally gives the new setup 60% and the usual setup 55%, a 5-percentage-point lead. The 2.5-point gap compares the new setup with the midpoint of the two rates instead of with the usual setup. Pooling trays gives 70% and 50% because the setups had different shares of daily-watered trays. The fertilizer and dose were the same in both setups. The growing surface changed along with the seed mix, so random assignment compares the combined setups and cannot tell how much of the gap came from the surface."
+    }
+  },
+  {
+    "id": "ged.science.v3-confirm-02.se6b",
+    "subject": "science",
+    "skill": "scientific-evidence",
+    "variantGroup": "ged.science.v3-confirm-02.classroom-roofs",
+    "passageGroup": null,
+    "passage": null,
+    "figure": null,
+    "difficulty": "hard",
+    "format": "choice",
+    "expectedSeconds": 120,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "Codex",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "A fictional school study compared two classrooms whose roofs were painted white with two classrooms whose roofs stayed unpainted. Afternoon classes and open shades can both warm a room. When painting began, the painted rooms added an afternoon class and the reference rooms kept their schedules. All four rooms kept their shades closed throughout. Temperatures are afternoon averages from the same before and after periods.\n\nSet 1 · First pair\nPainted room: 29°C before, 25°C after.\nReference room: 29°C before, 22°C after.\n\nSet 2 · Second pair\nPainted room: 29°C before, 26°C after.\nReference room: 33°C before, 32°C after.\n\nGive the two pairs equal weight. How did the rooms compare in average cooling, and what other change could account for some of the gap?",
+    "choices": [
+      "The painted rooms cooled 0.5°C less. A change in class schedules could explain some of the gap.",
+      "The painted rooms cooled 1°C less. A change in shade settings could explain some of the gap.",
+      "The painted rooms cooled 1°C less. A change in class schedules could explain some of the gap.",
+      "The painted rooms cooled 0.5°C less. A change in shade settings could explain some of the gap."
+    ],
+    "solution": {
+      "answer": "The painted rooms cooled 0.5°C less. A change in class schedules could explain some of the gap.",
+      "explanation": "The painted room cooled 4°C in the first pair, while its reference room cooled 7°C. In the second pair, the painted room cooled 3°C and its reference room cooled 1°C. The painted rooms cooled 3.5°C on average, compared with 4°C for the reference rooms. The 1°C difference adds the pair differences without averaging them. The painted rooms ended cooler on average (25.5°C versus 27°C), but final readings omit where each room started. Shade settings stayed fixed. The added classes began during the paint trial and could have changed the cooling, so the comparison cannot isolate the effect of the paint."
+    }
+  }
+]

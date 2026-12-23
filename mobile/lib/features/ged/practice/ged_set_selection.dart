@@ -126,3 +126,58 @@ List<GedQuestion> selectGedSet(
   }
   return selected;
 }
+
+/// Reserve only the next passage, so pausing practice leaves other topics free.
+List<GedQuestion> nextPracticeGroup(
+  GedSet set, {
+  required String? topic,
+  required Set<String> exposed,
+  required Set<String> assigned,
+  required Map<String, String> responses,
+  required List<GedQuestion> previous,
+  Map<String, GedAnswerOutcome> outcomes = const {},
+  Random? random,
+}) {
+  for (final review in [false, true]) {
+    final pool = selectGedSet(
+      set,
+      exposed: exposed,
+      assigned: assigned,
+      limit: set.questions.length,
+      topic: topic,
+      review: review,
+      random: random,
+    );
+    final groups = <String, List<GedQuestion>>{};
+    for (final q in pool) {
+      if (topic != null && q.topic != topic) continue;
+      final key = q.passageGroup == null
+          ? 'item/${q.id}'
+          : 'passage/${q.passageGroup}';
+      groups.putIfAbsent(key, () => []).add(q);
+    }
+    if (groups.isEmpty) continue;
+    final choices = groups.values.toList()..shuffle(random);
+    if (!review) return choices.first;
+    final counts = <String, int>{};
+    for (final q in previous) {
+      counts.update(q.id, (n) => n + 1, ifAbsent: () => 1);
+    }
+    final least = choices.map((g) => counts[g.first.id] ?? 0).reduce(min);
+    final due = choices
+        .where((g) => (counts[g.first.id] ?? 0) == least)
+        .toList();
+    if (previous.isNotEmpty && due.length > 1) {
+      due.removeWhere((g) => g.any((q) => q.id == previous.last.id));
+    }
+    return due.firstWhere(
+      (g) => g.any(
+        (q) =>
+            (outcomes[q.id] ?? q.solution.assess(responses[q.id])) ==
+            GedAnswerOutcome.incorrect,
+      ),
+      orElse: () => due.first,
+    );
+  }
+  return [];
+}

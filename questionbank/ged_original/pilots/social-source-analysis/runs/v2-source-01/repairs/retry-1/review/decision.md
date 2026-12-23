@@ -1,0 +1,10 @@
+# Independent editorial decision
+
+I recorded the blind answers before reading the submission and author notes. Both blind answers match the submitted keys exactly.
+
+| Item | Exact key | Explanation | Practice difficulty |
+| --- | --- | --- | --- |
+| Q001 · SA4 | C. Applications from Slate residents increased from 10 to 16. | Accurate. Slate is the one island with a weekday ferry that arrives after the counter closes. The increase for Slate is therefore the finding most relevant to the trial’s intended residents. The explanation teaches learners to identify the group named in the claim before selecting evidence. | Easy. Identifying Slate from the ferry schedule is a valid source-analysis step. Each choice names a different island, so the learner can select the Slate option without checking the reported increase in the passage. The submitted `medium` rating overstates what the item requires. |
+| Q002 · SA6 | D. Source B, because it dates the first evening the counter was open at each office. | Accurate. Source A dates first use of the counter, and Source B dates first worked evening shifts, including evenings with zero applications. All three opening dates in the explanation match Source B. The explanation teaches learners to identify the event each source documents. | Easy to lower-moderate. A learner must distinguish opening from first use and identify the relevant source. The paired choices expose those two decisions, and the correct choice can be determined without comparing any of the six dates. The submitted `hard` rating overstates what the item requires. |
+
+Both items are acceptable for introductory source-analysis practice. Neither key nor explanation requires revision. Adjust the difficulty labels if the items are used at their observed level. If SA4 must fill a medium slot and SA6 must fill a hard slot, both require another item repair. SA4 must make the learner use the relevant result after identifying the intended group, and SA6 must make the learner compare dates from appropriately chosen evidence. The submitted estimates of 90 and 120 seconds have no learner timing evidence in this review.

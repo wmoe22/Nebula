@@ -1,0 +1,60 @@
+[
+  {
+    "id": "ged.math.ur02.wax-pouring",
+    "subject": "math",
+    "skill": "unit-rates",
+    "variantGroup": "ged.math.ur02.wax-pouring.scenario",
+    "passageGroup": null,
+    "passage": null,
+    "figure": null,
+    "difficulty": "easy",
+    "format": "choice",
+    "expectedSeconds": 60,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "GPT-6.2 Sol (medium)",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "A candle maker pours 150 grams of wax in 5 minutes. On average, how many grams of wax does the candle maker pour per minute?",
+    "choices": [
+      "30 grams per minute",
+      "155 grams per minute",
+      "145 grams per minute",
+      "750 grams per minute"
+    ],
+    "solution": {
+      "answer": "30 grams per minute",
+      "explanation": "Divide the mass of wax poured by the time it took. 150 grams ÷ 5 minutes = 30 grams per minute."
+    }
+  },
+  {
+    "id": "ged.math.ur02.sign-language-captioning",
+    "subject": "math",
+    "skill": "unit-rates",
+    "variantGroup": "ged.math.ur02.sign-language-captioning.scenario",
+    "passageGroup": null,
+    "passage": null,
+    "figure": null,
+    "difficulty": "easy",
+    "format": "choice",
+    "expectedSeconds": 60,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "GPT-6.2 Sol (medium)",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "A team adds captions to sign-language videos at a rate of 4 minutes of video per hour of editing. What does this rate mean?",
+    "choices": [
+      "In four hours of editing, the team captions 1 minute of video.",
+      "In one hour of editing, the team captions 4 minutes of video.",
+      "In one minute of editing, the team captions 4 minutes of video.",
+      "In one hour of editing, the team captions 15 minutes of video."
+    ],
+    "solution": {
+      "answer": "In one hour of editing, the team captions 4 minutes of video.",
+      "explanation": "The numerator describes minutes of video that receive captions. The denominator is one hour of editing. Together they describe 4 minutes of video captioned for each hour of editing."
+    }
+  }
+]

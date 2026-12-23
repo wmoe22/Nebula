@@ -1,0 +1,60 @@
+[
+  {
+    "id": "ged.science.v3-confirm-02.se6a",
+    "subject": "science",
+    "skill": "scientific-evidence",
+    "variantGroup": "ged.science.v3-confirm-02.greenhouse-trays",
+    "passageGroup": null,
+    "passage": null,
+    "figure": null,
+    "difficulty": "hard",
+    "format": "choice",
+    "expectedSeconds": 120,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "Codex",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "A greenhouse trial compared a new seed mix on a fiber mat with the usual seed mix on bare soil. Within each watering schedule, researchers randomly assigned trays to one of those two setups. They counted trays with at least 20 sprouts after two weeks.\n\nSet 1 · Daily watering\nNew setup: 18 of 20 trays met the goal.\nUsual setup: 7 of 10 trays met the goal.\n\nSet 2 · Watering every other day\nNew setup: 3 of 10 trays met the goal.\nUsual setup: 8 of 20 trays met the goal.\n\nFor a greenhouse using the two watering schedules equally often, which conclusion is supported by the results and the trial design?",
+    "choices": [
+      "The usual setup has the higher success rate. The trial can estimate the effect of changing both the mix and the mat together, though it cannot isolate the mat's effect.",
+      "The new setup has the higher success rate. The trial can estimate the effect of adding the mat alone, though it cannot isolate the seed mix's effect.",
+      "The new setup has the higher success rate. The trial can estimate the effect of changing both the mix and the mat together, though it cannot isolate the mat's effect.",
+      "The usual setup has the higher success rate. The trial can estimate the effect of adding the mat alone, though it cannot isolate the seed mix's effect."
+    ],
+    "solution": {
+      "answer": "The new setup has the higher success rate. The trial can estimate the effect of changing both the mix and the mat together, though it cannot isolate the mat's effect.",
+      "explanation": "With daily watering, the new setup led 90% to 70%. With watering every other day, it trailed 30% to 40%. Weighting the schedules equally gives the new setup 60% and the usual setup 55%. Pooling trays gives 70% and 50%, which overstates the new setup's lead because more of its trays were watered daily. Random assignment compares the two setups as tested. Because the mix and the mat changed together, the trial cannot isolate the mat's effect."
+    }
+  },
+  {
+    "id": "ged.science.v3-confirm-02.se6b",
+    "subject": "science",
+    "skill": "scientific-evidence",
+    "variantGroup": "ged.science.v3-confirm-02.classroom-roofs",
+    "passageGroup": null,
+    "passage": null,
+    "figure": null,
+    "difficulty": "hard",
+    "format": "choice",
+    "expectedSeconds": 120,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "Codex",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "A school painted the roofs of two classrooms white. Both rooms added a scheduled afternoon class when the trial began. More occupants can warm a room. Each painted room had an unpainted reference room whose schedule stayed the same. The readings are average afternoon temperatures from the same before and after periods.\n\nSet 1 · First pair\nPainted room: 31°C before, 27°C after.\nReference room: 29°C before, 22°C after.\n\nSet 2 · Second pair\nPainted room: 29°C before, 26°C after.\nReference room: 33°C before, 32°C after.\n\nGive the two pairs equal weight. How did the painted rooms' cooling compare with the reference rooms' cooling, and what limits the causal conclusion?",
+    "choices": [
+      "The painted rooms cooled less. Comparing changes accounts for fixed temperature gaps between rooms, but the added classes could affect the result.",
+      "The painted rooms cooled more. Comparing changes accounts for the added classes, but fixed temperature gaps between rooms could affect the result.",
+      "The painted rooms cooled less. Comparing changes accounts for the added classes, but fixed temperature gaps between rooms could affect the result.",
+      "The painted rooms cooled more. Comparing changes accounts for fixed temperature gaps between rooms, but the added classes could affect the result."
+    ],
+    "solution": {
+      "answer": "The painted rooms cooled less. Comparing changes accounts for fixed temperature gaps between rooms, but the added classes could affect the result.",
+      "explanation": "The painted room cooled 4°C in the first pair, while its reference room cooled 7°C. In the second pair, the painted room cooled 3°C and its reference room cooled 1°C. The painted rooms cooled 3.5°C on average, compared with 4°C for the reference rooms. Looking only at final readings would favor the painted rooms, whose average final temperature was lower. Measuring each room's change cancels any fixed temperature gap, but the extra classes began during the same period as the paint trial and could have affected the changes."
+    }
+  }
+]

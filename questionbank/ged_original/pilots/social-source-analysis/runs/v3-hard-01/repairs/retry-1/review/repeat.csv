@@ -1,0 +1,3 @@
+label,answer,difficulty,reason
+Q1,B,medium,"Every North Ward household returned one card. Subtract the all-three-nights yes count from total cards to get the numerator. Record 1 counts household-nights and can count the same household more than once."
+Q2,D,medium,"Seven days ending October 7 matches October 1–7. Subtract actual departures at or before 8 p.m. from all trips. Booked times do not establish actual times. D assumes all logged departures completed their trips, which the passage does not establish. A misstates the dates even if neither record suffices under a literal reading."

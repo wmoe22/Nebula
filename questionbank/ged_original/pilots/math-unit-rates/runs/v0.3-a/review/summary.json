@@ -1,0 +1,13 @@
+{
+  "batch": "v0.3-a",
+  "slots": 12,
+  "acceptances": 11,
+  "criticalFailures": 0,
+  "pairVerdicts": {
+    "stronger": 5,
+    "unmatched": 7
+  },
+  "failureCauses": {
+    "medium-comparison-no-unit-conversion": 1
+  }
+}

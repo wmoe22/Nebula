@@ -1,0 +1,6070 @@
+{
+  "generatedAt": "2026-12-08T11:23:30+00:00",
+  "blueprint": "questionbank/jlpt_n5_blueprints.md",
+  "totalQuestions": 91,
+  "categoryCounts": {
+    "Kanji Reading": 12,
+    "Orthography": 8,
+    "Contextually-defined Expressions": 10,
+    "Paraphrases": 5,
+    "Sentential Grammar 1 (Selecting grammar form)": 16,
+    "Sentential Grammar 2 (Sentence composition)": 5,
+    "Text Grammar": 5,
+    "Comprehension (Short passages)": 3,
+    "Comprehension (Mid-size passages)": 2,
+    "Information Retrieval": 1,
+    "Task-based Comprehension": 7,
+    "Comprehension of Key Points": 6,
+    "Verbal Expressions": 5,
+    "Quick Response": 6
+  },
+  "difficultyCounts": {
+    "easy": 20,
+    "medium": 46,
+    "hard": 25
+  },
+  "questions": [
+    {
+      "id": "gen-n5-t49-001",
+      "order": 1,
+      "title": "Generated Q1 - Kanji Reading",
+      "category": "Kanji Reading",
+      "subsection": {
+        "id": "kanji-reading",
+        "instruction": {
+          "plainText": "もんだい１ ＿＿＿の ことばは ひらがなで どう かきますか。１・２・３・４から いちばん いい ものを ひとつ えらんで ください。",
+          "html": "もんだい１ ＿＿＿の　ことばは　ひらがなで　どう　かきますか。１・２・３・４から　いちばん　いい　ものを　ひとつ　えらんで　ください。"
+        }
+      },
+      "passage": null,
+      "audio": null,
+      "question": {
+        "plainText": "きいろい 紙に きの えを かきました。",
+        "annotatedText": "きいろい 紙に きの えを かきました。",
+        "html": "きいろい　<span style=\"text-decoration: underline;\">紙</span>に　きの　えを　かきました。",
+        "images": []
+      },
+      "choices": [
+        {
+          "order": "1",
+          "value": "0",
+          "plainText": "かみ",
+          "annotatedText": "かみ",
+          "html": "かみ",
+          "images": []
+        },
+        {
+          "order": "2",
+          "value": "1",
+          "plainText": "こみ",
+          "annotatedText": "こみ",
+          "html": "こみ",
+          "images": []
+        },
+        {
+          "order": "3",
+          "value": "2",
+          "plainText": "かめ",
+          "annotatedText": "かめ",
+          "html": "かめ",
+          "images": []
+        },
+        {
+          "order": "4",
+          "value": "3",
+          "plainText": "がみ",
+          "annotatedText": "がみ",
+          "html": "がみ",
+          "images": []
+        }
+      ],
+      "answer": "1",
+      "difficulty": "easy",
+      "listeningScript": null,
+      "explanation": "The standalone noun 紙 is かみ.",
+      "errorCauseMap": {
+        "こみ": "kanji_confusion",
+        "かめ": "kanji_confusion",
+        "がみ": "kanji_confusion"
+      },
+      "conceptId": "vocab_kanji_reading",
+      "vocabIds": [
+        "紙",
+        "かみ"
+      ]
+    },
+    {
+      "id": "gen-n5-t49-002",
+      "order": 2,
+      "title": "Generated Q2 - Kanji Reading",
+      "category": "Kanji Reading",
+      "subsection": {
+        "id": "kanji-reading",
+        "instruction": {
+          "plainText": "もんだい１ ＿＿＿の ことばは ひらがなで どう かきますか。１・２・３・４から いちばん いい ものを ひとつ えらんで ください。",
+          "html": "もんだい１ ＿＿＿の　ことばは　ひらがなで　どう　かきますか。１・２・３・４から　いちばん　いい　ものを　ひとつ　えらんで　ください。"
+        }
+      },
+      "passage": null,
+      "audio": null,
+      "question": {
+        "plainText": "この 肉は きょうの ばんごはんに つかいます。",
+        "annotatedText": "この 肉は きょうの ばんごはんに つかいます。",
+        "html": "この　<span style=\"text-decoration: underline;\">肉</span>は　きょうの　ばんごはんに　つかいます。",
+        "images": []
+      },
+      "choices": [
+        {
+          "order": "1",
+          "value": "0",
+          "plainText": "にぐ",
+          "annotatedText": "にぐ",
+          "html": "にぐ",
+          "images": []
+        },
+        {
+          "order": "2",
+          "value": "1",
+          "plainText": "にく",
+          "annotatedText": "にく",
+          "html": "にく",
+          "images": []
+        },
+        {
+          "order": "3",
+          "value": "2",
+          "plainText": "ねく",
+          "annotatedText": "ねく",
+          "html": "ねく",
+          "images": []
+        },
+        {
+          "order": "4",
+          "value": "3",
+          "plainText": "にき",
+          "annotatedText": "にき",
+          "html": "にき",
+          "images": []
+        }
+      ],
+      "answer": "2",
+      "difficulty": "easy",
+      "listeningScript": null,
+      "explanation": "肉 is にく for meat.",
+      "errorCauseMap": {
+        "にぐ": "kanji_confusion",
+        "ねく": "kanji_confusion",
+        "にき": "kanji_confusion"
+      },
+      "conceptId": "vocab_kanji_reading",
+      "vocabIds": [
+        "肉",
+        "にく"
+      ]
+    },
+    {
+      "id": "gen-n5-t49-003",
+      "order": 3,
+      "title": "Generated Q3 - Kanji Reading",
+      "category": "Kanji Reading",
+      "subsection": {
+        "id": "kanji-reading",
+        "instruction": {
+          "plainText": "もんだい１ ＿＿＿の ことばは ひらがなで どう かきますか。１・２・３・４から いちばん いい ものを ひとつ えらんで ください。",
+          "html": "もんだい１ ＿＿＿の　ことばは　ひらがなで　どう　かきますか。１・２・３・４から　いちばん　いい　ものを　ひとつ　えらんで　ください。"
+        }
+      },
+      "passage": null,
+      "audio": null,
+      "question": {
+        "plainText": "毎朝、まどを あけると こうえんが みえます。",
+        "annotatedText": "毎朝、まどを あけると こうえんが みえます。",
+        "html": "<span style=\"text-decoration: underline;\">毎朝</span>、まどを　あけると　こうえんが　みえます。",
+        "images": []
+      },
+      "choices": [
+        {
+          "order": "1",
+          "value": "0",
+          "plainText": "まえあさ",
+          "annotatedText": "まえあさ",
+          "html": "まえあさ",
+          "images": []
+        },
+        {
+          "order": "2",
+          "value": "1",
+          "plainText": "まいおさ",
+          "annotatedText": "まいおさ",
+          "html": "まいおさ",
+          "images": []
+        },
+        {
+          "order": "3",
+          "value": "2",
+          "plainText": "まいあさ",
+          "annotatedText": "まいあさ",
+          "html": "まいあさ",
+          "images": []
+        },
+        {
+          "order": "4",
+          "value": "3",
+          "plainText": "まいあざ",
+          "annotatedText": "まいあざ",
+          "html": "まいあざ",
+          "images": []
+        }
+      ],
+      "answer": "3",
+      "difficulty": "medium",
+      "listeningScript": null,
+      "explanation": "毎朝 is read まいあさ.",
+      "errorCauseMap": {
+        "まえあさ": "kanji_confusion",
+        "まいおさ": "kanji_confusion",
+        "まいあざ": "kanji_confusion"
+      },
+      "conceptId": "vocab_kanji_reading",
+      "vocabIds": [
+        "毎朝",
+        "まいあさ"
+      ]
+    },
+    {
+      "id": "gen-n5-t49-004",
+      "order": 4,
+      "title": "Generated Q4 - Kanji Reading",
+      "category": "Kanji Reading",
+      "subsection": {
+        "id": "kanji-reading",
+        "instruction": {
+          "plainText": "もんだい１ ＿＿＿の ことばは ひらがなで どう かきますか。１・２・３・４から いちばん いい ものを ひとつ えらんで ください。",
+          "html": "もんだい１ ＿＿＿の　ことばは　ひらがなで　どう　かきますか。１・２・３・４から　いちばん　いい　ものを　ひとつ　えらんで　ください。"
+        }
+      },
+      "passage": null,
+      "audio": null,
+      "question": {
+        "plainText": "日曜日だけ まちの ほんやが はやく しまります。",
+        "annotatedText": "日曜日だけ まちの ほんやが はやく しまります。",
+        "html": "<span style=\"text-decoration: underline;\">日曜日</span>だけ　まちの　ほんやが　はやく　しまります。",
+        "images": []
+      },
+      "choices": [
+        {
+          "order": "1",
+          "value": "0",
+          "plainText": "にっようび",
+          "annotatedText": "にっようび",
+          "html": "にっようび",
+          "images": []
+        },
+        {
+          "order": "2",
+          "value": "1",
+          "plainText": "にちよび",
+          "annotatedText": "にちよび",
+          "html": "にちよび",
+          "images": []
+        },
+        {
+          "order": "3",
+          "value": "2",
+          "plainText": "にちようひ",
+          "annotatedText": "にちようひ",
+          "html": "にちようひ",
+          "images": []
+        },
+        {
+          "order": "4",
+          "value": "3",
+          "plainText": "にちようび",
+          "annotatedText": "にちようび",
+          "html": "にちようび",
+          "images": []
+        }
+      ],
+      "answer": "4",
+      "difficulty": "medium",
+      "listeningScript": null,
+      "explanation": "Sunday is read にちようび.",
+      "errorCauseMap": {
+        "にっようび": "kanji_confusion",
+        "にちよび": "kanji_confusion",
+        "にちようひ": "kanji_confusion"
+      },
+      "conceptId": "vocab_kanji_reading",
+      "vocabIds": [
+        "日曜日",
+        "にちようび"
+      ]
+    },
+    {
+      "id": "gen-n5-t49-005",
+      "order": 5,
+      "title": "Generated Q5 - Kanji Reading",
+      "category": "Kanji Reading",
+      "subsection": {
+        "id": "kanji-reading",
+        "instruction": {
+          "plainText": "もんだい１ ＿＿＿の ことばは ひらがなで どう かきますか。１・２・３・４から いちばん いい ものを ひとつ えらんで ください。",
+          "html": "もんだい１ ＿＿＿の　ことばは　ひらがなで　どう　かきますか。１・２・３・４から　いちばん　いい　ものを　ひとつ　えらんで　ください。"
+        }
+      },
+      "passage": null,
+      "audio": null,
+      "question": {
+        "plainText": "たなに ふるい 写真が たくさん あります。",
+        "annotatedText": "たなに ふるい 写真が たくさん あります。",
+        "html": "たなに　ふるい　<span style=\"text-decoration: underline;\">写真</span>が　たくさん　あります。",
+        "images": []
+      },
+      "choices": [
+        {
+          "order": "1",
+          "value": "0",
+          "plainText": "さしん",
+          "annotatedText": "さしん",
+          "html": "さしん",
+          "images": []
+        },
+        {
+          "order": "2",
+          "value": "1",
+          "plainText": "しゃじん",
+          "annotatedText": "しゃじん",
+          "html": "しゃじん",
+          "images": []
+        },
+        {
+          "order": "3",
+          "value": "2",
+          "plainText": "しゃしん",
+          "annotatedText": "しゃしん",
+          "html": "しゃしん",
+          "images": []
+        },
+        {
+          "order": "4",
+          "value": "3",
+          "plainText": "しゃっしん",
+          "annotatedText": "しゃっしん",
+          "html": "しゃっしん",
+          "images": []
+        }
+      ],
+      "answer": "3",
+      "difficulty": "medium",
+      "listeningScript": null,
+      "explanation": "写真 is pronounced しゃしん.",
+      "errorCauseMap": {
+        "さしん": "kanji_confusion",
+        "しゃじん": "kanji_confusion",
+        "しゃっしん": "kanji_confusion"
+      },
+      "conceptId": "vocab_kanji_reading",
+      "vocabIds": [
+        "写真",
+        "しゃしん"
+      ]
+    },
+    {
+      "id": "gen-n5-t49-006",
+      "order": 6,
+      "title": "Generated Q6 - Kanji Reading",
+      "category": "Kanji Reading",
+      "subsection": {
+        "id": "kanji-reading",
+        "instruction": {
+          "plainText": "もんだい１ ＿＿＿の ことばは ひらがなで どう かきますか。１・２・３・４から いちばん いい ものを ひとつ えらんで ください。",
+          "html": "もんだい１ ＿＿＿の　ことばは　ひらがなで　どう　かきますか。１・２・３・４から　いちばん　いい　ものを　ひとつ　えらんで　ください。"
+        }
+      },
+      "passage": null,
+      "audio": null,
+      "question": {
+        "plainText": "おちゃを のんで、休んで ください。",
+        "annotatedText": "おちゃを のんで、休んで ください。",
+        "html": "おちゃを　のんで、<span style=\"text-decoration: underline;\">休んで</span>　ください。",
+        "images": []
+      },
+      "choices": [
+        {
+          "order": "1",
+          "value": "0",
+          "plainText": "やずんで",
+          "annotatedText": "やずんで",
+          "html": "やずんで",
+          "images": []
+        },
+        {
+          "order": "2",
+          "value": "1",
+          "plainText": "やすって",
+          "annotatedText": "やすって",
+          "html": "やすって",
+          "images": []
+        },
+        {
+          "order": "3",
+          "value": "2",
+          "plainText": "やしんで",
+          "annotatedText": "やしんで",
+          "html": "やしんで",
+          "images": []
+        },
+        {
+          "order": "4",
+          "value": "3",
+          "plainText": "やすんで",
+          "annotatedText": "やすんで",
+          "html": "やすんで",
+          "images": []
+        }
+      ],
+      "answer": "4",
+      "difficulty": "medium",
+      "listeningScript": null,
+      "explanation": "The て-form of 休む is やすんで.",
+      "errorCauseMap": {
+        "やずんで": "kanji_confusion",
+        "やすって": "kanji_confusion",
+        "やしんで": "kanji_confusion"
+      },
+      "conceptId": "vocab_kanji_reading",
+      "vocabIds": [
+        "休んで",
+        "やすんで"
+      ]
+    },
+    {
+      "id": "gen-n5-t49-007",
+      "order": 7,
+      "title": "Generated Q7 - Kanji Reading",
+      "category": "Kanji Reading",
+      "subsection": {
+        "id": "kanji-reading",
+        "instruction": {
+          "plainText": "もんだい１ ＿＿＿の ことばは ひらがなで どう かきますか。１・２・３・４から いちばん いい ものを ひとつ えらんで ください。",
+          "html": "もんだい１ ＿＿＿の　ことばは　ひらがなで　どう　かきますか。１・２・３・４から　いちばん　いい　ものを　ひとつ　えらんで　ください。"
+        }
+      },
+      "passage": null,
+      "audio": null,
+      "question": {
+        "plainText": "黒い かさは げんかんに おいて ください。",
+        "annotatedText": "黒い かさは げんかんに おいて ください。",
+        "html": "<span style=\"text-decoration: underline;\">黒い</span>　かさは　げんかんに　おいて　ください。",
+        "images": []
+      },
+      "choices": [
+        {
+          "order": "1",
+          "value": "0",
+          "plainText": "くろい",
+          "annotatedText": "くろい",
+          "html": "くろい",
+          "images": []
+        },
+        {
+          "order": "2",
+          "value": "1",
+          "plainText": "くりい",
+          "annotatedText": "くりい",
+          "html": "くりい",
+          "images": []
+        },
+        {
+          "order": "3",
+          "value": "2",
+          "plainText": "ぐろい",
+          "annotatedText": "ぐろい",
+          "html": "ぐろい",
+          "images": []
+        },
+        {
+          "order": "4",
+          "value": "3",
+          "plainText": "くれい",
+          "annotatedText": "くれい",
+          "html": "くれい",
+          "images": []
+        }
+      ],
+      "answer": "1",
+      "difficulty": "medium",
+      "listeningScript": null,
+      "explanation": "黒い means black.",
+      "errorCauseMap": {
+        "くりい": "kanji_confusion",
+        "ぐろい": "kanji_confusion",
+        "くれい": "kanji_confusion"
+      },
+      "conceptId": "vocab_kanji_reading",
+      "vocabIds": [
+        "黒い",
+        "くろい"
+      ]
+    },
+    {
+      "id": "gen-n5-t49-008",
+      "order": 8,
+      "title": "Generated Q8 - Kanji Reading",
+      "category": "Kanji Reading",
+      "subsection": {
+        "id": "kanji-reading",
+        "instruction": {
+          "plainText": "もんだい１ ＿＿＿の ことばは ひらがなで どう かきますか。１・２・３・４から いちばん いい ものを ひとつ えらんで ください。",
+          "html": "もんだい１ ＿＿＿の　ことばは　ひらがなで　どう　かきますか。１・２・３・４から　いちばん　いい　ものを　ひとつ　えらんで　ください。"
+        }
+      },
+      "passage": null,
+      "audio": null,
+      "question": {
+        "plainText": "この 教室では、ピアノの べんきょうが できます。",
+        "annotatedText": "この 教室では、ピアノの べんきょうが できます。",
+        "html": "この　<span style=\"text-decoration: underline;\">教室</span>では、ピアノの　べんきょうが　できます。",
+        "images": []
+      },
+      "choices": [
+        {
+          "order": "1",
+          "value": "0",
+          "plainText": "きょうしち",
+          "annotatedText": "きょうしち",
+          "html": "きょうしち",
+          "images": []
+        },
+        {
+          "order": "2",
+          "value": "1",
+          "plainText": "きょうしつ",
+          "annotatedText": "きょうしつ",
+          "html": "きょうしつ",
+          "images": []
+        },
+        {
+          "order": "3",
+          "value": "2",
+          "plainText": "きょしつ",
+          "annotatedText": "きょしつ",
+          "html": "きょしつ",
+          "images": []
+        },
+        {
+          "order": "4",
+          "value": "3",
+          "plainText": "きょうじつ",
+          "annotatedText": "きょうじつ",
+          "html": "きょうじつ",
+          "images": []
+        }
+      ],
+      "answer": "2",
+      "difficulty": "medium",
+      "listeningScript": null,
+      "explanation": "教室 uses long きょう.",
+      "errorCauseMap": {
+        "きょうしち": "kanji_confusion",
+        "きょしつ": "kanji_confusion",
+        "きょうじつ": "kanji_confusion"
+      },
+      "conceptId": "vocab_kanji_reading",
+      "vocabIds": [
+        "教室",
+        "きょうしつ"
+      ]
+    },
+    {
+      "id": "gen-n5-t49-009",
+      "order": 9,
+      "title": "Generated Q9 - Kanji Reading",
+      "category": "Kanji Reading",
+      "subsection": {
+        "id": "kanji-reading",
+        "instruction": {
+          "plainText": "もんだい１ ＿＿＿の ことばは ひらがなで どう かきますか。１・２・３・４から いちばん いい ものを ひとつ えらんで ください。",
+          "html": "もんだい１ ＿＿＿の　ことばは　ひらがなで　どう　かきますか。１・２・３・４から　いちばん　いい　ものを　ひとつ　えらんで　ください。"
+        }
+      },
+      "passage": null,
+      "audio": null,
+      "question": {
+        "plainText": "しごとは 毎月 四日まで やすみです。",
+        "annotatedText": "しごとは 毎月(まいつき) 四日まで やすみです。",
+        "html": "しごとは　<ruby>毎月<rt>まいつき</rt></ruby>　<span style=\"text-decoration: underline;\">四日</span>まで　やすみです。",
+        "images": []
+      },
+      "choices": [
+        {
+          "order": "1",
+          "value": "0",
+          "plainText": "よんにち",
+          "annotatedText": "よんにち",
+          "html": "よんにち",
+          "images": []
+        },
+        {
+          "order": "2",
+          "value": "1",
+          "plainText": "よつか",
+          "annotatedText": "よつか",
+          "html": "よつか",
+          "images": []
+        },
+        {
+          "order": "3",
+          "value": "2",
+          "plainText": "よっか",
+          "annotatedText": "よっか",
+          "html": "よっか",
+          "images": []
+        },
+        {
+          "order": "4",
+          "value": "3",
+          "plainText": "よんか",
+          "annotatedText": "よんか",
+          "html": "よんか",
+          "images": []
+        }
+      ],
+      "answer": "3",
+      "difficulty": "hard",
+      "listeningScript": null,
+      "explanation": "The fourth of the month is よっか.",
+      "errorCauseMap": {
+        "よんにち": "kanji_confusion",
+        "よつか": "kanji_confusion",
+        "よんか": "kanji_confusion"
+      },
+      "conceptId": "vocab_kanji_reading",
+      "vocabIds": [
+        "四日",
+        "よっか"
+      ]
+    },
+    {
+      "id": "gen-n5-t49-010",
+      "order": 10,
+      "title": "Generated Q10 - Kanji Reading",
+      "category": "Kanji Reading",
+      "subsection": {
+        "id": "kanji-reading",
+        "instruction": {
+          "plainText": "もんだい１ ＿＿＿の ことばは ひらがなで どう かきますか。１・２・３・４から いちばん いい ものを ひとつ えらんで ください。",
+          "html": "もんだい１ ＿＿＿の　ことばは　ひらがなで　どう　かきますか。１・２・３・４から　いちばん　いい　ものを　ひとつ　えらんで　ください。"
+        }
+      },
+      "passage": null,
+      "audio": null,
+      "question": {
+        "plainText": "この かびんに はなを 六本 いれました。",
+        "annotatedText": "この かびんに はなを 六本 いれました。",
+        "html": "この　かびんに　はなを　<span style=\"text-decoration: underline;\">六本</span>　いれました。",
+        "images": []
+      },
+      "choices": [
+        {
+          "order": "1",
+          "value": "0",
+          "plainText": "ろっぽん",
+          "annotatedText": "ろっぽん",
+          "html": "ろっぽん",
+          "images": []
+        },
+        {
+          "order": "2",
+          "value": "1",
+          "plainText": "ろくぼん",
+          "annotatedText": "ろくぼん",
+          "html": "ろくぼん",
+          "images": []
+        },
+        {
+          "order": "3",
+          "value": "2",
+          "plainText": "ろくほん",
+          "annotatedText": "ろくほん",
+          "html": "ろくほん",
+          "images": []
+        },
+        {
+          "order": "4",
+          "value": "3",
+          "plainText": "ろっほん",
+          "annotatedText": "ろっほん",
+          "html": "ろっほん",
+          "images": []
+        }
+      ],
+      "answer": "1",
+      "difficulty": "hard",
+      "listeningScript": null,
+      "explanation": "六本 contracts and takes ぽん.",
+      "errorCauseMap": {
+        "ろくぼん": "kanji_confusion",
+        "ろくほん": "kanji_confusion",
+        "ろっほん": "kanji_confusion"
+      },
+      "conceptId": "vocab_kanji_reading",
+      "vocabIds": [
+        "六本",
+        "ろっぽん"
+      ]
+    },
+    {
+      "id": "gen-n5-t49-011",
+      "order": 11,
+      "title": "Generated Q11 - Kanji Reading",
+      "category": "Kanji Reading",
+      "subsection": {
+        "id": "kanji-reading",
+        "instruction": {
+          "plainText": "もんだい１ ＿＿＿の ことばは ひらがなで どう かきますか。１・２・３・４から いちばん いい ものを ひとつ えらんで ください。",
+          "html": "もんだい１ ＿＿＿の　ことばは　ひらがなで　どう　かきますか。１・２・３・４から　いちばん　いい　ものを　ひとつ　えらんで　ください。"
+        }
+      },
+      "passage": null,
+      "audio": null,
+      "question": {
+        "plainText": "えきの まえで シャツを 五百円で かいました。",
+        "annotatedText": "えきの まえで シャツを 五百円で かいました。",
+        "html": "えきの　まえで　シャツを　<span style=\"text-decoration: underline;\">五百円</span>で　かいました。",
+        "images": []
+      },
+      "choices": [
+        {
+          "order": "1",
+          "value": "0",
+          "plainText": "ごっぴゃくえん",
+          "annotatedText": "ごっぴゃくえん",
+          "html": "ごっぴゃくえん",
+          "images": []
+        },
+        {
+          "order": "2",
+          "value": "1",
+          "plainText": "ごひゃくえん",
+          "annotatedText": "ごひゃくえん",
+          "html": "ごひゃくえん",
+          "images": []
+        },
+        {
+          "order": "3",
+          "value": "2",
+          "plainText": "ごはくえん",
+          "annotatedText": "ごはくえん",
+          "html": "ごはくえん",
+          "images": []
+        },
+        {
+          "order": "4",
+          "value": "3",
+          "plainText": "ごびゃくえん",
+          "annotatedText": "ごびゃくえん",
+          "html": "ごびゃくえん",
+          "images": []
+        }
+      ],
+      "answer": "2",
+      "difficulty": "hard",
+      "listeningScript": null,
+      "explanation": "五百 is ごひゃく without voicing or contraction.",
+      "errorCauseMap": {
+        "ごっぴゃくえん": "kanji_confusion",
+        "ごはくえん": "kanji_confusion",
+        "ごびゃくえん": "kanji_confusion"
+      },
+      "conceptId": "vocab_kanji_reading",
+      "vocabIds": [
+        "五百円",
+        "ごひゃくえん"
+      ]
+    },
+    {
+      "id": "gen-n5-t49-012",
+      "order": 12,
+      "title": "Generated Q12 - Kanji Reading",
+      "category": "Kanji Reading",
+      "subsection": {
+        "id": "kanji-reading",
+        "instruction": {
+          "plainText": "もんだい１ ＿＿＿の ことばは ひらがなで どう かきますか。１・２・３・４から いちばん いい ものを ひとつ えらんで ください。",
+          "html": "もんだい１ ＿＿＿の　ことばは　ひらがなで　どう　かきますか。１・２・３・４から　いちばん　いい　ものを　ひとつ　えらんで　ください。"
+        }
+      },
+      "passage": null,
+      "audio": null,
+      "question": {
+        "plainText": "この はしは 去年 できました。",
+        "annotatedText": "この はしは 去年 できました。",
+        "html": "この　はしは　<span style=\"text-decoration: underline;\">去年</span>　できました。",
+        "images": []
+      },
+      "choices": [
+        {
+          "order": "1",
+          "value": "0",
+          "plainText": "ぎょねん",
+          "annotatedText": "ぎょねん",
+          "html": "ぎょねん",
+          "images": []
+        },
+        {
+          "order": "2",
+          "value": "1",
+          "plainText": "こねん",
+          "annotatedText": "こねん",
+          "html": "こねん",
+          "images": []
+        },
+        {
+          "order": "3",
+          "value": "2",
+          "plainText": "きょうねん",
+          "annotatedText": "きょうねん",
+          "html": "きょうねん",
+          "images": []
+        },
+        {
+          "order": "4",
+          "value": "3",
+          "plainText": "きょねん",
+          "annotatedText": "きょねん",
+          "html": "きょねん",
+          "images": []
+        }
+      ],
+      "answer": "4",
+      "difficulty": "medium",
+      "listeningScript": null,
+      "explanation": "去年 has a short きょ.",
+      "errorCauseMap": {
+        "ぎょねん": "kanji_confusion",
+        "こねん": "kanji_confusion",
+        "きょうねん": "kanji_confusion"
+      },
+      "conceptId": "vocab_kanji_reading",
+      "vocabIds": [
+        "去年",
+        "きょねん"
+      ]
+    },
+    {
+      "id": "gen-n5-t49-013",
+      "order": 13,
+      "title": "Generated Q13 - Orthography",
+      "category": "Orthography",
+      "subsection": {
+        "id": "orthography",
+        "instruction": {
+          "plainText": "もんだい２ ＿＿＿の ことばは どう かきますか。１・２・３・４から いちばん いい ものを ひとつ えらんで ください。",
+          "html": "もんだい２ ＿＿＿の　ことばは　どう　かきますか。１・２・３・４から　いちばん　いい　ものを　ひとつ　えらんで　ください。"
+        }
+      },
+      "passage": null,
+      "audio": null,
+      "question": {
+        "plainText": "くつの うえに はこを おきました。",
+        "annotatedText": "くつの うえに はこを おきました。",
+        "html": "くつの　<span style=\"text-decoration: underline;\">うえ</span>に　はこを　おきました。",
+        "images": []
+      },
+      "choices": [
+        {
+          "order": "1",
+          "value": "0",
+          "plainText": "止",
+          "annotatedText": "止",
+          "html": "止",
+          "images": []
+        },
+        {
+          "order": "2",
+          "value": "1",
+          "plainText": "上",
+          "annotatedText": "上",
+          "html": "上",
+          "images": []
+        },
+        {
+          "order": "3",
+          "value": "2",
+          "plainText": "土",
+          "annotatedText": "土",
+          "html": "土",
+          "images": []
+        },
+        {
+          "order": "4",
+          "value": "3",
+          "plainText": "下",
+          "annotatedText": "下",
+          "html": "下",
+          "images": []
+        }
+      ],
+      "answer": "2",
+      "difficulty": "easy",
+      "listeningScript": null,
+      "explanation": "The box is placed on top of the shoes, written 上.",
+      "errorCauseMap": {
+        "止": "kanji_confusion",
+        "土": "kanji_confusion",
+        "下": "kanji_confusion"
+      },
+      "conceptId": "vocab_orthography",
+      "vocabIds": [
+        "上",
+        "うえ"
+      ]
+    },
+    {
+      "id": "gen-n5-t49-014",
+      "order": 14,
+      "title": "Generated Q14 - Orthography",
+      "category": "Orthography",
+      "subsection": {
+        "id": "orthography",
+        "instruction": {
+          "plainText": "もんだい２ ＿＿＿の ことばは どう かきますか。１・２・３・４から いちばん いい ものを ひとつ えらんで ください。",
+          "html": "もんだい２ ＿＿＿の　ことばは　どう　かきますか。１・２・３・４から　いちばん　いい　ものを　ひとつ　えらんで　ください。"
+        }
+      },
+      "passage": null,
+      "audio": null,
+      "question": {
+        "plainText": "みちの まんなかに ものを おかないで ください。",
+        "annotatedText": "みちの まんなかに ものを おかないで ください。",
+        "html": "<span style=\"text-decoration: underline;\">みち</span>の　まんなかに　ものを　おかないで　ください。",
+        "images": []
+      },
+      "choices": [
+        {
+          "order": "1",
+          "value": "0",
+          "plainText": "通",
+          "annotatedText": "通",
+          "html": "通",
+          "images": []
+        },
+        {
+          "order": "2",
+          "value": "1",
+          "plainText": "店",
+          "annotatedText": "店",
+          "html": "店",
+          "images": []
+        },
+        {
+          "order": "3",
+          "value": "2",
+          "plainText": "道",
+          "annotatedText": "道",
+          "html": "道",
+          "images": []
+        },
+        {
+          "order": "4",
+          "value": "3",
+          "plainText": "首",
+          "annotatedText": "首",
+          "html": "首",
+          "images": []
+        }
+      ],
+      "answer": "3",
+      "difficulty": "easy",
+      "listeningScript": null,
+      "explanation": "The road is 道.",
+      "errorCauseMap": {
+        "通": "kanji_confusion",
+        "店": "kanji_confusion",
+        "首": "kanji_confusion"
+      },
+      "conceptId": "vocab_orthography",
+      "vocabIds": [
+        "道",
+        "みち"
+      ]
+    },
+    {
+      "id": "gen-n5-t49-015",
+      "order": 15,
+      "title": "Generated Q15 - Orthography",
+      "category": "Orthography",
+      "subsection": {
+        "id": "orthography",
+        "instruction": {
+          "plainText": "もんだい２ ＿＿＿の ことばは どう かきますか。１・２・３・４から いちばん いい ものを ひとつ えらんで ください。",
+          "html": "もんだい２ ＿＿＿の　ことばは　どう　かきますか。１・２・３・４から　いちばん　いい　ものを　ひとつ　えらんで　ください。"
+        }
+      },
+      "passage": null,
+      "audio": null,
+      "question": {
+        "plainText": "この としょかんは あさ 9じに あきます。",
+        "annotatedText": "この としょかんは あさ 9じに あきます。",
+        "html": "この　<span style=\"text-decoration: underline;\">としょかん</span>は　あさ　9じに　あきます。",
+        "images": []
+      },
+      "choices": [
+        {
+          "order": "1",
+          "value": "0",
+          "plainText": "土書館",
+          "annotatedText": "土書館",
+          "html": "土書館",
+          "images": []
+        },
+        {
+          "order": "2",
+          "value": "1",
+          "plainText": "図書官",
+          "annotatedText": "図書官",
+          "html": "図書官",
+          "images": []
+        },
+        {
+          "order": "3",
+          "value": "2",
+          "plainText": "図読館",
+          "annotatedText": "図読館",
+          "html": "図読館",
+          "images": []
+        },
+        {
+          "order": "4",
+          "value": "3",
+          "plainText": "図書館",
+          "annotatedText": "図書館",
+          "html": "図書館",
+          "images": []
+        }
+      ],
+      "answer": "4",
+      "difficulty": "medium",
+      "listeningScript": null,
+      "explanation": "A library is 図書館.",
+      "errorCauseMap": {
+        "土書館": "kanji_confusion",
+        "図書官": "kanji_confusion",
+        "図読館": "kanji_confusion"
+      },
+      "conceptId": "vocab_orthography",
+      "vocabIds": [
+        "図書館",
+        "としょかん"
+      ]
+    },
+    {
+      "id": "gen-n5-t49-016",
+      "order": 16,
+      "title": "Generated Q16 - Orthography",
+      "category": "Orthography",
+      "subsection": {
+        "id": "orthography",
+        "instruction": {
+          "plainText": "もんだい２ ＿＿＿の ことばは どう かきますか。１・２・３・４から いちばん いい ものを ひとつ えらんで ください。",
+          "html": "もんだい２ ＿＿＿の　ことばは　どう　かきますか。１・２・３・４から　いちばん　いい　ものを　ひとつ　えらんで　ください。"
+        }
+      },
+      "passage": null,
+      "audio": null,
+      "question": {
+        "plainText": "パンやの いりぐちに メニューが あります。",
+        "annotatedText": "パンやの いりぐちに メニューが あります。",
+        "html": "パンやの　<span style=\"text-decoration: underline;\">いりぐち</span>に　メニューが　あります。",
+        "images": []
+      },
+      "choices": [
+        {
+          "order": "1",
+          "value": "0",
+          "plainText": "入口",
+          "annotatedText": "入口",
+          "html": "入口",
+          "images": []
+        },
+        {
+          "order": "2",
+          "value": "1",
+          "plainText": "出口",
+          "annotatedText": "出口",
+          "html": "出口",
+          "images": []
+        },
+        {
+          "order": "3",
+          "value": "2",
+          "plainText": "人口",
+          "annotatedText": "人口",
+          "html": "人口",
+          "images": []
+        },
+        {
+          "order": "4",
+          "value": "3",
+          "plainText": "入ロ",
+          "annotatedText": "入ロ",
+          "html": "入ロ",
+          "images": []
+        }
+      ],
+      "answer": "1",
+      "difficulty": "medium",
+      "listeningScript": null,
+      "explanation": "The entrance is written 入口.",
+      "errorCauseMap": {
+        "出口": "kanji_confusion",
+        "人口": "kanji_confusion",
+        "入ロ": "kanji_confusion"
+      },
+      "conceptId": "vocab_orthography",
+      "vocabIds": [
+        "入口",
+        "いりぐち"
+      ]
+    },
+    {
+      "id": "gen-n5-t49-017",
+      "order": 17,
+      "title": "Generated Q17 - Orthography",
+      "category": "Orthography",
+      "subsection": {
+        "id": "orthography",
+        "instruction": {
+          "plainText": "もんだい２ ＿＿＿の ことばは どう かきますか。１・２・３・４から いちばん いい ものを ひとつ えらんで ください。",
+          "html": "もんだい２ ＿＿＿の　ことばは　どう　かきますか。１・２・３・４から　いちばん　いい　ものを　ひとつ　えらんで　ください。"
+        }
+      },
+      "passage": null,
+      "audio": null,
+      "question": {
+        "plainText": "からだが げんきに なりました。",
+        "annotatedText": "からだが げんきに なりました。",
+        "html": "からだが　<span style=\"text-decoration: underline;\">げんき</span>に　なりました。",
+        "images": []
+      },
+      "choices": [
+        {
+          "order": "1",
+          "value": "0",
+          "plainText": "元汽",
+          "annotatedText": "元汽",
+          "html": "元汽",
+          "images": []
+        },
+        {
+          "order": "2",
+          "value": "1",
+          "plainText": "天気",
+          "annotatedText": "天気",
+          "html": "天気",
+          "images": []
+        },
+        {
+          "order": "3",
+          "value": "2",
+          "plainText": "電気",
+          "annotatedText": "電気",
+          "html": "電気",
+          "images": []
+        },
+        {
+          "order": "4",
+          "value": "3",
+          "plainText": "元気",
+          "annotatedText": "元気",
+          "html": "元気",
+          "images": []
+        }
+      ],
+      "answer": "4",
+      "difficulty": "medium",
+      "listeningScript": null,
+      "explanation": "元気 is the word for feeling well.",
+      "errorCauseMap": {
+        "元汽": "kanji_confusion",
+        "天気": "kanji_confusion",
+        "電気": "kanji_confusion"
+      },
+      "conceptId": "vocab_orthography",
+      "vocabIds": [
+        "元気",
+        "げんき"
+      ]
+    },
+    {
+      "id": "gen-n5-t49-018",
+      "order": 18,
+      "title": "Generated Q18 - Orthography",
+      "category": "Orthography",
+      "subsection": {
+        "id": "orthography",
+        "instruction": {
+          "plainText": "もんだい２ ＿＿＿の ことばは どう かきますか。１・２・３・４から いちばん いい ものを ひとつ えらんで ください。",
+          "html": "もんだい２ ＿＿＿の　ことばは　どう　かきますか。１・２・３・４から　いちばん　いい　ものを　ひとつ　えらんで　ください。"
+        }
+      },
+      "passage": null,
+      "audio": null,
+      "question": {
+        "plainText": "あさ はやく おきます。",
+        "annotatedText": "あさ はやく おきます。",
+        "html": "あさ　はやく　<span style=\"text-decoration: underline;\">おきます</span>。",
+        "images": []
+      },
+      "choices": [
+        {
+          "order": "1",
+          "value": "0",
+          "plainText": "起きます",
+          "annotatedText": "起きます",
+          "html": "起きます",
+          "images": []
+        },
+        {
+          "order": "2",
+          "value": "1",
+          "plainText": "起ます",
+          "annotatedText": "起ます",
+          "html": "起ます",
+          "images": []
+        },
+        {
+          "order": "3",
+          "value": "2",
+          "plainText": "起いきます",
+          "annotatedText": "起いきます",
+          "html": "起いきます",
+          "images": []
+        },
+        {
+          "order": "4",
+          "value": "3",
+          "plainText": "置きます",
+          "annotatedText": "置きます",
+          "html": "置きます",
+          "images": []
+        }
+      ],
+      "answer": "1",
+      "difficulty": "hard",
+      "listeningScript": null,
+      "explanation": "Getting up takes 起きる → 起きます.",
+      "errorCauseMap": {
+        "起ます": "kanji_confusion",
+        "起いきます": "kanji_confusion",
+        "置きます": "kanji_confusion"
+      },
+      "conceptId": "vocab_orthography",
+      "vocabIds": [
+        "起きます",
+        "おきます"
+      ]
+    },
+    {
+      "id": "gen-n5-t49-019",
+      "order": 19,
+      "title": "Generated Q19 - Orthography",
+      "category": "Orthography",
+      "subsection": {
+        "id": "orthography",
+        "instruction": {
+          "plainText": "もんだい２ ＿＿＿の ことばは どう かきますか。１・２・３・４から いちばん いい ものを ひとつ えらんで ください。",
+          "html": "もんだい２ ＿＿＿の　ことばは　どう　かきますか。１・２・３・４から　いちばん　いい　ものを　ひとつ　えらんで　ください。"
+        }
+      },
+      "passage": null,
+      "audio": null,
+      "question": {
+        "plainText": "あさ 6じはんは わたしには はやいです。",
+        "annotatedText": "あさ 6じはんは わたしには はやいです。",
+        "html": "あさ　6じはんは　わたしには　<span style=\"text-decoration: underline;\">はやい</span>です。",
+        "images": []
+      },
+      "choices": [
+        {
+          "order": "1",
+          "value": "0",
+          "plainText": "速く",
+          "annotatedText": "速く",
+          "html": "速く",
+          "images": []
+        },
+        {
+          "order": "2",
+          "value": "1",
+          "plainText": "早やい",
+          "annotatedText": "早やい",
+          "html": "早やい",
+          "images": []
+        },
+        {
+          "order": "3",
+          "value": "2",
+          "plainText": "早い",
+          "annotatedText": "早い",
+          "html": "早い",
+          "images": []
+        },
+        {
+          "order": "4",
+          "value": "3",
+          "plainText": "早く",
+          "annotatedText": "早く",
+          "html": "早く",
+          "images": []
+        }
+      ],
+      "answer": "3",
+      "difficulty": "hard",
+      "listeningScript": null,
+      "explanation": "For an early clock time, 早い is used; the kana ending is い.",
+      "errorCauseMap": {
+        "速く": "kanji_confusion",
+        "早やい": "kanji_confusion",
+        "早く": "kanji_confusion"
+      },
+      "conceptId": "vocab_orthography",
+      "vocabIds": [
+        "早い",
+        "はやい"
+      ]
+    },
+    {
+      "id": "gen-n5-t49-020",
+      "order": 20,
+      "title": "Generated Q20 - Orthography",
+      "category": "Orthography",
+      "subsection": {
+        "id": "orthography",
+        "instruction": {
+          "plainText": "もんだい２ ＿＿＿の ことばは どう かきますか。１・２・３・４から いちばん いい ものを ひとつ えらんで ください。",
+          "html": "もんだい２ ＿＿＿の　ことばは　どう　かきますか。１・２・３・４から　いちばん　いい　ものを　ひとつ　えらんで　ください。"
+        }
+      },
+      "passage": null,
+      "audio": null,
+      "question": {
+        "plainText": "しろい スカートを はいて います。",
+        "annotatedText": "しろい スカートを はいて います。",
+        "html": "しろい　<span style=\"text-decoration: underline;\">スカート</span>を　はいて　います。",
+        "images": []
+      },
+      "choices": [
+        {
+          "order": "1",
+          "value": "0",
+          "plainText": "スガート",
+          "annotatedText": "スガート",
+          "html": "スガート",
+          "images": []
+        },
+        {
+          "order": "2",
+          "value": "1",
+          "plainText": "スカート",
+          "annotatedText": "スカート",
+          "html": "スカート",
+          "images": []
+        },
+        {
+          "order": "3",
+          "value": "2",
+          "plainText": "スカド",
+          "annotatedText": "スカド",
+          "html": "スカド",
+          "images": []
+        },
+        {
+          "order": "4",
+          "value": "3",
+          "plainText": "スカトー",
+          "annotatedText": "スカトー",
+          "html": "スカトー",
+          "images": []
+        }
+      ],
+      "answer": "2",
+      "difficulty": "hard",
+      "listeningScript": null,
+      "explanation": "スカート lengthens カ and ends with ト.",
+      "errorCauseMap": {
+        "スガート": "kanji_confusion",
+        "スカド": "kanji_confusion",
+        "スカトー": "kanji_confusion"
+      },
+      "conceptId": "vocab_orthography",
+      "vocabIds": [
+        "スカート",
+        "スカート"
+      ]
+    },
+    {
+      "id": "gen-n5-t49-021",
+      "order": 21,
+      "title": "Generated Q21 - Contextually-defined Expressions",
+      "category": "Contextually-defined Expressions",
+      "subsection": {
+        "id": "contextually-defined-expressions",
+        "instruction": {
+          "plainText": "もんだい３ （　）に なにを いれますか。１・２・３・４から いちばん いい ものを ひとつ えらんで ください。",
+          "html": "もんだい３ （　）に　なにを　いれますか。１・２・３・４から　いちばん　いい　ものを　ひとつ　えらんで　ください。"
+        }
+      },
+      "passage": null,
+      "audio": null,
+      "question": {
+        "plainText": "つくえが よごれたので、ぬれた タオルで （　）。",
+        "annotatedText": "つくえが よごれたので、ぬれた タオルで （　）。",
+        "html": "つくえが　よごれたので、ぬれた　タオルで　（　）。",
+        "images": []
+      },
+      "choices": [
+        {
+          "order": "1",
+          "value": "0",
+          "plainText": "ふきました",
+          "annotatedText": "ふきました",
+          "html": "ふきました",
+          "images": []
+        },
+        {
+          "order": "2",
+          "value": "1",
+          "plainText": "ひろいました",
+          "annotatedText": "ひろいました",
+          "html": "ひろいました",
+          "images": []
+        },
+        {
+          "order": "3",
+          "value": "2",
+          "plainText": "とじました",
+          "annotatedText": "とじました",
+          "html": "とじました",
+          "images": []
+        },
+        {
+          "order": "4",
+          "value": "3",
+          "plainText": "きりました",
+          "annotatedText": "きりました",
+          "html": "きりました",
+          "images": []
+        }
+      ],
+      "answer": "1",
+      "difficulty": "easy",
+      "listeningScript": null,
+      "explanation": "A damp towel is used to wipe the desk.",
+      "errorCauseMap": {
+        "ひろいました": "vocab_meaning",
+        "とじました": "vocab_meaning",
+        "きりました": "vocab_meaning"
+      },
+      "conceptId": "vocab_context",
+      "vocabIds": [
+        "ふきました"
+      ]
+    },
+    {
+      "id": "gen-n5-t49-022",
+      "order": 22,
+      "title": "Generated Q22 - Contextually-defined Expressions",
+      "category": "Contextually-defined Expressions",
+      "subsection": {
+        "id": "contextually-defined-expressions",
+        "instruction": {
+          "plainText": "もんだい３ （　）に なにを いれますか。１・２・３・４から いちばん いい ものを ひとつ えらんで ください。",
+          "html": "もんだい３ （　）に　なにを　いれますか。１・２・３・４から　いちばん　いい　ものを　ひとつ　えらんで　ください。"
+        }
+      },
+      "passage": null,
+      "audio": null,
+      "question": {
+        "plainText": "いちばん よく つかう かぎを かばんの （　）に いれて おきます。そとの ちいさい ところです。",
+        "annotatedText": "いちばん よく つかう かぎを かばんの （　）に いれて おきます。そとの ちいさい ところです。",
+        "html": "いちばん　よく　つかう　かぎを　かばんの　（　）に　いれて　おきます。そとの　ちいさい　ところです。",
+        "images": []
+      },
+      "choices": [
+        {
+          "order": "1",
+          "value": "0",
+          "plainText": "チャック",
+          "annotatedText": "チャック",
+          "html": "チャック",
+          "images": []
+        },
+        {
+          "order": "2",
+          "value": "1",
+          "plainText": "ポケット",
+          "annotatedText": "ポケット",
+          "html": "ポケット",
+          "images": []
+        },
+        {
+          "order": "3",
+          "value": "2",
+          "plainText": "ボタン",
+          "annotatedText": "ボタン",
+          "html": "ボタン",
+          "images": []
+        },
+        {
+          "order": "4",
+          "value": "3",
+          "plainText": "ベルト",
+          "annotatedText": "ベルト",
+          "html": "ベルト",
+          "images": []
+        }
+      ],
+      "answer": "2",
+      "difficulty": "medium",
+      "listeningScript": null,
+      "explanation": "The small external compartment is a pocket.",
+      "errorCauseMap": {
+        "チャック": "vocab_meaning",
+        "ボタン": "vocab_meaning",
+        "ベルト": "vocab_meaning"
+      },
+      "conceptId": "vocab_context",
+      "vocabIds": [
+        "ポケット"
+      ]
+    },
+    {
+      "id": "gen-n5-t49-023",
+      "order": 23,
+      "title": "Generated Q23 - Contextually-defined Expressions",
+      "category": "Contextually-defined Expressions",
+      "subsection": {
+        "id": "contextually-defined-expressions",
+        "instruction": {
+          "plainText": "もんだい３ （　）に なにを いれますか。１・２・３・４から いちばん いい ものを ひとつ えらんで ください。",
+          "html": "もんだい３ （　）に　なにを　いれますか。１・２・３・４から　いちばん　いい　ものを　ひとつ　えらんで　ください。"
+        }
+      },
+      "passage": null,
+      "audio": null,
+      "question": {
+        "plainText": "のりばに ついても すぐには バスが きませんでしたから、ここで 20ぷん （　）。",
+        "annotatedText": "のりばに ついても すぐには バスが きませんでしたから、ここで 20ぷん （　）。",
+        "html": "のりばに　ついても　すぐには　バスが　きませんでしたから、ここで　20ぷん　（　）。",
+        "images": []
+      },
+      "choices": [
+        {
+          "order": "1",
+          "value": "0",
+          "plainText": "はしりました",
+          "annotatedText": "はしりました",
+          "html": "はしりました",
+          "images": []
+        },
+        {
+          "order": "2",
+          "value": "1",
+          "plainText": "のりました",
+          "annotatedText": "のりました",
+          "html": "のりました",
+          "images": []
+        },
+        {
+          "order": "3",
+          "value": "2",
+          "plainText": "まちました",
+          "annotatedText": "まちました",
+          "html": "まちました",
+          "images": []
+        },
+        {
+          "order": "4",
+          "value": "3",
+          "plainText": "とまりました",
+          "annotatedText": "とまりました",
+          "html": "とまりました",
+          "images": []
+        }
+      ],
+      "answer": "3",
+      "difficulty": "medium",
+      "listeningScript": null,
+      "explanation": "The traveler waited for the bus.",
+      "errorCauseMap": {
+        "はしりました": "vocab_meaning",
+        "のりました": "vocab_meaning",
+        "とまりました": "vocab_meaning"
+      },
+      "conceptId": "vocab_context",
+      "vocabIds": [
+        "まちました"
+      ]
+    },
+    {
+      "id": "gen-n5-t49-024",
+      "order": 24,
+      "title": "Generated Q24 - Contextually-defined Expressions",
+      "category": "Contextually-defined Expressions",
+      "subsection": {
+        "id": "contextually-defined-expressions",
+        "instruction": {
+          "plainText": "もんだい３ （　）に なにを いれますか。１・２・３・４から いちばん いい ものを ひとつ えらんで ください。",
+          "html": "もんだい３ （　）に　なにを　いれますか。１・２・３・４から　いちばん　いい　ものを　ひとつ　えらんで　ください。"
+        }
+      },
+      "passage": null,
+      "audio": null,
+      "question": {
+        "plainText": "コートを きましたが、くびが さむいです。くびに （　）を まきましょう。",
+        "annotatedText": "コートを きましたが、くびが さむいです。くびに （　）を まきましょう。",
+        "html": "コートを　きましたが、くびが　さむいです。くびに　（　）を　まきましょう。",
+        "images": []
+      },
+      "choices": [
+        {
+          "order": "1",
+          "value": "0",
+          "plainText": "てぶくろ",
+          "annotatedText": "てぶくろ",
+          "html": "てぶくろ",
+          "images": []
+        },
+        {
+          "order": "2",
+          "value": "1",
+          "plainText": "くつした",
+          "annotatedText": "くつした",
+          "html": "くつした",
+          "images": []
+        },
+        {
+          "order": "3",
+          "value": "2",
+          "plainText": "ぼうし",
+          "annotatedText": "ぼうし",
+          "html": "ぼうし",
+          "images": []
+        },
+        {
+          "order": "4",
+          "value": "3",
+          "plainText": "マフラー",
+          "annotatedText": "マフラー",
+          "html": "マフラー",
+          "images": []
+        }
+      ],
+      "answer": "4",
+      "difficulty": "easy",
+      "listeningScript": null,
+      "explanation": "A scarf wraps around the neck.",
+      "errorCauseMap": {
+        "てぶくろ": "vocab_meaning",
+        "くつした": "vocab_meaning",
+        "ぼうし": "vocab_meaning"
+      },
+      "conceptId": "vocab_context",
+      "vocabIds": [
+        "マフラー"
+      ]
+    },
+    {
+      "id": "gen-n5-t49-025",
+      "order": 25,
+      "title": "Generated Q25 - Contextually-defined Expressions",
+      "category": "Contextually-defined Expressions",
+      "subsection": {
+        "id": "contextually-defined-expressions",
+        "instruction": {
+          "plainText": "もんだい３ （　）に なにを いれますか。１・２・３・４から いちばん いい ものを ひとつ えらんで ください。",
+          "html": "もんだい３ （　）に　なにを　いれますか。１・２・３・４から　いちばん　いい　ものを　ひとつ　えらんで　ください。"
+        }
+      },
+      "passage": null,
+      "audio": null,
+      "question": {
+        "plainText": "にものを テーブルに おく まえに、なべから ちいさい おさらへ （　）。",
+        "annotatedText": "にものを テーブルに おく まえに、なべから ちいさい おさらへ （　）。",
+        "html": "にものを　テーブルに　おく　まえに、なべから　ちいさい　おさらへ　（　）。",
+        "images": []
+      },
+      "choices": [
+        {
+          "order": "1",
+          "value": "0",
+          "plainText": "かえしました",
+          "annotatedText": "かえしました",
+          "html": "かえしました",
+          "images": []
+        },
+        {
+          "order": "2",
+          "value": "1",
+          "plainText": "ならべました",
+          "annotatedText": "ならべました",
+          "html": "ならべました",
+          "images": []
+        },
+        {
+          "order": "3",
+          "value": "2",
+          "plainText": "うつしました",
+          "annotatedText": "うつしました",
+          "html": "うつしました",
+          "images": []
+        },
+        {
+          "order": "4",
+          "value": "3",
+          "plainText": "しめました",
+          "annotatedText": "しめました",
+          "html": "しめました",
+          "images": []
+        }
+      ],
+      "answer": "3",
+      "difficulty": "medium",
+      "listeningScript": null,
+      "explanation": "Transferring the food from pot to dish is うつす.",
+      "errorCauseMap": {
+        "かえしました": "vocab_meaning",
+        "ならべました": "vocab_meaning",
+        "しめました": "vocab_meaning"
+      },
+      "conceptId": "vocab_context",
+      "vocabIds": [
+        "うつしました"
+      ]
+    },
+    {
+      "id": "gen-n5-t49-026",
+      "order": 26,
+      "title": "Generated Q26 - Contextually-defined Expressions",
+      "category": "Contextually-defined Expressions",
+      "subsection": {
+        "id": "contextually-defined-expressions",
+        "instruction": {
+          "plainText": "もんだい３ （　）に なにを いれますか。１・２・３・４から いちばん いい ものを ひとつ えらんで ください。",
+          "html": "もんだい３ （　）に　なにを　いれますか。１・２・３・４から　いちばん　いい　ものを　ひとつ　えらんで　ください。"
+        }
+      },
+      "passage": null,
+      "audio": null,
+      "question": {
+        "plainText": "なまえを まちがえて かきました。けしゴムで （　）から ただしく かきます。",
+        "annotatedText": "なまえを まちがえて かきました。けしゴムで （　）から ただしく かきます。",
+        "html": "なまえを　まちがえて　かきました。けしゴムで　（　）から　ただしく　かきます。",
+        "images": []
+      },
+      "choices": [
+        {
+          "order": "1",
+          "value": "0",
+          "plainText": "なおして",
+          "annotatedText": "なおして",
+          "html": "なおして",
+          "images": []
+        },
+        {
+          "order": "2",
+          "value": "1",
+          "plainText": "けして",
+          "annotatedText": "けして",
+          "html": "けして",
+          "images": []
+        },
+        {
+          "order": "3",
+          "value": "2",
+          "plainText": "みせて",
+          "annotatedText": "みせて",
+          "html": "みせて",
+          "images": []
+        },
+        {
+          "order": "4",
+          "value": "3",
+          "plainText": "おして",
+          "annotatedText": "おして",
+          "html": "おして",
+          "images": []
+        }
+      ],
+      "answer": "2",
+      "difficulty": "medium",
+      "listeningScript": null,
+      "explanation": "The eraser removes the mistake before rewriting.",
+      "errorCauseMap": {
+        "なおして": "vocab_meaning",
+        "みせて": "vocab_meaning",
+        "おして": "vocab_meaning"
+      },
+      "conceptId": "vocab_context",
+      "vocabIds": [
+        "けして"
+      ]
+    },
+    {
+      "id": "gen-n5-t49-027",
+      "order": 27,
+      "title": "Generated Q27 - Contextually-defined Expressions",
+      "category": "Contextually-defined Expressions",
+      "subsection": {
+        "id": "contextually-defined-expressions",
+        "instruction": {
+          "plainText": "もんだい３ （　）に なにを いれますか。１・２・３・４から いちばん いい ものを ひとつ えらんで ください。",
+          "html": "もんだい３ （　）に　なにを　いれますか。１・２・３・４から　いちばん　いい　ものを　ひとつ　えらんで　ください。"
+        }
+      },
+      "passage": null,
+      "audio": null,
+      "question": {
+        "plainText": "しゃしんを おくる まえに、ふうとうの くちを のりで （　）。",
+        "annotatedText": "しゃしんを おくる まえに、ふうとうの くちを のりで （　）。",
+        "html": "しゃしんを　おくる　まえに、ふうとうの　くちを　のりで　（　）。",
+        "images": []
+      },
+      "choices": [
+        {
+          "order": "1",
+          "value": "0",
+          "plainText": "むきます",
+          "annotatedText": "むきます",
+          "html": "むきます",
+          "images": []
+        },
+        {
+          "order": "2",
+          "value": "1",
+          "plainText": "あけます",
+          "annotatedText": "あけます",
+          "html": "あけます",
+          "images": []
+        },
+        {
+          "order": "3",
+          "value": "2",
+          "plainText": "きります",
+          "annotatedText": "きります",
+          "html": "きります",
+          "images": []
+        },
+        {
+          "order": "4",
+          "value": "3",
+          "plainText": "とじます",
+          "annotatedText": "とじます",
+          "html": "とじます",
+          "images": []
+        }
+      ],
+      "answer": "4",
+      "difficulty": "medium",
+      "listeningScript": null,
+      "explanation": "Glue is used to seal the envelope.",
+      "errorCauseMap": {
+        "むきます": "vocab_meaning",
+        "あけます": "vocab_meaning",
+        "きります": "vocab_meaning"
+      },
+      "conceptId": "vocab_context",
+      "vocabIds": [
+        "とじます"
+      ]
+    },
+    {
+      "id": "gen-n5-t49-028",
+      "order": 28,
+      "title": "Generated Q28 - Contextually-defined Expressions",
+      "category": "Contextually-defined Expressions",
+      "subsection": {
+        "id": "contextually-defined-expressions",
+        "instruction": {
+          "plainText": "もんだい３ （　）に なにを いれますか。１・２・３・４から いちばん いい ものを ひとつ えらんで ください。",
+          "html": "もんだい３ （　）に　なにを　いれますか。１・２・３・４から　いちばん　いい　ものを　ひとつ　えらんで　ください。"
+        }
+      },
+      "passage": null,
+      "audio": null,
+      "question": {
+        "plainText": "A「ここの 電気が （　）よ。」 B「さっき けしました。もう かえりますから。」",
+        "annotatedText": "A「ここの 電気(でんき)が （　）よ。」 B「さっき けしました。もう かえりますから。」",
+        "html": "A「ここの　<ruby>電気<rt>でんき</rt></ruby>が　（　）よ。」　B「さっき　けしました。もう　かえりますから。」",
+        "images": []
+      },
+      "choices": [
+        {
+          "order": "1",
+          "value": "0",
+          "plainText": "きえて います",
+          "annotatedText": "きえて います",
+          "html": "きえて　います",
+          "images": []
+        },
+        {
+          "order": "2",
+          "value": "1",
+          "plainText": "ついて います",
+          "annotatedText": "ついて います",
+          "html": "ついて　います",
+          "images": []
+        },
+        {
+          "order": "3",
+          "value": "2",
+          "plainText": "けして います",
+          "annotatedText": "けして います",
+          "html": "けして　います",
+          "images": []
+        },
+        {
+          "order": "4",
+          "value": "3",
+          "plainText": "つけて います",
+          "annotatedText": "つけて います",
+          "html": "つけて　います",
+          "images": []
+        }
+      ],
+      "answer": "1",
+      "difficulty": "hard",
+      "listeningScript": null,
+      "explanation": "With the light as subject, its off state is 消えている.",
+      "errorCauseMap": {
+        "ついて います": "vocab_meaning",
+        "けして います": "vocab_meaning",
+        "つけて います": "vocab_meaning"
+      },
+      "conceptId": "vocab_context",
+      "vocabIds": [
+        "きえて います"
+      ]
+    },
+    {
+      "id": "gen-n5-t49-029",
+      "order": 29,
+      "title": "Generated Q29 - Contextually-defined Expressions",
+      "category": "Contextually-defined Expressions",
+      "subsection": {
+        "id": "contextually-defined-expressions",
+        "instruction": {
+          "plainText": "もんだい３ （　）に なにを いれますか。１・２・３・４から いちばん いい ものを ひとつ えらんで ください。",
+          "html": "もんだい３ （　）に　なにを　いれますか。１・２・３・４から　いちばん　いい　ものを　ひとつ　えらんで　ください。"
+        }
+      },
+      "passage": null,
+      "audio": null,
+      "question": {
+        "plainText": "まちがえた こたえを けして、ただしい こたえに （　）。",
+        "annotatedText": "まちがえた こたえを けして、ただしい こたえに （　）。",
+        "html": "まちがえた　こたえを　けして、ただしい　こたえに　（　）。",
+        "images": []
+      },
+      "choices": [
+        {
+          "order": "1",
+          "value": "0",
+          "plainText": "とめました",
+          "annotatedText": "とめました",
+          "html": "とめました",
+          "images": []
+        },
+        {
+          "order": "2",
+          "value": "1",
+          "plainText": "はりました",
+          "annotatedText": "はりました",
+          "html": "はりました",
+          "images": []
+        },
+        {
+          "order": "3",
+          "value": "2",
+          "plainText": "たしました",
+          "annotatedText": "たしました",
+          "html": "たしました",
+          "images": []
+        },
+        {
+          "order": "4",
+          "value": "3",
+          "plainText": "なおしました",
+          "annotatedText": "なおしました",
+          "html": "なおしました",
+          "images": []
+        }
+      ],
+      "answer": "4",
+      "difficulty": "medium",
+      "listeningScript": null,
+      "explanation": "Changing an incorrect answer to a correct one is 直す.",
+      "errorCauseMap": {
+        "とめました": "vocab_meaning",
+        "はりました": "vocab_meaning",
+        "たしました": "vocab_meaning"
+      },
+      "conceptId": "vocab_context",
+      "vocabIds": [
+        "なおしました"
+      ]
+    },
+    {
+      "id": "gen-n5-t49-030",
+      "order": 30,
+      "title": "Generated Q30 - Contextually-defined Expressions",
+      "category": "Contextually-defined Expressions",
+      "subsection": {
+        "id": "contextually-defined-expressions",
+        "instruction": {
+          "plainText": "もんだい３ （　）に なにを いれますか。１・２・３・４から いちばん いい ものを ひとつ えらんで ください。",
+          "html": "もんだい３ （　）に　なにを　いれますか。１・２・３・４から　いちばん　いい　ものを　ひとつ　えらんで　ください。"
+        }
+      },
+      "passage": null,
+      "audio": null,
+      "question": {
+        "plainText": "すわる ところが なかったので、つぎの えきまで （　） いました。",
+        "annotatedText": "すわる ところが なかったので、つぎの えきまで （　） いました。",
+        "html": "すわる　ところが　なかったので、つぎの　えきまで　（　）　いました。",
+        "images": []
+      },
+      "choices": [
+        {
+          "order": "1",
+          "value": "0",
+          "plainText": "すわって",
+          "annotatedText": "すわって",
+          "html": "すわって",
+          "images": []
+        },
+        {
+          "order": "2",
+          "value": "1",
+          "plainText": "ねて",
+          "annotatedText": "ねて",
+          "html": "ねて",
+          "images": []
+        },
+        {
+          "order": "3",
+          "value": "2",
+          "plainText": "たって",
+          "annotatedText": "たって",
+          "html": "たって",
+          "images": []
+        },
+        {
+          "order": "4",
+          "value": "3",
+          "plainText": "とまって",
+          "annotatedText": "とまって",
+          "html": "とまって",
+          "images": []
+        }
+      ],
+      "answer": "3",
+      "difficulty": "medium",
+      "listeningScript": null,
+      "explanation": "The passenger remained standing because there was no seat.",
+      "errorCauseMap": {
+        "すわって": "vocab_meaning",
+        "ねて": "vocab_meaning",
+        "とまって": "vocab_meaning"
+      },
+      "conceptId": "vocab_context",
+      "vocabIds": [
+        "たって"
+      ]
+    },
+    {
+      "id": "gen-n5-t49-031",
+      "order": 31,
+      "title": "Generated Q31 - Paraphrases",
+      "category": "Paraphrases",
+      "subsection": {
+        "id": "paraphrases",
+        "instruction": {
+          "plainText": "もんだい４ ＿＿＿の ぶんと だいたい おなじ いみの ぶんが あります。１・２・３・４から いちばん いい ものを ひとつ えらんで ください。",
+          "html": "もんだい４ ＿＿＿の　ぶんと　だいたい　おなじ　いみの　ぶんが　あります。１・２・３・４から　いちばん　いい　ものを　ひとつ　えらんで　ください。"
+        }
+      },
+      "passage": null,
+      "audio": null,
+      "question": {
+        "plainText": "6じまで みせに いました。",
+        "annotatedText": "6じまで みせに いました。",
+        "html": "<span style=\"text-decoration: underline;\">6じまで　みせに　いました</span>。",
+        "images": []
+      },
+      "choices": [
+        {
+          "order": "1",
+          "value": "0",
+          "plainText": "6じに なる まえは まだ みせに いました。",
+          "annotatedText": "6じに なる まえは まだ みせに いました。",
+          "html": "6じに　なる　まえは　まだ　みせに　いました。",
+          "images": []
+        },
+        {
+          "order": "2",
+          "value": "1",
+          "plainText": "6じには みせが やすみでした。",
+          "annotatedText": "6じには みせが やすみでした。",
+          "html": "6じには　みせが　やすみでした。",
+          "images": []
+        },
+        {
+          "order": "3",
+          "value": "2",
+          "plainText": "6じから はじめて みせに はいりました。",
+          "annotatedText": "6じから はじめて みせに はいりました。",
+          "html": "6じから　はじめて　みせに　はいりました。",
+          "images": []
+        },
+        {
+          "order": "4",
+          "value": "3",
+          "plainText": "6じに なる まえは もう みせを 出ました。",
+          "annotatedText": "6じに なる まえは もう みせを 出ました。",
+          "html": "6じに　なる　まえは　もう　みせを　出ました。",
+          "images": []
+        }
+      ],
+      "answer": "1",
+      "difficulty": "medium",
+      "listeningScript": null,
+      "explanation": "The person was at the shop through the time leading up to six.",
+      "errorCauseMap": {
+        "6じには みせが やすみでした。": "paraphrase_synonym",
+        "6じから はじめて みせに はいりました。": "paraphrase_synonym",
+        "6じに なる まえは もう みせを 出ました。": "paraphrase_synonym"
+      },
+      "conceptId": "vocab_paraphrase",
+      "vocabIds": []
+    },
+    {
+      "id": "gen-n5-t49-032",
+      "order": 32,
+      "title": "Generated Q32 - Paraphrases",
+      "category": "Paraphrases",
+      "subsection": {
+        "id": "paraphrases",
+        "instruction": {
+          "plainText": "もんだい４ ＿＿＿の ぶんと だいたい おなじ いみの ぶんが あります。１・２・３・４から いちばん いい ものを ひとつ えらんで ください。",
+          "html": "もんだい４ ＿＿＿の　ぶんと　だいたい　おなじ　いみの　ぶんが　あります。１・２・３・４から　いちばん　いい　ものを　ひとつ　えらんで　ください。"
+        }
+      },
+      "passage": null,
+      "audio": null,
+      "question": {
+        "plainText": "そとは へやほど あたたかく ありません。",
+        "annotatedText": "そとは へやほど あたたかく ありません。",
+        "html": "<span style=\"text-decoration: underline;\">そとは　へやほど　あたたかく　ありません</span>。",
+        "images": []
+      },
+      "choices": [
+        {
+          "order": "1",
+          "value": "0",
+          "plainText": "へやも そとも とても さむいです。",
+          "annotatedText": "へやも そとも とても さむいです。",
+          "html": "へやも　そとも　とても　さむいです。",
+          "images": []
+        },
+        {
+          "order": "2",
+          "value": "1",
+          "plainText": "へやの ほうが そとより あたたかいです。",
+          "annotatedText": "へやの ほうが そとより あたたかいです。",
+          "html": "へやの　ほうが　そとより　あたたかいです。",
+          "images": []
+        },
+        {
+          "order": "3",
+          "value": "2",
+          "plainText": "そとの ほうが へやより あたたかいです。",
+          "annotatedText": "そとの ほうが へやより あたたかいです。",
+          "html": "そとの　ほうが　へやより　あたたかいです。",
+          "images": []
+        },
+        {
+          "order": "4",
+          "value": "3",
+          "plainText": "へやと そとは おなじ あたたかさです。",
+          "annotatedText": "へやと そとは おなじ あたたかさです。",
+          "html": "へやと　そとは　おなじ　あたたかさです。",
+          "images": []
+        }
+      ],
+      "answer": "2",
+      "difficulty": "hard",
+      "listeningScript": null,
+      "explanation": "The room is warmer than outside.",
+      "errorCauseMap": {
+        "へやも そとも とても さむいです。": "paraphrase_synonym",
+        "そとの ほうが へやより あたたかいです。": "paraphrase_synonym",
+        "へやと そとは おなじ あたたかさです。": "paraphrase_synonym"
+      },
+      "conceptId": "vocab_paraphrase",
+      "vocabIds": []
+    },
+    {
+      "id": "gen-n5-t49-033",
+      "order": 33,
+      "title": "Generated Q33 - Paraphrases",
+      "category": "Paraphrases",
+      "subsection": {
+        "id": "paraphrases",
+        "instruction": {
+          "plainText": "もんだい４ ＿＿＿の ぶんと だいたい おなじ いみの ぶんが あります。１・２・３・４から いちばん いい ものを ひとつ えらんで ください。",
+          "html": "もんだい４ ＿＿＿の　ぶんと　だいたい　おなじ　いみの　ぶんが　あります。１・２・３・４から　いちばん　いい　ものを　ひとつ　えらんで　ください。"
+        }
+      },
+      "passage": null,
+      "audio": null,
+      "question": {
+        "plainText": "その みずは ただです。",
+        "annotatedText": "その みずは ただです。",
+        "html": "<span style=\"text-decoration: underline;\">その　みずは　ただです</span>。",
+        "images": []
+      },
+      "choices": [
+        {
+          "order": "1",
+          "value": "0",
+          "plainText": "その みずは うって いません。",
+          "annotatedText": "その みずは うって いません。",
+          "html": "その　みずは　うって　いません。",
+          "images": []
+        },
+        {
+          "order": "2",
+          "value": "1",
+          "plainText": "その みずを のんでは いけません。",
+          "annotatedText": "その みずを のんでは いけません。",
+          "html": "その　みずを　のんでは　いけません。",
+          "images": []
+        },
+        {
+          "order": "3",
+          "value": "2",
+          "plainText": "その みずに おかねは いりません。",
+          "annotatedText": "その みずに おかねは いりません。",
+          "html": "その　みずに　おかねは　いりません。",
+          "images": []
+        },
+        {
+          "order": "4",
+          "value": "3",
+          "plainText": "その みずは いっぱい 100円です。",
+          "annotatedText": "その みずは いっぱい 100円です。",
+          "html": "その　みずは　いっぱい　100円です。",
+          "images": []
+        }
+      ],
+      "answer": "3",
+      "difficulty": "medium",
+      "listeningScript": null,
+      "explanation": "ただ means there is no charge.",
+      "errorCauseMap": {
+        "その みずは うって いません。": "paraphrase_synonym",
+        "その みずを のんでは いけません。": "paraphrase_synonym",
+        "その みずは いっぱい 100円です。": "paraphrase_synonym"
+      },
+      "conceptId": "vocab_paraphrase",
+      "vocabIds": []
+    },
+    {
+      "id": "gen-n5-t49-034",
+      "order": 34,
+      "title": "Generated Q34 - Paraphrases",
+      "category": "Paraphrases",
+      "subsection": {
+        "id": "paraphrases",
+        "instruction": {
+          "plainText": "もんだい４ ＿＿＿の ぶんと だいたい おなじ いみの ぶんが あります。１・２・３・４から いちばん いい ものを ひとつ えらんで ください。",
+          "html": "もんだい４ ＿＿＿の　ぶんと　だいたい　おなじ　いみの　ぶんが　あります。１・２・３・４から　いちばん　いい　ものを　ひとつ　えらんで　ください。"
+        }
+      },
+      "passage": null,
+      "audio": null,
+      "question": {
+        "plainText": "くつを ぬいでから、へやに はいります。",
+        "annotatedText": "くつを ぬいでから、へやに はいります。",
+        "html": "<span style=\"text-decoration: underline;\">くつを　ぬいでから、へやに　はいります</span>。",
+        "images": []
+      },
+      "choices": [
+        {
+          "order": "1",
+          "value": "0",
+          "plainText": "へやに はいってから くつを ぬぎます。",
+          "annotatedText": "へやに はいってから くつを ぬぎます。",
+          "html": "へやに　はいってから　くつを　ぬぎます。",
+          "images": []
+        },
+        {
+          "order": "2",
+          "value": "1",
+          "plainText": "くつを はいてから へやに はいります。",
+          "annotatedText": "くつを はいてから へやに はいります。",
+          "html": "くつを　はいてから　へやに　はいります。",
+          "images": []
+        },
+        {
+          "order": "3",
+          "value": "2",
+          "plainText": "くつを ぬぐ まえに へやに はいります。",
+          "annotatedText": "くつを ぬぐ まえに へやに はいります。",
+          "html": "くつを　ぬぐ　まえに　へやに　はいります。",
+          "images": []
+        },
+        {
+          "order": "4",
+          "value": "3",
+          "plainText": "へやに はいる まえに くつを ぬぎます。",
+          "annotatedText": "へやに はいる まえに くつを ぬぎます。",
+          "html": "へやに　はいる　まえに　くつを　ぬぎます。",
+          "images": []
+        }
+      ],
+      "answer": "4",
+      "difficulty": "hard",
+      "listeningScript": null,
+      "explanation": "Taking off the shoes precedes entering.",
+      "errorCauseMap": {
+        "へやに はいってから くつを ぬぎます。": "paraphrase_synonym",
+        "くつを はいてから へやに はいります。": "paraphrase_synonym",
+        "くつを ぬぐ まえに へやに はいります。": "paraphrase_synonym"
+      },
+      "conceptId": "vocab_paraphrase",
+      "vocabIds": []
+    },
+    {
+      "id": "gen-n5-t49-035",
+      "order": 35,
+      "title": "Generated Q35 - Paraphrases",
+      "category": "Paraphrases",
+      "subsection": {
+        "id": "paraphrases",
+        "instruction": {
+          "plainText": "もんだい４ ＿＿＿の ぶんと だいたい おなじ いみの ぶんが あります。１・２・３・４から いちばん いい ものを ひとつ えらんで ください。",
+          "html": "もんだい４ ＿＿＿の　ぶんと　だいたい　おなじ　いみの　ぶんが　あります。１・２・３・４から　いちばん　いい　ものを　ひとつ　えらんで　ください。"
+        }
+      },
+      "passage": null,
+      "audio": null,
+      "question": {
+        "plainText": "その ざっしを よみおわりました。",
+        "annotatedText": "その ざっしを よみおわりました。",
+        "html": "<span style=\"text-decoration: underline;\">その　ざっしを　よみおわりました</span>。",
+        "images": []
+      },
+      "choices": [
+        {
+          "order": "1",
+          "value": "0",
+          "plainText": "その ざっしは これから かいます。",
+          "annotatedText": "その ざっしは これから かいます。",
+          "html": "その　ざっしは　これから　かいます。",
+          "images": []
+        },
+        {
+          "order": "2",
+          "value": "1",
+          "plainText": "その ざっしは さいごまで よみました。",
+          "annotatedText": "その ざっしは さいごまで よみました。",
+          "html": "その　ざっしは　さいごまで　よみました。",
+          "images": []
+        },
+        {
+          "order": "3",
+          "value": "2",
+          "plainText": "その ざっしは まだ よんで いません。",
+          "annotatedText": "その ざっしは まだ よんで いません。",
+          "html": "その　ざっしは　まだ　よんで　いません。",
+          "images": []
+        },
+        {
+          "order": "4",
+          "value": "3",
+          "plainText": "その ざっしは はじめだけ よみました。",
+          "annotatedText": "その ざっしは はじめだけ よみました。",
+          "html": "その　ざっしは　はじめだけ　よみました。",
+          "images": []
+        }
+      ],
+      "answer": "2",
+      "difficulty": "medium",
+      "listeningScript": null,
+      "explanation": "The compound よみおわる means to finish reading.",
+      "errorCauseMap": {
+        "その ざっしは これから かいます。": "paraphrase_synonym",
+        "その ざっしは まだ よんで いません。": "paraphrase_synonym",
+        "その ざっしは はじめだけ よみました。": "paraphrase_synonym"
+      },
+      "conceptId": "vocab_paraphrase",
+      "vocabIds": []
+    },
+    {
+      "id": "gen-n5-t49-036",
+      "order": 36,
+      "title": "Generated Q36 - Sentential Grammar 1 (Selecting grammar form)",
+      "category": "Sentential Grammar 1 (Selecting grammar form)",
+      "subsection": {
+        "id": "sentential-grammar-1-selecting-grammar-form",
+        "instruction": {
+          "plainText": "もんだい１ （　）に 何を 入れますか。1・2・3・4から いちばん いい ものを 一つ えらんで ください。",
+          "html": "もんだい１ （　）に　<ruby>何<rt>なに</rt></ruby>を　<ruby>入<rt>い</rt></ruby>れますか。1・2・3・4から　いちばん　いい　ものを　<ruby>一<rt>ひと</rt></ruby>つ　えらんで　ください。"
+        }
+      },
+      "passage": null,
+      "audio": null,
+      "question": {
+        "plainText": "田中さん（　） えいがを 見に 行きました。ふたりで ポップコーンを たべました。",
+        "annotatedText": "田中(たなか)さん（　） えいがを 見(み)に 行(い)きました。ふたりで ポップコーンを たべました。",
+        "html": "<ruby>田中<rt>たなか</rt></ruby>さん（　）　えいがを　<ruby>見<rt>み</rt></ruby>に　<ruby>行<rt>い</rt></ruby>きました。ふたりで　ポップコーンを　たべました。",
+        "images": []
+      },
+      "choices": [
+        {
+          "order": "1",
+          "value": "0",
+          "plainText": "と",
+          "annotatedText": "と",
+          "html": "と",
+          "images": []
+        },
+        {
+          "order": "2",
+          "value": "1",
+          "plainText": "の",
+          "annotatedText": "の",
+          "html": "の",
+          "images": []
+        },
+        {
+          "order": "3",
+          "value": "2",
+          "plainText": "で",
+          "annotatedText": "で",
+          "html": "で",
+          "images": []
+        },
+        {
+          "order": "4",
+          "value": "3",
+          "plainText": "を",
+          "annotatedText": "を",
+          "html": "を",
+          "images": []
+        }
+      ],
+      "answer": "1",
+      "difficulty": "easy",
+      "listeningScript": null,
+      "explanation": "と marks a companion.",
+      "errorCauseMap": {
+        "の": "particle_confusion",
+        "で": "particle_confusion",
+        "を": "particle_confusion"
+      },
+      "conceptId": "grammar_particle",
+      "vocabIds": []
+    },
+    {
+      "id": "gen-n5-t49-037",
+      "order": 37,
+      "title": "Generated Q37 - Sentential Grammar 1 (Selecting grammar form)",
+      "category": "Sentential Grammar 1 (Selecting grammar form)",
+      "subsection": {
+        "id": "sentential-grammar-1-selecting-grammar-form",
+        "instruction": {
+          "plainText": "もんだい１ （　）に 何を 入れますか。1・2・3・4から いちばん いい ものを 一つ えらんで ください。",
+          "html": "もんだい１ （　）に　<ruby>何<rt>なに</rt></ruby>を　<ruby>入<rt>い</rt></ruby>れますか。1・2・3・4から　いちばん　いい　ものを　<ruby>一<rt>ひと</rt></ruby>つ　えらんで　ください。"
+        }
+      },
+      "passage": null,
+      "audio": null,
+      "question": {
+        "plainText": "ペン（　） あてなを 書きます。",
+        "annotatedText": "ペン（　） あてなを 書(か)きます。",
+        "html": "ペン（　）　あてなを　<ruby>書<rt>か</rt></ruby>きます。",
+        "images": []
+      },
+      "choices": [
+        {
+          "order": "1",
+          "value": "0",
+          "plainText": "へ",
+          "annotatedText": "へ",
+          "html": "へ",
+          "images": []
+        },
+        {
+          "order": "2",
+          "value": "1",
+          "plainText": "が",
+          "annotatedText": "が",
+          "html": "が",
+          "images": []
+        },
+        {
+          "order": "3",
+          "value": "2",
+          "plainText": "に",
+          "annotatedText": "に",
+          "html": "に",
+          "images": []
+        },
+        {
+          "order": "4",
+          "value": "3",
+          "plainText": "で",
+          "annotatedText": "で",
+          "html": "で",
+          "images": []
+        }
+      ],
+      "answer": "4",
+      "difficulty": "easy",
+      "listeningScript": null,
+      "explanation": "で marks the writing tool.",
+      "errorCauseMap": {
+        "へ": "particle_confusion",
+        "が": "particle_confusion",
+        "に": "particle_confusion"
+      },
+      "conceptId": "grammar_particle",
+      "vocabIds": []
+    },
+    {
+      "id": "gen-n5-t49-038",
+      "order": 38,
+      "title": "Generated Q38 - Sentential Grammar 1 (Selecting grammar form)",
+      "category": "Sentential Grammar 1 (Selecting grammar form)",
+      "subsection": {
+        "id": "sentential-grammar-1-selecting-grammar-form",
+        "instruction": {
+          "plainText": "もんだい１ （　）に 何を 入れますか。1・2・3・4から いちばん いい ものを 一つ えらんで ください。",
+          "html": "もんだい１ （　）に　<ruby>何<rt>なに</rt></ruby>を　<ruby>入<rt>い</rt></ruby>れますか。1・2・3・4から　いちばん　いい　ものを　<ruby>一<rt>ひと</rt></ruby>つ　えらんで　ください。"
+        }
+      },
+      "passage": null,
+      "audio": null,
+      "question": {
+        "plainText": "外（　） いぬが います。",
+        "annotatedText": "外(そと)（　） いぬが います。",
+        "html": "<ruby>外<rt>そと</rt></ruby>（　）　いぬが　います。",
+        "images": []
+      },
+      "choices": [
+        {
+          "order": "1",
+          "value": "0",
+          "plainText": "に",
+          "annotatedText": "に",
+          "html": "に",
+          "images": []
+        },
+        {
+          "order": "2",
+          "value": "1",
+          "plainText": "で",
+          "annotatedText": "で",
+          "html": "で",
+          "images": []
+        },
+        {
+          "order": "3",
+          "value": "2",
+          "plainText": "へ",
+          "annotatedText": "へ",
+          "html": "へ",
+          "images": []
+        },
+        {
+          "order": "4",
+          "value": "3",
+          "plainText": "を",
+          "annotatedText": "を",
+          "html": "を",
+          "images": []
+        }
+      ],
+      "answer": "1",
+      "difficulty": "easy",
+      "listeningScript": null,
+      "explanation": "に marks the place where the dog is.",
+      "errorCauseMap": {
+        "で": "particle_confusion",
+        "へ": "particle_confusion",
+        "を": "particle_confusion"
+      },
+      "conceptId": "grammar_particle",
+      "vocabIds": []
+    },
+    {
+      "id": "gen-n5-t49-039",
+      "order": 39,
+      "title": "Generated Q39 - Sentential Grammar 1 (Selecting grammar form)",
+      "category": "Sentential Grammar 1 (Selecting grammar form)",
+      "subsection": {
+        "id": "sentential-grammar-1-selecting-grammar-form",
+        "instruction": {
+          "plainText": "もんだい１ （　）に 何を 入れますか。1・2・3・4から いちばん いい ものを 一つ えらんで ください。",
+          "html": "もんだい１ （　）に　<ruby>何<rt>なに</rt></ruby>を　<ruby>入<rt>い</rt></ruby>れますか。1・2・3・4から　いちばん　いい　ものを　<ruby>一<rt>ひと</rt></ruby>つ　えらんで　ください。"
+        }
+      },
+      "passage": null,
+      "audio": null,
+      "question": {
+        "plainText": "これは 母（　） めがねです。",
+        "annotatedText": "これは 母(はは)（　） めがねです。",
+        "html": "これは　<ruby>母<rt>はは</rt></ruby>（　）　めがねです。",
+        "images": []
+      },
+      "choices": [
+        {
+          "order": "1",
+          "value": "0",
+          "plainText": "で",
+          "annotatedText": "で",
+          "html": "で",
+          "images": []
+        },
+        {
+          "order": "2",
+          "value": "1",
+          "plainText": "の",
+          "annotatedText": "の",
+          "html": "の",
+          "images": []
+        },
+        {
+          "order": "3",
+          "value": "2",
+          "plainText": "と",
+          "annotatedText": "と",
+          "html": "と",
+          "images": []
+        },
+        {
+          "order": "4",
+          "value": "3",
+          "plainText": "を",
+          "annotatedText": "を",
+          "html": "を",
+          "images": []
+        }
+      ],
+      "answer": "2",
+      "difficulty": "easy",
+      "listeningScript": null,
+      "explanation": "の marks ownership.",
+      "errorCauseMap": {
+        "で": "particle_confusion",
+        "と": "particle_confusion",
+        "を": "particle_confusion"
+      },
+      "conceptId": "grammar_particle",
+      "vocabIds": []
+    },
+    {
+      "id": "gen-n5-t49-040",
+      "order": 40,
+      "title": "Generated Q40 - Sentential Grammar 1 (Selecting grammar form)",
+      "category": "Sentential Grammar 1 (Selecting grammar form)",
+      "subsection": {
+        "id": "sentential-grammar-1-selecting-grammar-form",
+        "instruction": {
+          "plainText": "もんだい１ （　）に 何を 入れますか。1・2・3・4から いちばん いい ものを 一つ えらんで ください。",
+          "html": "もんだい１ （　）に　<ruby>何<rt>なに</rt></ruby>を　<ruby>入<rt>い</rt></ruby>れますか。1・2・3・4から　いちばん　いい　ものを　<ruby>一<rt>ひと</rt></ruby>つ　えらんで　ください。"
+        }
+      },
+      "passage": null,
+      "audio": null,
+      "question": {
+        "plainText": "昨日は とても にぎやかでしたが、きょうは とても （　）です。",
+        "annotatedText": "昨日(きのう)は とても にぎやかでしたが、きょうは とても （　）です。",
+        "html": "<ruby>昨日<rt>きのう</rt></ruby>は　とても　にぎやかでしたが、きょうは　とても　（　）です。",
+        "images": []
+      },
+      "choices": [
+        {
+          "order": "1",
+          "value": "0",
+          "plainText": "しずかな",
+          "annotatedText": "しずかな",
+          "html": "しずかな",
+          "images": []
+        },
+        {
+          "order": "2",
+          "value": "1",
+          "plainText": "しずかに",
+          "annotatedText": "しずかに",
+          "html": "しずかに",
+          "images": []
+        },
+        {
+          "order": "3",
+          "value": "2",
+          "plainText": "しずか",
+          "annotatedText": "しずか",
+          "html": "しずか",
+          "images": []
+        },
+        {
+          "order": "4",
+          "value": "3",
+          "plainText": "しずかで",
+          "annotatedText": "しずかで",
+          "html": "しずかで",
+          "images": []
+        }
+      ],
+      "answer": "3",
+      "difficulty": "medium",
+      "listeningScript": null,
+      "explanation": "しずか is the predicate base before です.",
+      "errorCauseMap": {
+        "しずかな": "conjugation",
+        "しずかに": "conjugation",
+        "しずかで": "conjugation"
+      },
+      "conceptId": "grammar_conjugation",
+      "vocabIds": []
+    },
+    {
+      "id": "gen-n5-t49-041",
+      "order": 41,
+      "title": "Generated Q41 - Sentential Grammar 1 (Selecting grammar form)",
+      "category": "Sentential Grammar 1 (Selecting grammar form)",
+      "subsection": {
+        "id": "sentential-grammar-1-selecting-grammar-form",
+        "instruction": {
+          "plainText": "もんだい１ （　）に 何を 入れますか。1・2・3・4から いちばん いい ものを 一つ えらんで ください。",
+          "html": "もんだい１ （　）に　<ruby>何<rt>なに</rt></ruby>を　<ruby>入<rt>い</rt></ruby>れますか。1・2・3・4から　いちばん　いい　ものを　<ruby>一<rt>ひと</rt></ruby>つ　えらんで　ください。"
+        }
+      },
+      "passage": null,
+      "audio": null,
+      "question": {
+        "plainText": "A「きのう なにを のみましたか。」 B「のどが いたかったので、あたたかい みずを （　）。」",
+        "annotatedText": "A「きのう なにを のみましたか。」 B「のどが いたかったので、あたたかい みずを （　）。」",
+        "html": "A「きのう　なにを　のみましたか。」　B「のどが　いたかったので、あたたかい　みずを　（　）。」",
+        "images": []
+      },
+      "choices": [
+        {
+          "order": "1",
+          "value": "0",
+          "plainText": "のんで います",
+          "annotatedText": "のんで います",
+          "html": "のんで　います",
+          "images": []
+        },
+        {
+          "order": "2",
+          "value": "1",
+          "plainText": "のんで ください",
+          "annotatedText": "のんで ください",
+          "html": "のんで　ください",
+          "images": []
+        },
+        {
+          "order": "3",
+          "value": "2",
+          "plainText": "のみます",
+          "annotatedText": "のみます",
+          "html": "のみます",
+          "images": []
+        },
+        {
+          "order": "4",
+          "value": "3",
+          "plainText": "のみました",
+          "annotatedText": "のみました",
+          "html": "のみました",
+          "images": []
+        }
+      ],
+      "answer": "4",
+      "difficulty": "medium",
+      "listeningScript": null,
+      "explanation": "The question and background both locate the action yesterday.",
+      "errorCauseMap": {
+        "のんで います": "conjugation",
+        "のんで ください": "conjugation",
+        "のみます": "conjugation"
+      },
+      "conceptId": "grammar_conjugation",
+      "vocabIds": []
+    },
+    {
+      "id": "gen-n5-t49-042",
+      "order": 42,
+      "title": "Generated Q42 - Sentential Grammar 1 (Selecting grammar form)",
+      "category": "Sentential Grammar 1 (Selecting grammar form)",
+      "subsection": {
+        "id": "sentential-grammar-1-selecting-grammar-form",
+        "instruction": {
+          "plainText": "もんだい１ （　）に 何を 入れますか。1・2・3・4から いちばん いい ものを 一つ えらんで ください。",
+          "html": "もんだい１ （　）に　<ruby>何<rt>なに</rt></ruby>を　<ruby>入<rt>い</rt></ruby>れますか。1・2・3・4から　いちばん　いい　ものを　<ruby>一<rt>ひと</rt></ruby>つ　えらんで　ください。"
+        }
+      },
+      "passage": null,
+      "audio": null,
+      "question": {
+        "plainText": "その まどは あぶないですから、（　） ください。",
+        "annotatedText": "その まどは あぶないですから、（　） ください。",
+        "html": "その　まどは　あぶないですから、（　）　ください。",
+        "images": []
+      },
+      "choices": [
+        {
+          "order": "1",
+          "value": "0",
+          "plainText": "あけなかった",
+          "annotatedText": "あけなかった",
+          "html": "あけなかった",
+          "images": []
+        },
+        {
+          "order": "2",
+          "value": "1",
+          "plainText": "あけませんで",
+          "annotatedText": "あけませんで",
+          "html": "あけませんで",
+          "images": []
+        },
+        {
+          "order": "3",
+          "value": "2",
+          "plainText": "あけないで",
+          "annotatedText": "あけないで",
+          "html": "あけないで",
+          "images": []
+        },
+        {
+          "order": "4",
+          "value": "3",
+          "plainText": "あけるな",
+          "annotatedText": "あけるな",
+          "html": "あけるな",
+          "images": []
+        }
+      ],
+      "answer": "3",
+      "difficulty": "medium",
+      "listeningScript": null,
+      "explanation": "Use ないで before ください for a negative request.",
+      "errorCauseMap": {
+        "あけなかった": "conjugation",
+        "あけませんで": "conjugation",
+        "あけるな": "conjugation"
+      },
+      "conceptId": "grammar_conjugation",
+      "vocabIds": []
+    },
+    {
+      "id": "gen-n5-t49-043",
+      "order": 43,
+      "title": "Generated Q43 - Sentential Grammar 1 (Selecting grammar form)",
+      "category": "Sentential Grammar 1 (Selecting grammar form)",
+      "subsection": {
+        "id": "sentential-grammar-1-selecting-grammar-form",
+        "instruction": {
+          "plainText": "もんだい１ （　）に 何を 入れますか。1・2・3・4から いちばん いい ものを 一つ えらんで ください。",
+          "html": "もんだい１ （　）に　<ruby>何<rt>なに</rt></ruby>を　<ruby>入<rt>い</rt></ruby>れますか。1・2・3・4から　いちばん　いい　ものを　<ruby>一<rt>ひと</rt></ruby>つ　えらんで　ください。"
+        }
+      },
+      "passage": null,
+      "audio": null,
+      "question": {
+        "plainText": "先月 わたしが （　） えを みせます。",
+        "annotatedText": "先月(せんげつ) わたしが （　） えを みせます。",
+        "html": "<ruby>先月<rt>せんげつ</rt></ruby>　わたしが　（　）　えを　みせます。",
+        "images": []
+      },
+      "choices": [
+        {
+          "order": "1",
+          "value": "0",
+          "plainText": "かいて",
+          "annotatedText": "かいて",
+          "html": "かいて",
+          "images": []
+        },
+        {
+          "order": "2",
+          "value": "1",
+          "plainText": "かいた",
+          "annotatedText": "かいた",
+          "html": "かいた",
+          "images": []
+        },
+        {
+          "order": "3",
+          "value": "2",
+          "plainText": "かき",
+          "annotatedText": "かき",
+          "html": "かき",
+          "images": []
+        },
+        {
+          "order": "4",
+          "value": "3",
+          "plainText": "かきました",
+          "annotatedText": "かきました",
+          "html": "かきました",
+          "images": []
+        }
+      ],
+      "answer": "2",
+      "difficulty": "medium",
+      "listeningScript": null,
+      "explanation": "The plain past modifier かいた attaches to え.",
+      "errorCauseMap": {
+        "かいて": "conjugation",
+        "かき": "conjugation",
+        "かきました": "conjugation"
+      },
+      "conceptId": "grammar_conjugation",
+      "vocabIds": []
+    },
+    {
+      "id": "gen-n5-t49-044",
+      "order": 44,
+      "title": "Generated Q44 - Sentential Grammar 1 (Selecting grammar form)",
+      "category": "Sentential Grammar 1 (Selecting grammar form)",
+      "subsection": {
+        "id": "sentential-grammar-1-selecting-grammar-form",
+        "instruction": {
+          "plainText": "もんだい１ （　）に 何を 入れますか。1・2・3・4から いちばん いい ものを 一つ えらんで ください。",
+          "html": "もんだい１ （　）に　<ruby>何<rt>なに</rt></ruby>を　<ruby>入<rt>い</rt></ruby>れますか。1・2・3・4から　いちばん　いい　ものを　<ruby>一<rt>ひと</rt></ruby>つ　えらんで　ください。"
+        }
+      },
+      "passage": null,
+      "audio": null,
+      "question": {
+        "plainText": "べんとうは もう つくりました。わたしは これから かばんに （　）。",
+        "annotatedText": "べんとうは もう つくりました。わたしは これから かばんに （　）。",
+        "html": "べんとうは　もう　つくりました。わたしは　これから　かばんに　（　）。",
+        "images": []
+      },
+      "choices": [
+        {
+          "order": "1",
+          "value": "0",
+          "plainText": "いれます",
+          "annotatedText": "いれます",
+          "html": "いれます",
+          "images": []
+        },
+        {
+          "order": "2",
+          "value": "1",
+          "plainText": "いれました",
+          "annotatedText": "いれました",
+          "html": "いれました",
+          "images": []
+        },
+        {
+          "order": "3",
+          "value": "2",
+          "plainText": "いれませんでした",
+          "annotatedText": "いれませんでした",
+          "html": "いれませんでした",
+          "images": []
+        },
+        {
+          "order": "4",
+          "value": "3",
+          "plainText": "いれましたです",
+          "annotatedText": "いれましたです",
+          "html": "いれましたです",
+          "images": []
+        }
+      ],
+      "answer": "1",
+      "difficulty": "medium",
+      "listeningScript": null,
+      "explanation": "The act of putting it in the bag is still upcoming.",
+      "errorCauseMap": {
+        "いれました": "conjugation",
+        "いれませんでした": "conjugation",
+        "いれましたです": "conjugation"
+      },
+      "conceptId": "grammar_conjugation",
+      "vocabIds": []
+    },
+    {
+      "id": "gen-n5-t49-045",
+      "order": 45,
+      "title": "Generated Q45 - Sentential Grammar 1 (Selecting grammar form)",
+      "category": "Sentential Grammar 1 (Selecting grammar form)",
+      "subsection": {
+        "id": "sentential-grammar-1-selecting-grammar-form",
+        "instruction": {
+          "plainText": "もんだい１ （　）に 何を 入れますか。1・2・3・4から いちばん いい ものを 一つ えらんで ください。",
+          "html": "もんだい１ （　）に　<ruby>何<rt>なに</rt></ruby>を　<ruby>入<rt>い</rt></ruby>れますか。1・2・3・4から　いちばん　いい　ものを　<ruby>一<rt>ひと</rt></ruby>つ　えらんで　ください。"
+        }
+      },
+      "passage": null,
+      "audio": null,
+      "question": {
+        "plainText": "手紙は きょう 出します。郵便局（　） いきます。",
+        "annotatedText": "手紙(てがみ)は きょう 出(だ)します。郵便局(ゆうびんきょく)（　） いきます。",
+        "html": "<ruby>手紙<rt>てがみ</rt></ruby>は　きょう　<ruby>出<rt>だ</rt></ruby>します。<ruby>郵便局<rt>ゆうびんきょく</rt></ruby>（　）　いきます。",
+        "images": []
+      },
+      "choices": [
+        {
+          "order": "1",
+          "value": "0",
+          "plainText": "と",
+          "annotatedText": "と",
+          "html": "と",
+          "images": []
+        },
+        {
+          "order": "2",
+          "value": "1",
+          "plainText": "で",
+          "annotatedText": "で",
+          "html": "で",
+          "images": []
+        },
+        {
+          "order": "3",
+          "value": "2",
+          "plainText": "を",
+          "annotatedText": "を",
+          "html": "を",
+          "images": []
+        },
+        {
+          "order": "4",
+          "value": "3",
+          "plainText": "まで",
+          "annotatedText": "まで",
+          "html": "まで",
+          "images": []
+        }
+      ],
+      "answer": "4",
+      "difficulty": "medium",
+      "listeningScript": null,
+      "explanation": "まで marks the endpoint of the trip.",
+      "errorCauseMap": {
+        "と": "conjugation",
+        "で": "conjugation",
+        "を": "conjugation"
+      },
+      "conceptId": "grammar_conjugation",
+      "vocabIds": []
+    },
+    {
+      "id": "gen-n5-t49-046",
+      "order": 46,
+      "title": "Generated Q46 - Sentential Grammar 1 (Selecting grammar form)",
+      "category": "Sentential Grammar 1 (Selecting grammar form)",
+      "subsection": {
+        "id": "sentential-grammar-1-selecting-grammar-form",
+        "instruction": {
+          "plainText": "もんだい１ （　）に 何を 入れますか。1・2・3・4から いちばん いい ものを 一つ えらんで ください。",
+          "html": "もんだい１ （　）に　<ruby>何<rt>なに</rt></ruby>を　<ruby>入<rt>い</rt></ruby>れますか。1・2・3・4から　いちばん　いい　ものを　<ruby>一<rt>ひと</rt></ruby>つ　えらんで　ください。"
+        }
+      },
+      "passage": null,
+      "audio": null,
+      "question": {
+        "plainText": "A「いつも なんじに ばんごはんを たべますか。」 B「7じ（　）です。6じの 日も あります。」",
+        "annotatedText": "A「いつも なんじに ばんごはんを たべますか。」 B「7じ（　）です。6じの 日(ひ)も あります。」",
+        "html": "A「いつも　なんじに　ばんごはんを　たべますか。」　B「7じ（　）です。6じの　<ruby>日<rt>ひ</rt></ruby>も　あります。」",
+        "images": []
+      },
+      "choices": [
+        {
+          "order": "1",
+          "value": "0",
+          "plainText": "ずつ",
+          "annotatedText": "ずつ",
+          "html": "ずつ",
+          "images": []
+        },
+        {
+          "order": "2",
+          "value": "1",
+          "plainText": "ごろ",
+          "annotatedText": "ごろ",
+          "html": "ごろ",
+          "images": []
+        },
+        {
+          "order": "3",
+          "value": "2",
+          "plainText": "ごと",
+          "annotatedText": "ごと",
+          "html": "ごと",
+          "images": []
+        },
+        {
+          "order": "4",
+          "value": "3",
+          "plainText": "だけ",
+          "annotatedText": "だけ",
+          "html": "だけ",
+          "images": []
+        }
+      ],
+      "answer": "2",
+      "difficulty": "medium",
+      "listeningScript": null,
+      "explanation": "ごろ expresses an approximate clock time.",
+      "errorCauseMap": {
+        "ずつ": "conjugation",
+        "ごと": "conjugation",
+        "だけ": "conjugation"
+      },
+      "conceptId": "grammar_conjugation",
+      "vocabIds": []
+    },
+    {
+      "id": "gen-n5-t49-047",
+      "order": 47,
+      "title": "Generated Q47 - Sentential Grammar 1 (Selecting grammar form)",
+      "category": "Sentential Grammar 1 (Selecting grammar form)",
+      "subsection": {
+        "id": "sentential-grammar-1-selecting-grammar-form",
+        "instruction": {
+          "plainText": "もんだい１ （　）に 何を 入れますか。1・2・3・4から いちばん いい ものを 一つ えらんで ください。",
+          "html": "もんだい１ （　）に　<ruby>何<rt>なに</rt></ruby>を　<ruby>入<rt>い</rt></ruby>れますか。1・2・3・4から　いちばん　いい　ものを　<ruby>一<rt>ひと</rt></ruby>つ　えらんで　ください。"
+        }
+      },
+      "passage": null,
+      "audio": null,
+      "question": {
+        "plainText": "ちいさい ねこは もう よく （　）。きのうは ほとんど たべませんでした。",
+        "annotatedText": "ちいさい ねこは もう よく （　）。きのうは ほとんど たべませんでした。",
+        "html": "ちいさい　ねこは　もう　よく　（　）。きのうは　ほとんど　たべませんでした。",
+        "images": []
+      },
+      "choices": [
+        {
+          "order": "1",
+          "value": "0",
+          "plainText": "たべます",
+          "annotatedText": "たべます",
+          "html": "たべます",
+          "images": []
+        },
+        {
+          "order": "2",
+          "value": "1",
+          "plainText": "たべましたです",
+          "annotatedText": "たべましたです",
+          "html": "たべましたです",
+          "images": []
+        },
+        {
+          "order": "3",
+          "value": "2",
+          "plainText": "たべません",
+          "annotatedText": "たべません",
+          "html": "たべません",
+          "images": []
+        },
+        {
+          "order": "4",
+          "value": "3",
+          "plainText": "たべてでした",
+          "annotatedText": "たべてでした",
+          "html": "たべてでした",
+          "images": []
+        }
+      ],
+      "answer": "1",
+      "difficulty": "medium",
+      "listeningScript": null,
+      "explanation": "The cat now eats well, contrasting with barely eating yesterday.",
+      "errorCauseMap": {
+        "たべましたです": "conjugation",
+        "たべません": "conjugation",
+        "たべてでした": "conjugation"
+      },
+      "conceptId": "grammar_conjugation",
+      "vocabIds": []
+    },
+    {
+      "id": "gen-n5-t49-048",
+      "order": 48,
+      "title": "Generated Q48 - Sentential Grammar 1 (Selecting grammar form)",
+      "category": "Sentential Grammar 1 (Selecting grammar form)",
+      "subsection": {
+        "id": "sentential-grammar-1-selecting-grammar-form",
+        "instruction": {
+          "plainText": "もんだい１ （　）に 何を 入れますか。1・2・3・4から いちばん いい ものを 一つ えらんで ください。",
+          "html": "もんだい１ （　）に　<ruby>何<rt>なに</rt></ruby>を　<ruby>入<rt>い</rt></ruby>れますか。1・2・3・4から　いちばん　いい　ものを　<ruby>一<rt>ひと</rt></ruby>つ　えらんで　ください。"
+        }
+      },
+      "passage": null,
+      "audio": null,
+      "question": {
+        "plainText": "A「みなさんは もう かえりましたか。」 B「いいえ、山田さんは （　）。」 A「じゃ、あってから かえります。」",
+        "annotatedText": "A「みなさんは もう かえりましたか。」 B「いいえ、山田(やまだ)さんは （　）。」 A「じゃ、あってから かえります。」",
+        "html": "A「みなさんは　もう　かえりましたか。」　B「いいえ、<ruby>山田<rt>やまだ</rt></ruby>さんは　（　）。」　A「じゃ、あってから　かえります。」",
+        "images": []
+      },
+      "choices": [
+        {
+          "order": "1",
+          "value": "0",
+          "plainText": "きのう かえりました",
+          "annotatedText": "きのう かえりました",
+          "html": "きのう　かえりました",
+          "images": []
+        },
+        {
+          "order": "2",
+          "value": "1",
+          "plainText": "いま ここに いません",
+          "annotatedText": "いま ここに いません",
+          "html": "いま　ここに　いません",
+          "images": []
+        },
+        {
+          "order": "3",
+          "value": "2",
+          "plainText": "まだ ここに います",
+          "annotatedText": "まだ ここに います",
+          "html": "まだ　ここに　います",
+          "images": []
+        },
+        {
+          "order": "4",
+          "value": "3",
+          "plainText": "もう かえりました",
+          "annotatedText": "もう かえりました",
+          "html": "もう　かえりました",
+          "images": []
+        }
+      ],
+      "answer": "3",
+      "difficulty": "hard",
+      "listeningScript": null,
+      "explanation": "The final speaker still has time to see Yamada.",
+      "errorCauseMap": {
+        "きのう かえりました": "conjugation",
+        "いま ここに いません": "conjugation",
+        "もう かえりました": "conjugation"
+      },
+      "conceptId": "grammar_conjugation",
+      "vocabIds": []
+    },
+    {
+      "id": "gen-n5-t49-049",
+      "order": 49,
+      "title": "Generated Q49 - Sentential Grammar 1 (Selecting grammar form)",
+      "category": "Sentential Grammar 1 (Selecting grammar form)",
+      "subsection": {
+        "id": "sentential-grammar-1-selecting-grammar-form",
+        "instruction": {
+          "plainText": "もんだい１ （　）に 何を 入れますか。1・2・3・4から いちばん いい ものを 一つ えらんで ください。",
+          "html": "もんだい１ （　）に　<ruby>何<rt>なに</rt></ruby>を　<ruby>入<rt>い</rt></ruby>れますか。1・2・3・4から　いちばん　いい　ものを　<ruby>一<rt>ひと</rt></ruby>つ　えらんで　ください。"
+        }
+      },
+      "passage": null,
+      "audio": null,
+      "question": {
+        "plainText": "くすりを のむ 前に、何を たべては いけない（　） 聞きます。",
+        "annotatedText": "くすりを のむ 前(まえ)に、何(なに)を たべては いけない（　） 聞(き)きます。",
+        "html": "くすりを　のむ　<ruby>前<rt>まえ</rt></ruby>に、<ruby>何<rt>なに</rt></ruby>を　たべては　いけない（　）　<ruby>聞<rt>き</rt></ruby>きます。",
+        "images": []
+      },
+      "choices": [
+        {
+          "order": "1",
+          "value": "0",
+          "plainText": "か",
+          "annotatedText": "か",
+          "html": "か",
+          "images": []
+        },
+        {
+          "order": "2",
+          "value": "1",
+          "plainText": "が",
+          "annotatedText": "が",
+          "html": "が",
+          "images": []
+        },
+        {
+          "order": "3",
+          "value": "2",
+          "plainText": "の",
+          "annotatedText": "の",
+          "html": "の",
+          "images": []
+        },
+        {
+          "order": "4",
+          "value": "3",
+          "plainText": "を",
+          "annotatedText": "を",
+          "html": "を",
+          "images": []
+        }
+      ],
+      "answer": "1",
+      "difficulty": "hard",
+      "listeningScript": null,
+      "explanation": "か introduces the embedded question about prohibited foods.",
+      "errorCauseMap": {
+        "が": "particle_confusion",
+        "の": "particle_confusion",
+        "を": "particle_confusion"
+      },
+      "conceptId": "grammar_particle",
+      "vocabIds": []
+    },
+    {
+      "id": "gen-n5-t49-050",
+      "order": 50,
+      "title": "Generated Q50 - Sentential Grammar 1 (Selecting grammar form)",
+      "category": "Sentential Grammar 1 (Selecting grammar form)",
+      "subsection": {
+        "id": "sentential-grammar-1-selecting-grammar-form",
+        "instruction": {
+          "plainText": "もんだい１ （　）に 何を 入れますか。1・2・3・4から いちばん いい ものを 一つ えらんで ください。",
+          "html": "もんだい１ （　）に　<ruby>何<rt>なに</rt></ruby>を　<ruby>入<rt>い</rt></ruby>れますか。1・2・3・4から　いちばん　いい　ものを　<ruby>一<rt>ひと</rt></ruby>つ　えらんで　ください。"
+        }
+      },
+      "passage": null,
+      "audio": null,
+      "question": {
+        "plainText": "となりの 人は わたしに この かさを （　）。「あした かえして」と 言いました。",
+        "annotatedText": "となりの 人(ひと)は わたしに この かさを （　）。「あした かえして」と 言(い)いました。",
+        "html": "となりの　<ruby>人<rt>ひと</rt></ruby>は　わたしに　この　かさを　（　）。「あした　かえして」と　<ruby>言<rt>い</rt></ruby>いました。",
+        "images": []
+      },
+      "choices": [
+        {
+          "order": "1",
+          "value": "0",
+          "plainText": "もらいました",
+          "annotatedText": "もらいました",
+          "html": "もらいました",
+          "images": []
+        },
+        {
+          "order": "2",
+          "value": "1",
+          "plainText": "かりました",
+          "annotatedText": "かりました",
+          "html": "かりました",
+          "images": []
+        },
+        {
+          "order": "3",
+          "value": "2",
+          "plainText": "あげました",
+          "annotatedText": "あげました",
+          "html": "あげました",
+          "images": []
+        },
+        {
+          "order": "4",
+          "value": "3",
+          "plainText": "かしました",
+          "annotatedText": "かしました",
+          "html": "かしました",
+          "images": []
+        }
+      ],
+      "answer": "4",
+      "difficulty": "hard",
+      "listeningScript": null,
+      "explanation": "The neighbor lends the umbrella and requests its return tomorrow.",
+      "errorCauseMap": {
+        "もらいました": "conjugation",
+        "かりました": "conjugation",
+        "あげました": "conjugation"
+      },
+      "conceptId": "grammar_conjugation",
+      "vocabIds": []
+    },
+    {
+      "id": "gen-n5-t49-051",
+      "order": 51,
+      "title": "Generated Q51 - Sentential Grammar 1 (Selecting grammar form)",
+      "category": "Sentential Grammar 1 (Selecting grammar form)",
+      "subsection": {
+        "id": "sentential-grammar-1-selecting-grammar-form",
+        "instruction": {
+          "plainText": "もんだい１ （　）に 何を 入れますか。1・2・3・4から いちばん いい ものを 一つ えらんで ください。",
+          "html": "もんだい１ （　）に　<ruby>何<rt>なに</rt></ruby>を　<ruby>入<rt>い</rt></ruby>れますか。1・2・3・4から　いちばん　いい　ものを　<ruby>一<rt>ひと</rt></ruby>つ　えらんで　ください。"
+        }
+      },
+      "passage": null,
+      "audio": null,
+      "question": {
+        "plainText": "A「コーヒーは いま のみますか。」 B「いいえ、ばんごはんの あとで。」 A「じゃ、ばんごはんを （　） いれますね。」",
+        "annotatedText": "A「コーヒーは いま のみますか。」 B「いいえ、ばんごはんの あとで。」 A「じゃ、ばんごはんを （　） いれますね。」",
+        "html": "A「コーヒーは　いま　のみますか。」　B「いいえ、ばんごはんの　あとで。」　A「じゃ、ばんごはんを　（　）　いれますね。」",
+        "images": []
+      },
+      "choices": [
+        {
+          "order": "1",
+          "value": "0",
+          "plainText": "たべたいです",
+          "annotatedText": "たべたいです",
+          "html": "たべたいです",
+          "images": []
+        },
+        {
+          "order": "2",
+          "value": "1",
+          "plainText": "たべる まえに",
+          "annotatedText": "たべる まえに",
+          "html": "たべる　まえに",
+          "images": []
+        },
+        {
+          "order": "3",
+          "value": "2",
+          "plainText": "たべてから",
+          "annotatedText": "たべてから",
+          "html": "たべてから",
+          "images": []
+        },
+        {
+          "order": "4",
+          "value": "3",
+          "plainText": "たべたが",
+          "annotatedText": "たべたが",
+          "html": "たべたが",
+          "images": []
+        }
+      ],
+      "answer": "3",
+      "difficulty": "hard",
+      "listeningScript": null,
+      "explanation": "The coffee is prepared after dinner.",
+      "errorCauseMap": {
+        "たべたいです": "conjugation",
+        "たべる まえに": "conjugation",
+        "たべたが": "conjugation"
+      },
+      "conceptId": "grammar_conjugation",
+      "vocabIds": []
+    },
+    {
+      "id": "gen-n5-t49-052",
+      "order": 52,
+      "title": "Generated Q52 - Sentential Grammar 2 (Sentence composition)",
+      "category": "Sentential Grammar 2 (Sentence composition)",
+      "subsection": {
+        "id": "sentential-grammar-2-sentence-composition",
+        "instruction": {
+          "plainText": "もんだい２ ★ に 入る ものは どれですか。１・２・３・４から いちばん いい ものを 一つ えらんで ください。",
+          "html": "もんだい２ ★ に　<ruby>入<rt>い</rt></ruby>る　ものは　どれですか。１・２・３・４から　いちばん　いい　ものを　<ruby>一<rt>ひと</rt></ruby>つ　えらんで　ください。"
+        }
+      },
+      "passage": null,
+      "audio": null,
+      "question": {
+        "plainText": "これは あさ ＿＿＿ ＿＿＿ ★ ＿＿＿ です。",
+        "annotatedText": "これは あさ ＿＿＿ ＿＿＿ ★ ＿＿＿ です。",
+        "html": "これは　あさ　＿＿＿　＿＿＿　★　＿＿＿　です。",
+        "images": []
+      },
+      "choices": [
+        {
+          "order": "1",
+          "value": "0",
+          "plainText": "おいた 手紙",
+          "annotatedText": "おいた 手紙(てがみ)",
+          "html": "おいた　<ruby>手紙<rt>てがみ</rt></ruby>",
+          "images": []
+        },
+        {
+          "order": "2",
+          "value": "1",
+          "plainText": "テーブルに",
+          "annotatedText": "テーブルに",
+          "html": "テーブルに",
+          "images": []
+        },
+        {
+          "order": "3",
+          "value": "2",
+          "plainText": "台所の",
+          "annotatedText": "台所(だいどころ)の",
+          "html": "<ruby>台所<rt>だいどころ</rt></ruby>の",
+          "images": []
+        },
+        {
+          "order": "4",
+          "value": "3",
+          "plainText": "母が",
+          "annotatedText": "母(はは)が",
+          "html": "<ruby>母<rt>はは</rt></ruby>が",
+          "images": []
+        }
+      ],
+      "answer": "2",
+      "difficulty": "medium",
+      "listeningScript": null,
+      "explanation": "Order 4 → 3 → 2 → 1 gives 「これは あさ 母が 台所の テーブルに おいた 手紙 です。」. The star is slot 3.",
+      "errorCauseMap": {
+        "おいた 手紙": "word_order",
+        "台所の": "word_order",
+        "母が": "word_order"
+      },
+      "conceptId": "grammar_sentence_order",
+      "vocabIds": []
+    },
+    {
+      "id": "gen-n5-t49-053",
+      "order": 53,
+      "title": "Generated Q53 - Sentential Grammar 2 (Sentence composition)",
+      "category": "Sentential Grammar 2 (Sentence composition)",
+      "subsection": {
+        "id": "sentential-grammar-2-sentence-composition",
+        "instruction": {
+          "plainText": "もんだい２ ★ に 入る ものは どれですか。１・２・３・４から いちばん いい ものを 一つ えらんで ください。",
+          "html": "もんだい２ ★ に　<ruby>入<rt>い</rt></ruby>る　ものは　どれですか。１・２・３・４から　いちばん　いい　ものを　<ruby>一<rt>ひと</rt></ruby>つ　えらんで　ください。"
+        }
+      },
+      "passage": null,
+      "audio": null,
+      "question": {
+        "plainText": "あの 店には ＿＿＿ ★ ＿＿＿ ＿＿＿ あります。",
+        "annotatedText": "あの 店(みせ)には ＿＿＿ ★ ＿＿＿ ＿＿＿ あります。",
+        "html": "あの　<ruby>店<rt>みせ</rt></ruby>には　＿＿＿　★　＿＿＿　＿＿＿　あります。",
+        "images": []
+      },
+      "choices": [
+        {
+          "order": "1",
+          "value": "0",
+          "plainText": "日に",
+          "annotatedText": "日(ひ)に",
+          "html": "<ruby>日<rt>ひ</rt></ruby>に",
+          "images": []
+        },
+        {
+          "order": "2",
+          "value": "1",
+          "plainText": "雨の",
+          "annotatedText": "雨(あめ)の",
+          "html": "<ruby>雨<rt>あめ</rt></ruby>の",
+          "images": []
+        },
+        {
+          "order": "3",
+          "value": "2",
+          "plainText": "たくさん",
+          "annotatedText": "たくさん",
+          "html": "たくさん",
+          "images": []
+        },
+        {
+          "order": "4",
+          "value": "3",
+          "plainText": "はく くつが",
+          "annotatedText": "はく くつが",
+          "html": "はく　くつが",
+          "images": []
+        }
+      ],
+      "answer": "1",
+      "difficulty": "medium",
+      "listeningScript": null,
+      "explanation": "Order 2 → 1 → 4 → 3 gives 「あの 店には 雨の 日に はく くつが たくさん あります。」. The star is slot 2.",
+      "errorCauseMap": {
+        "雨の": "word_order",
+        "たくさん": "word_order",
+        "はく くつが": "word_order"
+      },
+      "conceptId": "grammar_sentence_order",
+      "vocabIds": []
+    },
+    {
+      "id": "gen-n5-t49-054",
+      "order": 54,
+      "title": "Generated Q54 - Sentential Grammar 2 (Sentence composition)",
+      "category": "Sentential Grammar 2 (Sentence composition)",
+      "subsection": {
+        "id": "sentential-grammar-2-sentence-composition",
+        "instruction": {
+          "plainText": "もんだい２ ★ に 入る ものは どれですか。１・２・３・４から いちばん いい ものを 一つ えらんで ください。",
+          "html": "もんだい２ ★ に　<ruby>入<rt>い</rt></ruby>る　ものは　どれですか。１・２・３・４から　いちばん　いい　ものを　<ruby>一<rt>ひと</rt></ruby>つ　えらんで　ください。"
+        }
+      },
+      "passage": null,
+      "audio": null,
+      "question": {
+        "plainText": "兄は ＿＿＿ ＿＿＿ ＿＿＿ ★ 買いました。",
+        "annotatedText": "兄(あに)は ＿＿＿ ＿＿＿ ＿＿＿ ★ 買(か)いました。",
+        "html": "<ruby>兄<rt>あに</rt></ruby>は　＿＿＿　＿＿＿　＿＿＿　★　<ruby>買<rt>か</rt></ruby>いました。",
+        "images": []
+      },
+      "choices": [
+        {
+          "order": "1",
+          "value": "0",
+          "plainText": "父の",
+          "annotatedText": "父(ちち)の",
+          "html": "<ruby>父<rt>ちち</rt></ruby>の",
+          "images": []
+        },
+        {
+          "order": "2",
+          "value": "1",
+          "plainText": "あらう ときに",
+          "annotatedText": "あらう ときに",
+          "html": "あらう　ときに",
+          "images": []
+        },
+        {
+          "order": "3",
+          "value": "2",
+          "plainText": "車を",
+          "annotatedText": "車(くるま)を",
+          "html": "<ruby>車<rt>くるま</rt></ruby>を",
+          "images": []
+        },
+        {
+          "order": "4",
+          "value": "3",
+          "plainText": "つかう タオルを",
+          "annotatedText": "つかう タオルを",
+          "html": "つかう　タオルを",
+          "images": []
+        }
+      ],
+      "answer": "4",
+      "difficulty": "easy",
+      "listeningScript": null,
+      "explanation": "Order 1 → 3 → 2 → 4 gives 「兄は 父の 車を あらう ときに つかう タオルを 買いました。」. The star is slot 4.",
+      "errorCauseMap": {
+        "父の": "word_order",
+        "あらう ときに": "word_order",
+        "車を": "word_order"
+      },
+      "conceptId": "grammar_sentence_order",
+      "vocabIds": []
+    },
+    {
+      "id": "gen-n5-t49-055",
+      "order": 55,
+      "title": "Generated Q55 - Sentential Grammar 2 (Sentence composition)",
+      "category": "Sentential Grammar 2 (Sentence composition)",
+      "subsection": {
+        "id": "sentential-grammar-2-sentence-composition",
+        "instruction": {
+          "plainText": "もんだい２ ★ に 入る ものは どれですか。１・２・３・４から いちばん いい ものを 一つ えらんで ください。",
+          "html": "もんだい２ ★ に　<ruby>入<rt>い</rt></ruby>る　ものは　どれですか。１・２・３・４から　いちばん　いい　ものを　<ruby>一<rt>ひと</rt></ruby>つ　えらんで　ください。"
+        }
+      },
+      "passage": null,
+      "audio": null,
+      "question": {
+        "plainText": "名前を 書いた ドアは ＿＿＿ ★ ＿＿＿ ＿＿＿ の ドアです。",
+        "annotatedText": "名前(なまえ)を 書(か)いた ドアは ＿＿＿ ★ ＿＿＿ ＿＿＿ の ドアです。",
+        "html": "<ruby>名前<rt>なまえ</rt></ruby>を　<ruby>書<rt>か</rt></ruby>いた　ドアは　＿＿＿　★　＿＿＿　＿＿＿　の　ドアです。",
+        "images": []
+      },
+      "choices": [
+        {
+          "order": "1",
+          "value": "0",
+          "plainText": "うける",
+          "annotatedText": "うける",
+          "html": "うける",
+          "images": []
+        },
+        {
+          "order": "2",
+          "value": "1",
+          "plainText": "テストを",
+          "annotatedText": "テストを",
+          "html": "テストを",
+          "images": []
+        },
+        {
+          "order": "3",
+          "value": "2",
+          "plainText": "今日の",
+          "annotatedText": "今日(きょう)の",
+          "html": "<ruby>今日<rt>きょう</rt></ruby>の",
+          "images": []
+        },
+        {
+          "order": "4",
+          "value": "3",
+          "plainText": "部屋",
+          "annotatedText": "部屋(へや)",
+          "html": "<ruby>部屋<rt>へや</rt></ruby>",
+          "images": []
+        }
+      ],
+      "answer": "2",
+      "difficulty": "medium",
+      "listeningScript": null,
+      "explanation": "Order 3 → 2 → 1 → 4 gives 「名前を 書いた ドアは 今日の テストを うける 部屋 の ドアです。」. The star is slot 2.",
+      "errorCauseMap": {
+        "うける": "word_order",
+        "今日の": "word_order",
+        "部屋": "word_order"
+      },
+      "conceptId": "grammar_sentence_order",
+      "vocabIds": []
+    },
+    {
+      "id": "gen-n5-t49-056",
+      "order": 56,
+      "title": "Generated Q56 - Sentential Grammar 2 (Sentence composition)",
+      "category": "Sentential Grammar 2 (Sentence composition)",
+      "subsection": {
+        "id": "sentential-grammar-2-sentence-composition",
+        "instruction": {
+          "plainText": "もんだい２ ★ に 入る ものは どれですか。１・２・３・４から いちばん いい ものを 一つ えらんで ください。",
+          "html": "もんだい２ ★ に　<ruby>入<rt>い</rt></ruby>る　ものは　どれですか。１・２・３・４から　いちばん　いい　ものを　<ruby>一<rt>ひと</rt></ruby>つ　えらんで　ください。"
+        }
+      },
+      "passage": null,
+      "audio": null,
+      "question": {
+        "plainText": "きのうは ＿＿＿ ＿＿＿ ＿＿＿ ★ ねました。",
+        "annotatedText": "きのうは ＿＿＿ ＿＿＿ ＿＿＿ ★ ねました。",
+        "html": "きのうは　＿＿＿　＿＿＿　＿＿＿　★　ねました。",
+        "images": []
+      },
+      "choices": [
+        {
+          "order": "1",
+          "value": "0",
+          "plainText": "すぐに ふろに",
+          "annotatedText": "すぐに ふろに",
+          "html": "すぐに　ふろに",
+          "images": []
+        },
+        {
+          "order": "2",
+          "value": "1",
+          "plainText": "外から",
+          "annotatedText": "外(そと)から",
+          "html": "<ruby>外<rt>そと</rt></ruby>から",
+          "images": []
+        },
+        {
+          "order": "3",
+          "value": "2",
+          "plainText": "入って",
+          "annotatedText": "入(はい)って",
+          "html": "<ruby>入<rt>はい</rt></ruby>って",
+          "images": []
+        },
+        {
+          "order": "4",
+          "value": "3",
+          "plainText": "帰ると",
+          "annotatedText": "帰(かえ)ると",
+          "html": "<ruby>帰<rt>かえ</rt></ruby>ると",
+          "images": []
+        }
+      ],
+      "answer": "3",
+      "difficulty": "hard",
+      "listeningScript": null,
+      "explanation": "Order 2 → 4 → 1 → 3 gives 「きのうは 外から 帰ると すぐに ふろに 入って ねました。」. The star is slot 4.",
+      "errorCauseMap": {
+        "すぐに ふろに": "word_order",
+        "外から": "word_order",
+        "帰ると": "word_order"
+      },
+      "conceptId": "grammar_sentence_order",
+      "vocabIds": []
+    },
+    {
+      "id": "gen-n5-t49-057",
+      "order": 57,
+      "title": "Generated Q57 - Text Grammar",
+      "category": "Text Grammar",
+      "subsection": {
+        "id": "text-grammar",
+        "instruction": {
+          "plainText": "もんだい３ [22]から[26]に 何を 入れますか。ぶんしょうのいみを かんがえて、1・2・3・4から いちばん いい ものを 一つ えらんで ください。",
+          "html": "もんだい３ [22]から[26]に　<ruby>何<rt>なに</rt></ruby>を　<ruby>入<rt>い</rt></ruby>れますか。ぶんしょうのいみを　かんがえて、1・2・3・4から　いちばん　いい　ものを　<ruby>一<rt>ひと</rt></ruby>つ　えらんで　ください。"
+        }
+      },
+      "passage": {
+        "plainText": "わたしは 町の 本屋で はたらいて います。毎朝、店の 前に 新しい 本を ならべます。きのうは 9じに 店を あけました。すぐ、男の 子が 来ました。おじいさんに 本を あげたい と 言いました。おじいさんは りょうりが [22] です。わたしは りょうりの 本を 二冊 見せました。一冊は ケーキの 本です。もう 一冊は スープの 本です。男の 子は「きのう おじいさんが スープを つくりました。ケーキは まだ つくった ことが ありません」と 言いました。[23]、ケーキの 本を えらびました。わたしは [24] 本を かみに つつみました。男の 子は お金を [25]、おじいさんの 家へ 行きました。また 店へ 来る ときに、おじいさんの ケーキの はなしを [26] です。",
+        "annotatedText": "わたしは 町(まち)の 本屋(ほんや)で はたらいて います。毎朝(まいあさ)、店(みせ)の 前(まえ)に 新(あたら)しい 本(ほん)を ならべます。きのうは 9じに 店(みせ)を あけました。すぐ、男(おとこ)の 子(こ)が 来(き)ました。おじいさんに 本(ほん)を あげたい と 言(い)いました。おじいさんは りょうりが [22] です。わたしは りょうりの 本(ほん)を 二冊(にさつ) 見(み)せました。一冊(いっさつ)は ケーキの 本(ほん)です。もう 一冊(いっさつ)は スープの 本(ほん)です。男(おとこ)の 子(こ)は「きのう おじいさんが スープを つくりました。ケーキは まだ つくった ことが ありません」と 言(い)いました。[23]、ケーキの 本(ほん)を えらびました。わたしは [24] 本(ほん)を かみに つつみました。男(おとこ)の 子(こ)は お金(かね)を [25]、おじいさんの 家(いえ)へ 行(い)きました。また 店(みせ)へ 来(く)る ときに、おじいさんの ケーキの はなしを [26] です。",
+        "html": "わたしは　<ruby>町<rt>まち</rt></ruby>の　<ruby>本屋<rt>ほんや</rt></ruby>で　はたらいて　います。<ruby>毎朝<rt>まいあさ</rt></ruby>、<ruby>店<rt>みせ</rt></ruby>の　<ruby>前<rt>まえ</rt></ruby>に　<ruby>新<rt>あたら</rt></ruby>しい　<ruby>本<rt>ほん</rt></ruby>を　ならべます。きのうは　9じに　<ruby>店<rt>みせ</rt></ruby>を　あけました。すぐ、<ruby>男<rt>おとこ</rt></ruby>の　<ruby>子<rt>こ</rt></ruby>が　<ruby>来<rt>き</rt></ruby>ました。おじいさんに　<ruby>本<rt>ほん</rt></ruby>を　あげたい　と　<ruby>言<rt>い</rt></ruby>いました。おじいさんは　りょうりが　[22]　です。わたしは　りょうりの　<ruby>本<rt>ほん</rt></ruby>を　<ruby>二冊<rt>にさつ</rt></ruby>　<ruby>見<rt>み</rt></ruby>せました。<ruby>一冊<rt>いっさつ</rt></ruby>は　ケーキの　<ruby>本<rt>ほん</rt></ruby>です。もう　<ruby>一冊<rt>いっさつ</rt></ruby>は　スープの　<ruby>本<rt>ほん</rt></ruby>です。<ruby>男<rt>おとこ</rt></ruby>の　<ruby>子<rt>こ</rt></ruby>は「きのう　おじいさんが　スープを　つくりました。ケーキは　まだ　つくった　ことが　ありません」と　<ruby>言<rt>い</rt></ruby>いました。[23]、ケーキの　<ruby>本<rt>ほん</rt></ruby>を　えらびました。わたしは　[24]　<ruby>本<rt>ほん</rt></ruby>を　かみに　つつみました。<ruby>男<rt>おとこ</rt></ruby>の　<ruby>子<rt>こ</rt></ruby>は　お<ruby>金<rt>かね</rt></ruby>を　[25]、おじいさんの　<ruby>家<rt>いえ</rt></ruby>へ　<ruby>行<rt>い</rt></ruby>きました。また　<ruby>店<rt>みせ</rt></ruby>へ　<ruby>来<rt>く</rt></ruby>る　ときに、おじいさんの　ケーキの　はなしを　[26]　です。",
+        "images": []
+      },
+      "audio": null,
+      "question": {
+        "plainText": "[22]",
+        "annotatedText": "[22]",
+        "html": "[22]",
+        "images": []
+      },
+      "choices": [
+        {
+          "order": "1",
+          "value": "0",
+          "plainText": "すきで",
+          "annotatedText": "すきで",
+          "html": "すきで",
+          "images": []
+        },
+        {
+          "order": "2",
+          "value": "1",
+          "plainText": "すきに",
+          "annotatedText": "すきに",
+          "html": "すきに",
+          "images": []
+        },
+        {
+          "order": "3",
+          "value": "2",
+          "plainText": "すきな",
+          "annotatedText": "すきな",
+          "html": "すきな",
+          "images": []
+        },
+        {
+          "order": "4",
+          "value": "3",
+          "plainText": "すき",
+          "annotatedText": "すき",
+          "html": "すき",
+          "images": []
+        }
+      ],
+      "answer": "4",
+      "difficulty": "easy",
+      "listeningScript": null,
+      "explanation": "The adjective base immediately before です is すき.",
+      "errorCauseMap": {
+        "すきで": "tense_aspect",
+        "すきに": "tense_aspect",
+        "すきな": "tense_aspect"
+      },
+      "conceptId": "grammar_text_cloze",
+      "vocabIds": []
+    },
+    {
+      "id": "gen-n5-t49-058",
+      "order": 58,
+      "title": "Generated Q58 - Text Grammar",
+      "category": "Text Grammar",
+      "subsection": {
+        "id": "text-grammar",
+        "instruction": {
+          "plainText": "もんだい３ [22]から[26]に 何を 入れますか。ぶんしょうのいみを かんがえて、1・2・3・4から いちばん いい ものを 一つ えらんで ください。",
+          "html": "もんだい３ [22]から[26]に　<ruby>何<rt>なに</rt></ruby>を　<ruby>入<rt>い</rt></ruby>れますか。ぶんしょうのいみを　かんがえて、1・2・3・4から　いちばん　いい　ものを　<ruby>一<rt>ひと</rt></ruby>つ　えらんで　ください。"
+        }
+      },
+      "passage": {
+        "plainText": "わたしは 町の 本屋で はたらいて います。毎朝、店の 前に 新しい 本を ならべます。きのうは 9じに 店を あけました。すぐ、男の 子が 来ました。おじいさんに 本を あげたい と 言いました。おじいさんは りょうりが [22] です。わたしは りょうりの 本を 二冊 見せました。一冊は ケーキの 本です。もう 一冊は スープの 本です。男の 子は「きのう おじいさんが スープを つくりました。ケーキは まだ つくった ことが ありません」と 言いました。[23]、ケーキの 本を えらびました。わたしは [24] 本を かみに つつみました。男の 子は お金を [25]、おじいさんの 家へ 行きました。また 店へ 来る ときに、おじいさんの ケーキの はなしを [26] です。",
+        "annotatedText": "わたしは 町(まち)の 本屋(ほんや)で はたらいて います。毎朝(まいあさ)、店(みせ)の 前(まえ)に 新(あたら)しい 本(ほん)を ならべます。きのうは 9じに 店(みせ)を あけました。すぐ、男(おとこ)の 子(こ)が 来(き)ました。おじいさんに 本(ほん)を あげたい と 言(い)いました。おじいさんは りょうりが [22] です。わたしは りょうりの 本(ほん)を 二冊(にさつ) 見(み)せました。一冊(いっさつ)は ケーキの 本(ほん)です。もう 一冊(いっさつ)は スープの 本(ほん)です。男(おとこ)の 子(こ)は「きのう おじいさんが スープを つくりました。ケーキは まだ つくった ことが ありません」と 言(い)いました。[23]、ケーキの 本(ほん)を えらびました。わたしは [24] 本(ほん)を かみに つつみました。男(おとこ)の 子(こ)は お金(かね)を [25]、おじいさんの 家(いえ)へ 行(い)きました。また 店(みせ)へ 来(く)る ときに、おじいさんの ケーキの はなしを [26] です。",
+        "html": "わたしは　<ruby>町<rt>まち</rt></ruby>の　<ruby>本屋<rt>ほんや</rt></ruby>で　はたらいて　います。<ruby>毎朝<rt>まいあさ</rt></ruby>、<ruby>店<rt>みせ</rt></ruby>の　<ruby>前<rt>まえ</rt></ruby>に　<ruby>新<rt>あたら</rt></ruby>しい　<ruby>本<rt>ほん</rt></ruby>を　ならべます。きのうは　9じに　<ruby>店<rt>みせ</rt></ruby>を　あけました。すぐ、<ruby>男<rt>おとこ</rt></ruby>の　<ruby>子<rt>こ</rt></ruby>が　<ruby>来<rt>き</rt></ruby>ました。おじいさんに　<ruby>本<rt>ほん</rt></ruby>を　あげたい　と　<ruby>言<rt>い</rt></ruby>いました。おじいさんは　りょうりが　[22]　です。わたしは　りょうりの　<ruby>本<rt>ほん</rt></ruby>を　<ruby>二冊<rt>にさつ</rt></ruby>　<ruby>見<rt>み</rt></ruby>せました。<ruby>一冊<rt>いっさつ</rt></ruby>は　ケーキの　<ruby>本<rt>ほん</rt></ruby>です。もう　<ruby>一冊<rt>いっさつ</rt></ruby>は　スープの　<ruby>本<rt>ほん</rt></ruby>です。<ruby>男<rt>おとこ</rt></ruby>の　<ruby>子<rt>こ</rt></ruby>は「きのう　おじいさんが　スープを　つくりました。ケーキは　まだ　つくった　ことが　ありません」と　<ruby>言<rt>い</rt></ruby>いました。[23]、ケーキの　<ruby>本<rt>ほん</rt></ruby>を　えらびました。わたしは　[24]　<ruby>本<rt>ほん</rt></ruby>を　かみに　つつみました。<ruby>男<rt>おとこ</rt></ruby>の　<ruby>子<rt>こ</rt></ruby>は　お<ruby>金<rt>かね</rt></ruby>を　[25]、おじいさんの　<ruby>家<rt>いえ</rt></ruby>へ　<ruby>行<rt>い</rt></ruby>きました。また　<ruby>店<rt>みせ</rt></ruby>へ　<ruby>来<rt>く</rt></ruby>る　ときに、おじいさんの　ケーキの　はなしを　[26]　です。",
+        "images": []
+      },
+      "audio": null,
+      "question": {
+        "plainText": "[23]",
+        "annotatedText": "[23]",
+        "html": "[23]",
+        "images": []
+      },
+      "choices": [
+        {
+          "order": "1",
+          "value": "0",
+          "plainText": "それとも",
+          "annotatedText": "それとも",
+          "html": "それとも",
+          "images": []
+        },
+        {
+          "order": "2",
+          "value": "1",
+          "plainText": "それで",
+          "annotatedText": "それで",
+          "html": "それで",
+          "images": []
+        },
+        {
+          "order": "3",
+          "value": "2",
+          "plainText": "しかし",
+          "annotatedText": "しかし",
+          "html": "しかし",
+          "images": []
+        },
+        {
+          "order": "4",
+          "value": "3",
+          "plainText": "たとえば",
+          "annotatedText": "たとえば",
+          "html": "たとえば",
+          "images": []
+        }
+      ],
+      "answer": "2",
+      "difficulty": "medium",
+      "listeningScript": null,
+      "explanation": "The grandfather's lack of cake-making experience explains the choice.",
+      "errorCauseMap": {
+        "それとも": "tense_aspect",
+        "しかし": "tense_aspect",
+        "たとえば": "tense_aspect"
+      },
+      "conceptId": "grammar_text_cloze",
+      "vocabIds": []
+    },
+    {
+      "id": "gen-n5-t49-059",
+      "order": 59,
+      "title": "Generated Q59 - Text Grammar",
+      "category": "Text Grammar",
+      "subsection": {
+        "id": "text-grammar",
+        "instruction": {
+          "plainText": "もんだい３ [22]から[26]に 何を 入れますか。ぶんしょうのいみを かんがえて、1・2・3・4から いちばん いい ものを 一つ えらんで ください。",
+          "html": "もんだい３ [22]から[26]に　<ruby>何<rt>なに</rt></ruby>を　<ruby>入<rt>い</rt></ruby>れますか。ぶんしょうのいみを　かんがえて、1・2・3・4から　いちばん　いい　ものを　<ruby>一<rt>ひと</rt></ruby>つ　えらんで　ください。"
+        }
+      },
+      "passage": {
+        "plainText": "わたしは 町の 本屋で はたらいて います。毎朝、店の 前に 新しい 本を ならべます。きのうは 9じに 店を あけました。すぐ、男の 子が 来ました。おじいさんに 本を あげたい と 言いました。おじいさんは りょうりが [22] です。わたしは りょうりの 本を 二冊 見せました。一冊は ケーキの 本です。もう 一冊は スープの 本です。男の 子は「きのう おじいさんが スープを つくりました。ケーキは まだ つくった ことが ありません」と 言いました。[23]、ケーキの 本を えらびました。わたしは [24] 本を かみに つつみました。男の 子は お金を [25]、おじいさんの 家へ 行きました。また 店へ 来る ときに、おじいさんの ケーキの はなしを [26] です。",
+        "annotatedText": "わたしは 町(まち)の 本屋(ほんや)で はたらいて います。毎朝(まいあさ)、店(みせ)の 前(まえ)に 新(あたら)しい 本(ほん)を ならべます。きのうは 9じに 店(みせ)を あけました。すぐ、男(おとこ)の 子(こ)が 来(き)ました。おじいさんに 本(ほん)を あげたい と 言(い)いました。おじいさんは りょうりが [22] です。わたしは りょうりの 本(ほん)を 二冊(にさつ) 見(み)せました。一冊(いっさつ)は ケーキの 本(ほん)です。もう 一冊(いっさつ)は スープの 本(ほん)です。男(おとこ)の 子(こ)は「きのう おじいさんが スープを つくりました。ケーキは まだ つくった ことが ありません」と 言(い)いました。[23]、ケーキの 本(ほん)を えらびました。わたしは [24] 本(ほん)を かみに つつみました。男(おとこ)の 子(こ)は お金(かね)を [25]、おじいさんの 家(いえ)へ 行(い)きました。また 店(みせ)へ 来(く)る ときに、おじいさんの ケーキの はなしを [26] です。",
+        "html": "わたしは　<ruby>町<rt>まち</rt></ruby>の　<ruby>本屋<rt>ほんや</rt></ruby>で　はたらいて　います。<ruby>毎朝<rt>まいあさ</rt></ruby>、<ruby>店<rt>みせ</rt></ruby>の　<ruby>前<rt>まえ</rt></ruby>に　<ruby>新<rt>あたら</rt></ruby>しい　<ruby>本<rt>ほん</rt></ruby>を　ならべます。きのうは　9じに　<ruby>店<rt>みせ</rt></ruby>を　あけました。すぐ、<ruby>男<rt>おとこ</rt></ruby>の　<ruby>子<rt>こ</rt></ruby>が　<ruby>来<rt>き</rt></ruby>ました。おじいさんに　<ruby>本<rt>ほん</rt></ruby>を　あげたい　と　<ruby>言<rt>い</rt></ruby>いました。おじいさんは　りょうりが　[22]　です。わたしは　りょうりの　<ruby>本<rt>ほん</rt></ruby>を　<ruby>二冊<rt>にさつ</rt></ruby>　<ruby>見<rt>み</rt></ruby>せました。<ruby>一冊<rt>いっさつ</rt></ruby>は　ケーキの　<ruby>本<rt>ほん</rt></ruby>です。もう　<ruby>一冊<rt>いっさつ</rt></ruby>は　スープの　<ruby>本<rt>ほん</rt></ruby>です。<ruby>男<rt>おとこ</rt></ruby>の　<ruby>子<rt>こ</rt></ruby>は「きのう　おじいさんが　スープを　つくりました。ケーキは　まだ　つくった　ことが　ありません」と　<ruby>言<rt>い</rt></ruby>いました。[23]、ケーキの　<ruby>本<rt>ほん</rt></ruby>を　えらびました。わたしは　[24]　<ruby>本<rt>ほん</rt></ruby>を　かみに　つつみました。<ruby>男<rt>おとこ</rt></ruby>の　<ruby>子<rt>こ</rt></ruby>は　お<ruby>金<rt>かね</rt></ruby>を　[25]、おじいさんの　<ruby>家<rt>いえ</rt></ruby>へ　<ruby>行<rt>い</rt></ruby>きました。また　<ruby>店<rt>みせ</rt></ruby>へ　<ruby>来<rt>く</rt></ruby>る　ときに、おじいさんの　ケーキの　はなしを　[26]　です。",
+        "images": []
+      },
+      "audio": null,
+      "question": {
+        "plainText": "[24]",
+        "annotatedText": "[24]",
+        "html": "[24]",
+        "images": []
+      },
+      "choices": [
+        {
+          "order": "1",
+          "value": "0",
+          "plainText": "その",
+          "annotatedText": "その",
+          "html": "その",
+          "images": []
+        },
+        {
+          "order": "2",
+          "value": "1",
+          "plainText": "それ",
+          "annotatedText": "それ",
+          "html": "それ",
+          "images": []
+        },
+        {
+          "order": "3",
+          "value": "2",
+          "plainText": "そう",
+          "annotatedText": "そう",
+          "html": "そう",
+          "images": []
+        },
+        {
+          "order": "4",
+          "value": "3",
+          "plainText": "そこ",
+          "annotatedText": "そこ",
+          "html": "そこ",
+          "images": []
+        }
+      ],
+      "answer": "1",
+      "difficulty": "hard",
+      "listeningScript": null,
+      "explanation": "その modifies 本 and refers to the cake book the boy chose.",
+      "errorCauseMap": {
+        "それ": "tense_aspect",
+        "そう": "tense_aspect",
+        "そこ": "tense_aspect"
+      },
+      "conceptId": "grammar_text_cloze",
+      "vocabIds": []
+    },
+    {
+      "id": "gen-n5-t49-060",
+      "order": 60,
+      "title": "Generated Q60 - Text Grammar",
+      "category": "Text Grammar",
+      "subsection": {
+        "id": "text-grammar",
+        "instruction": {
+          "plainText": "もんだい３ [22]から[26]に 何を 入れますか。ぶんしょうのいみを かんがえて、1・2・3・4から いちばん いい ものを 一つ えらんで ください。",
+          "html": "もんだい３ [22]から[26]に　<ruby>何<rt>なに</rt></ruby>を　<ruby>入<rt>い</rt></ruby>れますか。ぶんしょうのいみを　かんがえて、1・2・3・4から　いちばん　いい　ものを　<ruby>一<rt>ひと</rt></ruby>つ　えらんで　ください。"
+        }
+      },
+      "passage": {
+        "plainText": "わたしは 町の 本屋で はたらいて います。毎朝、店の 前に 新しい 本を ならべます。きのうは 9じに 店を あけました。すぐ、男の 子が 来ました。おじいさんに 本を あげたい と 言いました。おじいさんは りょうりが [22] です。わたしは りょうりの 本を 二冊 見せました。一冊は ケーキの 本です。もう 一冊は スープの 本です。男の 子は「きのう おじいさんが スープを つくりました。ケーキは まだ つくった ことが ありません」と 言いました。[23]、ケーキの 本を えらびました。わたしは [24] 本を かみに つつみました。男の 子は お金を [25]、おじいさんの 家へ 行きました。また 店へ 来る ときに、おじいさんの ケーキの はなしを [26] です。",
+        "annotatedText": "わたしは 町(まち)の 本屋(ほんや)で はたらいて います。毎朝(まいあさ)、店(みせ)の 前(まえ)に 新(あたら)しい 本(ほん)を ならべます。きのうは 9じに 店(みせ)を あけました。すぐ、男(おとこ)の 子(こ)が 来(き)ました。おじいさんに 本(ほん)を あげたい と 言(い)いました。おじいさんは りょうりが [22] です。わたしは りょうりの 本(ほん)を 二冊(にさつ) 見(み)せました。一冊(いっさつ)は ケーキの 本(ほん)です。もう 一冊(いっさつ)は スープの 本(ほん)です。男(おとこ)の 子(こ)は「きのう おじいさんが スープを つくりました。ケーキは まだ つくった ことが ありません」と 言(い)いました。[23]、ケーキの 本(ほん)を えらびました。わたしは [24] 本(ほん)を かみに つつみました。男(おとこ)の 子(こ)は お金(かね)を [25]、おじいさんの 家(いえ)へ 行(い)きました。また 店(みせ)へ 来(く)る ときに、おじいさんの ケーキの はなしを [26] です。",
+        "html": "わたしは　<ruby>町<rt>まち</rt></ruby>の　<ruby>本屋<rt>ほんや</rt></ruby>で　はたらいて　います。<ruby>毎朝<rt>まいあさ</rt></ruby>、<ruby>店<rt>みせ</rt></ruby>の　<ruby>前<rt>まえ</rt></ruby>に　<ruby>新<rt>あたら</rt></ruby>しい　<ruby>本<rt>ほん</rt></ruby>を　ならべます。きのうは　9じに　<ruby>店<rt>みせ</rt></ruby>を　あけました。すぐ、<ruby>男<rt>おとこ</rt></ruby>の　<ruby>子<rt>こ</rt></ruby>が　<ruby>来<rt>き</rt></ruby>ました。おじいさんに　<ruby>本<rt>ほん</rt></ruby>を　あげたい　と　<ruby>言<rt>い</rt></ruby>いました。おじいさんは　りょうりが　[22]　です。わたしは　りょうりの　<ruby>本<rt>ほん</rt></ruby>を　<ruby>二冊<rt>にさつ</rt></ruby>　<ruby>見<rt>み</rt></ruby>せました。<ruby>一冊<rt>いっさつ</rt></ruby>は　ケーキの　<ruby>本<rt>ほん</rt></ruby>です。もう　<ruby>一冊<rt>いっさつ</rt></ruby>は　スープの　<ruby>本<rt>ほん</rt></ruby>です。<ruby>男<rt>おとこ</rt></ruby>の　<ruby>子<rt>こ</rt></ruby>は「きのう　おじいさんが　スープを　つくりました。ケーキは　まだ　つくった　ことが　ありません」と　<ruby>言<rt>い</rt></ruby>いました。[23]、ケーキの　<ruby>本<rt>ほん</rt></ruby>を　えらびました。わたしは　[24]　<ruby>本<rt>ほん</rt></ruby>を　かみに　つつみました。<ruby>男<rt>おとこ</rt></ruby>の　<ruby>子<rt>こ</rt></ruby>は　お<ruby>金<rt>かね</rt></ruby>を　[25]、おじいさんの　<ruby>家<rt>いえ</rt></ruby>へ　<ruby>行<rt>い</rt></ruby>きました。また　<ruby>店<rt>みせ</rt></ruby>へ　<ruby>来<rt>く</rt></ruby>る　ときに、おじいさんの　ケーキの　はなしを　[26]　です。",
+        "images": []
+      },
+      "audio": null,
+      "question": {
+        "plainText": "[25]",
+        "annotatedText": "[25]",
+        "html": "[25]",
+        "images": []
+      },
+      "choices": [
+        {
+          "order": "1",
+          "value": "0",
+          "plainText": "はらいました",
+          "annotatedText": "はらいました",
+          "html": "はらいました",
+          "images": []
+        },
+        {
+          "order": "2",
+          "value": "1",
+          "plainText": "はらったの",
+          "annotatedText": "はらったの",
+          "html": "はらったの",
+          "images": []
+        },
+        {
+          "order": "3",
+          "value": "2",
+          "plainText": "はらって",
+          "annotatedText": "はらって",
+          "html": "はらって",
+          "images": []
+        },
+        {
+          "order": "4",
+          "value": "3",
+          "plainText": "はらうでしょう",
+          "annotatedText": "はらうでしょう",
+          "html": "はらうでしょう",
+          "images": []
+        }
+      ],
+      "answer": "3",
+      "difficulty": "easy",
+      "listeningScript": null,
+      "explanation": "The て-form connects paying with leaving for his grandfather's home.",
+      "errorCauseMap": {
+        "はらいました": "tense_aspect",
+        "はらったの": "tense_aspect",
+        "はらうでしょう": "tense_aspect"
+      },
+      "conceptId": "grammar_text_cloze",
+      "vocabIds": []
+    },
+    {
+      "id": "gen-n5-t49-061",
+      "order": 61,
+      "title": "Generated Q61 - Text Grammar",
+      "category": "Text Grammar",
+      "subsection": {
+        "id": "text-grammar",
+        "instruction": {
+          "plainText": "もんだい３ [22]から[26]に 何を 入れますか。ぶんしょうのいみを かんがえて、1・2・3・4から いちばん いい ものを 一つ えらんで ください。",
+          "html": "もんだい３ [22]から[26]に　<ruby>何<rt>なに</rt></ruby>を　<ruby>入<rt>い</rt></ruby>れますか。ぶんしょうのいみを　かんがえて、1・2・3・4から　いちばん　いい　ものを　<ruby>一<rt>ひと</rt></ruby>つ　えらんで　ください。"
+        }
+      },
+      "passage": {
+        "plainText": "わたしは 町の 本屋で はたらいて います。毎朝、店の 前に 新しい 本を ならべます。きのうは 9じに 店を あけました。すぐ、男の 子が 来ました。おじいさんに 本を あげたい と 言いました。おじいさんは りょうりが [22] です。わたしは りょうりの 本を 二冊 見せました。一冊は ケーキの 本です。もう 一冊は スープの 本です。男の 子は「きのう おじいさんが スープを つくりました。ケーキは まだ つくった ことが ありません」と 言いました。[23]、ケーキの 本を えらびました。わたしは [24] 本を かみに つつみました。男の 子は お金を [25]、おじいさんの 家へ 行きました。また 店へ 来る ときに、おじいさんの ケーキの はなしを [26] です。",
+        "annotatedText": "わたしは 町(まち)の 本屋(ほんや)で はたらいて います。毎朝(まいあさ)、店(みせ)の 前(まえ)に 新(あたら)しい 本(ほん)を ならべます。きのうは 9じに 店(みせ)を あけました。すぐ、男(おとこ)の 子(こ)が 来(き)ました。おじいさんに 本(ほん)を あげたい と 言(い)いました。おじいさんは りょうりが [22] です。わたしは りょうりの 本(ほん)を 二冊(にさつ) 見(み)せました。一冊(いっさつ)は ケーキの 本(ほん)です。もう 一冊(いっさつ)は スープの 本(ほん)です。男(おとこ)の 子(こ)は「きのう おじいさんが スープを つくりました。ケーキは まだ つくった ことが ありません」と 言(い)いました。[23]、ケーキの 本(ほん)を えらびました。わたしは [24] 本(ほん)を かみに つつみました。男(おとこ)の 子(こ)は お金(かね)を [25]、おじいさんの 家(いえ)へ 行(い)きました。また 店(みせ)へ 来(く)る ときに、おじいさんの ケーキの はなしを [26] です。",
+        "html": "わたしは　<ruby>町<rt>まち</rt></ruby>の　<ruby>本屋<rt>ほんや</rt></ruby>で　はたらいて　います。<ruby>毎朝<rt>まいあさ</rt></ruby>、<ruby>店<rt>みせ</rt></ruby>の　<ruby>前<rt>まえ</rt></ruby>に　<ruby>新<rt>あたら</rt></ruby>しい　<ruby>本<rt>ほん</rt></ruby>を　ならべます。きのうは　9じに　<ruby>店<rt>みせ</rt></ruby>を　あけました。すぐ、<ruby>男<rt>おとこ</rt></ruby>の　<ruby>子<rt>こ</rt></ruby>が　<ruby>来<rt>き</rt></ruby>ました。おじいさんに　<ruby>本<rt>ほん</rt></ruby>を　あげたい　と　<ruby>言<rt>い</rt></ruby>いました。おじいさんは　りょうりが　[22]　です。わたしは　りょうりの　<ruby>本<rt>ほん</rt></ruby>を　<ruby>二冊<rt>にさつ</rt></ruby>　<ruby>見<rt>み</rt></ruby>せました。<ruby>一冊<rt>いっさつ</rt></ruby>は　ケーキの　<ruby>本<rt>ほん</rt></ruby>です。もう　<ruby>一冊<rt>いっさつ</rt></ruby>は　スープの　<ruby>本<rt>ほん</rt></ruby>です。<ruby>男<rt>おとこ</rt></ruby>の　<ruby>子<rt>こ</rt></ruby>は「きのう　おじいさんが　スープを　つくりました。ケーキは　まだ　つくった　ことが　ありません」と　<ruby>言<rt>い</rt></ruby>いました。[23]、ケーキの　<ruby>本<rt>ほん</rt></ruby>を　えらびました。わたしは　[24]　<ruby>本<rt>ほん</rt></ruby>を　かみに　つつみました。<ruby>男<rt>おとこ</rt></ruby>の　<ruby>子<rt>こ</rt></ruby>は　お<ruby>金<rt>かね</rt></ruby>を　[25]、おじいさんの　<ruby>家<rt>いえ</rt></ruby>へ　<ruby>行<rt>い</rt></ruby>きました。また　<ruby>店<rt>みせ</rt></ruby>へ　<ruby>来<rt>く</rt></ruby>る　ときに、おじいさんの　ケーキの　はなしを　[26]　です。",
+        "images": []
+      },
+      "audio": null,
+      "question": {
+        "plainText": "[26]",
+        "annotatedText": "[26]",
+        "html": "[26]",
+        "images": []
+      },
+      "choices": [
+        {
+          "order": "1",
+          "value": "0",
+          "plainText": "聞く まえ",
+          "annotatedText": "聞(き)く まえ",
+          "html": "<ruby>聞<rt>き</rt></ruby>く　まえ",
+          "images": []
+        },
+        {
+          "order": "2",
+          "value": "1",
+          "plainText": "聞きたい",
+          "annotatedText": "聞(き)きたい",
+          "html": "<ruby>聞<rt>き</rt></ruby>きたい",
+          "images": []
+        },
+        {
+          "order": "3",
+          "value": "2",
+          "plainText": "聞いて いました",
+          "annotatedText": "聞(き)いて いました",
+          "html": "<ruby>聞<rt>き</rt></ruby>いて　いました",
+          "images": []
+        },
+        {
+          "order": "4",
+          "value": "3",
+          "plainText": "聞きました",
+          "annotatedText": "聞(き)きました",
+          "html": "<ruby>聞<rt>き</rt></ruby>きました",
+          "images": []
+        }
+      ],
+      "answer": "2",
+      "difficulty": "medium",
+      "listeningScript": null,
+      "explanation": "The writer wants to hear about the cake on a future visit.",
+      "errorCauseMap": {
+        "聞く まえ": "tense_aspect",
+        "聞いて いました": "tense_aspect",
+        "聞きました": "tense_aspect"
+      },
+      "conceptId": "grammar_text_cloze",
+      "vocabIds": []
+    },
+    {
+      "id": "gen-n5-t49-062",
+      "order": 62,
+      "title": "Generated Q62 - Comprehension (Short passages)",
+      "category": "Comprehension (Short passages)",
+      "subsection": {
+        "id": "comprehension-short-passages",
+        "instruction": {
+          "plainText": "もんだい４ つぎの (1)から (3)の 文章を 読んで、質問に こたえて ください。こたえは、1・2・3・4から いちばん いい ものを 一つ 選んで ください。",
+          "html": "もんだい４ つぎの　(1)から　(3)の　<ruby>文章<rt>ぶんしょう</rt></ruby>を　<ruby>読<rt>よ</rt></ruby>んで、<ruby>質問<rt>しつもん</rt></ruby>に　こたえて　ください。こたえは、1・2・3・4から　いちばん　いい　ものを　<ruby>一<rt>ひと</rt></ruby>つ　<ruby>選<rt>えら</rt></ruby>んで　ください。"
+        }
+      },
+      "passage": {
+        "plainText": "えきの まえの 店では、あした くつが やすいです。黒い くつは 3,000円です。白い くつは 2,000円です。子どもの 青い くつは 1,000円ですが、大人の 青い くつは 4,000円です。なおさんは 大人です。3,000円 もって いますが、黒い くつは すきでは ありません。白い くつが すきです。",
+        "annotatedText": "えきの まえの 店(みせ)では、あした くつが やすいです。黒(くろ)い くつは 3,000円(えん)です。白(しろ)い くつは 2,000円(えん)です。子(こ)どもの 青(あお)い くつは 1,000円(えん)ですが、大人(おとな)の 青(あお)い くつは 4,000円(えん)です。なおさんは 大人(おとな)です。3,000円(えん) もって いますが、黒(くろ)い くつは すきでは ありません。白(しろ)い くつが すきです。",
+        "html": "えきの　まえの　<ruby>店<rt>みせ</rt></ruby>では、あした　くつが　やすいです。<ruby>黒<rt>くろ</rt></ruby>い　くつは　3,000<ruby>円<rt>えん</rt></ruby>です。<ruby>白<rt>しろ</rt></ruby>い　くつは　2,000<ruby>円<rt>えん</rt></ruby>です。<ruby>子<rt>こ</rt></ruby>どもの　<ruby>青<rt>あお</rt></ruby>い　くつは　1,000<ruby>円<rt>えん</rt></ruby>ですが、<ruby>大人<rt>おとな</rt></ruby>の　<ruby>青<rt>あお</rt></ruby>い　くつは　4,000<ruby>円<rt>えん</rt></ruby>です。なおさんは　<ruby>大人<rt>おとな</rt></ruby>です。3,000<ruby>円<rt>えん</rt></ruby>　もって　いますが、<ruby>黒<rt>くろ</rt></ruby>い　くつは　すきでは　ありません。<ruby>白<rt>しろ</rt></ruby>い　くつが　すきです。",
+        "images": []
+      },
+      "audio": null,
+      "question": {
+        "plainText": "なおさんが お金を かりないで かえる、すきな くつは どれですか。",
+        "annotatedText": "なおさんが お金(かね)を かりないで かえる、すきな くつは どれですか。",
+        "html": "なおさんが　お<ruby>金<rt>かね</rt></ruby>を　かりないで　かえる、すきな　くつは　どれですか。",
+        "images": []
+      },
+      "choices": [
+        {
+          "order": "1",
+          "value": "0",
+          "plainText": "大人の 青い くつ",
+          "annotatedText": "大人(おとな)の 青(あお)い くつ",
+          "html": "<ruby>大人<rt>おとな</rt></ruby>の　<ruby>青<rt>あお</rt></ruby>い　くつ",
+          "images": []
+        },
+        {
+          "order": "2",
+          "value": "1",
+          "plainText": "黒い くつ",
+          "annotatedText": "黒(くろ)い くつ",
+          "html": "<ruby>黒<rt>くろ</rt></ruby>い　くつ",
+          "images": []
+        },
+        {
+          "order": "3",
+          "value": "2",
+          "plainText": "子どもの 青い くつ",
+          "annotatedText": "子(こ)どもの 青(あお)い くつ",
+          "html": "<ruby>子<rt>こ</rt></ruby>どもの　<ruby>青<rt>あお</rt></ruby>い　くつ",
+          "images": []
+        },
+        {
+          "order": "4",
+          "value": "3",
+          "plainText": "白い くつ",
+          "annotatedText": "白(しろ)い くつ",
+          "html": "<ruby>白<rt>しろ</rt></ruby>い　くつ",
+          "images": []
+        }
+      ],
+      "answer": "4",
+      "difficulty": "hard",
+      "listeningScript": null,
+      "explanation": "The white adult shoes are within her budget and the black pair is excluded by preference.",
+      "errorCauseMap": {
+        "大人の 青い くつ": "reading_detail",
+        "黒い くつ": "reading_detail",
+        "子どもの 青い くつ": "reading_detail"
+      },
+      "conceptId": "reading_short",
+      "vocabIds": []
+    },
+    {
+      "id": "gen-n5-t49-063",
+      "order": 63,
+      "title": "Generated Q63 - Comprehension (Short passages)",
+      "category": "Comprehension (Short passages)",
+      "subsection": {
+        "id": "comprehension-short-passages",
+        "instruction": {
+          "plainText": "もんだい４ つぎの (1)から (3)の 文章を 読んで、質問に こたえて ください。こたえは、1・2・3・4から いちばん いい ものを 一つ 選んで ください。",
+          "html": "もんだい４ つぎの　(1)から　(3)の　<ruby>文章<rt>ぶんしょう</rt></ruby>を　<ruby>読<rt>よ</rt></ruby>んで、<ruby>質問<rt>しつもん</rt></ruby>に　こたえて　ください。こたえは、1・2・3・4から　いちばん　いい　ものを　<ruby>一<rt>ひと</rt></ruby>つ　<ruby>選<rt>えら</rt></ruby>んで　ください。"
+        }
+      },
+      "passage": {
+        "plainText": "わたしの 町では、土曜日の 朝に 公園で やさいを うります。母は にんじんを かいます。わたしは トマトが すきですが、きょうは うちに トマトが あります。カレーを つくりますから、たまねぎを 二つ かいました。じゃがいもは 父が きのう かいました。",
+        "annotatedText": "わたしの 町(まち)では、土曜日(どようび)の 朝(あさ)に 公園(こうえん)で やさいを うります。母(はは)は にんじんを かいます。わたしは トマトが すきですが、きょうは うちに トマトが あります。カレーを つくりますから、たまねぎを 二(ふた)つ かいました。じゃがいもは 父(ちち)が きのう かいました。",
+        "html": "わたしの　<ruby>町<rt>まち</rt></ruby>では、<ruby>土曜日<rt>どようび</rt></ruby>の　<ruby>朝<rt>あさ</rt></ruby>に　<ruby>公園<rt>こうえん</rt></ruby>で　やさいを　うります。<ruby>母<rt>はは</rt></ruby>は　にんじんを　かいます。わたしは　トマトが　すきですが、きょうは　うちに　トマトが　あります。カレーを　つくりますから、たまねぎを　<ruby>二<rt>ふた</rt></ruby>つ　かいました。じゃがいもは　<ruby>父<rt>ちち</rt></ruby>が　きのう　かいました。",
+        "images": []
+      },
+      "audio": null,
+      "question": {
+        "plainText": "わたしは 公園で 何を かいましたか。",
+        "annotatedText": "わたしは 公園(こうえん)で 何(なに)を かいましたか。",
+        "html": "わたしは　<ruby>公園<rt>こうえん</rt></ruby>で　<ruby>何<rt>なに</rt></ruby>を　かいましたか。",
+        "images": []
+      },
+      "choices": [
+        {
+          "order": "1",
+          "value": "0",
+          "plainText": "じゃがいも",
+          "annotatedText": "じゃがいも",
+          "html": "じゃがいも",
+          "images": []
+        },
+        {
+          "order": "2",
+          "value": "1",
+          "plainText": "にんじん",
+          "annotatedText": "にんじん",
+          "html": "にんじん",
+          "images": []
+        },
+        {
+          "order": "3",
+          "value": "2",
+          "plainText": "たまねぎ",
+          "annotatedText": "たまねぎ",
+          "html": "たまねぎ",
+          "images": []
+        },
+        {
+          "order": "4",
+          "value": "3",
+          "plainText": "トマト",
+          "annotatedText": "トマト",
+          "html": "トマト",
+          "images": []
+        }
+      ],
+      "answer": "3",
+      "difficulty": "medium",
+      "listeningScript": null,
+      "explanation": "The speaker buys onions, while other vegetables belong to other people or are already at home.",
+      "errorCauseMap": {
+        "じゃがいも": "reading_detail",
+        "にんじん": "reading_detail",
+        "トマト": "reading_detail"
+      },
+      "conceptId": "reading_short",
+      "vocabIds": []
+    },
+    {
+      "id": "gen-n5-t49-064",
+      "order": 64,
+      "title": "Generated Q64 - Comprehension (Short passages)",
+      "category": "Comprehension (Short passages)",
+      "subsection": {
+        "id": "comprehension-short-passages",
+        "instruction": {
+          "plainText": "もんだい４ つぎの (1)から (3)の 文章を 読んで、質問に こたえて ください。こたえは、1・2・3・4から いちばん いい ものを 一つ 選んで ください。",
+          "html": "もんだい４ つぎの　(1)から　(3)の　<ruby>文章<rt>ぶんしょう</rt></ruby>を　<ruby>読<rt>よ</rt></ruby>んで、<ruby>質問<rt>しつもん</rt></ruby>に　こたえて　ください。こたえは、1・2・3・4から　いちばん　いい　ものを　<ruby>一<rt>ひと</rt></ruby>つ　<ruby>選<rt>えら</rt></ruby>んで　ください。"
+        }
+      },
+      "passage": {
+        "plainText": "さとみさんへ。きょう 7じから いっしょに ばんごはんを 食べる よていでしたが、おそく なります。6じはんまで しごとです。いつもの 店に 7じはんに 来て ください。わたしは 先に 行って、入口の 右の テーブルで まって います。まき",
+        "annotatedText": "さとみさんへ。きょう 7じから いっしょに ばんごはんを 食(た)べる よていでしたが、おそく なります。6じはんまで しごとです。いつもの 店(みせ)に 7じはんに 来(き)て ください。わたしは 先(さき)に 行(い)って、入口(いりぐち)の 右(みぎ)の テーブルで まって います。まき",
+        "html": "さとみさんへ。きょう　7じから　いっしょに　ばんごはんを　<ruby>食<rt>た</rt></ruby>べる　よていでしたが、おそく　なります。6じはんまで　しごとです。いつもの　<ruby>店<rt>みせ</rt></ruby>に　7じはんに　<ruby>来<rt>き</rt></ruby>て　ください。わたしは　<ruby>先<rt>さき</rt></ruby>に　<ruby>行<rt>い</rt></ruby>って、<ruby>入口<rt>いりぐち</rt></ruby>の　<ruby>右<rt>みぎ</rt></ruby>の　テーブルで　まって　います。まき",
+        "images": []
+      },
+      "audio": null,
+      "question": {
+        "plainText": "さとみさんは 何時に どこへ 行きますか。",
+        "annotatedText": "さとみさんは 何時(なんじ)に どこへ 行(い)きますか。",
+        "html": "さとみさんは　<ruby>何時<rt>なんじ</rt></ruby>に　どこへ　<ruby>行<rt>い</rt></ruby>きますか。",
+        "images": []
+      },
+      "choices": [
+        {
+          "order": "1",
+          "value": "0",
+          "plainText": "7じはんに いつもの 店へ",
+          "annotatedText": "7じはんに いつもの 店(みせ)へ",
+          "html": "7じはんに　いつもの　<ruby>店<rt>みせ</rt></ruby>へ",
+          "images": []
+        },
+        {
+          "order": "2",
+          "value": "1",
+          "plainText": "6じはんに いつもの 店へ",
+          "annotatedText": "6じはんに いつもの 店(みせ)へ",
+          "html": "6じはんに　いつもの　<ruby>店<rt>みせ</rt></ruby>へ",
+          "images": []
+        },
+        {
+          "order": "3",
+          "value": "2",
+          "plainText": "7じに いつもの 店へ",
+          "annotatedText": "7じに いつもの 店(みせ)へ",
+          "html": "7じに　いつもの　<ruby>店<rt>みせ</rt></ruby>へ",
+          "images": []
+        },
+        {
+          "order": "4",
+          "value": "3",
+          "plainText": "7じはんに べつの 店へ",
+          "annotatedText": "7じはんに べつの 店(みせ)へ",
+          "html": "7じはんに　べつの　<ruby>店<rt>みせ</rt></ruby>へ",
+          "images": []
+        }
+      ],
+      "answer": "1",
+      "difficulty": "hard",
+      "listeningScript": null,
+      "explanation": "The meeting time moves half an hour later, while the restaurant stays the same.",
+      "errorCauseMap": {
+        "6じはんに いつもの 店へ": "reading_detail",
+        "7じに いつもの 店へ": "reading_detail",
+        "7じはんに べつの 店へ": "reading_detail"
+      },
+      "conceptId": "reading_short",
+      "vocabIds": []
+    },
+    {
+      "id": "gen-n5-t49-065",
+      "order": 65,
+      "title": "Generated Q65 - Comprehension (Mid-size passages)",
+      "category": "Comprehension (Mid-size passages)",
+      "subsection": {
+        "id": "comprehension-mid-size-passages",
+        "instruction": {
+          "plainText": "もんだい５ つぎの 文章を 読んで、質問に こたえて ください。こたえは、1・2・3・4から いちばん いい ものを 一つ 選んで ください。",
+          "html": "もんだい５ つぎの　<ruby>文章<rt>ぶんしょう</rt></ruby>を　<ruby>読<rt>よ</rt></ruby>んで、<ruby>質問<rt>しつもん</rt></ruby>に　こたえて　ください。こたえは、1・2・3・4から　いちばん　いい　ものを　<ruby>一<rt>ひと</rt></ruby>つ　<ruby>選<rt>えら</rt></ruby>んで　ください。"
+        }
+      },
+      "passage": {
+        "plainText": "わたしは 毎週 月曜日に、家の ちかくの きょうしつで 日本語を べんきょうして います。はじめは ひらがなを よむのが むずかしかったです。今は 少し よめます。教室で となりに すわる マリアさんは よむのが はやいです。でも、かくのは すこし にがてです。じゅぎょうの あとで、わたしは マリアさんに ゆっくり かき方を おしえます。マリアさんは わたしと いっしょに 短い 文を よんで くれます。先週、先生が「来月、じぶんの 町に ついて 一枚 かいて ください」と 言いました。わたしは 町の 古い 橋を しょうかい します。マリアさんは 町の パン屋の はなしを かきます。わたしたちは 日曜日に 橋と パン屋に 行って、写真を とります。じゅぎょうでは 本に ない ことばも 先生に 聞きます。",
+        "annotatedText": "わたしは 毎週(まいしゅう) 月曜日(げつようび)に、家(いえ)の ちかくの きょうしつで 日本語(にほんご)を べんきょうして います。はじめは ひらがなを よむのが むずかしかったです。今(いま)は 少(すこ)し よめます。教室(きょうしつ)で となりに すわる マリアさんは よむのが はやいです。でも、かくのは すこし にがてです。じゅぎょうの あとで、わたしは マリアさんに ゆっくり かき方(かた)を おしえます。マリアさんは わたしと いっしょに 短(みじか)い 文(ぶん)を よんで くれます。先週(せんしゅう)、先生(せんせい)が「来月(らいげつ)、じぶんの 町(まち)に ついて 一枚(いちまい) かいて ください」と 言(い)いました。わたしは 町(まち)の 古(ふる)い 橋(はし)を しょうかい します。マリアさんは 町(まち)の パン屋(や)の はなしを かきます。わたしたちは 日曜日(にちようび)に 橋(はし)と パン屋(や)に 行(い)って、写真(しゃしん)を とります。じゅぎょうでは 本(ほん)に ない ことばも 先生(せんせい)に 聞(き)きます。",
+        "html": "わたしは　<ruby>毎週<rt>まいしゅう</rt></ruby>　<ruby>月曜日<rt>げつようび</rt></ruby>に、<ruby>家<rt>いえ</rt></ruby>の　ちかくの　きょうしつで　<ruby>日本語<rt>にほんご</rt></ruby>を　べんきょうして　います。はじめは　ひらがなを　よむのが　むずかしかったです。<ruby>今<rt>いま</rt></ruby>は　<ruby>少<rt>すこ</rt></ruby>し　よめます。<ruby>教室<rt>きょうしつ</rt></ruby>で　となりに　すわる　マリアさんは　よむのが　はやいです。でも、かくのは　すこし　にがてです。じゅぎょうの　あとで、わたしは　マリアさんに　ゆっくり　かき<ruby>方<rt>かた</rt></ruby>を　おしえます。マリアさんは　わたしと　いっしょに　<ruby>短<rt>みじか</rt></ruby>い　<ruby>文<rt>ぶん</rt></ruby>を　よんで　くれます。<ruby>先週<rt>せんしゅう</rt></ruby>、<ruby>先生<rt>せんせい</rt></ruby>が「<ruby>来月<rt>らいげつ</rt></ruby>、じぶんの　<ruby>町<rt>まち</rt></ruby>に　ついて　<ruby>一枚<rt>いちまい</rt></ruby>　かいて　ください」と　<ruby>言<rt>い</rt></ruby>いました。わたしは　<ruby>町<rt>まち</rt></ruby>の　<ruby>古<rt>ふる</rt></ruby>い　<ruby>橋<rt>はし</rt></ruby>を　しょうかい　します。マリアさんは　<ruby>町<rt>まち</rt></ruby>の　パン<ruby>屋<rt>や</rt></ruby>の　はなしを　かきます。わたしたちは　<ruby>日曜日<rt>にちようび</rt></ruby>に　<ruby>橋<rt>はし</rt></ruby>と　パン<ruby>屋<rt>や</rt></ruby>に　<ruby>行<rt>い</rt></ruby>って、<ruby>写真<rt>しゃしん</rt></ruby>を　とります。じゅぎょうでは　<ruby>本<rt>ほん</rt></ruby>に　ない　ことばも　<ruby>先生<rt>せんせい</rt></ruby>に　<ruby>聞<rt>き</rt></ruby>きます。",
+        "images": []
+      },
+      "audio": null,
+      "question": {
+        "plainText": "じゅぎょうの あとで、マリアさんは わたしに 何を して くれますか。",
+        "annotatedText": "じゅぎょうの あとで、マリアさんは わたしに 何(なに)を して くれますか。",
+        "html": "じゅぎょうの　あとで、マリアさんは　わたしに　<ruby>何<rt>なに</rt></ruby>を　して　くれますか。",
+        "images": []
+      },
+      "choices": [
+        {
+          "order": "1",
+          "value": "0",
+          "plainText": "わたしに ひらがなの かき方を おしえます。",
+          "annotatedText": "わたしに ひらがなの かき方(かた)を おしえます。",
+          "html": "わたしに　ひらがなの　かき<ruby>方<rt>かた</rt></ruby>を　おしえます。",
+          "images": []
+        },
+        {
+          "order": "2",
+          "value": "1",
+          "plainText": "わたしと 短い 文を よみます。",
+          "annotatedText": "わたしと 短(みじか)い 文(ぶん)を よみます。",
+          "html": "わたしと　<ruby>短<rt>みじか</rt></ruby>い　<ruby>文<rt>ぶん</rt></ruby>を　よみます。",
+          "images": []
+        },
+        {
+          "order": "3",
+          "value": "2",
+          "plainText": "先生に ひらがなを おしえます。",
+          "annotatedText": "先生(せんせい)に ひらがなを おしえます。",
+          "html": "<ruby>先生<rt>せんせい</rt></ruby>に　ひらがなを　おしえます。",
+          "images": []
+        },
+        {
+          "order": "4",
+          "value": "3",
+          "plainText": "わたしの 文を ぜんぶ かきます。",
+          "annotatedText": "わたしの 文(ぶん)を ぜんぶ かきます。",
+          "html": "わたしの　<ruby>文<rt>ぶん</rt></ruby>を　ぜんぶ　かきます。",
+          "images": []
+        }
+      ],
+      "answer": "2",
+      "difficulty": "medium",
+      "listeningScript": null,
+      "explanation": "Maria helps by reading short sentences together, while the narrator helps with writing.",
+      "errorCauseMap": {
+        "わたしに ひらがなの かき方を おしえます。": "reading_detail",
+        "先生に ひらがなを おしえます。": "reading_detail",
+        "わたしの 文を ぜんぶ かきます。": "reading_detail"
+      },
+      "conceptId": "reading_mid",
+      "vocabIds": []
+    },
+    {
+      "id": "gen-n5-t49-066",
+      "order": 66,
+      "title": "Generated Q66 - Comprehension (Mid-size passages)",
+      "category": "Comprehension (Mid-size passages)",
+      "subsection": {
+        "id": "comprehension-mid-size-passages",
+        "instruction": {
+          "plainText": "もんだい５ つぎの 文章を 読んで、質問に こたえて ください。こたえは、1・2・3・4から いちばん いい ものを 一つ 選んで ください。",
+          "html": "もんだい５ つぎの　<ruby>文章<rt>ぶんしょう</rt></ruby>を　<ruby>読<rt>よ</rt></ruby>んで、<ruby>質問<rt>しつもん</rt></ruby>に　こたえて　ください。こたえは、1・2・3・4から　いちばん　いい　ものを　<ruby>一<rt>ひと</rt></ruby>つ　<ruby>選<rt>えら</rt></ruby>んで　ください。"
+        }
+      },
+      "passage": {
+        "plainText": "わたしは 毎週 月曜日に、家の ちかくの きょうしつで 日本語を べんきょうして います。はじめは ひらがなを よむのが むずかしかったです。今は 少し よめます。教室で となりに すわる マリアさんは よむのが はやいです。でも、かくのは すこし にがてです。じゅぎょうの あとで、わたしは マリアさんに ゆっくり かき方を おしえます。マリアさんは わたしと いっしょに 短い 文を よんで くれます。先週、先生が「来月、じぶんの 町に ついて 一枚 かいて ください」と 言いました。わたしは 町の 古い 橋を しょうかい します。マリアさんは 町の パン屋の はなしを かきます。わたしたちは 日曜日に 橋と パン屋に 行って、写真を とります。じゅぎょうでは 本に ない ことばも 先生に 聞きます。",
+        "annotatedText": "わたしは 毎週(まいしゅう) 月曜日(げつようび)に、家(いえ)の ちかくの きょうしつで 日本語(にほんご)を べんきょうして います。はじめは ひらがなを よむのが むずかしかったです。今(いま)は 少(すこ)し よめます。教室(きょうしつ)で となりに すわる マリアさんは よむのが はやいです。でも、かくのは すこし にがてです。じゅぎょうの あとで、わたしは マリアさんに ゆっくり かき方(かた)を おしえます。マリアさんは わたしと いっしょに 短(みじか)い 文(ぶん)を よんで くれます。先週(せんしゅう)、先生(せんせい)が「来月(らいげつ)、じぶんの 町(まち)に ついて 一枚(いちまい) かいて ください」と 言(い)いました。わたしは 町(まち)の 古(ふる)い 橋(はし)を しょうかい します。マリアさんは 町(まち)の パン屋(や)の はなしを かきます。わたしたちは 日曜日(にちようび)に 橋(はし)と パン屋(や)に 行(い)って、写真(しゃしん)を とります。じゅぎょうでは 本(ほん)に ない ことばも 先生(せんせい)に 聞(き)きます。",
+        "html": "わたしは　<ruby>毎週<rt>まいしゅう</rt></ruby>　<ruby>月曜日<rt>げつようび</rt></ruby>に、<ruby>家<rt>いえ</rt></ruby>の　ちかくの　きょうしつで　<ruby>日本語<rt>にほんご</rt></ruby>を　べんきょうして　います。はじめは　ひらがなを　よむのが　むずかしかったです。<ruby>今<rt>いま</rt></ruby>は　<ruby>少<rt>すこ</rt></ruby>し　よめます。<ruby>教室<rt>きょうしつ</rt></ruby>で　となりに　すわる　マリアさんは　よむのが　はやいです。でも、かくのは　すこし　にがてです。じゅぎょうの　あとで、わたしは　マリアさんに　ゆっくり　かき<ruby>方<rt>かた</rt></ruby>を　おしえます。マリアさんは　わたしと　いっしょに　<ruby>短<rt>みじか</rt></ruby>い　<ruby>文<rt>ぶん</rt></ruby>を　よんで　くれます。<ruby>先週<rt>せんしゅう</rt></ruby>、<ruby>先生<rt>せんせい</rt></ruby>が「<ruby>来月<rt>らいげつ</rt></ruby>、じぶんの　<ruby>町<rt>まち</rt></ruby>に　ついて　<ruby>一枚<rt>いちまい</rt></ruby>　かいて　ください」と　<ruby>言<rt>い</rt></ruby>いました。わたしは　<ruby>町<rt>まち</rt></ruby>の　<ruby>古<rt>ふる</rt></ruby>い　<ruby>橋<rt>はし</rt></ruby>を　しょうかい　します。マリアさんは　<ruby>町<rt>まち</rt></ruby>の　パン<ruby>屋<rt>や</rt></ruby>の　はなしを　かきます。わたしたちは　<ruby>日曜日<rt>にちようび</rt></ruby>に　<ruby>橋<rt>はし</rt></ruby>と　パン<ruby>屋<rt>や</rt></ruby>に　<ruby>行<rt>い</rt></ruby>って、<ruby>写真<rt>しゃしん</rt></ruby>を　とります。じゅぎょうでは　<ruby>本<rt>ほん</rt></ruby>に　ない　ことばも　<ruby>先生<rt>せんせい</rt></ruby>に　<ruby>聞<rt>き</rt></ruby>きます。",
+        "images": []
+      },
+      "audio": null,
+      "question": {
+        "plainText": "わたしは 来月の じゅぎょうに むけて、町の 何を しょうかい しますか。",
+        "annotatedText": "わたしは 来月(らいげつ)の じゅぎょうに むけて、町(まち)の 何(なに)を しょうかい しますか。",
+        "html": "わたしは　<ruby>来月<rt>らいげつ</rt></ruby>の　じゅぎょうに　むけて、<ruby>町<rt>まち</rt></ruby>の　<ruby>何<rt>なに</rt></ruby>を　しょうかい　しますか。",
+        "images": []
+      },
+      "choices": [
+        {
+          "order": "1",
+          "value": "0",
+          "plainText": "日本語の 教室",
+          "annotatedText": "日本語(にほんご)の 教室(きょうしつ)",
+          "html": "<ruby>日本語<rt>にほんご</rt></ruby>の　<ruby>教室<rt>きょうしつ</rt></ruby>",
+          "images": []
+        },
+        {
+          "order": "2",
+          "value": "1",
+          "plainText": "町の パン屋",
+          "annotatedText": "町(まち)の パン屋(や)",
+          "html": "<ruby>町<rt>まち</rt></ruby>の　パン<ruby>屋<rt>や</rt></ruby>",
+          "images": []
+        },
+        {
+          "order": "3",
+          "value": "2",
+          "plainText": "先生の 家",
+          "annotatedText": "先生(せんせい)の 家(いえ)",
+          "html": "<ruby>先生<rt>せんせい</rt></ruby>の　<ruby>家<rt>いえ</rt></ruby>",
+          "images": []
+        },
+        {
+          "order": "4",
+          "value": "3",
+          "plainText": "古い 橋",
+          "annotatedText": "古(ふる)い 橋(はし)",
+          "html": "<ruby>古<rt>ふる</rt></ruby>い　<ruby>橋<rt>はし</rt></ruby>",
+          "images": []
+        }
+      ],
+      "answer": "4",
+      "difficulty": "hard",
+      "listeningScript": null,
+      "explanation": "The narrator chooses the old bridge and Maria chooses the bakery.",
+      "errorCauseMap": {
+        "日本語の 教室": "reading_detail",
+        "町の パン屋": "reading_detail",
+        "先生の 家": "reading_detail"
+      },
+      "conceptId": "reading_mid",
+      "vocabIds": []
+    },
+    {
+      "id": "gen-n5-t49-067",
+      "order": 67,
+      "title": "Generated Q67 - Information Retrieval",
+      "category": "Information Retrieval",
+      "subsection": {
+        "id": "information-retrieval",
+        "instruction": {
+          "plainText": "もんだい６ 右の ページを 見て、下の 質問に こたえて ください。こたえは、1・2・3・4から いちばん いい ものを 一つ 選んで ください。",
+          "html": "もんだい６ <ruby>右<rt>みぎ</rt></ruby>の　ページを　<ruby>見<rt>み</rt></ruby>て、<ruby>下<rt>した</rt></ruby>の　<ruby>質問<rt>しつもん</rt></ruby>に　こたえて　ください。こたえは、1・2・3・4から　いちばん　いい　ものを　<ruby>一<rt>ひと</rt></ruby>つ　<ruby>選<rt>えら</rt></ruby>んで　ください。"
+        }
+      },
+      "passage": {
+        "plainText": "【うんどうの クラス】\nもも：水曜日 18:00 ／ つき 1,000円\nきく：木曜日 18:30 ／ つき 900円\nうめ：水曜日 17:30 ／ つき 800円\nゆり：水曜日 18:30 ／ つき 1,200円",
+        "annotatedText": "【うんどうの クラス】\nもも：水曜日(すいようび) 18:00 ／ つき 1,000円(えん)\nきく：木曜日(もくようび) 18:30 ／ つき 900円(えん)\nうめ：水曜日(すいようび) 17:30 ／ つき 800円(えん)\nゆり：水曜日(すいようび) 18:30 ／ つき 1,200円(えん)",
+        "html": "【うんどうの　クラス】<br/>もも：<ruby>水曜日<rt>すいようび</rt></ruby>　18:00　／　つき　1,000<ruby>円<rt>えん</rt></ruby><br/>きく：<ruby>木曜日<rt>もくようび</rt></ruby>　18:30　／　つき　900<ruby>円<rt>えん</rt></ruby><br/>うめ：<ruby>水曜日<rt>すいようび</rt></ruby>　17:30　／　つき　800<ruby>円<rt>えん</rt></ruby><br/>ゆり：<ruby>水曜日<rt>すいようび</rt></ruby>　18:30　／　つき　1,200<ruby>円<rt>えん</rt></ruby>",
+        "images": []
+      },
+      "audio": null,
+      "question": {
+        "plainText": "あきさんは 水曜日の 6じか それより あとに うんどうを はじめたいです。ひと月に 1,100円まで はらえます。どの クラスが いいですか。",
+        "annotatedText": "あきさんは 水曜日(すいようび)の 6じか それより あとに うんどうを はじめたいです。ひと月(つき)に 1,100円(えん)まで はらえます。どの クラスが いいですか。",
+        "html": "あきさんは　<ruby>水曜日<rt>すいようび</rt></ruby>の　6じか　それより　あとに　うんどうを　はじめたいです。ひと<ruby>月<rt>つき</rt></ruby>に　1,100<ruby>円<rt>えん</rt></ruby>まで　はらえます。どの　クラスが　いいですか。",
+        "images": []
+      },
+      "choices": [
+        {
+          "order": "1",
+          "value": "0",
+          "plainText": "ゆり",
+          "annotatedText": "ゆり",
+          "html": "ゆり",
+          "images": []
+        },
+        {
+          "order": "2",
+          "value": "1",
+          "plainText": "きく",
+          "annotatedText": "きく",
+          "html": "きく",
+          "images": []
+        },
+        {
+          "order": "3",
+          "value": "2",
+          "plainText": "もも",
+          "annotatedText": "もも",
+          "html": "もも",
+          "images": []
+        },
+        {
+          "order": "4",
+          "value": "3",
+          "plainText": "うめ",
+          "annotatedText": "うめ",
+          "html": "うめ",
+          "images": []
+        }
+      ],
+      "answer": "3",
+      "difficulty": "hard",
+      "listeningScript": null,
+      "explanation": "The 18:00 Wednesday class is the only one meeting both the start window and budget.",
+      "errorCauseMap": {
+        "ゆり": "info_lookup",
+        "きく": "info_lookup",
+        "うめ": "info_lookup"
+      },
+      "conceptId": "reading_info",
+      "vocabIds": []
+    },
+    {
+      "id": "gen-n5-t49-068",
+      "order": 68,
+      "title": "Generated Q68 - Task-based Comprehension",
+      "category": "Task-based Comprehension",
+      "subsection": {
+        "id": "task-based-comprehension",
+        "instruction": {
+          "plainText": "もんだい1では、はじめに 質問を 聞いて ください。それから はなしを 聞いて、もんだいようしの 1から4の なかから、いちばん いい ものを ひとつ 選んで ください。",
+          "html": "もんだい1では、はじめに　<ruby>質問<rt>しつもん</rt></ruby>を　<ruby>聞<rt>き</rt></ruby>いて　ください。それから　はなしを　<ruby>聞<rt>き</rt></ruby>いて、もんだいようしの　1から4の　なかから、いちばん　いい　ものを　ひとつ　<ruby>選<rt>えら</rt></ruby>んで　ください。"
+        }
+      },
+      "passage": null,
+      "audio": null,
+      "question": {
+        "plainText": "1番",
+        "annotatedText": "1番",
+        "html": "1番",
+        "images": []
+      },
+      "choices": [
+        {
+          "order": "1",
+          "value": "0",
+          "plainText": "白い タオル",
+          "annotatedText": "白(しろ)い タオル",
+          "html": "<ruby>白<rt>しろ</rt></ruby>い　タオル",
+          "images": []
+        },
+        {
+          "order": "2",
+          "value": "1",
+          "plainText": "白い シャツ",
+          "annotatedText": "白(しろ)い シャツ",
+          "html": "<ruby>白<rt>しろ</rt></ruby>い　シャツ",
+          "images": []
+        },
+        {
+          "order": "3",
+          "value": "2",
+          "plainText": "青い タオル",
+          "annotatedText": "青(あお)い タオル",
+          "html": "<ruby>青<rt>あお</rt></ruby>い　タオル",
+          "images": []
+        },
+        {
+          "order": "4",
+          "value": "3",
+          "plainText": "青い シャツ",
+          "annotatedText": "青(あお)い シャツ",
+          "html": "<ruby>青<rt>あお</rt></ruby>い　シャツ",
+          "images": []
+        }
+      ],
+      "answer": "1",
+      "difficulty": "easy",
+      "listeningScript": "女の 人は 何を かけますか。\n男：この 白い タオルを そこの かべに かけて ください。\n女：はい。\n女の 人は 何を かけますか。",
+      "explanation": "The man specifies the white towel.",
+      "errorCauseMap": {
+        "白い シャツ": "listening_task",
+        "青い タオル": "listening_task",
+        "青い シャツ": "listening_task"
+      },
+      "conceptId": "listening_task",
+      "vocabIds": []
+    },
+    {
+      "id": "gen-n5-t49-069",
+      "order": 69,
+      "title": "Generated Q69 - Task-based Comprehension",
+      "category": "Task-based Comprehension",
+      "subsection": {
+        "id": "task-based-comprehension",
+        "instruction": {
+          "plainText": "もんだい1では、はじめに 質問を 聞いて ください。それから はなしを 聞いて、もんだいようしの 1から4の なかから、いちばん いい ものを ひとつ 選んで ください。",
+          "html": "もんだい1では、はじめに　<ruby>質問<rt>しつもん</rt></ruby>を　<ruby>聞<rt>き</rt></ruby>いて　ください。それから　はなしを　<ruby>聞<rt>き</rt></ruby>いて、もんだいようしの　1から4の　なかから、いちばん　いい　ものを　ひとつ　<ruby>選<rt>えら</rt></ruby>んで　ください。"
+        }
+      },
+      "passage": null,
+      "audio": null,
+      "question": {
+        "plainText": "2番",
+        "annotatedText": "2番",
+        "html": "2番",
+        "images": []
+      },
+      "choices": [
+        {
+          "order": "1",
+          "value": "0",
+          "plainText": "1かいの せまい へや",
+          "annotatedText": "1かいの せまい へや",
+          "html": "1かいの　せまい　へや",
+          "images": []
+        },
+        {
+          "order": "2",
+          "value": "1",
+          "plainText": "2かいの せまい へや",
+          "annotatedText": "2かいの せまい へや",
+          "html": "2かいの　せまい　へや",
+          "images": []
+        },
+        {
+          "order": "3",
+          "value": "2",
+          "plainText": "1かいの ひろい へや",
+          "annotatedText": "1かいの ひろい へや",
+          "html": "1かいの　ひろい　へや",
+          "images": []
+        },
+        {
+          "order": "4",
+          "value": "3",
+          "plainText": "2かいの ひろい へや",
+          "annotatedText": "2かいの ひろい へや",
+          "html": "2かいの　ひろい　へや",
+          "images": []
+        }
+      ],
+      "answer": "1",
+      "difficulty": "medium",
+      "listeningScript": "男の 人は どんな へやを えらびますか。\n女：1かいは せまい へやです。2かいは ひろい へやですが、よるは すこし うるさいです。\n男：しずかな へやが いいので、1かいに します。\n男の 人は どんな へやを えらびますか。",
+      "explanation": "Quiet matters more to him than size, so he picks the first-floor room.",
+      "errorCauseMap": {
+        "2かいの せまい へや": "listening_task",
+        "1かいの ひろい へや": "listening_task",
+        "2かいの ひろい へや": "listening_task"
+      },
+      "conceptId": "listening_task",
+      "vocabIds": []
+    },
+    {
+      "id": "gen-n5-t49-070",
+      "order": 70,
+      "title": "Generated Q70 - Task-based Comprehension",
+      "category": "Task-based Comprehension",
+      "subsection": {
+        "id": "task-based-comprehension",
+        "instruction": {
+          "plainText": "もんだい1では、はじめに 質問を 聞いて ください。それから はなしを 聞いて、もんだいようしの 1から4の なかから、いちばん いい ものを ひとつ 選んで ください。",
+          "html": "もんだい1では、はじめに　<ruby>質問<rt>しつもん</rt></ruby>を　<ruby>聞<rt>き</rt></ruby>いて　ください。それから　はなしを　<ruby>聞<rt>き</rt></ruby>いて、もんだいようしの　1から4の　なかから、いちばん　いい　ものを　ひとつ　<ruby>選<rt>えら</rt></ruby>んで　ください。"
+        }
+      },
+      "passage": null,
+      "audio": null,
+      "question": {
+        "plainText": "3番",
+        "annotatedText": "3番",
+        "html": "3番",
+        "images": []
+      },
+      "choices": [
+        {
+          "order": "1",
+          "value": "0",
+          "plainText": "ぎんこうへ いく",
+          "annotatedText": "ぎんこうへ いく",
+          "html": "ぎんこうへ　いく",
+          "images": []
+        },
+        {
+          "order": "2",
+          "value": "1",
+          "plainText": "でんしゃに のる",
+          "annotatedText": "でんしゃに のる",
+          "html": "でんしゃに　のる",
+          "images": []
+        },
+        {
+          "order": "3",
+          "value": "2",
+          "plainText": "さいふを かう",
+          "annotatedText": "さいふを かう",
+          "html": "さいふを　かう",
+          "images": []
+        },
+        {
+          "order": "4",
+          "value": "3",
+          "plainText": "かばんを かう",
+          "annotatedText": "かばんを かう",
+          "html": "かばんを　かう",
+          "images": []
+        }
+      ],
+      "answer": "4",
+      "difficulty": "hard",
+      "listeningScript": "女の 人は 何を する 前に お金を 出しますか。\n男：デパートで かばんを かってから、ぎんこうへ いって。\n女：でも、おさいふに おかねが ないよ。\n男：それでは ぎんこうが さきだね。おかねを だした あとで かばんを かってね。\n女の 人は 何を する 前に お金を 出しますか。",
+      "explanation": "She withdraws money before the bag purchase.",
+      "errorCauseMap": {
+        "ぎんこうへ いく": "listening_task",
+        "でんしゃに のる": "listening_task",
+        "さいふを かう": "listening_task"
+      },
+      "conceptId": "listening_task",
+      "vocabIds": []
+    },
+    {
+      "id": "gen-n5-t49-071",
+      "order": 71,
+      "title": "Generated Q71 - Task-based Comprehension",
+      "category": "Task-based Comprehension",
+      "subsection": {
+        "id": "task-based-comprehension",
+        "instruction": {
+          "plainText": "もんだい1では、はじめに 質問を 聞いて ください。それから はなしを 聞いて、もんだいようしの 1から4の なかから、いちばん いい ものを ひとつ 選んで ください。",
+          "html": "もんだい1では、はじめに　<ruby>質問<rt>しつもん</rt></ruby>を　<ruby>聞<rt>き</rt></ruby>いて　ください。それから　はなしを　<ruby>聞<rt>き</rt></ruby>いて、もんだいようしの　1から4の　なかから、いちばん　いい　ものを　ひとつ　<ruby>選<rt>えら</rt></ruby>んで　ください。"
+        }
+      },
+      "passage": null,
+      "audio": null,
+      "question": {
+        "plainText": "4番",
+        "annotatedText": "4番",
+        "html": "4番",
+        "images": []
+      },
+      "choices": [
+        {
+          "order": "1",
+          "value": "0",
+          "plainText": "かようび",
+          "annotatedText": "かようび",
+          "html": "かようび",
+          "images": []
+        },
+        {
+          "order": "2",
+          "value": "1",
+          "plainText": "げつようび",
+          "annotatedText": "げつようび",
+          "html": "げつようび",
+          "images": []
+        },
+        {
+          "order": "3",
+          "value": "2",
+          "plainText": "もくようび",
+          "annotatedText": "もくようび",
+          "html": "もくようび",
+          "images": []
+        },
+        {
+          "order": "4",
+          "value": "3",
+          "plainText": "すいようび",
+          "annotatedText": "すいようび",
+          "html": "すいようび",
+          "images": []
+        }
+      ],
+      "answer": "2",
+      "difficulty": "medium",
+      "listeningScript": "女の 人は 何曜日に 体操を しますか。\n男：たいそうは げつようびと すいようびです。\n女：すいようびは しごとです。げつようびは やすみですから、そちらに いきます。\n女の 人は 何曜日に 体操を しますか。",
+      "explanation": "She attends on her Monday off.",
+      "errorCauseMap": {
+        "かようび": "listening_task",
+        "もくようび": "listening_task",
+        "すいようび": "listening_task"
+      },
+      "conceptId": "listening_task",
+      "vocabIds": []
+    },
+    {
+      "id": "gen-n5-t49-072",
+      "order": 72,
+      "title": "Generated Q72 - Task-based Comprehension",
+      "category": "Task-based Comprehension",
+      "subsection": {
+        "id": "task-based-comprehension",
+        "instruction": {
+          "plainText": "もんだい1では、はじめに 質問を 聞いて ください。それから はなしを 聞いて、もんだいようしの 1から4の なかから、いちばん いい ものを ひとつ 選んで ください。",
+          "html": "もんだい1では、はじめに　<ruby>質問<rt>しつもん</rt></ruby>を　<ruby>聞<rt>き</rt></ruby>いて　ください。それから　はなしを　<ruby>聞<rt>き</rt></ruby>いて、もんだいようしの　1から4の　なかから、いちばん　いい　ものを　ひとつ　<ruby>選<rt>えら</rt></ruby>んで　ください。"
+        }
+      },
+      "passage": null,
+      "audio": null,
+      "question": {
+        "plainText": "5番",
+        "annotatedText": "5番",
+        "html": "5番",
+        "images": []
+      },
+      "choices": [
+        {
+          "order": "1",
+          "value": "0",
+          "plainText": "じかん",
+          "annotatedText": "じかん",
+          "html": "じかん",
+          "images": []
+        },
+        {
+          "order": "2",
+          "value": "1",
+          "plainText": "なまえ",
+          "annotatedText": "なまえ",
+          "html": "なまえ",
+          "images": []
+        },
+        {
+          "order": "3",
+          "value": "2",
+          "plainText": "ねだん",
+          "annotatedText": "ねだん",
+          "html": "ねだん",
+          "images": []
+        },
+        {
+          "order": "4",
+          "value": "3",
+          "plainText": "じゅうしょ",
+          "annotatedText": "じゅうしょ",
+          "html": "じゅうしょ",
+          "images": []
+        }
+      ],
+      "answer": "3",
+      "difficulty": "easy",
+      "listeningScript": "男の 人は 何を かきますか。\n女：ちいさい カードに ねだんを かいて ください。\n男：200えんですね。わかりました。\n男の 人は 何を かきますか。",
+      "explanation": "The card needs the price.",
+      "errorCauseMap": {
+        "じかん": "listening_task",
+        "なまえ": "listening_task",
+        "じゅうしょ": "listening_task"
+      },
+      "conceptId": "listening_task",
+      "vocabIds": []
+    },
+    {
+      "id": "gen-n5-t49-073",
+      "order": 73,
+      "title": "Generated Q73 - Task-based Comprehension",
+      "category": "Task-based Comprehension",
+      "subsection": {
+        "id": "task-based-comprehension",
+        "instruction": {
+          "plainText": "もんだい1では、はじめに 質問を 聞いて ください。それから はなしを 聞いて、もんだいようしの 1から4の なかから、いちばん いい ものを ひとつ 選んで ください。",
+          "html": "もんだい1では、はじめに　<ruby>質問<rt>しつもん</rt></ruby>を　<ruby>聞<rt>き</rt></ruby>いて　ください。それから　はなしを　<ruby>聞<rt>き</rt></ruby>いて、もんだいようしの　1から4の　なかから、いちばん　いい　ものを　ひとつ　<ruby>選<rt>えら</rt></ruby>んで　ください。"
+        }
+      },
+      "passage": null,
+      "audio": null,
+      "question": {
+        "plainText": "6番",
+        "annotatedText": "6番",
+        "html": "6番",
+        "images": []
+      },
+      "choices": [
+        {
+          "order": "1",
+          "value": "0",
+          "plainText": "7ほん",
+          "annotatedText": "7ほん",
+          "html": "7ほん",
+          "images": []
+        },
+        {
+          "order": "2",
+          "value": "1",
+          "plainText": "1ぽん",
+          "annotatedText": "1ぽん",
+          "html": "1ぽん",
+          "images": []
+        },
+        {
+          "order": "3",
+          "value": "2",
+          "plainText": "4ほん",
+          "annotatedText": "4ほん",
+          "html": "4ほん",
+          "images": []
+        },
+        {
+          "order": "4",
+          "value": "3",
+          "plainText": "3ぼん",
+          "annotatedText": "3ぼん",
+          "html": "3ぼん",
+          "images": []
+        }
+      ],
+      "answer": "4",
+      "difficulty": "medium",
+      "listeningScript": "女の 人は なんぼん えんぴつを もって いきますか。\n男：えんぴつを 4ほん もって いって。\n女：はこには 3ぼんだけ あります。\n男：じゃ、ある だけ もって いって ください。\n女の 人は なんぼん えんぴつを もって いきますか。",
+      "explanation": "She takes the three pencils available.",
+      "errorCauseMap": {
+        "7ほん": "listening_task",
+        "1ぽん": "listening_task",
+        "4ほん": "listening_task"
+      },
+      "conceptId": "listening_task",
+      "vocabIds": []
+    },
+    {
+      "id": "gen-n5-t49-074",
+      "order": 74,
+      "title": "Generated Q74 - Task-based Comprehension",
+      "category": "Task-based Comprehension",
+      "subsection": {
+        "id": "task-based-comprehension",
+        "instruction": {
+          "plainText": "もんだい1では、はじめに 質問を 聞いて ください。それから はなしを 聞いて、もんだいようしの 1から4の なかから、いちばん いい ものを ひとつ 選んで ください。",
+          "html": "もんだい1では、はじめに　<ruby>質問<rt>しつもん</rt></ruby>を　<ruby>聞<rt>き</rt></ruby>いて　ください。それから　はなしを　<ruby>聞<rt>き</rt></ruby>いて、もんだいようしの　1から4の　なかから、いちばん　いい　ものを　ひとつ　<ruby>選<rt>えら</rt></ruby>んで　ください。"
+        }
+      },
+      "passage": null,
+      "audio": null,
+      "question": {
+        "plainText": "7番",
+        "annotatedText": "7番",
+        "html": "7番",
+        "images": []
+      },
+      "choices": [
+        {
+          "order": "1",
+          "value": "0",
+          "plainText": "大きい 青い かみ",
+          "annotatedText": "大(おお)きい 青(あお)い かみ",
+          "html": "<ruby>大<rt>おお</rt></ruby>きい　<ruby>青<rt>あお</rt></ruby>い　かみ",
+          "images": []
+        },
+        {
+          "order": "2",
+          "value": "1",
+          "plainText": "小さい 白い かみ",
+          "annotatedText": "小(ちい)さい 白(しろ)い かみ",
+          "html": "<ruby>小<rt>ちい</rt></ruby>さい　<ruby>白<rt>しろ</rt></ruby>い　かみ",
+          "images": []
+        },
+        {
+          "order": "3",
+          "value": "2",
+          "plainText": "大きい 白い かみ",
+          "annotatedText": "大(おお)きい 白(しろ)い かみ",
+          "html": "<ruby>大<rt>おお</rt></ruby>きい　<ruby>白<rt>しろ</rt></ruby>い　かみ",
+          "images": []
+        },
+        {
+          "order": "4",
+          "value": "3",
+          "plainText": "小さい 青い かみ",
+          "annotatedText": "小(ちい)さい 青(あお)い かみ",
+          "html": "<ruby>小<rt>ちい</rt></ruby>さい　<ruby>青<rt>あお</rt></ruby>い　かみ",
+          "images": []
+        }
+      ],
+      "answer": "3",
+      "difficulty": "hard",
+      "listeningScript": "男の 人は このあと どの かみに 名前を かきますか。\n女：ちいさい かみに 名前を かいて ください。\n男：ちいさい かみは もう ぜんぶ つかいました。おおきい あおい かみと おおきい しろい かみが あります。\n女：あおいのは ちずを かきますから、しろいのに かいて ください。\n男の 人は このあと どの かみに 名前を かきますか。",
+      "explanation": "The small sheets are gone, and the blue sheet is reserved for the map.",
+      "errorCauseMap": {
+        "大きい 青い かみ": "listening_task",
+        "小さい 白い かみ": "listening_task",
+        "小さい 青い かみ": "listening_task"
+      },
+      "conceptId": "listening_task",
+      "vocabIds": []
+    },
+    {
+      "id": "gen-n5-t49-075",
+      "order": 75,
+      "title": "Generated Q75 - Comprehension of Key Points",
+      "category": "Comprehension of Key Points",
+      "subsection": {
+        "id": "comprehension-of-key-points",
+        "instruction": {
+          "plainText": "もんだい2では、はじめに 質問を 聞いて ください。それから はなしを 聞いて、もんだいようしの 1から4の なかから、いちばん いい ものを ひとつ 選んで ください。",
+          "html": "もんだい2では、はじめに　<ruby>質問<rt>しつもん</rt></ruby>を　<ruby>聞<rt>き</rt></ruby>いて　ください。それから　はなしを　<ruby>聞<rt>き</rt></ruby>いて、もんだいようしの　1から4の　なかから、いちばん　いい　ものを　ひとつ　<ruby>選<rt>えら</rt></ruby>んで　ください。"
+        }
+      },
+      "passage": null,
+      "audio": null,
+      "question": {
+        "plainText": "1番",
+        "annotatedText": "1番",
+        "html": "1番",
+        "images": []
+      },
+      "choices": [
+        {
+          "order": "1",
+          "value": "0",
+          "plainText": "おにぎりと たまご",
+          "annotatedText": "おにぎりと たまご",
+          "html": "おにぎりと　たまご",
+          "images": []
+        },
+        {
+          "order": "2",
+          "value": "1",
+          "plainText": "やさいと パン",
+          "annotatedText": "やさいと パン",
+          "html": "やさいと　パン",
+          "images": []
+        },
+        {
+          "order": "3",
+          "value": "2",
+          "plainText": "パンと たまご",
+          "annotatedText": "パンと たまご",
+          "html": "パンと　たまご",
+          "images": []
+        },
+        {
+          "order": "4",
+          "value": "3",
+          "plainText": "おにぎりと さかな",
+          "annotatedText": "おにぎりと さかな",
+          "html": "おにぎりと　さかな",
+          "images": []
+        }
+      ],
+      "answer": "1",
+      "difficulty": "easy",
+      "listeningScript": "女の 人が つくった おべんとうには 何が ありますか。\n男：おいしそうですね。\n女：おにぎりと たまごの おべんとうです。\n女の 人が つくった おべんとうには 何が ありますか。",
+      "explanation": "The woman names both foods in the lunchbox.",
+      "errorCauseMap": {
+        "やさいと パン": "listening_detail",
+        "パンと たまご": "listening_detail",
+        "おにぎりと さかな": "listening_detail"
+      },
+      "conceptId": "listening_key_points",
+      "vocabIds": []
+    },
+    {
+      "id": "gen-n5-t49-076",
+      "order": 76,
+      "title": "Generated Q76 - Comprehension of Key Points",
+      "category": "Comprehension of Key Points",
+      "subsection": {
+        "id": "comprehension-of-key-points",
+        "instruction": {
+          "plainText": "もんだい2では、はじめに 質問を 聞いて ください。それから はなしを 聞いて、もんだいようしの 1から4の なかから、いちばん いい ものを ひとつ 選んで ください。",
+          "html": "もんだい2では、はじめに　<ruby>質問<rt>しつもん</rt></ruby>を　<ruby>聞<rt>き</rt></ruby>いて　ください。それから　はなしを　<ruby>聞<rt>き</rt></ruby>いて、もんだいようしの　1から4の　なかから、いちばん　いい　ものを　ひとつ　<ruby>選<rt>えら</rt></ruby>んで　ください。"
+        }
+      },
+      "passage": null,
+      "audio": null,
+      "question": {
+        "plainText": "2番",
+        "annotatedText": "2番",
+        "html": "2番",
+        "images": []
+      },
+      "choices": [
+        {
+          "order": "1",
+          "value": "0",
+          "plainText": "あに",
+          "annotatedText": "あに",
+          "html": "あに",
+          "images": []
+        },
+        {
+          "order": "2",
+          "value": "1",
+          "plainText": "おじ",
+          "annotatedText": "おじ",
+          "html": "おじ",
+          "images": []
+        },
+        {
+          "order": "3",
+          "value": "2",
+          "plainText": "はは",
+          "annotatedText": "はは",
+          "html": "はは",
+          "images": []
+        },
+        {
+          "order": "4",
+          "value": "3",
+          "plainText": "ちち",
+          "annotatedText": "ちち",
+          "html": "ちち",
+          "images": []
+        }
+      ],
+      "answer": "2",
+      "difficulty": "medium",
+      "listeningScript": "男の 人は この てがみを だれに かきましたか。\n女：おとうさんへの てがみですか。\n男：いいえ、ちちには でんわを しました。この てがみは おじに かきました。\n男の 人は この てがみを だれに かきましたか。",
+      "explanation": "The father was called; the letter is for his uncle.",
+      "errorCauseMap": {
+        "あに": "listening_detail",
+        "はは": "listening_detail",
+        "ちち": "listening_detail"
+      },
+      "conceptId": "listening_key_points",
+      "vocabIds": []
+    },
+    {
+      "id": "gen-n5-t49-077",
+      "order": 77,
+      "title": "Generated Q77 - Comprehension of Key Points",
+      "category": "Comprehension of Key Points",
+      "subsection": {
+        "id": "comprehension-of-key-points",
+        "instruction": {
+          "plainText": "もんだい2では、はじめに 質問を 聞いて ください。それから はなしを 聞いて、もんだいようしの 1から4の なかから、いちばん いい ものを ひとつ 選んで ください。",
+          "html": "もんだい2では、はじめに　<ruby>質問<rt>しつもん</rt></ruby>を　<ruby>聞<rt>き</rt></ruby>いて　ください。それから　はなしを　<ruby>聞<rt>き</rt></ruby>いて、もんだいようしの　1から4の　なかから、いちばん　いい　ものを　ひとつ　<ruby>選<rt>えら</rt></ruby>んで　ください。"
+        }
+      },
+      "passage": null,
+      "audio": null,
+      "question": {
+        "plainText": "3番",
+        "annotatedText": "3番",
+        "html": "3番",
+        "images": []
+      },
+      "choices": [
+        {
+          "order": "1",
+          "value": "0",
+          "plainText": "ほんや",
+          "annotatedText": "ほんや",
+          "html": "ほんや",
+          "images": []
+        },
+        {
+          "order": "2",
+          "value": "1",
+          "plainText": "ゆうびんきょく",
+          "annotatedText": "ゆうびんきょく",
+          "html": "ゆうびんきょく",
+          "images": []
+        },
+        {
+          "order": "3",
+          "value": "2",
+          "plainText": "ぎんこう",
+          "annotatedText": "ぎんこう",
+          "html": "ぎんこう",
+          "images": []
+        },
+        {
+          "order": "4",
+          "value": "3",
+          "plainText": "えき",
+          "annotatedText": "えき",
+          "html": "えき",
+          "images": []
+        }
+      ],
+      "answer": "2",
+      "difficulty": "medium",
+      "listeningScript": "女の 人が 今朝 さいしょに 行った ところは どこですか。\n男：けさは はじめに ぎんこうへ いきましたか。\n女：ゆうびんきょくが さきです。それから ぎんこうと ほんやへ いきました。\n女の 人が 今朝 さいしょに 行った ところは どこですか。",
+      "explanation": "The post office was first.",
+      "errorCauseMap": {
+        "ほんや": "listening_detail",
+        "ぎんこう": "listening_detail",
+        "えき": "listening_detail"
+      },
+      "conceptId": "listening_key_points",
+      "vocabIds": []
+    },
+    {
+      "id": "gen-n5-t49-078",
+      "order": 78,
+      "title": "Generated Q78 - Comprehension of Key Points",
+      "category": "Comprehension of Key Points",
+      "subsection": {
+        "id": "comprehension-of-key-points",
+        "instruction": {
+          "plainText": "もんだい2では、はじめに 質問を 聞いて ください。それから はなしを 聞いて、もんだいようしの 1から4の なかから、いちばん いい ものを ひとつ 選んで ください。",
+          "html": "もんだい2では、はじめに　<ruby>質問<rt>しつもん</rt></ruby>を　<ruby>聞<rt>き</rt></ruby>いて　ください。それから　はなしを　<ruby>聞<rt>き</rt></ruby>いて、もんだいようしの　1から4の　なかから、いちばん　いい　ものを　ひとつ　<ruby>選<rt>えら</rt></ruby>んで　ください。"
+        }
+      },
+      "passage": null,
+      "audio": null,
+      "question": {
+        "plainText": "4番",
+        "annotatedText": "4番",
+        "html": "4番",
+        "images": []
+      },
+      "choices": [
+        {
+          "order": "1",
+          "value": "0",
+          "plainText": "9こ",
+          "annotatedText": "9こ",
+          "html": "9こ",
+          "images": []
+        },
+        {
+          "order": "2",
+          "value": "1",
+          "plainText": "1こ",
+          "annotatedText": "1こ",
+          "html": "1こ",
+          "images": []
+        },
+        {
+          "order": "3",
+          "value": "2",
+          "plainText": "4こ",
+          "annotatedText": "4こ",
+          "html": "4こ",
+          "images": []
+        },
+        {
+          "order": "4",
+          "value": "3",
+          "plainText": "5こ",
+          "annotatedText": "5こ",
+          "html": "5こ",
+          "images": []
+        }
+      ],
+      "answer": "1",
+      "difficulty": "hard",
+      "listeningScript": "男の 人は やさいを 何個 かいましたか。\n女：にんじんは いくつ かいましたか。\n男：よっつです。じゃがいもは いつつです。\n男の 人は やさいを 何個 かいましたか。",
+      "explanation": "Four carrots plus five potatoes gives nine vegetables.",
+      "errorCauseMap": {
+        "1こ": "listening_detail",
+        "4こ": "listening_detail",
+        "5こ": "listening_detail"
+      },
+      "conceptId": "listening_key_points",
+      "vocabIds": []
+    },
+    {
+      "id": "gen-n5-t49-079",
+      "order": 79,
+      "title": "Generated Q79 - Comprehension of Key Points",
+      "category": "Comprehension of Key Points",
+      "subsection": {
+        "id": "comprehension-of-key-points",
+        "instruction": {
+          "plainText": "もんだい2では、はじめに 質問を 聞いて ください。それから はなしを 聞いて、もんだいようしの 1から4の なかから、いちばん いい ものを ひとつ 選んで ください。",
+          "html": "もんだい2では、はじめに　<ruby>質問<rt>しつもん</rt></ruby>を　<ruby>聞<rt>き</rt></ruby>いて　ください。それから　はなしを　<ruby>聞<rt>き</rt></ruby>いて、もんだいようしの　1から4の　なかから、いちばん　いい　ものを　ひとつ　<ruby>選<rt>えら</rt></ruby>んで　ください。"
+        }
+      },
+      "passage": null,
+      "audio": null,
+      "question": {
+        "plainText": "5番",
+        "annotatedText": "5番",
+        "html": "5番",
+        "images": []
+      },
+      "choices": [
+        {
+          "order": "1",
+          "value": "0",
+          "plainText": "テニスの しあいを しに",
+          "annotatedText": "テニスの しあいを しに",
+          "html": "テニスの　しあいを　しに",
+          "images": []
+        },
+        {
+          "order": "2",
+          "value": "1",
+          "plainText": "テニスを おしえに",
+          "annotatedText": "テニスを おしえに",
+          "html": "テニスを　おしえに",
+          "images": []
+        },
+        {
+          "order": "3",
+          "value": "2",
+          "plainText": "ぼうしを かいに",
+          "annotatedText": "ぼうしを かいに",
+          "html": "ぼうしを　かいに",
+          "images": []
+        },
+        {
+          "order": "4",
+          "value": "3",
+          "plainText": "ぼうしを さがしに",
+          "annotatedText": "ぼうしを さがしに",
+          "html": "ぼうしを　さがしに",
+          "images": []
+        }
+      ],
+      "answer": "4",
+      "difficulty": "medium",
+      "listeningScript": "女の 人が きたのは どうしてですか。\n男：きょうも テニスですか。\n女：しあいは あしたです。きょうは なくした ぼうしを さがしに きました。\n女の 人が きたのは どうしてですか。",
+      "explanation": "She came to look for the hat.",
+      "errorCauseMap": {
+        "テニスの しあいを しに": "listening_detail",
+        "テニスを おしえに": "listening_detail",
+        "ぼうしを かいに": "listening_detail"
+      },
+      "conceptId": "listening_key_points",
+      "vocabIds": []
+    },
+    {
+      "id": "gen-n5-t49-080",
+      "order": 80,
+      "title": "Generated Q80 - Comprehension of Key Points",
+      "category": "Comprehension of Key Points",
+      "subsection": {
+        "id": "comprehension-of-key-points",
+        "instruction": {
+          "plainText": "もんだい2では、はじめに 質問を 聞いて ください。それから はなしを 聞いて、もんだいようしの 1から4の なかから、いちばん いい ものを ひとつ 選んで ください。",
+          "html": "もんだい2では、はじめに　<ruby>質問<rt>しつもん</rt></ruby>を　<ruby>聞<rt>き</rt></ruby>いて　ください。それから　はなしを　<ruby>聞<rt>き</rt></ruby>いて、もんだいようしの　1から4の　なかから、いちばん　いい　ものを　ひとつ　<ruby>選<rt>えら</rt></ruby>んで　ください。"
+        }
+      },
+      "passage": null,
+      "audio": null,
+      "question": {
+        "plainText": "6番",
+        "annotatedText": "6番",
+        "html": "6番",
+        "images": []
+      },
+      "choices": [
+        {
+          "order": "1",
+          "value": "0",
+          "plainText": "7じ",
+          "annotatedText": "7じ",
+          "html": "7じ",
+          "images": []
+        },
+        {
+          "order": "2",
+          "value": "1",
+          "plainText": "6じ15ふん",
+          "annotatedText": "6じ15ふん",
+          "html": "6じ15ふん",
+          "images": []
+        },
+        {
+          "order": "3",
+          "value": "2",
+          "plainText": "6じ45ふん",
+          "annotatedText": "6じ45ふん",
+          "html": "6じ45ふん",
+          "images": []
+        },
+        {
+          "order": "4",
+          "value": "3",
+          "plainText": "6じはん",
+          "annotatedText": "6じはん",
+          "html": "6じはん",
+          "images": []
+        }
+      ],
+      "answer": "3",
+      "difficulty": "hard",
+      "listeningScript": "電車は 何時に つきましたか。\n女：6じに えきで まちましたか。\n男：はい。でも、でんしゃは よていより 15ふん おそく きました。よていは 6じはんでした。\n電車は 何時に つきましたか。",
+      "explanation": "Fifteen minutes after the scheduled 6:30 arrival is 6:45.",
+      "errorCauseMap": {
+        "7じ": "listening_detail",
+        "6じ15ふん": "listening_detail",
+        "6じはん": "listening_detail"
+      },
+      "conceptId": "listening_key_points",
+      "vocabIds": []
+    },
+    {
+      "id": "gen-n5-t49-081",
+      "order": 81,
+      "title": "Generated Q81 - Verbal Expressions",
+      "category": "Verbal Expressions",
+      "subsection": {
+        "id": "verbal-expressions",
+        "instruction": {
+          "plainText": "もんだい3では、えを みながら 質問を 聞いて ください。→ (やじるし) の ひとは なんと いいますか。1から3の なかから、いちばん いい ものを ひとつ 選んで ください。",
+          "html": "もんだい3では、えを　みながら　<ruby>質問<rt>しつもん</rt></ruby>を　<ruby>聞<rt>き</rt></ruby>いて　ください。→ (やじるし) の　ひとは　なんと　いいますか。1から3の　なかから、いちばん　いい　ものを　ひとつ　<ruby>選<rt>えら</rt></ruby>んで　ください。"
+        }
+      },
+      "passage": null,
+      "audio": null,
+      "question": {
+        "plainText": "1番",
+        "annotatedText": "1番",
+        "html": "1番",
+        "images": []
+      },
+      "choices": [
+        {
+          "order": "1",
+          "value": "0",
+          "plainText": "1",
+          "annotatedText": "1",
+          "html": "1",
+          "images": []
+        },
+        {
+          "order": "2",
+          "value": "1",
+          "plainText": "2",
+          "annotatedText": "2",
+          "html": "2",
+          "images": []
+        },
+        {
+          "order": "3",
+          "value": "2",
+          "plainText": "3",
+          "annotatedText": "3",
+          "html": "3",
+          "images": []
+        }
+      ],
+      "answer": "3",
+      "difficulty": "easy",
+      "listeningScript": "【え】→ 子どもが きのう かりた ノートを 友だちに かえします。ノートは とても やくに たちました。\nナレーター：→の 人は 何と いいますか。\n1. ノートを かして。\n2. ノートを かりても いい？\n3. ノート、ありがとう。",
+      "explanation": "The child thanks the friend while returning the notebook.",
+      "errorCauseMap": {
+        "1": "pragmatic_expression",
+        "2": "pragmatic_expression"
+      },
+      "conceptId": "listening_verbal_expr",
+      "vocabIds": []
+    },
+    {
+      "id": "gen-n5-t49-082",
+      "order": 82,
+      "title": "Generated Q82 - Verbal Expressions",
+      "category": "Verbal Expressions",
+      "subsection": {
+        "id": "verbal-expressions",
+        "instruction": {
+          "plainText": "もんだい3では、えを みながら 質問を 聞いて ください。→ (やじるし) の ひとは なんと いいますか。1から3の なかから、いちばん いい ものを ひとつ 選んで ください。",
+          "html": "もんだい3では、えを　みながら　<ruby>質問<rt>しつもん</rt></ruby>を　<ruby>聞<rt>き</rt></ruby>いて　ください。→ (やじるし) の　ひとは　なんと　いいますか。1から3の　なかから、いちばん　いい　ものを　ひとつ　<ruby>選<rt>えら</rt></ruby>んで　ください。"
+        }
+      },
+      "passage": null,
+      "audio": null,
+      "question": {
+        "plainText": "2番",
+        "annotatedText": "2番",
+        "html": "2番",
+        "images": []
+      },
+      "choices": [
+        {
+          "order": "1",
+          "value": "0",
+          "plainText": "1",
+          "annotatedText": "1",
+          "html": "1",
+          "images": []
+        },
+        {
+          "order": "2",
+          "value": "1",
+          "plainText": "2",
+          "annotatedText": "2",
+          "html": "2",
+          "images": []
+        },
+        {
+          "order": "3",
+          "value": "2",
+          "plainText": "3",
+          "annotatedText": "3",
+          "html": "3",
+          "images": []
+        }
+      ],
+      "answer": "1",
+      "difficulty": "medium",
+      "listeningScript": "【え】→ としょかんで 女の 人が、としょかんの 人に どうやって 本を かりるか ききたいです。\nナレーター：→の 人は 何と いいますか。\n1. どうやって 本を かりますか。\n2. どなたの 本ですか。\n3. どうやって 本を つくりますか。",
+      "explanation": "The question asks for the library's borrowing procedure.",
+      "errorCauseMap": {
+        "2": "pragmatic_expression",
+        "3": "pragmatic_expression"
+      },
+      "conceptId": "listening_verbal_expr",
+      "vocabIds": []
+    },
+    {
+      "id": "gen-n5-t49-083",
+      "order": 83,
+      "title": "Generated Q83 - Verbal Expressions",
+      "category": "Verbal Expressions",
+      "subsection": {
+        "id": "verbal-expressions",
+        "instruction": {
+          "plainText": "もんだい3では、えを みながら 質問を 聞いて ください。→ (やじるし) の ひとは なんと いいますか。1から3の なかから、いちばん いい ものを ひとつ 選んで ください。",
+          "html": "もんだい3では、えを　みながら　<ruby>質問<rt>しつもん</rt></ruby>を　<ruby>聞<rt>き</rt></ruby>いて　ください。→ (やじるし) の　ひとは　なんと　いいますか。1から3の　なかから、いちばん　いい　ものを　ひとつ　<ruby>選<rt>えら</rt></ruby>んで　ください。"
+        }
+      },
+      "passage": null,
+      "audio": null,
+      "question": {
+        "plainText": "3番",
+        "annotatedText": "3番",
+        "html": "3番",
+        "images": []
+      },
+      "choices": [
+        {
+          "order": "1",
+          "value": "0",
+          "plainText": "1",
+          "annotatedText": "1",
+          "html": "1",
+          "images": []
+        },
+        {
+          "order": "2",
+          "value": "1",
+          "plainText": "2",
+          "annotatedText": "2",
+          "html": "2",
+          "images": []
+        },
+        {
+          "order": "3",
+          "value": "2",
+          "plainText": "3",
+          "annotatedText": "3",
+          "html": "3",
+          "images": []
+        }
+      ],
+      "answer": "2",
+      "difficulty": "hard",
+      "listeningScript": "【え】→ 女の 人は かばんが いっぱいです。男の 人に、てにもって いる 本を 少し もって ほしいです。\nナレーター：→の 人は 何と いいますか。\n1. この 本を もっても いいですか。\n2. この 本を もって ください。\n3. この 本を もちましょうか。",
+      "explanation": "She asks the other person to carry the book.",
+      "errorCauseMap": {
+        "1": "pragmatic_expression",
+        "3": "pragmatic_expression"
+      },
+      "conceptId": "listening_verbal_expr",
+      "vocabIds": []
+    },
+    {
+      "id": "gen-n5-t49-084",
+      "order": 84,
+      "title": "Generated Q84 - Verbal Expressions",
+      "category": "Verbal Expressions",
+      "subsection": {
+        "id": "verbal-expressions",
+        "instruction": {
+          "plainText": "もんだい3では、えを みながら 質問を 聞いて ください。→ (やじるし) の ひとは なんと いいますか。1から3の なかから、いちばん いい ものを ひとつ 選んで ください。",
+          "html": "もんだい3では、えを　みながら　<ruby>質問<rt>しつもん</rt></ruby>を　<ruby>聞<rt>き</rt></ruby>いて　ください。→ (やじるし) の　ひとは　なんと　いいますか。1から3の　なかから、いちばん　いい　ものを　ひとつ　<ruby>選<rt>えら</rt></ruby>んで　ください。"
+        }
+      },
+      "passage": null,
+      "audio": null,
+      "question": {
+        "plainText": "4番",
+        "annotatedText": "4番",
+        "html": "4番",
+        "images": []
+      },
+      "choices": [
+        {
+          "order": "1",
+          "value": "0",
+          "plainText": "1",
+          "annotatedText": "1",
+          "html": "1",
+          "images": []
+        },
+        {
+          "order": "2",
+          "value": "1",
+          "plainText": "2",
+          "annotatedText": "2",
+          "html": "2",
+          "images": []
+        },
+        {
+          "order": "3",
+          "value": "2",
+          "plainText": "3",
+          "annotatedText": "3",
+          "html": "3",
+          "images": []
+        }
+      ],
+      "answer": "2",
+      "difficulty": "medium",
+      "listeningScript": "【え】→ 雨の 中、男の 人が 友だちに かさを だして いっしょに 歩こうと します。\nナレーター：→の 人は 何と いいますか。\n1. かさを なくしましたか。\n2. いっしょに この かさに はいりませんか。\n3. かさを もう かえしましたか。",
+      "explanation": "He invites the friend to share his umbrella.",
+      "errorCauseMap": {
+        "1": "pragmatic_expression",
+        "3": "pragmatic_expression"
+      },
+      "conceptId": "listening_verbal_expr",
+      "vocabIds": []
+    },
+    {
+      "id": "gen-n5-t49-085",
+      "order": 85,
+      "title": "Generated Q85 - Verbal Expressions",
+      "category": "Verbal Expressions",
+      "subsection": {
+        "id": "verbal-expressions",
+        "instruction": {
+          "plainText": "もんだい3では、えを みながら 質問を 聞いて ください。→ (やじるし) の ひとは なんと いいますか。1から3の なかから、いちばん いい ものを ひとつ 選んで ください。",
+          "html": "もんだい3では、えを　みながら　<ruby>質問<rt>しつもん</rt></ruby>を　<ruby>聞<rt>き</rt></ruby>いて　ください。→ (やじるし) の　ひとは　なんと　いいますか。1から3の　なかから、いちばん　いい　ものを　ひとつ　<ruby>選<rt>えら</rt></ruby>んで　ください。"
+        }
+      },
+      "passage": null,
+      "audio": null,
+      "question": {
+        "plainText": "5番",
+        "annotatedText": "5番",
+        "html": "5番",
+        "images": []
+      },
+      "choices": [
+        {
+          "order": "1",
+          "value": "0",
+          "plainText": "1",
+          "annotatedText": "1",
+          "html": "1",
+          "images": []
+        },
+        {
+          "order": "2",
+          "value": "1",
+          "plainText": "2",
+          "annotatedText": "2",
+          "html": "2",
+          "images": []
+        },
+        {
+          "order": "3",
+          "value": "2",
+          "plainText": "3",
+          "annotatedText": "3",
+          "html": "3",
+          "images": []
+        }
+      ],
+      "answer": "3",
+      "difficulty": "easy",
+      "listeningScript": "【え】→ 子どもが しごとに でかける お母さんを げんかんで 見おくります。\nナレーター：→の 人は 何と いいますか。\n1. いってきます。\n2. ただいま。\n3. いってらっしゃい。",
+      "explanation": "The child says the farewell for someone leaving home.",
+      "errorCauseMap": {
+        "1": "pragmatic_expression",
+        "2": "pragmatic_expression"
+      },
+      "conceptId": "listening_verbal_expr",
+      "vocabIds": []
+    },
+    {
+      "id": "gen-n5-t49-086",
+      "order": 86,
+      "title": "Generated Q86 - Quick Response",
+      "category": "Quick Response",
+      "subsection": {
+        "id": "quick-response",
+        "instruction": {
+          "plainText": "もんだい4は、えなどが ありません。文を 聞いて、1から3の なかから、いちばん いい ものを ひとつ 選んで ください。",
+          "html": "もんだい4は、えなどが　ありません。<ruby>文<rt>ぶん</rt></ruby>を　<ruby>聞<rt>き</rt></ruby>いて、1から3の　なかから、いちばん　いい　ものを　ひとつ　<ruby>選<rt>えら</rt></ruby>んで　ください。"
+        }
+      },
+      "passage": null,
+      "audio": null,
+      "question": {
+        "plainText": "1番",
+        "annotatedText": "1番",
+        "html": "1番",
+        "images": []
+      },
+      "choices": [
+        {
+          "order": "1",
+          "value": "0",
+          "plainText": "1",
+          "annotatedText": "1",
+          "html": "1",
+          "images": []
+        },
+        {
+          "order": "2",
+          "value": "1",
+          "plainText": "2",
+          "annotatedText": "2",
+          "html": "2",
+          "images": []
+        },
+        {
+          "order": "3",
+          "value": "2",
+          "plainText": "3",
+          "annotatedText": "3",
+          "html": "3",
+          "images": []
+        }
+      ],
+      "answer": "1",
+      "difficulty": "easy",
+      "listeningScript": "女：れいぞうこに ぎゅうにゅうは ありますか。\n1. はい、1ほん あります。\n2. いいえ、れいぞうこです。\n3. はい、ぎゅうにゅうを のみません。",
+      "explanation": "The reply confirms that one bottle is in the refrigerator.",
+      "errorCauseMap": {
+        "2": "quick_response",
+        "3": "quick_response"
+      },
+      "conceptId": "listening_quick_response",
+      "vocabIds": []
+    },
+    {
+      "id": "gen-n5-t49-087",
+      "order": 87,
+      "title": "Generated Q87 - Quick Response",
+      "category": "Quick Response",
+      "subsection": {
+        "id": "quick-response",
+        "instruction": {
+          "plainText": "もんだい4は、えなどが ありません。文を 聞いて、1から3の なかから、いちばん いい ものを ひとつ 選んで ください。",
+          "html": "もんだい4は、えなどが　ありません。<ruby>文<rt>ぶん</rt></ruby>を　<ruby>聞<rt>き</rt></ruby>いて、1から3の　なかから、いちばん　いい　ものを　ひとつ　<ruby>選<rt>えら</rt></ruby>んで　ください。"
+        }
+      },
+      "passage": null,
+      "audio": null,
+      "question": {
+        "plainText": "2番",
+        "annotatedText": "2番",
+        "html": "2番",
+        "images": []
+      },
+      "choices": [
+        {
+          "order": "1",
+          "value": "0",
+          "plainText": "1",
+          "annotatedText": "1",
+          "html": "1",
+          "images": []
+        },
+        {
+          "order": "2",
+          "value": "1",
+          "plainText": "2",
+          "annotatedText": "2",
+          "html": "2",
+          "images": []
+        },
+        {
+          "order": "3",
+          "value": "2",
+          "plainText": "3",
+          "annotatedText": "3",
+          "html": "3",
+          "images": []
+        }
+      ],
+      "answer": "3",
+      "difficulty": "medium",
+      "listeningScript": "男：この メモ、だれが かきましたか。\n1. けさ かきました。\n2. ノートに かきました。\n3. わたしの いもうとが かきました。",
+      "explanation": "The response names the writer.",
+      "errorCauseMap": {
+        "1": "quick_response",
+        "2": "quick_response"
+      },
+      "conceptId": "listening_quick_response",
+      "vocabIds": []
+    },
+    {
+      "id": "gen-n5-t49-088",
+      "order": 88,
+      "title": "Generated Q88 - Quick Response",
+      "category": "Quick Response",
+      "subsection": {
+        "id": "quick-response",
+        "instruction": {
+          "plainText": "もんだい4は、えなどが ありません。文を 聞いて、1から3の なかから、いちばん いい ものを ひとつ 選んで ください。",
+          "html": "もんだい4は、えなどが　ありません。<ruby>文<rt>ぶん</rt></ruby>を　<ruby>聞<rt>き</rt></ruby>いて、1から3の　なかから、いちばん　いい　ものを　ひとつ　<ruby>選<rt>えら</rt></ruby>んで　ください。"
+        }
+      },
+      "passage": null,
+      "audio": null,
+      "question": {
+        "plainText": "3番",
+        "annotatedText": "3番",
+        "html": "3番",
+        "images": []
+      },
+      "choices": [
+        {
+          "order": "1",
+          "value": "0",
+          "plainText": "1",
+          "annotatedText": "1",
+          "html": "1",
+          "images": []
+        },
+        {
+          "order": "2",
+          "value": "1",
+          "plainText": "2",
+          "annotatedText": "2",
+          "html": "2",
+          "images": []
+        },
+        {
+          "order": "3",
+          "value": "2",
+          "plainText": "3",
+          "annotatedText": "3",
+          "html": "3",
+          "images": []
+        }
+      ],
+      "answer": "1",
+      "difficulty": "medium",
+      "listeningScript": "女：いつ まちの びょういんに いきますか。\n1. あしたの あさです。\n2. びょういんまで あるきます。\n3. びょういんの うしろです。",
+      "explanation": "The reply gives a time.",
+      "errorCauseMap": {
+        "2": "quick_response",
+        "3": "quick_response"
+      },
+      "conceptId": "listening_quick_response",
+      "vocabIds": []
+    },
+    {
+      "id": "gen-n5-t49-089",
+      "order": 89,
+      "title": "Generated Q89 - Quick Response",
+      "category": "Quick Response",
+      "subsection": {
+        "id": "quick-response",
+        "instruction": {
+          "plainText": "もんだい4は、えなどが ありません。文を 聞いて、1から3の なかから、いちばん いい ものを ひとつ 選んで ください。",
+          "html": "もんだい4は、えなどが　ありません。<ruby>文<rt>ぶん</rt></ruby>を　<ruby>聞<rt>き</rt></ruby>いて、1から3の　なかから、いちばん　いい　ものを　ひとつ　<ruby>選<rt>えら</rt></ruby>んで　ください。"
+        }
+      },
+      "passage": null,
+      "audio": null,
+      "question": {
+        "plainText": "4番",
+        "annotatedText": "4番",
+        "html": "4番",
+        "images": []
+      },
+      "choices": [
+        {
+          "order": "1",
+          "value": "0",
+          "plainText": "1",
+          "annotatedText": "1",
+          "html": "1",
+          "images": []
+        },
+        {
+          "order": "2",
+          "value": "1",
+          "plainText": "2",
+          "annotatedText": "2",
+          "html": "2",
+          "images": []
+        },
+        {
+          "order": "3",
+          "value": "2",
+          "plainText": "3",
+          "annotatedText": "3",
+          "html": "3",
+          "images": []
+        }
+      ],
+      "answer": "2",
+      "difficulty": "easy",
+      "listeningScript": "男：たまごを もう ひとつ いかがですか。\n1. はい、たまごは いりません。\n2. いいえ、もう けっこうです。\n3. いいえ、もう ひとつ ください。",
+      "explanation": "The reply declines another egg.",
+      "errorCauseMap": {
+        "1": "quick_response",
+        "3": "quick_response"
+      },
+      "conceptId": "listening_quick_response",
+      "vocabIds": []
+    },
+    {
+      "id": "gen-n5-t49-090",
+      "order": 90,
+      "title": "Generated Q90 - Quick Response",
+      "category": "Quick Response",
+      "subsection": {
+        "id": "quick-response",
+        "instruction": {
+          "plainText": "もんだい4は、えなどが ありません。文を 聞いて、1から3の なかから、いちばん いい ものを ひとつ 選んで ください。",
+          "html": "もんだい4は、えなどが　ありません。<ruby>文<rt>ぶん</rt></ruby>を　<ruby>聞<rt>き</rt></ruby>いて、1から3の　なかから、いちばん　いい　ものを　ひとつ　<ruby>選<rt>えら</rt></ruby>んで　ください。"
+        }
+      },
+      "passage": null,
+      "audio": null,
+      "question": {
+        "plainText": "5番",
+        "annotatedText": "5番",
+        "html": "5番",
+        "images": []
+      },
+      "choices": [
+        {
+          "order": "1",
+          "value": "0",
+          "plainText": "1",
+          "annotatedText": "1",
+          "html": "1",
+          "images": []
+        },
+        {
+          "order": "2",
+          "value": "1",
+          "plainText": "2",
+          "annotatedText": "2",
+          "html": "2",
+          "images": []
+        },
+        {
+          "order": "3",
+          "value": "2",
+          "plainText": "3",
+          "annotatedText": "3",
+          "html": "3",
+          "images": []
+        }
+      ],
+      "answer": "3",
+      "difficulty": "medium",
+      "listeningScript": "女：この へやで おおきな こえで はなしても いいですか。\n1. はい、しずかに しました。\n2. いいえ、どんどん はなして ください。\n3. いいえ、しずかに してください。",
+      "explanation": "The speaker refuses permission and asks for quiet.",
+      "errorCauseMap": {
+        "1": "quick_response",
+        "2": "quick_response"
+      },
+      "conceptId": "listening_quick_response",
+      "vocabIds": []
+    },
+    {
+      "id": "gen-n5-t49-091",
+      "order": 91,
+      "title": "Generated Q91 - Quick Response",
+      "category": "Quick Response",
+      "subsection": {
+        "id": "quick-response",
+        "instruction": {
+          "plainText": "もんだい4は、えなどが ありません。文を 聞いて、1から3の なかから、いちばん いい ものを ひとつ 選んで ください。",
+          "html": "もんだい4は、えなどが　ありません。<ruby>文<rt>ぶん</rt></ruby>を　<ruby>聞<rt>き</rt></ruby>いて、1から3の　なかから、いちばん　いい　ものを　ひとつ　<ruby>選<rt>えら</rt></ruby>んで　ください。"
+        }
+      },
+      "passage": null,
+      "audio": null,
+      "question": {
+        "plainText": "6番",
+        "annotatedText": "6番",
+        "html": "6番",
+        "images": []
+      },
+      "choices": [
+        {
+          "order": "1",
+          "value": "0",
+          "plainText": "1",
+          "annotatedText": "1",
+          "html": "1",
+          "images": []
+        },
+        {
+          "order": "2",
+          "value": "1",
+          "plainText": "2",
+          "annotatedText": "2",
+          "html": "2",
+          "images": []
+        },
+        {
+          "order": "3",
+          "value": "2",
+          "plainText": "3",
+          "annotatedText": "3",
+          "html": "3",
+          "images": []
+        }
+      ],
+      "answer": "2",
+      "difficulty": "hard",
+      "listeningScript": "男：もう みんなで しゅっぱつ しましょうか。もう ひとり 来る とき、なんと いいますか。\n1. じゃ、もう だれも きません。\n2. すみません、あと ひとり まちましょう。\n3. はい、すぐ いきましょう。",
+      "explanation": "They should wait for the last person.",
+      "errorCauseMap": {
+        "1": "quick_response",
+        "3": "quick_response"
+      },
+      "conceptId": "listening_quick_response",
+      "vocabIds": []
+    }
+  ]
+}

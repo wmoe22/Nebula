@@ -1,6 +1,6 @@
 import { fireEvent, render, screen, within } from "@testing-library/react";
 import { expect, it, vi } from "vitest";
-import AdminPage from "@/app/admin/page";
+import AdminPage from "@/app/admin/jlpt/page";
 import { I18nProvider } from "@/lib/i18n";
 import type { Lesson, Question, Unit } from "@/lib/types";
 

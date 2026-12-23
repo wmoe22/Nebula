@@ -40,6 +40,9 @@ class AuthController extends Notifier<AuthState> {
   }
 
   AuthState _authenticated(User user, {String? fallbackEmail}) {
+    if (user.isAnonymous || user.id.trim().isEmpty) {
+      return const AuthState.unauthenticated();
+    }
     final metadata = user.userMetadata;
     final names = [
       metadata?['full_name'],
@@ -108,6 +111,30 @@ class AuthController extends Notifier<AuthState> {
       state = state.copyWith(
         isSubmitting: false,
         errorMessage: 'auth_unavailable',
+      );
+    }
+  }
+
+  Future<void> resendConfirmation(String email) async {
+    if (!AppConfig.hasSupabase || state.isSubmitting || email.trim().isEmpty) {
+      return;
+    }
+    state = state.copyWith(isSubmitting: true, clearError: true);
+    try {
+      await Supabase.instance.client.auth.resend(
+        type: OtpType.signup,
+        email: email.trim(),
+      );
+      state = state.copyWith(isSubmitting: false, errorMessage: 'check_email');
+    } on AuthException catch (e) {
+      state = state.copyWith(
+        isSubmitting: false,
+        errorMessage: e.code ?? 'confirmation_failed',
+      );
+    } catch (_) {
+      state = state.copyWith(
+        isSubmitting: false,
+        errorMessage: 'confirmation_failed',
       );
     }
   }

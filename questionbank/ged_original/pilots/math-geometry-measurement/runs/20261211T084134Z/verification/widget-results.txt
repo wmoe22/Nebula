@@ -1,0 +1,24 @@
+00:00 +0: loading /tmp/ged-percent-flutter.Dsv1tX/test/ged_pilot_phone_test.dart
+00:00 +0: GM1 at 320 logical pixels
+GM1 production practice path passed (choice)
+00:01 +1: GM2 at 320 logical pixels
+GM2 scoring "30" → correct
+GM2 scoring "30 feet" → correct
+GM2 scoring "30 ft" → correct
+GM2 scoring "30.0" → correct
+GM2 scoring "31" → incorrect
+GM2 production practice path passed (short)
+00:02 +2: GM3 at 320 logical pixels
+GM3 production practice path passed (choice)
+00:02 +3: GM4 at 320 logical pixels
+GM4 scoring "0.12" → correct
+GM4 scoring ".12" → correct
+GM4 scoring "0.12 cubic meters" → correct
+GM4 scoring "0.120" → correct
+GM4 scoring "1.12" → incorrect
+GM4 production practice path passed (short)
+00:03 +4: GM5 at 320 logical pixels
+GM5 production practice path passed (choice)
+00:03 +5: GM6 at 320 logical pixels
+GM6 production practice path passed (choice)
+00:04 +6: All tests passed!

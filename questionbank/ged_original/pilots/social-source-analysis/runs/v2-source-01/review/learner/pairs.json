@@ -1,0 +1,134 @@
+{
+  "1A": {
+    "prompt": "A historian wants to know whether packing and labeling followed the same timekeeping practice in the first week of March. Which source is more useful, and why?",
+    "passage": "Source A · Cannery worker Ida Venn’s letter to her sister · March 7, 1912 (fictional)\nA new rule took effect March 1. Foremen are to write down when we begin setting up. In packing this week, I signed in before I stacked the trays. When I filled in over in labeling, the foreman waited until we had set out the jars.\n\nSource B · Cannery inspector’s report to the owners · June 18, 1912 (fictional)\nI visited all four departments this month. Every foreman, including those in packing and labeling, now records each worker’s start time before setup.",
+    "format": "choice",
+    "choices": [
+      "Source A, because the rule’s start date establishes when both departments began to follow it.",
+      "Source B, because visiting all four departments gives a wider view of the cannery.",
+      "Source B, because the consistency the inspector observed shows how the rule was applied in its first week.",
+      "Source A, because the worker describes what happened in both departments during that week."
+    ]
+  },
+  "1B": {
+    "prompt": "A historian wants to compare which counties’ newspapers announced the hearing and how far in advance. Which source offers better evidence for that comparison?",
+    "passage": "Source A (fictional). On May 4, 1936, the editor of the Brindle County Gazette wrote in her work diary that she had printed a notice about a reservoir hearing in that day’s issue. She copied the notice into her diary, including the date and place of the hearing.\n\nSource B (fictional). In 1974, a librarian writing a history of the reservoir looked through surviving May 1936 newspapers from five counties. The librarian listed the counties where she found notices announcing the hearing and recorded each issue’s date.",
+    "format": "choice",
+    "choices": [
+      "Source A, because it gives an editor’s firsthand account of the notice and includes the hearing date.",
+      "Source B, because the number of notices shows how widely residents knew about the hearing.",
+      "Source A, because the text of the notice shows which county newspapers received it.",
+      "Source B, because it records which counties ran notices and the issue dates of those notices."
+    ]
+  },
+  "2A": {
+    "prompt": "Which detail best supports the inference that the clerk used the delivery to verify what the exchange owed?",
+    "passage": "Elm Reach Produce Exchange · Shipping clerk’s daily ledger · August 19, 1931 (fictional)\n\nThe delivery truck arrived just after dawn. I wrote the weight of each crate in the ledger. Before the driver left, I checked the crate weights against the amounts the farms had billed. I filed the signed receipt with the day’s mail.",
+    "format": "choice",
+    "choices": [
+      "The truck arrived just after dawn.",
+      "The clerk wrote each crate’s weight in the ledger.",
+      "The clerk filed the signed receipt with the mail.",
+      "The clerk compared crate weights with the farms’ bills."
+    ]
+  },
+  "2B": {
+    "prompt": "Which detail best supports the inference that the noon meeting time was hard for some members to attend because of work?",
+    "passage": "Minutes of the North Quay Tenants’ Association, May 1971 (fictional).\n\nThe association moved its monthly meeting from noon to 7 p.m. It still meets in the same hall. Four members who had missed the last noon meeting said they could now attend after work. The secretary will continue sending reminders by mail.",
+    "format": "choice",
+    "choices": [
+      "The association kept meeting in the same hall.",
+      "The secretary planned to keep mailing reminders.",
+      "The association chose 7 p.m. as its meeting time.",
+      "Four members who missed the noon meeting said they could now attend after work."
+    ]
+  },
+  "3A": {
+    "prompt": "Whom is the handbill primarily trying to persuade?",
+    "passage": "Handbill from the Wrenford Parking Committee, June 1961 (fictional).\n\nYou see it every afternoon from behind your counter. People circle the block and give up before they can come inside. Under our plan, meters would limit a stay to one hour, so more shoppers could find a space. Put the enclosed card in your front window to show your support.",
+    "format": "choice",
+    "choices": [
+      "People who operate shops on the block",
+      "People who drive to the block to shop",
+      "People who live in homes on the block",
+      "People who enforce parking rules on the block"
+    ]
+  },
+  "3B": {
+    "prompt": "Which statement best describes the editorial writer’s position on the footbridge proposal?",
+    "passage": "The Oakmarsh Weekly · Newspaper editorial · June 2, 1916 (fictional)\n\nThe new footbridge would save mill workers a long walk. Yet the plan calls for a toll at each crossing, paid even by those who cross twice a day. The council maintains roads with public funds, and no one pays to bring a wagon into town. Surely it can find a way for pedestrians to cross this river on the same terms.",
+    "format": "choice",
+    "choices": [
+      "The writer favors a bridge that pedestrians can cross without a toll.",
+      "The writer prefers that the council improve roads before building a bridge.",
+      "The writer accepts a toll because the bridge will shorten workers’ trips.",
+      "The writer wants the council to exempt mill workers from the toll and charge other pedestrians."
+    ]
+  },
+  "4A": {
+    "prompt": "What is the committee’s main purpose in writing the letter?",
+    "passage": "Letter from the Millcross Footpath Committee to the town council, October 1952 (fictional).\n\nThe footpath to the rail station has been open for two years. We ask the council to pay for lamps along the path. By the time the last train arrives, the path is dark.",
+    "format": "choice",
+    "choices": [
+      "To inform the council when the last train arrives",
+      "To persuade the council to fund lighting on the path",
+      "To ask the council to keep the path open longer",
+      "To report how long the path has been open"
+    ]
+  },
+  "4B": {
+    "prompt": "What is the main purpose of the notice?",
+    "passage": "Marrowick Transit Office · Market shuttle notice · October 8, 1974 (fictional)\n\nStarting Monday, the market shuttle will stop beside the post office while Market Square is being resurfaced. Please use the temporary stop until the square reopens. The shuttle will keep its usual schedule.",
+    "format": "choice",
+    "choices": [
+      "To explain why the shuttle schedule is changing",
+      "To tell passengers where to board during the work",
+      "To invite residents to comment on the resurfacing",
+      "To encourage passengers to use the post office"
+    ]
+  },
+  "5A": {
+    "prompt": "Which detail best supports the inference that the trial reached people who had not been using the reading room during regular hours?",
+    "passage": "Garnett Street Library · Board meeting minutes · May 28, 1937 (fictional)\n\nDuring a trial last month, the library kept its reading room open on Tuesday evenings. Fewer books were checked out on Tuesday evenings than on Saturday mornings. Most people who signed in on Tuesday evenings had no daytime entries in the previous three months’ sign-in records. The board approved another month of evening hours.",
+    "format": "choice",
+    "choices": [
+      "The room opened on Tuesday evenings during the trial.",
+      "Fewer books were checked out on Tuesday evenings than on Saturday mornings.",
+      "Most Tuesday evening visitors had no daytime sign-ins in the previous three months.",
+      "The board approved another month of evening hours."
+    ]
+  },
+  "5B": {
+    "prompt": "Which detail best supports the inference that East Bank riders will have shorter gaps between buses to the market on Saturdays?",
+    "passage": "Hawthorn Transit Board service bulletin to riders, July 1976 (fictional).\n\nEast Bank buses to the market previously ran once an hour. Starting this week, they will leave every 30 minutes on Saturdays. The Saturday route will also make a new stop at Dock Street. On Sundays, East Bank buses to the market will start an hour earlier. West Bank buses to the market will run every 30 minutes on weekdays.",
+    "format": "choice",
+    "choices": [
+      "On Saturdays, East Bank buses to the market will add a stop at Dock Street.",
+      "On weekdays, West Bank buses to the market will run every 30 minutes.",
+      "On Saturdays, East Bank buses to the market will leave every 30 minutes.",
+      "On Sundays, East Bank buses to the market will start an hour earlier."
+    ]
+  },
+  "6A": {
+    "prompt": "Which claim about the proposal can a historian support with this letter?",
+    "passage": "Excerpt from a letter by the Larch Point library director to the library board, March 1948 (fictional). The board was scheduled to vote on the proposal in April.\n\nUnder my plan, the reading room will stay open until nine on Thursdays. I expect the extra hours to draw people who work during the day. The additional cost should be small because a clerk is already on duty to sort returns.",
+    "format": "choice",
+    "choices": [
+      "The board approved the plan to keep the clerk on duty.",
+      "The director expected people with daytime jobs to use the later hours.",
+      "People with daytime jobs began using the reading room on Thursday evenings.",
+      "The clerk reported that extending the hours had cost the library very little."
+    ]
+  },
+  "6B": {
+    "prompt": "Which claim can a historian support with this report, given who wrote it and when?",
+    "passage": "Bell Orchard Rail Depot · Manager’s report to the depot owners · June 3, 1912 (fictional)\n\nA new goods platform is scheduled to open July 1. Wagons now line up at the passenger entrance because that is the only unloading point. The extra platform should let wagons unload without blocking the entrance.",
+    "format": "choice",
+    "choices": [
+      "Wagon drivers expected they would have shorter waits when the new platform opened.",
+      "The manager expected that wagons could unload without blocking the passenger entrance.",
+      "The manager confirmed that the new platform kept the entrance clear once it opened.",
+      "The owners chose to build the platform because wagons were delaying passenger trains."
+    ]
+  }
+}

@@ -1,0 +1,176 @@
+[
+  {
+    "id": "ged.languagearts.editing-and-revision-winter-coat-drop-off",
+    "subject": "languageArts",
+    "skill": "editing-and-revision",
+    "variantGroup": "editing-and-revision-winter-coat-drop-off",
+    "passageGroup": "editing-and-revision-winter-coat-drop-off-passage",
+    "passage": "At the present time, we currently accept used winter coats on weekday mornings.",
+    "figure": null,
+    "difficulty": "easy",
+    "format": "choice",
+    "expectedSeconds": 60,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "GPT-6.2 Sol medium (editing-and-revision pilot)",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "Which revision removes the repetition and keeps all the information in the drop-off notice?",
+    "choices": [
+      "We accept winter coats every morning.",
+      "We currently accept used winter coats on weekday mornings.",
+      "We will begin accepting used winter coats on weekday mornings.",
+      "On weekday mornings we currently accept used winter coats at this time."
+    ],
+    "solution": {
+      "answer": "We currently accept used winter coats on weekday mornings.",
+      "explanation": "“At the present time” repeats “currently.” Choice B removes one time phrase while keeping the current policy, the kind of coats, and the weekday-morning hours."
+    }
+  },
+  {
+    "id": "ged.languagearts.editing-and-revision-garden-east-gate-transition",
+    "subject": "languageArts",
+    "skill": "editing-and-revision",
+    "variantGroup": "editing-and-revision-garden-east-gate-transition",
+    "passageGroup": null,
+    "passage": null,
+    "figure": null,
+    "difficulty": "easy",
+    "format": "dropdown",
+    "expectedSeconds": 60,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "GPT-6.2 Sol medium (editing-and-revision pilot)",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "Choose the transition that best connects the sentences in this visitor notice.\n\nThe garden crew will close the east gate while unloading equipment Thursday morning. [blank], please enter by the west gate that morning.",
+    "choices": [
+      "For example",
+      "Similarly",
+      "In contrast",
+      "As a result"
+    ],
+    "solution": {
+      "answer": "As a result",
+      "explanation": "The request follows from the temporary closure. The complete second sentence begins “As a result, please enter by the west gate that morning.”"
+    }
+  },
+  {
+    "id": "ged.languagearts.editing-and-revision-room-plan-pronoun-clarity",
+    "subject": "languageArts",
+    "skill": "editing-and-revision",
+    "variantGroup": "editing-and-revision-room-plan-pronoun-clarity",
+    "passageGroup": "editing-and-revision-room-plan-pronoun-clarity-passage",
+    "passage": "Layla checks the room numbers against the building directory. When she finds a change, Iris updates the plan and sends it back for a final check. Today Iris sent Layla the revised plan after she updated the room numbers.",
+    "figure": null,
+    "difficulty": "medium",
+    "format": "choice",
+    "expectedSeconds": 90,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "GPT-6.2 Sol medium (editing-and-revision pilot)",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "Which revision of the final sentence makes clear who updated the numbers while keeping the order of events?",
+    "choices": [
+      "After Iris updated the room numbers, she sent the revised plan to Layla.",
+      "After Layla updated the room numbers, Iris sent her the revised plan.",
+      "Before Iris updated the room numbers, she sent the revised plan to Layla.",
+      "After Iris updated the room numbers, Layla sent her the revised plan."
+    ],
+    "solution": {
+      "answer": "After Iris updated the room numbers, she sent the revised plan to Layla.",
+      "explanation": "The second sentence establishes that Iris updates the plan and returns it to Layla. Choice A identifies Iris as the person who updated the numbers and keeps that action before sending the plan."
+    }
+  },
+  {
+    "id": "ged.languagearts.editing-and-revision-display-area-sentence-order",
+    "subject": "languageArts",
+    "skill": "editing-and-revision",
+    "variantGroup": "editing-and-revision-display-area-sentence-order",
+    "passageGroup": "editing-and-revision-display-area-sentence-order-passage",
+    "passage": "(1) The arts center handles two types of event requests. (2) Routine requests go through an online form. (3) Requests to hang work on the walls require a walk-through with a coordinator. (4) The coordinator uses these photographs to choose a space that can support the work. (5) Once a space is chosen, the coordinator sends the schedule to the applicant.",
+    "figure": null,
+    "difficulty": "medium",
+    "format": "choice",
+    "expectedSeconds": 90,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "GPT-6.2 Sol medium (editing-and-revision pilot)",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "Where should the writer insert this sentence so its reference is clear and the steps are in order?\n\nDuring that visit, the coordinator photographs each proposed display area.",
+    "choices": [
+      "After sentence 1",
+      "After sentence 2",
+      "After sentence 3",
+      "After sentence 4"
+    ],
+    "solution": {
+      "answer": "After sentence 3",
+      "explanation": "Sentence 3 introduces the walk-through, which gives “that visit” a clear reference. The inserted sentence introduces the photographs before sentence 4 describes their use."
+    }
+  },
+  {
+    "id": "ged.languagearts.editing-and-revision-food-pantry-first-shift-guide",
+    "subject": "languageArts",
+    "skill": "editing-and-revision",
+    "variantGroup": "editing-and-revision-food-pantry-first-shift-guide",
+    "passageGroup": "editing-and-revision-food-pantry-first-shift-guide-passage",
+    "passage": "Orientation draft for new pantry volunteers: Check the seal and the date on every donated meal tray. Trays that pass both checks go into cold storage. The sorting station has a blue bin marked “Hold” and a clipboard for recording why a tray was set aside.",
+    "figure": null,
+    "difficulty": "medium",
+    "format": "choice",
+    "expectedSeconds": 90,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "GPT-6.2 Sol medium (editing-and-revision pilot)",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "The supervisor wants the guide to tell new volunteers what to do when a tray’s seal is torn, even if the date is still good. Which sentence should the writer add for that purpose?",
+    "choices": [
+      "If the seal is torn, put the tray in the hold bin and record the torn seal on the clipboard.",
+      "If the seal is torn but the date is still good, record the tear and move the tray to cold storage.",
+      "If the seal is torn, put the tray in the hold bin and record the use-by date on the clipboard.",
+      "If the seal is torn, ask the supervisor at the end of the shift whether to set the tray aside."
+    ],
+    "solution": {
+      "answer": "If the seal is torn, put the tray in the hold bin and record the torn seal on the clipboard.",
+      "explanation": "Choice A tells volunteers where to put the tray and what reason to record. B ignores the requirement to pass both checks before cold storage. C records the date instead of the reason for setting the tray aside. D leaves the immediate handling step unresolved."
+    }
+  },
+  {
+    "id": "ged.languagearts.editing-and-revision-pickup-instructions-dual-audience",
+    "subject": "languageArts",
+    "skill": "editing-and-revision",
+    "variantGroup": "editing-and-revision-pickup-instructions-dual-audience",
+    "passageGroup": "editing-and-revision-pickup-instructions-dual-audience-passage",
+    "passage": "Original note: Counter customers should bring a pickup code. For curbside pickup, send your plate number when you arrive. All orders must be claimed by 6 p.m. Friday.\n\nRevision A: Claim your order by 6 p.m. Friday. If you plan to use the counter, bring your pickup code. For curbside pickup, send your plate number before you leave home.\n\nRevision B: Claim your order by 6 p.m. Friday. At the counter, show your pickup code. For curbside pickup, send your plate number when you arrive.",
+    "figure": null,
+    "difficulty": "hard",
+    "format": "choice",
+    "expectedSeconds": 120,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "GPT-6.2 Sol medium (editing-and-revision pilot)",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "The notice should lead with the deadline everyone shares. It must also keep what each group needs to provide and when. Which choice best evaluates the revisions against both goals?",
+    "choices": [
+      "Revision A. It leads with the deadline and makes the curbside step more useful by asking for the plate number earlier.",
+      "Revision A. It leads with the deadline and keeps the two instructions distinct, so their timing matches the original.",
+      "Revision B. It repeats the original order of the instructions, which keeps customers from confusing the two pickup methods.",
+      "Revision B. It leads with the deadline, keeps the code with counter pickup, and keeps the plate message tied to arrival."
+    ],
+    "solution": {
+      "answer": "Revision B. It leads with the deadline, keeps the code with counter pickup, and keeps the plate message tied to arrival.",
+      "explanation": "Both revisions move the deadline to the first sentence and give separate instructions. Revision A moves the curbside message from arrival to before the customer leaves home. Revision B retains that timing and the code requirement for counter pickup."
+    }
+  }
+]

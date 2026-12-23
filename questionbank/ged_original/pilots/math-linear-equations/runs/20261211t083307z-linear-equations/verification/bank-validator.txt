@@ -1,0 +1,22 @@
+subject / skill: approved items | distinct scenarios | reserved items | drafts
+math / unit-rates: 0 | 0 | 0 | 0
+math / percent-change: 0 | 0 | 0 | 0
+math / number-operations: 0 | 0 | 0 | 0
+math / algebraic-expressions: 0 | 0 | 0 | 0
+math / linear-equations: 0 | 0 | 0 | 6
+math / graphs-and-functions: 0 | 0 | 0 | 0
+math / geometry-measurement: 0 | 0 | 0 | 0
+math / data-and-probability: 0 | 0 | 0 | 0
+languageArts / reading-evidence: 0 | 0 | 0 | 0
+languageArts / compare-arguments: 0 | 0 | 0 | 0
+languageArts / grammar-and-usage: 0 | 0 | 0 | 0
+languageArts / editing-and-revision: 0 | 0 | 0 | 0
+languageArts / extended-response: 0 | 0 | 0 | 0
+science / experimental-design: 0 | 0 | 0 | 0
+science / interpret-data: 0 | 0 | 0 | 0
+science / scientific-evidence: 0 | 0 | 0 | 0
+science / quantitative-reasoning: 0 | 0 | 0 | 0
+socialStudies / source-analysis: 0 | 0 | 0 | 0
+socialStudies / historical-arguments: 0 | 0 | 0 | 0
+socialStudies / civic-evidence: 0 | 0 | 0 | 0
+socialStudies / interpret-data: 0 | 0 | 0 | 0

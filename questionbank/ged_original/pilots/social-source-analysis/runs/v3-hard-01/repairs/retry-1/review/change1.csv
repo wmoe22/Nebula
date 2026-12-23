@@ -1,0 +1,3 @@
+label,answer,difficulty,reason
+Q1,B,medium,"Record 1 counts actual departures through September 30, before the target week of October 1–7. Record 2 covers October 1–7 and counts completed trips from both terminals, but its time categories are based on booked departures, so it cannot establish how many trips actually left after 8 p.m."
+Q2,B,medium,"Record 1 gives the North Ward household total and counts each household that spent a flood night away once. Record 2 has one card per North Ward household, so subtracting the number at home on all three nights from the total cards gives the number away at least one night. Dividing either count by its household total gives the share."

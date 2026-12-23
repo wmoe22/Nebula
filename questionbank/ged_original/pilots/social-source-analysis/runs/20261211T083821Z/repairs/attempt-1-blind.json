@@ -1,0 +1,19 @@
+{
+  "reviewer": "Root Codex coordinator, independent of the repair author",
+  "scope": "Revised learner packet only.",
+  "locked_at_utc": "2026-12-11T08:46:57+00:00",
+  "solves": [
+    {
+      "slot": "SA4",
+      "response": "More than half of the evening visitors had no sign-ins in the prior daytime records.",
+      "difficulty": "medium",
+      "calculation": "Compare the scope of the true details. First-time comments directly support some new readers and scheduling comments show preference. The sign-in match covers a majority of the evening group and directly tests whether they were seen during daytime hours."
+    },
+    {
+      "slot": "SA6",
+      "response": "The letter, because it describes when each crew signed in, even though the clerk observed only two days.",
+      "difficulty": "hard",
+      "calculation": "The issue is implementation timing in two crews, not whether a rule existed. The letter compares time of sign-in relative to setup in both, with a two-day limitation. The full-week summaries have wider scope but no specific account of timing, and totals cannot independently reveal it."
+    }
+  ]
+}

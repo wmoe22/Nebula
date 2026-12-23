@@ -1,0 +1,74 @@
+{
+  "notes": {
+    "C1": {
+      "fails": [
+        "answerDesign"
+      ],
+      "causes": [
+        "diagnostic-options"
+      ],
+      "finding": "Correct division and parallel money choices. Two wrong choices depend on handling the same remainder, and $5.00 relies on rounding to an unstated whole-dollar precision. Replace the weak alternatives with separate rate mistakes."
+    },
+    "C2": {
+      "finding": "Clear equal allocation, whole-number input and worked seeds-per-tray result."
+    },
+    "C3": {
+      "finding": "Correct row selection and rate. Wrong-row, mixed-row and pooled-rate choices calculate as documented. Labeled text rows remain readable."
+    },
+    "C4": {
+      "finding": "Sample volume and filled tube count are clearly distinguished from capacity and unused tubes."
+    },
+    "P1": {
+      "fails": [
+        "answerDesign"
+      ],
+      "causes": [
+        "diagnostic-options"
+      ],
+      "finding": "The already-normalized comparison is solvable by picking 3.6. Two distractors merely attach a number in the stem to the other kiln. Neither tests rate normalization or what makes the comparison valid."
+    },
+    "P2": {
+      "finding": "The hour-to-minute conversion reverses the raw-number ranking. The 60 ft/hr difference and 353 unit mismatch are credible error paths."
+    },
+    "P3": {
+      "finding": "Converting feet to yards changes the numerical rate. The numeric part of each choice requires evaluating the rate even though the lower total price is on the winning roll."
+    },
+    "P4": {
+      "finding": "Whole bags, fixed fees and the purchased-weight denominator are explicit. Rates and rounding check out."
+    },
+    "I1": {
+      "finding": "Distinct reciprocal, incremental-only and full-rate-plus-base interpretations."
+    },
+    "I2": {
+      "finding": "Figure and text match, including non-unit time increments. Units and solution clear. Simple integer scaling lowers the demand relative to the anchor."
+    },
+    "I3": {
+      "finding": "Nonzero baseline requires changes across rows. Unit order, signs and decimal entry are clear."
+    },
+    "I4": {
+      "finding": "Initial amount and negative slope are visible. Text supplies exact points without interpreting them. Uniform two-ride steps and the displayed intercept simplify the graph math."
+    }
+  },
+  "pairs": {
+    "C1": [
+      "CCWS",
+      "The exact one-division task and clarity match. The baseline uses two remainder handling variants and an unrequested whole-dollar rounding distractor. Anchor choices follow three distinct operations (+, −, ×). The generated explanation explicitly names numerator and denominator."
+    ],
+    "C2": [
+      "CCSC",
+      "One equal-group division with a clear written response. The draft includes an explicit whole-number direction and a checked set of numeric equivalents. Both explanations show the same division logic."
+    ],
+    "C3": [
+      "SCSC",
+      "Both require table selection. Draft supplies no operation hint and distractors target demonstrable mixed-row, wrong-row and pooled-data readings. Explanations identify the relevant row and show division."
+    ],
+    "I2": [
+      "WCCC",
+      "Uniform two-hour intervals and small whole numbers make the rate 6 ÷ 2 immediately available at every step. The anchor requires 73 ÷ 4 from plotted points and more discriminating decimal answers. Both graphs and keys are usable."
+    ],
+    "I4": [
+      "WCCS",
+      "The plotted intercept and repeated $5 change per two rides supply a simpler route than the anchor’s unplotted intercept and uneven intervals with decimal total hours. The signed-rate explanation explicitly computes both changes."
+    ]
+  }
+}

@@ -1,0 +1,174 @@
+[
+  {
+    "id": "ged.math.linear-equations-seed-library-labels",
+    "subject": "math",
+    "skill": "linear-equations",
+    "variantGroup": "linear-equations-seed-library-labels",
+    "passageGroup": null,
+    "passage": null,
+    "figure": null,
+    "difficulty": "easy",
+    "format": "choice",
+    "expectedSeconds": 60,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "Codex GPT-6 author (linear-equations pilot)",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "A seed library has 26 labels ready to use. Each sheet it prints adds 8 more labels. Let s be the number of sheets printed and L be the total number of labels available. Which equation relates L to s?",
+    "choices": [
+      "L = 8s",
+      "L = 26s + 8",
+      "L = 26 + 8 + s",
+      "L = 26 + 8s"
+    ],
+    "solution": {
+      "answer": "L = 26 + 8s",
+      "explanation": "The library starts with 26 labels. Printing s sheets adds 8s labels, so the total is L = 26 + 8s. For example, printing one sheet brings the total to 34 labels."
+    }
+  },
+  {
+    "id": "ged.math.linear-equations-negative-quotient",
+    "subject": "math",
+    "skill": "linear-equations",
+    "variantGroup": "linear-equations-negative-quotient",
+    "passageGroup": null,
+    "passage": null,
+    "figure": null,
+    "difficulty": "easy",
+    "format": "short",
+    "expectedSeconds": 60,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "Codex GPT-6 author (linear-equations pilot)",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "Solve for x.\n\nx/4 = -3.5\n\nEnter only the number.",
+    "choices": [],
+    "solution": {
+      "answer": "-14",
+      "accepted": [
+        "-14",
+        "-14.0"
+      ],
+      "explanation": "Multiply both sides by 4 to undo division by 4. This gives x = 4 × (-3.5) = -14. Substituting gives -14/4 = -3.5."
+    }
+  },
+  {
+    "id": "ged.math.linear-equations-theater-cart-load",
+    "subject": "math",
+    "skill": "linear-equations",
+    "variantGroup": "linear-equations-theater-cart-load",
+    "passageGroup": null,
+    "passage": null,
+    "figure": null,
+    "difficulty": "medium",
+    "format": "choice",
+    "expectedSeconds": 90,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "Codex GPT-6 author (linear-equations pilot)",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "A theater cart can hold at most 180 pounds of cargo. Props weighing 36 pounds are already on the cart. Each carton to be added weighs 12 pounds. Let c be the number of cartons added. Which inequality shows how many cartons can be added without exceeding the cargo limit?",
+    "choices": [
+      "36 + 12c ≤ 180",
+      "36 + 12c ≥ 180",
+      "36 + 12c < 180",
+      "12c ≤ 180"
+    ],
+    "solution": {
+      "answer": "36 + 12c ≤ 180",
+      "explanation": "The total cargo weight is 36 + 12c pounds. The phrase “at most 180 pounds” allows any total up to and including 180, so 36 + 12c ≤ 180. For example, 12 cartons bring the total to exactly 180 pounds, while 13 cartons bring it to 192 pounds."
+    }
+  },
+  {
+    "id": "ged.math.linear-equations-distributed-equation",
+    "subject": "math",
+    "skill": "linear-equations",
+    "variantGroup": "linear-equations-distributed-equation",
+    "passageGroup": null,
+    "passage": null,
+    "figure": null,
+    "difficulty": "medium",
+    "format": "short",
+    "expectedSeconds": 90,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "Codex GPT-6 author (linear-equations pilot)",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "Solve for x.\n\n4(2x - 3) = 4x + 2\n\nEnter your answer as a decimal.",
+    "choices": [],
+    "solution": {
+      "answer": "3.5",
+      "accepted": [
+        "3.5",
+        "3.50"
+      ],
+      "explanation": "Distribute 4 to get 8x - 12 = 4x + 2. Subtract 4x from both sides and add 12 to get 4x = 14. Divide by 4 to get x = 3.5. At x = 3.5, each side of the original equation equals 16."
+    }
+  },
+  {
+    "id": "ged.math.linear-equations-booth-recording-time",
+    "subject": "math",
+    "skill": "linear-equations",
+    "variantGroup": "linear-equations-booth-recording-time",
+    "passageGroup": null,
+    "passage": null,
+    "figure": null,
+    "difficulty": "medium",
+    "format": "choice",
+    "expectedSeconds": 90,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "Codex GPT-6 author (linear-equations pilot)",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "A music club has 97 minutes in a recording booth. Setup takes 18 minutes, and recording each song takes 7 minutes. If the club records as many complete songs as possible, how many songs can it record and how much booth time will remain?",
+    "choices": [
+      "11 songs with 5 minutes left",
+      "11 songs with 2 minutes left",
+      "12 songs with no time left",
+      "13 songs with 6 minutes left"
+    ],
+    "solution": {
+      "answer": "11 songs with 2 minutes left",
+      "explanation": "After setup, the club has 97 - 18 = 79 minutes to record. Eleven songs take 77 minutes, leaving 2 minutes. A twelfth song would take 7 more minutes, so the remaining time cannot fit another complete song."
+    }
+  },
+  {
+    "id": "ged.math.linear-equations-scanner-warm-up",
+    "subject": "math",
+    "skill": "linear-equations",
+    "variantGroup": "linear-equations-scanner-warm-up",
+    "passageGroup": null,
+    "passage": null,
+    "figure": null,
+    "difficulty": "hard",
+    "format": "choice",
+    "expectedSeconds": 120,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "Codex GPT-6 author (linear-equations pilot)",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "Two scanners start warming up at the same time. Scanner A warms up for 8 minutes, then scans 6 pages per minute. Scanner B warms up for 2 minutes, then scans 4 pages per minute. Neither scans during warm-up.\n\nA technician compares the page counts at the end of each whole minute. At which minute will Scanner A first have scanned at least 5 more pages than Scanner B?",
+    "choices": [
+      "Minute 21",
+      "Minute 22",
+      "Minute 23",
+      "Minute 27"
+    ],
+    "solution": {
+      "answer": "Minute 23",
+      "explanation": "Before minute 8, Scanner A has scanned no pages and cannot be ahead. At elapsed minute t, for t ≥ 8, A has scanned 6(t - 8) pages and B has scanned 4(t - 2) pages. The difference is 2t - 40 pages. For A to be at least 5 pages ahead, 2t - 40 ≥ 5, so t ≥ 22.5. The first whole-minute check is minute 23. A leads by 4 pages at minute 22 and by 6 pages at minute 23."
+    }
+  }
+]

@@ -1,0 +1,59 @@
+[
+  {
+    "id": "ged.math.maintenance-response-frequency-median",
+    "subject": "math",
+    "skill": "data-and-probability",
+    "variantGroup": "maintenance-response-frequency-median",
+    "passageGroup": "maintenance-response-frequency-median",
+    "passage": "1 day: 3 requests\n2 days: 2 requests\n3 days: 1 request\n4 days: 2 requests\n5 days: 1 request",
+    "figure": null,
+    "difficulty": "medium",
+    "format": "short",
+    "expectedSeconds": 90,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "codex-coordinator-data",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "The table shows repair times for nine maintenance requests. What is the median repair time? Enter the exact number of days.",
+    "choices": [],
+    "solution": {
+      "answer": "2",
+      "accepted": [
+        "2",
+        "2 days"
+      ],
+      "explanation": "There are 9 requests, so the median is the fifth value in order. Three requests took 1 day, and the next two took 2 days. The fifth request therefore took 2 days."
+    }
+  },
+  {
+    "id": "ged.math.festival-jar-odds-margin",
+    "subject": "math",
+    "skill": "data-and-probability",
+    "variantGroup": "festival-jar-odds-margin",
+    "passageGroup": null,
+    "passage": null,
+    "figure": null,
+    "difficulty": "hard",
+    "format": "choice",
+    "expectedSeconds": 120,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "codex-coordinator-data",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "At a fair, a player chooses one jar and draws one ticket at random. Jar A starts with 9 winning tickets among 24 tickets. Jar B starts with 14 winning tickets among 40 tickets. Before the player chooses, the organizer moves exactly 3 winning tickets from Jar B to Jar A. After the move, which jar has the higher chance of a win, and by how many percentage points? Use unrounded values until the final subtraction. Round the difference to the nearest tenth.",
+    "choices": [
+      "Jar B by 5.0 percentage points",
+      "Jar A by 22.5 percentage points",
+      "Jar A by 14.7 percentage points",
+      "Jar A by 2.5 percentage points"
+    ],
+    "solution": {
+      "answer": "Jar A by 14.7 percentage points",
+      "explanation": "After the move, Jar A has 9 + 3 = 12 winners among 24 + 3 = 27 tickets. Jar B has 14 − 3 = 11 winners among 40 − 3 = 37 tickets. Compare 12/27 with 11/37. The difference is about 0.147147, or 14.7 percentage points to the nearest tenth, in favor of Jar A."
+    }
+  }
+]

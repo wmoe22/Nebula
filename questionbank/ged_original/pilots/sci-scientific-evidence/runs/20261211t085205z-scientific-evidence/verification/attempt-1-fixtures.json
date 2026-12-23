@@ -1,0 +1,662 @@
+[
+  {
+    "slot": "SE4",
+    "catalog": [
+      {
+        "subject": "math",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.math.fixture-diagnostic",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "math-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Rates and percentages",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.math.fixture-practice",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "math-fixture-practice",
+            "difficulty": "medium",
+            "topic": "Rates and percentages",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "languageArts",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.languagearts.fixture-diagnostic",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "languagearts-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Reading comprehension",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.languagearts.fixture-practice",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "languagearts-fixture-practice",
+            "difficulty": "medium",
+            "topic": "Reading comprehension",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "science",
+        "stimuli": {
+          "scientific-evidence-smooth-track-cart-model": "In a fictional classroom model, a cart with a heavier load gains less speed in its first second of movement than a cart with a lighter load. The model applies only when the two runs use the same pushing force and both take place on the smooth track. Students plan four runs with the same cart.\n\nRun 1: Smooth track, 2 N push, 0.5 kg load.\nRun 2: Rough track, 2 N push, 1.0 kg load.\nRun 3: Smooth track, 4 N push, 1.0 kg load.\nRun 4: Smooth track, 4 N push, 0.5 kg load."
+        },
+        "questions": [
+          {
+            "id": "ged.science.fixture-diagnostic",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "science-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Experiments and data",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.science.scientific-evidence-smooth-track-cart-model",
+            "skill": "scientific-evidence",
+            "format": "choice",
+            "prompt": "Which comparison does the model support as a prediction that the second run will gain less speed in its first second?",
+            "expectedSeconds": 90,
+            "variantGroup": "scientific-evidence-smooth-track-cart-model",
+            "difficulty": "medium",
+            "topic": "Reading scientific evidence",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "Compare Run 4 to Run 3.",
+              "explanation": "Both runs use the smooth track and the same 4-newton push. The load increases from 0.5 kg in Run 4 to 1.0 kg in Run 3, so the model predicts a smaller speed gain in Run 3. The pair with Run 2 changes the track, and comparing Run 1 with Run 3 changes the push."
+            },
+            "number": 2,
+            "choices": [
+              "Compare Run 1 to Run 2.",
+              "Compare Run 1 to Run 3.",
+              "Compare Run 3 to Run 4.",
+              "Compare Run 4 to Run 3."
+            ],
+            "passageGroup": "science.scientific-evidence-smooth-track-cart-model",
+            "stimulus": "scientific-evidence-smooth-track-cart-model"
+          }
+        ]
+      },
+      {
+        "subject": "socialStudies",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.socialstudies.fixture-diagnostic",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "socialstudies-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Historical sources",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.socialstudies.fixture-practice",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "socialstudies-fixture-practice",
+            "difficulty": "medium",
+            "topic": "Historical sources",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      }
+    ],
+    "id": "ged.science.scientific-evidence-smooth-track-cart-model",
+    "subject": "science",
+    "format": "choice",
+    "prompt": "Which comparison does the model support as a prediction that the second run will gain less speed in its first second?",
+    "passage": "In a fictional classroom model, a cart with a heavier load gains less speed in its first second of movement than a cart with a lighter load. The model applies only when the two runs use the same pushing force and both take place on the smooth track. Students plan four runs with the same cart.\n\nRun 1: Smooth track, 2 N push, 0.5 kg load.\nRun 2: Rough track, 2 N push, 1.0 kg load.\nRun 3: Smooth track, 4 N push, 1.0 kg load.\nRun 4: Smooth track, 4 N push, 0.5 kg load.",
+    "choices": [
+      "Compare Run 1 to Run 2.",
+      "Compare Run 1 to Run 3.",
+      "Compare Run 3 to Run 4.",
+      "Compare Run 4 to Run 3."
+    ],
+    "entry": "Compare Run 4 to Run 3.",
+    "asset": null,
+    "figurePath": null,
+    "description": null,
+    "explanation": "Both runs use the smooth track and the same 4-newton push. The load increases from 0.5 kg in Run 4 to 1.0 kg in Run 3, so the model predicts a smaller speed gain in Run 3. The pair with Run 2 changes the track, and comparing Run 1 with Run 3 changes the push.",
+    "probes": {}
+  },
+  {
+    "slot": "SE5",
+    "catalog": [
+      {
+        "subject": "math",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.math.fixture-diagnostic",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "math-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Rates and percentages",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.math.fixture-practice",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "math-fixture-practice",
+            "difficulty": "medium",
+            "topic": "Rates and percentages",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "languageArts",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.languagearts.fixture-diagnostic",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "languagearts-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Reading comprehension",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.languagearts.fixture-practice",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "languagearts-fixture-practice",
+            "difficulty": "medium",
+            "topic": "Reading comprehension",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "science",
+        "stimuli": {
+          "scientific-evidence-marigold-watering-schedule": "In a fictional study of watering schedules, a class splits potted marigold seedlings of one variety into a morning group and an afternoon group. The class measures both groups at the start and again on day 10. The morning group averages 8 cm at the start and 12 cm on day 10. On day 6, another class takes three of the morning group's pots for an activity. Each average includes the seedlings present when it is calculated."
+        },
+        "questions": [
+          {
+            "id": "ged.science.fixture-diagnostic",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "science-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Experiments and data",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.science.scientific-evidence-marigold-watering-schedule",
+            "skill": "scientific-evidence",
+            "format": "choice",
+            "prompt": "A student says the morning seedlings measured on day 10 grew 4 cm on average. Which limitation most directly leaves that estimate uncertain?",
+            "expectedSeconds": 90,
+            "variantGroup": "scientific-evidence-marigold-watering-schedule",
+            "difficulty": "medium",
+            "topic": "Reading scientific evidence",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "Three seedlings were included in the morning group's starting average but were missing from its day-10 average.",
+              "explanation": "The 8 cm starting average includes seedlings absent from the 12 cm final average. The seedlings that stayed could have started with a different average from the whole group. To calculate their average growth, the class needs the starting heights of those same seedlings. Two dates are enough to calculate end-to-end growth when the same plants are measured."
+            },
+            "number": 2,
+            "choices": [
+              "The class measured height at only two points in time.",
+              "Three seedlings were included in the morning group's starting average but were missing from its day-10 average.",
+              "The class used only one variety of marigold in both groups.",
+              "The class tested two watering schedules without including a group that received no water."
+            ],
+            "passageGroup": "science.scientific-evidence-marigold-watering-schedule",
+            "stimulus": "scientific-evidence-marigold-watering-schedule"
+          }
+        ]
+      },
+      {
+        "subject": "socialStudies",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.socialstudies.fixture-diagnostic",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "socialstudies-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Historical sources",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.socialstudies.fixture-practice",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "socialstudies-fixture-practice",
+            "difficulty": "medium",
+            "topic": "Historical sources",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      }
+    ],
+    "id": "ged.science.scientific-evidence-marigold-watering-schedule",
+    "subject": "science",
+    "format": "choice",
+    "prompt": "A student says the morning seedlings measured on day 10 grew 4 cm on average. Which limitation most directly leaves that estimate uncertain?",
+    "passage": "In a fictional study of watering schedules, a class splits potted marigold seedlings of one variety into a morning group and an afternoon group. The class measures both groups at the start and again on day 10. The morning group averages 8 cm at the start and 12 cm on day 10. On day 6, another class takes three of the morning group's pots for an activity. Each average includes the seedlings present when it is calculated.",
+    "choices": [
+      "The class measured height at only two points in time.",
+      "Three seedlings were included in the morning group's starting average but were missing from its day-10 average.",
+      "The class used only one variety of marigold in both groups.",
+      "The class tested two watering schedules without including a group that received no water."
+    ],
+    "entry": "Three seedlings were included in the morning group's starting average but were missing from its day-10 average.",
+    "asset": null,
+    "figurePath": null,
+    "description": null,
+    "explanation": "The 8 cm starting average includes seedlings absent from the 12 cm final average. The seedlings that stayed could have started with a different average from the whole group. To calculate their average growth, the class needs the starting heights of those same seedlings. Two dates are enough to calculate end-to-end growth when the same plants are measured.",
+    "probes": {}
+  },
+  {
+    "slot": "SE6",
+    "catalog": [
+      {
+        "subject": "math",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.math.fixture-diagnostic",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 120,
+            "variantGroup": "math-fixture-diagnostic",
+            "difficulty": "hard",
+            "topic": "Rates and percentages",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.math.fixture-practice",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 120,
+            "variantGroup": "math-fixture-practice",
+            "difficulty": "hard",
+            "topic": "Rates and percentages",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "languageArts",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.languagearts.fixture-diagnostic",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 120,
+            "variantGroup": "languagearts-fixture-diagnostic",
+            "difficulty": "hard",
+            "topic": "Reading comprehension",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.languagearts.fixture-practice",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 120,
+            "variantGroup": "languagearts-fixture-practice",
+            "difficulty": "hard",
+            "topic": "Reading comprehension",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "science",
+        "stimuli": {
+          "scientific-evidence-tabletop-gate-seal-trials": "In a fictional study, students test two seals at each of two tabletop gates. Gate 1 has a narrow gap, and Gate 2 has a wider gap. In each trial, they pour the same amount of water behind the gate and record how much leaks through in one minute. Smaller leaks are better.\n\nGate 1 foam: 5, 14, 5 mL. Average 8 mL.\nGate 1 brush: 9, 9, 9 mL. Average 9 mL.\nGate 2 foam: 8, 8, 8 mL. Average 8 mL.\nGate 2 brush: 5, 5, 11 mL. Average 7 mL."
+        },
+        "questions": [
+          {
+            "id": "ged.science.fixture-diagnostic",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 120,
+            "variantGroup": "science-fixture-diagnostic",
+            "difficulty": "hard",
+            "topic": "Experiments and data",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.science.scientific-evidence-tabletop-gate-seal-trials",
+            "skill": "scientific-evidence",
+            "format": "choice",
+            "prompt": "The students care about both average leakage and avoiding a large leak in a single trial. Which conclusion is supported by the tests?",
+            "expectedSeconds": 120,
+            "variantGroup": "scientific-evidence-tabletop-gate-seal-trials",
+            "difficulty": "hard",
+            "topic": "Reading scientific evidence",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "The lower-average seal is different at each gate. At both gates, that seal also had a larger maximum leak than the other seal.",
+              "explanation": "At Gate 1, foam had the lower average, 8 mL versus 9 mL, and the larger maximum, 14 mL versus 9 mL. At Gate 2, brush had the lower average, 7 mL versus 8 mL, and the larger maximum, 11 mL versus 8 mL. The preferred seal therefore depends on the gate and which measured outcome matters more. One gate per width cannot isolate gap width from other features of the two gates."
+            },
+            "number": 2,
+            "choices": [
+              "The lower-average seal is different at each gate. At both gates, that seal also had a larger maximum leak than the other seal.",
+              "The lower-average seal is different at each gate. It had a larger maximum leak at the narrow gate and a smaller one at the wider gate.",
+              "Foam had the smaller maximum leak at the narrow gate, and brush had the smaller maximum leak at the wider gate. The averages favored the other seals.",
+              "The lower-average seal had a larger maximum leak at both gates. The change in gap width is what caused the seals to switch rankings."
+            ],
+            "passageGroup": "science.scientific-evidence-tabletop-gate-seal-trials",
+            "stimulus": "scientific-evidence-tabletop-gate-seal-trials"
+          }
+        ]
+      },
+      {
+        "subject": "socialStudies",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.socialstudies.fixture-diagnostic",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 120,
+            "variantGroup": "socialstudies-fixture-diagnostic",
+            "difficulty": "hard",
+            "topic": "Historical sources",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.socialstudies.fixture-practice",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 120,
+            "variantGroup": "socialstudies-fixture-practice",
+            "difficulty": "hard",
+            "topic": "Historical sources",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      }
+    ],
+    "id": "ged.science.scientific-evidence-tabletop-gate-seal-trials",
+    "subject": "science",
+    "format": "choice",
+    "prompt": "The students care about both average leakage and avoiding a large leak in a single trial. Which conclusion is supported by the tests?",
+    "passage": "In a fictional study, students test two seals at each of two tabletop gates. Gate 1 has a narrow gap, and Gate 2 has a wider gap. In each trial, they pour the same amount of water behind the gate and record how much leaks through in one minute. Smaller leaks are better.\n\nGate 1 foam: 5, 14, 5 mL. Average 8 mL.\nGate 1 brush: 9, 9, 9 mL. Average 9 mL.\nGate 2 foam: 8, 8, 8 mL. Average 8 mL.\nGate 2 brush: 5, 5, 11 mL. Average 7 mL.",
+    "choices": [
+      "The lower-average seal is different at each gate. At both gates, that seal also had a larger maximum leak than the other seal.",
+      "The lower-average seal is different at each gate. It had a larger maximum leak at the narrow gate and a smaller one at the wider gate.",
+      "Foam had the smaller maximum leak at the narrow gate, and brush had the smaller maximum leak at the wider gate. The averages favored the other seals.",
+      "The lower-average seal had a larger maximum leak at both gates. The change in gap width is what caused the seals to switch rankings."
+    ],
+    "entry": "The lower-average seal is different at each gate. At both gates, that seal also had a larger maximum leak than the other seal.",
+    "asset": null,
+    "figurePath": null,
+    "description": null,
+    "explanation": "At Gate 1, foam had the lower average, 8 mL versus 9 mL, and the larger maximum, 14 mL versus 9 mL. At Gate 2, brush had the lower average, 7 mL versus 8 mL, and the larger maximum, 11 mL versus 8 mL. The preferred seal therefore depends on the gate and which measured outcome matters more. One gate per width cannot isolate gap width from other features of the two gates.",
+    "probes": {}
+  }
+]

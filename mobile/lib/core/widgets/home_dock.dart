@@ -60,14 +60,9 @@ class HomeDock extends StatelessWidget {
 
     return SafeArea(
       top: false,
-      minimum: const EdgeInsets.fromLTRB(
-        AppSpacing.md,
-        0,
-        AppSpacing.md,
-        AppSpacing.sm,
-      ),
+      minimum: const EdgeInsets.fromLTRB(AppSpacing.md, 0, AppSpacing.md, 0),
       child: Padding(
-        padding: const EdgeInsets.only(top: AppSpacing.xs),
+        padding: const EdgeInsets.symmetric(vertical: AppSpacing.md),
         child: Align(
           alignment: Alignment.bottomCenter,
           heightFactor: 1,
@@ -128,7 +123,7 @@ class _TabItem extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final colors = AppColors.of(context);
-    final fgColor = selected ? colors.primary : colors.textMuted;
+    final fgColor = selected ? NebulaTheme.onBanner : colors.textMuted;
 
     final radius = BorderRadius.circular(AppRadius.pill);
 
@@ -142,7 +137,10 @@ class _TabItem extends StatelessWidget {
               ? Duration.zero
               : const Duration(milliseconds: 160),
           decoration: BoxDecoration(
-            color: selected ? colors.primaryContainer : Colors.transparent,
+            gradient: selected ? NebulaTheme.banner : null,
+            border: selected && Theme.of(context).brightness == Brightness.dark
+                ? Border.all(color: NebulaTheme.mint.withValues(alpha: 0.65))
+                : null,
             borderRadius: radius,
           ),
           child: Material(
@@ -157,7 +155,11 @@ class _TabItem extends StatelessWidget {
               child: Column(
                 mainAxisAlignment: MainAxisAlignment.center,
                 children: [
-                  Icon(icon, color: fgColor, size: 20),
+                  Icon(
+                    icon,
+                    color: selected ? NebulaTheme.mint : fgColor,
+                    size: 20,
+                  ),
                   const SizedBox(height: 2),
                   Padding(
                     padding: const EdgeInsets.symmetric(horizontal: 2),

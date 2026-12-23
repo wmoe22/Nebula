@@ -1,0 +1,98 @@
+[
+  {
+    "slot": "RE1",
+    "format": "choice",
+    "passage": "At the community art room, visitors used to wait at the desk for someone to find their supplies. Now the brushes, paper, and other materials sit on low, open shelves. Picture labels help visitors find what they need and put it back when they finish. Staff still answer questions about projects, but visitors can gather their own supplies as soon as they arrive.",
+    "prompt": "Which statement best expresses the central idea of the passage?",
+    "choices": [
+      "Picture labels show visitors where to put materials back.",
+      "A change in how supplies are stored lets visitors get started on their own.",
+      "Staff now spend most of their time teaching visitors how to make art.",
+      "The art room put more kinds of supplies on display to attract new visitors."
+    ],
+    "tools": {
+      "calculator": false,
+      "formulaSheet": false
+    }
+  },
+  {
+    "slot": "RE2",
+    "format": "choice",
+    "passage": "The Pine Bend trail starts at the edge of a public garden. The full circuit passes an old pump house. A sign near the entrance shows the distance around the circuit. At the first junction, a separate path leads straight back to the entrance. Garden volunteers check the trail markers each spring.",
+    "prompt": "Which detail best supports the claim that visitors can try the trail without walking the entire circuit?",
+    "choices": [
+      "“The full circuit passes an old pump house.”",
+      "“A sign near the entrance shows the distance around the circuit.”",
+      "“Garden volunteers check the trail markers each spring.”",
+      "“At the first junction, a separate path leads straight back to the entrance.”"
+    ],
+    "tools": {
+      "calculator": false,
+      "formulaSheet": false
+    }
+  },
+  {
+    "slot": "RE3",
+    "format": "choice",
+    "passage": "The crew at a small theater wanted to shorten the pause between scenes. They fastened a bench and several small pieces of scenery to wheeled platforms. They mounted a tall painted wall on the same kind of platform. The plan was to roll each piece offstage as soon as the lights went down.\n\nDuring rehearsal, the bench and other small pieces rolled away quickly. The tall wall turned easily on the stage, but its platform was too wide for the narrow exit. Rather than abandon the trial, the crew left the small pieces on wheels and split the wall into two panels that could be carried through the exit. They tested the revised plan at the next rehearsal.",
+    "prompt": "Which statement best expresses the central idea of the passage?",
+    "choices": [
+      "The crew used a rehearsal to learn which scenery needed a different way offstage.",
+      "Wheeled platforms made the bench and other small pieces easier to move.",
+      "The tall wall needed to be divided into panels to fit through the exit.",
+      "The crew found that carrying scenery offstage was faster than rolling it."
+    ],
+    "tools": {
+      "calculator": false,
+      "formulaSheet": false
+    }
+  },
+  {
+    "slot": "RE4",
+    "format": "choice",
+    "passage": "Rafi stood near the folding chairs while the other volunteers set up the hall. A few minutes earlier, he had spilled a tray of entrance tickets. “I can finish those,” another volunteer had said, taking the tray. Since then, Rafi had stepped back every time someone passed with a box or a stack of programs.\n\nNia glanced from Rafi to the chairs. Each stack already had its total written on a tag. She turned the tags toward the wall and handed Rafi a clipboard. “Can you count the chairs for me? I need your numbers before I can finish the floor plan.” Rafi pulled a chair forward and started to count.",
+    "prompt": "Why does Nia most likely ask Rafi to count the chairs?",
+    "choices": [
+      "She suspects that recent changes made the counts on the tags inaccurate.",
+      "She wants him to keep the volunteers from carrying more chairs into the hall.",
+      "She wants him to feel that the group still needs his help.",
+      "She needs him to decide where the chair stacks belong on the floor plan."
+    ],
+    "tools": {
+      "calculator": false,
+      "formulaSheet": false
+    }
+  },
+  {
+    "slot": "RE5",
+    "format": "choice",
+    "passage": "Volunteers at a neighborhood archive invited residents to donate old photographs. At the first collection event, visitors received a form with spaces for the location, date, and photographer’s name. The completed form went into an envelope with the photograph.\n\nAt the second event, volunteers asked residents to write down whatever they remembered and leave the other spaces empty. The volunteers kept a few sample envelopes near the table. Three residents who said they did not know the year of their photographs turned in envelopes after the change. One resident brought a photograph of a shop that had since closed.",
+    "prompt": "Which detail most strongly supports the inference that the change made it easier to contribute photographs with incomplete information?",
+    "choices": [
+      "“At the first collection event, visitors received a form with spaces for the location, date, and photographer’s name.”",
+      "“Three residents who said they did not know the year of their photographs turned in envelopes after the change.”",
+      "“The volunteers kept a few sample envelopes near the table.”",
+      "“One resident brought a photograph of a shop that had since closed.”"
+    ],
+    "tools": {
+      "calculator": false,
+      "formulaSheet": false
+    }
+  },
+  {
+    "slot": "RE6",
+    "format": "choice",
+    "passage": "Cal had spent a week making captions for the neighborhood photographs. When his niece offered to write one for the picture of the wooden fence, he thanked her and pulled a fresh card from his own stack instead. He checked the street name on a map, typed the caption, and fixed it beneath the frame. From the door, the row of cards looked as even as the frames.\n\nThat afternoon a man in a faded work shirt stopped at the fence picture. “We put those rails up after the alley flooded,” he told the girl beside him. She pointed to a pale square on one of the boards and asked what had been there. Cal had studied the photograph for days, but he had never noticed the square. Before leaving, the man wrote the year of the flood on a slip from his pocket.\n\nCal unlocked the display case before closing. He left the typed card under the fence picture and propped the man’s slip beside it. Then he put the rest of his blank cards on the ledge outside the case and set two sharpened pencils across the stack.",
+    "prompt": "What does the difference between how Cal prepares the display and how he leaves it suggest about him?",
+    "choices": [
+      "He becomes less interested in getting the details about the neighborhood right.",
+      "He decides that the display should explain how the flood changed the whole neighborhood.",
+      "He goes from trusting the photographs to trusting written records more than anything else.",
+      "He goes from writing the account himself to inviting others to add what they know."
+    ],
+    "tools": {
+      "calculator": false,
+      "formulaSheet": false
+    }
+  }
+]

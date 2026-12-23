@@ -1,0 +1,14 @@
+[
+  {
+    "label": "Q001",
+    "prompt": "Which survey finding shows that the planning office’s outreach reached some of the people at the hearing?",
+    "format": "choice",
+    "passage": "Clayburn town clerk’s report to the town council, April 1978 (fictional).\n\nBefore the hearing on the future of the old fairgrounds, the planning office arranged a radio announcement. Park volunteers posted notices in shops, library staff included the date in their newsletter, and the local paper ran an article.\n\nA survey asked attendees where they first learned of the hearing. Eight named the paper, five named the shop notices, six named the radio, and nine named the newsletter.",
+    "choices": [
+      "Eight attendees first learned of the hearing from the local paper.",
+      "Five attendees first learned of the hearing from notices in shops.",
+      "Nine attendees first learned of the hearing from the library newsletter.",
+      "Six attendees first learned of the hearing on the radio."
+    ]
+  }
+]

@@ -1,0 +1,13 @@
+Executed the verbatim Dart solution parser and scorer from ged_catalog.dart.
+C2 canonical "0.35": correct (expected correct) PASS
+C2 equivalent "$.35": correct (expected correct) PASS
+C2 wrong "0.035": incorrect (expected incorrect) PASS
+C4 canonical "6": correct (expected correct) PASS
+C4 equivalent "6.0": correct (expected correct) PASS
+C4 wrong "8": incorrect (expected incorrect) PASS
+P4 canonical "2.50": correct (expected correct) PASS
+P4 equivalent "$2.5": correct (expected correct) PASS
+P4 wrong "1.00": incorrect (expected incorrect) PASS
+I3 canonical "2": correct (expected correct) PASS
+I3 equivalent "2.00": correct (expected correct) PASS
+I3 wrong "-2": incorrect (expected incorrect) PASS

@@ -1,0 +1,43 @@
+{
+  "reviewed_at": "2026-12-11T08:37:16Z",
+  "started_at": "2026-12-11T08:36:26Z",
+  "completed_at": "2026-12-11T08:37:16Z",
+  "verdicts": [
+    {
+      "slot": "NO1",
+      "verdict": "pass",
+      "critical": false,
+      "reason": "Correct signed ordering, self-contained context and three distinct mistakes."
+    },
+    {
+      "slot": "NO2",
+      "verdict": "pass",
+      "critical": false,
+      "reason": "Correct single-step decimal subtraction, with clear response units and worked explanation."
+    },
+    {
+      "slot": "NO3",
+      "verdict": "pass",
+      "critical": false,
+      "reason": "Only 0.38 lies within both strict limits. Comparisons and distractors are diagnosable."
+    },
+    {
+      "slot": "NO4",
+      "verdict": "pass",
+      "critical": false,
+      "reason": "Correct mixed-number subtraction and exact decimal response. The explanation shows a valid method."
+    },
+    {
+      "slot": "NO5",
+      "verdict": "repair",
+      "critical": false,
+      "reason": "The correct operation and the irrelevant quantity are directly signaled. The task takes one subtraction and falls below the commissioned medium demand."
+    },
+    {
+      "slot": "NO6",
+      "verdict": "pass",
+      "critical": false,
+      "reason": "Correct inventory and reserve calculations and full-bag boundary. Each distractor follows a distinct mistake."
+    }
+  ]
+}

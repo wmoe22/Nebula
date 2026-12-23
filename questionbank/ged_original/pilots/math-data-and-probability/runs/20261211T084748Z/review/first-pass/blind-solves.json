@@ -1,0 +1,49 @@
+{
+  "reviewer": "Pilot B independent reviewer, GPT-6.2 Sol medium",
+  "model": "GPT-6.2 Sol",
+  "settings": {
+    "reasoningEffort": "medium",
+    "context": "Learner packet and linked chart only. Basic calculator allowed and unused.",
+    "cost": null
+  },
+  "started_at": "2026-12-11T08:49:56Z",
+  "completed_at": "2026-12-11T08:50:27Z",
+  "solves": [
+    {
+      "slot": "DP1",
+      "response": "25 books",
+      "difficulty": "easy",
+      "reasoning": "The East bar reaches the grid line marked 25 books donated."
+    },
+    {
+      "slot": "DP2",
+      "response": "7",
+      "difficulty": "easy",
+      "reasoning": "The largest weight is 19 grams and the smallest is 12 grams. Their difference is 7 grams."
+    },
+    {
+      "slot": "DP3",
+      "response": "It increased by 1 sign-up.",
+      "difficulty": "medium",
+      "reasoning": "April totals 13 + 18 = 31. May totals 17 + 15 = 32. The combined total rose by 1."
+    },
+    {
+      "slot": "DP4",
+      "response": "3",
+      "difficulty": "medium",
+      "reasoning": "Nine requests put the median at the fifth sorted observation. Two observations at 1 day and two at 2 days fill the first four places. The one request at 3 days fills the fifth."
+    },
+    {
+      "slot": "DP5",
+      "response": "7/12",
+      "difficulty": "medium",
+      "reasoning": "There are 12 equally likely tokens. Orange and purple are disjoint outcomes with 4 + 3 = 7 favorable tokens, so the probability is 7/12."
+    },
+    {
+      "slot": "DP6",
+      "response": "Jar A by 2.5 percentage points",
+      "difficulty": "medium",
+      "reasoning": "Jar A has 9/24 = 37.5% and Jar B has 14/40 = 35%. Comparing rates rather than winning-ticket counts favors A. The absolute difference is 37.5 minus 35, or 2.5 percentage points."
+    }
+  ]
+}

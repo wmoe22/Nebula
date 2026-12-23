@@ -1,0 +1,49 @@
+{
+  "reviewer": "Codex GPT-6.2 Sol independent reviewer (civic-evidence)",
+  "model": "GPT-6.2 Sol",
+  "settings": {
+    "modelSelection": "explicit dispatch override",
+    "reasoningEffort": "medium"
+  },
+  "started_at": "2026-12-11T08:55:17Z",
+  "completed_at": "2026-12-11T08:55:56Z",
+  "reviewed_at": "2026-12-11T08:55:56Z",
+  "verdicts": [
+    {
+      "slot": "CE1",
+      "verdict": "pass",
+      "critical": false,
+      "reason": "The charter assigns final adoption to the town council."
+    },
+    {
+      "slot": "CE2",
+      "verdict": "pass",
+      "critical": false,
+      "reason": "The public hearing is a required action before the board vote."
+    },
+    {
+      "slot": "CE3",
+      "verdict": "pass",
+      "critical": false,
+      "reason": "Both chambers meet the inclusive two-thirds threshold and have quorums."
+    },
+    {
+      "slot": "CE4",
+      "verdict": "repair",
+      "critical": false,
+      "reason": "Official contamination is named in the case and is the exact trigger assigned to the health office; the only competing trigger is expressly ruled out, leaving easy demand."
+    },
+    {
+      "slot": "CE5",
+      "verdict": "pass",
+      "critical": false,
+      "reason": "The finding matches the affected group, waiting-time measure, and specified before-and-during comparison."
+    },
+    {
+      "slot": "CE6",
+      "verdict": "pass",
+      "critical": false,
+      "reason": "The library proposal alone qualifies on both metrics, so the lower price of the ineligible option does not control the decision."
+    }
+  ]
+}

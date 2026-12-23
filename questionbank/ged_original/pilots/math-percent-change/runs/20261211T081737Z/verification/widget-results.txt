@@ -1,0 +1,24 @@
+00:00 +0: loading /tmp/ged-percent-flutter.Dsv1tX/test/phone_test.dart
+00:00 +0: PC1 at 320 logical pixels
+PC1 scoring "-15" → correct
+PC1 scoring "−15.0%" → correct
+PC1 scoring "15" → incorrect
+PC1 scoring "-17.6%" → incorrect
+PC1 practice submission reached 1 of 1 correct
+00:01 +1: PC2 at 320 logical pixels
+PC2 full passage bounds Size(247.0, 182.0)
+PC2 practice submission reached 1 of 1 correct
+00:02 +2: PC3 at 320 logical pixels
+PC3 practice submission reached 1 of 1 correct
+00:02 +3: PC4 at 320 logical pixels
+PC4 scoring "800" → correct
+PC4 scoring "800.00" → correct
+PC4 scoring "800 gallons" → correct
+PC4 scoring "774.74" → incorrect
+PC4 scoring "920" → incorrect
+PC4 practice submission reached 1 of 1 correct
+00:03 +4: PC5 at 320 logical pixels
+PC5 practice submission reached 1 of 1 correct
+00:03 +5: PC6 at 320 logical pixels
+PC6 practice submission reached 1 of 1 correct
+00:03 +6: All tests passed!

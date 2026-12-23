@@ -1,0 +1,70 @@
+[
+  {
+    "slot": "PC1",
+    "format": "short",
+    "prompt": "A seed exchange started the day with 240 packets and ended the day with 204 packets. What was the signed percent change in the number of packets? Use a minus sign for a decrease or a plus sign for an increase. Enter the exact number. The % sign is optional.",
+    "passage": null,
+    "choices": [],
+    "tools": "Basic calculator allowed"
+  },
+  {
+    "slot": "PC2",
+    "format": "choice",
+    "prompt": "The rows show how much gas two kilns used. What was the percent decrease in gas use for the small kiln from Week 1 to Week 2? Choose the positive amount of the decrease, rounded to the nearest tenth of a percent.",
+    "passage": "Week 1 — Large kiln: 150 therms\nWeek 1 — Small kiln: 144 therms\nWeek 2 — Large kiln: 120 therms\nWeek 2 — Small kiln: 108 therms",
+    "choices": [
+      "20.0%",
+      "33.3%",
+      "25.0%",
+      "75.0%"
+    ],
+    "tools": "Basic calculator allowed"
+  },
+  {
+    "slot": "PC3",
+    "format": "choice",
+    "prompt": "A rehearsal room rental fee increased by 18% to $295. What was the fee before the increase?",
+    "passage": null,
+    "choices": [
+      "$250.00",
+      "$241.90",
+      "$277.00",
+      "$348.10"
+    ],
+    "tools": "Basic calculator allowed"
+  },
+  {
+    "slot": "PC4",
+    "format": "short",
+    "prompt": "An orchard used 15% more water on Tuesday than on Monday. On Wednesday it used 20% less water than on Tuesday, so the second change applied to Tuesday’s updated amount. It used 736 gallons on Wednesday. How many gallons did it use on Monday? Enter the exact number of gallons.",
+    "passage": null,
+    "choices": [],
+    "tools": "Basic calculator allowed"
+  },
+  {
+    "slot": "PC5",
+    "format": "choice",
+    "prompt": "At a community radio station, 47% of members used automatic renewal in spring and 58% used it in fall. By how many percentage points did the share rise from spring to fall?",
+    "passage": null,
+    "choices": [
+      "19.0 percentage points",
+      "23.4 percentage points",
+      "58.0 percentage points",
+      "11.0 percentage points"
+    ],
+    "tools": "Basic calculator allowed"
+  },
+  {
+    "slot": "PC6",
+    "format": "choice",
+    "prompt": "In May, 32% of visitors to a repair café had visited before. In June, 24% had visited before. Which statement correctly describes both decreases from May to June? Report positive amounts for both decreases and use the May share as the base for the relative percent decrease. Round the relative percent decrease to the nearest tenth of a percent.",
+    "passage": null,
+    "choices": [
+      "8 percentage points and 33.3%",
+      "8 percentage points and 25.0%",
+      "8 percentage points and 8.0%",
+      "25 percentage points and 8.0%"
+    ],
+    "tools": "Basic calculator allowed"
+  }
+]

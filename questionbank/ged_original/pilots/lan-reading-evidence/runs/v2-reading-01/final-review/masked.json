@@ -1,0 +1,62 @@
+[
+  {
+    "label": "Q001",
+    "prompt": "Which detail best supports the claim that the phone line helped the town learn about problems it could miss on its morning rounds?",
+    "choices": [
+      "Staff checked for cracked covers and leaning poles during their rounds.",
+      "Small signs gave each lamp a number that callers could refer to.",
+      "The town put the phone number at both ends of the path.",
+      "A runner reported that Lamp 12 repeatedly went out at night."
+    ]
+  },
+  {
+    "label": "Q002",
+    "prompt": "How does Nessa’s response at the worktable help explain her choice of posters for the wall?",
+    "choices": [
+      "She wanted to show which versions of the old poster visitors could order.",
+      "She wanted to show how comparing different papers could guide visitors’ own work.",
+      "She wanted to show which finished images visitors could copy to practice at the press.",
+      "She wanted to show how comparing versions of one image could guide visitors’ own work."
+    ]
+  },
+  {
+    "label": "Q003",
+    "prompt": "Why does Ana most likely say she needs to check the route on her phone?",
+    "choices": [
+      "She wants to give her father a reason to sit without offering help directly.",
+      "She wants to see if her father remembers the route before they board.",
+      "She wants her father to stop walking so they can check for a route change.",
+      "She wants to sit down herself without admitting that she needs a rest."
+    ]
+  },
+  {
+    "label": "Q004",
+    "prompt": "Which comment supports the inference that a first-time borrower learned how to request a tool by watching another member?",
+    "choices": [
+      "Once I saw her do it, I knew what to do.",
+      "I did the same thing after I saw her.",
+      "I tried it after I watched her.",
+      "I just followed her example."
+    ]
+  },
+  {
+    "label": "Q005",
+    "prompt": "Which statement best expresses the central idea of the passage?",
+    "choices": [
+      "Volunteers move the crates to the market entrance at the end of each day.",
+      "The market lends reusable crates to make shoppers’ purchases easier to carry.",
+      "Market shoppers usually buy more than they can carry in a single trip.",
+      "The market uses crates to move goods from its stalls to storage."
+    ]
+  },
+  {
+    "label": "Q006",
+    "prompt": "Which statement best expresses the central idea of the passage?",
+    "choices": [
+      "Saturday lessons drew several swimmers who were new to the pool.",
+      "The pool expanded its lessons because the original Thursday class filled up.",
+      "Learning why people stayed away helped the pool design lessons they could attend.",
+      "The pool attracted more beginners by offering different lessons on different days."
+    ]
+  }
+]

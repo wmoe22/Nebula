@@ -91,17 +91,11 @@ void main() {
     },
   );
 
-  testWidgets('diagnostic and full test launch different sessions', (
+  testWidgets('Pro skips diagnostic and can launch a full test', (
     tester,
   ) async {
     await openPractice(tester);
-    await tester.tap(find.text('Diagnostic Test'));
-    await tester.pumpAndSettle();
-    expect(find.text('GED diagnostic'), findsOneWidget);
-    expect(find.text('Question list'), findsNothing);
-    await tester.pageBack();
-    await tester.pumpAndSettle();
-
+    expect(find.text('Diagnostic Test'), findsNothing);
     await tester.tap(find.text('Full Test'));
     await tester.pumpAndSettle();
     final dialog = find.byType(SimpleDialog);
@@ -143,12 +137,10 @@ void main() {
       );
       await tester.tap(find.text('Start practice'));
       await tester.pumpAndSettle();
-      await tester.tap(find.textContaining('New questions ·').first);
-      await tester.pumpAndSettle();
-      expect(
-        find.widgetWithText(AppBar, 'Rates and percentages'),
-        findsOneWidget,
-      );
+      expect(find.byType(SimpleDialog), findsNothing);
+      expect(find.widgetWithText(AppBar, 'Math practice'), findsOneWidget);
+      expect(find.text('Rates and percentages'), findsOneWidget);
+      expect(find.textContaining(RegExp(r'^\d+:\d{2}$')), findsNothing);
       final answer = find.byWidgetPredicate(
         (widget) => widget is RadioListTile<int> || widget is TextFormField,
       );
@@ -169,6 +161,9 @@ void main() {
         await tester.tap(answer.first);
       }
       await tester.pumpAndSettle();
+      expect(find.text('Next'), findsNothing);
+      await tester.tap(find.text('Enter'));
+      await tester.pumpAndSettle();
       await tester.pageBack();
       await tester.pumpAndSettle();
       expect(find.textContaining('1 of 18 tried'), findsOneWidget);
@@ -182,10 +177,7 @@ void main() {
       await tester.pumpAndSettle();
       await tester.tap(resume);
       await tester.pumpAndSettle();
-      expect(
-        find.widgetWithText(AppBar, 'Rates and percentages'),
-        findsOneWidget,
-      );
+      expect(find.widgetWithText(AppBar, 'Math practice'), findsOneWidget);
       await tester.pageBack();
       await tester.pumpAndSettle();
       final science = find.text('Science');
@@ -219,9 +211,9 @@ void main() {
       );
       await tester.tap(mixed);
       await tester.pumpAndSettle();
-      await tester.tap(find.textContaining('New questions ·').first);
-      await tester.pumpAndSettle();
+      expect(find.byType(SimpleDialog), findsNothing);
       expect(find.widgetWithText(AppBar, 'Science practice'), findsOneWidget);
+      expect(find.textContaining(RegExp(r'^\d+:\d{2}$')), findsOneWidget);
       await tester.pageBack();
       await tester.pumpAndSettle();
       expect(tester.takeException(), isNull);
@@ -234,7 +226,7 @@ void main() {
       await openPractice(
         tester,
         saved: {
-          'ged_practice_v1.guest':
+          'ged_practice_v1.fixture':
               '{"answered":["math.32"],"responses":{"math.32":"wrong"},"diagnosticOffered":true,"diagnosticCompleted":true,"diagnosticCorrect":0}',
         },
       );
@@ -301,16 +293,12 @@ void main() {
     addTearDown(tester.platformDispatcher.clearTextScaleFactorTestValue);
     addTearDown(tester.platformDispatcher.clearPlatformBrightnessTestValue);
     await openPractice(tester);
-    final diagnostic = find.text('Diagnostic Test');
+    expect(find.text('Diagnostic Test'), findsNothing);
     final fullTest = find.text('Full Test');
     await tester.scrollUntilVisible(
       fullTest,
       220,
       scrollable: find.byType(Scrollable).first,
-    );
-    expect(
-      tester.getTopLeft(diagnostic).dy,
-      lessThan(tester.getTopLeft(fullTest).dy),
     );
     final science = find.text('Science');
     await tester.ensureVisible(science);

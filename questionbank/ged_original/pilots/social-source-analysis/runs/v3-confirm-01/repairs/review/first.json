@@ -1,0 +1,26 @@
+[
+  {
+    "label": "Q001",
+    "prompt": "A historian wants to know whether carts unloaded more often per morning at South Gate in August than in July. Which assessment best explains which record is more useful?",
+    "format": "choice",
+    "passage": "Fictional record A | 4 September 1936 | Levett market office | Clerk Nora Buck’s bulletin worksheet for the market board\nThe bulletin’s “South Gate delivery carts” column shows 24 for July and 42 for August. Its July total comes from the new registration column. August had 24 new registrations and 18 renewals. The clerk added both columns for the August bulletin. Cart owners filed at the office. The papers came in whether or not the owner had made a delivery.",
+    "choices": [
+      "Record B is more useful. The watches show the same morning average in both months, while A counts only new registrations in both months.",
+      "Record B is more useful. The watches show the same morning average in both months, while A adds renewals to August’s new registrations.",
+      "Record A is more useful. The bulletin counts only new registrations in both months, while B compares watches at a different gate.",
+      "Record A is more useful. The bulletin counts both new registrations and renewals in August, while B compares watches at a different gate."
+    ]
+  },
+  {
+    "label": "Q002",
+    "prompt": "A historian wants to know how many trips the public made across the west-bank footbridge to the east bank on the morning of June 12. Which assessment best explains which record is more useful?",
+    "format": "choice",
+    "passage": "Fictional record A | 20 June 1912 | Marlet Ward works office | Bridge attendant Ira Penn’s tally instructions and extract for the works committee\nThe attendant headed each sheet with the time the watch ended. At the west-bank footbridge, the attendant made a stroke each time a member of the public finished crossing to the east bank. Employees on duty were excluded. The sheet headed Noon, June 12 began at dawn and shows 31 strokes.",
+    "choices": [
+      "Record B is more useful. It counts petition signers who reported making at least one morning trip, while A counts evening trips.",
+      "Record A is more useful. It counts completed morning trips, while B counts the morning trips reported by petition signers.",
+      "Record A is more useful. It counts completed morning trips, while B counts petition signers who reported making at least one.",
+      "Record B is more useful. It counts the morning trips reported by petition signers, while A counts evening trips."
+    ]
+  }
+]

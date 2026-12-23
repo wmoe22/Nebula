@@ -111,10 +111,9 @@ class ProfileScreen extends ConsumerWidget {
                     header: l10n.languageLabel,
                     children: [
                       IosGroupedRow(
-                        leading: Icon(
+                        leading: AccentIcon(
                           CupertinoIcons.globe,
-                          color: colors.primary,
-                          size: 20,
+                          color: NebulaTheme.accents(context).teal,
                         ),
                         title: Text(
                           l10n.languageLabel,
@@ -133,10 +132,9 @@ class ProfileScreen extends ConsumerWidget {
                     header: l10n.accountHeader,
                     children: [
                       IosGroupedRow(
-                        leading: Icon(
+                        leading: AccentIcon(
                           CupertinoIcons.gear,
-                          color: colors.primary,
-                          size: 20,
+                          color: NebulaTheme.accents(context).violet,
                         ),
                         title: Text(l10n.preferencesHeader),
                         onTap: () => Navigator.of(context).push<void>(

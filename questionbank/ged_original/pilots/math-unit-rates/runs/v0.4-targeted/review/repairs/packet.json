@@ -1,0 +1,74 @@
+{
+  "Item 1": {
+    "prompt": "A hardware store charges $27 to make 6 copies of a key. Each copy costs the same. How much does the store charge per copy?",
+    "passage": null,
+    "choices": [
+      "$0.22",
+      "$4.50",
+      "$4.30",
+      "$21.00"
+    ],
+    "format": "choice"
+  },
+  "Item 2": {
+    "prompt": "A potter records electricity use while firing two kilns. Kiln A uses 36 kilowatt-hours in 8 hours. Kiln B uses 42 kilowatt-hours in 12 hours. Which kiln uses less electricity per hour, and what is its rate?",
+    "passage": null,
+    "choices": [
+      "Kiln A at 4.50 kilowatt-hours per hour",
+      "Kiln A at 36.00 kilowatt-hours per hour",
+      "Kiln B at 0.29 kilowatt-hours per hour",
+      "Kiln B at 3.50 kilowatt-hours per hour"
+    ],
+    "format": "choice"
+  },
+  "Item 3": {
+    "prompt": "A candle maker pours 150 grams of wax in 5 minutes. On average, how many grams of wax does the candle maker pour per minute?",
+    "passage": null,
+    "choices": [
+      "30 grams per minute",
+      "155 grams per minute",
+      "145 grams per minute",
+      "750 grams per minute"
+    ],
+    "format": "choice"
+  },
+  "Item 4": {
+    "prompt": "A team adds captions to sign-language videos at a rate of 4 minutes of video per hour of editing. What does this rate mean?",
+    "passage": null,
+    "choices": [
+      "In four hours of editing, the team captions 1 minute of video.",
+      "In one hour of editing, the team captions 4 minutes of video.",
+      "In one minute of editing, the team captions 4 minutes of video.",
+      "In one hour of editing, the team captions 15 minutes of video."
+    ],
+    "format": "choice"
+  },
+  "Item 5": {
+    "prompt": "Plotter A uses 4,000 microliters of ink for every 5 copies of a map. Plotter B uses 0.95 milliliters for one copy of the same map. There are 1,000 microliters in 1 milliliter. Which plotter uses less ink per copy, and what is its rate in milliliters per copy? Round to the nearest hundredth if needed.",
+    "passage": null,
+    "choices": [
+      "Plotter B, 0.95 milliliters per copy",
+      "Plotter A, 0.15 milliliters per copy",
+      "Plotter A, 0.80 milliliters per copy",
+      "Plotter B, 1.05 milliliters per copy"
+    ],
+    "format": "choice"
+  },
+  "Item 6": {
+    "prompt": "What is the price per ink stamp pad in the School pack before the delivery fee? Give the price to the nearest cent.",
+    "passage": "School pack: 6 pads, $18 before delivery, $6 delivery.\nOffice pack: 8 pads, $20 before delivery, $4 delivery.",
+    "choices": [
+      "$4.00 per pad",
+      "$1.00 per pad",
+      "$2.50 per pad",
+      "$3.00 per pad"
+    ],
+    "format": "choice"
+  },
+  "Item 7": {
+    "prompt": "The table records a diving tank’s pressure during a test. The pressure fell at a constant rate. By how many pounds per square inch (psi) did it decrease per minute? Enter a whole number in psi per minute.",
+    "passage": "Time (min) | Pressure (psi)\n6 | 2,700\n12 | 2,460\n21 | 2,100",
+    "choices": [],
+    "format": "short"
+  }
+}

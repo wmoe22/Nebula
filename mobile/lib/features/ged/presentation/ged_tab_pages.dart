@@ -12,7 +12,18 @@ class _GedTabPage extends StatelessWidget {
       child: ListView(
         padding: const EdgeInsets.only(bottom: AppSpacing.lg),
         children: [
-          IosHeader(title: title, largeTitle: true),
+          Padding(
+            padding: const EdgeInsets.fromLTRB(
+              AppSpacing.xl,
+              AppSpacing.xxl,
+              AppSpacing.xl,
+              AppSpacing.sectionGap,
+            ),
+            child: Semantics(
+              header: true,
+              child: Text(title, style: AppTypeScale.pageTitle(context)),
+            ),
+          ),
           Padding(
             padding: const EdgeInsets.symmetric(
               horizontal: AppSpacing.screenHorizontal,
@@ -46,12 +57,14 @@ class _GedReviewPage extends StatelessWidget {
     GedSet set,
     GedQuestion question,
   ) async {
+    final loaded = await _onlineQuestions(context, [question]);
+    if (!context.mounted || loaded == null) return;
     final response = progress.responses[question.id];
     final retry = await Navigator.of(context).push<bool>(
       MaterialPageRoute(
         builder: (_) => _GedResponsePage(
           subject: set.subject,
-          question: question,
+          question: loaded.single,
           response: response,
           outcome: GedAnswerOutcome.incorrect,
         ),
@@ -70,8 +83,7 @@ class _GedReviewPage extends StatelessWidget {
           questions: set.questions
               .where(
                 (question) =>
-                    question.solution.assess(progress.responses[question.id]) ==
-                    GedAnswerOutcome.incorrect,
+                    progress.outcomeFor(question) == GedAnswerOutcome.incorrect,
               )
               .toList(growable: false),
         ),
@@ -81,17 +93,22 @@ class _GedReviewPage extends StatelessWidget {
       title: l10n.tabReview,
       children: [
         if (mistakes.isEmpty)
-          IosStateView.empty(
-            title: l10n._gedCopy(
-              'No mistakes to review',
-              'ပြန်လေ့ကျင့်ရန် အမှားမရှိသေးပါ',
+          SurfaceCard(
+            padding: EdgeInsets.zero,
+            child: IosStateView.empty(
+              icon: CupertinoIcons.arrow_2_circlepath,
+              useOutlinedButton: false,
+              title: l10n._gedCopy(
+                'No mistakes to review',
+                'ပြန်လေ့ကျင့်ရန် အမှားမရှိသေးပါ',
+              ),
+              message: l10n._gedCopy(
+                'Questions you get wrong will appear here.',
+                'မှားခဲ့သော မေးခွန်းများကို ဤနေရာတွင် မြင်ရပါမည်။',
+              ),
+              actionLabel: l10n._gedCopy('Open Practice', 'လေ့ကျင့်ရန်'),
+              onAction: onPractice,
             ),
-            message: l10n._gedCopy(
-              'Questions you get wrong will appear here.',
-              'မှားခဲ့သော မေးခွန်းများကို ဤနေရာတွင် မြင်ရပါမည်။',
-            ),
-            actionLabel: l10n._gedCopy('Open Practice', 'လေ့ကျင့်ရန်'),
-            onAction: onPractice,
           )
         else
           for (final group in mistakes) ...[
@@ -99,6 +116,7 @@ class _GedReviewPage extends StatelessWidget {
               padding: EdgeInsets.zero,
               child: ExpansionTile(
                 key: PageStorageKey(('review', group.set.subject)),
+                leading: _SubjectBadge(group.set.subject),
                 shape: const Border(),
                 collapsedShape: const Border(),
                 tilePadding: const EdgeInsets.symmetric(
@@ -119,11 +137,13 @@ class _GedReviewPage extends StatelessWidget {
                     Divider(height: 1, color: colors.border),
                     IosGroupedRow(
                       title: Text('${question.label} · ${question.topic}'),
-                      subtitle: Text(
-                        question.prompt,
-                        maxLines: 2,
-                        overflow: TextOverflow.ellipsis,
-                      ),
+                      subtitle: question.needsContent
+                          ? null
+                          : Text(
+                              question.prompt,
+                              maxLines: 2,
+                              overflow: TextOverflow.ellipsis,
+                            ),
                       onTap: () => _review(context, group.set, question),
                     ),
                   ],
@@ -163,59 +183,52 @@ class _GedResponsePage extends StatelessWidget {
     final outcome = this.outcome;
     final solution = question.solution;
     final isEssay = question.number == null;
+    final mistake = outcome == GedAnswerOutcome.incorrect;
     return Scaffold(
-      appBar: AppBar(title: Text(title ?? question.label)),
+      appBar: AppBar(
+        centerTitle: false,
+        titleSpacing: 0,
+        title: Text(title ?? (mistake ? l10n.tabReview : question.label)),
+        actions: [
+          if (mistake && subject != null)
+            Padding(
+              padding: const EdgeInsets.only(
+                right: AppSpacing.screenHorizontal,
+              ),
+              child: _ReviewSubject(subject),
+            ),
+        ],
+      ),
       body: SafeArea(
-        bottom: false,
         child: _PageWidth(
           child: ListView(
             padding: const EdgeInsets.all(AppSpacing.screenHorizontal),
             children: [
-              Text(
-                subject == null
-                    ? question.topic
-                    : '${subject.shortTitle} · ${question.topic}',
-                style: AppTypeScale.footnote(
-                  context,
-                  color: palette.textSecondary,
+              if (mistake)
+                _MistakeDetail(question: question, response: response)
+              else ...[
+                Text(
+                  subject == null
+                      ? question.topic
+                      : '${subject.shortTitle} · ${question.topic}',
+                  style: AppTypeScale.footnote(
+                    context,
+                    color: palette.textSecondary,
+                  ),
                 ),
-              ),
-              const SizedBox(height: AppSpacing.sm),
-              Text(question.prompt, style: AppTypeScale.headline(context)),
-              const SizedBox(height: AppSpacing.md),
-              SurfaceCard(
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    if (outcome != null) ...[
-                      _AnswerStatus(outcome: outcome),
-                      const SizedBox(height: AppSpacing.sm),
-                    ],
-                    Text(
-                      l10n._gedCopy('Your answer', 'သင့်အဖြေ'),
-                      style: AppTypeScale.subheadline(
-                        context,
-                        color: palette.textSecondary,
-                      ),
-                    ),
-                    const SizedBox(height: AppSpacing.xs),
-                    Text(
-                      response ??
-                          (canRetry
-                              ? l10n._gedCopy(
-                                  'Response unavailable',
-                                  'အဖြေ မရနိုင်ပါ',
-                                )
-                              : l10n._gedCopy('Unanswered', 'မဖြေရသေးပါ')),
-                    ),
-                    if (outcome != null) ...[
-                      Divider(height: AppSpacing.xxl, color: palette.border),
+                const SizedBox(height: AppSpacing.sm),
+                Text(question.prompt, style: AppTypeScale.headline(context)),
+                const SizedBox(height: AppSpacing.md),
+                SurfaceCard(
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      if (outcome != null) ...[
+                        _AnswerStatus(outcome: outcome),
+                        const SizedBox(height: AppSpacing.sm),
+                      ],
                       Text(
-                        solution.isScored
-                            ? l10n._gedCopy('Correct answer', 'အဖြေမှန်')
-                            : isEssay
-                            ? l10n._gedCopy('Model response', 'နမူနာအဖြေ')
-                            : l10n._gedCopy('Suggested answer', 'အကြံပြုအဖြေ'),
+                        l10n._gedCopy('Your answer', 'သင့်အဖြေ'),
                         style: AppTypeScale.subheadline(
                           context,
                           color: palette.textSecondary,
@@ -223,49 +236,78 @@ class _GedResponsePage extends StatelessWidget {
                       ),
                       const SizedBox(height: AppSpacing.xs),
                       Text(
-                        solution.answer,
-                        style: AppTypeScale.headline(context),
+                        response ??
+                            (canRetry
+                                ? l10n._gedCopy(
+                                    'Response unavailable',
+                                    'အဖြေ မရနိုင်ပါ',
+                                  )
+                                : l10n._gedCopy('Unanswered', 'မဖြေရသေးပါ')),
                       ),
-                    ],
-                  ],
-                ),
-              ),
-              if (outcome != null) ...[
-                const SizedBox(height: AppSpacing.sectionGap),
-                Semantics(
-                  header: true,
-                  child: Text(
-                    isEssay
-                        ? l10n._gedCopy('Rubric guidance', 'အကဲဖြတ်လမ်းညွှန်')
-                        : l10n._gedCopy(
-                            'Worked explanation',
-                            'အဖြေရှင်းလင်းချက်',
+                      if (outcome != null) ...[
+                        Divider(height: AppSpacing.xxl, color: palette.border),
+                        Text(
+                          solution.isScored
+                              ? l10n._gedCopy('Correct answer', 'အဖြေမှန်')
+                              : isEssay
+                              ? l10n._gedCopy('Model response', 'နမူနာအဖြေ')
+                              : l10n._gedCopy(
+                                  'Suggested answer',
+                                  'အကြံပြုအဖြေ',
+                                ),
+                          style: AppTypeScale.subheadline(
+                            context,
+                            color: palette.textSecondary,
                           ),
-                    style: AppTypeScale.headline(context),
+                        ),
+                        const SizedBox(height: AppSpacing.xs),
+                        Text(
+                          solution.answer,
+                          style: AppTypeScale.headline(context),
+                        ),
+                      ],
+                    ],
                   ),
                 ),
-                const SizedBox(height: AppSpacing.sm),
-                Text(solution.explanation, style: AppTypeScale.body(context)),
-              ],
-              if (question.figure case final figure?) ...[
-                const SizedBox(height: AppSpacing.md),
-                _GedFigure(
-                  asset: figure.asset,
-                  description: figure.description,
-                ),
-                const SizedBox(height: 12),
-              ],
-              if (stimulus != null) ...[
-                const SizedBox(height: AppSpacing.md),
-                SurfaceCard(child: GedPassage(stimulus)),
-              ],
-              if (question case GedChoiceQuestion(:final choices)) ...[
-                const SizedBox(height: AppSpacing.md),
-                for (final (index, choice) in choices.indexed)
-                  Padding(
-                    padding: const EdgeInsets.only(bottom: AppSpacing.xs),
-                    child: Text(gedChoiceLabel(index, choice)),
+                if (outcome != null) ...[
+                  const SizedBox(height: AppSpacing.sectionGap),
+                  Semantics(
+                    header: true,
+                    child: Text(
+                      isEssay
+                          ? l10n._gedCopy('Rubric guidance', 'အကဲဖြတ်လမ်းညွှန်')
+                          : l10n._gedCopy(
+                              'Worked explanation',
+                              'အဖြေရှင်းလင်းချက်',
+                            ),
+                      style: AppTypeScale.headline(context),
+                    ),
                   ),
+                  const SizedBox(height: AppSpacing.sm),
+                  Text(solution.explanation, style: AppTypeScale.body(context)),
+                  const SizedBox(height: AppSpacing.md),
+                  _TeachingNotes(question: question, response: response),
+                ],
+                if (question.figure case final figure?) ...[
+                  const SizedBox(height: AppSpacing.md),
+                  _GedFigure(
+                    asset: figure.asset,
+                    description: figure.description,
+                  ),
+                  const SizedBox(height: 12),
+                ],
+                if (stimulus != null) ...[
+                  const SizedBox(height: AppSpacing.md),
+                  SurfaceCard(child: GedPassage(stimulus)),
+                ],
+                if (question case GedChoiceQuestion(:final choices)) ...[
+                  const SizedBox(height: AppSpacing.md),
+                  for (final (index, choice) in choices.indexed)
+                    Padding(
+                      padding: const EdgeInsets.only(bottom: AppSpacing.xs),
+                      child: Text(gedChoiceLabel(index, choice)),
+                    ),
+                ],
               ],
             ],
           ),
@@ -276,10 +318,13 @@ class _GedResponsePage extends StatelessWidget {
               top: false,
               child: _PageWidth(
                 child: Padding(
-                  padding: const EdgeInsets.all(AppSpacing.md),
+                  padding: const EdgeInsets.symmetric(
+                    horizontal: AppSpacing.screenHorizontal,
+                    vertical: AppSpacing.md,
+                  ),
                   child: FilledButton(
                     onPressed: () => Navigator.of(context).pop(true),
-                    child: Text(l10n._gedCopy('Retry question', 'ထပ်ဖြေမည်')),
+                    child: Text(l10n._gedCopy('Try again', 'ထပ်ဖြေမည်')),
                   ),
                 ),
               ),
@@ -354,7 +399,10 @@ class _GedStudyPage extends StatelessWidget {
       _StudyPlanCard(progress: progress, onTap: onOpenStudyPlan),
       const SizedBox(height: AppSpacing.md),
       _StudyTile(
-        icon: Icons.functions_rounded,
+        badge: AccentIcon(
+          Icons.functions_rounded,
+          color: NebulaTheme.accents(context).violet,
+        ),
         label: GedSubject.math.title,
         value: _unitRatesTitle(AppLocalizations.of(context)),
         onTap: () => _openUnitRates(context, onSkillCheck),
@@ -381,7 +429,7 @@ class _GedStudyPage extends StatelessWidget {
         tiles: [
           for (final guide in _guides)
             _StudyTile(
-              icon: _subjectSymbol(guide.subject),
+              badge: _SubjectBadge(guide.subject),
               label: guide.subject.shortTitle,
               value: guide.title,
               onTap: () => showIosSheet<void>(
@@ -407,7 +455,6 @@ class _GedStudyPage extends StatelessWidget {
 class _GedProfilePage extends ConsumerWidget {
   const _GedProfilePage({
     required this.progress,
-    required this.signedIn,
     required this.onExamDateChanged,
     this.email,
     this.displayName,
@@ -419,7 +466,6 @@ class _GedProfilePage extends ConsumerWidget {
   });
 
   final GedProgress progress;
-  final bool signedIn;
   final String? email;
   final String? displayName;
   final ValueChanged<DateTime> onExamDateChanged;
@@ -463,13 +509,8 @@ class _GedProfilePage extends ConsumerWidget {
       title: l10n.profileTitle,
       children: [
         ProfileIdentityCard(
-          displayName:
-              displayName ??
-              email ??
-              (signedIn ? l10n.accountHeader : l10n.guestAccount),
-          accountStatus: signedIn
-              ? l10n.authenticatedAccount
-              : l10n.guestAccount,
+          displayName: displayName ?? email ?? l10n.accountHeader,
+          accountStatus: l10n.authenticatedAccount,
           email: email,
         ),
         const SizedBox(height: AppSpacing.sectionGap),
@@ -505,10 +546,9 @@ class _GedProfilePage extends ConsumerWidget {
           header: l10n.languageLabel,
           children: [
             IosGroupedRow(
-              leading: Icon(
+              leading: AccentIcon(
                 CupertinoIcons.globe,
-                color: colors.primary,
-                size: 20,
+                color: NebulaTheme.accents(context).teal,
               ),
               title: Text(
                 l10n.languageLabel,
@@ -527,17 +567,12 @@ class _GedProfilePage extends ConsumerWidget {
           header: l10n.accountHeader,
           children: [
             IosGroupedRow(
-              leading: Icon(
+              leading: AccentIcon(
                 CupertinoIcons.gear,
-                color: colors.primary,
-                size: 20,
+                color: NebulaTheme.accents(context).violet,
               ),
               title: Text(l10n.preferencesHeader),
-              onTap: () => Navigator.of(context).push<void>(
-                MaterialPageRoute(
-                  builder: (_) => const SettingsScreen(showSubscription: false),
-                ),
-              ),
+              onTap: () => Navigator.of(context).push<void>(SettingsRoute()),
             ),
           ],
         ),
@@ -569,7 +604,10 @@ class _GedReminderSettings extends StatelessWidget {
     return IosGroupedSection(
       children: [
         IosGroupedRow(
-          leading: const Icon(Icons.notifications_none),
+          leading: AccentIcon(
+            Icons.notifications_none,
+            color: NebulaTheme.accents(context).amber,
+          ),
           title: Text(title),
           subtitle: Text(
             l10n._gedCopy(

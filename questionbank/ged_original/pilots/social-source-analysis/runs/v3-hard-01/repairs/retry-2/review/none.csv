@@ -1,0 +1,2 @@
+label,answer,confidence,reason
+Q1,C,guess,An earlier-week log and a report grouped by booked times would both miss the target measure. D remains plausible if the log covers the target week and provides the actual departure counts. B remains plausible if the report provides actual departure counts for that week. A requires both records to provide the actual departure counts for the target week across both terminals. The tables are missing.

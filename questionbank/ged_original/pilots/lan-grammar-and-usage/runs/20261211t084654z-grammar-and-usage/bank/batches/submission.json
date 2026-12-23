@@ -1,0 +1,176 @@
+[
+  {
+    "id": "ged.languagearts.grammar-and-usage-print-room-shift-check",
+    "subject": "languageArts",
+    "skill": "grammar-and-usage",
+    "variantGroup": "grammar-and-usage-print-room-shift-check",
+    "passageGroup": null,
+    "passage": null,
+    "figure": null,
+    "difficulty": "easy",
+    "format": "choice",
+    "expectedSeconds": 60,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "GPT-6.2 Sol medium (grammar-and-usage pilot)",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "A print shop is updating its closing checklist. Which verb form correctly completes the sentence?\n\nThe two print technicians [blank] the paper trays after each shift.",
+    "choices": [
+      "checks",
+      "checking",
+      "check",
+      "to check"
+    ],
+    "solution": {
+      "answer": "check",
+      "explanation": "The plural subject “the two print technicians” takes the present-tense verb “check.” “Checks” agrees with a singular subject. The other forms cannot serve as the complete verb here."
+    }
+  },
+  {
+    "id": "ged.languagearts.grammar-and-usage-delivery-date-question",
+    "subject": "languageArts",
+    "skill": "grammar-and-usage",
+    "variantGroup": "grammar-and-usage-delivery-date-question",
+    "passageGroup": null,
+    "passage": null,
+    "figure": null,
+    "difficulty": "easy",
+    "format": "dropdown",
+    "expectedSeconds": 60,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "GPT-6.2 Sol medium (grammar-and-usage pilot)",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "A supervisor is writing a question in a team message. Choose the punctuation mark that completes the sentence.\n\nCan we move the supply delivery to Tuesday[blank]",
+    "choices": [
+      "?",
+      ".",
+      ",",
+      ":"
+    ],
+    "solution": {
+      "answer": "?",
+      "explanation": "“Can we move the supply delivery to Tuesday?” is a direct question. In standard written English, a question mark ends the sentence."
+    }
+  },
+  {
+    "id": "ged.languagearts.grammar-and-usage-lab-status-report",
+    "subject": "languageArts",
+    "skill": "grammar-and-usage",
+    "variantGroup": "grammar-and-usage-lab-status-report",
+    "passageGroup": null,
+    "passage": null,
+    "figure": null,
+    "difficulty": "medium",
+    "format": "choice",
+    "expectedSeconds": 90,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "GPT-6.2 Sol medium (grammar-and-usage pilot)",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "The day after a morning meeting, Tessa described what the supervisor had promised at the meeting. At the time of the promise, the results were still being checked.\n\nWhich verb form correctly completes Tessa’s report?\n\nHe said that the lab [blank] the results by the end of that day.",
+    "choices": [
+      "had sent",
+      "has sent",
+      "sends",
+      "would send"
+    ],
+    "solution": {
+      "answer": "would send",
+      "explanation": "Tessa reports a past promise to send the results later that day. “Would send” places the action after the promise while keeping the viewpoint of a report written the next day. “Had sent” places sending before the promise. “Has sent” and “sends” do not express that future-from-the-past commitment."
+    }
+  },
+  {
+    "id": "ged.languagearts.grammar-and-usage-equipment-battery-instructions",
+    "subject": "languageArts",
+    "skill": "grammar-and-usage",
+    "variantGroup": "grammar-and-usage-equipment-battery-instructions",
+    "passageGroup": null,
+    "passage": null,
+    "figure": null,
+    "difficulty": "medium",
+    "format": "dropdown",
+    "expectedSeconds": 90,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "GPT-6.2 Sol medium (grammar-and-usage pilot)",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "The park office’s radio takes AA batteries, and its wall clock takes AAA batteries. In the supply guide, both devices are named in one sentence. Choose the word that pairs each device with its correct battery type.\n\nThe radio and wall clock use AA and AAA batteries, [blank].",
+    "choices": [
+      "interchangeably",
+      "respectively",
+      "alternately",
+      "simultaneously"
+    ],
+    "solution": {
+      "answer": "respectively",
+      "explanation": "“Respectively” pairs the first device with the first battery type and the second device with the second type. The complete sentence is “The radio and wall clock use AA and AAA batteries, respectively.” The other words suggest substitution, taking turns, or timing."
+    }
+  },
+  {
+    "id": "ged.languagearts.grammar-and-usage-workshop-delayed-truck",
+    "subject": "languageArts",
+    "skill": "grammar-and-usage",
+    "variantGroup": "grammar-and-usage-workshop-delayed-truck",
+    "passageGroup": null,
+    "passage": null,
+    "figure": null,
+    "difficulty": "medium",
+    "format": "choice",
+    "expectedSeconds": 90,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "GPT-6.2 Sol medium (grammar-and-usage pilot)",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "A workshop supervisor wrote the following note about the start of a shift.\n\nThe supply truck was delayed, the crew sorted the tools already on site.\n\nWhich revision fixes the sentence boundary and keeps the meaning of the note?",
+    "choices": [
+      "The supply truck was delayed because the crew sorted the tools already on site.",
+      "The supply truck was delayed the crew sorted the tools already on site.",
+      "The supply truck was delayed. The crew sorted the tools already on site.",
+      "Although the supply truck was delayed and the crew sorted the tools already on site."
+    ],
+    "solution": {
+      "answer": "The supply truck was delayed. The crew sorted the tools already on site.",
+      "explanation": "Both original clauses can stand on their own. A period separates them without adding a reason for the delay. A adds a causal link. B removes the comma but still runs the two sentences together. D turns the events into a dependent clause without a main clause."
+    }
+  },
+  {
+    "id": "ged.languagearts.grammar-and-usage-delivery-dock-sequence",
+    "subject": "languageArts",
+    "skill": "grammar-and-usage",
+    "variantGroup": "grammar-and-usage-delivery-dock-sequence",
+    "passageGroup": null,
+    "passage": null,
+    "figure": null,
+    "difficulty": "hard",
+    "format": "choice",
+    "expectedSeconds": 120,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "GPT-6.2 Sol medium (grammar-and-usage pilot)",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "A dock report must make this sequence clear. The driver unloaded the crates first. Faisal then counted them. Lea compared his count with the delivery log before asking the driver to sign.\n\nDraft: After unloading the crates, Faisal counted them while Lea checked his total against the delivery log and asked the driver to sign.\n\nWhich revision assigns each action to the right person and keeps that sequence?",
+    "choices": [
+      "After unloading the crates, Faisal counted them. Lea checked his total against the delivery log before she asked the driver to sign.",
+      "After the driver unloaded the crates, Faisal counted them. Lea checked his total against the delivery log before she asked the driver to sign.",
+      "After the driver unloaded the crates, Faisal counted them. Before checking his total against the delivery log, Lea asked the driver to sign.",
+      "While the driver unloaded the crates, Faisal counted them. Lea checked his total against the delivery log before she asked the driver to sign."
+    ],
+    "solution": {
+      "answer": "After the driver unloaded the crates, Faisal counted them. Lea checked his total against the delivery log before she asked the driver to sign.",
+      "explanation": "The opening clause names the driver as the person who unloaded the crates and puts unloading before Faisal’s count. The second sentence puts Lea’s check before her request for a signature. A attaches unloading to Faisal. C moves the signature request before the check. D overlaps unloading and counting."
+    }
+  }
+]

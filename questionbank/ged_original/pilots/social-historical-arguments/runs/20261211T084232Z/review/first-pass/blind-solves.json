@@ -1,0 +1,56 @@
+{
+  "reviewer": "Codex GPT-6.2 Sol independent reviewer (historical-arguments)",
+  "model": "GPT-6.2 Sol",
+  "settings": {
+    "modelSelection": "explicit dispatch override",
+    "reasoningEffort": "medium",
+    "reviewInputs": "Learner packet only"
+  },
+  "startedUtc": "2026-12-11T08:46:42Z",
+  "endedUtc": "2026-12-11T08:47:00Z",
+  "cost": null,
+  "solves": [
+    {
+      "slot": "HA1",
+      "response": "The winter market opened in the drill hall.",
+      "choice": "C",
+      "difficulty": "easy",
+      "calculation": "Both accounts name the winter market and the old drill hall and report twelve vendors. They disagree about how busy the aisles were by noon."
+    },
+    {
+      "slot": "HA2",
+      "response": "Voters who had trouble with stairs could use a street-level entrance.",
+      "choice": "A",
+      "difficulty": "easy",
+      "calculation": "The chair identifies voters who had trouble using stairs and says they can enter through a street-level door, directly connecting the relocation to improved physical entry."
+    },
+    {
+      "slot": "HA3",
+      "response": "The first writer values the new local option, while the second questions how reliably growers could use it.",
+      "choice": "D",
+      "difficulty": "medium",
+      "calculation": "Both report 600 sacks and two stoppages. Source A judges a local option an improvement over a day-long trip. Source B weighs the disruption of closures and questions whether growers can rely on the new mill."
+    },
+    {
+      "slot": "HA4",
+      "response": "Morning shift clock-in records from before and after opening, matched to the nursery’s attendance logs.",
+      "choice": "B",
+      "difficulty": "medium",
+      "calculation": "Test the outcome using arrival records from before and after opening, and match the relevant workers to actual nursery attendance. Counts of attendees, aggregate lateness, or expected future participation leave one part of the claim untested."
+    },
+    {
+      "slot": "HA5",
+      "response": "The manager split the performance because the planned stair closure reduced the number of people who could enter at once.",
+      "choice": "A",
+      "difficulty": "easy",
+      "calculation": "The May 14 report links the stair closure to reduced capacity, and the June 2 notice directly says the performance is repeated so fewer people can attend each time during closure. Ticket demand appears earlier but the manager gives another reason."
+    },
+    {
+      "slot": "HA6",
+      "response": "Both documents report less bruising in the truck shipments they describe, but crate depth also varies and coverage is limited.",
+      "choice": "C",
+      "difficulty": "hard",
+      "calculation": "Both sources connect truck shipments with less bruising, and both also report a change to shallower crates. Only three of eight association farms are represented, plus one same-day pair of shipments. The findings point to a pattern under the reported conditions, not a distinct truck-padding effect or a county-wide result."
+    }
+  ]
+}

@@ -34,7 +34,7 @@ void main() {
     'lesson offers one fresh item, saves the check and reports exhaustion',
     (tester) async {
       SharedPreferences.setMockInitialValues({});
-      await const GedProgress(exposed: {'math.8'}).save(null);
+      await const GedProgress(exposed: {'math.8'}).save('fixture');
       tester.view.physicalSize = const Size(600, 1000);
       tester.view.devicePixelRatio = 1;
       addTearDown(tester.view.resetPhysicalSize);

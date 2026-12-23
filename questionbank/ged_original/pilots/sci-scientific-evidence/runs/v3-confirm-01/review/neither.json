@@ -1,0 +1,46 @@
+[
+  {
+    "label": "Q002",
+    "prompt": "Fictional study: Two sheds had different amounts of insulation. One roof had a new coating and the other was uncoated. Researchers took simultaneous indoor readings, then placed both sensors next to a reference thermometer. An offset is how far a sensor reads above or below the reference. For this study assume each sensor's offset stayed the same throughout.\n\n[withheld]\n\n[withheld]\n\nWhich conclusion reconciles the readings and gives the right limit on a causal conclusion?",
+    "format": "choice",
+    "choices": [
+      "The coated shed first appeared 7°C warmer. After correction it was 2°C cooler. Different insulation levels prevent isolating the coating's effect.",
+      "The coated shed first appeared 3°C warmer. After correction it was 2°C cooler. Different insulation levels prevent isolating the coating's effect.",
+      "The coated shed first appeared 7°C warmer. After correction it was 2°C warmer. Different insulation levels prevent isolating the coating's effect.",
+      "The coated shed first appeared 3°C warmer. After correction it was 2°C warmer. Different insulation levels prevent isolating the coating's effect."
+    ]
+  },
+  {
+    "label": "Q006",
+    "prompt": "Fictional study: Researchers compared the sediment in outlet samples on days with and without an intake screen. An operator chose when to use the screen. They recorded stream flow as fast or slow.\n\n[withheld]\n\n[withheld]\n\nWhich explanation fits both sets and gives the right limit on a causal conclusion?",
+    "format": "choice",
+    "choices": [
+      "The screen was used more often on fast days. Within each flow group, screen days had lower means. The operator's choice leaves other differences between days possible.",
+      "The screen was used more often on slow days. Within each flow group, screen days had lower means. The operator's choice leaves other differences between days possible.",
+      "The screen was used more often on fast days. Within each flow group, screen days had higher means. The operator's choice leaves other differences between days possible.",
+      "The screen was used more often on slow days. Within each flow group, screen days had higher means. The operator's choice leaves other differences between days possible."
+    ]
+  },
+  {
+    "label": "Q005",
+    "prompt": "Fictional study: In two timed conveyor runs, the crew fed 40 boxes onto the belt at the same rate. Only a side guide was added for the second run. The end counter recorded 28 hits without the guide and 35 with it. A worker claimed that fewer boxes fell off before reaching the counter, raising the count. Another worker suggested that the guide made some boxes trigger the counter twice.\n\n[withheld]\n\nWhich conclusion about the seven extra counter hits is best supported?",
+    "format": "choice",
+    "choices": [
+      "The extra hits were real arrivals, and fewer falls explain all seven. The five fewer falls are enough to account for the entire increase.",
+      "The extra hits were real arrivals, and boxes still on the belt explain all seven. The drop in falls gives no evidence about the higher count.",
+      "Some extra hits could be repeat counts, and fewer falls might explain the rest. Watching for falls gives no way to recognize repeat hits.",
+      "The extra hits were real arrivals, and fewer falls help explain the increase. The decrease of five falls leaves part of the seven-hit increase unexplained by falls alone."
+    ]
+  },
+  {
+    "label": "Q001",
+    "prompt": "Fictional study: A hood moved air faster over a wet tile and also warmed the air around it. Over 20 minutes the tile lost 10 g of water with the hood and 6 g without it. A student claimed that the hood increased water loss by making the wet tile itself warmer.\n\n[withheld]\n\nHow should the student revise the explanation?",
+    "format": "choice",
+    "choices": [
+      "Equal tile temperatures rule out the warmer-tile explanation, but the simultaneous changes in the original runs leave the increase without a tested explanation.",
+      "Equal tile temperatures rule out the warmer-tile explanation, and the air-speed test shows that faster air can account for the increased water loss.",
+      "Equal tile temperatures rule out the warmer-tile explanation, but the hood still has to be present for faster air to raise water loss.",
+      "Warmer air supports the warmer-tile explanation, and the air-speed test shows that air speed could also increase water loss."
+    ]
+  }
+]

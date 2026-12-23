@@ -1,0 +1,66 @@
+{
+  "version": "unit-rates-local-1",
+  "questionPdf": "saved/GED Math.pdf",
+  "keyPdf": "saved/GED Answer Explanations.pdf",
+  "pageConvention": "One-based PDF viewer pages",
+  "slots": {
+    "C1": {
+      "id": "math-number-sense-practice-5-q18",
+      "question": 18, "questionPage": 47, "keyPage": 79,
+      "match": "Easy choice. One division from two quantities in prose. Calculator-neutral arithmetic.",
+      "packet": "A truck travels 275 miles in 5 hours. What is its average speed in miles per hour? Choices: 1375, 280, 270, 55.",
+      "verification": "275 miles / 5 hours = 55 miles per hour, D. PDF stem and options agree with the key, including its raster division. No question figure."
+    },
+    "C2": {
+      "id": "math-number-sense-chapter-practice-q22",
+      "question": 22, "questionPage": 52, "keyPage": 80,
+      "match": "Easy short response. One division from two quantities in prose. Calculator allowed.",
+      "packet": "A driver goes 248 miles in 4 hours. Give the average speed in miles per hour as a written response.",
+      "verification": "248 miles / 4 hours = 62 miles per hour. PDF stem and response line agree with the worked key. No question figure."
+    },
+    "C3": {
+      "id": "math-decimal-operations-practice-2-2-q25",
+      "question": 25, "questionPage": 75, "keyPage": 84,
+      "match": "Medium-low choice. Find a relevant row and denominator in a compact table and divide a decimal price. Source hints at the operation and named column, reducing demand.",
+      "packet": "Cereal | Net weight (oz) | Servings per box\nToasted Oats | 22.8 | 19\nCrisp Rice | 16.9 | 13\nHoney Mix | 12.5 | 10\nToasted Oats costs $4.94 a box. What is the cost per serving? Hint: divide price by servings. Choices: $0.49, $0.29, $0.26, $0.22.",
+      "verification": "Select the first row. $4.94 / 19 servings = $0.26 per serving, C. Original PDF table and key verified."
+    },
+    "C4": {
+      "gap": "Practice 9.2 Q1 and Q2 present two redundant proportional pairs with a supplied slope method. Each can be solved with one division from either full pair. The multi-leg speed question in GED tests.pdf is choice. No credible medium short prose anchor requiring learners to identify or assemble the relevant quantities."
+    },
+    "P1": {
+      "gap": "No easy choice anchor found that compares two same-unit rates from parallel quantities. Direct distance/time items compute only one rate. The brake test uses graph-derived deceleration against a stated benchmark, with a margin."
+    },
+    "P2": {
+      "gap": "Data, Statistics, and Probability Practice 10 Q3 compares graph-derived deceleration against a stated rate in identical units. The introductory acceleration example is worked. Neither requires converting units in a two-rate decision."
+    },
+    "P3": {
+      "gap": "No second distinct choice anchor with a necessary conversion in a two-rate comparison. Decimal operations conversion items and Slope and Equations worked conversion examples calculate or transform one rate."
+    },
+    "P4": {
+      "gap": "The potato-chip comparison in Data Practice 10 Q1 compares percentages of totals from two graphs without a real-world decision constraint. Systems Practice 10 plan comparisons model costs or breakeven, not constrained numeric comparison of two unit rates."
+    },
+    "I1": {
+      "gap": "Unit-rate definitions are in instruction or worked examples. Exercises using a supplied rate generally ask for multiplication, division, or a graph rather than a choice interpreting the meaning of the rate."
+    },
+    "I2": {
+      "id": "math-slope-practice-9-2-q6",
+      "question": 6, "questionPage": 388, "keyPage": 165,
+      "match": "Medium choice. Obtain a contextual rate from a proportional graph. The point labels make an integer coordinate read unnecessary, with decimal division after extraction.",
+      "packet": "Find calls made per hour of work from the graph. Horizontal axis: hours. Vertical axis: calls. Plotted points: (0, 0), (4, 73). Choices in calls per hour: 0.055, 17.25, 18.25, 69.",
+      "figure": "math-slope-practice-9-2-q6.png",
+      "verification": "(73 − 0) calls / (4 − 0) hours = 18.25 calls per hour, C. Original plotted labels and the equation in the PDF key agree."
+    },
+    "I3": {
+      "gap": "Slope Practice 9.2 Q3 is an unlabelled contextual ordered-pair list with a supplied slope instruction. Its proportional points permit using y/x directly. No credible contextual short-response anchor requiring interpretation of a labeled table's constant change was found."
+    },
+    "I4": {
+      "id": "math-slope-practice-9-2-q7",
+      "question": 7, "questionPage": 389, "keyPage": 165,
+      "match": "Hard choice. Use a graph to find a contextual per-unit change with a fixed initial amount. Decimal hours and uneven x-values add arithmetic demand. The setup hour is supplied in prose.",
+      "packet": "A carpet installer takes 1 hour to gather tools and travel to each job. Use the graph to find her installation time per unit area. Horizontal axis: square yards installed. Vertical axis: total hours. Points: (40, 1.5), (100, 2.25), (300, 4.75). Choices in hours per square yard: 0.0125, 0.01625, 0.0375, 80.",
+      "figure": "math-slope-practice-9-2-q7.png",
+      "verification": "(2.25 − 1.5) hours / (100 − 40) sq yd = 0.0125 hr/sq yd, A, confirmed by the third plotted point and key. Dividing total time by area includes the fixed hour. Original figure and worked explanation verified."
+    }
+  }
+}

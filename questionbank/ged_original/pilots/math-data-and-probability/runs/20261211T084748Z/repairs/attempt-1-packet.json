@@ -1,0 +1,33 @@
+[
+  {
+    "slot": "DP4",
+    "format": "short",
+    "passage": "1 day: 3 requests\n2 days: 2 requests\n3 days: 1 request\n4 days: 2 requests\n5 days: 1 request",
+    "prompt": "The table shows repair times for nine maintenance requests. What is the median repair time? Enter the exact number of days.",
+    "responseFields": [
+      {
+        "type": "text"
+      }
+    ],
+    "tools": {
+      "calculator": "basic",
+      "formulaSheet": false
+    }
+  },
+  {
+    "slot": "DP6",
+    "format": "choice",
+    "passage": null,
+    "prompt": "At a fair, a player chooses one jar and draws one ticket at random. Jar A starts with 9 winning tickets among 24 tickets. Jar B starts with 14 winning tickets among 40 tickets. Before the player chooses, the organizer moves exactly 3 winning tickets from Jar B to Jar A. After the move, which jar has the higher chance of a win, and by how many percentage points? Use unrounded values until the final subtraction. Round the difference to the nearest tenth.",
+    "choices": [
+      "Jar B by 5.0 percentage points",
+      "Jar A by 22.5 percentage points",
+      "Jar A by 14.7 percentage points",
+      "Jar A by 2.5 percentage points"
+    ],
+    "tools": {
+      "calculator": "basic",
+      "formulaSheet": false
+    }
+  }
+]

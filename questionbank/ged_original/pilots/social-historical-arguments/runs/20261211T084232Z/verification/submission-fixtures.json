@@ -1,0 +1,1322 @@
+[
+  {
+    "slot": "HA1",
+    "catalog": [
+      {
+        "subject": "math",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.math.fixture-diagnostic",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "math-fixture-diagnostic",
+            "difficulty": "easy",
+            "topic": "Rates and percentages",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.math.fixture-practice",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "math-fixture-practice",
+            "difficulty": "easy",
+            "topic": "Rates and percentages",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "languageArts",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.languagearts.fixture-diagnostic",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "languagearts-fixture-diagnostic",
+            "difficulty": "easy",
+            "topic": "Reading comprehension",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.languagearts.fixture-practice",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "languagearts-fixture-practice",
+            "difficulty": "easy",
+            "topic": "Reading comprehension",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "science",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.science.fixture-diagnostic",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "science-fixture-diagnostic",
+            "difficulty": "easy",
+            "topic": "Experiments and data",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.science.fixture-practice",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "science-fixture-practice",
+            "difficulty": "easy",
+            "topic": "Experiments and data",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "socialStudies",
+        "stimuli": {
+          "historical-arguments.winter-market-opening-accounts": "Source A · The Larkspur Courier, news item · January 12, 1925 (fictional)\nTwelve vendors opened the winter market in the old drill hall on Saturday. By noon, customers had filled the aisles.\n\nSource B · Stallholder Ada Fell’s diary · January 12, 1925 (fictional)\nTwelve of us set up in the old drill hall on Saturday for the opening of the winter market. The aisles stayed nearly empty until after noon."
+        },
+        "questions": [
+          {
+            "id": "ged.socialstudies.fixture-diagnostic",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "socialstudies-fixture-diagnostic",
+            "difficulty": "easy",
+            "topic": "Historical sources",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.socialstudies.winter-market-opening-accounts",
+            "skill": "historical-arguments",
+            "format": "choice",
+            "prompt": "On which point do both accounts agree?",
+            "expectedSeconds": 60,
+            "variantGroup": "historical-arguments.winter-market-opening-accounts",
+            "difficulty": "easy",
+            "topic": "Events and arguments",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "The winter market opened in the drill hall.",
+              "explanation": "The first sentence in each account places the opening of the winter market in the old drill hall on Saturday. Both accounts also give twelve as the number of vendors. Their descriptions of the noon crowd differ."
+            },
+            "number": 2,
+            "choices": [
+              "Customers filled the aisles before noon.",
+              "The aisles stayed nearly empty until after noon.",
+              "The winter market opened in the drill hall.",
+              "The market opened with fewer than twelve vendors."
+            ],
+            "passageGroup": "socialStudies.historical-arguments.winter-market-opening-accounts",
+            "stimulus": "historical-arguments.winter-market-opening-accounts"
+          }
+        ]
+      }
+    ],
+    "id": "ged.socialstudies.winter-market-opening-accounts",
+    "subject": "socialStudies",
+    "format": "choice",
+    "prompt": "On which point do both accounts agree?",
+    "passage": "Source A · The Larkspur Courier, news item · January 12, 1925 (fictional)\nTwelve vendors opened the winter market in the old drill hall on Saturday. By noon, customers had filled the aisles.\n\nSource B · Stallholder Ada Fell’s diary · January 12, 1925 (fictional)\nTwelve of us set up in the old drill hall on Saturday for the opening of the winter market. The aisles stayed nearly empty until after noon.",
+    "choices": [
+      "Customers filled the aisles before noon.",
+      "The aisles stayed nearly empty until after noon.",
+      "The winter market opened in the drill hall.",
+      "The market opened with fewer than twelve vendors."
+    ],
+    "entry": "The winter market opened in the drill hall.",
+    "asset": null,
+    "figurePath": null,
+    "description": null,
+    "explanation": "The first sentence in each account places the opening of the winter market in the old drill hall on Saturday. Both accounts also give twelve as the number of vendors. Their descriptions of the noon crowd differ.",
+    "probes": {}
+  },
+  {
+    "slot": "HA2",
+    "catalog": [
+      {
+        "subject": "math",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.math.fixture-diagnostic",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "math-fixture-diagnostic",
+            "difficulty": "easy",
+            "topic": "Rates and percentages",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.math.fixture-practice",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "math-fixture-practice",
+            "difficulty": "easy",
+            "topic": "Rates and percentages",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "languageArts",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.languagearts.fixture-diagnostic",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "languagearts-fixture-diagnostic",
+            "difficulty": "easy",
+            "topic": "Reading comprehension",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.languagearts.fixture-practice",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "languagearts-fixture-practice",
+            "difficulty": "easy",
+            "topic": "Reading comprehension",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "science",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.science.fixture-diagnostic",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "science-fixture-diagnostic",
+            "difficulty": "easy",
+            "topic": "Experiments and data",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.science.fixture-practice",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "science-fixture-practice",
+            "difficulty": "easy",
+            "topic": "Experiments and data",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "socialStudies",
+        "stimuli": {
+          "historical-arguments.polling-room-access-minutes": "Granwick Election Board · Minutes of its October 3, 1930 meeting (fictional)\n\nThe board moved the Ward 4 polling room from the second floor of town hall to a school. The clerk said every household in the ward would receive the new address by mail. The chair said voters who had trouble climbing stairs could enter the new room through a street-level door. The polls would open at the usual hour."
+        },
+        "questions": [
+          {
+            "id": "ged.socialstudies.fixture-diagnostic",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "socialstudies-fixture-diagnostic",
+            "difficulty": "easy",
+            "topic": "Historical sources",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.socialstudies.polling-room-access-minutes",
+            "skill": "historical-arguments",
+            "format": "choice",
+            "prompt": "Which detail directly supports the claim that the move was intended to make it easier for some voters to enter the polling room?",
+            "expectedSeconds": 60,
+            "variantGroup": "historical-arguments.polling-room-access-minutes",
+            "difficulty": "easy",
+            "topic": "Events and arguments",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "Voters who had trouble with stairs could use a street-level entrance.",
+              "explanation": "In the third sentence, the chair connects the new entrance to voters who had trouble climbing stairs. The move and its announced address tell voters where to go. The usual hours tell them when to go."
+            },
+            "number": 2,
+            "choices": [
+              "Voters who had trouble with stairs could use a street-level entrance.",
+              "The board moved the polling room to a school.",
+              "Every household in the ward would receive the new address.",
+              "The polls would open at the usual hour."
+            ],
+            "passageGroup": "socialStudies.historical-arguments.polling-room-access-minutes",
+            "stimulus": "historical-arguments.polling-room-access-minutes"
+          }
+        ]
+      }
+    ],
+    "id": "ged.socialstudies.polling-room-access-minutes",
+    "subject": "socialStudies",
+    "format": "choice",
+    "prompt": "Which detail directly supports the claim that the move was intended to make it easier for some voters to enter the polling room?",
+    "passage": "Granwick Election Board · Minutes of its October 3, 1930 meeting (fictional)\n\nThe board moved the Ward 4 polling room from the second floor of town hall to a school. The clerk said every household in the ward would receive the new address by mail. The chair said voters who had trouble climbing stairs could enter the new room through a street-level door. The polls would open at the usual hour.",
+    "choices": [
+      "Voters who had trouble with stairs could use a street-level entrance.",
+      "The board moved the polling room to a school.",
+      "Every household in the ward would receive the new address.",
+      "The polls would open at the usual hour."
+    ],
+    "entry": "Voters who had trouble with stairs could use a street-level entrance.",
+    "asset": null,
+    "figurePath": null,
+    "description": null,
+    "explanation": "In the third sentence, the chair connects the new entrance to voters who had trouble climbing stairs. The move and its announced address tell voters where to go. The usual hours tell them when to go.",
+    "probes": {}
+  },
+  {
+    "slot": "HA3",
+    "catalog": [
+      {
+        "subject": "math",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.math.fixture-diagnostic",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "math-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Rates and percentages",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.math.fixture-practice",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "math-fixture-practice",
+            "difficulty": "medium",
+            "topic": "Rates and percentages",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "languageArts",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.languagearts.fixture-diagnostic",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "languagearts-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Reading comprehension",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.languagearts.fixture-practice",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "languagearts-fixture-practice",
+            "difficulty": "medium",
+            "topic": "Reading comprehension",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "science",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.science.fixture-diagnostic",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "science-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Experiments and data",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.science.fixture-practice",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "science-fixture-practice",
+            "difficulty": "medium",
+            "topic": "Experiments and data",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "socialStudies",
+        "stimuli": {
+          "historical-arguments.cooperative-mill-first-season": "Source A · Cedar Vale Farmers’ Association newsletter · October 6, 1919 (fictional)\nThe new cooperative mill ground 600 sacks of grain and stopped twice for repairs. Before it opened, taking grain to Ridgeport took a whole day. For local farms, having a mill nearby was an improvement even in a season with breakdowns.\n\nSource B · Cooperative treasurer’s letter to members · October 10, 1919 (fictional)\nThe mill ground 600 sacks of grain and stopped twice for repairs. During the closures, growers had to decide on short notice whether to wait or haul grain away. After this first season, the cooperative still needs to prove its service is dependable."
+        },
+        "questions": [
+          {
+            "id": "ged.socialstudies.cooperative-mill-first-season",
+            "skill": "historical-arguments",
+            "format": "choice",
+            "prompt": "How do the writers differ in their interpretation of the mill’s first season?",
+            "expectedSeconds": 90,
+            "variantGroup": "historical-arguments.cooperative-mill-first-season",
+            "difficulty": "medium",
+            "topic": "Events and arguments",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "The first writer values the new local option, while the second questions how reliably growers could use it.",
+              "explanation": "The first sentence in each account gives the same grain total and repair count. The writers draw different lessons. The newsletter’s last sentence emphasizes the value of milling nearby despite breakdowns. The treasurer’s last sentence emphasizes that closures made the service less dependable."
+            },
+            "number": 1,
+            "choices": [
+              "They agree it closed twice but disagree on how much grain it ground.",
+              "The first writer says the mill stopped for repairs and the second says it stayed open.",
+              "The first writer treats the season as proof that farmers paid less, while the second says their costs rose.",
+              "The first writer values the new local option, while the second questions how reliably growers could use it."
+            ],
+            "passageGroup": "socialStudies.historical-arguments.cooperative-mill-first-season",
+            "stimulus": "historical-arguments.cooperative-mill-first-season"
+          },
+          {
+            "id": "ged.socialstudies.fixture-diagnostic",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "socialstudies-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Historical sources",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      }
+    ],
+    "id": "ged.socialstudies.cooperative-mill-first-season",
+    "subject": "socialStudies",
+    "format": "choice",
+    "prompt": "How do the writers differ in their interpretation of the mill’s first season?",
+    "passage": "Source A · Cedar Vale Farmers’ Association newsletter · October 6, 1919 (fictional)\nThe new cooperative mill ground 600 sacks of grain and stopped twice for repairs. Before it opened, taking grain to Ridgeport took a whole day. For local farms, having a mill nearby was an improvement even in a season with breakdowns.\n\nSource B · Cooperative treasurer’s letter to members · October 10, 1919 (fictional)\nThe mill ground 600 sacks of grain and stopped twice for repairs. During the closures, growers had to decide on short notice whether to wait or haul grain away. After this first season, the cooperative still needs to prove its service is dependable.",
+    "choices": [
+      "They agree it closed twice but disagree on how much grain it ground.",
+      "The first writer says the mill stopped for repairs and the second says it stayed open.",
+      "The first writer treats the season as proof that farmers paid less, while the second says their costs rose.",
+      "The first writer values the new local option, while the second questions how reliably growers could use it."
+    ],
+    "entry": "The first writer values the new local option, while the second questions how reliably growers could use it.",
+    "asset": null,
+    "figurePath": null,
+    "description": null,
+    "explanation": "The first sentence in each account gives the same grain total and repair count. The writers draw different lessons. The newsletter’s last sentence emphasizes the value of milling nearby despite breakdowns. The treasurer’s last sentence emphasizes that closures made the service less dependable.",
+    "probes": {}
+  },
+  {
+    "slot": "HA4",
+    "catalog": [
+      {
+        "subject": "math",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.math.fixture-diagnostic",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "math-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Rates and percentages",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.math.fixture-practice",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "math-fixture-practice",
+            "difficulty": "medium",
+            "topic": "Rates and percentages",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "languageArts",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.languagearts.fixture-diagnostic",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "languagearts-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Reading comprehension",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.languagearts.fixture-practice",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "languagearts-fixture-practice",
+            "difficulty": "medium",
+            "topic": "Reading comprehension",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "science",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.science.fixture-diagnostic",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "science-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Experiments and data",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.science.fixture-practice",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "science-fixture-practice",
+            "difficulty": "medium",
+            "topic": "Experiments and data",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "socialStudies",
+        "stimuli": {
+          "historical-arguments.mill-nursery-shift-records": "Willowstitch Mill employee bulletin · November 30, 1927 (fictional)\n\nA nursery for employees’ children will open December 5. The mill hopes that a nearby child care option will make it easier for employees to arrive at the start of their shifts."
+        },
+        "questions": [
+          {
+            "id": "ged.socialstudies.fixture-diagnostic",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "socialstudies-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Historical sources",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.socialstudies.mill-nursery-shift-records",
+            "skill": "historical-arguments",
+            "format": "choice",
+            "prompt": "A historian claims that workers whose children attended the nursery were late for morning shifts less often after it opened. Which additional source would best test that claim?",
+            "expectedSeconds": 90,
+            "variantGroup": "historical-arguments.mill-nursery-shift-records",
+            "difficulty": "medium",
+            "topic": "Events and arguments",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "Morning shift clock-in records from before and after opening, matched to the nursery’s attendance logs.",
+              "explanation": "Clock-in records show late arrivals. Matching them to the nursery’s attendance logs identifies the workers whose children attended, and using records on both sides of the opening allows the comparison in the claim. The bulletin states the mill’s hope before opening, so actual attendance and arrival records are needed to test it."
+            },
+            "number": 2,
+            "choices": [
+              "A nursery report showing how many children attended each week during the winter after it opened.",
+              "Morning shift clock-in records from before and after opening, matched to the nursery’s attendance logs.",
+              "Morning shift clock-in totals for the whole mill before and after opening, with no breakdown by nursery use.",
+              "Letters written before opening in which employees describe how they expect to use the nursery."
+            ],
+            "passageGroup": "socialStudies.historical-arguments.mill-nursery-shift-records",
+            "stimulus": "historical-arguments.mill-nursery-shift-records"
+          }
+        ]
+      }
+    ],
+    "id": "ged.socialstudies.mill-nursery-shift-records",
+    "subject": "socialStudies",
+    "format": "choice",
+    "prompt": "A historian claims that workers whose children attended the nursery were late for morning shifts less often after it opened. Which additional source would best test that claim?",
+    "passage": "Willowstitch Mill employee bulletin · November 30, 1927 (fictional)\n\nA nursery for employees’ children will open December 5. The mill hopes that a nearby child care option will make it easier for employees to arrive at the start of their shifts.",
+    "choices": [
+      "A nursery report showing how many children attended each week during the winter after it opened.",
+      "Morning shift clock-in records from before and after opening, matched to the nursery’s attendance logs.",
+      "Morning shift clock-in totals for the whole mill before and after opening, with no breakdown by nursery use.",
+      "Letters written before opening in which employees describe how they expect to use the nursery."
+    ],
+    "entry": "Morning shift clock-in records from before and after opening, matched to the nursery’s attendance logs.",
+    "asset": null,
+    "figurePath": null,
+    "description": null,
+    "explanation": "Clock-in records show late arrivals. Matching them to the nursery’s attendance logs identifies the workers whose children attended, and using records on both sides of the opening allows the comparison in the claim. The bulletin states the mill’s hope before opening, so actual attendance and arrival records are needed to test it.",
+    "probes": {}
+  },
+  {
+    "slot": "HA5",
+    "catalog": [
+      {
+        "subject": "math",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.math.fixture-diagnostic",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "math-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Rates and percentages",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.math.fixture-practice",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "math-fixture-practice",
+            "difficulty": "medium",
+            "topic": "Rates and percentages",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "languageArts",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.languagearts.fixture-diagnostic",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "languagearts-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Reading comprehension",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.languagearts.fixture-practice",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "languagearts-fixture-practice",
+            "difficulty": "medium",
+            "topic": "Reading comprehension",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "science",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.science.fixture-diagnostic",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "science-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Experiments and data",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.science.fixture-practice",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "science-fixture-practice",
+            "difficulty": "medium",
+            "topic": "Experiments and data",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "socialStudies",
+        "stimuli": {
+          "historical-arguments.hall-stair-closure-performance": "Records from Bracken Hall’s summer concert planning, 1934 (fictional)\n\nApril 3 · Booking log: The orchestra reserves August 18 for one performance.\nMay 8 · Treasurer’s note: Ticket requests are running ahead of last year’s pace.\nMay 14 · Inspection report: The west stair must close for repairs by August 1. While it is closed, the hall can admit fewer people at a time.\nJune 2 · Manager’s notice: The orchestra will play twice on August 18, so we can admit fewer people to each performance during the stair closure."
+        },
+        "questions": [
+          {
+            "id": "ged.socialstudies.fixture-diagnostic",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "socialstudies-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Historical sources",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.socialstudies.hall-stair-closure-performance",
+            "skill": "historical-arguments",
+            "format": "choice",
+            "prompt": "Which explanation for the change from one performance to two is supported by the records?",
+            "expectedSeconds": 90,
+            "variantGroup": "historical-arguments.hall-stair-closure-performance",
+            "difficulty": "medium",
+            "topic": "Events and arguments",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "The manager split the performance because the planned stair closure reduced the number of people who could enter at once.",
+              "explanation": "The May 14 inspection report states that the stair closure lowers capacity, and the June 2 notice connects that limit to giving two performances. Ticket requests were already running ahead of last year before the plan changed. The orchestra’s original reservation also predates the inspection."
+            },
+            "number": 2,
+            "choices": [
+              "The manager split the performance because the planned stair closure reduced the number of people who could enter at once.",
+              "The manager split the performance because more people than last year requested tickets.",
+              "The decision to give two performances caused the increase in ticket requests.",
+              "The inspection report prompted the orchestra to reserve the hall for August 18."
+            ],
+            "passageGroup": "socialStudies.historical-arguments.hall-stair-closure-performance",
+            "stimulus": "historical-arguments.hall-stair-closure-performance"
+          }
+        ]
+      }
+    ],
+    "id": "ged.socialstudies.hall-stair-closure-performance",
+    "subject": "socialStudies",
+    "format": "choice",
+    "prompt": "Which explanation for the change from one performance to two is supported by the records?",
+    "passage": "Records from Bracken Hall’s summer concert planning, 1934 (fictional)\n\nApril 3 · Booking log: The orchestra reserves August 18 for one performance.\nMay 8 · Treasurer’s note: Ticket requests are running ahead of last year’s pace.\nMay 14 · Inspection report: The west stair must close for repairs by August 1. While it is closed, the hall can admit fewer people at a time.\nJune 2 · Manager’s notice: The orchestra will play twice on August 18, so we can admit fewer people to each performance during the stair closure.",
+    "choices": [
+      "The manager split the performance because the planned stair closure reduced the number of people who could enter at once.",
+      "The manager split the performance because more people than last year requested tickets.",
+      "The decision to give two performances caused the increase in ticket requests.",
+      "The inspection report prompted the orchestra to reserve the hall for August 18."
+    ],
+    "entry": "The manager split the performance because the planned stair closure reduced the number of people who could enter at once.",
+    "asset": null,
+    "figurePath": null,
+    "description": null,
+    "explanation": "The May 14 inspection report states that the stair closure lowers capacity, and the June 2 notice connects that limit to giving two performances. Ticket requests were already running ahead of last year before the plan changed. The orchestra’s original reservation also predates the inspection.",
+    "probes": {}
+  },
+  {
+    "slot": "HA6",
+    "catalog": [
+      {
+        "subject": "math",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.math.fixture-diagnostic",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 120,
+            "variantGroup": "math-fixture-diagnostic",
+            "difficulty": "hard",
+            "topic": "Rates and percentages",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.math.fixture-practice",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 120,
+            "variantGroup": "math-fixture-practice",
+            "difficulty": "hard",
+            "topic": "Rates and percentages",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "languageArts",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.languagearts.fixture-diagnostic",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 120,
+            "variantGroup": "languagearts-fixture-diagnostic",
+            "difficulty": "hard",
+            "topic": "Reading comprehension",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.languagearts.fixture-practice",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 120,
+            "variantGroup": "languagearts-fixture-practice",
+            "difficulty": "hard",
+            "topic": "Reading comprehension",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "science",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.science.fixture-diagnostic",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 120,
+            "variantGroup": "science-fixture-diagnostic",
+            "difficulty": "hard",
+            "topic": "Experiments and data",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.science.fixture-practice",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 120,
+            "variantGroup": "science-fixture-practice",
+            "difficulty": "hard",
+            "topic": "Experiments and data",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "socialStudies",
+        "stimuli": {
+          "historical-arguments.pear-shipment-damage-evidence": "Source A · Millstone County Pear Growers’ Association report · November 1936 (fictional)\nThree of the eight member farms submitted shipment records. Each of the three reported a lower share of crates with bruised pears after replacing freight wagons with padded trucks. All three also began packing pears in shallower crates.\n\nSource B · Eastbar Produce Market receiving clerk’s note · September 1936 (fictional)\nA padded truck and a freight wagon delivered pears from Millstone County this morning. A smaller share of the truck’s crates contained bruised pears. The pears on the truck also traveled in shallower crates."
+        },
+        "questions": [
+          {
+            "id": "ged.socialstudies.fixture-diagnostic",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 120,
+            "variantGroup": "socialstudies-fixture-diagnostic",
+            "difficulty": "hard",
+            "topic": "Historical sources",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.socialstudies.pear-shipment-damage-evidence",
+            "skill": "historical-arguments",
+            "format": "choice",
+            "prompt": "A historian claims that padded trucks caused pear bruising to decline across the county. Which conclusion best fits both documents?",
+            "expectedSeconds": 120,
+            "variantGroup": "historical-arguments.pear-shipment-damage-evidence",
+            "difficulty": "hard",
+            "topic": "Events and arguments",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "Both documents report less bruising in the truck shipments they describe, but crate depth also varies and coverage is limited.",
+              "explanation": "Source A reports less bruising after a change in transport on three farms. Source B records less bruising in the truck delivery during a same-day comparison. Both sources also report differences in crate depth, so the evidence cannot isolate the effect of the padded trucks. Three farms and two deliveries provide limited evidence for a claim about the whole county."
+            },
+            "number": 2,
+            "choices": [
+              "The clerk’s same-day comparison establishes that truck padding reduced bruising across the county.",
+              "Both documents identify shallower crates as the only cause of reduced bruising.",
+              "Both documents report less bruising in the truck shipments they describe, but crate depth also varies and coverage is limited.",
+              "The clerk’s comparison overturns the growers’ reports, because the two deliveries used crates of different depths."
+            ],
+            "passageGroup": "socialStudies.historical-arguments.pear-shipment-damage-evidence",
+            "stimulus": "historical-arguments.pear-shipment-damage-evidence"
+          }
+        ]
+      }
+    ],
+    "id": "ged.socialstudies.pear-shipment-damage-evidence",
+    "subject": "socialStudies",
+    "format": "choice",
+    "prompt": "A historian claims that padded trucks caused pear bruising to decline across the county. Which conclusion best fits both documents?",
+    "passage": "Source A · Millstone County Pear Growers’ Association report · November 1936 (fictional)\nThree of the eight member farms submitted shipment records. Each of the three reported a lower share of crates with bruised pears after replacing freight wagons with padded trucks. All three also began packing pears in shallower crates.\n\nSource B · Eastbar Produce Market receiving clerk’s note · September 1936 (fictional)\nA padded truck and a freight wagon delivered pears from Millstone County this morning. A smaller share of the truck’s crates contained bruised pears. The pears on the truck also traveled in shallower crates.",
+    "choices": [
+      "The clerk’s same-day comparison establishes that truck padding reduced bruising across the county.",
+      "Both documents identify shallower crates as the only cause of reduced bruising.",
+      "Both documents report less bruising in the truck shipments they describe, but crate depth also varies and coverage is limited.",
+      "The clerk’s comparison overturns the growers’ reports, because the two deliveries used crates of different depths."
+    ],
+    "entry": "Both documents report less bruising in the truck shipments they describe, but crate depth also varies and coverage is limited.",
+    "asset": null,
+    "figurePath": null,
+    "description": null,
+    "explanation": "Source A reports less bruising after a change in transport on three farms. Source B records less bruising in the truck delivery during a same-day comparison. Both sources also report differences in crate depth, so the evidence cannot isolate the effect of the padded trucks. Three farms and two deliveries provide limited evidence for a claim about the whole county.",
+    "probes": {}
+  }
+]

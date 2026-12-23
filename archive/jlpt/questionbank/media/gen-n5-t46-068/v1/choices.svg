@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="720" height="480" viewBox="0 0 720 480" role="img" aria-label="Four listening answer illustrations">
+  <defs>
+    <rect id="panel" width="324" height="198" rx="18" fill="#FFF" stroke="#D8DFE6" stroke-width="2"/>
+    <g id="paper" stroke="#263747" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M-60-49H32L60-21V49H-60Z"/>
+      <path d="M32-49V-21H60Z" fill="#FFF" fill-opacity=".52"/>
+    </g>
+  </defs>
+  <rect width="720" height="480" fill="#F3F6F9"/>
+  <use xlink:href="#panel" x="24" y="30"/>
+  <use xlink:href="#panel" x="372" y="30"/>
+  <use xlink:href="#panel" x="24" y="252"/>
+  <use xlink:href="#panel" x="372" y="252"/>
+  <use xlink:href="#paper" transform="translate(186 129) rotate(-9)" fill="#65A8ED"/>
+  <g transform="translate(534 129)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M-65 29C-42 50-8 45 22 18C46-3 48-29 24-36C6-42-15-29-12-11C-7 15 43 38 66 18" stroke="#263747" stroke-width="14"/>
+    <path d="M-65 29C-42 50-8 45 22 18C46-3 48-29 24-36C6-42-15-29-12-11C-7 15 43 38 66 18" stroke="#FFF" stroke-width="8"/>
+  </g>
+  <g transform="translate(186 351)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M-65 29C-42 50-8 45 22 18C46-3 48-29 24-36C6-42-15-29-12-11C-7 15 43 38 66 18" stroke="#263747" stroke-width="14"/>
+    <path d="M-65 29C-42 50-8 45 22 18C46-3 48-29 24-36C6-42-15-29-12-11C-7 15 43 38 66 18" stroke="#F8D54D" stroke-width="8"/>
+  </g>
+  <use xlink:href="#paper" transform="translate(534 351) rotate(-9)" fill="#F8D54D"/>
+</svg>

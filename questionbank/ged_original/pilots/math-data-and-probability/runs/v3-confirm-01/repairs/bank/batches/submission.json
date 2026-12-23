@@ -1,0 +1,60 @@
+[
+  {
+    "id": "ged.math.v3-confirm-01.dp6a",
+    "subject": "math",
+    "skill": "data-and-probability",
+    "variantGroup": "ged.math.v3-confirm-01.compare-probabilities-tile-additions",
+    "passageGroup": "ged.math.v3-confirm-01.art-fair-tile-pouches",
+    "passage": "At an art fair, pouch A holds 28 tiles, 11 with stars. Pouch B holds 48 tiles, 20 with stars. A volunteer adds 2 star tiles and 1 plain tile to pouch A, then adds 3 star tiles and 8 plain tiles to pouch B.\n\nAfter the additions, the volunteer draws one tile from each pouch. Every tile in a given pouch is equally likely to be drawn from that pouch.",
+    "figure": null,
+    "difficulty": "hard",
+    "format": "choice",
+    "expectedSeconds": 120,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "Codex",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "From which pouch is a star tile more likely, and by how many percentage points? Round the difference to the nearest tenth of a percentage point.",
+    "choices": [
+      "Pouch B by 6.0 percentage points.",
+      "Pouch A by 3.0 percentage points.",
+      "Pouch B by 1.5 percentage points.",
+      "Pouch A by 7.4 percentage points."
+    ],
+    "solution": {
+      "answer": "Pouch A by 3.0 percentage points.",
+      "explanation": "Pouch A now has 13 star tiles out of 31 tiles, and pouch B has 23 star tiles out of 59 tiles. Subtract the probabilities, then convert the difference to percentage points. (13/31 − 23/59) × 100 is about 2.952 percentage points, so a star is more likely from pouch A by 3.0 percentage points. Using pouch B’s original total of 48 would overstate its probability and reverse the comparison. For equally likely draws, use each pouch’s updated star count and updated total."
+    }
+  },
+  {
+    "id": "ged.math.v3-confirm-01.dp6b",
+    "subject": "math",
+    "skill": "data-and-probability",
+    "variantGroup": "ged.math.v3-confirm-01.compare-probabilities-envelope-transfer",
+    "passageGroup": "ged.math.v3-confirm-01-reading-night-envelope-boxes",
+    "passage": "At a library reading night, box L holds 45 envelopes, 14 with prize slips. Box R holds 23 envelopes, 9 with prize slips. A librarian moves four envelopes from box R to box L. Two of those envelopes contain prize slips and two are empty.\n\nAfter the move, the librarian draws one envelope from each box. Every envelope in a given box is equally likely to be drawn from that box.",
+    "figure": null,
+    "difficulty": "hard",
+    "format": "choice",
+    "expectedSeconds": 120,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "Codex",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "From which box is an envelope with a prize slip more likely, and by how many percentage points? Round the difference to the nearest tenth of a percentage point.",
+    "choices": [
+      "Box R by 1.3 percentage points.",
+      "Box L by 5.1 percentage points.",
+      "Box L by 2.2 percentage points.",
+      "Box R by 4.2 percentage points."
+    ],
+    "solution": {
+      "answer": "Box R by 4.2 percentage points.",
+      "explanation": "Box L gains 2 prize envelopes and 4 envelopes in total, so its probability is 16/49. Box R loses those same envelopes, so its probability is 7/19. (7/19 − 16/49) × 100 is about 4.189 percentage points, which rounds to 4.2 percentage points in favor of box R. Keeping box L’s original total of 45 still points to box R, but it shrinks the gap to 1.3 percentage points. A transfer changes the favorable count and the total in both groups."
+    }
+  }
+]

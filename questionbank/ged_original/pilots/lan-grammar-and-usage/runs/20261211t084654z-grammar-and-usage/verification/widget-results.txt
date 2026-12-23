@@ -1,0 +1,14 @@
+00:00 +0: loading /tmp/ged-percent-flutter.Dsv1tX/test/ged_pilot_phone_test.dart
+00:00 +0: GU1 at 320 logical pixels
+GU1 production practice path passed (choice)
+00:01 +1: GU2 at 320 logical pixels
+GU2 production practice path passed (dropdown)
+00:02 +2: GU3 at 320 logical pixels
+GU3 production practice path passed (choice)
+00:02 +3: GU4 at 320 logical pixels
+GU4 production practice path passed (dropdown)
+00:03 +4: GU5 at 320 logical pixels
+GU5 production practice path passed (choice)
+00:03 +5: GU6 at 320 logical pixels
+GU6 production practice path passed (choice)
+00:03 +6: All tests passed!

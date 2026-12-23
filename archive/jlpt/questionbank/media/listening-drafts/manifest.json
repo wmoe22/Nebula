@@ -1,0 +1,2885 @@
+[
+  {
+    "question_id": "gen-n5-071",
+    "source": "jlpt_n5_generated_test_1.json",
+    "status": "exact_choices",
+    "brief": "4 numbered clocks: 1=9:00, 2=9:30, 3=10:00, 4=10:30",
+    "asset": "gen-n5-071.svg"
+  },
+  {
+    "question_id": "gen-n5-074",
+    "source": "jlpt_n5_generated_test_1.json",
+    "status": "exact_choices",
+    "brief": "Picture items ア=傘(umbrella), イ=辞書(dictionary), ウ=カメラ(camera)",
+    "asset": "gen-n5-074.svg"
+  },
+  {
+    "question_id": "gen-n5-078",
+    "source": "jlpt_n5_generated_test_1.json",
+    "status": "exact_choices",
+    "brief": "4 room layouts",
+    "asset": "gen-n5-078.svg"
+  },
+  {
+    "question_id": "gen-n5-081",
+    "source": "jlpt_n5_generated_test_1.json",
+    "status": "scene_draft",
+    "brief": "→ Student entering teacher's office",
+    "prompt": "Student entering teacher's office",
+    "seed": 3332158425,
+    "asset": "gen-n5-081.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-082",
+    "source": "jlpt_n5_generated_test_1.json",
+    "status": "scene_draft",
+    "brief": "→ Person offering to carry an elderly person's heavy bag",
+    "prompt": "Person offering to carry an elderly person's heavy bag",
+    "seed": 3019166778,
+    "asset": "gen-n5-082.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-083",
+    "source": "jlpt_n5_generated_test_1.json",
+    "status": "scene_draft",
+    "brief": "→ Customer at a bakery pointing at bread",
+    "prompt": "Customer at a bakery pointing at bread",
+    "seed": 1514283708,
+    "asset": "gen-n5-083.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-084",
+    "source": "jlpt_n5_generated_test_1.json",
+    "status": "scene_draft",
+    "brief": "→ Student asking to borrow a friend's pen",
+    "prompt": "Student asking to borrow a friend's pen",
+    "seed": 4044242825,
+    "asset": "gen-n5-084.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-085",
+    "source": "jlpt_n5_generated_test_1.json",
+    "status": "scene_draft",
+    "brief": "→ Person leaving home in the morning",
+    "prompt": "Person leaving home in the morning",
+    "seed": 2874514571,
+    "asset": "gen-n5-085.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t2-074",
+    "source": "jlpt_n5_generated_test_2.json",
+    "status": "exact_choices",
+    "brief": "Picture items ア=ノート(notebook), イ=えんぴつ(pencil), ウ=かばん(bag)",
+    "asset": "gen-n5-t2-074.svg"
+  },
+  {
+    "question_id": "gen-n5-t2-078",
+    "source": "jlpt_n5_generated_test_2.json",
+    "status": "exact_choices",
+    "brief": "4 room layouts",
+    "asset": "gen-n5-t2-078.svg"
+  },
+  {
+    "question_id": "gen-n5-t2-081",
+    "source": "jlpt_n5_generated_test_2.json",
+    "status": "scene_draft",
+    "brief": "→ Person arriving at home",
+    "prompt": "Person arriving at home",
+    "seed": 3528214518,
+    "asset": "gen-n5-t2-081.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t2-082",
+    "source": "jlpt_n5_generated_test_2.json",
+    "status": "scene_draft",
+    "brief": "→ Student wanting to pass in front of someone",
+    "prompt": "Student wanting to pass in front of someone",
+    "seed": 4228521882,
+    "asset": "gen-n5-t2-082.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t2-083",
+    "source": "jlpt_n5_generated_test_2.json",
+    "status": "scene_draft",
+    "brief": "→ Person finishing a meal",
+    "prompt": "Person finishing a meal",
+    "seed": 3815654371,
+    "asset": "gen-n5-t2-083.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t2-084",
+    "source": "jlpt_n5_generated_test_2.json",
+    "status": "scene_draft",
+    "brief": "→ Person handing over a bag to help",
+    "prompt": "Person handing over a bag to help",
+    "seed": 1603050697,
+    "asset": "gen-n5-t2-084.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t2-085",
+    "source": "jlpt_n5_generated_test_2.json",
+    "status": "scene_draft",
+    "brief": "→ Person leaving a room when teacher stays",
+    "prompt": "Person leaving a room when teacher stays",
+    "seed": 2122171278,
+    "asset": "gen-n5-t2-085.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t3-074",
+    "source": "jlpt_n5_generated_test_3.json",
+    "status": "exact_choices",
+    "brief": "Picture items ア=かさ(umbrella), イ=カメラ(camera), ウ=おべんとう(lunchbox)",
+    "asset": "gen-n5-t3-074.svg"
+  },
+  {
+    "question_id": "gen-n5-t3-078",
+    "source": "jlpt_n5_generated_test_3.json",
+    "status": "exact_choices",
+    "brief": "4 table setups",
+    "asset": "gen-n5-t3-078.svg"
+  },
+  {
+    "question_id": "gen-n5-t3-081",
+    "source": "jlpt_n5_generated_test_3.json",
+    "status": "scene_draft",
+    "brief": "→ Person leaving home in the morning",
+    "prompt": "Person leaving home in the morning",
+    "seed": 385227885,
+    "asset": "gen-n5-t3-081.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t3-082",
+    "source": "jlpt_n5_generated_test_3.json",
+    "status": "scene_draft",
+    "brief": "→ Student asking teacher to borrow a pen",
+    "prompt": "Student asking teacher to borrow a pen",
+    "seed": 2487029178,
+    "asset": "gen-n5-t3-082.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t3-083",
+    "source": "jlpt_n5_generated_test_3.json",
+    "status": "scene_draft",
+    "brief": "→ Guest asking permission to sit on a chair",
+    "prompt": "Guest asking permission to sit on a chair",
+    "seed": 2181861072,
+    "asset": "gen-n5-t3-083.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t3-084",
+    "source": "jlpt_n5_generated_test_3.json",
+    "status": "scene_draft",
+    "brief": "→ Customer ordering at a cafe",
+    "prompt": "Customer ordering at a cafe",
+    "seed": 1330658421,
+    "asset": "gen-n5-t3-084.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t3-085",
+    "source": "jlpt_n5_generated_test_3.json",
+    "status": "scene_draft",
+    "brief": "→ Person apologizing for bumping into someone on a train",
+    "prompt": "Person apologizing for bumping into someone on a train",
+    "seed": 3870619878,
+    "asset": "gen-n5-t3-085.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t4-074",
+    "source": "jlpt_n5_generated_test_4.json",
+    "status": "exact_choices",
+    "brief": "Picture items ア=ぼうし(hat), イ=タオル(towel), ウ=のみもの(drink)",
+    "asset": "gen-n5-t4-074.svg"
+  },
+  {
+    "question_id": "gen-n5-t4-078",
+    "source": "jlpt_n5_generated_test_4.json",
+    "status": "exact_choices",
+    "brief": "4 cat positions",
+    "asset": "gen-n5-t4-078.svg"
+  },
+  {
+    "question_id": "gen-n5-t4-081",
+    "source": "jlpt_n5_generated_test_4.json",
+    "status": "scene_draft",
+    "brief": "→ Person returning home",
+    "prompt": "Person returning home",
+    "seed": 1657962423,
+    "asset": "gen-n5-t4-081.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t4-082",
+    "source": "jlpt_n5_generated_test_4.json",
+    "status": "scene_draft",
+    "brief": "→ Person finishing a meal",
+    "prompt": "Person finishing a meal",
+    "seed": 1579974021,
+    "asset": "gen-n5-t4-082.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t4-083",
+    "source": "jlpt_n5_generated_test_4.json",
+    "status": "scene_draft",
+    "brief": "→ Tourist asking passerby to take a photo",
+    "prompt": "Tourist asking passerby to take a photo",
+    "seed": 568491791,
+    "asset": "gen-n5-t4-083.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t4-084",
+    "source": "jlpt_n5_generated_test_4.json",
+    "status": "scene_draft",
+    "brief": "→ Shop clerk greeting an entering customer",
+    "prompt": "Shop clerk greeting an entering customer",
+    "seed": 459008124,
+    "asset": "gen-n5-t4-084.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t4-085",
+    "source": "jlpt_n5_generated_test_4.json",
+    "status": "scene_draft",
+    "brief": "→ Visitor entering a friend's house",
+    "prompt": "Visitor entering a friend's house",
+    "seed": 761040786,
+    "asset": "gen-n5-t4-085.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t5-081",
+    "source": "jlpt_n5_generated_test_5.json",
+    "status": "scene_draft",
+    "brief": "ともだちの うちを 出る とき",
+    "prompt": "ともだちの うちを 出る とき",
+    "seed": 3385222558,
+    "asset": "gen-n5-t5-081.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t5-082",
+    "source": "jlpt_n5_generated_test_5.json",
+    "status": "scene_draft",
+    "brief": "ごはんを 食べる まえ",
+    "prompt": "ごはんを 食べる まえ",
+    "seed": 3126509086,
+    "asset": "gen-n5-t5-082.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t5-083",
+    "source": "jlpt_n5_generated_test_5.json",
+    "status": "scene_draft",
+    "brief": "みちで 人の あしを ふんで しまいました",
+    "prompt": "みちで 人の あしを ふんで しまいました",
+    "seed": 125500923,
+    "asset": "gen-n5-t5-083.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t5-084",
+    "source": "jlpt_n5_generated_test_5.json",
+    "status": "scene_draft",
+    "brief": "としょかんで ほんを かりたい とき",
+    "prompt": "としょかんで ほんを かりたい とき",
+    "seed": 3709452036,
+    "asset": "gen-n5-t5-084.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t5-085",
+    "source": "jlpt_n5_generated_test_5.json",
+    "status": "scene_draft",
+    "brief": "えきいんに きっぷの かいかたを ききたい とき",
+    "prompt": "えきいんに きっぷの かいかたを ききたい とき",
+    "seed": 1140186873,
+    "asset": "gen-n5-t5-085.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t6-074",
+    "source": "jlpt_n5_generated_test_6.json",
+    "status": "exact_choices",
+    "brief": "4 umbrella rack illustrations: 1=long blue umbrella on left, 2=folding blue umbrella on left, 3=long red umbrella on right, 4=folding red umbrella on right",
+    "asset": "gen-n5-t6-074.svg"
+  },
+  {
+    "question_id": "gen-n5-t6-080",
+    "source": "jlpt_n5_generated_test_6.json",
+    "status": "exact_choices",
+    "brief": "4 class schedule cards: 1=Mon & Wed 18:00-19:00, 2=Tue & Thu 18:00-19:00, 3=Tue & Thu 19:00-20:00, 4=Mon & Wed 19:00-20:00",
+    "asset": "gen-n5-t6-080.svg"
+  },
+  {
+    "question_id": "gen-n5-t6-081",
+    "source": "jlpt_n5_generated_test_6.json",
+    "status": "scene_draft",
+    "brief": "→ Person leaving the house and saying goodbye to family",
+    "prompt": "Person leaving the house and saying goodbye to family",
+    "seed": 4283488933,
+    "asset": "gen-n5-t6-081.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t6-082",
+    "source": "jlpt_n5_generated_test_6.json",
+    "status": "scene_draft",
+    "brief": "→ Person asking a clerk where the restrooms are in a department store",
+    "prompt": "Person asking a clerk where the restrooms are in a department store",
+    "seed": 3610548647,
+    "asset": "gen-n5-t6-082.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t6-083",
+    "source": "jlpt_n5_generated_test_6.json",
+    "status": "scene_draft",
+    "brief": "→ Person apologizing for spilling water on a friend's notebook",
+    "prompt": "Person apologizing for spilling water on a friend's notebook",
+    "seed": 3642101985,
+    "asset": "gen-n5-t6-083.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t6-084",
+    "source": "jlpt_n5_generated_test_6.json",
+    "status": "scene_draft",
+    "brief": "→ Person greeting a neighbor they meet in the evening",
+    "prompt": "Person greeting a neighbor they meet in the evening",
+    "seed": 328316513,
+    "asset": "gen-n5-t6-084.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t6-085",
+    "source": "jlpt_n5_generated_test_6.json",
+    "status": "scene_draft",
+    "brief": "→ Person asking a teacher to speak a little more slowly",
+    "prompt": "Person asking a teacher to speak a little more slowly",
+    "seed": 1032908999,
+    "asset": "gen-n5-t6-085.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t7-074",
+    "source": "jlpt_n5_generated_test_7.json",
+    "status": "exact_choices",
+    "brief": "4 table arrangements: 1=fork on left, spoon on right; 2=chopsticks horizontally in front, bowl on left, cup on right; 3=chopsticks vertically on right, bowl on right; 4=spoon and fork on right",
+    "asset": "gen-n5-t7-074.svg"
+  },
+  {
+    "question_id": "gen-n5-t7-080",
+    "source": "jlpt_n5_generated_test_7.json",
+    "status": "exact_choices",
+    "brief": "4 weather icons for tomorrow: 1=cloudy then rain, 2=sunny all day, 3=rain then sunny, 4=snow",
+    "asset": "gen-n5-t7-080.svg"
+  },
+  {
+    "question_id": "gen-n5-t7-081",
+    "source": "jlpt_n5_generated_test_7.json",
+    "status": "scene_draft",
+    "brief": "→ Student greeting teacher in the morning at school",
+    "prompt": "Student greeting teacher in the morning at school",
+    "seed": 1340990925,
+    "asset": "gen-n5-t7-081.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t7-082",
+    "source": "jlpt_n5_generated_test_7.json",
+    "status": "scene_draft",
+    "brief": "→ Person thanking a colleague who picked up their dropped pen",
+    "prompt": "Person thanking a colleague who picked up their dropped pen",
+    "seed": 3551135553,
+    "asset": "gen-n5-t7-082.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t7-083",
+    "source": "jlpt_n5_generated_test_7.json",
+    "status": "scene_draft",
+    "brief": "→ Customer in a shop asking to see a bag on the shelf",
+    "prompt": "Customer in a shop asking to see a bag on the shelf",
+    "seed": 3712395069,
+    "asset": "gen-n5-t7-083.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t7-084",
+    "source": "jlpt_n5_generated_test_7.json",
+    "status": "scene_draft",
+    "brief": "→ Person entering a friend's room after knocking",
+    "prompt": "Person entering a friend's room after knocking",
+    "seed": 2738547259,
+    "asset": "gen-n5-t7-084.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t7-085",
+    "source": "jlpt_n5_generated_test_7.json",
+    "status": "scene_draft",
+    "brief": "→ Guest finishing a meal at a friend's house",
+    "prompt": "Guest finishing a meal at a friend's house",
+    "seed": 3745641818,
+    "asset": "gen-n5-t7-085.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t8-074",
+    "source": "jlpt_n5_generated_test_8.json",
+    "status": "exact_choices",
+    "brief": "4 desk setups: 1=bag on chair, book on desk; 2=bag under desk, cup on desk; 3=bag under desk, book on left of desk, pen on right; 4=book under desk, bag on desk",
+    "asset": "gen-n5-t8-074.svg"
+  },
+  {
+    "question_id": "gen-n5-t8-080",
+    "source": "jlpt_n5_generated_test_8.json",
+    "status": "exact_choices",
+    "brief": "4 train departure boards: 1=10:15 Track 1, 2=10:15 Track 2, 3=10:30 Track 1, 4=10:30 Track 2",
+    "asset": "gen-n5-t8-080.svg"
+  },
+  {
+    "question_id": "gen-n5-t8-081",
+    "source": "jlpt_n5_generated_test_8.json",
+    "status": "scene_draft",
+    "brief": "→ Person going to bed at night saying goodnight to parents",
+    "prompt": "Person going to bed at night saying goodnight to parents",
+    "seed": 1390201070,
+    "asset": "gen-n5-t8-081.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t8-082",
+    "source": "jlpt_n5_generated_test_8.json",
+    "status": "scene_draft",
+    "brief": "→ Person about to start eating lunch",
+    "prompt": "Person about to start eating lunch",
+    "seed": 2623024656,
+    "asset": "gen-n5-t8-082.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t8-083",
+    "source": "jlpt_n5_generated_test_8.json",
+    "status": "scene_draft",
+    "brief": "→ Shop clerk welcoming a customer entering a store",
+    "prompt": "Shop clerk welcoming a customer entering a store",
+    "seed": 552239649,
+    "asset": "gen-n5-t8-083.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t8-084",
+    "source": "jlpt_n5_generated_test_8.json",
+    "status": "scene_draft",
+    "brief": "→ Person asking a stranger on the street for directions to the station",
+    "prompt": "Person asking a stranger on the street for directions to the station",
+    "seed": 1241492044,
+    "asset": "gen-n5-t8-084.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t8-085",
+    "source": "jlpt_n5_generated_test_8.json",
+    "status": "scene_draft",
+    "brief": "→ Person apologizing for arriving 5 minutes late to a meeting with a friend",
+    "prompt": "Person apologizing for arriving 5 minutes late to a meeting with a friend",
+    "seed": 2407591720,
+    "asset": "gen-n5-t8-085.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t9-074",
+    "source": "jlpt_n5_generated_test_9.json",
+    "status": "exact_choices",
+    "brief": "4 cake box choices: 1=2 strawberry cakes and 1 chocolate cake, 2=1 strawberry cake and 2 chocolate cakes, 3=3 strawberry cakes, 4=3 chocolate cakes",
+    "asset": "gen-n5-t9-074.svg"
+  },
+  {
+    "question_id": "gen-n5-t9-080",
+    "source": "jlpt_n5_generated_test_9.json",
+    "status": "exact_choices",
+    "brief": "4 store hours signs: 1=9:00-18:00 Closed Mon, 2=10:00-19:00 Closed Wed, 3=10:00-19:00 Closed Mon, 4=9:00-18:00 Closed Wed",
+    "asset": "gen-n5-t9-080.svg"
+  },
+  {
+    "question_id": "gen-n5-t9-081",
+    "source": "jlpt_n5_generated_test_9.json",
+    "status": "scene_draft",
+    "brief": "→ Person handing a birthday gift to a friend",
+    "prompt": "Person handing a birthday gift to a friend",
+    "seed": 1750845923,
+    "asset": "gen-n5-t9-081.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t9-082",
+    "source": "jlpt_n5_generated_test_9.json",
+    "status": "scene_draft",
+    "brief": "→ Person asking a waiter for water in a restaurant",
+    "prompt": "Person asking a waiter for water in a restaurant",
+    "seed": 913726534,
+    "asset": "gen-n5-t9-082.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t9-083",
+    "source": "jlpt_n5_generated_test_9.json",
+    "status": "scene_draft",
+    "brief": "→ Person stepping on someone's foot on a crowded train",
+    "prompt": "Person stepping on someone's foot on a crowded train",
+    "seed": 3697331206,
+    "asset": "gen-n5-t9-083.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t9-084",
+    "source": "jlpt_n5_generated_test_9.json",
+    "status": "scene_draft",
+    "brief": "→ Guest arriving at a friend's front door",
+    "prompt": "Guest arriving at a friend's front door",
+    "seed": 3309510989,
+    "asset": "gen-n5-t9-084.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t9-085",
+    "source": "jlpt_n5_generated_test_9.json",
+    "status": "scene_draft",
+    "brief": "→ Person asking a friend to take a photo of them",
+    "prompt": "Person asking a friend to take a photo of them",
+    "seed": 1431518079,
+    "asset": "gen-n5-t9-085.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t10-074",
+    "source": "jlpt_n5_generated_test_10.json",
+    "status": "exact_choices",
+    "brief": "4 bento box layouts: 1=rice on right, fish on left; 2=rice on left, meat on right; 3=rice on right, meat on left; 4=rice on left, fish on right, salad in middle",
+    "asset": "gen-n5-t10-074.svg"
+  },
+  {
+    "question_id": "gen-n5-t10-080",
+    "source": "jlpt_n5_generated_test_10.json",
+    "status": "exact_choices",
+    "brief": "4 bus stop signs: 1=Platform 2 Departs 14:20, 2=Platform 2 Departs 14:40, 3=Platform 4 Departs 14:20, 4=Platform 4 Departs 14:40",
+    "asset": "gen-n5-t10-080.svg"
+  },
+  {
+    "question_id": "gen-n5-t10-081",
+    "source": "jlpt_n5_generated_test_10.json",
+    "status": "scene_draft",
+    "brief": "→ Person leaving work for the day saying goodbye to coworkers",
+    "prompt": "Person leaving work for the day saying goodbye to coworkers",
+    "seed": 1880698999,
+    "asset": "gen-n5-t10-081.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t10-082",
+    "source": "jlpt_n5_generated_test_10.json",
+    "status": "scene_draft",
+    "brief": "→ Person receiving a gift from a friend",
+    "prompt": "Person receiving a gift from a friend",
+    "seed": 2377588935,
+    "asset": "gen-n5-t10-082.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t10-083",
+    "source": "jlpt_n5_generated_test_10.json",
+    "status": "scene_draft",
+    "brief": "→ Person asking a clerk how much a shirt costs",
+    "prompt": "Person asking a clerk how much a shirt costs",
+    "seed": 2807906358,
+    "asset": "gen-n5-t10-083.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t10-084",
+    "source": "jlpt_n5_generated_test_10.json",
+    "status": "scene_draft",
+    "brief": "→ Guest leaving a friend's house after visiting",
+    "prompt": "Guest leaving a friend's house after visiting",
+    "seed": 1341165377,
+    "asset": "gen-n5-t10-084.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t10-085",
+    "source": "jlpt_n5_generated_test_10.json",
+    "status": "scene_draft",
+    "brief": "→ Person asking a stranger to move slightly so they can pass on a train",
+    "prompt": "Person asking a stranger to move slightly so they can pass on a train",
+    "seed": 1350774702,
+    "asset": "gen-n5-t10-085.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t11-081",
+    "source": "jlpt_n5_generated_test_11.json",
+    "status": "scene_draft",
+    "brief": "あさ せんせいに あいました",
+    "prompt": "あさ せんせいに あいました",
+    "seed": 3583256238,
+    "asset": "gen-n5-t11-081.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t11-082",
+    "source": "jlpt_n5_generated_test_11.json",
+    "status": "scene_draft",
+    "brief": "ともだちから プレゼントを もらいました",
+    "prompt": "ともだちから プレゼントを もらいました",
+    "seed": 2954817260,
+    "asset": "gen-n5-t11-082.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t11-083",
+    "source": "jlpt_n5_generated_test_11.json",
+    "status": "scene_draft",
+    "brief": "レストランで ちゅうもんしたい とき",
+    "prompt": "レストランで ちゅうもんしたい とき",
+    "seed": 1287548578,
+    "asset": "gen-n5-t11-083.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t11-084",
+    "source": "jlpt_n5_generated_test_11.json",
+    "status": "scene_draft",
+    "brief": "ともだちが びょうきで ねて います",
+    "prompt": "ともだちが びょうきで ねて います",
+    "seed": 3879377757,
+    "asset": "gen-n5-t11-084.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t11-085",
+    "source": "jlpt_n5_generated_test_11.json",
+    "status": "scene_draft",
+    "brief": "でんしゃの なかで おとしよりに せきを ゆずります",
+    "prompt": "でんしゃの なかで おとしよりに せきを ゆずります",
+    "seed": 3414964077,
+    "asset": "gen-n5-t11-085.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t12-081",
+    "source": "jlpt_n5_generated_test_12.json",
+    "status": "scene_draft",
+    "brief": "よる ねる まえに かぞくに いいます",
+    "prompt": "よる ねる まえに かぞくに いいます",
+    "seed": 1737513502,
+    "asset": "gen-n5-t12-081.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t12-082",
+    "source": "jlpt_n5_generated_test_12.json",
+    "status": "scene_draft",
+    "brief": "うちへ かえって きました",
+    "prompt": "うちへ かえって きました",
+    "seed": 3044230083,
+    "asset": "gen-n5-t12-082.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t12-083",
+    "source": "jlpt_n5_generated_test_12.json",
+    "status": "scene_draft",
+    "brief": "ごはんを 食べおわりました",
+    "prompt": "ごはんを 食べおわりました",
+    "seed": 2100067334,
+    "asset": "gen-n5-t12-083.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t12-084",
+    "source": "jlpt_n5_generated_test_12.json",
+    "status": "scene_draft",
+    "brief": "ともだちが テストに ごうかくしました",
+    "prompt": "ともだちが テストに ごうかくしました",
+    "seed": 2886539878,
+    "asset": "gen-n5-t12-084.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t12-085",
+    "source": "jlpt_n5_generated_test_12.json",
+    "status": "scene_draft",
+    "brief": "みせで ようふくを きて みたいです",
+    "prompt": "みせで ようふくを きて みたいです",
+    "seed": 3911656268,
+    "asset": "gen-n5-t12-085.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t13-081",
+    "source": "jlpt_n5_generated_test_13.json",
+    "status": "scene_draft",
+    "brief": "うちを 出る とき かぞくに いいます",
+    "prompt": "うちを 出る とき かぞくに いいます",
+    "seed": 3770152213,
+    "asset": "gen-n5-t13-081.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t13-082",
+    "source": "jlpt_n5_generated_test_13.json",
+    "status": "scene_draft",
+    "brief": "みせに おきゃくさんが 来ました",
+    "prompt": "みせに おきゃくさんが 来ました",
+    "seed": 1248251540,
+    "asset": "gen-n5-t13-082.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t13-083",
+    "source": "jlpt_n5_generated_test_13.json",
+    "status": "scene_draft",
+    "brief": "ともだちと わかれる とき",
+    "prompt": "ともだちと わかれる とき",
+    "seed": 3138213822,
+    "asset": "gen-n5-t13-083.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t13-084",
+    "source": "jlpt_n5_generated_test_13.json",
+    "status": "scene_draft",
+    "brief": "せんせいの へやに 入る まえ",
+    "prompt": "せんせいの へやに 入る まえ",
+    "seed": 3403681527,
+    "asset": "gen-n5-t13-084.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t13-085",
+    "source": "jlpt_n5_generated_test_13.json",
+    "status": "scene_draft",
+    "brief": "しゃしんを とって もらいたい とき",
+    "prompt": "しゃしんを とって もらいたい とき",
+    "seed": 3591091625,
+    "asset": "gen-n5-t13-085.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t14-081",
+    "source": "jlpt_n5_generated_test_14.json",
+    "status": "scene_draft",
+    "brief": "ひる ともだちに あいました",
+    "prompt": "ひる ともだちに あいました",
+    "seed": 2425153668,
+    "asset": "gen-n5-t14-081.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t14-082",
+    "source": "jlpt_n5_generated_test_14.json",
+    "status": "scene_draft",
+    "brief": "あさ ともだちに あいました",
+    "prompt": "あさ ともだちに あいました",
+    "seed": 1398684120,
+    "asset": "gen-n5-t14-082.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t14-083",
+    "source": "jlpt_n5_generated_test_14.json",
+    "status": "scene_draft",
+    "brief": "しごとが おわって かいしゃを 出ます",
+    "prompt": "しごとが おわって かいしゃを 出ます",
+    "seed": 3959091864,
+    "asset": "gen-n5-t14-083.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t14-084",
+    "source": "jlpt_n5_generated_test_14.json",
+    "status": "scene_draft",
+    "brief": "ともだちが じぶんの うちへ 来ました",
+    "prompt": "ともだちが じぶんの うちへ 来ました",
+    "seed": 140120265,
+    "asset": "gen-n5-t14-084.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t14-085",
+    "source": "jlpt_n5_generated_test_14.json",
+    "status": "scene_draft",
+    "brief": "みせで りんごを 3つ かいたい とき",
+    "prompt": "みせで りんごを 3つ かいたい とき",
+    "seed": 2595894760,
+    "asset": "gen-n5-t14-085.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t15-081",
+    "source": "jlpt_n5_generated_test_15.json",
+    "status": "scene_draft",
+    "brief": "ともだちの たんじょうびです",
+    "prompt": "ともだちの たんじょうびです",
+    "seed": 614728978,
+    "asset": "gen-n5-t15-081.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t15-082",
+    "source": "jlpt_n5_generated_test_15.json",
+    "status": "scene_draft",
+    "brief": "ごはんを 食べる まえ",
+    "prompt": "ごはんを 食べる まえ",
+    "seed": 640153785,
+    "asset": "gen-n5-t15-082.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t15-083",
+    "source": "jlpt_n5_generated_test_15.json",
+    "status": "scene_draft",
+    "brief": "みせで ものを かいたい とき",
+    "prompt": "みせで ものを かいたい とき",
+    "seed": 409359801,
+    "asset": "gen-n5-t15-083.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t15-084",
+    "source": "jlpt_n5_generated_test_15.json",
+    "status": "scene_draft",
+    "brief": "うちへ かえって きました",
+    "prompt": "うちへ かえって きました",
+    "seed": 3036506201,
+    "asset": "gen-n5-t15-084.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t15-085",
+    "source": "jlpt_n5_generated_test_15.json",
+    "status": "scene_draft",
+    "brief": "にもつが おもくて こまって いる 人に いいます",
+    "prompt": "にもつが おもくて こまって いる 人に いいます",
+    "seed": 2946292925,
+    "asset": "gen-n5-t15-085.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t16-081",
+    "source": "jlpt_n5_generated_test_16.json",
+    "status": "scene_draft",
+    "brief": "あさ ともだちに あいました",
+    "prompt": "あさ ともだちに あいました",
+    "seed": 610367023,
+    "asset": "gen-n5-t16-081.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t16-082",
+    "source": "jlpt_n5_generated_test_16.json",
+    "status": "scene_draft",
+    "brief": "ともだちが びょうきです",
+    "prompt": "ともだちが びょうきです",
+    "seed": 1726525164,
+    "asset": "gen-n5-t16-082.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t16-083",
+    "source": "jlpt_n5_generated_test_16.json",
+    "status": "scene_draft",
+    "brief": "しゃしんを とっても いいか ききます",
+    "prompt": "しゃしんを とっても いいか ききます",
+    "seed": 3508932803,
+    "asset": "gen-n5-t16-083.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t16-084",
+    "source": "jlpt_n5_generated_test_16.json",
+    "status": "scene_draft",
+    "brief": "ひとの まえを とおります",
+    "prompt": "ひとの まえを とおります",
+    "seed": 1225024140,
+    "asset": "gen-n5-t16-084.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t16-085",
+    "source": "jlpt_n5_generated_test_16.json",
+    "status": "scene_draft",
+    "brief": "せんせいの へやに 入る まえに いいます",
+    "prompt": "せんせいの へやに 入る まえに いいます",
+    "seed": 3614607298,
+    "asset": "gen-n5-t16-085.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t17-081",
+    "source": "jlpt_n5_generated_test_17.json",
+    "status": "scene_draft",
+    "brief": "よる ねる まえに かぞくに いいます",
+    "prompt": "よる ねる まえに かぞくに いいます",
+    "seed": 2494626333,
+    "asset": "gen-n5-t17-081.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t17-082",
+    "source": "jlpt_n5_generated_test_17.json",
+    "status": "scene_draft",
+    "brief": "ごはんを 食べおわりました",
+    "prompt": "ごはんを 食べおわりました",
+    "seed": 465837775,
+    "asset": "gen-n5-t17-082.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t17-083",
+    "source": "jlpt_n5_generated_test_17.json",
+    "status": "scene_draft",
+    "brief": "ともだちの うちへ あそびに 行きました。ドアの まえで いいます",
+    "prompt": "ともだちの うちへ あそびに 行きました。ドアの まえで いいます",
+    "seed": 3695204911,
+    "asset": "gen-n5-t17-083.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t17-084",
+    "source": "jlpt_n5_generated_test_17.json",
+    "status": "scene_draft",
+    "brief": "えんぴつを わすれました。ともだちに いいます",
+    "prompt": "えんぴつを わすれました。ともだちに いいます",
+    "seed": 1569671621,
+    "asset": "gen-n5-t17-084.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t17-085",
+    "source": "jlpt_n5_generated_test_17.json",
+    "status": "scene_draft",
+    "brief": "しごとが おわって、さきに かいしゃを 出ます",
+    "prompt": "しごとが おわって、さきに かいしゃを 出ます",
+    "seed": 1152013902,
+    "asset": "gen-n5-t17-085.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t18-081",
+    "source": "jlpt_n5_generated_test_18.json",
+    "status": "scene_draft",
+    "brief": "ひるま ともだちに あいました",
+    "prompt": "ひるま ともだちに あいました",
+    "seed": 1395643868,
+    "asset": "gen-n5-t18-081.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t18-082",
+    "source": "jlpt_n5_generated_test_18.json",
+    "status": "scene_draft",
+    "brief": "あさ うちを 出ます。かぞくに いいます",
+    "prompt": "あさ うちを 出ます。かぞくに いいます",
+    "seed": 3286529223,
+    "asset": "gen-n5-t18-082.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t18-083",
+    "source": "jlpt_n5_generated_test_18.json",
+    "status": "scene_draft",
+    "brief": "ともだちの うちから かえります",
+    "prompt": "ともだちの うちから かえります",
+    "seed": 4074215455,
+    "asset": "gen-n5-t18-083.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t18-084",
+    "source": "jlpt_n5_generated_test_18.json",
+    "status": "scene_draft",
+    "brief": "でんしゃの なかで おとしよりに せきを ゆずります",
+    "prompt": "でんしゃの なかで おとしよりに せきを ゆずります",
+    "seed": 2485528234,
+    "asset": "gen-n5-t18-084.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t18-085",
+    "source": "jlpt_n5_generated_test_18.json",
+    "status": "scene_draft",
+    "brief": "みせの ひとに といれの ばしょを ききます",
+    "prompt": "みせの ひとに といれの ばしょを ききます",
+    "seed": 2962088387,
+    "asset": "gen-n5-t18-085.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t19-081",
+    "source": "jlpt_n5_generated_test_19.json",
+    "status": "scene_draft",
+    "brief": "よる ともだちに あいました",
+    "prompt": "よる ともだちに あいました",
+    "seed": 3792820793,
+    "asset": "gen-n5-t19-081.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t19-082",
+    "source": "jlpt_n5_generated_test_19.json",
+    "status": "scene_draft",
+    "brief": "ともだちに プレゼントを もらいました",
+    "prompt": "ともだちに プレゼントを もらいました",
+    "seed": 3679088178,
+    "asset": "gen-n5-t19-082.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t19-083",
+    "source": "jlpt_n5_generated_test_19.json",
+    "status": "scene_draft",
+    "brief": "みせに おきゃくさんが 来ました。てんいんが いいます",
+    "prompt": "みせに おきゃくさんが 来ました。てんいんが いいます",
+    "seed": 2313518493,
+    "asset": "gen-n5-t19-083.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t19-084",
+    "source": "jlpt_n5_generated_test_19.json",
+    "status": "scene_draft",
+    "brief": "ともだちの ペンを かりたいです",
+    "prompt": "ともだちの ペンを かりたいです",
+    "seed": 3220795238,
+    "asset": "gen-n5-t19-084.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t19-085",
+    "source": "jlpt_n5_generated_test_19.json",
+    "status": "scene_draft",
+    "brief": "せんせいの へやから 出る まえに いいます",
+    "prompt": "せんせいの へやから 出る まえに いいます",
+    "seed": 2521641069,
+    "asset": "gen-n5-t19-085.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t20-081",
+    "source": "jlpt_n5_generated_test_20.json",
+    "status": "scene_draft_from_narration",
+    "brief": "レストランに 入(はい)りました。みせの ひとに なんと いいますか。",
+    "prompt": "レストランに 入(はい)りました。みせの ひとに なんと いいますか。",
+    "seed": 2148777127,
+    "asset": "gen-n5-t20-081.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t20-082",
+    "source": "jlpt_n5_generated_test_20.json",
+    "status": "scene_draft_from_narration",
+    "brief": "ともだちの うちへ あそびに 行(い)きました。げんかんで なんと いいますか。",
+    "prompt": "ともだちの うちへ あそびに 行(い)きました。げんかんで なんと いいますか。",
+    "seed": 1488920317,
+    "asset": "gen-n5-t20-082.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t20-083",
+    "source": "jlpt_n5_generated_test_20.json",
+    "status": "scene_draft_from_narration",
+    "brief": "えきで せんせいに あいました。せんせいに なんと いいますか。",
+    "prompt": "えきで せんせいに あいました。せんせいに なんと いいますか。",
+    "seed": 515356988,
+    "asset": "gen-n5-t20-083.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t20-084",
+    "source": "jlpt_n5_generated_test_20.json",
+    "status": "scene_draft_from_narration",
+    "brief": "しおを とって ほしいです。なん と いいますか。",
+    "prompt": "しおを とって ほしいです。なん と いいますか。",
+    "seed": 3986669727,
+    "asset": "gen-n5-t20-084.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t20-085",
+    "source": "jlpt_n5_generated_test_20.json",
+    "status": "scene_draft_from_narration",
+    "brief": "にもつが おもそうな おばあさんが います。なんと いいますか。",
+    "prompt": "にもつが おもそうな おばあさんが います。なんと いいますか。",
+    "seed": 1695333853,
+    "asset": "gen-n5-t20-085.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t21-081",
+    "source": "jlpt_n5_generated_test_21.json",
+    "status": "scene_draft_from_narration",
+    "brief": "ごはんを 食べる まえに、なんと いいますか。",
+    "prompt": "ごはんを 食べる まえに、なんと いいますか。",
+    "seed": 572464415,
+    "asset": "gen-n5-t21-081.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t21-082",
+    "source": "jlpt_n5_generated_test_21.json",
+    "status": "scene_draft_from_narration",
+    "brief": "みせで くつを はいて みたいです。みせの ひとに なんと いいますか。",
+    "prompt": "みせで くつを はいて みたいです。みせの ひとに なんと いいますか。",
+    "seed": 3103869473,
+    "asset": "gen-n5-t21-082.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t21-083",
+    "source": "jlpt_n5_generated_test_21.json",
+    "status": "scene_draft_from_narration",
+    "brief": "ともだちが テストに ごうかくしました。なんと いいますか。",
+    "prompt": "ともだちが テストに ごうかくしました。なんと いいますか。",
+    "seed": 914880098,
+    "asset": "gen-n5-t21-083.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t21-084",
+    "source": "jlpt_n5_generated_test_21.json",
+    "status": "scene_draft_from_narration",
+    "brief": "かぜを ひいた ともだちに なんと いいますか。",
+    "prompt": "かぜを ひいた ともだちに なんと いいますか。",
+    "seed": 3169356346,
+    "asset": "gen-n5-t21-084.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t21-085",
+    "source": "jlpt_n5_generated_test_21.json",
+    "status": "scene_draft_from_narration",
+    "brief": "しゃしんを とって ほしいです。ちかくの ひとに なんと いいますか。",
+    "prompt": "しゃしんを とって ほしいです。ちかくの ひとに なんと いいますか。",
+    "seed": 2445670693,
+    "asset": "gen-n5-t21-085.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t22-081",
+    "source": "jlpt_n5_generated_test_22.json",
+    "status": "scene_draft_from_narration",
+    "brief": "ごはんを 食べおわりました。なんと いいますか。",
+    "prompt": "ごはんを 食べおわりました。なんと いいますか。",
+    "seed": 628253411,
+    "asset": "gen-n5-t22-081.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t22-082",
+    "source": "jlpt_n5_generated_test_22.json",
+    "status": "scene_draft_from_narration",
+    "brief": "あさ うちを 出(で)ます。かぞくに なんと いいますか。",
+    "prompt": "あさ うちを 出(で)ます。かぞくに なんと いいますか。",
+    "seed": 3154788820,
+    "asset": "gen-n5-t22-082.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t22-083",
+    "source": "jlpt_n5_generated_test_22.json",
+    "status": "scene_draft_from_narration",
+    "brief": "ともだちの ペンを かりたいです。なんと いいますか。",
+    "prompt": "ともだちの ペンを かりたいです。なんと いいますか。",
+    "seed": 213377284,
+    "asset": "gen-n5-t22-083.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t22-084",
+    "source": "jlpt_n5_generated_test_22.json",
+    "status": "scene_draft_from_narration",
+    "brief": "あついですから、まどを あけて ほしいです。ちかくの ひとに なんと いいますか。",
+    "prompt": "あついですから、まどを あけて ほしいです。ちかくの ひとに なんと いいますか。",
+    "seed": 372916036,
+    "asset": "gen-n5-t22-084.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t22-085",
+    "source": "jlpt_n5_generated_test_22.json",
+    "status": "scene_draft_from_narration",
+    "brief": "ひとと ぶつかりました。なんと いいますか。",
+    "prompt": "ひとと ぶつかりました。なんと いいますか。",
+    "seed": 3725907289,
+    "asset": "gen-n5-t22-085.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t23-081",
+    "source": "jlpt_n5_generated_test_23.json",
+    "status": "scene_draft_from_narration",
+    "brief": "うちへ かえりました。かぞくに なんと いいますか。",
+    "prompt": "うちへ かえりました。かぞくに なんと いいますか。",
+    "seed": 4038928064,
+    "asset": "gen-n5-t23-081.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t23-082",
+    "source": "jlpt_n5_generated_test_23.json",
+    "status": "scene_draft_from_narration",
+    "brief": "よる ねる まえに、かぞくに なんと いいますか。",
+    "prompt": "よる ねる まえに、かぞくに なんと いいますか。",
+    "seed": 4176222031,
+    "asset": "gen-n5-t23-082.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t23-083",
+    "source": "jlpt_n5_generated_test_23.json",
+    "status": "scene_draft_from_narration",
+    "brief": "みせに ひとが 来(き)ました。みせの ひと は なんと いいますか。",
+    "prompt": "みせに ひとが 来(き)ました。みせの ひと は なんと いいますか。",
+    "seed": 871427267,
+    "asset": "gen-n5-t23-083.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t23-084",
+    "source": "jlpt_n5_generated_test_23.json",
+    "status": "scene_draft_from_narration",
+    "brief": "ともだちが じぶんの うちへ 来(き)ました。げんかんで なんと いいますか。",
+    "prompt": "ともだちが じぶんの うちへ 来(き)ました。げんかんで なんと いいますか。",
+    "seed": 205069929,
+    "asset": "gen-n5-t23-084.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t23-085",
+    "source": "jlpt_n5_generated_test_23.json",
+    "status": "scene_draft_from_narration",
+    "brief": "せんせいの へやに 入(はい)ります。ドアを ノックして、なんと いいますか。",
+    "prompt": "せんせいの へやに 入(はい)ります。ドアを ノックして、なんと いいますか。",
+    "seed": 1045516668,
+    "asset": "gen-n5-t23-085.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t24-081",
+    "source": "jlpt_n5_generated_test_24.json",
+    "status": "scene_draft_from_narration",
+    "brief": "せんせいに あいました。あさの あいさつは なんと いいますか。",
+    "prompt": "せんせいに あいました。あさの あいさつは なんと いいますか。",
+    "seed": 1414654665,
+    "asset": "gen-n5-t24-081.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t24-082",
+    "source": "jlpt_n5_generated_test_24.json",
+    "status": "scene_draft_from_narration",
+    "brief": "ともだちが じぶんの うちへ かえります。なんと いいますか。",
+    "prompt": "ともだちが じぶんの うちへ かえります。なんと いいますか。",
+    "seed": 1946565694,
+    "asset": "gen-n5-t24-082.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t24-083",
+    "source": "jlpt_n5_generated_test_24.json",
+    "status": "scene_draft_from_narration",
+    "brief": "レストランで ちゅうもんを したいです。みせの ひとを よぶ とき、なんと いいますか。",
+    "prompt": "レストランで ちゅうもんを したいです。みせの ひとを よぶ とき、なんと いいますか。",
+    "seed": 97056098,
+    "asset": "gen-n5-t24-083.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t24-084",
+    "source": "jlpt_n5_generated_test_24.json",
+    "status": "scene_draft_from_narration",
+    "brief": "でんわで やまださんを よんで ほしいです。なんと いいますか。",
+    "prompt": "でんわで やまださんを よんで ほしいです。なんと いいますか。",
+    "seed": 3281285677,
+    "asset": "gen-n5-t24-084.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t24-085",
+    "source": "jlpt_n5_generated_test_24.json",
+    "status": "scene_draft_from_narration",
+    "brief": "あめが ふって います。かさを わすれた ともだちに なんと いいますか。",
+    "prompt": "あめが ふって います。かさを わすれた ともだちに なんと いいますか。",
+    "seed": 8314509,
+    "asset": "gen-n5-t24-085.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t25-081",
+    "source": "jlpt_n5_generated_test_25.json",
+    "status": "scene_draft_from_narration",
+    "brief": "ごはんを 食べ おわりました。なんと いいますか。",
+    "prompt": "ごはんを 食べ おわりました。なんと いいますか。",
+    "seed": 1558402541,
+    "asset": "gen-n5-t25-081.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t25-082",
+    "source": "jlpt_n5_generated_test_25.json",
+    "status": "scene_draft_from_narration",
+    "brief": "ともだちに ペンを かりたいです。なんと いいますか。",
+    "prompt": "ともだちに ペンを かりたいです。なんと いいますか。",
+    "seed": 1475627919,
+    "asset": "gen-n5-t25-082.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t25-083",
+    "source": "jlpt_n5_generated_test_25.json",
+    "status": "scene_draft_from_narration",
+    "brief": "でんしゃの なかで、おとしよりが たって います。せきを ゆずるとき、なんと いいますか。",
+    "prompt": "でんしゃの なかで、おとしよりが たって います。せきを ゆずるとき、なんと いいますか。",
+    "seed": 1820288989,
+    "asset": "gen-n5-t25-083.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t25-084",
+    "source": "jlpt_n5_generated_test_25.json",
+    "status": "scene_draft_from_narration",
+    "brief": "ともだちの うちへ あそびに 行(い)きました。げんかんを 入(はい)るとき、なんと いいますか。",
+    "prompt": "ともだちの うちへ あそびに 行(い)きました。げんかんを 入(はい)るとき、なんと いいますか。",
+    "seed": 1134383266,
+    "asset": "gen-n5-t25-084.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t25-085",
+    "source": "jlpt_n5_generated_test_25.json",
+    "status": "scene_draft_from_narration",
+    "brief": "みせで りんごを 3つ ほしいです。みせの ひとに なんと いいますか。",
+    "prompt": "みせで りんごを 3つ ほしいです。みせの ひとに なんと いいますか。",
+    "seed": 1669487693,
+    "asset": "gen-n5-t25-085.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t26-081",
+    "source": "jlpt_n5_generated_test_26.json",
+    "status": "scene_draft_from_narration",
+    "brief": "あさ、いえを 出(で)るとき、かぞくに なんと いいますか。",
+    "prompt": "あさ、いえを 出(で)るとき、かぞくに なんと いいますか。",
+    "seed": 1748701015,
+    "asset": "gen-n5-t26-081.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t26-082",
+    "source": "jlpt_n5_generated_test_26.json",
+    "status": "scene_draft_from_narration",
+    "brief": "ひとに ぶつかりました。なんと いいますか。",
+    "prompt": "ひとに ぶつかりました。なんと いいますか。",
+    "seed": 3451229815,
+    "asset": "gen-n5-t26-082.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t26-083",
+    "source": "jlpt_n5_generated_test_26.json",
+    "status": "scene_draft_from_narration",
+    "brief": "プレゼントを もらいました。なんと いいますか。",
+    "prompt": "プレゼントを もらいました。なんと いいますか。",
+    "seed": 2916753759,
+    "asset": "gen-n5-t26-083.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t26-084",
+    "source": "jlpt_n5_generated_test_26.json",
+    "status": "scene_draft_from_narration",
+    "brief": "しごとが おわって、さきに かいしゃを 出(で)ます。ほかの ひとに なんと いいますか。",
+    "prompt": "しごとが おわって、さきに かいしゃを 出(で)ます。ほかの ひとに なんと いいますか。",
+    "seed": 3535189458,
+    "asset": "gen-n5-t26-084.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t26-085",
+    "source": "jlpt_n5_generated_test_26.json",
+    "status": "scene_draft_from_narration",
+    "brief": "ともだちが びょうきで ねて います。なんと いいますか。",
+    "prompt": "ともだちが びょうきで ねて います。なんと いいますか。",
+    "seed": 1588594837,
+    "asset": "gen-n5-t26-085.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t27-081",
+    "source": "jlpt_n5_generated_test_27.json",
+    "status": "scene_draft_from_narration",
+    "brief": "ごはんを 食べ はじめます。なんと いいますか。",
+    "prompt": "ごはんを 食べ はじめます。なんと いいますか。",
+    "seed": 1393412834,
+    "asset": "gen-n5-t27-081.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t27-082",
+    "source": "jlpt_n5_generated_test_27.json",
+    "status": "scene_draft_from_narration",
+    "brief": "ともだちが じぶんの うちへ かえってきました。かぞくは なんと いいますか。",
+    "prompt": "ともだちが じぶんの うちへ かえってきました。かぞくは なんと いいますか。",
+    "seed": 2343417652,
+    "asset": "gen-n5-t27-082.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t27-083",
+    "source": "jlpt_n5_generated_test_27.json",
+    "status": "scene_draft_from_narration",
+    "brief": "みちで せんせいに あいました。よるの あいさつは なんと いいますか。",
+    "prompt": "みちで せんせいに あいました。よるの あいさつは なんと いいますか。",
+    "seed": 878892098,
+    "asset": "gen-n5-t27-083.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t27-084",
+    "source": "jlpt_n5_generated_test_27.json",
+    "status": "scene_draft_from_narration",
+    "brief": "ともだちの うちから かえります。げんかんで なんと いいますか。",
+    "prompt": "ともだちの うちから かえります。げんかんで なんと いいますか。",
+    "seed": 592845717,
+    "asset": "gen-n5-t27-084.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t27-085",
+    "source": "jlpt_n5_generated_test_27.json",
+    "status": "scene_draft_from_narration",
+    "brief": "みせの ひとに この くつを はいて みたいです。なんと いいますか。",
+    "prompt": "みせの ひとに この くつを はいて みたいです。なんと いいますか。",
+    "seed": 3569674754,
+    "asset": "gen-n5-t27-085.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t28-081",
+    "source": "jlpt_n5_generated_test_28.json",
+    "status": "scene_draft_from_narration",
+    "brief": "あさ、がっこうで せんせいに あいました。なんと いいますか。",
+    "prompt": "あさ、がっこうで せんせいに あいました。なんと いいますか。",
+    "seed": 3999272354,
+    "asset": "gen-n5-t28-081.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t28-082",
+    "source": "jlpt_n5_generated_test_28.json",
+    "status": "scene_draft_from_narration",
+    "brief": "いえに かえりました。かぞくに なんと いいますか。",
+    "prompt": "いえに かえりました。かぞくに なんと いいますか。",
+    "seed": 2544808160,
+    "asset": "gen-n5-t28-082.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t28-083",
+    "source": "jlpt_n5_generated_test_28.json",
+    "status": "scene_draft_from_narration",
+    "brief": "ともだちが テストで 100てんを とりました。なんと いいますか。",
+    "prompt": "ともだちが テストで 100てんを とりました。なんと いいますか。",
+    "seed": 1301490207,
+    "asset": "gen-n5-t28-083.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t28-084",
+    "source": "jlpt_n5_generated_test_28.json",
+    "status": "scene_draft_from_narration",
+    "brief": "レストランで スタッフを よびたいです。なんと いいますか。",
+    "prompt": "レストランで スタッフを よびたいです。なんと いいますか。",
+    "seed": 706574692,
+    "asset": "gen-n5-t28-084.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t28-085",
+    "source": "jlpt_n5_generated_test_28.json",
+    "status": "scene_draft_from_narration",
+    "brief": "でんわで ともだちと はなします。はじめの あいさつは なんと いいますか。",
+    "prompt": "でんわで ともだちと はなします。はじめの あいさつは なんと いいますか。",
+    "seed": 841328750,
+    "asset": "gen-n5-t28-085.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t29-081",
+    "source": "jlpt_n5_generated_test_29.json",
+    "status": "scene_draft_from_narration",
+    "brief": "ひる、みちで ともだちに あいました。なんと いいますか。",
+    "prompt": "ひる、みちで ともだちに あいました。なんと いいますか。",
+    "seed": 99386638,
+    "asset": "gen-n5-t29-081.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t29-082",
+    "source": "jlpt_n5_generated_test_29.json",
+    "status": "scene_draft_from_narration",
+    "brief": "おみせに おきゃくさんが 来(き)ました。みせの ひと は なんと いいますか。",
+    "prompt": "おみせに おきゃくさんが 来(き)ました。みせの ひと は なんと いいますか。",
+    "seed": 576697322,
+    "asset": "gen-n5-t29-082.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t29-083",
+    "source": "jlpt_n5_generated_test_29.json",
+    "status": "scene_draft_from_narration",
+    "brief": "ともだちに ペンを かして もらいました。かえす とき、なんと いいますか。",
+    "prompt": "ともだちに ペンを かして もらいました。かえす とき、なんと いいますか。",
+    "seed": 615285280,
+    "asset": "gen-n5-t29-083.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t29-084",
+    "source": "jlpt_n5_generated_test_29.json",
+    "status": "scene_draft_from_narration",
+    "brief": "しゃしんを とりたいです。ちかくの ひとに たのむ とき、なんと いいますか。",
+    "prompt": "しゃしんを とりたいです。ちかくの ひとに たのむ とき、なんと いいますか。",
+    "seed": 622941465,
+    "asset": "gen-n5-t29-084.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t29-085",
+    "source": "jlpt_n5_generated_test_29.json",
+    "status": "scene_draft_from_narration",
+    "brief": "あした テストが ある ともだちに なんと いいますか。",
+    "prompt": "あした テストが ある ともだちに なんと いいますか。",
+    "seed": 71951458,
+    "asset": "gen-n5-t29-085.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t30-081",
+    "source": "jlpt_n5_generated_test_30.json",
+    "status": "scene_draft_from_narration",
+    "brief": "あさ、がっこうで せんせいに あいました。なんと いいますか。",
+    "prompt": "あさ、がっこうで せんせいに あいました。なんと いいますか。",
+    "seed": 3948616646,
+    "asset": "gen-n5-t30-081.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t30-082",
+    "source": "jlpt_n5_generated_test_30.json",
+    "status": "scene_draft_from_narration",
+    "brief": "ともだちの うちへ あそびに 行(い)きました。げんかんで なんと いいますか。",
+    "prompt": "ともだちの うちへ あそびに 行(い)きました。げんかんで なんと いいますか。",
+    "seed": 559017690,
+    "asset": "gen-n5-t30-082.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t30-083",
+    "source": "jlpt_n5_generated_test_30.json",
+    "status": "scene_draft_from_narration",
+    "brief": "ごはんを 食べおわりました。なんと いいますか。",
+    "prompt": "ごはんを 食べおわりました。なんと いいますか。",
+    "seed": 2629303917,
+    "asset": "gen-n5-t30-083.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t30-084",
+    "source": "jlpt_n5_generated_test_30.json",
+    "status": "scene_draft_from_narration",
+    "brief": "みちが わかりません。ちかくの ひとに きく とき、なんと いいますか。",
+    "prompt": "みちが わかりません。ちかくの ひとに きく とき、なんと いいますか。",
+    "seed": 1236915958,
+    "asset": "gen-n5-t30-084.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t30-085",
+    "source": "jlpt_n5_generated_test_30.json",
+    "status": "scene_draft_from_narration",
+    "brief": "よる、ねる まえに かぞくに なんと いいますか。",
+    "prompt": "よる、ねる まえに かぞくに なんと いいますか。",
+    "seed": 620463693,
+    "asset": "gen-n5-t30-085.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t31-081",
+    "source": "jlpt_n5_generated_test_31.json",
+    "status": "scene_draft_from_narration",
+    "brief": "あさ、いえを 出(で)るとき、かぞくに なんと いいますか。",
+    "prompt": "あさ、いえを 出(で)るとき、かぞくに なんと いいますか。",
+    "seed": 2924783780,
+    "asset": "gen-n5-t31-081.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t31-082",
+    "source": "jlpt_n5_generated_test_31.json",
+    "status": "scene_draft_from_narration",
+    "brief": "うちへ かえった とき、かぞくに なんと いいますか。",
+    "prompt": "うちへ かえった とき、かぞくに なんと いいますか。",
+    "seed": 73736248,
+    "asset": "gen-n5-t31-082.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t31-083",
+    "source": "jlpt_n5_generated_test_31.json",
+    "status": "scene_draft_from_narration",
+    "brief": "でんしゃの なかで ひとりの ひと の あしを ふみました。なんと いいますか。",
+    "prompt": "でんしゃの なかで ひとりの ひと の あしを ふみました。なんと いいますか。",
+    "seed": 1563001090,
+    "asset": "gen-n5-t31-083.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t31-084",
+    "source": "jlpt_n5_generated_test_31.json",
+    "status": "scene_draft_from_narration",
+    "brief": "へやが あついです。ともだちに まどを あけて ほしい とき、なんと いいますか。",
+    "prompt": "へやが あついです。ともだちに まどを あけて ほしい とき、なんと いいますか。",
+    "seed": 3718125389,
+    "asset": "gen-n5-t31-084.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t31-085",
+    "source": "jlpt_n5_generated_test_31.json",
+    "status": "scene_draft_from_narration",
+    "brief": "しごとが おわって、さきに かいしゃを 出(で)ます。ほかの ひとに なんと いいますか。",
+    "prompt": "しごとが おわって、さきに かいしゃを 出(で)ます。ほかの ひとに なんと いいますか。",
+    "seed": 2008368299,
+    "asset": "gen-n5-t31-085.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t32-081",
+    "source": "jlpt_n5_generated_test_32.json",
+    "status": "scene_draft_from_narration",
+    "brief": "ごはんを 食べはじめる まえに、なんと いいますか。",
+    "prompt": "ごはんを 食べはじめる まえに、なんと いいますか。",
+    "seed": 1524558140,
+    "asset": "gen-n5-t32-081.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t32-082",
+    "source": "jlpt_n5_generated_test_32.json",
+    "status": "scene_draft_from_narration",
+    "brief": "かぞくが 「いってきます」と 言いました。なんと いいますか。",
+    "prompt": "かぞくが 「いってきます」と 言いました。なんと いいますか。",
+    "seed": 3712260373,
+    "asset": "gen-n5-t32-082.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t32-083",
+    "source": "jlpt_n5_generated_test_32.json",
+    "status": "scene_draft_from_narration",
+    "brief": "かぞくが 「ただいま」と 言って かえってきました。なんと いいますか。",
+    "prompt": "かぞくが 「ただいま」と 言って かえってきました。なんと いいますか。",
+    "seed": 1906977788,
+    "asset": "gen-n5-t32-083.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t32-084",
+    "source": "jlpt_n5_generated_test_32.json",
+    "status": "scene_draft_from_narration",
+    "brief": "せんせいの へやに 入(はい)る まえに、ドアを ノックして なんと いいますか。",
+    "prompt": "せんせいの へやに 入(はい)る まえに、ドアを ノックして なんと いいますか。",
+    "seed": 2834276825,
+    "asset": "gen-n5-t32-084.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t32-085",
+    "source": "jlpt_n5_generated_test_32.json",
+    "status": "scene_draft_from_narration",
+    "brief": "ともだちが おもい にもつを もって います。てつだいたい とき、なんと いいますか。",
+    "prompt": "ともだちが おもい にもつを もって います。てつだいたい とき、なんと いいますか。",
+    "seed": 3571918740,
+    "asset": "gen-n5-t32-085.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t33-081",
+    "source": "jlpt_n5_generated_test_33.json",
+    "status": "scene_draft_from_narration",
+    "brief": "ともだちの たんじょうびに おくりものを わたす とき、なんと いいますか。",
+    "prompt": "ともだちの たんじょうびに おくりものを わたす とき、なんと いいますか。",
+    "seed": 4237079067,
+    "asset": "gen-n5-t33-081.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t33-082",
+    "source": "jlpt_n5_generated_test_33.json",
+    "status": "scene_draft_from_narration",
+    "brief": "でんしゃに のろうと して います。お年寄(としよ)りに せきを ゆずる とき、なんと いいますか。",
+    "prompt": "でんしゃに のろうと して います。お年寄(としよ)りに せきを ゆずる とき、なんと いいますか。",
+    "seed": 4040604447,
+    "asset": "gen-n5-t33-082.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t33-083",
+    "source": "jlpt_n5_generated_test_33.json",
+    "status": "scene_draft_from_narration",
+    "brief": "あした ともだちが りょこうに 行(い)きます。なんと いいますか。",
+    "prompt": "あした ともだちが りょこうに 行(い)きます。なんと いいますか。",
+    "seed": 245784751,
+    "asset": "gen-n5-t33-083.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t33-084",
+    "source": "jlpt_n5_generated_test_33.json",
+    "status": "scene_draft_from_narration",
+    "brief": "レストランで ちゅうもんを したいです。みせの ひとを よぶ とき、なんと いいますか。",
+    "prompt": "レストランで ちゅうもんを したいです。みせの ひとを よぶ とき、なんと いいますか。",
+    "seed": 2066134552,
+    "asset": "gen-n5-t33-084.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t33-085",
+    "source": "jlpt_n5_generated_test_33.json",
+    "status": "scene_draft_from_narration",
+    "brief": "びょうきの ともだちに あいました。なんと いいますか。",
+    "prompt": "びょうきの ともだちに あいました。なんと いいますか。",
+    "seed": 4158846923,
+    "asset": "gen-n5-t33-085.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t34-081",
+    "source": "jlpt_n5_generated_test_34.json",
+    "status": "scene_draft_from_narration",
+    "brief": "ともだちの いえに あそびに 行(い)きました。げんかんで へやに はいる とき、なんと いいますか。",
+    "prompt": "ともだちの いえに あそびに 行(い)きました。げんかんで へやに はいる とき、なんと いいますか。",
+    "seed": 3439014106,
+    "asset": "gen-n5-t34-081.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t34-082",
+    "source": "jlpt_n5_generated_test_34.json",
+    "status": "scene_draft_from_narration",
+    "brief": "あさ かいしゃへ 行(い)く とき、かぞくに なんと いいますか。",
+    "prompt": "あさ かいしゃへ 行(い)く とき、かぞくに なんと いいますか。",
+    "seed": 3192393687,
+    "asset": "gen-n5-t34-082.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t34-083",
+    "source": "jlpt_n5_generated_test_34.json",
+    "status": "scene_draft_from_narration",
+    "brief": "よる ともだちと わかれます。なんと いいますか。",
+    "prompt": "よる ともだちと わかれます。なんと いいますか。",
+    "seed": 1748043674,
+    "asset": "gen-n5-t34-083.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t34-084",
+    "source": "jlpt_n5_generated_test_34.json",
+    "status": "scene_draft_from_narration",
+    "brief": "ひとに 道を ききたいです。はじめに なんと いいますか。",
+    "prompt": "ひとに 道を ききたいです。はじめに なんと いいますか。",
+    "seed": 144110452,
+    "asset": "gen-n5-t34-084.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t34-085",
+    "source": "jlpt_n5_generated_test_34.json",
+    "status": "scene_draft_from_narration",
+    "brief": "ごはんを 食べおわりました。なんと いいますか。",
+    "prompt": "ごはんを 食べおわりました。なんと いいますか。",
+    "seed": 2595051361,
+    "asset": "gen-n5-t34-085.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t35-081",
+    "source": "jlpt_n5_generated_test_35.json",
+    "status": "scene_draft_from_narration",
+    "brief": "ともだちの ペンを おとして しまいました。なんと いいますか。",
+    "prompt": "ともだちの ペンを おとして しまいました。なんと いいますか。",
+    "seed": 3790629048,
+    "asset": "gen-n5-t35-081.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t35-082",
+    "source": "jlpt_n5_generated_test_35.json",
+    "status": "scene_draft_from_narration",
+    "brief": "ごはんを 食べる まえに、なんと いいますか。",
+    "prompt": "ごはんを 食べる まえに、なんと いいますか。",
+    "seed": 1216810488,
+    "asset": "gen-n5-t35-082.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t35-083",
+    "source": "jlpt_n5_generated_test_35.json",
+    "status": "scene_draft_from_narration",
+    "brief": "うちへ かえった とき、かぞくに なんと いいますか。",
+    "prompt": "うちへ かえった とき、かぞくに なんと いいますか。",
+    "seed": 490719014,
+    "asset": "gen-n5-t35-083.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t35-084",
+    "source": "jlpt_n5_generated_test_35.json",
+    "status": "scene_draft_from_narration",
+    "brief": "みせに おきゃくさんが 来(き)ました。みせの ひと は なんと いいますか。",
+    "prompt": "みせに おきゃくさんが 来(き)ました。みせの ひと は なんと いいますか。",
+    "seed": 2856349728,
+    "asset": "gen-n5-t35-084.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t35-085",
+    "source": "jlpt_n5_generated_test_35.json",
+    "status": "scene_draft_from_narration",
+    "brief": "ともだちが おみやげを くれました。なんと いいますか。",
+    "prompt": "ともだちが おみやげを くれました。なんと いいますか。",
+    "seed": 595019900,
+    "asset": "gen-n5-t35-085.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t36-081",
+    "source": "jlpt_n5_generated_test_36.json",
+    "status": "scene_draft_from_narration",
+    "brief": "ともだちに ペンを かりたい とき、なんと いいますか。",
+    "prompt": "ともだちに ペンを かりたい とき、なんと いいますか。",
+    "seed": 488646436,
+    "asset": "gen-n5-t36-081.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t36-082",
+    "source": "jlpt_n5_generated_test_36.json",
+    "status": "scene_draft_from_narration",
+    "brief": "あさ せんせいに あいました。なんと いいますか。",
+    "prompt": "あさ せんせいに あいました。なんと いいますか。",
+    "seed": 976132155,
+    "asset": "gen-n5-t36-082.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t36-083",
+    "source": "jlpt_n5_generated_test_36.json",
+    "status": "scene_draft_from_narration",
+    "brief": "ともだちの いえから かえる とき、なんと いいますか。",
+    "prompt": "ともだちの いえから かえる とき、なんと いいますか。",
+    "seed": 2621520022,
+    "asset": "gen-n5-t36-083.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t36-084",
+    "source": "jlpt_n5_generated_test_36.json",
+    "status": "scene_draft_from_narration",
+    "brief": "じゅぎょうに おくれました。きょうしつに はいる とき、せんせいに なんと いいますか。",
+    "prompt": "じゅぎょうに おくれました。きょうしつに はいる とき、せんせいに なんと いいますか。",
+    "seed": 1915103418,
+    "asset": "gen-n5-t36-084.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t36-085",
+    "source": "jlpt_n5_generated_test_36.json",
+    "status": "scene_draft_from_narration",
+    "brief": "はじめて あう ひとに じこしょうかいを します。おわりに なんと いいますか。",
+    "prompt": "はじめて あう ひとに じこしょうかいを します。おわりに なんと いいますか。",
+    "seed": 956654699,
+    "asset": "gen-n5-t36-085.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t37-081",
+    "source": "jlpt_n5_generated_test_37.json",
+    "status": "scene_draft_from_narration",
+    "brief": "ともだちに 道を おしえて もらいました。なんと いいますか。",
+    "prompt": "ともだちに 道を おしえて もらいました。なんと いいますか。",
+    "seed": 3549031267,
+    "asset": "gen-n5-t37-081.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t37-082",
+    "source": "jlpt_n5_generated_test_37.json",
+    "status": "scene_draft_from_narration",
+    "brief": "よる ねる まえに、かぞくに なんと いいますか。",
+    "prompt": "よる ねる まえに、かぞくに なんと いいますか。",
+    "seed": 3398117334,
+    "asset": "gen-n5-t37-082.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t37-083",
+    "source": "jlpt_n5_generated_test_37.json",
+    "status": "scene_draft_from_narration",
+    "brief": "かぞくが うちへ かえって きました。なんと いいますか。",
+    "prompt": "かぞくが うちへ かえって きました。なんと いいますか。",
+    "seed": 175647107,
+    "asset": "gen-n5-t37-083.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t37-084",
+    "source": "jlpt_n5_generated_test_37.json",
+    "status": "scene_draft_from_narration",
+    "brief": "ともだちが びょうきで 入院(にゅういん)して います。おみまいに 行(い)って、かえる とき なんと いいますか。",
+    "prompt": "ともだちが びょうきで 入院(にゅういん)して います。おみまいに 行(い)って、かえる とき なんと いいますか。",
+    "seed": 3393442071,
+    "asset": "gen-n5-t37-084.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t37-085",
+    "source": "jlpt_n5_generated_test_37.json",
+    "status": "scene_draft_from_narration",
+    "brief": "でんしゃの なかで ひと の あしを ふんで しまいました。なんと いいますか。",
+    "prompt": "でんしゃの なかで ひと の あしを ふんで しまいました。なんと いいますか。",
+    "seed": 1924934308,
+    "asset": "gen-n5-t37-085.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t38-081",
+    "source": "jlpt_n5_generated_test_38.json",
+    "status": "scene_draft_from_narration",
+    "brief": "ともだちが 大学(だいがく)に ごうかくしました。なんと いいますか。",
+    "prompt": "ともだちが 大学(だいがく)に ごうかくしました。なんと いいますか。",
+    "seed": 3392188788,
+    "asset": "gen-n5-t38-081.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t38-082",
+    "source": "jlpt_n5_generated_test_38.json",
+    "status": "scene_draft_from_narration",
+    "brief": "ひる せんせいに あいました。なんと いいますか。",
+    "prompt": "ひる せんせいに あいました。なんと いいますか。",
+    "seed": 2466243594,
+    "asset": "gen-n5-t38-082.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t38-083",
+    "source": "jlpt_n5_generated_test_38.json",
+    "status": "scene_draft_from_narration",
+    "brief": "かぞくが かいしゃへ 出(で)かけます。なんと いいますか。",
+    "prompt": "かぞくが かいしゃへ 出(で)かけます。なんと いいますか。",
+    "seed": 2214672109,
+    "asset": "gen-n5-t38-083.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t38-084",
+    "source": "jlpt_n5_generated_test_38.json",
+    "status": "scene_draft_from_narration",
+    "brief": "しごとが おわって、さきに かえります。かいしゃの ひとに なんと いいますか。",
+    "prompt": "しごとが おわって、さきに かえります。かいしゃの ひとに なんと いいますか。",
+    "seed": 3986890397,
+    "asset": "gen-n5-t38-084.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t38-085",
+    "source": "jlpt_n5_generated_test_38.json",
+    "status": "scene_draft_from_narration",
+    "brief": "ひとに おれいを いわれました。「ありがとうございます」 と いわれたら、なんと いいますか。",
+    "prompt": "ひとに おれいを いわれました。「ありがとうございます」 と いわれたら、なんと いいますか。",
+    "seed": 617937867,
+    "asset": "gen-n5-t38-085.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t39-081",
+    "source": "jlpt_n5_generated_test_39.json",
+    "status": "scene_draft_from_narration",
+    "brief": "あさ ともだちに あいました。なんと いいますか。",
+    "prompt": "あさ ともだちに あいました。なんと いいますか。",
+    "seed": 612538942,
+    "asset": "gen-n5-t39-081.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t39-082",
+    "source": "jlpt_n5_generated_test_39.json",
+    "status": "scene_draft_from_narration",
+    "brief": "ごはんを 食べおわりました。なんと いいますか。",
+    "prompt": "ごはんを 食べおわりました。なんと いいますか。",
+    "seed": 471947454,
+    "asset": "gen-n5-t39-082.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t39-083",
+    "source": "jlpt_n5_generated_test_39.json",
+    "status": "scene_draft_from_narration",
+    "brief": "そとから うちへ かえりました。かぞくに なんと いいますか。",
+    "prompt": "そとから うちへ かえりました。かぞくに なんと いいますか。",
+    "seed": 3663477751,
+    "asset": "gen-n5-t39-083.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t39-084",
+    "source": "jlpt_n5_generated_test_39.json",
+    "status": "scene_draft_from_narration",
+    "brief": "ともだちの うちへ はいります。くつを ぬぐ まえに なんと いいますか。",
+    "prompt": "ともだちの うちへ はいります。くつを ぬぐ まえに なんと いいますか。",
+    "seed": 1193252440,
+    "asset": "gen-n5-t39-084.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t39-085",
+    "source": "jlpt_n5_generated_test_39.json",
+    "status": "scene_draft_from_narration",
+    "brief": "ともだちが かぜを ひきました。なんと いいますか。",
+    "prompt": "ともだちが かぜを ひきました。なんと いいますか。",
+    "seed": 748707531,
+    "asset": "gen-n5-t39-085.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t40-081",
+    "source": "jlpt_n5_generated_test_40.json",
+    "status": "scene_draft_from_narration",
+    "brief": "よる ねる まえに かぞくに なんと いいますか。",
+    "prompt": "よる ねる まえに かぞくに なんと いいますか。",
+    "seed": 3956105944,
+    "asset": "gen-n5-t40-081.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t40-082",
+    "source": "jlpt_n5_generated_test_40.json",
+    "status": "scene_draft_from_narration",
+    "brief": "これから ごはんを 食べます。なんと いいますか。",
+    "prompt": "これから ごはんを 食べます。なんと いいますか。",
+    "seed": 1389011777,
+    "asset": "gen-n5-t40-082.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t40-083",
+    "source": "jlpt_n5_generated_test_40.json",
+    "status": "scene_draft_from_narration",
+    "brief": "あさ うちを 出(で)ます。かぞくに なんと いいますか。",
+    "prompt": "あさ うちを 出(で)ます。かぞくに なんと いいますか。",
+    "seed": 999205001,
+    "asset": "gen-n5-t40-083.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t40-084",
+    "source": "jlpt_n5_generated_test_40.json",
+    "status": "scene_draft_from_narration",
+    "brief": "ともだちの あしを ふんで しまいました。なんと いいますか。",
+    "prompt": "ともだちの あしを ふんで しまいました。なんと いいますか。",
+    "seed": 1521491222,
+    "asset": "gen-n5-t40-084.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t40-085",
+    "source": "jlpt_n5_generated_test_40.json",
+    "status": "scene_draft_from_narration",
+    "brief": "ともだちが テストで 100てんを とりました。なんと いいますか。",
+    "prompt": "ともだちが テストで 100てんを とりました。なんと いいますか。",
+    "seed": 1312871013,
+    "asset": "gen-n5-t40-085.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t41-081",
+    "source": "jlpt_n5_generated_test_41.json",
+    "status": "scene_draft",
+    "brief": "→ 子どもが みんなと ばんごはんを たべはじめます。",
+    "prompt": "子どもが みんなと ばんごはんを たべはじめます。",
+    "seed": 2998614,
+    "asset": "gen-n5-t41-081.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t41-082",
+    "source": "jlpt_n5_generated_test_41.json",
+    "status": "scene_draft",
+    "brief": "→ としょかんで 生徒が 先生の えんぴつを かりたいです。",
+    "prompt": "としょかんで 生徒が 先生の えんぴつを かりたいです。",
+    "seed": 2509250898,
+    "asset": "gen-n5-t41-082.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t41-083",
+    "source": "jlpt_n5_generated_test_41.json",
+    "status": "scene_draft",
+    "brief": "→ おかあさんが 子どもに しゅくだいの ノートを みせて ほしいです。",
+    "prompt": "おかあさんが 子どもに しゅくだいの ノートを みせて ほしいです。",
+    "seed": 112274780,
+    "asset": "gen-n5-t41-083.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t41-084",
+    "source": "jlpt_n5_generated_test_41.json",
+    "status": "scene_draft",
+    "brief": "→ おきゃくさんが 大きい はこを もっています。みせの 人が それを みて、てつだいたいです。",
+    "prompt": "おきゃくさんが 大きい はこを もっています。みせの 人が それを みて、てつだいたいです。",
+    "seed": 2782324040,
+    "asset": "gen-n5-t41-084.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t41-085",
+    "source": "jlpt_n5_generated_test_41.json",
+    "status": "scene_draft",
+    "brief": "→ じゅぎょうの あと、子どもが あした また あう ともだちと わかれます。",
+    "prompt": "じゅぎょうの あと、子どもが あした また あう ともだちと わかれます。",
+    "seed": 1135779336,
+    "asset": "gen-n5-t41-085.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t42-081",
+    "source": "jlpt_n5_generated_test_42.json",
+    "status": "scene_draft",
+    "brief": "→ 客が はじめて ともだちの いえの 中に はいります。",
+    "prompt": "客が はじめて ともだちの いえの 中に はいります。",
+    "seed": 2601446818,
+    "asset": "gen-n5-t42-081.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t42-082",
+    "source": "jlpt_n5_generated_test_42.json",
+    "status": "scene_draft",
+    "brief": "→ 生徒が 先生の じゅぎょうで、教室の まどを あけたいです。",
+    "prompt": "生徒が 先生の じゅぎょうで、教室の まどを あけたいです。",
+    "seed": 2037284522,
+    "asset": "gen-n5-t42-082.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t42-083",
+    "source": "jlpt_n5_generated_test_42.json",
+    "status": "scene_draft",
+    "brief": "→ かばんを もって いる 子どもが せんせいに ドアを あけて ほしいです。",
+    "prompt": "かばんを もって いる 子どもが せんせいに ドアを あけて ほしいです。",
+    "seed": 1729481847,
+    "asset": "gen-n5-t42-083.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t42-084",
+    "source": "jlpt_n5_generated_test_42.json",
+    "status": "scene_draft",
+    "brief": "→ みせの 人が かいものを おえた おきゃくさんに おつりを わたします。",
+    "prompt": "みせの 人が かいものを おえた おきゃくさんに おつりを わたします。",
+    "seed": 73200043,
+    "asset": "gen-n5-t42-084.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t42-085",
+    "source": "jlpt_n5_generated_test_42.json",
+    "status": "scene_draft",
+    "brief": "→ むすこが あさ、うちを でて 学校へ いきます。ははは げんかんに います。",
+    "prompt": "むすこが あさ、うちを でて 学校へ いきます。ははは げんかんに います。",
+    "seed": 2646934936,
+    "asset": "gen-n5-t42-085.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t43-081",
+    "source": "jlpt_n5_generated_test_43.json",
+    "status": "scene_draft",
+    "brief": "→ ともだちが わすれた ぼうしを とどけて くれました。",
+    "prompt": "ともだちが わすれた ぼうしを とどけて くれました。",
+    "seed": 2765219796,
+    "asset": "gen-n5-t43-081.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t43-082",
+    "source": "jlpt_n5_generated_test_43.json",
+    "status": "scene_draft",
+    "brief": "→ 生徒が 先生の じしょで ことばを しらべたいです。先生に じしょを かりられるか ききます。",
+    "prompt": "生徒が 先生の じしょで ことばを しらべたいです。先生に じしょを かりられるか ききます。",
+    "seed": 4029849783,
+    "asset": "gen-n5-t43-082.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t43-083",
+    "source": "jlpt_n5_generated_test_43.json",
+    "status": "scene_draft",
+    "brief": "→ 学生が 先生に こたえを もう いちど 言って ほしいです。",
+    "prompt": "学生が 先生に こたえを もう いちど 言って ほしいです。",
+    "seed": 4128029361,
+    "asset": "gen-n5-t43-083.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t43-084",
+    "source": "jlpt_n5_generated_test_43.json",
+    "status": "scene_draft",
+    "brief": "→ 店の 人が めがねを さがして いる 客に、べつの めがねを てに とって みせようと します。",
+    "prompt": "店の 人が めがねを さがして いる 客に、べつの めがねを てに とって みせようと します。",
+    "seed": 1123656741,
+    "asset": "gen-n5-t43-084.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t43-085",
+    "source": "jlpt_n5_generated_test_43.json",
+    "status": "scene_draft",
+    "brief": "→ あさ、学校で 生徒が はじめて 先生に 会います。",
+    "prompt": "あさ、学校で 生徒が はじめて 先生に 会います。",
+    "seed": 566672601,
+    "asset": "gen-n5-t43-085.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t44-081",
+    "source": "jlpt_n5_generated_test_44.json",
+    "status": "scene_draft",
+    "brief": "→ よる、子が ねる まえに おとうさんに あいさつします。",
+    "prompt": "よる、子が ねる まえに おとうさんに あいさつします。",
+    "seed": 1520875585,
+    "asset": "gen-n5-t44-081.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t44-082",
+    "source": "jlpt_n5_generated_test_44.json",
+    "status": "scene_draft",
+    "brief": "→ 病院の まちあいしつで、人が あいて いる いすを つかって いいか となりの 人に ききます。",
+    "prompt": "病院の まちあいしつで、人が あいて いる いすを つかって いいか となりの 人に ききます。",
+    "seed": 2131532660,
+    "asset": "gen-n5-t44-082.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t44-083",
+    "source": "jlpt_n5_generated_test_44.json",
+    "status": "scene_draft",
+    "brief": "→ おきゃくさんが ケーキの ねだんが 見えないので、みせの 人に ねだんを 見せて ほしいです。",
+    "prompt": "おきゃくさんが ケーキの ねだんが 見えないので、みせの 人に ねだんを 見せて ほしいです。",
+    "seed": 2384194108,
+    "asset": "gen-n5-t44-083.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t44-084",
+    "source": "jlpt_n5_generated_test_44.json",
+    "status": "scene_draft",
+    "brief": "→ げんかんで 女の 人が かえって きた おとうとを むかえます。",
+    "prompt": "げんかんで 女の 人が かえって きた おとうとを むかえます。",
+    "seed": 977441043,
+    "asset": "gen-n5-t44-084.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t44-085",
+    "source": "jlpt_n5_generated_test_44.json",
+    "status": "scene_draft",
+    "brief": "→ 道で 人の あしを ふんだ 人が すぐに はなします。",
+    "prompt": "道で 人の あしを ふんだ 人が すぐに はなします。",
+    "seed": 1524960962,
+    "asset": "gen-n5-t44-085.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t45-081",
+    "source": "jlpt_n5_generated_test_45.json",
+    "status": "scene_draft",
+    "brief": "→ 親子が ばんごはんを たべおわりました。矢印は おさらを おいた 子どもです。",
+    "prompt": "親子が ばんごはんを たべおわりました。矢印は おさらを おいた 子どもです。",
+    "seed": 4011046997,
+    "asset": "gen-n5-t45-081.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t45-082",
+    "source": "jlpt_n5_generated_test_45.json",
+    "status": "scene_draft",
+    "brief": "→ おきゃくさんが シャツを かう まえに、じぶんで きて みたいです。",
+    "prompt": "おきゃくさんが シャツを かう まえに、じぶんで きて みたいです。",
+    "seed": 3513323691,
+    "asset": "gen-n5-t45-082.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t45-083",
+    "source": "jlpt_n5_generated_test_45.json",
+    "status": "scene_draft",
+    "brief": "→ いもうとが にいさんに めざましどけいを あしたまで かりたいと 言います。",
+    "prompt": "いもうとが にいさんに めざましどけいを あしたまで かりたいと 言います。",
+    "seed": 3337884678,
+    "asset": "gen-n5-t45-083.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t45-084",
+    "source": "jlpt_n5_generated_test_45.json",
+    "status": "scene_draft",
+    "brief": "→ 店の 人が おきゃくさんに かう パンの かずを ききます。",
+    "prompt": "店の 人が おきゃくさんに かう パンの かずを ききます。",
+    "seed": 1137726400,
+    "asset": "gen-n5-t45-084.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t45-085",
+    "source": "jlpt_n5_generated_test_45.json",
+    "status": "scene_draft",
+    "brief": "→ ともだちの たんじょうびに、子どもが ケーキを もった ともだちに いいます。",
+    "prompt": "ともだちの たんじょうびに、子どもが ケーキを もった ともだちに いいます。",
+    "seed": 2174109664,
+    "asset": "gen-n5-t45-085.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t46-081",
+    "source": "jlpt_n5_generated_test_46.json",
+    "status": "scene_draft",
+    "brief": "→ 夜、父が しごとから うちに かえって きました。矢印は げんかんに はいった 父です。",
+    "prompt": "A single original monochrome vector-like line drawing for a Japanese beginner listening exam. View a Japanese home entryway at eye level from inside the house. On the left, a middle-aged father in a plain work jacket steps through the open front door onto the lowered tiled entry floor. He carries a small rectangular work briefcase at his side. His body and shoes face into the house. On the right, one school-age child stands on the raised interior floor and turns to face him with empty hands. A dark patch of night is visible outside the open doorway. Empty white walls and a single clean step make the inside and outside clear. Both people are fully visible and separated by open space. Use consistent dark outlines, flat light gray fills, a white page, and a restrained textbook illustration style. No lettering, labels, signs, arrows, speech bubbles, logos, or frames.",
+    "seed": 46081,
+    "asset": "gen-n5-t46-081.png",
+    "uses_upsampler": false
+  },
+  {
+    "question_id": "gen-n5-t46-082",
+    "source": "jlpt_n5_generated_test_46.json",
+    "status": "scene_draft",
+    "brief": "→ 女の 人が えきの まえで、大きい にもつを もった 人を てつだいたいです。",
+    "prompt": "女の 人が えきの まえで、大きい にもつを もった 人を てつだいたいです。",
+    "seed": 1963910212,
+    "asset": "gen-n5-t46-082.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t46-083",
+    "source": "jlpt_n5_generated_test_46.json",
+    "status": "scene_draft",
+    "brief": "→ 生徒が となりの 人に、むこうの まどの カーテンを しめて ほしいです。",
+    "prompt": "生徒が となりの 人に、むこうの まどの カーテンを しめて ほしいです。",
+    "seed": 2240115390,
+    "asset": "gen-n5-t46-083.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t46-084",
+    "source": "jlpt_n5_generated_test_46.json",
+    "status": "scene_draft",
+    "brief": "→ 男の 人は くつやで、いま てに もって いる くつの ねだんを ききたいです。",
+    "prompt": "男の 人は くつやで、いま てに もって いる くつの ねだんを ききたいです。",
+    "seed": 3739043465,
+    "asset": "gen-n5-t46-084.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t46-085",
+    "source": "jlpt_n5_generated_test_46.json",
+    "status": "scene_draft",
+    "brief": "→ みせの 人が、いま 入って きた おきゃくさんを むかえます。",
+    "prompt": "みせの 人が、いま 入って きた おきゃくさんを むかえます。",
+    "seed": 255827370,
+    "asset": "gen-n5-t46-085.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t47-081",
+    "source": "jlpt_n5_generated_test_47.json",
+    "status": "scene_draft",
+    "brief": "→ 夕方、学生が となりの 家の 人に 道で 会います。外は もう くらいです。",
+    "prompt": "夕方、学生が となりの 家の 人に 道で 会います。外は もう くらいです。",
+    "seed": 565114166,
+    "asset": "gen-n5-t47-081.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t47-082",
+    "source": "jlpt_n5_generated_test_47.json",
+    "status": "scene_draft",
+    "brief": "→ レストランで、おきゃくさんが りょうりの あとで お金を はらいたいです。",
+    "prompt": "レストランで、おきゃくさんが りょうりの あとで お金を はらいたいです。",
+    "seed": 1256814038,
+    "asset": "gen-n5-t47-082.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t47-083",
+    "source": "jlpt_n5_generated_test_47.json",
+    "status": "scene_draft",
+    "brief": "→ 友だちが えを もっています。矢印の 人は その えを もっと ちかくで 見たいです。",
+    "prompt": "友だちが えを もっています。矢印の 人は その えを もっと ちかくで 見たいです。",
+    "seed": 1524113530,
+    "asset": "gen-n5-t47-083.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t47-084",
+    "source": "jlpt_n5_generated_test_47.json",
+    "status": "scene_draft",
+    "brief": "→ 男の 人は そとで 休みたいです。あいて いる いすの となりに 人が すわって います。",
+    "prompt": "男の 人は そとで 休みたいです。あいて いる いすの となりに 人が すわって います。",
+    "seed": 2138863482,
+    "asset": "gen-n5-t47-084.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t47-085",
+    "source": "jlpt_n5_generated_test_47.json",
+    "status": "scene_draft",
+    "brief": "→ 子どもが ホームで 先生と わかれます。つぎに 会うのは 来週です。",
+    "prompt": "子どもが ホームで 先生と わかれます。つぎに 会うのは 来週です。",
+    "seed": 2920833307,
+    "asset": "gen-n5-t47-085.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t48-081",
+    "source": "jlpt_n5_generated_test_48.json",
+    "status": "scene_draft",
+    "brief": "→ みせの 人が、おつりを もらって みせを でる おきゃくさんに いいます。",
+    "prompt": "みせの 人が、おつりを もらって みせを でる おきゃくさんに いいます。",
+    "seed": 884105141,
+    "asset": "gen-n5-t48-081.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t48-082",
+    "source": "jlpt_n5_generated_test_48.json",
+    "status": "scene_draft",
+    "brief": "→ 女の 人は えきで きっぷを かいました。ここで しゃしんを とっても よいか、えきの 人に ききます。",
+    "prompt": "女の 人は えきで きっぷを かいました。ここで しゃしんを とっても よいか、えきの 人に ききます。",
+    "seed": 4097639731,
+    "asset": "gen-n5-t48-082.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t48-083",
+    "source": "jlpt_n5_generated_test_48.json",
+    "status": "scene_draft",
+    "brief": "→ こどもが ふたを あける ことが できません。母に てつだって ほしいです。",
+    "prompt": "こどもが ふたを あける ことが できません。母に てつだって ほしいです。",
+    "seed": 473377205,
+    "asset": "gen-n5-t48-083.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t48-084",
+    "source": "jlpt_n5_generated_test_48.json",
+    "status": "scene_draft",
+    "brief": "→ 女の 人が 歩いて いて、はじめて 友だちの いもうとに 会いました。",
+    "prompt": "女の 人が 歩いて いて、はじめて 友だちの いもうとに 会いました。",
+    "seed": 1638147770,
+    "asset": "gen-n5-t48-084.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t48-085",
+    "source": "jlpt_n5_generated_test_48.json",
+    "status": "scene_draft",
+    "brief": "→ かいしゃで 男の 人が、まちがって となりの 人の ペンを つかいました。すぐに それに きづきます。",
+    "prompt": "かいしゃで 男の 人が、まちがって となりの 人の ペンを つかいました。すぐに それに きづきます。",
+    "seed": 710964701,
+    "asset": "gen-n5-t48-085.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t49-081",
+    "source": "jlpt_n5_generated_test_49.json",
+    "status": "scene_draft",
+    "brief": "→ 子どもが きのう かりた ノートを 友だちに かえします。ノートは とても やくに たちました。",
+    "prompt": "子どもが きのう かりた ノートを 友だちに かえします。ノートは とても やくに たちました。",
+    "seed": 1578463479,
+    "asset": "gen-n5-t49-081.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t49-082",
+    "source": "jlpt_n5_generated_test_49.json",
+    "status": "scene_draft",
+    "brief": "→ としょかんで 女の 人が、としょかんの 人に どうやって 本を かりるか ききたいです。",
+    "prompt": "としょかんで 女の 人が、としょかんの 人に どうやって 本を かりるか ききたいです。",
+    "seed": 1344104056,
+    "asset": "gen-n5-t49-082.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t49-083",
+    "source": "jlpt_n5_generated_test_49.json",
+    "status": "scene_draft",
+    "brief": "→ 女の 人は かばんが いっぱいです。男の 人に、てにもって いる 本を 少し もって ほしいです。",
+    "prompt": "女の 人は かばんが いっぱいです。男の 人に、てにもって いる 本を 少し もって ほしいです。",
+    "seed": 4081029688,
+    "asset": "gen-n5-t49-083.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t49-084",
+    "source": "jlpt_n5_generated_test_49.json",
+    "status": "scene_draft",
+    "brief": "→ 雨の 中、男の 人が 友だちに かさを だして いっしょに 歩こうと します。",
+    "prompt": "雨の 中、男の 人が 友だちに かさを だして いっしょに 歩こうと します。",
+    "seed": 2989015667,
+    "asset": "gen-n5-t49-084.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t49-085",
+    "source": "jlpt_n5_generated_test_49.json",
+    "status": "scene_draft",
+    "brief": "→ 子どもが しごとに でかける お母さんを げんかんで 見おくります。",
+    "prompt": "子どもが しごとに でかける お母さんを げんかんで 見おくります。",
+    "seed": 319481191,
+    "asset": "gen-n5-t49-085.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t50-081",
+    "source": "jlpt_n5_generated_test_50.json",
+    "status": "scene_draft",
+    "brief": "→ 友だちが 新しい 学校に はいりました。その 友だちを まえに、うれしい ことばを いいます。",
+    "prompt": "友だちが 新しい 学校に はいりました。その 友だちを まえに、うれしい ことばを いいます。",
+    "seed": 3176306356,
+    "asset": "gen-n5-t50-081.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t50-082",
+    "source": "jlpt_n5_generated_test_50.json",
+    "status": "scene_draft",
+    "brief": "→ 教室の ドアの そとで 生徒が 先生に、中に はいっても いいか ききます。",
+    "prompt": "教室の ドアの そとで 生徒が 先生に、中に はいっても いいか ききます。",
+    "seed": 2313905823,
+    "asset": "gen-n5-t50-082.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t50-083",
+    "source": "jlpt_n5_generated_test_50.json",
+    "status": "scene_draft",
+    "brief": "→ 父が いま しごとを しています。こどもに テレビの おとを 小さく して ほしいです。",
+    "prompt": "父が いま しごとを しています。こどもに テレビの おとを 小さく して ほしいです。",
+    "seed": 2237058999,
+    "asset": "gen-n5-t50-083.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t50-084",
+    "source": "jlpt_n5_generated_test_50.json",
+    "status": "scene_draft",
+    "brief": "→ 男の 人が 友だちに、自分の がっこうの しゃしんを 見るか たずねます。",
+    "prompt": "男の 人が 友だちに、自分の がっこうの しゃしんを 見るか たずねます。",
+    "seed": 3621706748,
+    "asset": "gen-n5-t50-084.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t50-085",
+    "source": "jlpt_n5_generated_test_50.json",
+    "status": "scene_draft",
+    "brief": "→ 二人で ごはんを 食べる やくそくです。女の 人が 20分 おそく 来て、まって いた 友だちに いいます。",
+    "prompt": "二人で ごはんを 食べる やくそくです。女の 人が 20分 おそく 来て、まって いた 友だちに いいます。",
+    "seed": 419917854,
+    "asset": "gen-n5-t50-085.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t51-081",
+    "source": "jlpt_n5_generated_test_51.json",
+    "status": "scene_draft",
+    "brief": "→ 子どもが 友だちの 家で 昼ごはんを たべおわった ところです。",
+    "prompt": "子どもが 友だちの 家で 昼ごはんを たべおわった ところです。",
+    "seed": 3188640709,
+    "asset": "gen-n5-t51-081.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t51-082",
+    "source": "jlpt_n5_generated_test_51.json",
+    "status": "scene_draft",
+    "brief": "→ おきゃくさんが てに もった カップについて、店の 人に ねだんを ききます。",
+    "prompt": "おきゃくさんが てに もった カップについて、店の 人に ねだんを ききます。",
+    "seed": 1884838496,
+    "asset": "gen-n5-t51-082.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t51-083",
+    "source": "jlpt_n5_generated_test_51.json",
+    "status": "scene_draft",
+    "brief": "→ 電車で 男の 人が、となりの 人に まどを しめて ほしいです。",
+    "prompt": "電車で 男の 人が、となりの 人に まどを しめて ほしいです。",
+    "seed": 2213034881,
+    "asset": "gen-n5-t51-083.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t51-084",
+    "source": "jlpt_n5_generated_test_51.json",
+    "status": "scene_draft",
+    "brief": "→ 女の 人が 友だちの じてんしゃを 少し かりたいです。",
+    "prompt": "女の 人が 友だちの じてんしゃを 少し かりたいです。",
+    "seed": 511998792,
+    "asset": "gen-n5-t51-084.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t51-085",
+    "source": "jlpt_n5_generated_test_51.json",
+    "status": "scene_draft",
+    "brief": "→ 家に かえって きた 兄が、玄関で まっていた 妹に いいます。",
+    "prompt": "家に かえって きた 兄が、玄関で まっていた 妹に いいます。",
+    "seed": 1124322466,
+    "asset": "gen-n5-t51-085.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t52-081",
+    "source": "jlpt_n5_generated_test_52.json",
+    "status": "scene_draft",
+    "brief": "→ 先生が きょう はじめて 会った あたらしい 生徒に、名前を 言います。",
+    "prompt": "先生が きょう はじめて 会った あたらしい 生徒に、名前を 言います。",
+    "seed": 1949700972,
+    "asset": "gen-n5-t52-081.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t52-082",
+    "source": "jlpt_n5_generated_test_52.json",
+    "status": "scene_draft",
+    "brief": "→ 女の 人は 今日は 本を なんさつ かりられるか、としょかんの 人に たずねます。",
+    "prompt": "女の 人は 今日は 本を なんさつ かりられるか、としょかんの 人に たずねます。",
+    "seed": 2163891409,
+    "asset": "gen-n5-t52-082.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t52-083",
+    "source": "jlpt_n5_generated_test_52.json",
+    "status": "scene_draft",
+    "brief": "→ 子どもが 先生に、机の 上に ある えを こっちへ もって きて ほしいです。",
+    "prompt": "子どもが 先生に、机の 上に ある えを こっちへ もって きて ほしいです。",
+    "seed": 2236674516,
+    "asset": "gen-n5-t52-083.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t52-084",
+    "source": "jlpt_n5_generated_test_52.json",
+    "status": "scene_draft",
+    "brief": "→ おきゃくさんが つかって いる テーブルに、店の 人が きれいな 水を おきます。",
+    "prompt": "おきゃくさんが つかって いる テーブルに、店の 人が きれいな 水を おきます。",
+    "seed": 1049513636,
+    "asset": "gen-n5-t52-084.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t52-085",
+    "source": "jlpt_n5_generated_test_52.json",
+    "status": "scene_draft",
+    "brief": "→ 女の 人が あさ、となりの 人に みちで 会いました。となりの 人も こちらを 見ています。",
+    "prompt": "女の 人が あさ、となりの 人に みちで 会いました。となりの 人も こちらを 見ています。",
+    "seed": 3081524174,
+    "asset": "gen-n5-t52-085.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t53-081",
+    "source": "jlpt_n5_generated_test_53.json",
+    "status": "scene_draft",
+    "brief": "→ 店で、おきゃくさんが もらった おつりを かばんに 入れて、店の 人に いいます。",
+    "prompt": "店で、おきゃくさんが もらった おつりを かばんに 入れて、店の 人に いいます。",
+    "seed": 2388022582,
+    "asset": "gen-n5-t53-081.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t53-082",
+    "source": "jlpt_n5_generated_test_53.json",
+    "status": "scene_draft",
+    "brief": "→ ともだちの 家です。女の 人が 自分で ラジオを つけたいです。",
+    "prompt": "ともだちの 家です。女の 人が 自分で ラジオを つけたいです。",
+    "seed": 3263671713,
+    "asset": "gen-n5-t53-082.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t53-083",
+    "source": "jlpt_n5_generated_test_53.json",
+    "status": "scene_draft",
+    "brief": "→ 男の 人が おもい ドアの 前に います。先生に 開けて もらいたいです。",
+    "prompt": "男の 人が おもい ドアの 前に います。先生に 開けて もらいたいです。",
+    "seed": 3240849489,
+    "asset": "gen-n5-t53-083.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t53-084",
+    "source": "jlpt_n5_generated_test_53.json",
+    "status": "scene_draft",
+    "brief": "→ 女の 人が 友だちの 誕生日に、えの 本を 友だちに わたします。",
+    "prompt": "女の 人が 友だちの 誕生日に、えの 本を 友だちに わたします。",
+    "seed": 4118204327,
+    "asset": "gen-n5-t53-084.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t53-085",
+    "source": "jlpt_n5_generated_test_53.json",
+    "status": "scene_draft",
+    "brief": "→ 男の 人が、あやまって 友だちの ノートに 水を こぼしました。",
+    "prompt": "男の 人が、あやまって 友だちの ノートに 水を こぼしました。",
+    "seed": 1211810791,
+    "asset": "gen-n5-t53-085.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t54-081",
+    "source": "jlpt_n5_generated_test_54.json",
+    "status": "scene_draft",
+    "brief": "→ 女の 人が 夜、帰る ともだちに げんかんで いいます。あしたは また 会う やくそくです。",
+    "prompt": "女の 人が 夜、帰る ともだちに げんかんで いいます。あしたは また 会う やくそくです。",
+    "seed": 2298217312,
+    "asset": "gen-n5-t54-081.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t54-082",
+    "source": "jlpt_n5_generated_test_54.json",
+    "status": "scene_draft",
+    "brief": "→ 学生が 教室で、自分の スマホで じかんを しらべても いいか、先生に たずねます。",
+    "prompt": "学生が 教室で、自分の スマホで じかんを しらべても いいか、先生に たずねます。",
+    "seed": 3709818358,
+    "asset": "gen-n5-t54-082.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t54-083",
+    "source": "jlpt_n5_generated_test_54.json",
+    "status": "scene_draft",
+    "brief": "→ 父が 両手に かいものの ふくろを もっています。子どもに げんかんの かぎを あけて ほしいです。",
+    "prompt": "父が 両手に かいものの ふくろを もっています。子どもに げんかんの かぎを あけて ほしいです。",
+    "seed": 1041126976,
+    "asset": "gen-n5-t54-083.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t54-084",
+    "source": "jlpt_n5_generated_test_54.json",
+    "status": "scene_draft",
+    "brief": "→ 女の 人が せんせいに、自分の 作文が いいか、よんで ほしいと たのみます。",
+    "prompt": "女の 人が せんせいに、自分の 作文が いいか、よんで ほしいと たのみます。",
+    "seed": 1712538248,
+    "asset": "gen-n5-t54-084.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t54-085",
+    "source": "jlpt_n5_generated_test_54.json",
+    "status": "scene_draft",
+    "brief": "→ 友だちが 女の 人の ために、なくした じしょを みつけて くれました。",
+    "prompt": "友だちが 女の 人の ために、なくした じしょを みつけて くれました。",
+    "seed": 3911955510,
+    "asset": "gen-n5-t54-085.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t55-081",
+    "source": "jlpt_n5_generated_test_55.json",
+    "status": "scene_draft",
+    "brief": "→ 家の 人が、これから 学校へ いく 子どもを 玄関で 見おくります。",
+    "prompt": "家の 人が、これから 学校へ いく 子どもを 玄関で 見おくります。",
+    "seed": 589019174,
+    "asset": "gen-n5-t55-081.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t55-082",
+    "source": "jlpt_n5_generated_test_55.json",
+    "status": "scene_draft",
+    "brief": "→ 女の 人は パンを かいに きました。お金を 出す まえに、パンやが 何時まで あいて いるか ききます。",
+    "prompt": "女の 人は パンを かいに きました。お金を 出す まえに、パンやが 何時まで あいて いるか ききます。",
+    "seed": 4249508110,
+    "asset": "gen-n5-t55-082.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t55-083",
+    "source": "jlpt_n5_generated_test_55.json",
+    "status": "scene_draft",
+    "brief": "→ 男の 人は べつの へやに いて、となりの 人に 自分の ノートを こちらへ 持って きて ほしいです。",
+    "prompt": "男の 人は べつの へやに いて、となりの 人に 自分の ノートを こちらへ 持って きて ほしいです。",
+    "seed": 676378070,
+    "asset": "gen-n5-t55-083.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t55-084",
+    "source": "jlpt_n5_generated_test_55.json",
+    "status": "scene_draft",
+    "brief": "→ 友だちが いすを さがしています。女の 人は 自分の となりを ゆびで さして いいます。",
+    "prompt": "友だちが いすを さがしています。女の 人は 自分の となりを ゆびで さして いいます。",
+    "seed": 1664067339,
+    "asset": "gen-n5-t55-084.png",
+    "uses_upsampler": true
+  },
+  {
+    "question_id": "gen-n5-t55-085",
+    "source": "jlpt_n5_generated_test_55.json",
+    "status": "scene_draft",
+    "brief": "→ 晩ごはんの テーブルで、子どもが 食べる まえに あいさつを します。",
+    "prompt": "晩ごはんの テーブルで、子どもが 食べる まえに あいさつを します。",
+    "seed": 3671227263,
+    "asset": "gen-n5-t55-085.png",
+    "uses_upsampler": true
+  }
+]

@@ -1,0 +1,5 @@
+ged.socialstudies.v3-confirm-01.sa4a	83	human check
+ged.socialstudies.v3-confirm-01.sa4b	85	human review
+ged.socialstudies.v3-confirm-01.sa6a	78	human check
+ged.socialstudies.v3-confirm-01.sa6b	78	human check
+{'human check': 3, 'human review': 1}

@@ -1,0 +1,43 @@
+{
+  "started_at": "2026-12-11T08:36:22Z",
+  "completed_at": "2026-12-11T08:37:24Z",
+  "reviewed_at": "2026-12-11T08:37:24Z",
+  "verdicts": [
+    {
+      "slot": 1,
+      "verdict": "pass",
+      "critical": false,
+      "reason": "Correct equal-sharing expression, three traceable operation errors, clear statement of the total and number of tables."
+    },
+    {
+      "slot": 2,
+      "verdict": "pass",
+      "critical": false,
+      "reason": "Correct direct substitution, clear numeric response instruction, supported numeric equivalents and aligned explanation."
+    },
+    {
+      "slot": 3,
+      "verdict": "pass",
+      "critical": false,
+      "reason": "Correct fixed-plus-variable cable model, explicit feet and microphone count, three distinct modeling errors."
+    },
+    {
+      "slot": 4,
+      "verdict": "pass",
+      "critical": false,
+      "reason": "Correct signed substitution and exponent order, defined caret notation, supported numeric equivalents."
+    },
+    {
+      "slot": 5,
+      "verdict": "pass",
+      "critical": false,
+      "reason": "Correct distribution and collection, three algebraically distinct errors, explanation addresses variable and constant terms."
+    },
+    {
+      "slot": 6,
+      "verdict": "pass",
+      "critical": false,
+      "reason": "Correct signed distribution across two groups and collection, with distinct plausible sign, coefficient and implicit-coefficient errors."
+    }
+  ]
+}

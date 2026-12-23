@@ -1,0 +1,45 @@
+{
+  "reviewer": "Pilot B independent reviewer",
+  "model": "GPT-6.2 Sol medium",
+  "started_at": "2026-12-11T08:45:20Z",
+  "completed_at": "2026-12-11T08:46:03Z",
+  "reviewed_at": "2026-12-11T08:46:03Z",
+  "verdicts": [
+    {
+      "slot": "GM1",
+      "verdict": "pass",
+      "critical": false,
+      "reason": "Area in square feet matches surface coverage and the options distinguish alternative measures."
+    },
+    {
+      "slot": "GM2",
+      "verdict": "pass",
+      "critical": false,
+      "reason": "The exact perimeter is 30 feet and canonical, equivalent, and incorrect inputs scored as expected."
+    },
+    {
+      "slot": "GM3",
+      "verdict": "pass",
+      "critical": false,
+      "reason": "The right-angle mark identifies the base and perpendicular height. The figure, text description and calculation agree."
+    },
+    {
+      "slot": "GM4",
+      "verdict": "pass",
+      "critical": false,
+      "reason": "Mixed units convert exactly and the numeric volume and runtime equivalents are correct."
+    },
+    {
+      "slot": "GM5",
+      "verdict": "pass",
+      "critical": false,
+      "reason": "The keyed width and implied length satisfy both original relations. The distractors trace distinct intermediate errors."
+    },
+    {
+      "slot": "GM6",
+      "verdict": "pass",
+      "critical": false,
+      "reason": "Recomputed 97 square feet requires 17 whole cartons. Essential measurements are visible and available in the text description."
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+[
+  {
+    "slot": "SE4",
+    "format": "choice",
+    "passage": "In a fictional classroom model, a cart with a heavier load gains less speed in its first second of movement than a cart with a lighter load. The model applies only when the two runs use the same pushing force and both take place on the smooth track. Students plan four runs with the same cart.\n\nRun 1: Smooth track, 2 N push, 0.5 kg load.\nRun 2: Rough track, 2 N push, 1.0 kg load.\nRun 3: Smooth track, 4 N push, 1.0 kg load.\nRun 4: Smooth track, 4 N push, 0.5 kg load.",
+    "prompt": "Which comparison does the model support as a prediction that the second run will gain less speed in its first second?",
+    "choices": [
+      "Compare Run 1 to Run 2.",
+      "Compare Run 1 to Run 3.",
+      "Compare Run 3 to Run 4.",
+      "Compare Run 4 to Run 3."
+    ],
+    "tools": {
+      "calculator": false,
+      "formulaSheet": false
+    }
+  },
+  {
+    "slot": "SE5",
+    "format": "choice",
+    "passage": "In a fictional study of watering schedules, a class splits potted marigold seedlings of one variety into a morning group and an afternoon group. The class measures both groups at the start and again on day 10. The morning group averages 8 cm at the start and 12 cm on day 10. On day 6, another class takes three of the morning group's pots for an activity. Each average includes the seedlings present when it is calculated.",
+    "prompt": "A student says the morning seedlings measured on day 10 grew 4 cm on average. Which limitation most directly leaves that estimate uncertain?",
+    "choices": [
+      "The class measured height at only two points in time.",
+      "Three seedlings were included in the morning group's starting average but were missing from its day-10 average.",
+      "The class used only one variety of marigold in both groups.",
+      "The class tested two watering schedules without including a group that received no water."
+    ],
+    "tools": {
+      "calculator": false,
+      "formulaSheet": false
+    }
+  },
+  {
+    "slot": "SE6",
+    "format": "choice",
+    "passage": "In a fictional study, students test two seals at each of two tabletop gates. Gate 1 has a narrow gap, and Gate 2 has a wider gap. In each trial, they pour the same amount of water behind the gate and record how much leaks through in one minute. Smaller leaks are better.\n\nGate 1 foam: 5, 14, 5 mL. Average 8 mL.\nGate 1 brush: 9, 9, 9 mL. Average 9 mL.\nGate 2 foam: 8, 8, 8 mL. Average 8 mL.\nGate 2 brush: 5, 5, 11 mL. Average 7 mL.",
+    "prompt": "The students care about both average leakage and avoiding a large leak in a single trial. Which conclusion is supported by the tests?",
+    "choices": [
+      "The lower-average seal is different at each gate. At both gates, that seal also had a larger maximum leak than the other seal.",
+      "The lower-average seal is different at each gate. It had a larger maximum leak at the narrow gate and a smaller one at the wider gate.",
+      "Foam had the smaller maximum leak at the narrow gate, and brush had the smaller maximum leak at the wider gate. The averages favored the other seals.",
+      "The lower-average seal had a larger maximum leak at both gates. The change in gap width is what caused the seals to switch rankings."
+    ],
+    "tools": {
+      "calculator": false,
+      "formulaSheet": false
+    }
+  }
+]

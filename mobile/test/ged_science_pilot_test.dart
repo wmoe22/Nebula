@@ -145,7 +145,7 @@ void main() {
               : 'Start practice',
         ),
       );
-      await tap(find.textContaining('New questions ·'));
+      expect(find.byType(SimpleDialog), findsNothing);
       for (final (position, q) in group.indexed) {
         if (position == 1 && restart) {
           final saved = await waitForGedProgress(
@@ -218,6 +218,7 @@ void main() {
               : q['solution']['answer'] as String;
           await tester.enterText(field, response);
           await tester.pumpAndSettle();
+          await tap(find.text('Enter'));
           final sets = await tester.runAsync(() => loadGedSets(bundle));
           final solution = sets!
               .firstWhere((s) => s.subject.name == q['subject'])
@@ -245,14 +246,22 @@ void main() {
         } else {
           final options = q['choices'] as List;
           final correct = options.indexOf(q['solution']['answer']);
-          await reveal(gedChoiceLabel(0, options.first));
+          await reveal(options.first);
           for (final (index, choice) in options.indexed) {
-            expect(find.text(gedChoiceLabel(index, choice)), findsOneWidget);
+            final tile = find.widgetWithText(RadioListTile<int>, choice);
+            expect(
+              find.descendant(
+                of: tile,
+                matching: find.text(String.fromCharCode(65 + index)),
+              ),
+              findsOneWidget,
+            );
           }
           final selected = checkFeedback && position == 0
               ? (correct + 1) % options.length
               : correct;
-          await tap(find.text(gedChoiceLabel(selected, options[selected])));
+          await tap(find.widgetWithText(RadioListTile<int>, options[selected]));
+          await tap(find.text('Enter'));
         }
         await tap(find.text(position == group.length - 1 ? 'Finish' : 'Next'));
       }

@@ -1,0 +1,25 @@
+left,right,match,reason
+Y12,Y08,yes,Both infer a character's motive by reconciling seemingly contradictory details in a narrative.
+Y24,Y14,yes,Both connect behavior from two scenes to infer a character's underlying intent or attitude.
+X23,X09,no,One tests numerical values against paired cutoffs and the other extends a qualitative scientific hypothesis.
+X13,X10,no,One adds two category counts and the other compares changes between categories.
+X11,X15,no,One computes a single revised probability and the other updates and compares two probabilities after mixed removals.
+X04,X01,no,One compares values to a given benchmark and the other retrieves a single marked quantity.
+X24,X17,yes,Both select the observation that gives empirical support for a stated claim.
+Y11,Y19,yes,Both select a concrete detail that supports a claim about why a policy or procedure matters.
+X16,X02,no,The range uses the extreme observations while the median uses the central position.
+Y17,Y15,yes,Both select an overall point that the details of a short informational text support.
+Y01,Y22,no,One infers the political principle being advocated and the other identifies the intended audience.
+Y09,Y16,yes,Both identify the overall point that explains a multi-paragraph passage and its examples.
+Y13,Y04,no,One maps data categories to analogous household documents and the other weighs historical sources against a research goal.
+Y07,Y02,no,One infers a strategic reason for an order and the other identifies what a proposal can establish.
+X05,X08,no,The equal disjoint categories make a direct fraction while the overlapping categories require counting and de-duplication.
+X21,X18,yes,Both choose the conclusion warranted by the observed outcome of a scientific investigation.
+X12,X03,yes,Both identify a plausible alternative cause overlooked in an experimental conclusion.
+X07,X20,no,One requires reconstructing frequency and entering a value while the other sorts raw values and uses multiple choice.
+Y06,Y20,no,One identifies the writer's communicative purpose and the other identifies the writer's stance on a policy.
+Y18,Y03,no,One infers an outlook and interprets a symbolic gesture while the other locates evidence for an inference already given.
+X22,X19,no,One proposes an alternative account of a pattern and the other evaluates two tests with different controls.
+Y21,Y05,no,One determines the main point before choosing support while the other checks evidence for a specified inference.
+X06,X14,no,One compares experimental controls and the other identifies a mechanism that makes a causal claim more plausible.
+Y10,Y23,no,One checks a change in service frequency and the other distinguishes factual support from an evaluative claim.

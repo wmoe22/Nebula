@@ -186,9 +186,15 @@ def test_online_practice_forwards_learner_credentials_without_caching(monkeypatc
     captured: dict[str, object] = {}
     client = _client(monkeypatch, captured)
     auth = {"Authorization": "Bearer learner-token"}
-    for name in ("ged_practice_sets", "ged_practice_available"):
+    for name in (
+        "ged_practice_sets",
+        "ged_practice_available",
+        "ged_practice_index",
+        "ged_practice_questions",
+    ):
         path = f"/supabase/rest/v1/rpc/{name}"
-        response = client.post(path, json={}, headers=auth)
+        body = {"question_ids": ["math.8"]} if name == "ged_practice_questions" else {}
+        response = client.post(path, json=body, headers=auth)
         assert response.status_code == 200
         assert response.headers["cache-control"] == "private, no-store"
         assert captured["headers"]["authorization"] == auth["Authorization"]

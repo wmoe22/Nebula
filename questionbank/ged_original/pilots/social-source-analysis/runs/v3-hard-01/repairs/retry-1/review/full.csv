@@ -1,0 +1,3 @@
+label,answer,difficulty,reason
+Q1,A,medium,"Record 2 uses booked times, eliminating C and D. Seven days ending October 7 matches the timetable's first week, eliminating B. This shortcut skips computing the share as (all trips minus trips at or before 8 p.m.) divided by all trips. No material ambiguity."
+Q2,C,easy,"Record 1 counts household-nights, eliminating A and B. Record 2 collected a card from every North Ward household, eliminating D. This shortcut skips computing the share as (all cards minus yes cards) divided by all cards. No material ambiguity."

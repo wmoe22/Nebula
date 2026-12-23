@@ -1,0 +1,17 @@
+view,slot,label,expected,selected,matched,rating
+full,sa6a,Q1,B,B,True,easy
+full,sa6b,Q2,C,C,True,easy
+repeat,sa6b,Q1,D,D,True,easy
+repeat,sa6a,Q2,A,A,True,medium
+none,sa6b,Q1,B,B,True,lean
+none,sa6a,Q2,B,C,False,lean
+labels,sa6a,Q1,C,B,False,lean
+labels,sa6b,Q2,A,A,True,lean
+first,sa6b,Q1,B,B,True,lean
+first,sa6a,Q2,A,C,False,guess
+second,sa6a,Q1,D,D,True,lean
+second,sa6b,Q2,A,A,True,lean
+change1,sa6b,Q1,D,D,True,easy
+change1,sa6a,Q2,A,A,True,hard
+change2,sa6b,Q1,B,B,True,hard
+change2,sa6a,Q2,C,C,True,easy

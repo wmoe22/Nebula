@@ -1,0 +1,13 @@
+left,right,match,reason
+X08,X05,no,The left requires correcting an overlap between qualifying outcomes. The right combines disjoint equal-sized categories.
+X18,X21,yes,Both use a short experimental passage and ask which causal conclusion the result supports.
+X01,X04,no,The left reads one specified bar. The right uses the heights of multiple bars to find the closest to a supplied benchmark.
+X20,X07,no,The left sorts individual values and averages two different center values in a multiple-choice item. The right locates central ranks from frequencies and takes a numeric response.
+X19,X22,no,The left bounds conclusions using two treatment comparisons. The right identifies a possible reason for an apparent pattern in an incomplete record.
+X03,X12,yes,Both identify a plausible alternative cause in a short account of an experiment with insufficient controls.
+X10,X13,no,The left compares directions and amounts of change across categories. The right totals two categories and looks for a target sum.
+X14,X06,no,The left needs a new link in a proposed causal chain. The right evaluates which test controls an identified competing cause.
+X17,X24,yes,Both ask the learner to select the observation that directly supports a stated scientific claim.
+X09,X23,no,The left extrapolates from a tentative causal relationship. The right applies two explicit numeric conditions to scenarios.
+X15,X11,no,Both update a sample space after removals. The left also requires recomputing a second fraction and comparing the resulting probabilities.
+X02,X16,no,One finds the middle of sorted values and the other finds the difference between the extremes.

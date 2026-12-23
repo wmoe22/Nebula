@@ -1,0 +1,13 @@
+label,answer,confidence,reason
+Q01,B,lean,"Where to board during work sounds like the actionable purpose of a shuttle notice. A is plausible if the notice mainly explains the change. The notice itself is needed to decide."
+Q02,B,guess,"Parking gives a weak cue toward people who drive to the block to shop. Shop operators and residents are also plausible audiences, and the missing handbill could target enforcement staff."
+Q03,D,decisive,"D supplies both the counties that ran notices and the dates needed to calculate advance notice. A supplies the hearing date and C discusses receipt, which can differ from publication."
+Q04,B,lean,"The last train could explain the need for path lighting. C is also plausible if the letter uses the train schedule to request longer path hours. The request in the letter is missing."
+Q05,D,lean,"D explicitly names observations in both departments during the requested week. C could also fit if the inspector observed consistency in the two departments that week."
+Q06,A,guess,"Three choices suggest that tolls matter, but that does not reveal the writer's stance. A, C, and D are all plausible toll positions, and B remains possible."
+Q07,D,decisive,"D directly connects the missed noon meeting to the members' ability to attend after work. C gives the new time without explaining the previous barrier."
+Q08,D,decisive,"Comparing the measured weights with the farms' bills is a check on the amounts owed. Recording the weights in B alone does not show a check against the bills."
+Q09,C,decisive,"C identifies evening visitors who had no recent daytime sign-ins. The other details do not distinguish new visitors from regular daytime users."
+Q10,C,decisive,"C is the only choice about departure intervals for the specified route and day. The earlier interval is still missing, so the amount or existence of a decrease cannot be confirmed."
+Q11,B,lean,"B attributes an expectation to the likely author. C could be correct if the manager wrote the report after the platform opened and documented what happened. The report's author and date are hidden."
+Q12,B,lean,"The word proposal favors a claim about the director's expectation. A could be supported if the letter reports approval, and C or D could be supported if it reports later outcomes."

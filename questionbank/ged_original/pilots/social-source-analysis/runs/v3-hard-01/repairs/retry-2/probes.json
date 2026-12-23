@@ -1,0 +1,18 @@
+[
+  {
+    "id": "ged.socialstudies.v3-hard-01.sa6a",
+    "record": 1,
+    "old": "the seven days ending October 7",
+    "new": "the seven days ending September 30",
+    "answer": "Neither record. The log covers an earlier week, and the report groups trips by booked departure time.",
+    "reason": "The log still supplies actual departure counts but for the preceding week. The report counts completed trips during the correct week but its booked times cannot establish when the trips actually left."
+  },
+  {
+    "id": "ged.socialstudies.v3-hard-01.sa6a",
+    "record": 2,
+    "old": "the departure time printed on each ticket when it was booked",
+    "new": "the actual departure time logged by the crew for each trip",
+    "answer": "Both records. Each gives enough information about actual departures from both terminals during the target week.",
+    "reason": "The report now groups completed trips by actual departure time for the right week and both terminals. The log remains sufficient because its earlier-departure count can be subtracted from its total."
+  }
+]

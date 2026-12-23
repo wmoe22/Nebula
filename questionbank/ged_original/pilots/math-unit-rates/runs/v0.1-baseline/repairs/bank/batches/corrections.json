@@ -1,0 +1,60 @@
+[
+  {
+    "id": "ged.math.ur01.c1",
+    "subject": "math",
+    "skill": "unit-rates",
+    "variantGroup": "ged.math.ur01.keys",
+    "passageGroup": null,
+    "passage": null,
+    "figure": null,
+    "difficulty": "easy",
+    "format": "choice",
+    "expectedSeconds": 60,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "GPT-6.2 Sol (medium)",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "A hardware store charges $27 to make 6 copies of a key. Each copy costs the same. How much does the store charge per copy?",
+    "choices": [
+      "$0.22",
+      "$4.50",
+      "$4.30",
+      "$21.00"
+    ],
+    "solution": {
+      "answer": "$4.50",
+      "explanation": "To find dollars per copy, divide the total cost by the number of copies. $27 ÷ 6 = $4.50 per copy."
+    }
+  },
+  {
+    "id": "ged.math.ur01.p1",
+    "subject": "math",
+    "skill": "unit-rates",
+    "variantGroup": "ged.math.ur01.pottery-firing",
+    "passageGroup": null,
+    "passage": null,
+    "figure": null,
+    "difficulty": "easy",
+    "format": "choice",
+    "expectedSeconds": 60,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "GPT-6.2 Sol (medium)",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "A potter records electricity use while firing two kilns. Kiln A uses 36 kilowatt-hours in 8 hours. Kiln B uses 42 kilowatt-hours in 12 hours. Which kiln uses less electricity per hour, and what is its rate?",
+    "choices": [
+      "Kiln A at 4.50 kilowatt-hours per hour",
+      "Kiln A at 36.00 kilowatt-hours per hour",
+      "Kiln B at 0.29 kilowatt-hours per hour",
+      "Kiln B at 3.50 kilowatt-hours per hour"
+    ],
+    "solution": {
+      "answer": "Kiln B at 3.50 kilowatt-hours per hour",
+      "explanation": "Divide each kiln’s electricity use by its running time. Kiln A uses 36 ÷ 8 = 4.50 kilowatt-hours per hour. Kiln B uses 42 ÷ 12 = 3.50 kilowatt-hours per hour. Kiln B uses less electricity per hour."
+    }
+  }
+]

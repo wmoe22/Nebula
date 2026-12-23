@@ -1,0 +1,31 @@
+[
+  {
+    "id": "ged.math.cart-beacon-distance-intercept",
+    "subject": "math",
+    "skill": "graphs-and-functions",
+    "variantGroup": "cart-beacon-distance-intercept",
+    "passageGroup": null,
+    "passage": null,
+    "figure": null,
+    "difficulty": "medium",
+    "format": "choice",
+    "expectedSeconds": 90,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "codex-coordinator-functions",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "At the instant timing begins, two carts start rolling toward the same beacon. Their distances from the beacon, in meters, are A = 18 − 1.5t and B = 15 − 1.2t, where t is seconds since the carts started. Which statement correctly compares the carts’ starting distances and rates of approach?",
+    "choices": [
+      "Cart A started 3 meters farther away and approaches 0.3 meter per second faster.",
+      "Cart A started 3 meters farther away and approaches 0.3 meter per second slower.",
+      "Cart A started 3 meters closer and approaches 0.3 meter per second faster.",
+      "Cart A started 0.3 meter farther away and approaches 3 meters per second faster."
+    ],
+    "solution": {
+      "answer": "Cart A started 3 meters farther away and approaches 0.3 meter per second faster.",
+      "explanation": "At t = 0, A is 18 meters away and B is 15 meters away, so A starts 3 meters farther away. The distances decrease by 1.5 and 1.2 meters per second respectively, so A approaches 0.3 meter per second faster."
+    }
+  }
+]

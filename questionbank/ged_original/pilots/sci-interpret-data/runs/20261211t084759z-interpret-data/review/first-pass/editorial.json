@@ -1,0 +1,43 @@
+{
+  "started_at": "2026-12-11T08:55:56Z",
+  "completed_at": "2026-12-11T08:56:43Z",
+  "reviewed_at": "2026-12-11T08:56:43Z",
+  "verdicts": [
+    {
+      "slot": "ID1",
+      "verdict": "pass",
+      "critical": false,
+      "reason": "Correct direct reading from the 30 cm row with numeric equivalents."
+    },
+    {
+      "slot": "ID2",
+      "verdict": "pass",
+      "critical": false,
+      "reason": "Bar height, axis unit and text equivalent agree, with traceable reading errors."
+    },
+    {
+      "slot": "ID3",
+      "verdict": "pass",
+      "critical": false,
+      "reason": "All three observations are needed to distinguish the correct comparison and its ordering reversal."
+    },
+    {
+      "slot": "ID4",
+      "verdict": "pass",
+      "critical": false,
+      "reason": "Correct positive temperature difference and nearest-tenth precision."
+    },
+    {
+      "slot": "ID5",
+      "verdict": "pass",
+      "critical": false,
+      "reason": "Correct maximum paired difference and rationale limited to the observed period."
+    },
+    {
+      "slot": "ID6",
+      "verdict": "repair",
+      "critical": false,
+      "reason": "Blind medium against an intended hard slot: A is ruled out by one point, and B is visually below a single cap; reject extrapolation as the only added step. Require stronger reconciliation across observations."
+    }
+  ]
+}

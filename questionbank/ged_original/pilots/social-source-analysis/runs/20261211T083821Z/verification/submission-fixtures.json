@@ -1,0 +1,1322 @@
+[
+  {
+    "slot": "SA1",
+    "catalog": [
+      {
+        "subject": "math",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.math.fixture-diagnostic",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "math-fixture-diagnostic",
+            "difficulty": "easy",
+            "topic": "Rates and percentages",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.math.fixture-practice",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "math-fixture-practice",
+            "difficulty": "easy",
+            "topic": "Rates and percentages",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "languageArts",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.languagearts.fixture-diagnostic",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "languagearts-fixture-diagnostic",
+            "difficulty": "easy",
+            "topic": "Reading comprehension",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.languagearts.fixture-practice",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "languagearts-fixture-practice",
+            "difficulty": "easy",
+            "topic": "Reading comprehension",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "science",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.science.fixture-diagnostic",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "science-fixture-diagnostic",
+            "difficulty": "easy",
+            "topic": "Experiments and data",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.science.fixture-practice",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "science-fixture-practice",
+            "difficulty": "easy",
+            "topic": "Experiments and data",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "socialStudies",
+        "stimuli": {
+          "source-analysis.market-shuttle-temporary-stop": "Marrowick Transit Office · Market shuttle notice · October 8, 1974 (fictional)\n\nStarting Monday, the market shuttle will stop beside the post office while Market Square is being resurfaced. Please use the temporary stop until the square reopens. The shuttle will keep its usual schedule."
+        },
+        "questions": [
+          {
+            "id": "ged.socialstudies.fixture-diagnostic",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "socialstudies-fixture-diagnostic",
+            "difficulty": "easy",
+            "topic": "Historical sources",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.socialstudies.market-shuttle-temporary-stop",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "What is the main purpose of the notice?",
+            "expectedSeconds": 60,
+            "variantGroup": "source-analysis.market-shuttle-temporary-stop",
+            "difficulty": "easy",
+            "topic": "Historical sources",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "To tell passengers where to board during the work",
+              "explanation": "The notice tells people where to catch the shuttle while Market Square is closed. The second sentence asks passengers to use the temporary stop until the square reopens. The final sentence says the schedule stays the same."
+            },
+            "number": 2,
+            "choices": [
+              "To explain why the shuttle schedule is changing",
+              "To tell passengers where to board during the work",
+              "To invite residents to comment on the resurfacing",
+              "To encourage passengers to use the post office"
+            ],
+            "passageGroup": "socialStudies.source-analysis.market-shuttle-temporary-stop",
+            "stimulus": "source-analysis.market-shuttle-temporary-stop"
+          }
+        ]
+      }
+    ],
+    "id": "ged.socialstudies.market-shuttle-temporary-stop",
+    "subject": "socialStudies",
+    "format": "choice",
+    "prompt": "What is the main purpose of the notice?",
+    "passage": "Marrowick Transit Office · Market shuttle notice · October 8, 1974 (fictional)\n\nStarting Monday, the market shuttle will stop beside the post office while Market Square is being resurfaced. Please use the temporary stop until the square reopens. The shuttle will keep its usual schedule.",
+    "choices": [
+      "To explain why the shuttle schedule is changing",
+      "To tell passengers where to board during the work",
+      "To invite residents to comment on the resurfacing",
+      "To encourage passengers to use the post office"
+    ],
+    "entry": "To tell passengers where to board during the work",
+    "asset": null,
+    "figurePath": null,
+    "description": null,
+    "explanation": "The notice tells people where to catch the shuttle while Market Square is closed. The second sentence asks passengers to use the temporary stop until the square reopens. The final sentence says the schedule stays the same.",
+    "probes": {}
+  },
+  {
+    "slot": "SA2",
+    "catalog": [
+      {
+        "subject": "math",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.math.fixture-diagnostic",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "math-fixture-diagnostic",
+            "difficulty": "easy",
+            "topic": "Rates and percentages",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.math.fixture-practice",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "math-fixture-practice",
+            "difficulty": "easy",
+            "topic": "Rates and percentages",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "languageArts",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.languagearts.fixture-diagnostic",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "languagearts-fixture-diagnostic",
+            "difficulty": "easy",
+            "topic": "Reading comprehension",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.languagearts.fixture-practice",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "languagearts-fixture-practice",
+            "difficulty": "easy",
+            "topic": "Reading comprehension",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "science",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.science.fixture-diagnostic",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "science-fixture-diagnostic",
+            "difficulty": "easy",
+            "topic": "Experiments and data",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.science.fixture-practice",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "science-fixture-practice",
+            "difficulty": "easy",
+            "topic": "Experiments and data",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "socialStudies",
+        "stimuli": {
+          "source-analysis.produce-exchange-delivery-ledger": "Elm Reach Produce Exchange · Shipping clerk’s daily ledger · August 19, 1931 (fictional)\n\nThe delivery truck arrived just after dawn. I wrote the weight of each crate in the ledger. Before the driver left, I checked the crate weights against the amounts the farms had billed. I filed the signed receipt with the day’s mail."
+        },
+        "questions": [
+          {
+            "id": "ged.socialstudies.fixture-diagnostic",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "socialstudies-fixture-diagnostic",
+            "difficulty": "easy",
+            "topic": "Historical sources",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.socialstudies.produce-exchange-delivery-ledger",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Which detail best supports the inference that the clerk used the delivery to verify what the exchange owed?",
+            "expectedSeconds": 60,
+            "variantGroup": "source-analysis.produce-exchange-delivery-ledger",
+            "difficulty": "easy",
+            "topic": "Historical sources",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "The clerk compared crate weights with the farms’ bills.",
+              "explanation": "In the third sentence of the ledger entry, the clerk checks the crate weights against the amounts billed. That comparison connects the goods delivered with the charges the farms submitted. Recording weights alone would only show what was delivered."
+            },
+            "number": 2,
+            "choices": [
+              "The truck arrived just after dawn.",
+              "The clerk wrote each crate’s weight in the ledger.",
+              "The clerk filed the signed receipt with the mail.",
+              "The clerk compared crate weights with the farms’ bills."
+            ],
+            "passageGroup": "socialStudies.source-analysis.produce-exchange-delivery-ledger",
+            "stimulus": "source-analysis.produce-exchange-delivery-ledger"
+          }
+        ]
+      }
+    ],
+    "id": "ged.socialstudies.produce-exchange-delivery-ledger",
+    "subject": "socialStudies",
+    "format": "choice",
+    "prompt": "Which detail best supports the inference that the clerk used the delivery to verify what the exchange owed?",
+    "passage": "Elm Reach Produce Exchange · Shipping clerk’s daily ledger · August 19, 1931 (fictional)\n\nThe delivery truck arrived just after dawn. I wrote the weight of each crate in the ledger. Before the driver left, I checked the crate weights against the amounts the farms had billed. I filed the signed receipt with the day’s mail.",
+    "choices": [
+      "The truck arrived just after dawn.",
+      "The clerk wrote each crate’s weight in the ledger.",
+      "The clerk filed the signed receipt with the mail.",
+      "The clerk compared crate weights with the farms’ bills."
+    ],
+    "entry": "The clerk compared crate weights with the farms’ bills.",
+    "asset": null,
+    "figurePath": null,
+    "description": null,
+    "explanation": "In the third sentence of the ledger entry, the clerk checks the crate weights against the amounts billed. That comparison connects the goods delivered with the charges the farms submitted. Recording weights alone would only show what was delivered.",
+    "probes": {}
+  },
+  {
+    "slot": "SA3",
+    "catalog": [
+      {
+        "subject": "math",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.math.fixture-diagnostic",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "math-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Rates and percentages",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.math.fixture-practice",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "math-fixture-practice",
+            "difficulty": "medium",
+            "topic": "Rates and percentages",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "languageArts",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.languagearts.fixture-diagnostic",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "languagearts-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Reading comprehension",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.languagearts.fixture-practice",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "languagearts-fixture-practice",
+            "difficulty": "medium",
+            "topic": "Reading comprehension",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "science",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.science.fixture-diagnostic",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "science-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Experiments and data",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.science.fixture-practice",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "science-fixture-practice",
+            "difficulty": "medium",
+            "topic": "Experiments and data",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "socialStudies",
+        "stimuli": {
+          "source-analysis.footbridge-toll-editorial": "The Oakmarsh Weekly · Newspaper editorial · June 2, 1916 (fictional)\n\nThe new footbridge would save mill workers a long walk. Yet the plan calls for a toll at each crossing, paid even by those who cross twice a day. The council maintains roads with public funds, and no one pays to bring a wagon into town. Surely it can find a way for pedestrians to cross this river on the same terms."
+        },
+        "questions": [
+          {
+            "id": "ged.socialstudies.fixture-diagnostic",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "socialstudies-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Historical sources",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.socialstudies.footbridge-toll-editorial",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Which statement best describes the editorial writer’s position on the footbridge proposal?",
+            "expectedSeconds": 90,
+            "variantGroup": "source-analysis.footbridge-toll-editorial",
+            "difficulty": "medium",
+            "topic": "Historical sources",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "The writer favors a bridge that pedestrians can cross without a toll.",
+              "explanation": "The opening sentence recognizes the bridge’s benefit. The final two sentences compare the proposed toll with roads anyone can use without paying a separate charge and ask the council to offer pedestrians the same terms. The writer favors the bridge with toll-free access for pedestrians generally."
+            },
+            "number": 2,
+            "choices": [
+              "The writer favors a bridge that pedestrians can cross without a toll.",
+              "The writer prefers that the council improve roads before building a bridge.",
+              "The writer accepts a toll because the bridge will shorten workers’ trips.",
+              "The writer wants the council to exempt mill workers from the toll and charge other pedestrians."
+            ],
+            "passageGroup": "socialStudies.source-analysis.footbridge-toll-editorial",
+            "stimulus": "source-analysis.footbridge-toll-editorial"
+          }
+        ]
+      }
+    ],
+    "id": "ged.socialstudies.footbridge-toll-editorial",
+    "subject": "socialStudies",
+    "format": "choice",
+    "prompt": "Which statement best describes the editorial writer’s position on the footbridge proposal?",
+    "passage": "The Oakmarsh Weekly · Newspaper editorial · June 2, 1916 (fictional)\n\nThe new footbridge would save mill workers a long walk. Yet the plan calls for a toll at each crossing, paid even by those who cross twice a day. The council maintains roads with public funds, and no one pays to bring a wagon into town. Surely it can find a way for pedestrians to cross this river on the same terms.",
+    "choices": [
+      "The writer favors a bridge that pedestrians can cross without a toll.",
+      "The writer prefers that the council improve roads before building a bridge.",
+      "The writer accepts a toll because the bridge will shorten workers’ trips.",
+      "The writer wants the council to exempt mill workers from the toll and charge other pedestrians."
+    ],
+    "entry": "The writer favors a bridge that pedestrians can cross without a toll.",
+    "asset": null,
+    "figurePath": null,
+    "description": null,
+    "explanation": "The opening sentence recognizes the bridge’s benefit. The final two sentences compare the proposed toll with roads anyone can use without paying a separate charge and ask the council to offer pedestrians the same terms. The writer favors the bridge with toll-free access for pedestrians generally.",
+    "probes": {}
+  },
+  {
+    "slot": "SA4",
+    "catalog": [
+      {
+        "subject": "math",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.math.fixture-diagnostic",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "math-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Rates and percentages",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.math.fixture-practice",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "math-fixture-practice",
+            "difficulty": "medium",
+            "topic": "Rates and percentages",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "languageArts",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.languagearts.fixture-diagnostic",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "languagearts-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Reading comprehension",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.languagearts.fixture-practice",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "languagearts-fixture-practice",
+            "difficulty": "medium",
+            "topic": "Reading comprehension",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "science",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.science.fixture-diagnostic",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "science-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Experiments and data",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.science.fixture-practice",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "science-fixture-practice",
+            "difficulty": "medium",
+            "topic": "Experiments and data",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "socialStudies",
+        "stimuli": {
+          "source-analysis.reading-room-evening-trial": "Garnett Street Library · Board meeting minutes · May 28, 1937 (fictional)\n\nDuring a trial last month, the library kept its reading room open on Tuesday evenings. Fewer books were checked out on Tuesday evenings than on Saturday mornings. Most people who signed in on Tuesday evenings had no daytime entries in the previous three months’ sign-in records. The board approved another month of evening hours."
+        },
+        "questions": [
+          {
+            "id": "ged.socialstudies.fixture-diagnostic",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "socialstudies-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Historical sources",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.socialstudies.reading-room-evening-trial",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Which detail best supports the inference that the trial reached people who had not been using the reading room during regular hours?",
+            "expectedSeconds": 90,
+            "variantGroup": "source-analysis.reading-room-evening-trial",
+            "difficulty": "medium",
+            "topic": "Historical sources",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "Most Tuesday evening visitors had no daytime sign-ins in the previous three months.",
+              "explanation": "The third sentence compares who signed in during the trial with the prior daytime records. Most evening visitors did not appear in those records. The checkout totals show how many books were borrowed at two times, while the evening opening and its renewal show decisions about the schedule."
+            },
+            "number": 2,
+            "choices": [
+              "The room opened on Tuesday evenings during the trial.",
+              "Fewer books were checked out on Tuesday evenings than on Saturday mornings.",
+              "Most Tuesday evening visitors had no daytime sign-ins in the previous three months.",
+              "The board approved another month of evening hours."
+            ],
+            "passageGroup": "socialStudies.source-analysis.reading-room-evening-trial",
+            "stimulus": "source-analysis.reading-room-evening-trial"
+          }
+        ]
+      }
+    ],
+    "id": "ged.socialstudies.reading-room-evening-trial",
+    "subject": "socialStudies",
+    "format": "choice",
+    "prompt": "Which detail best supports the inference that the trial reached people who had not been using the reading room during regular hours?",
+    "passage": "Garnett Street Library · Board meeting minutes · May 28, 1937 (fictional)\n\nDuring a trial last month, the library kept its reading room open on Tuesday evenings. Fewer books were checked out on Tuesday evenings than on Saturday mornings. Most people who signed in on Tuesday evenings had no daytime entries in the previous three months’ sign-in records. The board approved another month of evening hours.",
+    "choices": [
+      "The room opened on Tuesday evenings during the trial.",
+      "Fewer books were checked out on Tuesday evenings than on Saturday mornings.",
+      "Most Tuesday evening visitors had no daytime sign-ins in the previous three months.",
+      "The board approved another month of evening hours."
+    ],
+    "entry": "Most Tuesday evening visitors had no daytime sign-ins in the previous three months.",
+    "asset": null,
+    "figurePath": null,
+    "description": null,
+    "explanation": "The third sentence compares who signed in during the trial with the prior daytime records. Most evening visitors did not appear in those records. The checkout totals show how many books were borrowed at two times, while the evening opening and its renewal show decisions about the schedule.",
+    "probes": {}
+  },
+  {
+    "slot": "SA5",
+    "catalog": [
+      {
+        "subject": "math",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.math.fixture-diagnostic",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "math-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Rates and percentages",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.math.fixture-practice",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "math-fixture-practice",
+            "difficulty": "medium",
+            "topic": "Rates and percentages",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "languageArts",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.languagearts.fixture-diagnostic",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "languagearts-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Reading comprehension",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.languagearts.fixture-practice",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "languagearts-fixture-practice",
+            "difficulty": "medium",
+            "topic": "Reading comprehension",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "science",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.science.fixture-diagnostic",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "science-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Experiments and data",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.science.fixture-practice",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "science-fixture-practice",
+            "difficulty": "medium",
+            "topic": "Experiments and data",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "socialStudies",
+        "stimuli": {
+          "source-analysis.goods-platform-preopening-report": "Bell Orchard Rail Depot · Manager’s report to the depot owners · June 3, 1912 (fictional)\n\nA new goods platform is scheduled to open July 1. Wagons now line up at the passenger entrance because that is the only unloading point. The extra platform should let wagons unload without blocking the entrance."
+        },
+        "questions": [
+          {
+            "id": "ged.socialstudies.fixture-diagnostic",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "socialstudies-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Historical sources",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.socialstudies.goods-platform-preopening-report",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Which claim can a historian support with this report, given who wrote it and when?",
+            "expectedSeconds": 90,
+            "variantGroup": "source-analysis.goods-platform-preopening-report",
+            "difficulty": "medium",
+            "topic": "Historical sources",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "The manager expected that wagons could unload without blocking the passenger entrance.",
+              "explanation": "The report comes from the depot manager before the scheduled opening. Its last sentence gives the manager’s expectation about where wagons could unload. The date and authorship support an inference about that expectation. The report supplies no observations from after the opening and gives neither the drivers’ views nor the owners’ reasons."
+            },
+            "number": 2,
+            "choices": [
+              "Wagon drivers expected they would have shorter waits when the new platform opened.",
+              "The manager expected that wagons could unload without blocking the passenger entrance.",
+              "The manager confirmed that the new platform kept the entrance clear once it opened.",
+              "The owners chose to build the platform because wagons were delaying passenger trains."
+            ],
+            "passageGroup": "socialStudies.source-analysis.goods-platform-preopening-report",
+            "stimulus": "source-analysis.goods-platform-preopening-report"
+          }
+        ]
+      }
+    ],
+    "id": "ged.socialstudies.goods-platform-preopening-report",
+    "subject": "socialStudies",
+    "format": "choice",
+    "prompt": "Which claim can a historian support with this report, given who wrote it and when?",
+    "passage": "Bell Orchard Rail Depot · Manager’s report to the depot owners · June 3, 1912 (fictional)\n\nA new goods platform is scheduled to open July 1. Wagons now line up at the passenger entrance because that is the only unloading point. The extra platform should let wagons unload without blocking the entrance.",
+    "choices": [
+      "Wagon drivers expected they would have shorter waits when the new platform opened.",
+      "The manager expected that wagons could unload without blocking the passenger entrance.",
+      "The manager confirmed that the new platform kept the entrance clear once it opened.",
+      "The owners chose to build the platform because wagons were delaying passenger trains."
+    ],
+    "entry": "The manager expected that wagons could unload without blocking the passenger entrance.",
+    "asset": null,
+    "figurePath": null,
+    "description": null,
+    "explanation": "The report comes from the depot manager before the scheduled opening. Its last sentence gives the manager’s expectation about where wagons could unload. The date and authorship support an inference about that expectation. The report supplies no observations from after the opening and gives neither the drivers’ views nor the owners’ reasons.",
+    "probes": {}
+  },
+  {
+    "slot": "SA6",
+    "catalog": [
+      {
+        "subject": "math",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.math.fixture-diagnostic",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 120,
+            "variantGroup": "math-fixture-diagnostic",
+            "difficulty": "hard",
+            "topic": "Rates and percentages",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.math.fixture-practice",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 120,
+            "variantGroup": "math-fixture-practice",
+            "difficulty": "hard",
+            "topic": "Rates and percentages",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "languageArts",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.languagearts.fixture-diagnostic",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 120,
+            "variantGroup": "languagearts-fixture-diagnostic",
+            "difficulty": "hard",
+            "topic": "Reading comprehension",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.languagearts.fixture-practice",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 120,
+            "variantGroup": "languagearts-fixture-practice",
+            "difficulty": "hard",
+            "topic": "Reading comprehension",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "science",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.science.fixture-diagnostic",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 120,
+            "variantGroup": "science-fixture-diagnostic",
+            "difficulty": "hard",
+            "topic": "Experiments and data",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.science.fixture-practice",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 120,
+            "variantGroup": "science-fixture-practice",
+            "difficulty": "hard",
+            "topic": "Experiments and data",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "socialStudies",
+        "stimuli": {
+          "source-analysis.cannery-setup-time-records": "Source A · Cannery worker Ida Venn’s letter to her sister · March 7, 1912 (fictional)\nA new rule took effect March 1. Foremen are to write down when we begin setting up. In packing this week, I signed in before I stacked the trays. When I filled in over in labeling, the foreman waited until we had set out the jars.\n\nSource B · Cannery inspector’s report to the owners · June 18, 1912 (fictional)\nI visited all four departments this month. Every foreman, including those in packing and labeling, now records each worker’s start time before setup."
+        },
+        "questions": [
+          {
+            "id": "ged.socialstudies.cannery-setup-time-records",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "A historian wants to know whether packing and labeling followed the same timekeeping practice in the first week of March. Which source is more useful, and why?",
+            "expectedSeconds": 120,
+            "variantGroup": "source-analysis.cannery-setup-time-records",
+            "difficulty": "hard",
+            "topic": "Historical sources",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "Source A, because the worker describes what happened in both departments during that week.",
+              "explanation": "The last two sentences of Source A describe firsthand observations in packing and labeling during the first week of March. In packing, the worker signed in before setup. In labeling, the foreman waited until after setup. Source B covers more departments, but its visits took place in June and show practices several months later."
+            },
+            "number": 1,
+            "choices": [
+              "Source A, because the rule’s start date establishes when both departments began to follow it.",
+              "Source B, because visiting all four departments gives a wider view of the cannery.",
+              "Source B, because the consistency the inspector observed shows how the rule was applied in its first week.",
+              "Source A, because the worker describes what happened in both departments during that week."
+            ],
+            "passageGroup": "socialStudies.source-analysis.cannery-setup-time-records",
+            "stimulus": "source-analysis.cannery-setup-time-records"
+          },
+          {
+            "id": "ged.socialstudies.fixture-diagnostic",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 120,
+            "variantGroup": "socialstudies-fixture-diagnostic",
+            "difficulty": "hard",
+            "topic": "Historical sources",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      }
+    ],
+    "id": "ged.socialstudies.cannery-setup-time-records",
+    "subject": "socialStudies",
+    "format": "choice",
+    "prompt": "A historian wants to know whether packing and labeling followed the same timekeeping practice in the first week of March. Which source is more useful, and why?",
+    "passage": "Source A · Cannery worker Ida Venn’s letter to her sister · March 7, 1912 (fictional)\nA new rule took effect March 1. Foremen are to write down when we begin setting up. In packing this week, I signed in before I stacked the trays. When I filled in over in labeling, the foreman waited until we had set out the jars.\n\nSource B · Cannery inspector’s report to the owners · June 18, 1912 (fictional)\nI visited all four departments this month. Every foreman, including those in packing and labeling, now records each worker’s start time before setup.",
+    "choices": [
+      "Source A, because the rule’s start date establishes when both departments began to follow it.",
+      "Source B, because visiting all four departments gives a wider view of the cannery.",
+      "Source B, because the consistency the inspector observed shows how the rule was applied in its first week.",
+      "Source A, because the worker describes what happened in both departments during that week."
+    ],
+    "entry": "Source A, because the worker describes what happened in both departments during that week.",
+    "asset": null,
+    "figurePath": null,
+    "description": null,
+    "explanation": "The last two sentences of Source A describe firsthand observations in packing and labeling during the first week of March. In packing, the worker signed in before setup. In labeling, the foreman waited until after setup. Source B covers more departments, but its visits took place in June and show practices several months later.",
+    "probes": {}
+  }
+]

@@ -1,0 +1,64 @@
+[
+  {
+    "slot": "C1",
+    "itemId": "ged.math.ur04.c1",
+    "firstPassEditorial": "pass",
+    "critical": false,
+    "appVerification": "pass",
+    "itemRetries": 0,
+    "appReruns": 0,
+    "cleared": true
+  },
+  {
+    "slot": "C2",
+    "itemId": "ged.math.ur04.c2",
+    "firstPassEditorial": "pass",
+    "critical": false,
+    "appVerification": "pass",
+    "itemRetries": 0,
+    "appReruns": 0,
+    "cleared": true
+  },
+  {
+    "slot": "P1",
+    "itemId": "ged.math.ur04.p1",
+    "firstPassEditorial": "pass",
+    "critical": false,
+    "appVerification": "pass",
+    "itemRetries": 0,
+    "appReruns": 0,
+    "cleared": true
+  },
+  {
+    "slot": "P2",
+    "itemId": "ged.math.ur04.p2",
+    "firstPassEditorial": "pass",
+    "critical": false,
+    "appVerification": "pass",
+    "itemRetries": 0,
+    "appReruns": 0,
+    "cleared": true
+  },
+  {
+    "slot": "I1",
+    "itemId": "ged.math.ur04.i1",
+    "firstPassEditorial": "pass",
+    "critical": false,
+    "appVerification": "pass",
+    "itemRetries": 0,
+    "appReruns": 0,
+    "cleared": true
+  },
+  {
+    "slot": "I2",
+    "itemId": "ged.math.ur04.i2",
+    "firstPassEditorial": "pass",
+    "critical": false,
+    "appVerification": "pass",
+    "itemRetries": 0,
+    "appReruns": 2,
+    "cleared": true,
+    "initialAppVerification": "pending: existing figure-description widget diagnostic",
+    "appVerificationEvidence": "../../RESULTS.md#app-recheck-after-the-widget-fix"
+  }
+]

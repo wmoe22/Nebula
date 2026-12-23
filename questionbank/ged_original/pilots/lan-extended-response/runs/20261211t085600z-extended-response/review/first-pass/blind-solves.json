@@ -1,0 +1,55 @@
+{
+  "reviewer": "OpenAI Codex, independent reviewer",
+  "model": "GPT-6.2 Sol",
+  "settings": {
+    "reasoningEffort": "medium",
+    "sampling": "Inherited, exact values unavailable",
+    "outsideResearch": false,
+    "calculator": false,
+    "formulaSheet": false
+  },
+  "started_at": "2026-12-11T08:56:52Z",
+  "completed_at": "2026-12-11T08:57:23Z",
+  "solves": [
+    {
+      "slot": "XR1",
+      "difficulty": "medium",
+      "difficulty_basis": "The task requires weighing different navigation outcomes and volunteer costs. Both sources describe small pilots with plainly stated limitations.",
+      "response": "Choose route cards as the primary one-month trial because they produced a direct observation of self-guided arrival and can serve visitors between busy arrival times with limited volunteer coverage.",
+      "outline": [
+        "Explain the orchard’s two goals: first-time visitors actually finding their row and using volunteer time effectively. Cards let people start immediately, including between the busiest periods.",
+        "Use Text 1’s result of 17 out of 20 first-time visitors finding their row without directions. The remaining three needed a volunteer. Printing the month’s supply took an afternoon, and cards can serve several groups while staff are occupied elsewhere.",
+        "Use Text 2’s result that 11 of 12 participants could point to a route, along with the two visitors who learned about a paved alternative. That supports guided orientation and route choice. Pointing to a route at the end of a walk does not establish independent arrival at the correct row.",
+        "Address limits of the preferred evidence: one dry Saturday and nearby numbered rows. Printed directions for farther rows and closures are plans. Test whether self-guided visitors reach farther rows, whether they need assistance, and whether directions remain usable when conditions change. Walks may help complicated trips, but scheduled volunteers cover only peak periods and missing a walk can mean waiting."
+      ],
+      "alternative": {
+        "response": "Choose welcome walks, especially for first-time visitors at the busiest times, because guides help visitors choose a usable route as well as identify a row.",
+        "outline": [
+          "Text 2 shows 11 of 12 could identify their route after two walks. The paved-route examples demonstrate a benefit beyond carrying directions. Volunteers can usually cover the busiest arrival times.",
+          "Text 1’s 17 independent successes and one afternoon of printing support cards’ convenience. The card trial covered nearby rows in dry conditions, and three people still needed volunteer help. Cards for farther rows and closures have yet to be tested.",
+          "Concede that people arriving between walks may wait and that a participant’s ability to point to a route does not prove arrival. Treat the walks as a pilot of route choice at peak times and record actual arrivals and guide time before expanding them."
+        ]
+      }
+    },
+    {
+      "slot": "XR2",
+      "difficulty": "hard",
+      "difficulty_basis": "The essay must compare first-time counts, redemption and revenue against different prior-year daypart baselines, weigh confounds and answer a serious counterargument without treating the pilots as causal tests.",
+      "response": "Test public discount tickets next under comparable screening conditions because all 40 seats in the discount block sold, 31 buyers reported being new, and the screenings drew 98% of their own prior-year Saturday revenue benchmark.",
+      "outline": [
+        "State the dual goals of attracting first-time attendees and protecting revenue. The Saturday pilot is a practical starting point, with a full take-up of 40 discounted tickets and no outside-group staffing requirement. Its 98% benchmark is close to past Saturday receipts, not evidence of zero revenue cost.",
+        "Compare the vouchers’ 30 first-timers among 42 users, 48 vouchers distributed, 6 unused, and 96% of the prior-year weekday benchmark. The public pilot had just one more reported first-time attendee. Different dayparts and the locally connected filmmaker prevent a causal ranking by attendance or a direct comparison of the near-benchmark revenue percentages.",
+        "Address the serious case for the vouchers: partner groups can inform people who would otherwise see an online offer too late, and a partner explained screening choices. A claim deadline could release seats, but it was not tested. Public distribution still merits the next trial given comparable reported first-time counts, full seat use and simpler release. Set a way to detect who misses the public offer.",
+        "Recommend testing at comparable times and tracking first-timers, used seats, gross ticket revenue and administrative workload. Frame the recommendation as which policy to test, rather than a proven general effect."
+      ],
+      "alternative": {
+        "response": "Test partner vouchers next because they show a plausible path to newcomers who need help finding or using the offer, while still producing 30 reported first visits and 96% of the relevant past weekday revenue.",
+        "outline": [
+          "Point to 30 first-timers among 42 redeemed vouchers and the partner’s screening explanation. The vouchers answer the practical barrier that some residents learned of public discounts after seats were gone.",
+          "Confront the public pilot’s 31 first-time buyers, all 40 discount seats sold and 98% of the preceding Saturday baseline. This is a strong case for predictable redemption. The trials had different screenings and baselines, and the Saturday lineup included a filmmaker with local ties, preventing a clean head-to-head estimate.",
+          "Take six unused vouchers and partner labor seriously. A release deadline is plausible but untested. Recommend a matched next trial that tracks redemption, partner time and revenue, so outreach value is weighed against the cost of unused seats."
+        ]
+      }
+    }
+  ]
+}

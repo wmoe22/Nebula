@@ -1,0 +1,98 @@
+{
+  "1A": [
+    1,
+    1,
+    {
+      "answer": "Photos of the same stems show pairs of leaves on day 7 that were absent on day 1.",
+      "explanation": "The photos compare the same stems at the start and end of the week. Leaves appear on day 7 that were absent on day 1. This directly shows that those stems produced leaves during the observation period."
+    }
+  ],
+  "1B": [
+    1,
+    2,
+    {
+      "answer": "Over one hour, the snails averaged 42 minutes near the bottom and 12 minutes near the surface.",
+      "explanation": "The observation compares how long the snails stayed in the two locations. They spent 42 minutes near the bottom and only 12 near the surface. To support a claim about time spent, look for evidence that measures time in each location."
+    }
+  ],
+  "2A": [
+    5,
+    1,
+    {
+      "answer": "The morning group could already have been taller when the schedule began.",
+      "explanation": "The groups came from different benches and the class gives heights only for day 10. The morning group could have started taller even if both groups grew by the same amount. Initial heights would be needed to compare how much each group grew."
+    }
+  ],
+  "2B": [
+    5,
+    2,
+    {
+      "answer": "The seedlings in the warmer room also got more hours of light, which could have affected their growth.",
+      "explanation": "The group that grew more had both higher temperatures and more hours of light. The longer light exposure could account for some or all of the extra growth. When two factors change together, the result cannot tell you how much either factor contributed."
+    }
+  ],
+  "3A": [
+    2,
+    2,
+    {
+      "answer": "Under the conditions tested, the leaf cover reduced how much soil washed out.",
+      "explanation": "With the same slope and amount of water, less soil washed out of the covered tray in each trial. This supports a reduction in soil loss for the setup the students tested. Match the scope of a conclusion to the conditions and measurements in the study."
+    }
+  ],
+  "3B": [
+    2,
+    1,
+    {
+      "answer": "During the recorded period, the water rose more at the east post than at the west post.",
+      "explanation": "The recorded height rose 5 centimeters at the east post and 1 centimeter at the west post. The readings show a greater rise at the east post. Two post readings cannot show what happened at every point on the shore or establish a change in total lake volume."
+    }
+  ],
+  "4A": [
+    6,
+    2,
+    {
+      "answer": "The wrap appeared to slow cooling in still air, and the unequal starting temperatures leave its effect in moving air uncertain.",
+      "explanation": "In still air, the wrapped cup cooled by 5°C and the bare cup by 8°C. With the fan, the wrapped cup cooled by 10°C and the bare cup by 6°C, but the two cups started at different temperatures. The larger drop in the wrapped cup could be due to its higher starting temperature. Compare changes over the same interval and check whether the starting conditions let you attribute those changes to the factor being tested."
+    }
+  ],
+  "4B": [
+    6,
+    1,
+    {
+      "answer": "Foam leaked less at Gate 1 and brush leaked less at Gate 2. The tests leave open which gate features explain the different results.",
+      "explanation": "At Gate 1, both foam readings are lower than both brush readings. At Gate 2, both brush readings are lower than both foam readings. This reversal supports judging performance for each tested gate. Because there is only one gate of each gap width, another difference between the gates could explain why the seals performed differently."
+    }
+  ],
+  "5A": [
+    3,
+    1,
+    {
+      "answer": "Observation 2 is stronger because grain color helps trace a source, while the count alone does not.",
+      "explanation": "Either source could supply grains over time, so an increasing count alone cannot distinguish them. The colored grains match the sand placed in the channel, and the sampled incoming water contained no orange grains. This is evidence against the idea that all grains came from the tank. The color check only identifies a possible source for the orange grains."
+    }
+  ],
+  "5B": [
+    3,
+    2,
+    {
+      "answer": "Test 2, because the reading dropped while the speaker setting stayed fixed.",
+      "explanation": "In Test 2 the sound reading dropped even though nobody could turn down the speaker. The bigger drop in Test 1 could still include the effect of a change in the speaker setting. When two explanations compete, give more weight to a test that holds the factor in the competing explanation constant."
+    }
+  ],
+  "6A": [
+    4,
+    2,
+    {
+      "answer": "The temperature drops from 16°C to 12°C, and the dawn wind speed is 4 km/h.",
+      "explanation": "The temperature drops from 16°C to 12°C, exactly 4°C, which meets the minimum. The dawn wind speed of 4 km/h is also below 5 km/h. A prediction that depends on two conditions requires checking both conditions, including whether each cutoff is allowed."
+    }
+  ],
+  "6B": [
+    4,
+    1,
+    {
+      "answer": "Use a heavier load and the same small pushing force on the smooth track.",
+      "explanation": "The relationship applies on the smooth track with pushing force held constant. With those conditions met, a heavier load means the cart speeds up more slowly. The model does not cover rough tracks or determine the combined effect of increasing the load and the force."
+    }
+  ]
+}

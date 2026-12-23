@@ -1,0 +1,25 @@
+{
+  "slots": [
+    "SE4",
+    "SE5",
+    "SE6"
+  ],
+  "attempt": 1,
+  "author": "Codex GPT-6.2 Sol author (scientific-evidence pilot)",
+  "model": "GPT-6.2 Sol",
+  "settings": {
+    "modelSelection": "explicit dispatch override",
+    "reasoningEffort": "medium",
+    "temperature": null,
+    "seed": null
+  },
+  "startedUtc": "2026-12-11T08:58:41Z",
+  "submittedUtc": "2026-12-11T09:00:10Z",
+  "cost": null,
+  "provenance": "All revised classroom studies and proposed measurements were independently authored and visibly identified as fictional. They retain the original scenario families and benign physical and plant science contexts. The original submission and first-pass editorial files were the only content inputs for this repair. No media are needed.",
+  "rationale": {
+    "SE4": "Evaluate both scope conditions, identical push and smooth track, in separate records before comparing load and the direction of the model prediction. A changes track, B changes force, C reverses the load comparison.",
+    "SE5": "Recognize the change of cohort behind the two averages. The elapsed growth can be calculated between two dates, while sample variety and an unwatered control would address generalization and attribution, not the error in the paired growth estimate.",
+    "SE6": "The average and maximum favor different seals within each gate, and the favored seal on each criterion switches between gates. B respects the first gate but misreads the second maximum. C swaps means and maxima across both gates. D restates the observed tradeoff before assigning unisolated causation to width."
+  }
+}

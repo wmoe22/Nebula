@@ -1,0 +1,13 @@
+# First-pass app verification
+
+The strict full-suite run loaded the six frozen v0.4 submissions through the production bank stager, catalog parser and practice screen. The test used Linux Flutter 3.44.0, a 320 × 800 logical-pixel viewport, DPR 1, English, default text scale and the bundled Geist font. It exercised the real Finish action and the result screen. This was a widget run rather than a physical-device preview. Default Material icon glyphs are not loaded in these screenshots.
+
+- C1, C2, P1, P2 and I1 passed the unfiltered widget run and finished at 1 of 1 correct. C2 and I1 keep three labeled rows readable at 247 logical px of passage width. The parser and scorer accept 4.75 and 4.750 for C2 and reject the wrong-zone rate 5.25. They accept 6 and 6.00 for I1 and reject −6 when the item requests the positive amount of decrease.
+- I2's PNG paints at 239 × 215.1 logical px. Both axes, tick labels and three marked observations were readable. The text description expands and matches all observations. I2’s strict test failed because Flutter reports that an intervening DecoratedBox in the existing figure-description ExpansionTile can hide ListTile ink feedback. The first I2-only rerun reproduced that debug diagnostic. The second used Flutter’s exact diagnostic summary to record the eight reports separately and let independent assertions reach Finish and 1 of 1 correct. All other framework errors remained fatal. The original JSON and image were used in all checks.
+- The diagnostic comes from the app widget hierarchy. It did not prevent the graph from painting, the text alternative from opening, or grading from succeeding. Since the diagnostic persisted through both graph-only reruns, mark app sign-off pending for I2 under the retry rule. The correction belongs in the app’s figure-description control, where the expansion tile needs an appropriate Material surface for visible ink feedback. Changing the item cannot resolve that widget hierarchy.
+
+[Strict full-suite log](../../verification/widget-results.txt) · [First I2-only rerun](../../verification/widget-I2-recheck.txt) · [Final I2-only rerun](../../verification/widget-I2-final.txt) · [I2 figure](../../verification/I2-figure.png) · [I2 text description](../../verification/I2-description.png)
+
+## Post-fix status
+
+I2 cleared app verification on the frozen graph after the figure-description control received its own Material surface. The user reported a clean expand, collapse, and scoring check at 320 logical pixels, with all 12 headless widget tests passing, including Burmese dark mode with larger text. The earlier diagnostics above remain part of the first-pass record. [Results](../../RESULTS.md)

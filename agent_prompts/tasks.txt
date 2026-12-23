@@ -1,0 +1,62 @@
+01 | math | unit-rates | Calculate a unit rate
+02 | math | unit-rates | Compare unit rates
+03 | math | unit-rates | Interpret a unit rate
+04 | math | percent-change | Calculate a percent change
+05 | math | percent-change | Find the original amount
+06 | math | percent-change | Interpret a change in a percentage
+07 | math | number-operations | Compare and order
+08 | math | number-operations | Compute and estimate
+09 | math | number-operations | Apply operations in context
+10 | math | algebraic-expressions | Translate to an expression
+11 | math | algebraic-expressions | Evaluate an expression
+12 | math | algebraic-expressions | Simplify or identify equivalence
+13 | math | linear-equations | Write a linear relationship
+14 | math | linear-equations | Solve a linear equation
+15 | math | linear-equations | Interpret a solution
+16 | math | graphs-and-functions | Read a representation
+17 | math | graphs-and-functions | Connect representations
+18 | math | graphs-and-functions | Interpret a parameter
+19 | math | geometry-measurement | Use measurements
+20 | math | geometry-measurement | Choose a formula
+21 | math | geometry-measurement | Interpret a geometric constraint
+22 | math | data-and-probability | Read data
+23 | math | data-and-probability | Summarize data
+24 | math | data-and-probability | Reason about probability
+25 | languageArts | reading-evidence | Identify the central idea
+26 | languageArts | reading-evidence | Find supporting evidence
+27 | languageArts | reading-evidence | Infer from evidence
+28 | languageArts | compare-arguments | Compare claims
+29 | languageArts | compare-arguments | Evaluate support
+30 | languageArts | compare-arguments | Assess reasoning
+31 | languageArts | grammar-and-usage | Apply a convention
+32 | languageArts | grammar-and-usage | Resolve a context-dependent form
+33 | languageArts | grammar-and-usage | Edit a sentence boundary
+34 | languageArts | editing-and-revision | Improve clarity
+35 | languageArts | editing-and-revision | Improve cohesion
+36 | languageArts | editing-and-revision | Revise for purpose
+37 | languageArts | extended-response | Evaluate competing evidence
+38 | languageArts | extended-response | Address a competing interpretation
+39 | science | experimental-design | Identify a design element
+40 | science | experimental-design | Evaluate a comparison
+41 | science | experimental-design | Improve an investigation
+42 | science | interpret-data | Read a value
+43 | science | interpret-data | Compare observations
+44 | science | interpret-data | Draw an inference
+45 | science | scientific-evidence | Connect evidence to a claim
+46 | science | scientific-evidence | Evaluate a conclusion or prediction
+47 | science | scientific-evidence | Identify a limitation
+48 | science | quantitative-reasoning | Calculate using measurements
+49 | science | quantitative-reasoning | Interpret a number and unit
+50 | science | quantitative-reasoning | Apply a quantitative relation
+51 | socialStudies | source-analysis | Identify purpose or point of view
+52 | socialStudies | source-analysis | Identify supporting evidence
+53 | socialStudies | source-analysis | Use sourcing information
+54 | socialStudies | historical-arguments | Compare accounts
+55 | socialStudies | historical-arguments | Evaluate evidence
+56 | socialStudies | historical-arguments | Reason about related events
+57 | socialStudies | civic-evidence | Apply a civic concept
+58 | socialStudies | civic-evidence | Interpret a policy or institution
+59 | socialStudies | civic-evidence | Evaluate a civic claim
+60 | socialStudies | interpret-data | Read data
+61 | socialStudies | interpret-data | Compare groups or trends
+62 | socialStudies | interpret-data | Assess a claim against data

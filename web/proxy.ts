@@ -2,6 +2,16 @@ import { createServerClient } from "@supabase/ssr";
 import { NextResponse, type NextRequest } from "next/server";
 
 export async function proxy(request: NextRequest) {
+  const host = request.headers.get("host") ?? "";
+  const local = !process.env.VERCEL && /^(localhost|127\.0\.0\.1|\[::1\])(:\d+)?$/i.test(host);
+  if (request.nextUrl.pathname === "/") {
+    if (local && host.endsWith(":3000")) {
+      return NextResponse.redirect(new URL("/admin", request.url));
+    }
+    return NextResponse.next();
+  }
+  if (!local) return NextResponse.redirect(new URL("/", request.url));
+
   if (request.nextUrl.pathname === "/admin/login") {
     return NextResponse.next();
   }
@@ -53,4 +63,4 @@ export async function proxy(request: NextRequest) {
   return response;
 }
 
-export const config = { matcher: ["/admin/:path*"] };
+export const config = { matcher: ["/", "/admin/:path*"] };

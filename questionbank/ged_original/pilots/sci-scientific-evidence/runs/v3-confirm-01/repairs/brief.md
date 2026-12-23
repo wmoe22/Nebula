@@ -1,0 +1,3 @@
+# Retry 1 · affected slots only
+
+Retain original IDs, scenarios, targets and timing. Supply the original brief and affected drafts to a separate author. SE5B must distinguish the competing mechanisms without printing a decisive five versus seven calculation in the choices. For SE6A require reconciling the pooled and grouped evidence. For SE6B remove the given corrected magnitude. Both SE6 tasks must require assessing the causal limit, with plausible alternatives and no single cautious phrase. Check that neither evidence set alone suffices even after judging the study design. Repeat the blind, mask, rating, validation and phone checks.

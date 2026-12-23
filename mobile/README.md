@@ -8,7 +8,7 @@ The local Supabase configuration loads [the bilingual recovery email](../supabas
 
 ## Flutter setup
 
-Pass the published Settings links as HTTPS build values with `--dart-define=SUPPORT_URL=…`, `--dart-define=PRIVACY_POLICY_URL=…`, and `--dart-define=TERMS_OF_SERVICE_URL=…`. Android release CI reads the matching repository variables. Settings marks an unconfigured link as unavailable.
+Settings uses the /support, /privacy and /terms pages on https://testtake.vercel.app when build values are blank. Override them with `--dart-define=SUPPORT_URL=…`, `--dart-define=PRIVACY_POLICY_URL=…`, and `--dart-define=TERMS_OF_SERVICE_URL=…`. Android release CI reads the matching repository variables. Settings marks an invalid or non-HTTPS override as unavailable.
 
 Deploy the account API and migration `0017` before verifying **Delete account** with a disposable account. Check that it signs out, removes the account’s study progress and submitted reports, and leaves a second account intact. Verify subscription management separately in each store.
 

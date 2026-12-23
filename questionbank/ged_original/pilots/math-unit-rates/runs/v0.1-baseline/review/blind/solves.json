@@ -1,0 +1,94 @@
+{
+  "C1": {
+    "Item 1": [
+      "$4.50",
+      "27 dollars ÷ 6 copies."
+    ],
+    "Item 2": [
+      "55",
+      "275 miles ÷ 5 hours."
+    ]
+  },
+  "C2": {
+    "Item 1": [
+      "62",
+      "248 miles ÷ 4 hours."
+    ],
+    "Item 2": [
+      "14",
+      "126 seeds ÷ 9 trays."
+    ]
+  },
+  "C3": {
+    "Item 1": [
+      "18.0 meters per hour",
+      "Ridge row supplies 108 m and 6 h. Divide 108 by 6."
+    ],
+    "Item 2": [
+      "$0.26",
+      "Use 19 servings from Toasted Oats row. $4.94 ÷ 19."
+    ]
+  },
+  "C4": {
+    "Item 1": [
+      "30",
+      "Only 240 mL and 8 filled tubes enter the calculation. 240 ÷ 8."
+    ]
+  },
+  "P1": {
+    "Item 1": [
+      "Kiln A at 3.6 kilowatt-hours per hour",
+      "Both rates already per hour. 3.6 < 4.2."
+    ]
+  },
+  "P2": {
+    "Item 1": [
+      "Studio B digitizes 1 more foot per minute.",
+      "360 ft/h ÷ 60 = 6 ft/min. 7 − 6 = 1 ft/min."
+    ]
+  },
+  "P3": {
+    "Item 1": [
+      "Roll B at $2.70 per yard",
+      "30 feet is 10 yards. B costs 27 ÷ 10 = 2.7 dollars/yd and A 36 ÷ 12 = 3 dollars/yd."
+    ]
+  },
+  "P4": {
+    "Item 1": [
+      "0.04",
+      "4 bags of A are 160 lb and cost 64+16=80. 5 bags of B are 150 lb and cost 75+6=81. 0.54−0.50 dollars/lb."
+    ]
+  },
+  "I1": {
+    "Item 1": [
+      "In 1 minute of listening, you hear 1.25 minutes of the recording.",
+      "The denominator is a real minute, numerator elapsed recording."
+    ]
+  },
+  "I2": {
+    "Item 1": [
+      "18.25 calls per hr",
+      "(73−0) calls ÷ (4−0) h."
+    ],
+    "Item 2": [
+      "3 gallons per hour",
+      "(24−0) gal ÷ (8−0) h."
+    ]
+  },
+  "I3": {
+    "Item 1": [
+      "1.5",
+      "(78−72)°F ÷ (6−2) min."
+    ]
+  },
+  "I4": {
+    "Item 1": [
+      "0.0125 hr per sq yd",
+      "(2.25−1.5) h ÷ (100−40) sq yd; preparation cancels."
+    ],
+    "Item 2": [
+      "It decreases by $2.50 per ride.",
+      "(8−28) dollars ÷ (8−0) rides."
+    ]
+  }
+}

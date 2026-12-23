@@ -1,0 +1,10 @@
+# Flags
+
+1. **Answer and script supplements are missing.** Both books refer to separate answer/script booklets, but only the two PDFs listed in `n5books/practice/` are present. The Try! PDF includes blank answer sheets, not an answer key. Question chunks therefore have null answer/explanation/script links until the supplements are supplied.
+2. **Audio is not supplied.** The books refer to CDs and listening tracks, but the source folder contains only the two PDFs. Listening scripts and audio-only materials cannot be linked from the supplied files.
+3. **Shared-page chunk exception.** Where Mondai share a physical page, their complete content is grouped into one chunk so every physical page has one owner. The first occurrence is TRY! vocabulary Mondai 1-3, pages 121-125. Similar grouping will be used for mixed lesson/answer pages when needed and noted in chunk flags.
+4. **Sou Matome OCR quality is low.** The scan is about 137 ppi. Tesseract `jpn+eng` PSM 6 recovered structure but misread many Japanese characters; enhancement did not materially improve it. Final chunks need visual correction.
+5. **Vietnamese translations are excluded by user direction.** Sou Matome contains Vietnamese alongside Japanese and English. OCR and transcription will use Japanese and English only; Vietnamese text will be omitted from chunks and this exclusion should be noted on affected chunks.
+6. **Partial processing.** The TRY! manifest covers PDF pages 15-37 and 121-136; the remaining 116 pages are explicitly pending processing. No pages are silently classified as skipped.
+7. **Image-based listening choices.** TRY! Chapter 1 review questions 1-5 use illustrations and questions 6-10 use audio-only answer choices. The illustrations have neutral placeholders; the referenced CD tracks are not supplied.
+8. **Instructional question answer maps.** Chapter 2 lesson and review questions have question IDs. Their answer links remain null because the cited separate answer supplement is absent. The counter table's category icons are represented by neutral descriptions.

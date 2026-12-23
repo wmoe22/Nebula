@@ -1,0 +1,106 @@
+[
+  {
+    "slot": "C1",
+    "itemId": "ged.math.ur02.wax-pouring",
+    "provenance": "Original in-house item. Invented the candle-pouring situation, measurements, prompt and choices. No source material used.",
+    "distractors": {
+      "25 grams per minute": "Counts the six clock readings from minute 0 through minute 5 as six elapsed minutes: 150 ÷ 6.",
+      "145 grams per minute": "Subtracts the elapsed time from the wax mass: 150 − 5.",
+      "750 grams per minute": "Multiplies wax mass by elapsed time: 150 × 5."
+    }
+  },
+  {
+    "slot": "C2",
+    "itemId": "ged.math.ur02.bottle-deposit",
+    "provenance": "Original in-house item. Invented the refund procedure scenario, bottle count and refund amount. No source material used.",
+    "distractors": {}
+  },
+  {
+    "slot": "C3",
+    "itemId": "ged.math.ur02.mural-tiles",
+    "provenance": "Original in-house item. Invented the mural supplier situation, colors, box quantities, prices and choices. No source material used.",
+    "distractors": {
+      "$0.80 per tile": "Divides the Moss tile count by the Moss price, calculating tiles per dollar: 24 ÷ 30.",
+      "$1.50 per tile": "Uses the River row for both inputs: 24 ÷ 16.",
+      "$2.50 per tile": "Uses the Moss price with the Clay tile count: 30 ÷ 12."
+    }
+  },
+  {
+    "slot": "C4",
+    "itemId": "ged.math.ur02.bike-workshop",
+    "provenance": "Original in-house item. Invented the workshop session, intake count, repair count and session length. No source material used.",
+    "distractors": {}
+  },
+  {
+    "slot": "P1",
+    "itemId": "ged.math.ur02.vegetable-boxes",
+    "provenance": "Original in-house item. Invented the packing station, team outputs, elapsed times and choices. No source material used.",
+    "distractors": {
+      "Team B at 4 boxes per minute": "Calculates both rates correctly, then chooses the lower rate.",
+      "Team A at 108 boxes per minute": "Cross-multiplies to compare the rates, finding 18 × 6 = 108 and 24 × 3 = 72, then reports the larger cross-product as a unit rate.",
+      "Team B at 24 boxes per minute": "Chooses the larger batch count (24 versus 18) and treats it as a one-minute count."
+    }
+  },
+  {
+    "slot": "P2",
+    "itemId": "ged.math.ur02.ev-charging",
+    "provenance": "Original in-house item. Invented the charging comparison, range gains, charging times and choices. No source material used.",
+    "distractors": {
+      "Station B at 84 miles of range per hour": "Compares the total miles of range added, 84 versus 48, without normalizing Station A's time.",
+      "Station A at 160 miles of range per hour": "Converts 30 minutes to 0.30 hour, then compares 48 ÷ 0.30 = 160 with 84.",
+      "Station B at 168 miles of range per hour": "Uses Station A's 0.5-hour charge duration for both totals and compares 84 ÷ 0.5 with 48 ÷ 0.5."
+    }
+  },
+  {
+    "slot": "P3",
+    "itemId": "ged.math.ur02.catalog-photos",
+    "provenance": "Original in-house item. Invented the catalog job, photo package sizes and prices, and choices. No source material used.",
+    "distractors": {
+      "Studio East at $4.00 per photo": "Chooses the lower package price, $24, then reports the correct rate for that package: 24 ÷ 6.",
+      "Studio East at $2.00 per photo": "Assigns West's 12-photo package size to both studios, then compares 24 ÷ 12 with 36 ÷ 12.",
+      "Studio West at $0.33 per photo": "Reverses West's rate, calculating 12 ÷ 36 photos per dollar, then reads that as dollars per photo."
+    }
+  },
+  {
+    "slot": "P4",
+    "itemId": "ged.math.ur02.refrigerated-storage",
+    "provenance": "Original in-house item. Invented the market crew's storage constraint, rental blocks, charges and hours of use. No source material used.",
+    "distractors": {}
+  },
+  {
+    "slot": "I1",
+    "itemId": "ged.math.ur02.sign-language-captioning",
+    "provenance": "Original in-house item. Invented the captioning scenario, production rate and interpretations. No source material used.",
+    "distractors": {
+      "In one hour of editing, the team leaves 4 minutes of video waiting for captions.": "Interprets the 4 minutes as unfinished footage instead of captioned footage.",
+      "In one hour of editing, the team spends 4 minutes working on captions.": "Treats the 4 minutes as elapsed editing time instead of the running time of the captioned footage.",
+      "In one hour of editing, the team cuts 4 minutes from the video.": "Treats the 4 minutes as a reduction in the length of the video instead of the length of footage captioned."
+    }
+  },
+  {
+    "slot": "I2",
+    "itemId": "ged.math.ur02.reclaimed-timber",
+    "provenance": "Original in-house item. Invented the timber-sanding context, scale, observations and choices, and drew the proportional graph for this item. No source material used.",
+    "distractors": {
+      "0.4 square feet each hour": "Divides the elapsed hours by the area sanded: 4 ÷ 10.",
+      "5.0 square feet each hour": "Counts two horizontal grid intervals as two hours and divides the area change by that count: 10 ÷ 2.",
+      "10.0 square feet each hour": "Reports the area change, 15 − 5, without dividing by the elapsed hours."
+    }
+  },
+  {
+    "slot": "I3",
+    "itemId": "ged.math.ur02.seed-bank-humidity",
+    "provenance": "Original in-house item. Invented the seed bank test, humidity readings and observation times. No source material used.",
+    "distractors": {}
+  },
+  {
+    "slot": "I4",
+    "itemId": "ged.math.ur02.freight-locker",
+    "provenance": "Original in-house item. Invented the freight-locker pricing situation, scale, observations and choices, and drew the graph for this item. No source material used.",
+    "distractors": {
+      "The total charge increases by $6 each day.": "Divides the ending charge by the full ending duration: 60 ÷ 10.",
+      "The total charge decreases by $5 each day.": "Computes the charge change in reverse order while computing the elapsed days in forward order: (20 − 60) ÷ (10 − 2).",
+      "The total charge increases by $4 each day.": "Finds the charge change but divides by all 10 days instead of the eight days between observations: (60 − 20) ÷ 10."
+    }
+  }
+]

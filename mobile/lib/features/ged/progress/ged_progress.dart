@@ -31,18 +31,22 @@ class GedSessionAnswer {
     required this.questionId,
     required this.response,
     required this.outcome,
+    this.isScored,
     required this.time,
   });
 
   final String questionId;
   final String? response;
   final GedAnswerOutcome outcome;
+  // Older reports did not distinguish skipped essays from skipped scored items.
+  final bool? isScored;
   final Duration? time;
 
   Map<String, Object?> toJson() => {
     'questionId': questionId,
     'response': response,
     'outcome': outcome.name,
+    if (isScored != null) 'isScored': isScored,
     'timeMicros': time?.inMicroseconds,
   };
 
@@ -62,6 +66,7 @@ class GedSessionAnswer {
         questionId: questionId,
         response: response as String?,
         outcome: outcome,
+        isScored: json['isScored'] is bool ? json['isScored'] as bool : null,
         time: time is int ? Duration(microseconds: time) : null,
       );
     }
@@ -96,6 +101,7 @@ class GedSessionResult {
       case GedAnswerOutcome.incorrect:
         return true;
       case GedAnswerOutcome.unanswered:
+        return kind == GedSessionKind.timedPractice && answer.isScored == true;
       case GedAnswerOutcome.selfReview:
         return false;
     }
@@ -155,10 +161,12 @@ class GedProgress {
     this.runs = const {},
     this.answered = const {},
     this.responses = const {},
+    this.outcomes = const {},
     this.diagnosticOffered = false,
     this.diagnosticCompleted = false,
     this.diagnosticCorrect,
     this.diagnosticTotal,
+    this.diagnosticResult,
     this.examDate,
     this.remindersEnabled = false,
     this.reminderMinutes = 19 * 60,
@@ -171,10 +179,19 @@ class GedProgress {
   final Map<String, GedSavedRun> runs;
   final Set<String> answered;
   final Map<String, String> responses;
+  final Map<String, GedAnswerOutcome> outcomes;
+
+  GedAnswerOutcome outcomeFor(GedQuestion question) {
+    final response = responses[question.id];
+    if (!question.needsContent) return question.solution.assess(response);
+    return outcomes[question.id] ?? GedAnswerOutcome.unanswered;
+  }
+
   final bool diagnosticOffered;
   final bool diagnosticCompleted;
   final int? diagnosticCorrect;
   final int? diagnosticTotal;
+  final GedSavedRun? diagnosticResult;
   final DateTime? examDate;
   final bool remindersEnabled;
   final int reminderMinutes;
@@ -191,10 +208,12 @@ class GedProgress {
     Map<String, GedSavedRun>? runs,
     Set<String>? answered,
     Map<String, String>? responses,
+    Map<String, GedAnswerOutcome>? outcomes,
     bool? diagnosticOffered,
     bool? diagnosticCompleted,
     int? diagnosticCorrect,
     int? diagnosticTotal,
+    GedSavedRun? diagnosticResult,
     DateTime? examDate,
     bool? remindersEnabled,
     int? reminderMinutes,
@@ -205,11 +224,13 @@ class GedProgress {
     exposed: exposed == null ? this.exposed : Set.unmodifiable(exposed),
     runs: runs == null ? this.runs : Map.unmodifiable(runs),
     answered: answered == null ? this.answered : Set.unmodifiable(answered),
+    outcomes: outcomes == null ? this.outcomes : Map.unmodifiable(outcomes),
     responses: responses == null ? this.responses : Map.unmodifiable(responses),
     diagnosticOffered: diagnosticOffered ?? this.diagnosticOffered,
     diagnosticCompleted: diagnosticCompleted ?? this.diagnosticCompleted,
     diagnosticCorrect: diagnosticCorrect ?? this.diagnosticCorrect,
     diagnosticTotal: diagnosticTotal ?? this.diagnosticTotal,
+    diagnosticResult: diagnosticResult ?? this.diagnosticResult,
     examDate: examDate ?? this.examDate,
     remindersEnabled: remindersEnabled ?? this.remindersEnabled,
     reminderMinutes: reminderMinutes ?? this.reminderMinutes,
@@ -220,7 +241,7 @@ class GedProgress {
     history: history == null ? this.history : List.unmodifiable(history),
   );
 
-  Future<void> save(String? accountId) async {
+  Future<void> save(String accountId) async {
     final preferences = await SharedPreferences.getInstance();
     final saved = await preferences.setString(
       _key(accountId),
@@ -229,10 +250,12 @@ class GedProgress {
         'runs': runs,
         'answered': answered.toList()..sort(),
         'responses': responses,
+        'outcomes': outcomes.map((id, value) => MapEntry(id, value.name)),
         'diagnosticOffered': diagnosticOffered,
         'diagnosticCompleted': diagnosticCompleted,
         'diagnosticCorrect': diagnosticCorrect,
         'diagnosticTotal': diagnosticTotal,
+        'diagnosticResult': diagnosticResult?.toJson(),
         'examDate': examDate?.toIso8601String(),
         'remindersEnabled': remindersEnabled,
         'reminderMinutes': reminderMinutes,
@@ -248,7 +271,7 @@ class GedProgress {
   }
 }
 
-Future<GedProgress> loadGedProgress(String? accountId) async {
+Future<GedProgress> loadGedProgress(String accountId) async {
   final preferences = await SharedPreferences.getInstance();
   final stored = preferences.getString(_key(accountId));
   if (stored == null) return const GedProgress();
@@ -284,7 +307,27 @@ Future<GedProgress> loadGedProgress(String? accountId) async {
     final savedHistory = history is List<Object?>
         ? history.map(GedSessionResult._fromJson).nonNulls.toList()
         : <GedSessionResult>[];
+    final diagnostic = GedSavedRun.parse(decoded['diagnosticResult']);
+    // Older saves have submission grades in reports and diagnostic results.
+    final outcomes = <String, GedAnswerOutcome>{
+      if (diagnostic != null && diagnostic.correctIds != null)
+        for (final id in diagnostic.ids)
+          if (diagnostic.responses[id] == responses[id] &&
+              responses[id] != null)
+            id: diagnostic.correctIds!.contains(id)
+                ? GedAnswerOutcome.correct
+                : GedAnswerOutcome.incorrect,
+      for (final result in savedHistory.reversed)
+        for (final answer in result.answers)
+          if (answer.response != null &&
+              answer.response == responses[answer.questionId])
+            answer.questionId: answer.outcome,
+      if (decoded['outcomes'] case final Map<String, Object?> stored)
+        for (final entry in stored.entries)
+          entry.key: ?GedAnswerOutcome.values.asNameMap()[entry.value],
+    };
     return GedProgress(
+      outcomes: outcomes,
       exposed: {
         ...answered.cast<String>(),
         if (decoded['exposed'] case final List<Object?> ids)
@@ -304,6 +347,7 @@ Future<GedProgress> loadGedProgress(String? accountId) async {
       responses: Map.unmodifiable(responses.cast<String, String>()),
       diagnosticOffered: offered,
       diagnosticCompleted: completed,
+      diagnosticResult: diagnostic,
       diagnosticCorrect: correct is int ? correct : null,
       diagnosticTotal: diagnosticTotal is int && diagnosticTotal > 0
           ? diagnosticTotal
@@ -329,4 +373,4 @@ Future<GedProgress> loadGedProgress(String? accountId) async {
   throw const FormatException('Invalid saved GED practice progress.');
 }
 
-String _key(String? accountId) => 'ged_practice_v1.${accountId ?? 'guest'}';
+String _key(String accountId) => 'ged_practice_v1.$accountId';

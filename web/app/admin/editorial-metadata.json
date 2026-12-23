@@ -1,0 +1,363 @@
+{
+  "skills": {
+    "math": {
+      "unit-rates": "Rates and percentages",
+      "percent-change": "Rates and percentages",
+      "number-operations": "Number operations",
+      "algebraic-expressions": "Algebra",
+      "linear-equations": "Algebra",
+      "graphs-and-functions": "Graphs and functions",
+      "geometry-measurement": "Geometry",
+      "data-and-probability": "Statistics and probability"
+    },
+    "languageArts": {
+      "reading-evidence": "Reading comprehension",
+      "compare-arguments": "Arguments and evidence",
+      "grammar-and-usage": "Grammar and usage",
+      "editing-and-revision": "Editing and revision",
+      "extended-response": "Extended response"
+    },
+    "science": {
+      "experimental-design": "Experiments and data",
+      "interpret-data": "Experiments and data",
+      "scientific-evidence": "Reading scientific evidence",
+      "quantitative-reasoning": "Quantitative reasoning"
+    },
+    "socialStudies": {
+      "source-analysis": "Historical sources",
+      "historical-arguments": "Events and arguments",
+      "civic-evidence": "Civics and government",
+      "interpret-data": "Numbers and graphs"
+    }
+  },
+  "references": {
+    "math": [
+      {
+        "number": 3,
+        "questionPage": 36,
+        "component": "Polynomial expressions in the answer choices"
+      },
+      {
+        "number": 4,
+        "questionPage": 36,
+        "component": "Fence layout and board width"
+      },
+      {
+        "number": 5,
+        "questionPage": 37,
+        "component": "Expression to evaluate"
+      },
+      {
+        "number": 6,
+        "questionPage": 37,
+        "component": "Box labels and weights"
+      },
+      {
+        "number": 9,
+        "questionPage": 39,
+        "component": "Quadrilateral with its dimensions"
+      },
+      {
+        "number": 10,
+        "questionPage": 39,
+        "component": "Algebraic expression and answer choices"
+      },
+      {
+        "number": 13,
+        "questionPage": 40,
+        "component": "Formula referencing spreadsheet cells"
+      },
+      {
+        "number": 14,
+        "questionPage": 41,
+        "component": "Expression to simplify and answer choices"
+      },
+      {
+        "number": 15,
+        "questionPage": 41,
+        "component": "Trapezoid with its dimensions"
+      },
+      {
+        "number": 16,
+        "questionPage": 42,
+        "component": "Printing cost function and variable definitions"
+      },
+      {
+        "number": 17,
+        "questionPage": 42,
+        "component": "Coordinate plane with labeled points and line equation"
+      },
+      {
+        "number": 18,
+        "questionPage": 43,
+        "component": "Line graph and equation choices"
+      },
+      {
+        "number": 22,
+        "questionPage": 46,
+        "component": "Cylinder dimensions and surface-area choices"
+      },
+      {
+        "number": 23,
+        "questionPage": 46,
+        "component": "Rational expression and answer choices"
+      },
+      {
+        "number": 24,
+        "questionPage": 47,
+        "component": "Sales by channel chart"
+      },
+      {
+        "number": 25,
+        "questionPage": 47,
+        "component": "Inequality and graph choices"
+      },
+      {
+        "number": 26,
+        "questionPage": 47,
+        "component": "Line equations and coordinate-pair choices"
+      },
+      {
+        "number": 27,
+        "questionPage": 48,
+        "component": "Cable diagram and length expressions"
+      },
+      {
+        "number": 29,
+        "questionPage": 49,
+        "component": "Household budget chart"
+      },
+      {
+        "number": 31,
+        "questionPage": 50,
+        "component": "Weekly counts and editable dot plot"
+      },
+      {
+        "number": 35,
+        "questionPage": 52,
+        "component": "System of equations and coordinate grid"
+      },
+      {
+        "number": 37,
+        "questionPage": 52,
+        "component": "Cone with its dimensions"
+      },
+      {
+        "number": 39,
+        "questionPage": 54,
+        "component": "Fraction values and interactive number line"
+      },
+      {
+        "number": 41,
+        "questionPage": 54,
+        "component": "Fractional duration in the repair-time list"
+      },
+      {
+        "number": 42,
+        "questionPage": 55,
+        "component": "Scientific notation in the answer choices"
+      },
+      {
+        "number": 43,
+        "questionPage": 55,
+        "component": "Line graph for reading slope"
+      },
+      {
+        "number": 45,
+        "questionPage": 56,
+        "component": "Equation for the proposed solutions"
+      },
+      {
+        "number": 46,
+        "questionPage": 57,
+        "component": "Equations in the matching table"
+      }
+    ],
+    "languageArts": [
+      {
+        "number": 35,
+        "questionPage": 25,
+        "component": "Poverty estimates bar graph for the shared passage"
+      },
+      {
+        "number": 37,
+        "questionPage": 26,
+        "component": "Poverty estimates bar graph for the shared passage"
+      },
+      {
+        "number": 39,
+        "questionPage": 26,
+        "component": "Poverty estimates bar graph and sorting columns"
+      },
+      {
+        "number": 40,
+        "questionPage": 27,
+        "component": "Poverty estimates bar graph for the shared passage"
+      }
+    ],
+    "socialStudies": [
+      {
+        "number": 1,
+        "questionPage": 58,
+        "component": "U.S. imports and exports graph"
+      },
+      {
+        "number": 3,
+        "questionPage": 60,
+        "component": "GDP per capita map with point selection"
+      },
+      {
+        "number": 4,
+        "questionPage": 60,
+        "component": "GDP per capita map and country ordering"
+      },
+      {
+        "number": 12,
+        "questionPage": 66,
+        "component": "Map of forced relocation of Indigenous nations"
+      },
+      {
+        "number": 13,
+        "questionPage": 67,
+        "component": "Map of forced relocation of Indigenous nations"
+      },
+      {
+        "number": 14,
+        "questionPage": 67,
+        "component": "Political cartoon about access to Congress"
+      },
+      {
+        "number": 18,
+        "questionPage": 70,
+        "component": "World hunger map and its legend"
+      },
+      {
+        "number": 19,
+        "questionPage": 70,
+        "component": "World hunger map and its legend"
+      },
+      {
+        "number": 24,
+        "questionPage": 74,
+        "component": "Apple supply and demand graph"
+      },
+      {
+        "number": 25,
+        "questionPage": 74,
+        "component": "Apple supply and demand graph"
+      },
+      {
+        "number": 26,
+        "questionPage": 75,
+        "component": "Civil War map and state classification table"
+      },
+      {
+        "number": 27,
+        "questionPage": 76,
+        "component": "Federal court system diagram"
+      },
+      {
+        "number": 29,
+        "questionPage": 77,
+        "component": "Federal court system diagram"
+      },
+      {
+        "number": 30,
+        "questionPage": 78,
+        "component": "World War I poster"
+      },
+      {
+        "number": 31,
+        "questionPage": 79,
+        "component": "World map projections for comparison"
+      },
+      {
+        "number": 32,
+        "questionPage": 80,
+        "component": "World map projections for comparison"
+      },
+      {
+        "number": 33,
+        "questionPage": 81,
+        "component": "Frontier map with fortification labels"
+      }
+    ],
+    "science": [
+      {
+        "number": 1,
+        "questionPage": 83,
+        "component": "Diagram of forces on an airplane"
+      },
+      {
+        "number": 4,
+        "questionPage": 85,
+        "component": "Nitrogen cycle diagram"
+      },
+      {
+        "number": 5,
+        "questionPage": 85,
+        "component": "Nitrogen cycle diagram"
+      },
+      {
+        "number": 6,
+        "questionPage": 85,
+        "component": "Nitrogen cycle diagram"
+      },
+      {
+        "number": 7,
+        "questionPage": 86,
+        "component": "Solubility versus temperature graph"
+      },
+      {
+        "number": 12,
+        "questionPage": 89,
+        "component": "Animal images for selecting radial symmetry"
+      },
+      {
+        "number": 13,
+        "questionPage": 90,
+        "component": "Hydrogen peroxide reaction diagram"
+      },
+      {
+        "number": 18,
+        "questionPage": 93,
+        "component": "Blood pressure classification diagram"
+      },
+      {
+        "number": 19,
+        "questionPage": 94,
+        "component": "Titration curve with pH and volume axes"
+      },
+      {
+        "number": 20,
+        "questionPage": 95,
+        "component": "Dog and sheep teeth diagrams"
+      },
+      {
+        "number": 23,
+        "questionPage": 97,
+        "component": "Volcano cross-section diagram"
+      },
+      {
+        "number": 26,
+        "questionPage": 99,
+        "component": "Elemental composition graphs for humans and bacteria"
+      },
+      {
+        "number": 27,
+        "questionPage": 100,
+        "component": "Wheel and axle and screw diagrams"
+      },
+      {
+        "number": 29,
+        "questionPage": 101,
+        "component": "Molecular structures of ether and ethanol"
+      },
+      {
+        "number": 34,
+        "questionPage": 104,
+        "component": "Reservoir level graph with selectable points"
+      }
+    ]
+  }
+}

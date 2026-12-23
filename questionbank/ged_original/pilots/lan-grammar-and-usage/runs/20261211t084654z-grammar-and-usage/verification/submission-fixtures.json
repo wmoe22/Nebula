@@ -1,0 +1,1298 @@
+[
+  {
+    "slot": "GU1",
+    "catalog": [
+      {
+        "subject": "math",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.math.fixture-diagnostic",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "math-fixture-diagnostic",
+            "difficulty": "easy",
+            "topic": "Rates and percentages",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.math.fixture-practice",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "math-fixture-practice",
+            "difficulty": "easy",
+            "topic": "Rates and percentages",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "languageArts",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.languagearts.fixture-diagnostic",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "languagearts-fixture-diagnostic",
+            "difficulty": "easy",
+            "topic": "Reading comprehension",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.languagearts.grammar-and-usage-print-room-shift-check",
+            "skill": "grammar-and-usage",
+            "format": "choice",
+            "prompt": "A print shop is updating its closing checklist. Which verb form correctly completes the sentence?\n\nThe two print technicians [blank] the paper trays after each shift.",
+            "expectedSeconds": 60,
+            "variantGroup": "grammar-and-usage-print-room-shift-check",
+            "difficulty": "easy",
+            "topic": "Grammar and usage",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "check",
+              "explanation": "The plural subject “the two print technicians” takes the present-tense verb “check.” “Checks” agrees with a singular subject. The other forms cannot serve as the complete verb here."
+            },
+            "number": 2,
+            "choices": [
+              "checks",
+              "checking",
+              "check",
+              "to check"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "science",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.science.fixture-diagnostic",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "science-fixture-diagnostic",
+            "difficulty": "easy",
+            "topic": "Experiments and data",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.science.fixture-practice",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "science-fixture-practice",
+            "difficulty": "easy",
+            "topic": "Experiments and data",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "socialStudies",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.socialstudies.fixture-diagnostic",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "socialstudies-fixture-diagnostic",
+            "difficulty": "easy",
+            "topic": "Historical sources",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.socialstudies.fixture-practice",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "socialstudies-fixture-practice",
+            "difficulty": "easy",
+            "topic": "Historical sources",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      }
+    ],
+    "id": "ged.languagearts.grammar-and-usage-print-room-shift-check",
+    "subject": "languageArts",
+    "format": "choice",
+    "prompt": "A print shop is updating its closing checklist. Which verb form correctly completes the sentence?\n\nThe two print technicians [blank] the paper trays after each shift.",
+    "passage": null,
+    "choices": [
+      "checks",
+      "checking",
+      "check",
+      "to check"
+    ],
+    "entry": "check",
+    "asset": null,
+    "figurePath": null,
+    "description": null,
+    "explanation": "The plural subject “the two print technicians” takes the present-tense verb “check.” “Checks” agrees with a singular subject. The other forms cannot serve as the complete verb here.",
+    "probes": {}
+  },
+  {
+    "slot": "GU2",
+    "catalog": [
+      {
+        "subject": "math",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.math.fixture-diagnostic",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "math-fixture-diagnostic",
+            "difficulty": "easy",
+            "topic": "Rates and percentages",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.math.fixture-practice",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "math-fixture-practice",
+            "difficulty": "easy",
+            "topic": "Rates and percentages",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "languageArts",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.languagearts.fixture-diagnostic",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "languagearts-fixture-diagnostic",
+            "difficulty": "easy",
+            "topic": "Reading comprehension",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.languagearts.grammar-and-usage-delivery-date-question",
+            "skill": "grammar-and-usage",
+            "format": "dropdown",
+            "prompt": "A supervisor is writing a question in a team message. Choose the punctuation mark that completes the sentence.\n\nCan we move the supply delivery to Tuesday[blank]",
+            "expectedSeconds": 60,
+            "variantGroup": "grammar-and-usage-delivery-date-question",
+            "difficulty": "easy",
+            "topic": "Grammar and usage",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "?",
+              "explanation": "“Can we move the supply delivery to Tuesday?” is a direct question. In standard written English, a question mark ends the sentence."
+            },
+            "number": 2,
+            "choices": [
+              "?",
+              ".",
+              ",",
+              ":"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "science",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.science.fixture-diagnostic",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "science-fixture-diagnostic",
+            "difficulty": "easy",
+            "topic": "Experiments and data",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.science.fixture-practice",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "science-fixture-practice",
+            "difficulty": "easy",
+            "topic": "Experiments and data",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "socialStudies",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.socialstudies.fixture-diagnostic",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "socialstudies-fixture-diagnostic",
+            "difficulty": "easy",
+            "topic": "Historical sources",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.socialstudies.fixture-practice",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "socialstudies-fixture-practice",
+            "difficulty": "easy",
+            "topic": "Historical sources",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      }
+    ],
+    "id": "ged.languagearts.grammar-and-usage-delivery-date-question",
+    "subject": "languageArts",
+    "format": "dropdown",
+    "prompt": "A supervisor is writing a question in a team message. Choose the punctuation mark that completes the sentence.\n\nCan we move the supply delivery to Tuesday[blank]",
+    "passage": null,
+    "choices": [
+      "?",
+      ".",
+      ",",
+      ":"
+    ],
+    "entry": "?",
+    "asset": null,
+    "figurePath": null,
+    "description": null,
+    "explanation": "“Can we move the supply delivery to Tuesday?” is a direct question. In standard written English, a question mark ends the sentence.",
+    "probes": {}
+  },
+  {
+    "slot": "GU3",
+    "catalog": [
+      {
+        "subject": "math",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.math.fixture-diagnostic",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "math-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Rates and percentages",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.math.fixture-practice",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "math-fixture-practice",
+            "difficulty": "medium",
+            "topic": "Rates and percentages",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "languageArts",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.languagearts.fixture-diagnostic",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "languagearts-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Reading comprehension",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.languagearts.grammar-and-usage-lab-status-report",
+            "skill": "grammar-and-usage",
+            "format": "choice",
+            "prompt": "The day after a morning meeting, Tessa described what the supervisor had promised at the meeting. At the time of the promise, the results were still being checked.\n\nWhich verb form correctly completes Tessa’s report?\n\nHe said that the lab [blank] the results by the end of that day.",
+            "expectedSeconds": 90,
+            "variantGroup": "grammar-and-usage-lab-status-report",
+            "difficulty": "medium",
+            "topic": "Grammar and usage",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "would send",
+              "explanation": "Tessa reports a past promise to send the results later that day. “Would send” places the action after the promise while keeping the viewpoint of a report written the next day. “Had sent” places sending before the promise. “Has sent” and “sends” do not express that future-from-the-past commitment."
+            },
+            "number": 2,
+            "choices": [
+              "had sent",
+              "has sent",
+              "sends",
+              "would send"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "science",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.science.fixture-diagnostic",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "science-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Experiments and data",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.science.fixture-practice",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "science-fixture-practice",
+            "difficulty": "medium",
+            "topic": "Experiments and data",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "socialStudies",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.socialstudies.fixture-diagnostic",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "socialstudies-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Historical sources",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.socialstudies.fixture-practice",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "socialstudies-fixture-practice",
+            "difficulty": "medium",
+            "topic": "Historical sources",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      }
+    ],
+    "id": "ged.languagearts.grammar-and-usage-lab-status-report",
+    "subject": "languageArts",
+    "format": "choice",
+    "prompt": "The day after a morning meeting, Tessa described what the supervisor had promised at the meeting. At the time of the promise, the results were still being checked.\n\nWhich verb form correctly completes Tessa’s report?\n\nHe said that the lab [blank] the results by the end of that day.",
+    "passage": null,
+    "choices": [
+      "had sent",
+      "has sent",
+      "sends",
+      "would send"
+    ],
+    "entry": "would send",
+    "asset": null,
+    "figurePath": null,
+    "description": null,
+    "explanation": "Tessa reports a past promise to send the results later that day. “Would send” places the action after the promise while keeping the viewpoint of a report written the next day. “Had sent” places sending before the promise. “Has sent” and “sends” do not express that future-from-the-past commitment.",
+    "probes": {}
+  },
+  {
+    "slot": "GU4",
+    "catalog": [
+      {
+        "subject": "math",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.math.fixture-diagnostic",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "math-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Rates and percentages",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.math.fixture-practice",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "math-fixture-practice",
+            "difficulty": "medium",
+            "topic": "Rates and percentages",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "languageArts",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.languagearts.fixture-diagnostic",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "languagearts-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Reading comprehension",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.languagearts.grammar-and-usage-equipment-battery-instructions",
+            "skill": "grammar-and-usage",
+            "format": "dropdown",
+            "prompt": "The park office’s radio takes AA batteries, and its wall clock takes AAA batteries. In the supply guide, both devices are named in one sentence. Choose the word that pairs each device with its correct battery type.\n\nThe radio and wall clock use AA and AAA batteries, [blank].",
+            "expectedSeconds": 90,
+            "variantGroup": "grammar-and-usage-equipment-battery-instructions",
+            "difficulty": "medium",
+            "topic": "Grammar and usage",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "respectively",
+              "explanation": "“Respectively” pairs the first device with the first battery type and the second device with the second type. The complete sentence is “The radio and wall clock use AA and AAA batteries, respectively.” The other words suggest substitution, taking turns, or timing."
+            },
+            "number": 2,
+            "choices": [
+              "interchangeably",
+              "respectively",
+              "alternately",
+              "simultaneously"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "science",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.science.fixture-diagnostic",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "science-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Experiments and data",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.science.fixture-practice",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "science-fixture-practice",
+            "difficulty": "medium",
+            "topic": "Experiments and data",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "socialStudies",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.socialstudies.fixture-diagnostic",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "socialstudies-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Historical sources",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.socialstudies.fixture-practice",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "socialstudies-fixture-practice",
+            "difficulty": "medium",
+            "topic": "Historical sources",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      }
+    ],
+    "id": "ged.languagearts.grammar-and-usage-equipment-battery-instructions",
+    "subject": "languageArts",
+    "format": "dropdown",
+    "prompt": "The park office’s radio takes AA batteries, and its wall clock takes AAA batteries. In the supply guide, both devices are named in one sentence. Choose the word that pairs each device with its correct battery type.\n\nThe radio and wall clock use AA and AAA batteries, [blank].",
+    "passage": null,
+    "choices": [
+      "interchangeably",
+      "respectively",
+      "alternately",
+      "simultaneously"
+    ],
+    "entry": "respectively",
+    "asset": null,
+    "figurePath": null,
+    "description": null,
+    "explanation": "“Respectively” pairs the first device with the first battery type and the second device with the second type. The complete sentence is “The radio and wall clock use AA and AAA batteries, respectively.” The other words suggest substitution, taking turns, or timing.",
+    "probes": {}
+  },
+  {
+    "slot": "GU5",
+    "catalog": [
+      {
+        "subject": "math",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.math.fixture-diagnostic",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "math-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Rates and percentages",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.math.fixture-practice",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "math-fixture-practice",
+            "difficulty": "medium",
+            "topic": "Rates and percentages",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "languageArts",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.languagearts.fixture-diagnostic",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "languagearts-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Reading comprehension",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.languagearts.grammar-and-usage-workshop-delayed-truck",
+            "skill": "grammar-and-usage",
+            "format": "choice",
+            "prompt": "A workshop supervisor wrote the following note about the start of a shift.\n\nThe supply truck was delayed, the crew sorted the tools already on site.\n\nWhich revision fixes the sentence boundary and keeps the meaning of the note?",
+            "expectedSeconds": 90,
+            "variantGroup": "grammar-and-usage-workshop-delayed-truck",
+            "difficulty": "medium",
+            "topic": "Grammar and usage",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "The supply truck was delayed. The crew sorted the tools already on site.",
+              "explanation": "Both original clauses can stand on their own. A period separates them without adding a reason for the delay. A adds a causal link. B removes the comma but still runs the two sentences together. D turns the events into a dependent clause without a main clause."
+            },
+            "number": 2,
+            "choices": [
+              "The supply truck was delayed because the crew sorted the tools already on site.",
+              "The supply truck was delayed the crew sorted the tools already on site.",
+              "The supply truck was delayed. The crew sorted the tools already on site.",
+              "Although the supply truck was delayed and the crew sorted the tools already on site."
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "science",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.science.fixture-diagnostic",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "science-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Experiments and data",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.science.fixture-practice",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "science-fixture-practice",
+            "difficulty": "medium",
+            "topic": "Experiments and data",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "socialStudies",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.socialstudies.fixture-diagnostic",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "socialstudies-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Historical sources",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.socialstudies.fixture-practice",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "socialstudies-fixture-practice",
+            "difficulty": "medium",
+            "topic": "Historical sources",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      }
+    ],
+    "id": "ged.languagearts.grammar-and-usage-workshop-delayed-truck",
+    "subject": "languageArts",
+    "format": "choice",
+    "prompt": "A workshop supervisor wrote the following note about the start of a shift.\n\nThe supply truck was delayed, the crew sorted the tools already on site.\n\nWhich revision fixes the sentence boundary and keeps the meaning of the note?",
+    "passage": null,
+    "choices": [
+      "The supply truck was delayed because the crew sorted the tools already on site.",
+      "The supply truck was delayed the crew sorted the tools already on site.",
+      "The supply truck was delayed. The crew sorted the tools already on site.",
+      "Although the supply truck was delayed and the crew sorted the tools already on site."
+    ],
+    "entry": "The supply truck was delayed. The crew sorted the tools already on site.",
+    "asset": null,
+    "figurePath": null,
+    "description": null,
+    "explanation": "Both original clauses can stand on their own. A period separates them without adding a reason for the delay. A adds a causal link. B removes the comma but still runs the two sentences together. D turns the events into a dependent clause without a main clause.",
+    "probes": {}
+  },
+  {
+    "slot": "GU6",
+    "catalog": [
+      {
+        "subject": "math",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.math.fixture-diagnostic",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 120,
+            "variantGroup": "math-fixture-diagnostic",
+            "difficulty": "hard",
+            "topic": "Rates and percentages",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.math.fixture-practice",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 120,
+            "variantGroup": "math-fixture-practice",
+            "difficulty": "hard",
+            "topic": "Rates and percentages",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "languageArts",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.languagearts.fixture-diagnostic",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 120,
+            "variantGroup": "languagearts-fixture-diagnostic",
+            "difficulty": "hard",
+            "topic": "Reading comprehension",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.languagearts.grammar-and-usage-delivery-dock-sequence",
+            "skill": "grammar-and-usage",
+            "format": "choice",
+            "prompt": "A dock report must make this sequence clear. The driver unloaded the crates first. Faisal then counted them. Lea compared his count with the delivery log before asking the driver to sign.\n\nDraft: After unloading the crates, Faisal counted them while Lea checked his total against the delivery log and asked the driver to sign.\n\nWhich revision assigns each action to the right person and keeps that sequence?",
+            "expectedSeconds": 120,
+            "variantGroup": "grammar-and-usage-delivery-dock-sequence",
+            "difficulty": "hard",
+            "topic": "Grammar and usage",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "After the driver unloaded the crates, Faisal counted them. Lea checked his total against the delivery log before she asked the driver to sign.",
+              "explanation": "The opening clause names the driver as the person who unloaded the crates and puts unloading before Faisal’s count. The second sentence puts Lea’s check before her request for a signature. A attaches unloading to Faisal. C moves the signature request before the check. D overlaps unloading and counting."
+            },
+            "number": 2,
+            "choices": [
+              "After unloading the crates, Faisal counted them. Lea checked his total against the delivery log before she asked the driver to sign.",
+              "After the driver unloaded the crates, Faisal counted them. Lea checked his total against the delivery log before she asked the driver to sign.",
+              "After the driver unloaded the crates, Faisal counted them. Before checking his total against the delivery log, Lea asked the driver to sign.",
+              "While the driver unloaded the crates, Faisal counted them. Lea checked his total against the delivery log before she asked the driver to sign."
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "science",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.science.fixture-diagnostic",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 120,
+            "variantGroup": "science-fixture-diagnostic",
+            "difficulty": "hard",
+            "topic": "Experiments and data",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.science.fixture-practice",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 120,
+            "variantGroup": "science-fixture-practice",
+            "difficulty": "hard",
+            "topic": "Experiments and data",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "socialStudies",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.socialstudies.fixture-diagnostic",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 120,
+            "variantGroup": "socialstudies-fixture-diagnostic",
+            "difficulty": "hard",
+            "topic": "Historical sources",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.socialstudies.fixture-practice",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 120,
+            "variantGroup": "socialstudies-fixture-practice",
+            "difficulty": "hard",
+            "topic": "Historical sources",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      }
+    ],
+    "id": "ged.languagearts.grammar-and-usage-delivery-dock-sequence",
+    "subject": "languageArts",
+    "format": "choice",
+    "prompt": "A dock report must make this sequence clear. The driver unloaded the crates first. Faisal then counted them. Lea compared his count with the delivery log before asking the driver to sign.\n\nDraft: After unloading the crates, Faisal counted them while Lea checked his total against the delivery log and asked the driver to sign.\n\nWhich revision assigns each action to the right person and keeps that sequence?",
+    "passage": null,
+    "choices": [
+      "After unloading the crates, Faisal counted them. Lea checked his total against the delivery log before she asked the driver to sign.",
+      "After the driver unloaded the crates, Faisal counted them. Lea checked his total against the delivery log before she asked the driver to sign.",
+      "After the driver unloaded the crates, Faisal counted them. Before checking his total against the delivery log, Lea asked the driver to sign.",
+      "While the driver unloaded the crates, Faisal counted them. Lea checked his total against the delivery log before she asked the driver to sign."
+    ],
+    "entry": "After the driver unloaded the crates, Faisal counted them. Lea checked his total against the delivery log before she asked the driver to sign.",
+    "asset": null,
+    "figurePath": null,
+    "description": null,
+    "explanation": "The opening clause names the driver as the person who unloaded the crates and puts unloading before Faisal’s count. The second sentence puts Lea’s check before her request for a signature. A attaches unloading to Faisal. C moves the signature request before the check. D overlaps unloading and counting.",
+    "probes": {}
+  }
+]

@@ -1,0 +1,8 @@
+00:00 +0: loading /tmp/ged-percent-flutter.Dsv1tX/test/ged_pilot_phone_test.dart
+00:00 +0: XR1 at 320 logical pixels
+XR1 full passage bounds Size(247.0, 2560.0)
+XR1 production practice path passed (essay)
+00:01 +1: XR2 at 320 logical pixels
+XR2 full passage bounds Size(247.0, 3008.0)
+XR2 production practice path passed (essay)
+00:02 +2: All tests passed!

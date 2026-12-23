@@ -1,0 +1,24 @@
+[
+  {
+    "label": "Q002",
+    "prompt": "A fictional school study compared two classrooms whose roofs were painted white with two classrooms whose roofs stayed unpainted. Afternoon classes and open shades can both warm a room. When painting began, the painted rooms added an afternoon class and the reference rooms kept their schedules. All four rooms kept their shades closed throughout. Temperatures are afternoon averages from the same before and after periods.\n\n[withheld]\n\nSet 2 · Second pair\nPainted room: 29°C before, 26°C after.\nReference room: 33°C before, 32°C after.\n\nGive the two pairs equal weight. How did the rooms compare in average cooling, and what other change could account for some of the gap?",
+    "format": "choice",
+    "choices": [
+      "The painted rooms cooled 0.5°C less. A change in class schedules could explain some of the gap.",
+      "The painted rooms cooled 0.5°C less. A change in shade settings could explain some of the gap.",
+      "The painted rooms cooled 1°C less. A change in class schedules could explain some of the gap.",
+      "The painted rooms cooled 1°C less. A change in shade settings could explain some of the gap."
+    ]
+  },
+  {
+    "label": "Q001",
+    "prompt": "In a fictional greenhouse trial, researchers randomly assigned trays within each watering schedule to two setups. The new setup used a new seed mix on a fiber mat. The usual setup used the usual seed mix on bare soil. All trays received the same dose of the same fertilizer. Researchers counted trays with at least 20 sprouts after two weeks.\n\n[withheld]\n\nSet 2 · Watering every other day\nNew setup: 3 of 10 trays met the goal.\nUsual setup: 8 of 20 trays met the goal.\n\nGive the two watering schedules equal weight. How do the success rates compare, and what besides the seed mix could account for some of the difference?",
+    "format": "choice",
+    "choices": [
+      "The new setup led by 5 percentage points. A difference in fertilizer could explain some of the gap.",
+      "The new setup led by 2.5 percentage points. A difference in growing surface could explain some of the gap.",
+      "The new setup led by 5 percentage points. A difference in growing surface could explain some of the gap.",
+      "The new setup led by 2.5 percentage points. A difference in fertilizer could explain some of the gap."
+    ]
+  }
+]

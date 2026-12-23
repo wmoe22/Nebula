@@ -46,6 +46,7 @@ web/out/
 web/.turbo/
 web/test-results/
 web/playwright-report/
+web/.taste-skill/
 *.tsbuildinfo
 
 # Supabase local
@@ -80,3 +81,24 @@ mobile/android/key.properties
 
 # Private GED canonical records, benchmark splits and quarantine
 /datasets/ged/
+
+# Machine-specific configuration and credentials
+/.aws/
+/.agents/
+/.codex/
+*.pem
+*.p12
+*.pfx
+*.key
+.venv/
+
+# Local source material, question exports and reviewer records
+/archive/jlpt/saved/
+/[Ss][Aa][Tt]*.pdf
+/sat-input.sql
+/questionbank-export-*
+/ged-owner-review*.json
+/ged-review-*.json
+
+# Packaged design exports
+/design/**/*.zip

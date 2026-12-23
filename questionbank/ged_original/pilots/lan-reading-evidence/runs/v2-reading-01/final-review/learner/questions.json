@@ -1,0 +1,74 @@
+[
+  {
+    "label": "Q001",
+    "prompt": "Which detail best supports the claim that the phone line helped the town learn about problems it could miss on its morning rounds?",
+    "format": "choice",
+    "passage": "The town checked the lamps along a riverside path every Friday morning, when the lamps were switched off. Staff noted cracked covers and leaning poles during those rounds. To learn about problems that arose after dark, the town added a phone line for people who used the path at night. Small signs gave the phone number and identified each lamp by number.\n\nOne evening, a runner called to say that Lamp 12 went black every few minutes. A worker visited after sunset the following day and saw the lamp go out twice. The town later added the phone number to signs at both ends of the path.",
+    "choices": [
+      "Staff checked for cracked covers and leaning poles during their rounds.",
+      "Small signs gave each lamp a number that callers could refer to.",
+      "The town put the phone number at both ends of the path.",
+      "A runner reported that Lamp 12 repeatedly went out at night."
+    ]
+  },
+  {
+    "label": "Q002",
+    "prompt": "How does Nessa’s response at the worktable help explain her choice of posters for the wall?",
+    "format": "choice",
+    "passage": "Before the neighborhood print room opened to visitors, Nessa took down a row of finished posters. In their place she hung four versions of one old concert poster. She had printed them from the same block onto sheets cut from one roll of paper. In one version the band’s name was faint. In another the name was clear but the window trim on the building behind the band had almost disappeared. Her coworker held up a blank order form. “I can make more of these if anyone asks.” Nessa moved a worktable below the row.\n\nLate in the morning two visitors brought in sketches they wanted to print. Leo offered to show them how the press worked. He ran his sample image several times. He tried two kinds of paper and turned a dial on the press between some of the attempts. He left the clearest copy on the table and set the rest aside.\n\nNessa brought the other copies back. She asked Leo to lay three of them in order and use his notes to show where he had switched papers and where he had turned the dial. One visitor asked Leo to make another copy of the sample for her. Nessa slid the visitor’s own sketch toward the press. “Let’s start with this,” she said. “Then you can compare what you get when you change one thing at a time.”",
+    "choices": [
+      "She wanted to show which versions of the old poster visitors could order.",
+      "She wanted to show how comparing different papers could guide visitors’ own work.",
+      "She wanted to show which finished images visitors could copy to practice at the press.",
+      "She wanted to show how comparing versions of one image could guide visitors’ own work."
+    ]
+  },
+  {
+    "label": "Q003",
+    "prompt": "Why does Ana most likely say she needs to check the route on her phone?",
+    "format": "choice",
+    "passage": "The train was due in seven minutes when Ana and her father reached the platform. The bench by the ticket machine was empty. Her father tightened his grip on his bag and kept walking toward the painted line. At the station the week before, he had waved away the arm she offered when he stopped to rest halfway up the stairs.\n\nAna stopped at the bench. “I need to check which stop comes after Mill Road,” she said, holding up her phone. “The sun’s right on my screen.” The screen was shaded where she stood. She sat anyway.\n\nHer father looked at the tracks, then came back and sat beside her. He took a long breath and told her the whole route from memory. When the train pulled in, Ana’s screen still showed the message she’d been reading on the bus.",
+    "choices": [
+      "She wants to give her father a reason to sit without offering help directly.",
+      "She wants to see if her father remembers the route before they board.",
+      "She wants her father to stop walking so they can check for a route change.",
+      "She wants to sit down herself without admitting that she needs a rest."
+    ]
+  },
+  {
+    "label": "Q004",
+    "prompt": "Which comment supports the inference that a first-time borrower learned how to request a tool by watching another member?",
+    "format": "choice",
+    "passage": "At the tool library, members used to ask for tools by name. When the library changed to loan cards, members had to take a card from a rack to the desk. They could try sample tools at a workbench. Returns went to a separate table. On the first morning of the change, Mina and Dev came to borrow tools for the first time. Tess and Rob had been members for years.\n\nMina and Tess were near the rack when they saw another member take a card to the desk. At the workbench, Dev was deciding between two clamps. He saw a member try one on a board and picked up the same kind. At the returns table, Rob saw a member slide a loan slip into a tray he hadn’t noticed.\n\nA volunteer asked what had helped that morning. Rob said, “Once I saw her do it, I knew what to do.” Mina said, “I did the same thing after I saw her.” Dev said, “I tried it after I watched her.” Tess said, “I just followed her example.”",
+    "choices": [
+      "Once I saw her do it, I knew what to do.",
+      "I did the same thing after I saw her.",
+      "I tried it after I watched her.",
+      "I just followed her example."
+    ]
+  },
+  {
+    "label": "Q005",
+    "prompt": "Which statement best expresses the central idea of the passage?",
+    "format": "choice",
+    "passage": "At the Saturday market, shoppers used to carry jars, bunches of greens, and cartons of eggs in several bags. The market now keeps a stack of shallow crates by the entrance. A shopper can take one, fill it at several stalls, then use it to carry everything to the bus stop or parking lot.\n\nThe crates belong to the market. Shoppers can leave them on a rack near either exit or bring them back the next Saturday. At the end of each market day, volunteers move the returned crates to the entrance for the next group of shoppers.",
+    "choices": [
+      "Volunteers move the crates to the market entrance at the end of each day.",
+      "The market lends reusable crates to make shoppers’ purchases easier to carry.",
+      "Market shoppers usually buy more than they can carry in a single trip.",
+      "The market uses crates to move goods from its stalls to storage."
+    ]
+  },
+  {
+    "label": "Q006",
+    "prompt": "Which statement best expresses the central idea of the passage?",
+    "format": "choice",
+    "passage": "At the Mill Street Pool, beginner swimming lessons ran for six Thursdays in a row. The same families usually signed up each season. When the pool added a second Thursday class, both classes ended up with open places. Staff asked people who had inquired about lessons why they had decided against enrolling.\n\nSome people said their workdays changed from week to week. Others shared a car and could seldom count on having it every Thursday. The pool decided to offer the same beginner lesson twice a week at different times. Swimmers could reserve either session and, if their plans changed, move to an available place in the other one.\n\nThe first session on Saturday drew several swimmers who had never taken a class at the pool. As the weeks went on, some beginners switched back and forth between sessions. Staff started keeping one space open in each session until the day of the lesson so that people had a better chance of switching.",
+    "choices": [
+      "Saturday lessons drew several swimmers who were new to the pool.",
+      "The pool expanded its lessons because the original Thursday class filled up.",
+      "Learning why people stayed away helped the pool design lessons they could attend.",
+      "The pool attracted more beginners by offering different lessons on different days."
+    ]
+  }
+]

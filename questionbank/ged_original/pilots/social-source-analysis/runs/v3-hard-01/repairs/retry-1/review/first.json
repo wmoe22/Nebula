@@ -1,0 +1,22 @@
+{
+  "Q1": {
+    "prompt": "A historian wants to calculate the share of mill workers’ completed ferry trips from Larkport’s two terminals that actually left after 8 p.m. in the first week of the new timetable. Which records give enough information to calculate that share from their own tables, and why?",
+    "passage": "Record 1 · Fictional ferry log summary · Larkport dispatch office, October 8, 1912 · Clerk Ada Moss to the ferry superintendent\nFor the seven days ending October 7, I counted every mill worker’s trip from East and West terminals using passes collected as the boats left. The first column counts all those trips. The second counts trips that left at or before 8 p.m., using the crew’s log of every departure.\n\nRecord 2 · Fictional revenue report · Larkport ferry office, October 9, 1912 · Manager Felix Reed to the harbor board",
+    "choices": [
+      "Record 2 alone. The report groups trips by actual departure time, while the log covers an earlier week.",
+      "Neither record. The log covers an earlier week, and the report groups trips by booked departure time.",
+      "Both records. Each gives enough information about actual departures from both terminals during the target week.",
+      "Record 1 alone. The log gives the counts needed for the target week, while the report groups trips by booked departure time."
+    ]
+  },
+  "Q2": {
+    "prompt": "A historian wants to calculate the exact share of North Ward households that spent at least one night away from home during Briarton’s April 4–6 flood. Which records give enough information to calculate that share from their own tables, and why?",
+    "passage": "Record 1 · Fictional municipal summary · Briarton welfare office, April 12, 1936 · Officer Nell Shaw to the town council\nOur office received a return from every household in town for the April 4–6 flood. For each ward, the table gives the total number of households and a tally that adds one mark for each flood night a household spent away from home.\n\nRecord 2 · Fictional relief circular · Briarton North Ward, April 16, 1936 · Organizer Hugh Vale to relief committee volunteers",
+    "choices": [
+      "Record 1 alone. The summary counts distinct households across the three nights, while the circular covers only part of North Ward.",
+      "Both records. Each gives enough information to count distinct North Ward households that spent a flood night away.",
+      "Neither record. The summary can count a household more than once, and the circular covers only part of North Ward.",
+      "Record 2 alone. The circular counts households across the three nights, while the summary can count a household more than once."
+    ]
+  }
+}

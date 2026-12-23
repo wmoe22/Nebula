@@ -1,3 +1,4 @@
+import 'package:flutter/cupertino.dart' show CupertinoTextField;
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
@@ -12,6 +13,19 @@ import 'package:shared_preferences/shared_preferences.dart';
 class _Guest extends AuthController {
   @override
   AuthState build() => const AuthState.unauthenticated();
+
+  @override
+  Future<void> signUpWithEmail(String email, String password) async {
+    state = const AuthState.unauthenticated(errorMessage: 'check_email');
+  }
+
+  @override
+  Future<void> resendConfirmation(String email) async {
+    expect(email, 'learner@example.com');
+    state = const AuthState.unauthenticated(
+      errorMessage: 'over_email_send_rate_limit',
+    );
+  }
 }
 
 void main() {
@@ -38,7 +52,8 @@ void main() {
             ),
           );
           await tester.pumpAndSettle();
-          final context = tester.element(find.text('GED Prep'));
+          expect(find.bySemanticsLabel('Nebula'), findsOneWidget);
+          final context = tester.element(find.text('Nebula GED Prep'));
           expect(Theme.of(context).brightness, mode);
           expect(Localizations.localeOf(context).languageCode, language);
           final labels = AppLocalizations.of(context);
@@ -52,6 +67,8 @@ void main() {
             expect(target.hitTestable(), findsOneWidget);
           }
 
+          expect(find.text(labels.welcomeBack), findsOneWidget);
+          expect(find.text(labels.gedSignInIntro), findsOneWidget);
           await reach(labels.signIn);
           if (AppConfig.hasSupabase) {
             await reach(labels.forgotPassword);
@@ -65,7 +82,27 @@ void main() {
           await reach(labels.switchToSignUp);
           await tester.tap(find.text(labels.switchToSignUp));
           await tester.pumpAndSettle();
+          expect(find.text(labels.welcome), findsOneWidget);
+          expect(find.text(labels.gedSignUpIntro), findsOneWidget);
           await reach(labels.signUp);
+          if (AppConfig.hasSupabase) {
+            final fields = find.byType(CupertinoTextField);
+            await tester.enterText(fields.first, ' learner@example.com ');
+            await tester.enterText(fields.last, 'test-password');
+            await reach(labels.signUp);
+            await tester.tap(find.text(labels.signUp));
+            await tester.pumpAndSettle();
+            await reach(labels.resendConfirmation);
+            await tester.tap(find.text(labels.resendConfirmation));
+            await tester.pumpAndSettle();
+            expect(
+              find.text(labels.authFeedback('over_email_send_rate_limit')),
+              findsOneWidget,
+            );
+            await tester.enterText(fields.first, 'changed@example.com');
+            await tester.pumpAndSettle();
+            expect(find.text(labels.resendConfirmation), findsNothing);
+          }
         },
       );
     }

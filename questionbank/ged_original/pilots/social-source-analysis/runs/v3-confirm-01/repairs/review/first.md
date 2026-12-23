@@ -1,0 +1,6 @@
+# Review of first.json
+
+| Label | Forced guess | Confidence | Plausible rival | Evidence and uniqueness |
+| --- | --- | --- | --- | --- |
+| Q001 | B | Moderate | D | Record A counts 24 new registrations in July and combines 24 new registrations with 18 renewals in August. Its filings can occur without deliveries, so the totals do not measure unloads per morning. Choices A and C misstate the registration counts. B would be the strongest assessment if Record B watched South Gate and found the same morning average in both months. D’s claim that the watches took place at a different gate cannot be checked, and even then A would offer weak evidence about unloading. The supplied evidence does not uniquely justify an answer. |
+| Q002 | C | Moderate | B | Record A directly counts 31 completed public crossings to the east bank from dawn to noon. Choices A and D wrongly call these evening trips. B and C both correctly describe Record A and differ over whether Record B counts individual trips reported by petition signers or counts signers who reported at least one trip. Choice C would explain why the petition tally cannot yield a trip total, but the supplied evidence does not establish what the petition counted. The answer is not uniquely justified. |

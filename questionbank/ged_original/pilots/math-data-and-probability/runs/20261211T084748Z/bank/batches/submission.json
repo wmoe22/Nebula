@@ -1,0 +1,177 @@
+[
+  {
+    "id": "ged.math.book-drop-location-bar-chart",
+    "subject": "math",
+    "skill": "data-and-probability",
+    "variantGroup": "book-drop-location-bar-chart",
+    "passageGroup": "book-drop-location-bar-chart",
+    "passage": null,
+    "figure": {
+      "file": "book-drop-bar-chart.png",
+      "description": "The horizontal groups are North, East, and West. The vertical axis counts books donated from 0 to 30 in steps of 5. North has 15 books, East has 25 books, and West has 20 books."
+    },
+    "difficulty": "easy",
+    "format": "choice",
+    "expectedSeconds": 60,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "codex-coordinator-data",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "The chart shows book donations by drop-off location during one morning. How many books were donated at the East location?",
+    "choices": [
+      "15 books",
+      "20 books",
+      "25 books",
+      "30 books"
+    ],
+    "solution": {
+      "answer": "25 books",
+      "explanation": "The top of the East bar lines up with 25 on the vertical axis, which counts donated books."
+    }
+  },
+  {
+    "id": "ged.math.stationery-envelope-weight-range",
+    "subject": "math",
+    "skill": "data-and-probability",
+    "variantGroup": "stationery-envelope-weight-range",
+    "passageGroup": null,
+    "passage": null,
+    "figure": null,
+    "difficulty": "easy",
+    "format": "short",
+    "expectedSeconds": 60,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "codex-coordinator-data",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "Four envelopes weigh 16, 12, 19, and 14 grams. What is the range of the four weights? Enter the number of grams.",
+    "choices": [],
+    "solution": {
+      "answer": "7",
+      "explanation": "Subtract the smallest weight from the largest: 19 − 12 = 7 grams.",
+      "accepted": [
+        "7",
+        "7 grams"
+      ]
+    }
+  },
+  {
+    "id": "ged.math.makerspace-two-month-workshop-count",
+    "subject": "math",
+    "skill": "data-and-probability",
+    "variantGroup": "makerspace-two-month-workshop-count",
+    "passageGroup": "makerspace-two-month-workshop-count",
+    "passage": "April wood: 13 sign-ups\nApril metal: 18 sign-ups\nMay wood: 17 sign-ups\nMay metal: 15 sign-ups",
+    "figure": null,
+    "difficulty": "medium",
+    "format": "choice",
+    "expectedSeconds": 90,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "codex-coordinator-data",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "A makerspace runs wood and metal workshops. Use both workshops to compare the combined number of sign-ups in April and May. How did the total change from April to May?",
+    "choices": [
+      "It increased by 4 sign-ups.",
+      "It decreased by 1 sign-up.",
+      "It increased by 7 sign-ups.",
+      "It increased by 1 sign-up."
+    ],
+    "solution": {
+      "answer": "It increased by 1 sign-up.",
+      "explanation": "The April total was 13 + 18 = 31. The May total was 17 + 15 = 32. The total increased by 32 − 31 = 1 sign-up."
+    }
+  },
+  {
+    "id": "ged.math.maintenance-response-frequency-median",
+    "subject": "math",
+    "skill": "data-and-probability",
+    "variantGroup": "maintenance-response-frequency-median",
+    "passageGroup": "maintenance-response-frequency-median",
+    "passage": "1 day: 2 requests\n2 days: 2 requests\n3 days: 1 request\n4 days: 3 requests\n5 days: 1 request",
+    "figure": null,
+    "difficulty": "medium",
+    "format": "short",
+    "expectedSeconds": 90,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "codex-coordinator-data",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "The table shows repair times for nine maintenance requests. What is the median repair time? Enter the exact number of days.",
+    "choices": [],
+    "solution": {
+      "answer": "3",
+      "explanation": "The median is the fifth observation when the nine times are ordered. The first four observations are 1, 1, 2, and 2 days. The fifth is 3 days.",
+      "accepted": [
+        "3",
+        "3 days"
+      ]
+    }
+  },
+  {
+    "id": "ged.math.mixed-color-bag-probability",
+    "subject": "math",
+    "skill": "data-and-probability",
+    "variantGroup": "mixed-color-bag-probability",
+    "passageGroup": null,
+    "passage": null,
+    "figure": null,
+    "difficulty": "medium",
+    "format": "choice",
+    "expectedSeconds": 90,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "codex-coordinator-data",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "A bag holds 5 white tokens, 4 orange tokens, and 3 purple tokens. One token is drawn at random, and each token is equally likely to be drawn. What is the probability that it is orange or purple?",
+    "choices": [
+      "7/12",
+      "5/12",
+      "1/3",
+      "2/3"
+    ],
+    "solution": {
+      "answer": "7/12",
+      "explanation": "There are 4 + 3 = 7 favorable tokens out of 5 + 4 + 3 = 12 equally likely tokens. The probability is 7/12."
+    }
+  },
+  {
+    "id": "ged.math.festival-jar-odds-margin",
+    "subject": "math",
+    "skill": "data-and-probability",
+    "variantGroup": "festival-jar-odds-margin",
+    "passageGroup": null,
+    "passage": null,
+    "figure": null,
+    "difficulty": "hard",
+    "format": "choice",
+    "expectedSeconds": 120,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "codex-coordinator-data",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "At a fair, a player chooses one jar and draws one ticket at random. Jar A holds 9 winning tickets among 24 tickets. Jar B holds 14 winning tickets among 40 tickets. The player wants the higher chance of a win. Which jar should the player choose, and by how many percentage points is its winning chance higher?",
+    "choices": [
+      "Jar B by 5.0 percentage points",
+      "Jar A by 2.5 percentage points",
+      "Jar B by 2.5 percentage points",
+      "Jar A by 5.0 percentage points"
+    ],
+    "solution": {
+      "answer": "Jar A by 2.5 percentage points",
+      "explanation": "Jar A has a chance of 9 ÷ 24 = 37.5%. Jar B has a chance of 14 ÷ 40 = 35%. Compare those chances: 37.5 − 35 = 2.5 percentage points in favor of Jar A."
+    }
+  }
+]

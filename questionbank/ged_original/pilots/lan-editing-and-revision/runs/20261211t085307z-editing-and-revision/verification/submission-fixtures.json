@@ -1,0 +1,1318 @@
+[
+  {
+    "slot": "ER1",
+    "catalog": [
+      {
+        "subject": "math",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.math.fixture-diagnostic",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "math-fixture-diagnostic",
+            "difficulty": "easy",
+            "topic": "Rates and percentages",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.math.fixture-practice",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "math-fixture-practice",
+            "difficulty": "easy",
+            "topic": "Rates and percentages",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "languageArts",
+        "stimuli": {
+          "editing-and-revision-winter-coat-drop-off-passage": "At the present time, we currently accept used winter coats on weekday mornings."
+        },
+        "questions": [
+          {
+            "id": "ged.languagearts.editing-and-revision-winter-coat-drop-off",
+            "skill": "editing-and-revision",
+            "format": "choice",
+            "prompt": "Which revision removes the repetition and keeps all the information in the drop-off notice?",
+            "expectedSeconds": 60,
+            "variantGroup": "editing-and-revision-winter-coat-drop-off",
+            "difficulty": "easy",
+            "topic": "Editing and revision",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "We currently accept used winter coats on weekday mornings.",
+              "explanation": "“At the present time” repeats “currently.” Choice B removes one time phrase while keeping the current policy, the kind of coats, and the weekday-morning hours."
+            },
+            "number": 1,
+            "choices": [
+              "We accept winter coats every morning.",
+              "We currently accept used winter coats on weekday mornings.",
+              "We will begin accepting used winter coats on weekday mornings.",
+              "On weekday mornings we currently accept used winter coats at this time."
+            ],
+            "passageGroup": "languageArts.editing-and-revision-winter-coat-drop-off-passage",
+            "stimulus": "editing-and-revision-winter-coat-drop-off-passage"
+          },
+          {
+            "id": "ged.languagearts.fixture-diagnostic",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "languagearts-fixture-diagnostic",
+            "difficulty": "easy",
+            "topic": "Reading comprehension",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "science",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.science.fixture-diagnostic",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "science-fixture-diagnostic",
+            "difficulty": "easy",
+            "topic": "Experiments and data",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.science.fixture-practice",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "science-fixture-practice",
+            "difficulty": "easy",
+            "topic": "Experiments and data",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "socialStudies",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.socialstudies.fixture-diagnostic",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "socialstudies-fixture-diagnostic",
+            "difficulty": "easy",
+            "topic": "Historical sources",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.socialstudies.fixture-practice",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "socialstudies-fixture-practice",
+            "difficulty": "easy",
+            "topic": "Historical sources",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      }
+    ],
+    "id": "ged.languagearts.editing-and-revision-winter-coat-drop-off",
+    "subject": "languageArts",
+    "format": "choice",
+    "prompt": "Which revision removes the repetition and keeps all the information in the drop-off notice?",
+    "passage": "At the present time, we currently accept used winter coats on weekday mornings.",
+    "choices": [
+      "We accept winter coats every morning.",
+      "We currently accept used winter coats on weekday mornings.",
+      "We will begin accepting used winter coats on weekday mornings.",
+      "On weekday mornings we currently accept used winter coats at this time."
+    ],
+    "entry": "We currently accept used winter coats on weekday mornings.",
+    "asset": null,
+    "figurePath": null,
+    "description": null,
+    "explanation": "“At the present time” repeats “currently.” Choice B removes one time phrase while keeping the current policy, the kind of coats, and the weekday-morning hours.",
+    "probes": {}
+  },
+  {
+    "slot": "ER2",
+    "catalog": [
+      {
+        "subject": "math",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.math.fixture-diagnostic",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "math-fixture-diagnostic",
+            "difficulty": "easy",
+            "topic": "Rates and percentages",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.math.fixture-practice",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "math-fixture-practice",
+            "difficulty": "easy",
+            "topic": "Rates and percentages",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "languageArts",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.languagearts.editing-and-revision-garden-east-gate-transition",
+            "skill": "editing-and-revision",
+            "format": "dropdown",
+            "prompt": "Choose the transition that best connects the sentences in this visitor notice.\n\nThe garden crew will close the east gate while unloading equipment Thursday morning. [blank], please enter by the west gate that morning.",
+            "expectedSeconds": 60,
+            "variantGroup": "editing-and-revision-garden-east-gate-transition",
+            "difficulty": "easy",
+            "topic": "Editing and revision",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "As a result",
+              "explanation": "The request follows from the temporary closure. The complete second sentence begins “As a result, please enter by the west gate that morning.”"
+            },
+            "number": 1,
+            "choices": [
+              "For example",
+              "Similarly",
+              "In contrast",
+              "As a result"
+            ]
+          },
+          {
+            "id": "ged.languagearts.fixture-diagnostic",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "languagearts-fixture-diagnostic",
+            "difficulty": "easy",
+            "topic": "Reading comprehension",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "science",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.science.fixture-diagnostic",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "science-fixture-diagnostic",
+            "difficulty": "easy",
+            "topic": "Experiments and data",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.science.fixture-practice",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "science-fixture-practice",
+            "difficulty": "easy",
+            "topic": "Experiments and data",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "socialStudies",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.socialstudies.fixture-diagnostic",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "socialstudies-fixture-diagnostic",
+            "difficulty": "easy",
+            "topic": "Historical sources",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.socialstudies.fixture-practice",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "socialstudies-fixture-practice",
+            "difficulty": "easy",
+            "topic": "Historical sources",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      }
+    ],
+    "id": "ged.languagearts.editing-and-revision-garden-east-gate-transition",
+    "subject": "languageArts",
+    "format": "dropdown",
+    "prompt": "Choose the transition that best connects the sentences in this visitor notice.\n\nThe garden crew will close the east gate while unloading equipment Thursday morning. [blank], please enter by the west gate that morning.",
+    "passage": null,
+    "choices": [
+      "For example",
+      "Similarly",
+      "In contrast",
+      "As a result"
+    ],
+    "entry": "As a result",
+    "asset": null,
+    "figurePath": null,
+    "description": null,
+    "explanation": "The request follows from the temporary closure. The complete second sentence begins “As a result, please enter by the west gate that morning.”",
+    "probes": {}
+  },
+  {
+    "slot": "ER3",
+    "catalog": [
+      {
+        "subject": "math",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.math.fixture-diagnostic",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "math-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Rates and percentages",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.math.fixture-practice",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "math-fixture-practice",
+            "difficulty": "medium",
+            "topic": "Rates and percentages",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "languageArts",
+        "stimuli": {
+          "editing-and-revision-room-plan-pronoun-clarity-passage": "Layla checks the room numbers against the building directory. When she finds a change, Iris updates the plan and sends it back for a final check. Today Iris sent Layla the revised plan after she updated the room numbers."
+        },
+        "questions": [
+          {
+            "id": "ged.languagearts.editing-and-revision-room-plan-pronoun-clarity",
+            "skill": "editing-and-revision",
+            "format": "choice",
+            "prompt": "Which revision of the final sentence makes clear who updated the numbers while keeping the order of events?",
+            "expectedSeconds": 90,
+            "variantGroup": "editing-and-revision-room-plan-pronoun-clarity",
+            "difficulty": "medium",
+            "topic": "Editing and revision",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "After Iris updated the room numbers, she sent the revised plan to Layla.",
+              "explanation": "The second sentence establishes that Iris updates the plan and returns it to Layla. Choice A identifies Iris as the person who updated the numbers and keeps that action before sending the plan."
+            },
+            "number": 1,
+            "choices": [
+              "After Iris updated the room numbers, she sent the revised plan to Layla.",
+              "After Layla updated the room numbers, Iris sent her the revised plan.",
+              "Before Iris updated the room numbers, she sent the revised plan to Layla.",
+              "After Iris updated the room numbers, Layla sent her the revised plan."
+            ],
+            "passageGroup": "languageArts.editing-and-revision-room-plan-pronoun-clarity-passage",
+            "stimulus": "editing-and-revision-room-plan-pronoun-clarity-passage"
+          },
+          {
+            "id": "ged.languagearts.fixture-diagnostic",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "languagearts-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Reading comprehension",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "science",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.science.fixture-diagnostic",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "science-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Experiments and data",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.science.fixture-practice",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "science-fixture-practice",
+            "difficulty": "medium",
+            "topic": "Experiments and data",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "socialStudies",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.socialstudies.fixture-diagnostic",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "socialstudies-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Historical sources",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.socialstudies.fixture-practice",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "socialstudies-fixture-practice",
+            "difficulty": "medium",
+            "topic": "Historical sources",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      }
+    ],
+    "id": "ged.languagearts.editing-and-revision-room-plan-pronoun-clarity",
+    "subject": "languageArts",
+    "format": "choice",
+    "prompt": "Which revision of the final sentence makes clear who updated the numbers while keeping the order of events?",
+    "passage": "Layla checks the room numbers against the building directory. When she finds a change, Iris updates the plan and sends it back for a final check. Today Iris sent Layla the revised plan after she updated the room numbers.",
+    "choices": [
+      "After Iris updated the room numbers, she sent the revised plan to Layla.",
+      "After Layla updated the room numbers, Iris sent her the revised plan.",
+      "Before Iris updated the room numbers, she sent the revised plan to Layla.",
+      "After Iris updated the room numbers, Layla sent her the revised plan."
+    ],
+    "entry": "After Iris updated the room numbers, she sent the revised plan to Layla.",
+    "asset": null,
+    "figurePath": null,
+    "description": null,
+    "explanation": "The second sentence establishes that Iris updates the plan and returns it to Layla. Choice A identifies Iris as the person who updated the numbers and keeps that action before sending the plan.",
+    "probes": {}
+  },
+  {
+    "slot": "ER4",
+    "catalog": [
+      {
+        "subject": "math",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.math.fixture-diagnostic",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "math-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Rates and percentages",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.math.fixture-practice",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "math-fixture-practice",
+            "difficulty": "medium",
+            "topic": "Rates and percentages",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "languageArts",
+        "stimuli": {
+          "editing-and-revision-display-area-sentence-order-passage": "(1) The arts center handles two types of event requests. (2) Routine requests go through an online form. (3) Requests to hang work on the walls require a walk-through with a coordinator. (4) The coordinator uses these photographs to choose a space that can support the work. (5) Once a space is chosen, the coordinator sends the schedule to the applicant."
+        },
+        "questions": [
+          {
+            "id": "ged.languagearts.editing-and-revision-display-area-sentence-order",
+            "skill": "editing-and-revision",
+            "format": "choice",
+            "prompt": "Where should the writer insert this sentence so its reference is clear and the steps are in order?\n\nDuring that visit, the coordinator photographs each proposed display area.",
+            "expectedSeconds": 90,
+            "variantGroup": "editing-and-revision-display-area-sentence-order",
+            "difficulty": "medium",
+            "topic": "Editing and revision",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "After sentence 3",
+              "explanation": "Sentence 3 introduces the walk-through, which gives “that visit” a clear reference. The inserted sentence introduces the photographs before sentence 4 describes their use."
+            },
+            "number": 1,
+            "choices": [
+              "After sentence 1",
+              "After sentence 2",
+              "After sentence 3",
+              "After sentence 4"
+            ],
+            "passageGroup": "languageArts.editing-and-revision-display-area-sentence-order-passage",
+            "stimulus": "editing-and-revision-display-area-sentence-order-passage"
+          },
+          {
+            "id": "ged.languagearts.fixture-diagnostic",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "languagearts-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Reading comprehension",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "science",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.science.fixture-diagnostic",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "science-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Experiments and data",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.science.fixture-practice",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "science-fixture-practice",
+            "difficulty": "medium",
+            "topic": "Experiments and data",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "socialStudies",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.socialstudies.fixture-diagnostic",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "socialstudies-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Historical sources",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.socialstudies.fixture-practice",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "socialstudies-fixture-practice",
+            "difficulty": "medium",
+            "topic": "Historical sources",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      }
+    ],
+    "id": "ged.languagearts.editing-and-revision-display-area-sentence-order",
+    "subject": "languageArts",
+    "format": "choice",
+    "prompt": "Where should the writer insert this sentence so its reference is clear and the steps are in order?\n\nDuring that visit, the coordinator photographs each proposed display area.",
+    "passage": "(1) The arts center handles two types of event requests. (2) Routine requests go through an online form. (3) Requests to hang work on the walls require a walk-through with a coordinator. (4) The coordinator uses these photographs to choose a space that can support the work. (5) Once a space is chosen, the coordinator sends the schedule to the applicant.",
+    "choices": [
+      "After sentence 1",
+      "After sentence 2",
+      "After sentence 3",
+      "After sentence 4"
+    ],
+    "entry": "After sentence 3",
+    "asset": null,
+    "figurePath": null,
+    "description": null,
+    "explanation": "Sentence 3 introduces the walk-through, which gives “that visit” a clear reference. The inserted sentence introduces the photographs before sentence 4 describes their use.",
+    "probes": {}
+  },
+  {
+    "slot": "ER5",
+    "catalog": [
+      {
+        "subject": "math",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.math.fixture-diagnostic",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "math-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Rates and percentages",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.math.fixture-practice",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "math-fixture-practice",
+            "difficulty": "medium",
+            "topic": "Rates and percentages",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "languageArts",
+        "stimuli": {
+          "editing-and-revision-food-pantry-first-shift-guide-passage": "Orientation draft for new pantry volunteers: Check the seal and the date on every donated meal tray. Trays that pass both checks go into cold storage. The sorting station has a blue bin marked “Hold” and a clipboard for recording why a tray was set aside."
+        },
+        "questions": [
+          {
+            "id": "ged.languagearts.editing-and-revision-food-pantry-first-shift-guide",
+            "skill": "editing-and-revision",
+            "format": "choice",
+            "prompt": "The supervisor wants the guide to tell new volunteers what to do when a tray’s seal is torn, even if the date is still good. Which sentence should the writer add for that purpose?",
+            "expectedSeconds": 90,
+            "variantGroup": "editing-and-revision-food-pantry-first-shift-guide",
+            "difficulty": "medium",
+            "topic": "Editing and revision",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "If the seal is torn, put the tray in the hold bin and record the torn seal on the clipboard.",
+              "explanation": "Choice A tells new volunteers how to handle and document a torn seal. B ignores one of the checks. C addresses donors and D describes a different task for supervisors."
+            },
+            "number": 1,
+            "choices": [
+              "If the seal is torn, put the tray in the hold bin and record the torn seal on the clipboard.",
+              "If the date is still good, move the tray to cold storage and note when it arrived.",
+              "When dropping off a tray, donors should check that the seal is intact and the date is readable.",
+              "At the end of the shift, a supervisor should read the clipboard and count the trays in the hold bin."
+            ],
+            "passageGroup": "languageArts.editing-and-revision-food-pantry-first-shift-guide-passage",
+            "stimulus": "editing-and-revision-food-pantry-first-shift-guide-passage"
+          },
+          {
+            "id": "ged.languagearts.fixture-diagnostic",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "languagearts-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Reading comprehension",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "science",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.science.fixture-diagnostic",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "science-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Experiments and data",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.science.fixture-practice",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "science-fixture-practice",
+            "difficulty": "medium",
+            "topic": "Experiments and data",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "socialStudies",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.socialstudies.fixture-diagnostic",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "socialstudies-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Historical sources",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.socialstudies.fixture-practice",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "socialstudies-fixture-practice",
+            "difficulty": "medium",
+            "topic": "Historical sources",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      }
+    ],
+    "id": "ged.languagearts.editing-and-revision-food-pantry-first-shift-guide",
+    "subject": "languageArts",
+    "format": "choice",
+    "prompt": "The supervisor wants the guide to tell new volunteers what to do when a tray’s seal is torn, even if the date is still good. Which sentence should the writer add for that purpose?",
+    "passage": "Orientation draft for new pantry volunteers: Check the seal and the date on every donated meal tray. Trays that pass both checks go into cold storage. The sorting station has a blue bin marked “Hold” and a clipboard for recording why a tray was set aside.",
+    "choices": [
+      "If the seal is torn, put the tray in the hold bin and record the torn seal on the clipboard.",
+      "If the date is still good, move the tray to cold storage and note when it arrived.",
+      "When dropping off a tray, donors should check that the seal is intact and the date is readable.",
+      "At the end of the shift, a supervisor should read the clipboard and count the trays in the hold bin."
+    ],
+    "entry": "If the seal is torn, put the tray in the hold bin and record the torn seal on the clipboard.",
+    "asset": null,
+    "figurePath": null,
+    "description": null,
+    "explanation": "Choice A tells new volunteers how to handle and document a torn seal. B ignores one of the checks. C addresses donors and D describes a different task for supervisors.",
+    "probes": {}
+  },
+  {
+    "slot": "ER6",
+    "catalog": [
+      {
+        "subject": "math",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.math.fixture-diagnostic",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 120,
+            "variantGroup": "math-fixture-diagnostic",
+            "difficulty": "hard",
+            "topic": "Rates and percentages",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.math.fixture-practice",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 120,
+            "variantGroup": "math-fixture-practice",
+            "difficulty": "hard",
+            "topic": "Rates and percentages",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "languageArts",
+        "stimuli": {
+          "editing-and-revision-pickup-instructions-dual-audience-passage": "Original note: Counter customers should bring a pickup code. For curbside pickup, send your plate number when you arrive. All orders must be claimed by 6 p.m. Friday.\n\nRevision A: Claim your order by 6 p.m. Friday. Bring a pickup code and send your plate number when you arrive. These instructions apply to counter and curbside pickup.\n\nRevision B: Claim your order by 6 p.m. Friday. For counter pickup, bring a pickup code. For curbside pickup, send your plate number when you arrive."
+        },
+        "questions": [
+          {
+            "id": "ged.languagearts.editing-and-revision-pickup-instructions-dual-audience",
+            "skill": "editing-and-revision",
+            "format": "choice",
+            "prompt": "The notice should lead with the deadline everyone shares and preserve separate instructions for the two pickup methods. Which choice best evaluates the revisions against both goals?",
+            "expectedSeconds": 120,
+            "variantGroup": "editing-and-revision-pickup-instructions-dual-audience",
+            "difficulty": "hard",
+            "topic": "Editing and revision",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "Revision B. It leads with the common deadline, then connects each pickup method to its own instruction.",
+              "explanation": "Both revisions move the deadline to the first sentence. Revision A turns two separate instructions into two requirements for everyone. Revision B keeps the code with counter pickup and the arrival-time plate message with curbside pickup."
+            },
+            "number": 1,
+            "choices": [
+              "Revision A. Putting both instructions in one sentence keeps the pickup requirements separate after stating the deadline.",
+              "Revision A. Its shared deadline makes it appropriate to apply the same instructions to both pickup methods.",
+              "Revision B. Leading with the deadline makes the curbside timing instruction unnecessary.",
+              "Revision B. It leads with the common deadline, then connects each pickup method to its own instruction."
+            ],
+            "passageGroup": "languageArts.editing-and-revision-pickup-instructions-dual-audience-passage",
+            "stimulus": "editing-and-revision-pickup-instructions-dual-audience-passage"
+          },
+          {
+            "id": "ged.languagearts.fixture-diagnostic",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 120,
+            "variantGroup": "languagearts-fixture-diagnostic",
+            "difficulty": "hard",
+            "topic": "Reading comprehension",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "science",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.science.fixture-diagnostic",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 120,
+            "variantGroup": "science-fixture-diagnostic",
+            "difficulty": "hard",
+            "topic": "Experiments and data",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.science.fixture-practice",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 120,
+            "variantGroup": "science-fixture-practice",
+            "difficulty": "hard",
+            "topic": "Experiments and data",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "socialStudies",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.socialstudies.fixture-diagnostic",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 120,
+            "variantGroup": "socialstudies-fixture-diagnostic",
+            "difficulty": "hard",
+            "topic": "Historical sources",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.socialstudies.fixture-practice",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 120,
+            "variantGroup": "socialstudies-fixture-practice",
+            "difficulty": "hard",
+            "topic": "Historical sources",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      }
+    ],
+    "id": "ged.languagearts.editing-and-revision-pickup-instructions-dual-audience",
+    "subject": "languageArts",
+    "format": "choice",
+    "prompt": "The notice should lead with the deadline everyone shares and preserve separate instructions for the two pickup methods. Which choice best evaluates the revisions against both goals?",
+    "passage": "Original note: Counter customers should bring a pickup code. For curbside pickup, send your plate number when you arrive. All orders must be claimed by 6 p.m. Friday.\n\nRevision A: Claim your order by 6 p.m. Friday. Bring a pickup code and send your plate number when you arrive. These instructions apply to counter and curbside pickup.\n\nRevision B: Claim your order by 6 p.m. Friday. For counter pickup, bring a pickup code. For curbside pickup, send your plate number when you arrive.",
+    "choices": [
+      "Revision A. Putting both instructions in one sentence keeps the pickup requirements separate after stating the deadline.",
+      "Revision A. Its shared deadline makes it appropriate to apply the same instructions to both pickup methods.",
+      "Revision B. Leading with the deadline makes the curbside timing instruction unnecessary.",
+      "Revision B. It leads with the common deadline, then connects each pickup method to its own instruction."
+    ],
+    "entry": "Revision B. It leads with the common deadline, then connects each pickup method to its own instruction.",
+    "asset": null,
+    "figurePath": null,
+    "description": null,
+    "explanation": "Both revisions move the deadline to the first sentence. Revision A turns two separate instructions into two requirements for everyone. Revision B keeps the code with counter pickup and the arrival-time plate message with curbside pickup.",
+    "probes": {}
+  }
+]

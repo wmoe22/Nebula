@@ -42,6 +42,27 @@ void _expectMonochromeDarkTokens(AppPalette palette) {
 }
 
 void main() {
+  test('Latin display and reading fonts stay consistent in both themes', () {
+    for (final theme in [
+      AppTheme.light(isBurmese: false),
+      AppTheme.dark(isBurmese: false),
+    ]) {
+      expect(theme.textTheme.headlineLarge?.fontFamily, 'InstrumentSerif');
+      expect(theme.textTheme.bodyLarge?.fontFamily, 'InstrumentSans');
+      expect(theme.textTheme.labelLarge?.fontFamily, 'InstrumentSans');
+    }
+  });
+
+  test('Practice descriptions stay legible across the banner gradient', () {
+    for (final stop in NebulaTheme.banner.colors) {
+      final description = Color.alphaBlend(
+        NebulaTheme.onBanner.withValues(alpha: 0.8),
+        stop,
+      );
+      expect(_contrastRatio(description, stop), greaterThanOrEqualTo(4.5));
+    }
+  });
+
   test('AppPalette.dark matches exact 10 tokens', () {
     _expectMonochromeDarkTokens(AppPalette.dark);
   });

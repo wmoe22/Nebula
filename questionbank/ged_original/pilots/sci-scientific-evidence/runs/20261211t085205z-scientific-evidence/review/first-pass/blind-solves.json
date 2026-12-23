@@ -1,0 +1,49 @@
+{
+  "reviewer": "Pilot B independent reviewer",
+  "model": "GPT-6.2 Sol",
+  "settings": {
+    "reasoningEffort": "medium",
+    "context": "Learner packet only. No calculator or formula sheet.",
+    "cost": null
+  },
+  "started_at": "2026-12-11T08:56:45Z",
+  "completed_at": "2026-12-11T08:57:07Z",
+  "solves": [
+    {
+      "slot": "SE1",
+      "response": "Photos of the same stems show pairs of leaves on day 7 that were absent on day 1.",
+      "difficulty": "easy",
+      "reasoning": "The before and after photos show structures that were absent and then present on the same stems. Soil dryness, leaf color, and stem length measure different changes."
+    },
+    {
+      "slot": "SE2",
+      "response": "During the recorded period, the water rose more at the east post than at the west post.",
+      "difficulty": "easy",
+      "reasoning": "Both locations start at their marks. By the end, East is up 5 centimeters and West 1. This supports the local comparison and does not establish the lake’s volume or heights elsewhere."
+    },
+    {
+      "slot": "SE3",
+      "response": "Observation 2 is stronger because grain color helps trace a source, while the count alone does not.",
+      "difficulty": "medium",
+      "reasoning": "Orange grains in the cup match the channel sand and were absent from the sample of incoming water. This challenges the all-tank claim without proving the origin of every grain. A growing count alone fits either source."
+    },
+    {
+      "slot": "SE4",
+      "response": "Use a heavier load and the same small pushing force on the smooth track.",
+      "difficulty": "easy",
+      "reasoning": "The stated rule directly predicts slower speed increase when the load alone gets heavier on the smooth track. The rough track and increased force fall outside the rule as supplied."
+    },
+    {
+      "slot": "SE5",
+      "response": "The morning group could already have been taller when the schedule began.",
+      "difficulty": "easy",
+      "reasoning": "The class measured ending heights, without starting values. The groups could have had different starting heights. The other options contradict the stated frequency, watering amount, or measurement day."
+    },
+    {
+      "slot": "SE6",
+      "response": "Foam leaked less at Gate 1 and brush leaked less at Gate 2. The tests leave open which gate features explain the different results.",
+      "difficulty": "medium",
+      "reasoning": "Both foam readings at Gate 1 are below both brush readings. The reverse holds at Gate 2. Each comparison is supported, but the two separate gates do not establish that gap width alone explains the reversal or that any other gate will give the same result."
+    }
+  ]
+}

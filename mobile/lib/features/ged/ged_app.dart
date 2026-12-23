@@ -1,4 +1,5 @@
 import 'dart:async';
+import 'dart:ui' show ImageFilter;
 import 'dart:math' show Random, pi;
 
 import 'package:flutter/cupertino.dart' show CupertinoIcons;
@@ -7,25 +8,33 @@ import 'package:flutter/material.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
+import '../../core/config/app_config.dart';
 import '../../core/l10n/app_localizations.dart';
 import '../../core/theme/app_theme.dart';
 import '../../core/theme/theme_mode_controller.dart';
+import '../../core/widgets/app_logo.dart';
 import '../../core/widgets/home_dock.dart';
 import '../../core/widgets/ios_components.dart';
+import '../entitlements/entitlement_repository.dart';
+import '../entitlements/pro_benefits.dart';
 import '../profile/profile_sections.dart';
 import '../profile/settings_screen.dart';
 import 'catalog/ged_catalog.dart';
 import 'catalog/ged_source.dart';
+import 'catalog/ged_strategies.dart';
 import 'classification/review_page.dart';
 import 'catalog/ged_reference_preview.dart';
 import 'presentation/ged_passage.dart';
 import 'progress/ged_progress.dart';
+import 'progress/ged_progress_store.dart';
 import 'progress/ged_exposure_sync.dart';
 import 'reminders/ged_reminders.dart';
 import 'practice/ged_saved_run.dart';
 import 'practice/ged_set_selection.dart';
 
+part 'presentation/ged_access.dart';
 part 'presentation/ged_figure.dart';
+part 'presentation/ged_teaching.dart';
 part 'practice/ged_interactive_response.dart';
 part 'practice/ged_practice_page.dart';
 part 'practice/ged_practice_session.dart';
@@ -40,9 +49,9 @@ extension on AppLocalizations {
 }
 
 class GedPrepApp extends ConsumerWidget {
-  const GedPrepApp({super.key, this.home});
+  const GedPrepApp({super.key, required this.home});
 
-  final Widget? home;
+  final Widget home;
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
@@ -50,7 +59,7 @@ class GedPrepApp extends ConsumerWidget {
     final isBurmese = locale.languageCode == 'my';
     return MaterialApp(
       debugShowCheckedModeBanner: false,
-      title: 'GED Prep',
+      title: AppConfig.gedAppName,
       theme: AppTheme.light(isBurmese: isBurmese),
       darkTheme: AppTheme.dark(isBurmese: isBurmese),
       themeMode: ref.watch(themeModeProvider).value ?? ThemeMode.system,
@@ -62,7 +71,7 @@ class GedPrepApp extends ConsumerWidget {
         GlobalWidgetsLocalizations.delegate,
         GlobalCupertinoLocalizations.delegate,
       ],
-      home: home ?? const GedHomePage(),
+      home: home,
     );
   }
 }
@@ -83,15 +92,20 @@ extension on GedSubject {
   };
 }
 
-class GedHomePage extends StatefulWidget {
-  const GedHomePage({super.key, this.accountId, this.email, this.displayName});
+class GedHomePage extends ConsumerStatefulWidget {
+  const GedHomePage({
+    super.key,
+    required this.accountId,
+    this.email,
+    this.displayName,
+  });
 
-  final String? accountId;
+  final String accountId;
   final String? email;
   final String? displayName;
 
   @override
-  State<GedHomePage> createState() => _GedHomePageState();
+  ConsumerState<GedHomePage> createState() => _GedHomePageState();
 }
 
 enum _GedTab {
@@ -124,9 +138,13 @@ typedef _TestOption = ({
   bool review,
 });
 
-typedef _GedContent = ({List<GedSet> sets, List<GedDiagnosticItem> diagnostic});
+typedef _GedContent = ({
+  List<GedSet> sets,
+  List<GedDiagnosticItem> diagnostic,
+  Map<String, GedDiagnosticItem> scored,
+});
 
-class _GedHomePageState extends State<GedHomePage> {
+class _GedHomePageState extends ConsumerState<GedHomePage> {
   static const _tabs = [
     _GedTab.practice,
     _GedTab.review,
@@ -139,16 +157,35 @@ class _GedHomePageState extends State<GedHomePage> {
   bool _opening = false;
   Future<_GedContent>? _catalog;
   List<GedSet> _loadedSets = const [];
-  Future<void> _pendingSave = Future.value();
-  GedProgress _progress = const GedProgress();
+  late final _store = ref.read(gedProgressStoreProvider(widget.accountId));
+  final _currentProgress = ValueNotifier(const GedProgress());
+  GedProgress get _progress => _currentProgress.value;
+  bool get _saveFailed => _store.failed.value;
+  void _saveStatusChanged() => setState(() {});
   late final _exposureSync = GedExposureSync(widget.accountId);
   Future<void>? _refreshingExposure;
+
+  // Sync the completion marker through the account's append-only exposure ledger.
+  // The score and answers remain on the learner's device.
+  static const _diagnosticMarker = 'nebula:ged:diagnostic-completed:v1';
 
   Future<void> _mergeExposure() async {
     final remote = await _exposureSync.refresh();
     if (!mounted) return;
-    if (!_progress.exposed.containsAll(remote)) {
-      _save(_progress.copyWith(exposed: {..._progress.exposed, ...remote}));
+    final complete =
+        _progress.diagnosticCompleted || remote.contains(_diagnosticMarker);
+    if (!_progress.exposed.containsAll(remote) ||
+        (complete && !_progress.exposed.contains(_diagnosticMarker))) {
+      _save(
+        _progress.copyWith(
+          diagnosticCompleted: complete,
+          exposed: {
+            ..._progress.exposed,
+            ...remote,
+            if (complete) _diagnosticMarker,
+          },
+        ),
+      );
     }
     unawaited(_exposureSync.upload(_progress.exposed));
   }
@@ -158,11 +195,35 @@ class _GedHomePageState extends State<GedHomePage> {
         _refreshingExposure = null;
       });
 
-  bool _offeringDiagnostic = false;
-  bool _saveFailed = false;
+  bool get _isPro => ref.read(_gedProProvider);
+
+  bool _canOpen(_PracticeSession session) {
+    final access = ref.read(effectiveEntitlementProvider);
+    if (session.diagnostic == null) return access.isPro;
+    return !access.isPro &&
+        !access.isLoading &&
+        access.subscriptionStatusKnown &&
+        !_progress.diagnosticCompleted &&
+        !access.diagnosticCompleted;
+  }
 
   StreamSubscription<void>? _reminderTaps;
-  AppLifecycleListener? _reminderLifecycle;
+  late final AppLifecycleListener _lifecycle;
+  Timer? _subscriptionTimer;
+  bool _catalogUnavailable = false;
+
+  void _watchSubscription() {
+    _subscriptionTimer?.cancel();
+    _subscriptionTimer = Timer.periodic(const Duration(seconds: 30), (_) {
+      unawaited(ref.read(entitlementProvider.notifier).refresh());
+    });
+  }
+
+  void _retryLoad() {
+    _catalogUnavailable = false;
+    setState(() => _catalog = _load());
+  }
+
   Locale? _reminderLocale;
   bool _progressLoaded = false;
   (bool, int, DateTime?)? _savedReminderPlan;
@@ -175,12 +236,18 @@ class _GedHomePageState extends State<GedHomePage> {
   @override
   void initState() {
     super.initState();
-    if (!GedReminders.supported) return;
-    _reminderLifecycle = AppLifecycleListener(
+    _store.failed.addListener(_saveStatusChanged);
+    _watchSubscription();
+    _lifecycle = AppLifecycleListener(
+      onInactive: () => _subscriptionTimer?.cancel(),
       onResume: () {
+        _watchSubscription();
+        unawaited(ref.read(entitlementProvider.notifier).refresh());
+        if (_catalogUnavailable) _retryLoad();
         if (_progressLoaded) unawaited(_syncReminders());
       },
     );
+    if (!GedReminders.supported) return;
     _reminderTaps = GedReminders.instance.taps.listen((_) {
       unawaited(_openReminderPractice());
     });
@@ -197,6 +264,7 @@ class _GedHomePageState extends State<GedHomePage> {
     }
     Navigator.of(context).popUntil((route) => route.isFirst);
     setState(() => _tab = _GedTab.practice);
+    if (!_isPro) return;
     final focus = _practiceFocus(content.sets, _progress);
     if (focus != null && focus.retry != null) {
       _retryQuestion(focus.set, focus.retry!);
@@ -207,7 +275,10 @@ class _GedHomePageState extends State<GedHomePage> {
 
   @override
   void dispose() {
-    _reminderLifecycle?.dispose();
+    _store.failed.removeListener(_saveStatusChanged);
+    _currentProgress.dispose();
+    _lifecycle.dispose();
+    _subscriptionTimer?.cancel();
     unawaited(_reminderTaps?.cancel());
     super.dispose();
   }
@@ -246,8 +317,8 @@ class _GedHomePageState extends State<GedHomePage> {
           SnackBar(
             content: Text(
               l10n._gedCopy(
-                'Allow GED Prep notifications in your device settings.',
-                'စက်၏ ဆက်တင်များတွင် GED Prep အသိပေးချက်များကို ခွင့်ပြုပါ။',
+                'Allow ${AppConfig.gedAppName} notifications in your device settings.',
+                'စက်၏ ဆက်တင်များတွင် ${AppConfig.gedAppName} အသိပေးချက်များကို ခွင့်ပြုပါ။',
               ),
             ),
           ),
@@ -282,27 +353,64 @@ class _GedHomePageState extends State<GedHomePage> {
   }
 
   Future<_GedContent> _load() async {
-    final (sets, progress) = await (
-      ProviderScope.containerOf(
-        context,
-        listen: false,
-      ).read(gedSourceProvider).load(),
-      loadGedProgress(widget.accountId),
-    ).wait;
-    final diagnostic = buildGedDiagnostic(sets);
-    if (mounted &&
-        diagnostic.isNotEmpty &&
-        widget.accountId != null &&
-        !progress.diagnosticOffered) {
-      WidgetsBinding.instance.addPostFrameCallback((_) {
-        if (mounted && !GedReminders.instance.hasPracticeRequest) {
-          unawaited(_offerDiagnostic(diagnostic));
-        }
-      });
+    final source = ref.read(gedSourceProvider);
+    Future<List<GedSet>> loadSets() async {
+      try {
+        return await source.load();
+      } on Exception {
+        await Future<void>.delayed(const Duration(milliseconds: 600));
+        if (!mounted) rethrow;
+        return source.load();
+      }
     }
+
+    final List<GedSet> sets;
+    final GedProgress loaded;
+    try {
+      (sets, loaded) = await (loadSets(), _store.load()).wait;
+      _catalogUnavailable = sets.isEmpty;
+    } catch (_) {
+      _catalogUnavailable = true;
+      rethrow;
+    }
+    final diagnostic = buildGedDiagnostic(sets);
+    final scored = {
+      for (final set in sets)
+        for (final q in set.availableQuestions.whereType<GedChoiceQuestion>())
+          if (q.solution.isScored)
+            q.id: GedDiagnosticItem(question: q, subject: set.subject),
+    };
+    // Tags guide new diagnostics only. Resume the learner's own assignment.
+    final runs = {...loaded.runs};
+    final saved = runs.remove('diagnostic');
+    final resumed = saved?.retainAvailable(scored.keys.toSet());
+    if (resumed != null) runs['diagnostic'] = resumed;
+    for (final set in sets) {
+      final available = set.availableQuestions.map((q) => q.id).toSet();
+      for (final key in loaded.runs.keys.where(
+        (key) => key.startsWith(_practiceKey(set, null)),
+      )) {
+        final run = runs[key]!.retainAvailable(available);
+        if (run == null) {
+          runs.remove(key);
+        } else {
+          runs[key] = run;
+        }
+      }
+    }
+    final responses = {...loaded.responses};
+    for (final set in sets) {
+      for (final q in set.questions.whereType<GedChoiceQuestion>()) {
+        final response = responses[q.id];
+        if (response == null) continue;
+        final label = q.currentLabel(response);
+        if (label != null) responses[q.id] = label;
+      }
+    }
+    final progress = loaded.copyWith(runs: runs, responses: responses);
     if (mounted) {
       _loadedSets = sets;
-      _progress = progress;
+      _currentProgress.value = progress;
       _savedReminderPlan = _reminderPlan(progress);
       _progressLoaded = true;
       unawaited(_refreshExposure());
@@ -323,92 +431,37 @@ class _GedHomePageState extends State<GedHomePage> {
           ...sets.where((set) => set.subject == subject),
       ],
       diagnostic: diagnostic,
+      scored: scored,
     );
   }
 
   void _save(GedProgress progress) {
-    final accountId = widget.accountId;
     if (progress.exposed.length > _progress.exposed.length) {
       unawaited(_exposureSync.upload(progress.exposed));
     }
-    setState(() => _progress = progress);
-    _pendingSave = _pendingSave.then((_) async {
-      if (!identical(_progress, progress)) return;
-      try {
-        await progress.save(accountId);
-        if (mounted && _saveFailed) setState(() => _saveFailed = false);
+    setState(() => _currentProgress.value = progress);
+    unawaited(
+      _store.save(progress).then((_) {
+        if (!mounted || _saveFailed || !identical(_progress, progress)) return;
         final reminderPlan = _reminderPlan(progress);
-        if (mounted &&
-            _savedReminderPlan != reminderPlan &&
-            identical(_progress, progress)) {
+        if (_savedReminderPlan != reminderPlan) {
           _savedReminderPlan = reminderPlan;
           unawaited(_syncReminders());
         }
-      } catch (_) {
-        if (mounted && !_saveFailed) setState(() => _saveFailed = true);
-      }
-    });
-  }
-
-  Future<void> _offerDiagnostic(List<GedDiagnosticItem> diagnostic) async {
-    if (_offeringDiagnostic ||
-        _progress.diagnosticOffered ||
-        _progress.diagnosticCompleted) {
-      return;
-    }
-    _offeringDiagnostic = true;
-    final l10n = AppLocalizations.of(context);
-    final start = await showDialog<bool>(
-      context: context,
-      builder: (context) => AlertDialog(
-        title: Text(
-          l10n._gedCopy(
-            'Take a free GED diagnostic',
-            'အခမဲ့ GED အရည်အချင်းစစ် ဖြေဆိုပါ',
-          ),
-        ),
-        content: Text(
-          l10n._gedCopy(
-            'Try a short set from available subjects to see how you do. You can also start from Practice later.',
-            'ရရှိနိုင်သော ဘာသာရပ်များမှ မေးခွန်းတိုများ ဖြေကြည့်ပါ။ လေ့ကျင့်ခန်းစာမျက်နှာမှလည်း နောက်မှ ဖြေနိုင်ပါသည်။',
-          ),
-        ),
-        actions: [
-          TextButton(
-            onPressed: () => Navigator.of(context).pop(false),
-            child: Text(l10n._gedCopy('Skip', 'ကျော်မည်')),
-          ),
-          FilledButton(
-            onPressed: () => Navigator.of(context).pop(true),
-            child: Text(
-              l10n._gedCopy('Start diagnostic', 'အရည်အချင်းစစ် စမည်'),
-            ),
-          ),
-        ],
-      ),
+      }),
     );
-    _offeringDiagnostic = false;
-    if (!mounted) return;
-    _save(_progress.copyWith(diagnosticOffered: true));
-    if (start == true) await _startDiagnostic(diagnostic);
   }
 
   List<GedDiagnosticItem> _diagnosticFor(_GedContent content) {
-    if (content.diagnostic.isNotEmpty) return content.diagnostic;
     final saved = _progress.runs['diagnostic'];
     if (saved != null) {
-      final byId = {
-        for (final set in content.sets)
-          for (final q in set.availableQuestions.whereType<GedChoiceQuestion>())
-            if (q.solution.isScored)
-              q.id: GedDiagnosticItem(question: q, subject: set.subject),
-      };
-      if (saved.ids.every(byId.containsKey)) {
-        return [for (final id in saved.ids) byId[id]!];
-      }
+      return [for (final id in saved.ids) content.scored[id]!];
     }
+    if (content.diagnostic.isNotEmpty) return content.diagnostic;
     final items = <GedDiagnosticItem>[];
-    final assigned = {for (final run in _progress.runs.values) ...run.ids};
+    final assigned = {
+      for (final run in _progress.runs.values) ...run.assignedIds,
+    };
     for (final set in content.sets) {
       for (final review in [false, true]) {
         final choices = selectGedSet(
@@ -431,23 +484,36 @@ class _GedHomePageState extends State<GedHomePage> {
   }
 
   Future<void> _startDiagnostic(List<GedDiagnosticItem> items) async {
-    final questions = [for (final item in items) item.question];
+    final questions = <GedQuestion>[for (final item in items) item.question];
     const key = 'diagnostic';
     final saved = _progress.runs[key];
     final compatible =
         saved != null &&
         listEquals(saved.ids, questions.map((q) => q.id).toList());
-    await _openSession(
+    if (_isPro) return;
+    await _refreshExposure();
+    if (!mounted ||
+        _isPro ||
+        _progress.diagnosticCompleted ||
+        ref.read(entitlementProvider).diagnosticCompleted) {
+      return;
+    }
+    final finished = await _openSession(
       _PracticeSession(
         title: 'GED diagnostic',
         questions: questions,
-        diagnostic: items,
+        diagnostic: [...items],
       ),
-      compatible
-          ? _PracticeAttempt.restore(saved, questions)
-          : _PracticeAttempt(),
+      _PracticeAttempt(),
+      saved: compatible ? saved : null,
       runKey: key,
     );
+    if (finished == true && mounted && !_isPro) {
+      // The results route has replaced the question route. Keep it below the offer.
+      WidgetsBinding.instance.addPostFrameCallback((_) {
+        if (mounted && !_isPro) _showGedPaywall(context, showBaseline: true);
+      });
+    }
   }
 
   List<GedQuestion> _select(
@@ -459,133 +525,150 @@ class _GedHomePageState extends State<GedHomePage> {
   }) => selectGedSet(
     set,
     exposed: _progress.exposed,
-    assigned: {for (final run in _progress.runs.values) ...run.ids},
+    assigned: {for (final run in _progress.runs.values) ...run.assignedIds},
     topic: topic,
     skill: skill,
     limit: limit,
     review: review,
   );
 
-  Future<void> _startPractice(GedSet set, String? topic) async {
-    await _refreshExposure();
-    if (!mounted) return;
+  Future<void> _startPractice(
+    GedSet set,
+    String? topic, {
+    BuildContext? fromTopic,
+    BuildContext? fromPlan,
+  }) async {
+    final source = fromTopic ?? fromPlan ?? context;
+    if (_opening) return;
+    // The home page starts this sync when it loads the catalog.
+    await _refreshingExposure;
+    if (!mounted ||
+        !source.mounted ||
+        (fromTopic != null && ModalRoute.of(source)?.isCurrent != true)) {
+      return;
+    }
     final key = _practiceKey(set, topic);
     final saved = _progress.runs[key];
-    final byId = {for (final q in set.questions) q.id: q};
-    final l10n = AppLocalizations.of(context);
-    late final List<GedQuestion> questions;
-    late final _PracticeAttempt attempt;
-    if (saved != null && saved.ids.every(byId.containsKey)) {
-      questions = [for (final id in saved.ids) byId[id]!];
-      attempt = _PracticeAttempt.restore(saved, questions);
-    } else {
-      if (saved != null) {
-        _save(_progress.copyWith(runs: {..._progress.runs}..remove(key)));
-      }
-      // Offer the actual number that fits, keeping passage groups together.
-      final options = <({List<GedQuestion> questions, bool review})>[];
-      for (final limit in [5, 10, 20]) {
-        final fresh = _select(set, topic: topic, limit: limit);
-        if (fresh.isNotEmpty &&
-            !options.any((option) => option.questions.length == fresh.length)) {
-          options.add((questions: fresh, review: false));
-        }
-      }
-      final review = _select(set, topic: topic, limit: 20, review: true);
-      if (review.isNotEmpty) options.add((questions: review, review: true));
+    final byId = {for (final q in set.availableQuestions) q.id: q};
+    final resume = saved != null && saved.ids.every(byId.containsKey);
+    if (saved != null && !resume) {
+      _save(_progress.copyWith(runs: {..._progress.runs}..remove(key)));
+    }
+    final questions = <GedQuestion>[
+      if (resume)
+        for (final id in saved.ids) byId[id]!,
+    ];
+    final attempt = _PracticeAttempt();
 
-      final choice = await showDialog<int>(
-        context: context,
-        builder: (context) => SimpleDialog(
+    List<GedQuestion> nextGroup() => nextPracticeGroup(
+      set,
+      topic: topic,
+      exposed: _progress.exposed,
+      assigned: {
+        for (final entry in _progress.runs.entries)
+          if (entry.key != key) ...entry.value.assignedIds,
+      },
+      responses: {
+        ..._progress.responses,
+        for (final (i, q) in questions.indexed)
+          if (attempt.answerFor(i, q) case final String response)
+            q.id: response,
+      },
+      outcomes: {
+        ..._progress.outcomes,
+        for (final (i, q) in questions.indexed)
+          if (attempt.answerFor(i, q) != null) q.id: attempt.outcomeFor(i, q),
+      },
+      previous: questions,
+    );
+    if (questions.isEmpty) questions.addAll(nextGroup());
+    if (questions.isEmpty) {
+      final l10n = AppLocalizations.of(source);
+      final study = await showDialog<bool>(
+        context: source,
+        builder: (dialog) => AlertDialog(
           title: Text(
-            options.isEmpty
-                ? l10n._gedCopy(
-                    'No sets available',
-                    'လေ့ကျင့်ရန် အစု မရှိသေးပါ',
-                  )
-                : l10n._gedCopy(
-                    'Choose a practice set',
-                    'လေ့ကျင့်ရန် အစုရွေးပါ',
-                  ),
+            l10n._gedCopy('No questions available', 'မေးခွန်း မရှိသေးပါ'),
           ),
-          children: [
-            Padding(
-              padding: const EdgeInsets.symmetric(horizontal: 24),
-              child: Text(
-                options.any((option) => !option.review)
-                    ? l10n._gedCopy(
-                        'New questions use your history on this device.',
-                        'ဤစက်ပေါ်ရှိ မှတ်တမ်းအရ မတွေ့ရသေးသော မေးခွန်းများ။',
-                      )
-                    : l10n._gedCopy(
-                        'No new set is available here. Finish any open sets or choose another topic.',
-                        'မေးခွန်းအသစ်အစု မရှိသေးပါ။ လက်ရှိအစုကို ပြီးအောင်ဖြေပါ သို့မဟုတ် အခြားခေါင်းစဉ် ရွေးပါ။',
-                      ),
-              ),
+          content: Text(
+            l10n._gedCopy(
+              'Finish an open session or try another topic.',
+              'လက်ရှိအစုကို ပြီးအောင်ဖြေပါ သို့မဟုတ် အခြားခေါင်းစဉ် ရွေးပါ။',
             ),
-            const SizedBox(height: AppSpacing.md),
-            if (options.isEmpty)
-              Padding(
-                padding: const EdgeInsets.symmetric(horizontal: AppSpacing.xxl),
-                child: FilledButton(
-                  onPressed: () {
-                    Navigator.pop(context);
-                    setState(() => _tab = _GedTab.study);
-                  },
-                  child: Text(l10n._gedCopy('Go to Study', 'လေ့လာရန် သွားမည်')),
-                ),
-              ),
-            for (final (i, option) in options.indexed)
-              ListTile(
-                contentPadding: const EdgeInsets.symmetric(
-                  horizontal: AppSpacing.xxl,
-                ),
-                onTap: () => Navigator.pop(context, i),
-                trailing: const Icon(Icons.chevron_right),
-                title: Text(
-                  option.review
-                      ? l10n._gedCopy(
-                          'Review familiar questions · ${option.questions.length}',
-                          'တွေ့ဖူးသော မေးခွန်းများ · ${option.questions.length}',
-                        )
-                      : l10n._gedCopy(
-                          'New questions · ${option.questions.length}',
-                          'မေးခွန်းအသစ် · ${option.questions.length}',
-                        ),
-                ),
-              ),
+          ),
+          actions: [
             TextButton(
-              onPressed: () => Navigator.pop(context),
-              child: Text(MaterialLocalizations.of(context).cancelButtonLabel),
+              onPressed: () => Navigator.pop(dialog),
+              child: Text(MaterialLocalizations.of(dialog).cancelButtonLabel),
+            ),
+            FilledButton(
+              onPressed: () => Navigator.pop(dialog, true),
+              child: Text(l10n._gedCopy('Go to Study', 'လေ့လာရန် သွားမည်')),
             ),
           ],
         ),
       );
-      if (!mounted || choice == null) return;
-      final chosen = options[choice];
-      questions = chosen.questions;
-      attempt = _PracticeAttempt(review: chosen.review);
+      if (study == true && mounted && source.mounted) {
+        if (fromTopic != null) Navigator.pop(fromTopic);
+        setState(() => _tab = _GedTab.study);
+      }
+      return;
     }
-    final session = _PracticeSession.practice(
-      title: attempt.review
-          ? '${topic ?? set.subject.shortTitle} review'
-          : topic ?? '${set.subject.shortTitle} practice',
-      questions: questions,
-      subject: set.subject,
-      topic: topic,
+    await _openSession(
+      _PracticeSession.practice(
+        title: topic ?? '${set.subject.shortTitle} practice',
+        questions: questions,
+        subject: set.subject,
+        topic: topic,
+        nextGroup: nextGroup,
+        trackTime:
+            topic == null &&
+            set.availableQuestions.map((q) => q.topic).toSet().length > 1,
+      ),
+      attempt,
+      saved: resume ? saved : null,
+      runKey: key,
+      fromTopic: fromTopic,
+      origin: source,
     );
-    await _openSession(session, attempt, runKey: key);
   }
 
   Future<bool?> _openSession(
     _PracticeSession session,
     _PracticeAttempt attempt, {
+    GedSavedRun? saved,
+    BuildContext? origin,
     String? runKey,
+    BuildContext? fromTopic,
   }) async {
     if (_opening || session.questions.isEmpty) return null;
+    if (!_canOpen(session)) return null;
     _opening = true;
     try {
-      if (!await _requireConnection(context) || !mounted) return null;
+      final source = origin ?? fromTopic ?? context;
+      if (!await _requireConnection(source) ||
+          !mounted ||
+          !source.mounted ||
+          !_canOpen(session) ||
+          (fromTopic != null && ModalRoute.of(source)?.isCurrent != true)) {
+        return null;
+      }
+      final loaded = await _onlineQuestions(source, session.questions);
+      if (!mounted || !source.mounted || loaded == null || !_canOpen(session)) {
+        return null;
+      }
+      if (!identical(loaded, session.questions)) {
+        session.questions.setAll(0, loaded);
+        if (session.diagnostic case final items?) {
+          for (final (i, item) in items.indexed) {
+            items[i] = GedDiagnosticItem(
+              subject: item.subject,
+              question: loaded[i] as GedChoiceQuestion,
+            );
+          }
+        }
+      }
+      if (saved != null) attempt.restore(saved, session.questions);
     } finally {
       _opening = false;
     }
@@ -607,39 +690,53 @@ class _GedHomePageState extends State<GedHomePage> {
               ? null
               : {
                   ..._progress.runs,
-                  runKey: attempt.snapshot(session.questions),
+                  runKey: attempt.snapshot(
+                    session.questions,
+                    indexed: session.continuous,
+                  ),
                 },
         ),
       );
     }
 
     checkpoint();
-    final completion = await Navigator.of(context).push<_PracticeCompletion>(
-      MaterialPageRoute<_PracticeCompletion>(
-        builder: (_) => _PracticeScreen(
-          session: session,
-          attempt: attempt,
-          onCheckpoint: checkpoint,
-          onSkillCheck: _startUnitRateCheck,
-        ),
+    final route = MaterialPageRoute<_PracticeCompletion>(
+      builder: (_) => _PracticeScreen(
+        session: session,
+        attempt: attempt,
+        onCheckpoint: checkpoint,
+        onSkillCheck: _startUnitRateCheck,
       ),
     );
+    final navigator = Navigator.of(context);
+    final completion = await (fromTopic == null
+        ? navigator.push(route)
+        : navigator.pushReplacement<_PracticeCompletion, void>(route));
     final finished = completion == null ? null : true;
     if (!mounted) return finished;
-    if (finished != true && runKey != null) checkpoint();
+    if (finished != true) {
+      if (runKey != null) checkpoint();
+      if (!session.continuous) return null;
+    }
 
     final completedDiagnostic = finished == true && session.diagnostic != null;
     final responses = <String, String>{};
-    var correct = 0;
+    final outcomes = {..._progress.outcomes};
+    final correctIds = <String>{};
     for (final (index, question) in session.questions.indexed) {
+      if (session.continuous && index == attempt.position && !attempt.checked) {
+        continue;
+      }
       final response = attempt.answerFor(index, question);
       if (response == null) continue;
-      if (response != _progress.responses[question.id]) {
+      if (response !=
+          (responses[question.id] ?? _progress.responses[question.id])) {
         responses[question.id] = response;
       }
+      outcomes[question.id] = question.solution.assess(response);
       if (completedDiagnostic &&
-          question.solution.assess(response) == GedAnswerOutcome.correct) {
-        correct++;
+          outcomes[question.id] == GedAnswerOutcome.correct) {
+        correctIds.add(question.id);
       }
     }
     final report = completion?.report;
@@ -651,9 +748,20 @@ class _GedHomePageState extends State<GedHomePage> {
               : null,
           answered: {..._progress.answered, ...responses.keys},
           responses: {..._progress.responses, ...responses},
+          outcomes: outcomes,
+          exposed: completedDiagnostic
+              ? {..._progress.exposed, _diagnosticMarker}
+              : null,
+          diagnosticResult: completedDiagnostic
+              ? attempt.snapshot(
+                  session.questions,
+                  indexed: false,
+                  correctIds: correctIds,
+                )
+              : null,
           diagnosticOffered: completedDiagnostic ? true : null,
           diagnosticCompleted: completedDiagnostic ? true : null,
-          diagnosticCorrect: completedDiagnostic ? correct : null,
+          diagnosticCorrect: completedDiagnostic ? correctIds.length : null,
           diagnosticTotal: completedDiagnostic
               ? session.questions.length
               : null,
@@ -664,7 +772,11 @@ class _GedHomePageState extends State<GedHomePage> {
     return finished;
   }
 
-  void _retryQuestion(GedSet set, GedQuestion question) {
+  void _retryQuestion(
+    GedSet set,
+    GedQuestion question, {
+    BuildContext? origin,
+  }) {
     unawaited(
       _openSession(
         _PracticeSession(
@@ -673,6 +785,7 @@ class _GedHomePageState extends State<GedHomePage> {
           subject: set.subject,
         ),
         _PracticeAttempt(),
+        origin: origin,
       ),
     );
   }
@@ -760,7 +873,9 @@ class _GedHomePageState extends State<GedHomePage> {
         subject: math.subject,
         topic: _unitRatesTitle(l10n),
       ),
-      resume ? _PracticeAttempt.restore(saved, questions) : _PracticeAttempt(),
+      _PracticeAttempt(),
+      saved: resume ? saved : null,
+      origin: source,
       runKey: _unitRateRunKey,
     );
   }
@@ -769,21 +884,19 @@ class _GedHomePageState extends State<GedHomePage> {
 
   _TestOption _testOption(GedSet set) {
     final key = _testKey(set);
-    final saved = _progress.runs[key];
+    final byId = {for (final q in set.availableQuestions) q.id: q};
+    final saved = _progress.runs[key]?.retainAvailable(byId.keys.toSet());
     if (saved != null) {
-      final byId = {for (final q in set.availableQuestions) q.id: q};
-      if (saved.ids.every(byId.containsKey)) {
-        return (
-          set: set,
-          questions: [for (final id in saved.ids) byId[id]!],
-          saved: saved,
-          review: saved.review,
-        );
-      }
+      return (
+        set: set,
+        questions: [for (final id in saved.ids) byId[id]!],
+        saved: saved,
+        review: saved.review,
+      );
     }
     final assigned = {
       for (final entry in _progress.runs.entries)
-        if (entry.key != key) ...entry.value.ids,
+        if (entry.key != key) ...entry.value.assignedIds,
     };
     List<GedQuestion> select(bool review) => selectGedSet(
       set,
@@ -900,9 +1013,8 @@ class _GedHomePageState extends State<GedHomePage> {
         subject: set.subject,
         timeLimit: gedSetDuration(questions),
       ),
-      saved == null
-          ? _PracticeAttempt(review: review)
-          : _PracticeAttempt.restore(saved, questions),
+      _PracticeAttempt(review: review),
+      saved: saved,
       runKey: _testKey(set),
     );
   }
@@ -910,30 +1022,33 @@ class _GedHomePageState extends State<GedHomePage> {
   void _openStudyPlan(List<GedSet> sets) {
     Navigator.of(context).push<void>(
       MaterialPageRoute(
-        builder: (_) => _StudyPlanPage(
-          progress: _progress,
-          sets: sets,
-          onExamDateChanged: (date) =>
-              _save(_progress.copyWith(examDate: date)),
-          onSkillCheck: _startUnitRateCheck,
-          onFocus: (focus) {
-            if (focus.retry case final question?) {
-              _retryQuestion(focus.set, question);
-            } else {
-              _startPractice(focus.set, focus.topic);
-            }
-          },
-          onGoalScoreChanged: (score) =>
-              _save(_progress.copyWith(goalScore: score)),
-          onOfficialScoresChanged: (scores) =>
-              _save(_progress.copyWith(officialScores: scores)),
+        builder: (_) => ValueListenableBuilder(
+          valueListenable: _currentProgress,
+          builder: (plan, progress, _) => _StudyPlanPage(
+            progress: progress,
+            sets: sets,
+            onExamDateChanged: (date) =>
+                _save(_progress.copyWith(examDate: date)),
+            onSkillCheck: _startUnitRateCheck,
+            onFocus: (focus) {
+              if (focus.retry case final question?) {
+                _retryQuestion(focus.set, question, origin: plan);
+              } else {
+                _startPractice(focus.set, focus.topic, fromPlan: plan);
+              }
+            },
+            onGoalScoreChanged: (score) =>
+                _save(_progress.copyWith(goalScore: score)),
+            onOfficialScoresChanged: (scores) =>
+                _save(_progress.copyWith(officialScores: scores)),
+          ),
         ),
       ),
     );
   }
 
   Widget _buildPractice(_GedContent content) {
-    final diagnostic = _diagnosticFor(content);
+    final result = _progress.diagnosticResult;
     return _GedPracticePage(
       subject: _practiceSubject,
       onSubject: (value) => setState(() => _practiceSubject = value),
@@ -942,9 +1057,37 @@ class _GedHomePageState extends State<GedHomePage> {
       onPractice: _startPractice,
       onRetryQuestion: _retryQuestion,
       onSkillCheck: _startUnitRateCheck,
-      onDiagnostic: diagnostic.isEmpty
+      onReviewDiagnostic:
+          result == null || !result.ids.every(content.scored.containsKey)
           ? null
-          : () => _startDiagnostic(diagnostic),
+          : () async {
+              if (!_isPro) return;
+              final refs = [for (final id in result.ids) content.scored[id]!];
+              final questions = await _onlineQuestions(context, [
+                for (final item in refs) item.question,
+              ]);
+              if (!mounted || !_isPro || questions == null) return;
+              final items = [
+                for (final (i, item) in refs.indexed)
+                  GedDiagnosticItem(
+                    subject: item.subject,
+                    question: questions[i] as GedChoiceQuestion,
+                  ),
+              ];
+              Navigator.of(context).push<void>(
+                MaterialPageRoute(
+                  builder: (_) => _SessionSummary(
+                    session: _PracticeSession(
+                      title: 'GED diagnostic',
+                      questions: questions,
+                      diagnostic: items,
+                    ),
+                    attempt: _PracticeAttempt()..restore(result, questions),
+                    originalCorrect: _progress.diagnosticCorrect,
+                  ),
+                ),
+              );
+            },
       onFullTest: () => _pickFullTest(content.sets),
       onRetrySave: _saveFailed ? () => _save(_progress) : null,
     );
@@ -969,7 +1112,6 @@ class _GedHomePageState extends State<GedHomePage> {
       progress: _progress,
       email: widget.email,
       displayName: widget.displayName,
-      signedIn: widget.accountId != null,
       onExamDateChanged: (date) => _save(_progress.copyWith(examDate: date)),
       onRetrySave: _saveFailed ? () => _save(_progress) : null,
       onRemindersChanged: _changingReminders ? null : _changeReminders,
@@ -981,93 +1123,121 @@ class _GedHomePageState extends State<GedHomePage> {
   };
 
   @override
-  Widget build(BuildContext context) => FutureBuilder(
-    future: _catalog,
-    builder: (context, snapshot) {
-      if (snapshot.connectionState != ConnectionState.done) {
-        return const Scaffold(body: IosStateView.loading());
+  Widget build(BuildContext context) {
+    final access = ref.watch(effectiveEntitlementProvider);
+    final isPro = access.isPro;
+    ref.listen(_gedProProvider, (old, pro) {
+      if (old == true && !pro) {
+        Navigator.of(
+          context,
+        ).popUntil((route) => route.isFirst || route is SettingsRoute);
       }
-      final l10n = AppLocalizations.of(context);
-      if (snapshot.hasError || snapshot.data!.sets.isEmpty) {
-        return Scaffold(
-          appBar: AppBar(
-            title: const Text('GED Prep'),
-            actions: [
-              IconButton(
-                tooltip: l10n.preferencesHeader,
-                icon: const Icon(CupertinoIcons.gear),
-                onPressed: () => Navigator.of(context).push<void>(
-                  MaterialPageRoute(
-                    builder: (_) =>
-                        const SettingsScreen(showSubscription: false),
+      if (old == false && pro && _catalogUnavailable) {
+        _retryLoad();
+      }
+    });
+    return FutureBuilder(
+      future: _catalog,
+      builder: (context, snapshot) {
+        if (snapshot.connectionState != ConnectionState.done) {
+          return const Scaffold(body: IosStateView.loading());
+        }
+        final l10n = AppLocalizations.of(context);
+        final catalogFailed = snapshot.hasError || snapshot.data!.sets.isEmpty;
+        if (!catalogFailed && access.isLoading) {
+          return const Scaffold(body: IosStateView.loading());
+        }
+        if (catalogFailed || !access.subscriptionStatusKnown) {
+          return Scaffold(
+            appBar: AppBar(
+              title: const Text(AppConfig.gedAppName),
+              actions: [
+                IconButton(
+                  tooltip: l10n.preferencesHeader,
+                  icon: const Icon(CupertinoIcons.gear),
+                  onPressed: () =>
+                      Navigator.of(context).push<void>(SettingsRoute()),
+                ),
+              ],
+            ),
+            body: Center(
+              child: SingleChildScrollView(
+                padding: const EdgeInsets.all(AppSpacing.lg),
+                child: SurfaceCard(
+                  child: Column(
+                    mainAxisSize: MainAxisSize.min,
+                    children: [
+                      Text(
+                        !catalogFailed
+                            ? l10n.subscriptionUnknown
+                            : snapshot.hasError
+                            ? l10n._gedCopy(
+                                'Could not load GED practice. Check your connection.',
+                                'အင်တာနက်ချိတ်ဆက်မှုကို စစ်ဆေးပါ။',
+                              )
+                            : l10n._gedCopy(
+                                'No questions are available yet.',
+                                'မေးခွန်းများ မရရှိနိုင်သေးပါ။',
+                              ),
+                      ),
+                      TextButton(
+                        onPressed: () {
+                          if (catalogFailed) _retryLoad();
+                          if (!access.subscriptionStatusKnown &&
+                              !access.isLoading) {
+                            ref.invalidate(entitlementProvider);
+                          }
+                        },
+                        child: Text(l10n._gedCopy('Try again', 'ထပ်စမ်းပါ')),
+                      ),
+                    ],
                   ),
                 ),
               ),
-            ],
-          ),
-          body: Center(
-            child: SingleChildScrollView(
-              padding: const EdgeInsets.all(AppSpacing.lg),
-              child: SurfaceCard(
-                child: Column(
-                  mainAxisSize: MainAxisSize.min,
-                  children: [
-                    Text(
-                      snapshot.hasError
-                          ? l10n._gedCopy(
-                              'Could not load GED practice. Check your connection.',
-                              'အင်တာနက်ချိတ်ဆက်မှုကို စစ်ဆေးပါ။',
-                            )
-                          : l10n._gedCopy(
-                              'No questions are available yet.',
-                              'မေးခွန်းများ မရရှိနိုင်သေးပါ။',
-                            ),
-                    ),
-                    TextButton(
-                      onPressed: () => setState(() {
-                        _catalog = _load();
-                      }),
-                      child: Text(l10n._gedCopy('Try again', 'ထပ်စမ်းပါ')),
-                    ),
-                  ],
-                ),
-              ),
+            ),
+          );
+        }
+        final content = snapshot.data!;
+        if (!isPro) {
+          return _GedAccessPage(
+            progress: _progress,
+            items: _diagnosticFor(content),
+            onStart: _startDiagnostic,
+            onRetrySave: _saveFailed ? () => _save(_progress) : null,
+          );
+        }
+        return PopScope(
+          canPop: _tab == _GedTab.practice && _practiceSubject == null,
+          onPopInvokedWithResult: (didPop, _) {
+            if (didPop) return;
+            setState(() {
+              if (_tab == _GedTab.practice) _practiceSubject = null;
+              _tab = _GedTab.practice;
+            });
+          },
+          child: Scaffold(
+            body: IndexedStack(
+              index: _tabs.indexOf(_tab),
+              children: [for (final tab in _tabs) _buildTab(tab, content)],
+            ),
+            bottomNavigationBar: HomeDock(
+              tabs: [
+                for (final tab in _tabs)
+                  (tab: tab.dockTab, label: tab.label(l10n)),
+              ],
+              selectedIndex: _tabs.indexOf(_tab),
+              onSelected: (index) => setState(() {
+                if (_tab == _GedTab.practice && _tabs[index] == _tab) {
+                  _practiceSubject = null;
+                }
+                _tab = _tabs[index];
+              }),
             ),
           ),
         );
-      }
-      final content = snapshot.data!;
-      return PopScope(
-        canPop: _tab == _GedTab.practice && _practiceSubject == null,
-        onPopInvokedWithResult: (didPop, _) {
-          if (didPop) return;
-          setState(() {
-            if (_tab == _GedTab.practice) _practiceSubject = null;
-            _tab = _GedTab.practice;
-          });
-        },
-        child: Scaffold(
-          body: IndexedStack(
-            index: _tabs.indexOf(_tab),
-            children: [for (final tab in _tabs) _buildTab(tab, content)],
-          ),
-          bottomNavigationBar: HomeDock(
-            tabs: [
-              for (final tab in _tabs)
-                (tab: tab.dockTab, label: tab.label(l10n)),
-            ],
-            selectedIndex: _tabs.indexOf(_tab),
-            onSelected: (index) => setState(() {
-              if (_tab == _GedTab.practice && _tabs[index] == _tab) {
-                _practiceSubject = null;
-              }
-              _tab = _tabs[index];
-            }),
-          ),
-        ),
-      );
-    },
-  );
+      },
+    );
+  }
 }
 
 class _PageWidth extends StatelessWidget {
@@ -1084,6 +1254,36 @@ class _PageWidth extends StatelessWidget {
       child: SizedBox(width: double.infinity, child: child),
     ),
   );
+}
+
+Future<List<GedQuestion>?> _onlineQuestions(
+  BuildContext context,
+  List<GedQuestion> selected,
+) async {
+  if (!selected.any((q) => q.needsContent)) return selected;
+  final source = ProviderScope.containerOf(
+    context,
+    listen: false,
+  ).read(gedSourceProvider);
+  final route = ModalRoute.of(context);
+  try {
+    final loaded = await source.resolve(selected);
+    return context.mounted && route?.isCurrent == true ? loaded : null;
+  } on Exception {
+    if (context.mounted && route?.isCurrent == true) {
+      ScaffoldMessenger.of(context).showSnackBar(
+        SnackBar(
+          content: Text(
+            AppLocalizations.of(context)._gedCopy(
+              'Could not open these questions. Please try again.',
+              'မေးခွန်းများ ဖွင့်၍မရပါ။ ထပ်စမ်းပါ။',
+            ),
+          ),
+        ),
+      );
+    }
+    return null;
+  }
 }
 
 Future<bool> _requireConnection(BuildContext context) async {

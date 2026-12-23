@@ -1,0 +1,24 @@
+00:00 +0: loading /tmp/ged-percent-flutter.Dsv1tX/test/ged_pilot_phone_test.dart
+00:00 +0: DP1 at 320 logical pixels
+DP1 production practice path passed (choice)
+00:01 +1: DP2 at 320 logical pixels
+DP2 scoring "7" → correct
+DP2 scoring "7 grams" → correct
+DP2 scoring "7.0" → correct
+DP2 scoring "8" → incorrect
+DP2 production practice path passed (short)
+00:02 +2: DP3 at 320 logical pixels
+DP3 full passage bounds Size(179.5, 104.0)
+DP3 production practice path passed (choice)
+00:02 +3: DP4 at 320 logical pixels
+DP4 scoring "3" → correct
+DP4 scoring "3 days" → correct
+DP4 scoring "3.0" → correct
+DP4 scoring "4" → incorrect
+DP4 full passage bounds Size(141.3, 130.0)
+DP4 production practice path passed (short)
+00:03 +4: DP5 at 320 logical pixels
+DP5 production practice path passed (choice)
+00:03 +5: DP6 at 320 logical pixels
+DP6 production practice path passed (choice)
+00:03 +6: All tests passed!

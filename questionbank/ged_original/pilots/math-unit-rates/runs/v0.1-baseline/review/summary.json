@@ -1,0 +1,14 @@
+{
+  "batch": "v0.1-baseline",
+  "slots": 12,
+  "acceptances": 10,
+  "criticalFailures": 0,
+  "pairVerdicts": {
+    "weaker": 3,
+    "stronger": 2,
+    "unmatched": 7
+  },
+  "failureCauses": {
+    "diagnostic-options": 2
+  }
+}

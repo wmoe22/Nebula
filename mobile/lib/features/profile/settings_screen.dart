@@ -12,6 +12,14 @@ import '../../core/widgets/ios_feedback.dart';
 import '../auth/auth_controller.dart';
 import '../entitlements/entitlement_repository.dart';
 import 'account_deletion.dart';
+import 'subscription_screen.dart';
+
+// Account management remains available when a subscription ends.
+class SettingsRoute extends MaterialPageRoute<void> {
+  SettingsRoute() : super(builder: (_) => const SettingsScreen());
+  SettingsRoute.subscription()
+    : super(builder: (_) => const SubscriptionScreen());
+}
 
 class SettingsScreen extends ConsumerStatefulWidget {
   const SettingsScreen({super.key, this.showSubscription = true});
@@ -82,31 +90,8 @@ class _SettingsScreenState extends ConsumerState<SettingsScreen> {
     );
   }
 
-  Future<void> _manageSubscription() {
-    final l10n = AppLocalizations.of(context);
-    return showIosSheet<void>(
-      context,
-      title: l10n.manageSubscription,
-      builder: (sheetContext) => Padding(
-        padding: const EdgeInsets.fromLTRB(20, 8, 20, 24),
-        child: IosGroupedSection(
-          children: [
-            IosGroupedRow(
-              title: const Text('App Store'),
-              onTap: () => _openLink(
-                Uri.https('apps.apple.com', '/account/subscriptions'),
-              ),
-            ),
-            IosGroupedRow(
-              title: const Text('Google Play'),
-              onTap: () => _openLink(
-                Uri.https('play.google.com', '/store/account/subscriptions'),
-              ),
-            ),
-          ],
-        ),
-      ),
-    );
+  void _manageSubscription() {
+    Navigator.of(context).push<void>(SettingsRoute.subscription());
   }
 
   Future<void> _confirmAccountAction({required bool delete}) async {
@@ -169,7 +154,7 @@ class _SettingsScreenState extends ConsumerState<SettingsScreen> {
     final auth = ref.watch(authControllerProvider);
     final themeMode = ref.watch(themeModeProvider);
     final entitlement = widget.showSubscription
-        ? ref.watch(entitlementProvider)
+        ? ref.watch(effectiveEntitlementProvider)
         : null;
 
     return PopScope(
@@ -193,10 +178,9 @@ class _SettingsScreenState extends ConsumerState<SettingsScreen> {
                       header: l10n.appearanceLabel,
                       children: [
                         IosGroupedRow(
-                          leading: Icon(
+                          leading: AccentIcon(
                             CupertinoIcons.circle_lefthalf_fill,
-                            color: colors.primary,
-                            size: 20,
+                            color: NebulaTheme.accents(context).violet,
                           ),
                           title: Text(l10n.themeLabel),
                           trailing: Text(
@@ -219,10 +203,9 @@ class _SettingsScreenState extends ConsumerState<SettingsScreen> {
                       children: [
                         if (auth.email case final String email)
                           IosGroupedRow(
-                            leading: Icon(
+                            leading: AccentIcon(
                               CupertinoIcons.envelope,
-                              color: colors.primary,
-                              size: 20,
+                              color: NebulaTheme.accents(context).teal,
                             ),
                             title: Text(l10n.emailLabel),
                             subtitle: Text(email),
@@ -297,10 +280,9 @@ class _SettingsScreenState extends ConsumerState<SettingsScreen> {
                         header: l10n.subscriptionHeader,
                         children: [
                           IosGroupedRow(
-                            leading: Icon(
+                            leading: AccentIcon(
                               CupertinoIcons.creditcard,
-                              color: colors.primary,
-                              size: 20,
+                              color: NebulaTheme.accents(context).amber,
                             ),
                             title: Text(l10n.subscriptionStatus),
                             subtitle: Text(switch (entitlement) {

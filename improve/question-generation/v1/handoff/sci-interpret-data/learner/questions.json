@@ -1,0 +1,71 @@
+[
+  {
+    "label": "Q001",
+    "prompt": "How many degrees Celsius lower was the reading at minute 12 than at minute 4? Round to the nearest tenth. Enter only the number.",
+    "format": "short",
+    "passage": "A temperature probe records readings inside a freezer after the door closes.\n\nMinute 4: −2.46 °C.\nMinute 8: −4.57 °C.\nMinute 12: −6.12 °C.",
+    "choices": []
+  },
+  {
+    "label": "Q002",
+    "prompt": "Which statement correctly compares the trays across all three readings?",
+    "format": "choice",
+    "passage": "A student monitors the mass of water in two shallow trays.\n\nMinute 5: Tray P has 26 g. Tray Q has 22 g.\nMinute 10: Tray P has 19 g. Tray Q has 19 g.\nMinute 15: Tray P has 12 g. Tray Q has 15 g.",
+    "choices": [
+      "Tray P had less water at minute 5, the same amount at minute 10, and more at minute 15.",
+      "Tray P had more water at minute 5, the same amount at minute 10, and the same amount at minute 15.",
+      "Tray P had more water at minute 5, more water at minute 10, and less at minute 15.",
+      "Tray P had more water at minute 5, the same amount at minute 10, and less at minute 15."
+    ]
+  },
+  {
+    "label": "Q003",
+    "prompt": "What was the light meter reading, in lux, at 30 centimeters? Enter only the number.",
+    "format": "short",
+    "passage": "Students place a light meter at different distances from a lamp. The readings are in lux.\n\nDistance 15 cm: 840 lux.\nDistance 30 cm: 360 lux.\nDistance 45 cm: 160 lux.",
+    "choices": []
+  },
+  {
+    "label": "Q004",
+    "prompt": "Which recommendation is supported by both the graph and the force limits?",
+    "format": "choice",
+    "passage": "The graph shows the force students measured to keep a loaded tray moving at a steady speed with each of two slider materials. For a demonstration, the students can choose the slider material separately for each load. A material can be used when its measured pulling force is at or below the limit for that load.\n\nPulling force limits:\n1 kg load: 16 N.\n2 kg load: 18 N.\n3 kg load: 25 N.\n4 kg load: 27 N.",
+    "choices": [
+      "Either material works at 1 kg. Only A works at 2 and 3 kg, and only B works at 4 kg.",
+      "Either material works at 1 and 3 kg. Only B works at 2 kg, and only A works at 4 kg.",
+      "Either material works at 1 and 3 kg. Only A works at 2 kg, and only B works at 4 kg.",
+      "Either material works at 1 and 3 kg. Only A works at 2 kg, and only B works at 4 kg and heavier loads."
+    ],
+    "figure": {
+      "file": "Q004.png",
+      "description": "Line chart titled Force needed to pull a tray. The horizontal axis shows load in kilograms at 1, 2, 3, and 4. The vertical axis shows force in newtons from 0 to 30, labeled every 5 newtons. Material A is a solid line with circles. Its force at loads of 1, 2, 3, and 4 kilograms is 10, 15, 20, and 30 newtons, respectively. Material B is a dashed line with squares. Its force at the same four loads is 15, 20, 25, and 25 newtons, respectively."
+    }
+  },
+  {
+    "label": "Q005",
+    "prompt": "Which conclusion is supported by the measurements?",
+    "format": "choice",
+    "passage": "On one afternoon, a class measures the temperature of two spots on the same courtyard walkway, one sunny and one shaded. Both spots are brick.\n\nNoon: Sunny spot 35 °C. Shaded spot 27 °C.\n2 p.m.: Sunny spot 39 °C. Shaded spot 29 °C.\n4 p.m.: Sunny spot 32 °C. Shaded spot 28 °C.",
+    "choices": [
+      "The sunny spot was warmer at all three readings, with the largest measured difference at 2 p.m.",
+      "The sunny spot was warmer at all three readings, with the largest measured difference at noon.",
+      "The sunny spot was warmer at all three readings, so it will be warmer at the same times on other days.",
+      "The sunny spot was warmer at all three readings, so sunlight alone accounts for the temperature differences."
+    ]
+  },
+  {
+    "label": "Q006",
+    "prompt": "Students weighed one dry sample from each bin. Which measurement correctly reports the mass of the sample from bin B?",
+    "format": "choice",
+    "choices": [
+      "30 grams",
+      "45 grams",
+      "45 kilograms",
+      "50 grams"
+    ],
+    "figure": {
+      "file": "Q006.png",
+      "description": "Bar chart titled Dry sample mass. The horizontal axis shows sample bins A, B, and C. The vertical axis shows mass in grams from 0 to 50, with labels every 10 grams. The sample from bin A has a mass of 30 grams. The sample from bin B has a mass of 45 grams. The sample from bin C has a mass of 20 grams."
+    }
+  }
+]

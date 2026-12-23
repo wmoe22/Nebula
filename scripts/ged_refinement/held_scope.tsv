@@ -1,0 +1,58 @@
+id	format	context	group_check	regions
+language-row-1870	abcd	passage_cartoon	range	82:524:730 83:60:577
+language-row-2089	abcd	passage	range	92:425:730 93:60:514
+language-row-3126	rewrite	directions	none	133:357:406
+language-row-3506	rewrite	directions	none	148:340:370
+language-row-4058	rewrite	directions_chart_pointer	none	170:510:586
+language-row-4239	dropdown_abcd	passage	range	176:562:730 177:60:522
+language-row-4775	thesis	writing_prompt	unlinked	200:629:730 201:60:730 202:60:272
+language-row-4809	idea_map	writing_prompt	unlinked	200:629:730 201:60:730 202:60:272
+language-row-5331	revision	directions	none	227:328:532
+language-row-6482	dropdown_abcd	passage	range	271:168:512
+language-row-6540	dropdown_abcd	passage	range	272:535:730 273:60:310
+language-row-6768	dropdown_abcd	passage	unlinked	282:145:419
+math-row-1924	numeric	directions	none	71:561:600
+math-row-2384	abcd	bolt_diagram_inline	none	88:126:156
+math-row-4939	fraction	self	outside	-
+math-row-6461	numeric	directions	none	225:291:340
+math-row-7017	abcd	self	outside	-
+math-row-7650	numeric	directions	none	265:494:524
+math-row-7939	numeric	directions	none	273:571:602
+math-row-8610	abcd	self	none	-
+math-row-8683	fill_blank	directions	none	298:675:720
+math-row-9590	numeric	directions	none	330:176:211
+math-row-10292	expression	directions	none	351:349:377
+math-row-10453	abcd	directions	none	355:444:475
+math-row-12004	abcd	self	outside	-
+math-row-12167	coordinate	grid_inline	outside	-
+math-row-14049	abcd	pyramid	range	485:503:540 486:60:489
+science-row-218	abcd	passage	range	10:461:730 11:60:154
+science-row-809	abcd	formula	range	35:501:673
+science-row-877	match_table	response_table	outside	39:60:460
+science-row-985	percentage	directions	directions	43:70:120
+science-row-1805	dropdown_3	tooth_diagram	range	80:630:662 81:60:310
+science-row-2994	abcd	graph_page_pointer	range	132:609:730 133:60:289
+science-row-3096	abcd	circuit	range	137:124:455
+social-row-1024	abcd	graph	range	39:115:384
+social-row-1449	dropdown_3	chart	range	58:124:400
+social-row-1521	abcd	graph_inline_page_pointer	outside	-
+social-row-3572	dropdown_4	page_pointer	range	148:466:497
+social-row-3704	rank	chart_and_response_grid	range	154:264:514 155:60:221
+social-row-3797	dropdown_3	timeline	range	157:294:553
+social-row-3917	abcd	map	range	161:168:372
+pretest-row-362	dropdown_abcd	passage	range	19:195:692
+pretest-row-557	abcd	directions	outside	28:211:259
+pretest-row-1588	abcd	table	range	69:332:598
+pretest-row-1769	abcd	passage	range	77:311:564
+tests-row-184	abcd	passage	range	2:420:730 3:60:730 4:60:356
+tests-row-384	dropdown_abcd	passage	range	10:186:518
+tests-row-632	abcd	passage	directions	16:70:730 17:60:560
+tests-row-799	abcd	passage	range	19:686:730 20:60:730 21:60:605
+tests-row-1393	abcd	directions_formula_pointer	directions	35:669:730 36:60:119
+tests-row-2068	number_line	number_line_inline_formula_pointer	directions	37:585:668
+tests-row-2674	abcd	map	range	65:411:450 66:60:529
+tests-row-2712	abcd	cartoon	range	67:219:580
+tests-row-3024	abcd	passage_graph	range	73:270:730 74:60:485
+tests-row-3412	numeric	table_inline	outside	-
+tests-row-3793	abcd	chart_inline	outside	-
+tests-row-3908	abcd	passage_diagram	range	94:522:620 95:60:432

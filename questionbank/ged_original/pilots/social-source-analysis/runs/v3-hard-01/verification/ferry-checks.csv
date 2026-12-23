@@ -1,0 +1,9 @@
+view,slot,label,expected,selected,matched,rating
+full,sa6a,Q1,A,A,True,medium
+repeat,sa6a,Q1,D,D,True,medium
+none,sa6a,Q1,D,C,False,guess
+labels,sa6a,Q1,B,A,False,guess
+first,sa6a,Q1,D,D,True,lean
+second,sa6a,Q1,C,C,True,guess
+change1,sa6a,Q1,B,B,True,medium
+change2,sa6a,Q1,C,C,True,medium

@@ -1,0 +1,50 @@
+FileSystemException: Cannot open file, path = '/home/wmoe/.dart-tool/dart-flutter-telemetry-session.json' (OS Error: Read-only file system, errno = 30)
+#0      _Link.throwIfError (dart:io/link.dart:358)
+#1      _File.openSync (dart:io/file_impl.dart:572)
+#2      _File.writeAsBytesSync (dart:io/file_impl.dart:744)
+#3      _File.writeAsStringSync (dart:io/file_impl.dart:772)
+#4      ForwardingFile.writeAsStringSync (package:file/src/forwarding/forwarding_file.dart:151)
+#5      writeSessionContents (package:unified_analytics/src/utils.dart:355)
+#6      UserProperty.getSessionId (package:unified_analytics/src/user_property.dart:68)
+#7      UserProperty._toMap (package:unified_analytics/src/user_property.dart:151)
+#8      UserProperty.preparePayload (package:unified_analytics/src/user_property.dart:88)
+#9      generateRequestBody (package:unified_analytics/src/utils.dart:108)
+#10     AnalyticsImpl.send (package:unified_analytics/src/analytics.dart:617)
+#11     DartdevRunner.runCommand (package:dartdev/dartdev.dart:294)
+<asynchronous suspension>
+#12     runDartdev (package:dartdev/dartdev.dart:51)
+<asynchronous suspension>
+#13     main (file:///b/s/w/ir/x/w/sdk/pkg/dartdev/bin/dartdev.dart:13)
+<asynchronous suspension>
+
+
+Building native assets for package:objective_c failed.
+Compilation of hook returned with exit code: 1.
+To reproduce run:
+/tmp/ged-v04-flutter-4ia8ergi/flutter/bin/cache/dart-sdk/bin/dart compile kernel --packages=/tmp/ged-percent-flutter.Dsv1tX/.dart_tool/package_config.json --output=/tmp/ged-percent-flutter.Dsv1tX/.dart_tool/hooks_runner/objective_c/6b4ebf10e7/hook.dill --depfile=/tmp/ged-percent-flutter.Dsv1tX/.dart_tool/hooks_runner/objective_c/6b4ebf10e7/hook.dill.d /tmp/ged-percent-flutter.Dsv1tX/pub-cache/hosted/pub.dev/objective_c-9.5.0/hook/build.dart
+stderr:
+FileSystemException: Cannot open file, path = '/home/wmoe/.dart-tool/dart-flutter-telemetry-session.json' (OS Error: Read-only file system, errno = 30)
+#0      _Link.throwIfError (dart:io/link.dart:358)
+#1      _File.openSync (dart:io/file_impl.dart:572)
+#2      _File.writeAsBytesSync (dart:io/file_impl.dart:744)
+#3      _File.writeAsStringSync (dart:io/file_impl.dart:772)
+#4      ForwardingFile.writeAsStringSync (package:file/src/forwarding/forwarding_file.dart:151)
+#5      writeSessionContents (package:unified_analytics/src/utils.dart:355)
+#6      UserProperty.getSessionId (package:unified_analytics/src/user_property.dart:68)
+#7      UserProperty._toMap (package:unified_analytics/src/user_property.dart:151)
+#8      UserProperty.preparePayload (package:unified_analytics/src/user_property.dart:88)
+#9      generateRequestBody (package:unified_analytics/src/utils.dart:108)
+#10     AnalyticsImpl.send (package:unified_analytics/src/analytics.dart:617)
+#11     DartdevRunner.runCommand (package:dartdev/dartdev.dart:294)
+<asynchronous suspension>
+#12     runDartdev (package:dartdev/dartdev.dart:51)
+<asynchronous suspension>
+#13     main (file:///b/s/w/ir/x/w/sdk/pkg/dartdev/bin/dartdev.dart:13)
+<asynchronous suspension>
+
+
+stdout:
+Compiling /tmp/ged-percent-flutter.Dsv1tX/pub-cache/hosted/pub.dev/objective_c-9.5.0/hook/build.dart to kernel file /tmp/ged-percent-flutter.Dsv1tX/.dart_tool/hooks_runner/objective_c/6b4ebf10e7/hook.dill.
+
+
+Building native assets failed. See the logs for more details.

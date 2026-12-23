@@ -1,0 +1,26 @@
+{
+  "slot": "ID6",
+  "attempt": 1,
+  "author": "Codex GPT-6.2 Sol author (interpret-data pilot)",
+  "model": "GPT-6.2 Sol",
+  "settings": {
+    "modelSelection": "explicit dispatch override",
+    "reasoningEffort": "medium"
+  },
+  "startedUtc": "2026-12-11T08:57:46Z",
+  "submittedUtc": "2026-12-11T08:58:18Z",
+  "cost": null,
+  "repairCause": "With one fixed limit, the original can be answered from one endpoint and one visible gridline. The revision requires checking each series against a separate set of load-specific limits and keeping recommendations within the range studied.",
+  "provenance": "The force limits are new fictional instructional values. The original chart and complete description are reused unchanged. The isolated repair bundle contains a byte-identical copy of the PNG. For the repair packet, resolve figure.file relative to repairs/bank/media.",
+  "limitsNewtons": {
+    "1 kg": 16,
+    "2 kg": 18,
+    "3 kg": 25,
+    "4 kg": 27
+  },
+  "distractors": {
+    "A": "Excludes Material B at 3 kg because its measurement equals the inclusive cap.",
+    "B": "Swaps the series labels for the only-material cases.",
+    "D": "Extrapolates the valid 4 kg choice to unmeasured loads with no supplied force limits."
+  }
+}

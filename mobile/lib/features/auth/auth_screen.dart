@@ -25,6 +25,7 @@ class AuthScreen extends ConsumerStatefulWidget {
 class _AuthScreenState extends ConsumerState<AuthScreen> {
   final _emailController = TextEditingController();
   final _passwordController = TextEditingController();
+  String? _pendingEmail;
   bool _isSignUp = false;
   bool _passwordVisible = false;
   bool _missingFields = false;
@@ -46,10 +47,12 @@ class _AuthScreenState extends ConsumerState<AuthScreen> {
         _emailController.text.trim().isEmpty ||
         _passwordController.text.isEmpty;
     setState(() {
+      _pendingEmail = null;
       _missingFields = missingFields;
       _passwordReset = false;
     });
     if (missingFields) return;
+    final email = _emailController.text.trim();
     final controller = ref.read(authControllerProvider.notifier);
     if (_isSignUp) {
       await controller.signUpWithEmail(
@@ -61,6 +64,14 @@ class _AuthScreenState extends ConsumerState<AuthScreen> {
         _emailController.text,
         _passwordController.text,
       );
+    }
+    if (!mounted || _emailController.text.trim() != email) return;
+    final feedback = ref.read(authControllerProvider).errorMessage;
+    if (feedback == 'check_email' || feedback == 'email_not_confirmed') {
+      setState(() {
+        _pendingEmail = email;
+        _isSignUp = false;
+      });
     }
   }
 
@@ -75,9 +86,21 @@ class _AuthScreenState extends ConsumerState<AuthScreen> {
     _emailController.text = recoveredEmail;
     _passwordController.clear();
     setState(() {
+      _pendingEmail = null;
       _missingFields = false;
       _passwordReset = true;
       _isSignUp = false;
+    });
+  }
+
+  void _setMode(bool signUp) {
+    ref.read(authControllerProvider.notifier).clearFeedback();
+    setState(() {
+      _isSignUp = signUp;
+      _pendingEmail = null;
+      _missingFields = false;
+      _passwordReset = false;
+      _passwordVisible = false;
     });
   }
 
@@ -95,6 +118,19 @@ class _AuthScreenState extends ConsumerState<AuthScreen> {
         : l10n.authFeedback(auth.errorMessage);
     final informational = _passwordReset || auth.errorMessage == 'check_email';
 
+    final languageButton = CupertinoButton(
+      padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 6),
+      onPressed: () => ref
+          .read((isGed ? gedLocaleProvider : localeProvider).notifier)
+          .toggle(),
+      child: Text(
+        l10n.toggleLanguageLabel,
+        style: TextStyle(
+          color: AppColors.of(context).primary,
+          fontWeight: FontWeight.w700,
+        ),
+      ),
+    );
     return Scaffold(
       body: SafeArea(
         child: SingleChildScrollView(
@@ -102,43 +138,41 @@ class _AuthScreenState extends ConsumerState<AuthScreen> {
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
-              Align(
-                alignment: Alignment.centerRight,
-                child: CupertinoButton(
-                  padding: const EdgeInsets.symmetric(
-                    horizontal: 12,
-                    vertical: 6,
-                  ),
-                  onPressed: () => ref
-                      .read(
-                        (isGed ? gedLocaleProvider : localeProvider).notifier,
-                      )
-                      .toggle(),
+              Align(alignment: Alignment.centerRight, child: languageButton),
+              const SizedBox(height: 16),
+              const Center(child: AppLogo(size: 72)),
+              if (isGed) ...[
+                Text(
+                  AppConfig.gedAppName,
+                  style: AppTypeScale.headline(context),
+                  textAlign: TextAlign.center,
+                ),
+                const SizedBox(height: AppSpacing.xxl),
+                Semantics(
+                  header: true,
                   child: Text(
-                    l10n.toggleLanguageLabel,
-                    style: TextStyle(
-                      color: AppColors.of(context).primary,
-                      fontWeight: FontWeight.w700,
-                    ),
+                    _isSignUp ? l10n.welcome : l10n.welcomeBack,
+                    style: AppTypeScale.pageTitle(context),
+                    textAlign: TextAlign.center,
                   ),
                 ),
-              ),
-              const SizedBox(height: 16),
-              Center(
-                child: isGed
-                    ? const Icon(Icons.menu_book_outlined, size: 48)
-                    : const AppLogo(size: 56),
-              ),
-              const SizedBox(height: 16),
-              Text(
-                isGed ? 'GED Prep' : l10n.appName,
-                style: Theme.of(context).textTheme.titleLarge?.copyWith(
-                  fontWeight: FontWeight.w700,
-                  letterSpacing: -0.3,
-                  color: AppColors.of(context).textPrimary,
+                const SizedBox(height: AppSpacing.sm),
+                Text(
+                  _isSignUp ? l10n.gedSignUpIntro : l10n.gedSignInIntro,
+                  style: AppTypeScale.body(
+                    context,
+                    color: AppColors.of(context).textSecondary,
+                  ),
+                  textAlign: TextAlign.center,
                 ),
-                textAlign: TextAlign.center,
-              ),
+              ] else ...[
+                const SizedBox(height: 16),
+                Text(
+                  l10n.appName,
+                  style: AppTypeScale.pageTitle(context),
+                  textAlign: TextAlign.center,
+                ),
+              ],
               const SizedBox(height: 24),
               if (!AppConfig.hasSupabase) ...[
                 Container(
@@ -168,6 +202,12 @@ class _AuthScreenState extends ConsumerState<AuthScreen> {
                 children: [
                   CupertinoTextField(
                     controller: _emailController,
+                    onChanged: (_) {
+                      if (_pendingEmail != null) {
+                        setState(() => _pendingEmail = null);
+                        ref.read(authControllerProvider.notifier).clearFeedback();
+                      }
+                    },
                     placeholder: l10n.emailLabel,
                     placeholderStyle: AppTypeScale.callout(
                       context,
@@ -250,17 +290,29 @@ class _AuthScreenState extends ConsumerState<AuthScreen> {
                   ),
                 ),
               ],
+              if (_pendingEmail case final String email)
+                TextButton(
+                  onPressed: auth.isSubmitting
+                      ? null
+                      : () => ref
+                            .read(authControllerProvider.notifier)
+                            .resendConfirmation(email),
+                  child: Text(l10n.resendConfirmation, textAlign: TextAlign.center),
+                ),
               const SizedBox(height: 18),
               ElevatedButton(
                 onPressed: auth.isSubmitting || !AppConfig.hasSupabase
                     ? null
                     : _submit,
-                child: Text(_isSignUp ? l10n.signUp : l10n.signIn),
+                child: Text(
+                  _isSignUp ? l10n.signUp : l10n.signIn,
+                  textAlign: TextAlign.center,
+                ),
               ),
               if (!_isSignUp && AppConfig.hasSupabase && !kIsWeb)
                 TextButton(
                   onPressed: auth.isSubmitting ? null : _recoverPassword,
-                  child: Text(l10n.forgotPassword),
+                  child: Text(l10n.forgotPassword, textAlign: TextAlign.center),
                 ),
               if (!isGed) ...[
                 const SizedBox(height: 10),
@@ -277,18 +329,10 @@ class _AuthScreenState extends ConsumerState<AuthScreen> {
               TextButton(
                 onPressed: auth.isSubmitting
                     ? null
-                    : () {
-                        ref
-                            .read(authControllerProvider.notifier)
-                            .clearFeedback();
-                        setState(() {
-                          _isSignUp = !_isSignUp;
-                          _missingFields = false;
-                          _passwordReset = false;
-                        });
-                      },
+                    : () => _setMode(!_isSignUp),
                 child: Text(
                   _isSignUp ? l10n.switchToSignIn : l10n.switchToSignUp,
+                  textAlign: TextAlign.center,
                 ),
               ),
             ],

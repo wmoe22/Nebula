@@ -1,0 +1,7 @@
+00:00 +0: loading /home/wmoe/Programming/Work/testtake/mobile/test/ged_science_pilot_test.dart
+00:00 +0: ged.science.v3-confirm-01.se4a at 320 logical pixels
+00:01 +1: ged.science.v3-confirm-01.se4b at 320 logical pixels
+00:02 +2: ged.science.v3-confirm-01.se5a at 320 logical pixels
+00:02 +3: ged.science.v3-confirm-01.se6a at 320 logical pixels
+00:03 +4: ged.science.v3-confirm-01.se6b at 320 logical pixels
+00:03 +5: All tests passed!

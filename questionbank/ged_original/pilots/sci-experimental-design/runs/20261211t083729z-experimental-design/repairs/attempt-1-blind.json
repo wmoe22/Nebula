@@ -1,0 +1,13 @@
+{
+  "reviewer": "Root Codex coordinator, separate from repair authors",
+  "scope": "Revised learner packet only. No model key or assigned label inspected before lock.",
+  "locked_at_utc": "2026-12-11T08:43:35+00:00",
+  "solves": [
+    {
+      "slot": "ED5",
+      "response": "Use the path beside the table for both conditions, keeping the meter in its original position.",
+      "difficulty": "medium",
+      "calculation": "The assignment links felt pads with distance to the fixed meter. A common path fixes this confound at each midpoint. More readings, trial order, and ambient subtraction each leave distance tied to condition."
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "reviewer": "OpenAI Codex, independent reviewer",
+  "model": "GPT-6.2 Sol",
+  "settings": {
+    "reasoningEffort": "medium",
+    "sampling": "Inherited, exact values unavailable",
+    "calculator": "basic allowed",
+    "formulaSheet": false
+  },
+  "started_at": "2026-12-11T08:46:39Z",
+  "completed_at": "2026-12-11T08:47:08Z",
+  "solves": [
+    {
+      "slot": "GF1",
+      "response": "8 notes",
+      "difficulty": "easy",
+      "calculation": "Follow the plotted point over 3 on the days axis to 8 on the notes axis. The figure description gives the same ordered pair (3, 8)."
+    },
+    {
+      "slot": "GF2",
+      "response": "28",
+      "difficulty": "easy",
+      "calculation": "The 4-cycle row gives 28 clay blanks directly."
+    },
+    {
+      "slot": "GF3",
+      "response": "y = 3x + 1",
+      "difficulty": "medium",
+      "calculation": "The output increases by 6 for every 2 input units, giving slope 3. Using (2,7) leaves an intercept of 1. The rule also gives 13 and 19 for the other two inputs."
+    },
+    {
+      "slot": "GF4",
+      "response": "-4",
+      "difficulty": "medium",
+      "calculation": "From hour 2 to hour 5, the volume changes by 14 − 26 = −12 liters over 3 hours, a signed change of −4 liters per hour."
+    },
+    {
+      "slot": "GF5",
+      "response": "The cart started 18 meters from the beacon.",
+      "difficulty": "easy",
+      "calculation": "Set t = 0, when timing begins. The term 1.5t becomes zero so d = 18 meters. No second observation or conversion is needed."
+    },
+    {
+      "slot": "GF6",
+      "response": "7 benches",
+      "difficulty": "hard",
+      "calculation": "Supplier B adds $20 over four benches, or $5 per bench. Subtract $10 from its two-bench total to get fixed fee $14. The totals meet at n = 6 because 26 + 3n = 14 + 5n. B then grows faster, so A first costs less at 7."
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "reviewer": "Root Codex coordinator, independent of repair author",
+  "scope": "Revised learner packet and identical previously displayed chart only.",
+  "locked_at_utc": "2026-12-11T08:59:31+00:00",
+  "solves": [
+    {
+      "slot": "ID6",
+      "response": "Either material works at 1 and 3 kg. Only A works at 2 kg, and only B works at 4 kg.",
+      "difficulty": "hard",
+      "calculation": "Pair the measured A/B values with the allowable force for each load. At 1 kg, 10 and 15 are at most 16. At 2 kg, 15 meets 18 and 20 exceeds it. At 3 kg, 20 and 25 both meet 25, including equality. At 4 kg, 30 exceeds 27 and 25 meets it. Values for heavier loads are not measured."
+    }
+  ]
+}

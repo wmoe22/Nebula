@@ -1,0 +1,174 @@
+[
+  {
+    "id": "ged.science.quantitative-reasoning-test-track-cart-speed",
+    "subject": "science",
+    "skill": "quantitative-reasoning",
+    "variantGroup": "quantitative-reasoning-test-track-cart-speed",
+    "passageGroup": null,
+    "passage": null,
+    "figure": null,
+    "difficulty": "easy",
+    "format": "short",
+    "expectedSeconds": 60,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "Codex GPT-6.2 Sol author (quantitative-reasoning pilot)",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "On a test track, a toy cart travels 18 meters in 6 seconds. What is its average speed in meters per second? Enter only the number.",
+    "choices": [],
+    "solution": {
+      "answer": "3",
+      "accepted": [
+        "3",
+        "3.0"
+      ],
+      "explanation": "Divide the distance by the time. A distance of 18 meters over 6 seconds gives an average speed of 3 meters per second."
+    }
+  },
+  {
+    "id": "ged.science.quantitative-reasoning-tile-density-meaning",
+    "subject": "science",
+    "skill": "quantitative-reasoning",
+    "variantGroup": "quantitative-reasoning-tile-density-meaning",
+    "passageGroup": null,
+    "passage": null,
+    "figure": null,
+    "difficulty": "easy",
+    "format": "choice",
+    "expectedSeconds": 60,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "Codex GPT-6.2 Sol author (quantitative-reasoning pilot)",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "A class calculates that a sample cut from a uniform tile has a density of 2.6 grams per cubic centimeter. What does this result mean?",
+    "choices": [
+      "The entire sample has a mass of 2.6 grams.",
+      "The entire sample has a volume of 2.6 cubic centimeters.",
+      "One gram of the tile material occupies 2.6 cubic centimeters.",
+      "One cubic centimeter of the tile material has a mass of 2.6 grams."
+    ],
+    "solution": {
+      "explanation": "Grams per cubic centimeter describes mass for each cubic centimeter of material. For this tile, a volume of 1 cubic centimeter has a mass of 2.6 grams.",
+      "answer": "One cubic centimeter of the tile material has a mass of 2.6 grams."
+    }
+  },
+  {
+    "id": "ged.science.quantitative-reasoning-water-tray-evaporation",
+    "subject": "science",
+    "skill": "quantitative-reasoning",
+    "variantGroup": "quantitative-reasoning-water-tray-evaporation",
+    "passageGroup": "quantitative-reasoning-water-tray-evaporation",
+    "passage": "Students record the volume of water in three trays at the start and end of a classroom evaporation test. No water is added or spilled.\n\nTray A: Start 0.80 L, end 0.65 L.\nTray B: Start 0.72 L, end 0.49 L.\nTray C: Start 0.95 L, end 0.48 L.\n\n1 liter = 1,000 milliliters.",
+    "figure": null,
+    "difficulty": "medium",
+    "format": "short",
+    "expectedSeconds": 90,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "Codex GPT-6.2 Sol author (quantitative-reasoning pilot)",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "How much water evaporated from Tray B, in milliliters? Enter only the number.",
+    "choices": [],
+    "solution": {
+      "answer": "230",
+      "accepted": [
+        "230",
+        "230.0"
+      ],
+      "explanation": "Use the two readings for Tray B. It lost 0.72 L − 0.49 L = 0.23 L. Multiply by 1,000 milliliters per liter to get 230 milliliters."
+    }
+  },
+  {
+    "id": "ged.science.quantitative-reasoning-flat-container-pressure",
+    "subject": "science",
+    "skill": "quantitative-reasoning",
+    "variantGroup": "quantitative-reasoning-flat-container-pressure",
+    "passageGroup": "quantitative-reasoning-flat-container-pressure",
+    "passage": "A container rests on a table. Its entire rectangular base touches the table. The base measures 0.50 meter by 0.40 meter. The container and its contents exert a downward force of 60 newtons.\n\nBase area = length × width.\nAverage pressure = force ÷ base area.\nA force in newtons divided by an area in square meters gives pressure in pascals.",
+    "figure": null,
+    "difficulty": "medium",
+    "format": "choice",
+    "expectedSeconds": 90,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "Codex GPT-6.2 Sol author (quantitative-reasoning pilot)",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "What is the average pressure the container exerts on the table?",
+    "choices": [
+      "12 pascals",
+      "300 pascals",
+      "300 newtons",
+      "120 pascals"
+    ],
+    "solution": {
+      "explanation": "Calculate the base area: 0.50 meter × 0.40 meter = 0.20 square meter. Divide 60 newtons by 0.20 square meter. The average pressure is 300 newtons per square meter, or 300 pascals.",
+      "answer": "300 pascals"
+    }
+  },
+  {
+    "id": "ged.science.quantitative-reasoning-mesh-screen-bead-capture",
+    "subject": "science",
+    "skill": "quantitative-reasoning",
+    "variantGroup": "quantitative-reasoning-mesh-screen-bead-capture",
+    "passageGroup": null,
+    "passage": null,
+    "figure": null,
+    "difficulty": "medium",
+    "format": "choice",
+    "expectedSeconds": 90,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "Codex GPT-6.2 Sol author (quantitative-reasoning pilot)",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "Students pour water containing small beads through two mesh screens. Screen A catches 36 of its sample’s 48 beads. Screen B catches 42 of its sample’s 60 beads. Which conclusion about the proportion of beads caught is supported by the test?",
+    "choices": [
+      "Screen A caught the larger share. It caught 75%, and Screen B caught 70%.",
+      "Screen B caught the larger share. It caught 42 beads, and Screen A caught 36.",
+      "Screen B caught the larger share. It let through 30%, and Screen A let through 25%.",
+      "The screens caught equal shares. Each screen caught more than half of its starting beads."
+    ],
+    "solution": {
+      "explanation": "Divide the number caught by the number in that screen’s starting sample. Screen A caught 36 ÷ 48 = 0.75, or 75%. Screen B caught 42 ÷ 60 = 0.70, or 70%. Screen A caught the larger proportion in this test.",
+      "answer": "Screen A caught the larger share. It caught 75%, and Screen B caught 70%."
+    }
+  },
+  {
+    "id": "ged.science.quantitative-reasoning-model-stream-pump-delivery",
+    "subject": "science",
+    "skill": "quantitative-reasoning",
+    "variantGroup": "quantitative-reasoning-model-stream-pump-delivery",
+    "passageGroup": "quantitative-reasoning-model-stream-pump-delivery",
+    "passage": "A classroom model of a stream uses a pump to send water into a channel. Some water goes through a bypass tube and returns to the source. The rest goes into the channel. The class can install either of two pumps.\n\nPump A moves 240 mL every 4 minutes. One fifth of that volume goes through the bypass tube.\n\nPump B moves 210 mL every 3 minutes. One third of that volume goes through the bypass tube.\n\nEach pump moves water at a constant rate when it is running.",
+    "figure": null,
+    "difficulty": "hard",
+    "format": "choice",
+    "expectedSeconds": 120,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "Codex GPT-6.2 Sol author (quantitative-reasoning pilot)",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "If each pump runs for 15 minutes, which delivers more water into the channel, and by how much?",
+    "choices": [
+      "Pump A delivers 170 mL more.",
+      "Pump B delivers 150 mL more.",
+      "Pump A delivers 20 mL more.",
+      "Pump B delivers 330 mL more."
+    ],
+    "solution": {
+      "explanation": "Pump A moves 240 ÷ 4 = 60 mL per minute. Four fifths goes to the channel, so it delivers 60 × 4/5 × 15 = 720 mL. Pump B moves 210 ÷ 3 = 70 mL per minute. Two thirds goes to the channel, so it delivers 70 × 2/3 × 15 = 700 mL. Pump A delivers 720 − 700 = 20 mL more.",
+      "answer": "Pump A delivers 20 mL more."
+    }
+  }
+]

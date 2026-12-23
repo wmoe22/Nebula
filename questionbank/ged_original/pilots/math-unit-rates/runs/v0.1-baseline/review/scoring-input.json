@@ -1,0 +1,70 @@
+{
+  "C2": [
+    {
+      "case": "canonical",
+      "response": "14",
+      "expected": "correct"
+    },
+    {
+      "case": "equivalent",
+      "response": "14 seeds",
+      "expected": "correct"
+    },
+    {
+      "case": "wrong",
+      "response": "9",
+      "expected": "incorrect"
+    }
+  ],
+  "C4": [
+    {
+      "case": "canonical",
+      "response": "30",
+      "expected": "correct"
+    },
+    {
+      "case": "equivalent",
+      "response": "30 mL per tube",
+      "expected": "correct"
+    },
+    {
+      "case": "wrong",
+      "response": "20",
+      "expected": "incorrect"
+    }
+  ],
+  "P4": [
+    {
+      "case": "canonical",
+      "response": "0.04",
+      "expected": "correct"
+    },
+    {
+      "case": "equivalent",
+      "response": "$0.04/lb",
+      "expected": "correct"
+    },
+    {
+      "case": "wrong",
+      "response": "0.05",
+      "expected": "incorrect"
+    }
+  ],
+  "I3": [
+    {
+      "case": "canonical",
+      "response": "1.5",
+      "expected": "correct"
+    },
+    {
+      "case": "equivalent",
+      "response": "1.50",
+      "expected": "correct"
+    },
+    {
+      "case": "wrong",
+      "response": "0.67",
+      "expected": "incorrect"
+    }
+  ]
+}

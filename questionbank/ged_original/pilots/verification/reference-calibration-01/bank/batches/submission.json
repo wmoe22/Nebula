@@ -1,0 +1,118 @@
+[
+  {
+    "id": "ged.math.reference-calibration-01.m1",
+    "subject": "math",
+    "skill": "data-and-probability",
+    "variantGroup": "reference-calibration-01-garden-water",
+    "passageGroup": "reference-calibration-01-garden-water",
+    "passage": "A gardener measured how much water was used in the morning and afternoon on six days.\n\nDay | Morning (liters) | Afternoon (liters)\n--- | --- | ---\nMonday | 22 | 19\nTuesday | 13 | 11\nWednesday | 25 | 14\nThursday | 18 | 24\nFriday | 20 | 17\nSaturday | 16 | 12",
+    "figure": null,
+    "difficulty": "medium",
+    "format": "choice",
+    "expectedSeconds": 90,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "Codex calibration author",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "What is the median amount of water used in the afternoon?",
+    "choices": [
+      "14 liters",
+      "15.5 liters",
+      "17 liters",
+      "19 liters"
+    ],
+    "solution": {
+      "answer": "15.5 liters",
+      "explanation": "Use the afternoon column and order the six amounts from least to greatest. The order is 11, 12, 14, 17, 19, 24. With six values, the median is the average of the third and fourth values. Add 14 and 17 and divide by 2 to get 15.5 liters. Choosing 14 or 17 uses only one of the two middle values."
+    }
+  },
+  {
+    "id": "ged.math.reference-calibration-01.m2",
+    "subject": "math",
+    "skill": "data-and-probability",
+    "variantGroup": "reference-calibration-01-game-tiles",
+    "passageGroup": null,
+    "passage": null,
+    "figure": null,
+    "difficulty": "easy",
+    "format": "choice",
+    "expectedSeconds": 60,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "Codex calibration author",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "A bag contains 6 round tiles and 18 square tiles. A player removes 9 square tiles and then draws one tile at random. Each remaining tile is equally likely to be drawn. What is the percent chance the player draws a round tile?",
+    "choices": [
+      "25%",
+      "37.5%",
+      "40%",
+      "60%"
+    ],
+    "solution": {
+      "answer": "40%",
+      "explanation": "After the removal, the bag contains 6 round tiles and 9 square tiles, for a total of 15. Divide the number of round tiles by the total available for the draw. The result is 6 ÷ 15 = 0.40, or 40%. Using 24 as the total would give 25% because it counts the tiles that were removed."
+    }
+  },
+  {
+    "id": "ged.socialstudies.reference-calibration-01.s1",
+    "subject": "socialStudies",
+    "skill": "source-analysis",
+    "variantGroup": "reference-calibration-01-loading-zone",
+    "passageGroup": "reference-calibration-01-loading-zone",
+    "passage": "Fictional letter to a town newspaper\n\nThe town council proposes setting aside two parking spaces on Elm Street for deliveries from 7 to 10 a.m. The goal is to keep delivery trucks from stopping in the traffic lane. Some shop owners want the spaces to stay open to customers all day. I urge the council to adopt the proposal as written. Customers will still be able to use the spaces after 10 a.m.",
+    "figure": null,
+    "difficulty": "easy",
+    "format": "choice",
+    "expectedSeconds": 60,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "Codex calibration author",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "Which statement best describes the letter writer’s position?",
+    "choices": [
+      "The council should reserve the two spaces for deliveries all day.",
+      "The council should keep the two spaces open to customers all day.",
+      "The council should give delivery trucks access to the two spaces only after 10 a.m.",
+      "The council should reserve the two spaces for deliveries from 7 to 10 a.m."
+    ],
+    "solution": {
+      "answer": "The council should reserve the two spaces for deliveries from 7 to 10 a.m.",
+      "explanation": "Look for the action the writer asks the council to take. The writer urges the council to adopt the proposal as written, including the 7 to 10 a.m. hours. Keeping the spaces open to customers all day is the position attributed to some shop owners."
+    }
+  },
+  {
+    "id": "ged.socialstudies.reference-calibration-01.s2",
+    "subject": "socialStudies",
+    "skill": "source-analysis",
+    "variantGroup": "reference-calibration-01-reading-room",
+    "passageGroup": "reference-calibration-01-reading-room",
+    "passage": "Fictional town newspaper commentary, 1934\n\nThe council will vote on the reading room’s budget on Friday. I believe the room is worth keeping open six days a week. It costs the town money to heat the room through the winter, but the clerk’s register shows that the room averaged 34 visits per day last winter. That steady use is reason enough to keep the current hours.",
+    "figure": null,
+    "difficulty": "easy",
+    "format": "choice",
+    "expectedSeconds": 60,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "Codex calibration author",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "Which statement is the fact the writer uses to support keeping the reading room open six days a week?",
+    "choices": [
+      "The reading room averaged 34 visits per day last winter.",
+      "The council will vote on the reading room’s budget on Friday.",
+      "The reading room is worth keeping open six days a week.",
+      "The town pays to heat the reading room during the winter."
+    ],
+    "solution": {
+      "answer": "The reading room averaged 34 visits per day last winter.",
+      "explanation": "Look for a detail the writer connects to the conclusion. The writer points to the clerk’s visitor count as evidence that people regularly use the reading room. Saying the room is worth keeping open expresses the opinion that the count supports. The heating cost is a drawback the writer acknowledges."
+    }
+  }
+]

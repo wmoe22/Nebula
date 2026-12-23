@@ -18,13 +18,24 @@ class GedSolution {
     required this.answer,
     required this.explanation,
     required this.acceptedAnswers,
-  });
+    this.wrongReasons = const {},
+  }) : indexedScore = null;
+
+  const GedSolution.index(bool scored)
+    : indexedScore = scored,
+      answer = '',
+      explanation = '',
+      acceptedAnswers = const {},
+      wrongReasons = const {};
+
+  final bool? indexedScore;
 
   final String answer;
   final String explanation;
   final Set<String> acceptedAnswers;
+  final Map<String, String> wrongReasons;
 
-  bool get isScored => acceptedAnswers.isNotEmpty;
+  bool get isScored => indexedScore ?? acceptedAnswers.isNotEmpty;
 
   GedAnswerOutcome assess(String? response) {
     if (response == null || response.trim().isEmpty) {
@@ -46,14 +57,31 @@ String _normalizeAnswer(String answer) {
   if (RegExp(r'^[a-e](?:[\s,.;→>-]*[a-e]){2,}$').hasMatch(text)) {
     return text.replaceAll(RegExp(r'[^a-e]'), '');
   }
+  // Normalize padding only. Reducing a fraction would defeat simplest-form tasks.
+  final fraction = RegExp(r'^([+-]?)(\d+)/(\d+)$').firstMatch(text);
+  if (fraction != null) {
+    final numerator = _unpad(fraction[2]!);
+    final denominator = _unpad(fraction[3]!);
+    return '${fraction[1]}$numerator/$denominator';
+  }
   final numeric = RegExp(
-    r'^([+-]?)\s*\$?((?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d+)?|\.\d+)\s*(%?)$',
+    r'^([+-]?)\s*(\$?)((?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d+)?|\.\d+)\s*(%?)$',
   ).firstMatch(text);
   if (numeric == null) return text;
-  final value = double.tryParse(
-    '${numeric[1]}${numeric[2]}'.replaceAll(',', ''),
-  );
-  return value == null ? text : '$value${numeric[3]}';
+  // Compare decimal digits exactly and keep units supplied by the learner.
+  final parts = numeric[3]!.replaceAll(',', '').split('.');
+  final whole = _unpad(parts.first);
+  final decimals = parts.length == 1
+      ? ''
+      : parts.last.replaceFirst(RegExp(r'0+$'), '');
+  final value = decimals.isEmpty ? whole : '$whole.$decimals';
+  final sign = numeric[1] == '-' && value != '0' ? '-' : '';
+  return '$sign${numeric[2]}$value${numeric[4]}';
+}
+
+String _unpad(String digits) {
+  final significant = digits.replaceFirst(RegExp(r'^0+'), '');
+  return significant.isEmpty ? '0' : significant;
 }
 
 String gedChoiceLabel(int index, String choice) =>
@@ -106,6 +134,8 @@ sealed class GedQuestion {
   final ({String asset, String description})? figure;
   final GedSolution solution;
 
+  bool get needsContent => solution.indexedScore != null;
+
   String get label => number == null ? 'Extended response' : 'Question $number';
 }
 
@@ -132,6 +162,26 @@ class GedChoiceQuestion extends GedQuestion {
   final List<String> choices;
   final bool dropdown;
   final List<({double x, double y, double width, double height})> regions;
+
+  // Saved choices include the display letter. A catalog may reorder options
+  // without changing their text. Never guess between duplicate options.
+  int? savedChoiceIndex(String response) {
+    if (response.length < 3 || !response.startsWith('. ', 1)) return null;
+    final original = response.codeUnitAt(0) - 65;
+    final text = response.substring(3);
+    if (original >= 0 &&
+        original < choices.length &&
+        choices[original] == text) {
+      return original;
+    }
+    final index = choices.indexOf(text);
+    return index >= 0 && index == choices.lastIndexOf(text) ? index : null;
+  }
+
+  String? currentLabel(String response) {
+    final index = savedChoiceIndex(response);
+    return index == null ? null : gedChoiceLabel(index, choices[index]);
+  }
 }
 
 class GedWrittenQuestion extends GedQuestion {
@@ -178,6 +228,56 @@ List<GedDiagnosticItem> buildGedDiagnostic(List<GedSet> sets) => [
             question.solution.isScored)
           GedDiagnosticItem(question: question, subject: subject),
 ];
+
+/// Only selection metadata is available until the learner opens a question.
+List<GedSet> parseGedIndex(Object? rows) {
+  if (rows is! List) throw const FormatException('Invalid practice index');
+  final groups = <GedSubject, List<GedQuestion>>{};
+  final ids = <String>{};
+  for (final row in rows) {
+    if (row is! Map || row['id'] is! String || !ids.add(row['id'] as String)) {
+      throw const FormatException('Invalid practice ID');
+    }
+    final subject = GedSubject.values.byName(row['subject'] as String);
+    final id = row['id'] as String;
+    final skill = row['skill'] as String;
+    final solution = GedSolution.index(row['scored'] == true);
+    final question = switch (row['format']) {
+      'choice' || 'dropdown' || 'select-area' => GedChoiceQuestion(
+        id: id,
+        topic: skill,
+        skill: skill,
+        number: row['number'] as int,
+        prompt: '',
+        stimulus: null,
+        choices: const [],
+        solution: solution,
+        expectedSeconds: row['expectedSeconds'] as int?,
+        variantGroup: row['variantGroup'] as String?,
+        passageGroup: row['passageGroup'] as String?,
+        isDiagnostic: row['diagnostic'] == true,
+      ),
+      _ => GedWrittenQuestion(
+        id: id,
+        topic: skill,
+        skill: skill,
+        number: row['number'] as int?,
+        prompt: '',
+        stimulus: null,
+        solution: solution,
+        expectedSeconds: row['expectedSeconds'] as int?,
+        variantGroup: row['variantGroup'] as String?,
+        passageGroup: row['passageGroup'] as String?,
+        isDiagnostic: row['diagnostic'] == true,
+      ),
+    };
+    groups.putIfAbsent(subject, () => []).add(question);
+  }
+  return [
+    for (final entry in groups.entries)
+      GedSet(subject: entry.key, questions: List.unmodifiable(entry.value)),
+  ];
+}
 
 List<GedSet> parseGedSets(Object? catalog) {
   if (catalog is! List<Object?>) {
@@ -339,8 +439,17 @@ GedSolution _parseSolution(Object? value, {List<String>? choices}) {
       throw const FormatException('GED solution does not match its choices.');
     }
     final label = gedChoiceLabel(index, answer);
+    final reasons = value['wrongReasons'];
     return GedSolution(
       answer: label,
+      wrongReasons: {
+        if (reasons is Map)
+          for (final (i, choice) in choices.indexed)
+            if (i != index &&
+                reasons[choice] is String &&
+                (reasons[choice] as String).trim().isNotEmpty)
+              gedChoiceLabel(i, choice): (reasons[choice] as String).trim(),
+      },
       explanation: explanation,
       acceptedAnswers: value['selfReview'] == true
           ? const {}

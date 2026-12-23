@@ -1,0 +1,43 @@
+{
+  "started_at": "2026-12-11T08:47:29Z",
+  "completed_at": "2026-12-11T08:48:44Z",
+  "reviewed_at": "2026-12-11T08:48:44Z",
+  "verdicts": [
+    {
+      "slot": "QR1",
+      "verdict": "pass",
+      "critical": false,
+      "reason": "Correct single-rate calculation and clear numeric m/s input."
+    },
+    {
+      "slot": "QR2",
+      "verdict": "pass",
+      "critical": false,
+      "reason": "Correct interpretation of mass per unit volume and distinct mass, volume and reciprocal errors."
+    },
+    {
+      "slot": "QR3",
+      "verdict": "pass",
+      "critical": false,
+      "reason": "Both required Tray B readings, the conversion and correctly scoped numeric answer are supplied."
+    },
+    {
+      "slot": "QR4",
+      "verdict": "pass",
+      "critical": false,
+      "reason": "Correct base area, pressure computation and pascal unit, with three traceable mistakes."
+    },
+    {
+      "slot": "QR5",
+      "verdict": "pass",
+      "critical": false,
+      "reason": "Correct common-basis percentage comparison, limited to the supplied test."
+    },
+    {
+      "slot": "QR6",
+      "verdict": "pass",
+      "critical": false,
+      "reason": "Correct rates, bypass complements, 15-minute delivered amounts and difference."
+    }
+  ]
+}

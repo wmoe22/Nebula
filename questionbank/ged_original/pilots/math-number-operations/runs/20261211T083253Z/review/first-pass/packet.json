@@ -1,0 +1,98 @@
+[
+  {
+    "slot": "NO1",
+    "format": "choice",
+    "passage": null,
+    "prompt": "A freight lift displays negative level numbers below street level and positive level numbers above it. The lift makes stops at levels −3, 5, and −12. Which list puts the stops in order from lowest to highest?",
+    "choices": [
+      "−3, 5, −12",
+      "−3, −12, 5",
+      "5, −3, −12",
+      "−12, −3, 5"
+    ],
+    "tools": {
+      "calculator": false,
+      "formulaSheet": false,
+      "scratchPaper": true
+    }
+  },
+  {
+    "slot": "NO2",
+    "format": "short",
+    "passage": null,
+    "prompt": "A rain barrel held 18.5 liters of water. A gardener used 6.2 liters. How many liters are left in the barrel? Enter the number only.",
+    "response": {
+      "type": "text"
+    },
+    "tools": {
+      "calculator": false,
+      "formulaSheet": false,
+      "scratchPaper": true
+    }
+  },
+  {
+    "slot": "NO3",
+    "format": "choice",
+    "passage": null,
+    "prompt": "A clay sample must weigh more than 3/8 kilogram and less than 2/5 kilogram. Which sample meets both requirements?",
+    "choices": [
+      "0.35 kilogram",
+      "0.40 kilogram",
+      "0.38 kilogram",
+      "0.48 kilogram"
+    ],
+    "tools": {
+      "calculator": false,
+      "formulaSheet": false,
+      "scratchPaper": true
+    }
+  },
+  {
+    "slot": "NO4",
+    "format": "short",
+    "passage": null,
+    "prompt": "A roll holds 2 1/8 meters of ribbon. Maya cuts off 3/4 meter. How many meters of ribbon remain? Enter the exact amount as a decimal, without units.",
+    "response": {
+      "type": "text"
+    },
+    "tools": {
+      "calculator": false,
+      "formulaSheet": false,
+      "scratchPaper": true
+    }
+  },
+  {
+    "slot": "NO5",
+    "format": "choice",
+    "passage": null,
+    "prompt": "A bike shop charges $18.50 for a tune-up and $6.25 for a bike light. Members get $4.75 off a tune-up. Sam is a member and buys only a tune-up. Which calculation shows how much Sam pays?",
+    "choices": [
+      "$18.50 − $4.75 = $13.75",
+      "$18.50 + $4.75 = $23.25",
+      "$18.50 − $6.25 = $12.25",
+      "$18.50 + $6.25 − $4.75 = $20.00"
+    ],
+    "tools": {
+      "calculator": false,
+      "formulaSheet": false,
+      "scratchPaper": true
+    }
+  },
+  {
+    "slot": "NO6",
+    "format": "choice",
+    "passage": null,
+    "prompt": "A bakery starts with 8.5 kilograms of flour, uses 2 3/4 kilograms, then receives 1.5 kilograms. It must keep at least 2.5 kilograms for later. The bakery packs any extra flour into bags that each hold 0.75 kilogram. What is the greatest number of full bags it can pack?",
+    "choices": [
+      "4 bags",
+      "6 bags",
+      "7 bags",
+      "9 bags"
+    ],
+    "tools": {
+      "calculator": false,
+      "formulaSheet": false,
+      "scratchPaper": true
+    }
+  }
+]

@@ -1,0 +1,66 @@
+[
+  {
+    "label": "Q001",
+    "prompt": "The shaded L-shaped floor shown will be tiled. Rectangular area equals length × width. A carton contains enough tile for 6 square feet of floor. Ignoring waste, what is the smallest number of whole cartons needed? The diagram is not to scale.",
+    "format": "choice",
+    "choices": [
+      "16 cartons",
+      "17 cartons",
+      "18 cartons",
+      "20 cartons"
+    ],
+    "figure": {
+      "file": "Q001.png",
+      "description": "The shaded L-shaped floor fills a 13-foot-wide, 9-foot-tall rectangle except for a rectangular cutout in the upper right corner. The cutout is 5 feet wide and 4 feet tall. All corners are right angles. The diagram is not to scale."
+    }
+  },
+  {
+    "label": "Q002",
+    "prompt": "A ceramics studio is buying a mat that will cover its entire rectangular floor. Which measurement should the studio use to estimate how much mat material it needs?",
+    "format": "choice",
+    "choices": [
+      "The floor perimeter in feet",
+      "The floor area in square feet",
+      "The floor diagonal in feet",
+      "The room volume in cubic feet"
+    ]
+  },
+  {
+    "label": "Q003",
+    "prompt": "A shop will print a design on the triangular sign shown. Triangle area equals (base × perpendicular height) ÷ 2. Which calculation gives the sign’s area? The diagram is not to scale.",
+    "format": "choice",
+    "choices": [
+      "15 × 8",
+      "(15 × 17) ÷ 2",
+      "(15 × 8) ÷ 2",
+      "8 + 15 + 17"
+    ],
+    "figure": {
+      "file": "Q003.png",
+      "description": "A right triangle has a horizontal 15-foot base and a vertical 8-foot left side. A right-angle marker is at their meeting point. The slanted side is 17 feet. The diagram is not to scale."
+    }
+  },
+  {
+    "label": "Q004",
+    "prompt": "A rectangular tank is 0.8 meter long, 30 centimeters wide, and 0.5 meter tall. Volume = length × width × height, and 1 meter = 100 centimeters. What is its volume in cubic meters? Enter the exact decimal.",
+    "format": "short",
+    "choices": []
+  },
+  {
+    "label": "Q005",
+    "prompt": "A rectangular outdoor enclosure has a perimeter of 54 meters. Its length is 5 meters greater than its width. The perimeter is twice the sum of the length and width. What is the width?",
+    "format": "choice",
+    "choices": [
+      "16 meters",
+      "22 meters",
+      "27 meters",
+      "11 meters"
+    ]
+  },
+  {
+    "label": "Q006",
+    "prompt": "A square exhibit platform has sides 7.5 feet long. A metal strip will go along all four edges. How many feet of strip are needed? Enter the exact number in feet.",
+    "format": "short",
+    "choices": []
+  }
+]

@@ -1,0 +1,218 @@
+[
+  {
+    "slot": "NO5",
+    "catalog": [
+      {
+        "subject": "math",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.math.fixture-diagnostic",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "math-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Rates and percentages",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.math.signed-score-net-change-no5",
+            "skill": "number-operations",
+            "format": "choice",
+            "prompt": "In a game that deducts points for errors, Lena begins a round with −3.5 points. She ends it with 4.25 points, and Mateo ends it with 6.75 points. Which calculation gives the net change in Lena’s score for the round?",
+            "expectedSeconds": 90,
+            "variantGroup": "number-operations.signed-score-net-change",
+            "difficulty": "medium",
+            "topic": "Number operations",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "4.25 − (−3.5) = 7.75 points",
+              "explanation": "Subtract Lena’s starting score from her ending score. Subtracting −3.5 is the same as adding 3.5, so 4.25 − (−3.5) = 7.75 points. You can also count up 3.5 points from her starting score to zero, then another 4.25 points to her ending score. Mateo’s score is irrelevant to Lena’s change."
+            },
+            "number": 2,
+            "choices": [
+              "4.25 − 3.5 = 0.75 points",
+              "6.75 − (−3.5) = 10.25 points",
+              "4.25 − (−3.5) = 7.75 points",
+              "−3.5 − 4.25 = −7.75 points"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "languageArts",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.languagearts.fixture-diagnostic",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "languagearts-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Reading comprehension",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.languagearts.fixture-practice",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "languagearts-fixture-practice",
+            "difficulty": "medium",
+            "topic": "Reading comprehension",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "science",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.science.fixture-diagnostic",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "science-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Experiments and data",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.science.fixture-practice",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "science-fixture-practice",
+            "difficulty": "medium",
+            "topic": "Experiments and data",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "socialStudies",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.socialstudies.fixture-diagnostic",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "socialstudies-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Historical sources",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.socialstudies.fixture-practice",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "socialstudies-fixture-practice",
+            "difficulty": "medium",
+            "topic": "Historical sources",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      }
+    ],
+    "id": "ged.math.signed-score-net-change-no5",
+    "subject": "math",
+    "format": "choice",
+    "prompt": "In a game that deducts points for errors, Lena begins a round with −3.5 points. She ends it with 4.25 points, and Mateo ends it with 6.75 points. Which calculation gives the net change in Lena’s score for the round?",
+    "passage": null,
+    "choices": [
+      "4.25 − 3.5 = 0.75 points",
+      "6.75 − (−3.5) = 10.25 points",
+      "4.25 − (−3.5) = 7.75 points",
+      "−3.5 − 4.25 = −7.75 points"
+    ],
+    "entry": "4.25 − (−3.5) = 7.75 points",
+    "asset": null,
+    "figurePath": null,
+    "description": null,
+    "explanation": "Subtract Lena’s starting score from her ending score. Subtracting −3.5 is the same as adding 3.5, so 4.25 − (−3.5) = 7.75 points. You can also count up 3.5 points from her starting score to zero, then another 4.25 points to her ending score. Mateo’s score is irrelevant to Lena’s change.",
+    "probes": {}
+  }
+]

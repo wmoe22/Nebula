@@ -1,0 +1,122 @@
+{
+  "1A": {
+    "passage": null,
+    "prompt": "In a fictional classroom study, students check potted mint plants over one week. They claim that the plants produced new leaves during that week. Which observation most directly supports the claim?",
+    "choices": [
+      "The soil was drier at the end of the week than at the start.",
+      "Several leaves that were present at the start became darker.",
+      "Photos of the same stems show pairs of leaves on day 7 that were absent on day 1.",
+      "Several stems grew longer between the first and last day."
+    ]
+  },
+  "1B": {
+    "passage": null,
+    "prompt": "Kira claims that the snails in her classroom aquarium spend more time near the bottom than near the surface. Which observation best supports her claim?",
+    "choices": [
+      "The snails moved faster when they were near the bottom than when they were near the surface.",
+      "Over one hour, the snails averaged 42 minutes near the bottom and 12 minutes near the surface.",
+      "The snails were easier to see near the bottom than near the surface.",
+      "The snails had more room to move near the bottom than near the surface."
+    ]
+  },
+  "2A": {
+    "passage": "In a fictional classroom study, a class compares two groups of potted marigold seedlings. One group comes from a bench near the window and the other from a bench by the door. The class puts both groups on one shelf. Each day, they water the first group in the morning and the other in the afternoon, using the same amount of water. They measure height on day 10. The morning group is taller on average. A student concludes that morning watering made the seedlings grow more.",
+    "prompt": "Which plausible alternative explanation is left open by the measurements?",
+    "choices": [
+      "The afternoon group received water on fewer days than the morning group.",
+      "The morning group could already have been taller when the schedule began.",
+      "The morning group received more water at each watering than the afternoon group.",
+      "The afternoon group could have been measured on an earlier day than the morning group."
+    ]
+  },
+  "2B": {
+    "passage": null,
+    "prompt": "Students put 12 bean seedlings in a cool room and 12 in a warm room. All seedlings got the same amount of water and the same kind of soil. The warm room's lamps stayed on four hours longer each day. After two weeks, the seedlings in the warm room had grown more in height on average. The students concluded that the higher temperature caused the extra growth. What leaves another explanation for the extra growth open?",
+    "choices": [
+      "The study used only bean seedlings, so other kinds of seedlings might grow differently.",
+      "The seedlings in the warmer room also got more hours of light, which could have affected their growth.",
+      "The study measured height, so the result leaves open how much the roots grew.",
+      "The trial lasted only two weeks, so the difference might change over a longer period."
+    ]
+  },
+  "3A": {
+    "passage": null,
+    "prompt": "Students set two identical trays of soil at the same slope. They covered the soil in one tray with dry leaves and poured the same amount of water over each tray. In all three trials, some soil washed out of both trays, but less soil washed out of the covered tray. Which conclusion follows from these observations?",
+    "choices": [
+      "The leaf cover kept more water in the covered tray.",
+      "The soil washed out mostly at the start of each trial.",
+      "The leaf cover would reduce soil loss by the same amount on a steeper slope.",
+      "Under the conditions tested, the leaf cover reduced how much soil washed out."
+    ]
+  },
+  "3B": {
+    "passage": "In a fictional lakeshore study, students measure water heights relative to a reference mark on each of two posts. The posts stand at different locations on the shore.\n\n1:00 p.m.: East 0 cm. West 0 cm.\n1:10 p.m.: East 4 cm above its mark. West 0 cm.\n1:20 p.m.: East 5 cm above its mark. West 1 cm above its mark.",
+    "prompt": "Which conclusion follows from these observations?",
+    "choices": [
+      "During the recorded period, the water rose more at the east post than at the west post.",
+      "During the recorded period, the water rose more at the west post than at the east post.",
+      "The water rose by at least 5 centimeters at every point along the shore.",
+      "The rise at the east post proves that the total amount of water in the lake increased."
+    ]
+  },
+  "4A": {
+    "passage": null,
+    "prompt": "A class tested whether a felt wrap slowed the cooling of water in a cup. In each test, students put equal amounts of water in two identical cups and wrapped one cup in felt. They measured the water temperature at the start and after ten minutes.\n\nStill air: The wrapped cup went from 50°C to 45°C. The bare cup went from 50°C to 42°C.\nAir from a fan blowing equally on both cups: The wrapped cup went from 55°C to 45°C. The bare cup went from 48°C to 42°C.\n\nWhich conclusion best fits both tests?",
+    "choices": [
+      "The wrap appeared to slow cooling in still air, and the fan test shows that the effect reverses in moving air.",
+      "The wrap appeared to speed up cooling in still air, and the unequal starting temperatures leave its effect in moving air uncertain.",
+      "The wrap appeared to slow cooling in both tests because the wrapped cup finished warmer each time.",
+      "The wrap appeared to slow cooling in still air, and the unequal starting temperatures leave its effect in moving air uncertain."
+    ]
+  },
+  "4B": {
+    "passage": "In a fictional test of two seals, a group pours the same amount of water behind each tabletop gate and measures how much leaks past the seal in one minute. They test both seals twice at Gate 1, which has a narrow gap, and at Gate 2, which has a wider gap.\n\nGate 1 leakage: Foam seal 6 and 7 mL. Brush seal 10 and 11 mL.\nGate 2 leakage: Foam seal 14 and 15 mL. Brush seal 8 and 9 mL.",
+    "prompt": "Which conclusion best accounts for the findings and the limits of the comparison?",
+    "choices": [
+      "Foam leaked less at Gate 1 and brush leaked less at Gate 2. The tests leave open which gate features explain the different results.",
+      "Foam leaked less at Gate 1 and brush leaked less at Gate 2. The tests show that gap width alone caused the change.",
+      "Brush leaked less at Gate 2, so it should leak less at every gate with a wider gap than Gate 1.",
+      "Foam leaked less at Gate 1, so it was more effective across the two gates."
+    ]
+  },
+  "5A": {
+    "passage": "In a fictional runoff model, students place orange sand on the floor of a sloping channel. Water enters the channel from a tank. A cup below the channel collects the runoff. A student suggests that all grains found in the cup entered the channel with the tank water.\n\nObservation 1: The cup contains about twice as many grains after two minutes as after one minute.\n\nObservation 2: Some grains in the cup match the orange sand on the channel floor. A sample of water entering from the tank has no orange grains.",
+    "prompt": "Which statement best compares the observations as evidence against the student’s explanation?",
+    "choices": [
+      "Observation 1 is stronger because grains entering from the tank would stop collecting after one minute.",
+      "Observation 1 is stronger because an increase in grain count establishes that the grains came from the channel floor.",
+      "Observation 2 is stronger because it proves that every grain in the cup came from the channel floor.",
+      "Observation 2 is stronger because grain color helps trace a source, while the count alone does not."
+    ]
+  },
+  "5B": {
+    "passage": null,
+    "prompt": "A class used a sound meter to test whether a divider between a speaker and the meter reduced the sound reaching the meter. One student thinks the readings dropped because someone turned down the speaker.\n\nTest 1: The reading dropped 10 decibels when the divider was put in place. The speaker setting was unrecorded.\nTest 2: The reading dropped 5 decibels when the divider was put in place. The speaker setting was locked at the same level throughout.\n\nWhich test better addresses the student's explanation, and why?",
+    "choices": [
+      "Test 1, because the larger drop is stronger evidence that the divider caused it.",
+      "Test 1, because the larger drop shows the speaker was louder at the start.",
+      "Test 2, because the reading dropped while the speaker setting stayed fixed.",
+      "Test 2, because the smaller drop shows that the speaker was turned down only slightly."
+    ]
+  },
+  "6A": {
+    "passage": null,
+    "prompt": "A classroom model predicts fog by dawn when the air temperature drops at least 4°C from evening to dawn and the wind speed at dawn is below 5 km/h. It predicts no fog if either condition fails. On which night does this model predict fog?",
+    "choices": [
+      "The temperature drops from 16°C to 12°C, and the dawn wind speed is 4 km/h.",
+      "The temperature drops from 18°C to 13°C, and the dawn wind speed is 5 km/h.",
+      "The temperature drops from 15°C to 12°C, and the dawn wind speed is 3 km/h.",
+      "The temperature drops from 17°C to 14°C, and the dawn wind speed is 6 km/h."
+    ]
+  },
+  "6B": {
+    "passage": "A fictional classroom model describes how a cart speeds up on a smooth track. The model says that for the same pushing force, a cart with a heavier load speeds up more slowly. The model does not predict whether a change in load outweighs a change in pushing force. It applies only on the smooth track.\n\nIn the first test, a student uses a light load and a small pushing force on the smooth track.",
+    "prompt": "For which next test does the model predict that the cart will speed up more slowly than in the first test?",
+    "choices": [
+      "Use a heavier load and the same small pushing force on a rough track.",
+      "Use a heavier load and the same small pushing force on the smooth track.",
+      "Use a lighter load and the same small pushing force on the smooth track.",
+      "Use a heavier load and a larger pushing force on the smooth track."
+    ]
+  }
+}

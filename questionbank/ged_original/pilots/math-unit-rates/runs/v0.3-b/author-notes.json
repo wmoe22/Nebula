@@ -1,0 +1,106 @@
+[
+  {
+    "slot": "C1",
+    "itemId": "ged.math.ur03b.c1.prescription-labels",
+    "provenance": "Scenario, quantities, prompt, and worked solution independently created for this pilot.",
+    "distractors": {
+      "0.4 labels per second": "Reverses the quantities: 18 ÷ 45 = 0.4 seconds per label.",
+      "5.0 labels per second": "Reduces 45 labels in 18 seconds to 5 labels in 2 seconds by dividing each quantity by 9, then reports 5 as a per-second rate.",
+      "27.0 labels per second": "Uses subtraction to compare the two given numbers: 45 − 18 = 27."
+    }
+  },
+  {
+    "slot": "C2",
+    "itemId": "ged.math.ur03b.c2.rowing-machine",
+    "provenance": "Scenario, quantities, prompt, and worked solution independently created for this pilot.",
+    "distractors": {}
+  },
+  {
+    "slot": "C3",
+    "itemId": "ged.math.ur03b.c3.stamp-pads",
+    "provenance": "Scenario, quantities, prompt, and worked solution independently created for this pilot. The data table was created for this item.",
+    "distractors": {
+      "$4.00 per pad": "Includes the School pack delivery fee: ($18.00 + $6.00) ÷ 6 = $4.00 per pad.",
+      "$1.00 per pad": "Reads the School pack delivery fee as the price: $6.00 ÷ 6 = $1.00 per pad.",
+      "$2.50 per pad": "Reads the Office pack row: $20.00 ÷ 8 = $2.50 per pad."
+    }
+  },
+  {
+    "slot": "C4",
+    "itemId": "ged.math.ur03b.c4.costume-alterations",
+    "provenance": "Scenario, quantities, prompt, and worked solution independently created for this pilot.",
+    "distractors": {}
+  },
+  {
+    "slot": "P1",
+    "itemId": "ged.math.ur03b.p1.backup-transfer",
+    "provenance": "Scenario, quantities, prompt, and worked solution independently created for this pilot.",
+    "distractors": {
+      "Drive B at 5 gigabytes per minute": "Selects Drive B because it backed up 35 gigabytes versus 30, then calculates the correct rate for that drive, 35 ÷ 7 = 5.",
+      "Drive B at 7 gigabytes per minute": "Uses Drive A’s five-minute test time for both drives. It gives Drive B 35 ÷ 5 = 7, which exceeds Drive A’s 30 ÷ 5 = 6.",
+      "Drive B at 28 gigabytes per minute": "Subtracts the time value from the data value: A gives 30 − 5 = 25 and B gives 35 − 7 = 28."
+    }
+  },
+  {
+    "slot": "P2",
+    "itemId": "ged.math.ur03b.p2.air-filter-flow",
+    "provenance": "Scenario, quantities, prompt, and worked solution independently created for this pilot.",
+    "distractors": {
+      "Portable filter at 48 cubic meters per minute": "Finds the 20 seconds from 40 to 60, then adds 20 to the 28 cubic meters, treating each extra second as one extra cubic meter.",
+      "Portable filter at 60 cubic meters per minute": "Confuses the two occurrences of 40 and uses 40 cubic meters as the portable filter’s 40-second volume: 40 × 1.5 = 60.",
+      "Wall-mounted filter at 40 cubic meters per minute": "Compares the raw amounts of 40 and 28 cubic meters without accounting for the different elapsed times, then gives the wall-mounted filter’s rate."
+    }
+  },
+  {
+    "slot": "P3",
+    "itemId": "ged.math.ur03b.p3.linen-turnaround",
+    "provenance": "Scenario, quantities, prompt, and worked solution independently created for this pilot.",
+    "distractors": {
+      "Harbor Linen at 30 tablecloths per hour": "Picks Harbor Linen based on the larger total, 60 versus 45, then reports its correctly computed rate of 60 ÷ 2 = 30.",
+      "Grove Linen at 60 tablecloths per hour": "Reads 75 minutes as 0.75 hour and computes 45 ÷ 0.75 = 60.",
+      "Harbor Linen at 48 tablecloths per hour": "Correctly converts Grove Linen’s time to 1.25 hours but divides Harbor Linen’s total by that time: 60 ÷ 1.25 = 48."
+    }
+  },
+  {
+    "slot": "P4",
+    "itemId": "ged.math.ur03b.p4.mobile-grooming",
+    "provenance": "Scenario, quantities, prompt, and worked solution independently created for this pilot.",
+    "distractors": {}
+  },
+  {
+    "slot": "I1",
+    "itemId": "ged.math.ur03b.i1.orchard-collection",
+    "provenance": "Scenario, quantities, prompt, and worked solution independently created for this pilot.",
+    "distractors": {
+      "The crew collected an average of 4 crates for each hour of the shift.": "Reads the three-hour shift as the basis of the rate and replaces per picker with per hour.",
+      "The crew collected a total of 4 crates over the whole shift.": "Keeps four crates and the shift, then reads four as the crew’s total by omitting the per-picker denominator.",
+      "The crew averaged 4 pickers for each crate collected over the whole shift.": "Reverses the rate unit from crates per picker to pickers per crate while keeping the stated number."
+    }
+  },
+  {
+    "slot": "I2",
+    "itemId": "ged.math.ur03b.i2.wool-spinning",
+    "provenance": "Scenario, quantities, prompt, and worked solution independently created for this pilot. The graph was drawn from original data for this item using Pillow.",
+    "distractors": {
+      "The spinner makes 150.0 meters of yarn per hour.": "Reads 150 meters at hour 4 and reports that plotted total as the amount for one hour.",
+      "The spinner makes 75.0 meters of yarn per hour.": "Reads a 150-meter rise from hour 4 to hour 8, then divides by the two horizontal grid intervals instead of the four hours they represent: 150 ÷ 2 = 75.",
+      "The spinner makes 112.5 meters of yarn per hour.": "Adds the two plotted amounts instead of finding their difference, then divides by the four-hour interval: (150 + 300) ÷ (8 − 4) = 112.5."
+    }
+  },
+  {
+    "slot": "I3",
+    "itemId": "ged.math.ur03b.i3.diving-tank",
+    "provenance": "Scenario, quantities, prompt, and worked solution independently created for this pilot. The data table was created for this item.",
+    "distractors": {}
+  },
+  {
+    "slot": "I4",
+    "itemId": "ged.math.ur03b.i4.food-truck-propane",
+    "provenance": "Scenario, quantities, prompt, and worked solution independently created for this pilot. The graph was drawn from original data for this item using Pillow.",
+    "distractors": {
+      "The amount remaining decreases by 0.75 pounds per hour.": "Uses the last point as a total-to-input ratio: 12 pounds remaining ÷ 16 elapsed hours = 0.75. Calls that quotient a decrease.",
+      "The amount remaining increases by 1.50 pounds per hour.": "Subtracts the propane values in reverse chronological order, 30 − 24 = +6, then divides by 8 − 4 = 4 and interprets the positive sign as an increase.",
+      "The amount remaining decreases by 3.00 pounds per hour.": "Finds the six-pound drop from hour 4 to hour 8, then divides by the two horizontal grid intervals instead of the four hours they represent: 6 ÷ 2 = 3."
+    }
+  }
+]

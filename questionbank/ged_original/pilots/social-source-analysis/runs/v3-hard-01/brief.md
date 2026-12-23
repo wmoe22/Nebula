@@ -1,0 +1,9 @@
+# SA6 · Can two records force a comparison of historical evidence?
+
+Create two new socialStudies / source-analysis hard choice items (120 seconds each), in order A and B. IDs ged.socialstudies.v3-hard-01.sa6a and ged.socialstudies.v3-hard-01.sa6b. In-house isolated practice drafts. No figures or outside tools. Use distinct original explicitly fictional historical records with attribution, date, audience and setting. Each passage is two records separated by one blank line, each record a heading on one line followed by a body on another line. No other line breaks.
+
+For each item ask which record is more useful for one precisely defined historical question and why. Both records should cover the topic, with competing strengths. Require comparing scope, date and what was actually measured. Vary which record wins. Give four equally specific plausible choices. Neither body alone should settle the question. Avoid a sole cautious answer or topic match. Explain the decisive evidence from both records, a likely mistake and the transferable method. Keep text compact.
+
+Plan two sensitivity tests per item, one per record. For each test change just ONE fact in that body while holding the other record, prompt and choices fixed. The new situation must uniquely support a DIFFERENT option. A different fact could change which reason applies even when the same record wins. Avoid solutions that depend on assuming unreported information. These probes are private tests, never inventory.
+
+Write bank/batches/submission.json and author.md with provenance, shortest route, alternatives and predicted difficulty. Write probes.json as an array of four objects with fields id (original item ID), record (1 or 2), old (unique exact substring of body), new (replacement), answer (exact option text), reason (why the changed key follows).

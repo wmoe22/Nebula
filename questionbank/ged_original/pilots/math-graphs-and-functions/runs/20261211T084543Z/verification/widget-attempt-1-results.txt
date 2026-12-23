@@ -1,0 +1,4 @@
+00:00 +0: loading /tmp/ged-percent-flutter.Dsv1tX/test/ged_pilot_phone_test.dart
+00:00 +0: GF5 at 320 logical pixels
+GF5 production practice path passed (choice)
+00:01 +1: All tests passed!

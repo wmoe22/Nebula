@@ -1,0 +1,354 @@
+[
+  {
+    "id": "ged.math.ur02.wax-pouring",
+    "subject": "math",
+    "skill": "unit-rates",
+    "variantGroup": "ged.math.ur02.wax-pouring.scenario",
+    "passageGroup": null,
+    "passage": null,
+    "figure": null,
+    "difficulty": "easy",
+    "format": "choice",
+    "expectedSeconds": 60,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "GPT-6.2 Sol (medium)",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "A candle maker pours 150 grams of wax in 5 minutes. On average, how many grams of wax does the candle maker pour per minute?",
+    "choices": [
+      "30 grams per minute",
+      "25 grams per minute",
+      "145 grams per minute",
+      "750 grams per minute"
+    ],
+    "solution": {
+      "answer": "30 grams per minute",
+      "explanation": "Divide the mass of wax poured by the time it took. 150 grams ÷ 5 minutes = 30 grams per minute."
+    }
+  },
+  {
+    "id": "ged.math.ur02.bottle-deposit",
+    "subject": "math",
+    "skill": "unit-rates",
+    "variantGroup": "ged.math.ur02.bottle-deposit.scenario",
+    "passageGroup": null,
+    "passage": null,
+    "figure": null,
+    "difficulty": "easy",
+    "format": "short",
+    "expectedSeconds": 60,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "GPT-6.2 Sol (medium)",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "A shopper gets $6.30 back for returning 18 bottles. Every bottle has the same deposit. What is the deposit per bottle? Enter the amount in dollars to the nearest cent.",
+    "choices": [],
+    "solution": {
+      "answer": "0.35",
+      "explanation": "Divide the total deposit refund by the number of bottles. $6.30 ÷ 18 = $0.35 per bottle.",
+      "accepted": [
+        "0.35",
+        ".35",
+        "$0.35",
+        "$.35"
+      ]
+    }
+  },
+  {
+    "id": "ged.math.ur02.mural-tiles",
+    "subject": "math",
+    "skill": "unit-rates",
+    "variantGroup": "ged.math.ur02.mural-tiles.scenario",
+    "passageGroup": "ged.math.ur02.mural-tiles.stimulus",
+    "passage": "Color | Tiles per box | Price per box\nRiver | 16 | $24\nMoss | 24 | $30\nClay | 12 | $21",
+    "figure": null,
+    "difficulty": "medium",
+    "format": "choice",
+    "expectedSeconds": 90,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "GPT-6.2 Sol (medium)",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "The table lists three tile colors for a mural. What is the price per tile for the Moss tiles?",
+    "choices": [
+      "$0.80 per tile",
+      "$1.25 per tile",
+      "$1.50 per tile",
+      "$2.50 per tile"
+    ],
+    "solution": {
+      "answer": "$1.25 per tile",
+      "explanation": "A Moss box contains 24 tiles and costs $30. To find dollars per tile, divide the box price by the number of tiles. $30 ÷ 24 = $1.25 per tile."
+    }
+  },
+  {
+    "id": "ged.math.ur02.bike-workshop",
+    "subject": "math",
+    "skill": "unit-rates",
+    "variantGroup": "ged.math.ur02.bike-workshop.scenario",
+    "passageGroup": null,
+    "passage": null,
+    "figure": null,
+    "difficulty": "medium",
+    "format": "short",
+    "expectedSeconds": 90,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "GPT-6.2 Sol (medium)",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "A community bike workshop received 36 bikes and repaired 27 of them during a 4.5-hour work session. On average, how many bikes did the workshop repair per hour? Enter a whole number.",
+    "choices": [],
+    "solution": {
+      "answer": "6",
+      "explanation": "Use the 27 bikes the workshop repaired and the 4.5 hours it spent working. 27 ÷ 4.5 = 6 bikes repaired per hour.",
+      "accepted": [
+        "6"
+      ]
+    }
+  },
+  {
+    "id": "ged.math.ur02.vegetable-boxes",
+    "subject": "math",
+    "skill": "unit-rates",
+    "variantGroup": "ged.math.ur02.vegetable-boxes.scenario",
+    "passageGroup": null,
+    "passage": null,
+    "figure": null,
+    "difficulty": "easy",
+    "format": "choice",
+    "expectedSeconds": 60,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "GPT-6.2 Sol (medium)",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "At a vegetable-box packing station, Team A packs 18 boxes in 3 minutes. Team B packs 24 boxes in 6 minutes. Which team packs more boxes per minute, and what is its rate?",
+    "choices": [
+      "Team B at 4 boxes per minute",
+      "Team A at 108 boxes per minute",
+      "Team A at 6 boxes per minute",
+      "Team B at 24 boxes per minute"
+    ],
+    "solution": {
+      "answer": "Team A at 6 boxes per minute",
+      "explanation": "Divide boxes by minutes for each team. Team A packs 18 ÷ 3 = 6 boxes per minute. Team B packs 24 ÷ 6 = 4 boxes per minute. Team A has the higher rate."
+    }
+  },
+  {
+    "id": "ged.math.ur02.ev-charging",
+    "subject": "math",
+    "skill": "unit-rates",
+    "variantGroup": "ged.math.ur02.ev-charging.scenario",
+    "passageGroup": null,
+    "passage": null,
+    "figure": null,
+    "difficulty": "medium",
+    "format": "choice",
+    "expectedSeconds": 90,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "GPT-6.2 Sol (medium)",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "An electric vehicle gains 48 miles of driving range in 30 minutes at Station A and 84 miles of driving range in 1 hour at Station B. Which station adds more driving range per hour, and at what rate?",
+    "choices": [
+      "Station B at 84 miles of range per hour",
+      "Station A at 160 miles of range per hour",
+      "Station B at 168 miles of range per hour",
+      "Station A at 96 miles of range per hour"
+    ],
+    "solution": {
+      "answer": "Station A at 96 miles of range per hour",
+      "explanation": "Thirty minutes is half an hour. Divide miles of range added by charging time in hours. Station A adds 48 ÷ 0.5 = 96 miles of range per hour. Station B adds 84 ÷ 1 = 84 miles of range per hour. Station A adds range faster."
+    }
+  },
+  {
+    "id": "ged.math.ur02.catalog-photos",
+    "subject": "math",
+    "skill": "unit-rates",
+    "variantGroup": "ged.math.ur02.catalog-photos.scenario",
+    "passageGroup": null,
+    "passage": null,
+    "figure": null,
+    "difficulty": "medium",
+    "format": "choice",
+    "expectedSeconds": 90,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "GPT-6.2 Sol (medium)",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "A catalog needs product photos. Studio East charges $24 for a set of 6 photos. Studio West charges $36 per dozen photos. Which studio charges less per photo, and what is its price per photo rounded to the nearest cent?",
+    "choices": [
+      "Studio West at $3.00 per photo",
+      "Studio East at $4.00 per photo",
+      "Studio East at $2.00 per photo",
+      "Studio West at $0.33 per photo"
+    ],
+    "solution": {
+      "answer": "Studio West at $3.00 per photo",
+      "explanation": "A dozen means 12 photos. Divide the package price in dollars by the number of photos. Studio East charges $24 ÷ 6 = $4.00 per photo. Studio West charges $36 ÷ 12 = $3.00 per photo. Studio West costs less per photo."
+    }
+  },
+  {
+    "id": "ged.math.ur02.refrigerated-storage",
+    "subject": "math",
+    "skill": "unit-rates",
+    "variantGroup": "ged.math.ur02.refrigerated-storage.scenario",
+    "passageGroup": null,
+    "passage": null,
+    "figure": null,
+    "difficulty": "hard",
+    "format": "short",
+    "expectedSeconds": 120,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "GPT-6.2 Sol (medium)",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "A market crew needs refrigerated storage for 8 hours at one location. Cooler A rents 6-hour blocks for $42 each. Cooler B rents 4-hour blocks for $32 each. The crew must buy whole blocks and pay for any unused hours in those blocks. How much less does the cheaper option cost per hour of actual use? Enter the amount in dollars to the nearest cent.",
+    "choices": [],
+    "solution": {
+      "answer": "2.50",
+      "explanation": "Both companies require two blocks. Cooler A charges 2 × $42 = $84 for 12 hours. Cooler B charges 2 × $32 = $64 for 8 hours. The crew uses 8 hours either way. Divide each total charge by 8 hours of use to get $10.50 per hour at Cooler A and $8.00 per hour at Cooler B. Cooler B costs $10.50 − $8.00 = $2.50 less per hour of actual use.",
+      "accepted": [
+        "2.50",
+        "$2.50",
+        "2.5",
+        "$2.5"
+      ]
+    }
+  },
+  {
+    "id": "ged.math.ur02.sign-language-captioning",
+    "subject": "math",
+    "skill": "unit-rates",
+    "variantGroup": "ged.math.ur02.sign-language-captioning.scenario",
+    "passageGroup": null,
+    "passage": null,
+    "figure": null,
+    "difficulty": "easy",
+    "format": "choice",
+    "expectedSeconds": 60,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "GPT-6.2 Sol (medium)",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "A team adds captions to sign-language videos at a rate of 4 minutes of video per hour of editing. What does this rate mean?",
+    "choices": [
+      "In one hour of editing, the team leaves 4 minutes of video waiting for captions.",
+      "In one hour of editing, the team captions 4 minutes of video.",
+      "In one hour of editing, the team spends 4 minutes working on captions.",
+      "In one hour of editing, the team cuts 4 minutes from the video."
+    ],
+    "solution": {
+      "answer": "In one hour of editing, the team captions 4 minutes of video.",
+      "explanation": "The numerator describes minutes of video that receive captions. The denominator is one hour of editing. Together they describe 4 minutes of video captioned for each hour of editing."
+    }
+  },
+  {
+    "id": "ged.math.ur02.reclaimed-timber",
+    "subject": "math",
+    "skill": "unit-rates",
+    "variantGroup": "ged.math.ur02.reclaimed-timber.scenario",
+    "passageGroup": "ged.math.ur02.reclaimed-timber.stimulus",
+    "passage": null,
+    "figure": {
+      "file": "ur02-timber-sanding.png",
+      "description": "Line graph titled Reclaimed Timber Sanding. Sanding time in hours is labeled from 0 to 8 in steps of 2. Area sanded in square feet is labeled from 0 to 20 in steps of 5. The line starts at the origin and has marked points at 2 hours and 5 square feet, and at 6 hours and 15 square feet."
+    },
+    "difficulty": "medium",
+    "format": "choice",
+    "expectedSeconds": 90,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "GPT-6.2 Sol (medium)",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "The graph shows the area of reclaimed timber sanded over time. Use the two marked points. How much area does the worker sand each hour?",
+    "choices": [
+      "0.4 square feet each hour",
+      "5.0 square feet each hour",
+      "2.5 square feet each hour",
+      "10.0 square feet each hour"
+    ],
+    "solution": {
+      "answer": "2.5 square feet each hour",
+      "explanation": "The marked points show 5 square feet at 2 hours and 15 square feet at 6 hours. The area increases by 15 − 5 = 10 square feet over 6 − 2 = 4 hours. Divide the area increase by the elapsed time. 10 ÷ 4 = 2.5 square feet each hour."
+    }
+  },
+  {
+    "id": "ged.math.ur02.seed-bank-humidity",
+    "subject": "math",
+    "skill": "unit-rates",
+    "variantGroup": "ged.math.ur02.seed-bank-humidity.scenario",
+    "passageGroup": "ged.math.ur02.seed-bank-humidity.stimulus",
+    "passage": "Time (hours) | Relative humidity (%)\n0.5 | 44\n2 | 41\n3.5 | 38",
+    "figure": null,
+    "difficulty": "medium",
+    "format": "short",
+    "expectedSeconds": 90,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "GPT-6.2 Sol (medium)",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "The table shows relative humidity in a seed bank storage room during a test. The humidity decreases at a constant rate. By how many percentage points does the relative humidity decrease per hour? Enter a whole number.",
+    "choices": [],
+    "solution": {
+      "answer": "2",
+      "explanation": "From 0.5 to 2 hours, relative humidity drops by 44 − 41 = 3 percentage points. The elapsed time is 2 − 0.5 = 1.5 hours. Divide the drop by the elapsed time. 3 ÷ 1.5 = 2 percentage points per hour. The next interval shows the same drop over the same time.",
+      "accepted": [
+        "2"
+      ]
+    }
+  },
+  {
+    "id": "ged.math.ur02.freight-locker",
+    "subject": "math",
+    "skill": "unit-rates",
+    "variantGroup": "ged.math.ur02.freight-locker.scenario",
+    "passageGroup": "ged.math.ur02.freight-locker.stimulus",
+    "passage": null,
+    "figure": {
+      "file": "ur02-freight-locker.png",
+      "description": "Line graph titled Freight Locker Charges. Storage time in days is labeled from 0 to 12 in steps of 2. Total charge in dollars is labeled from 0 to 70 in steps of 10. The plotted segment connects observations at 2 days and $20, 4 days and $30, and 10 days and $60."
+    },
+    "difficulty": "hard",
+    "format": "choice",
+    "expectedSeconds": 120,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "GPT-6.2 Sol (medium)",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "The graph shows the total charge for storing freight in a locker. The charge changes at a constant rate. Use two marked observations to determine how the total charge changes with each additional day of storage.",
+    "choices": [
+      "The total charge increases by $6 each day.",
+      "The total charge decreases by $5 each day.",
+      "The total charge increases by $4 each day.",
+      "The total charge increases by $5 each day."
+    ],
+    "solution": {
+      "answer": "The total charge increases by $5 each day.",
+      "explanation": "At 2 days the charge is $20, and at 10 days it is $60. The charge increases by $60 − $20 = $40 over 10 − 2 = 8 days. Divide the increase in dollars by the elapsed days. $40 ÷ 8 = $5 per additional day."
+    }
+  }
+]

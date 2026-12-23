@@ -1,0 +1,50 @@
+{
+  "author": "Codex GPT-6 author (linear-equations pilot)",
+  "model": "GPT-6",
+  "settings": {
+    "modelSelection": "inherited from the parent session",
+    "reasoningEffort": null,
+    "temperature": null,
+    "seed": null
+  },
+  "startedUtc": "2026-12-11T08:33:07Z",
+  "briefFrozenUtc": "2026-12-11T08:33:57Z",
+  "originalSubmissionUtc": "2026-12-11T08:34:52Z",
+  "retriesBeforeSubmission": 0,
+  "cost": null,
+  "provenance": {
+    "authoringInputs": [
+      "agent_prompts/math/linear-equations.md",
+      "agent_prompts/README.md",
+      "questionbank/ged_original/BLUEPRINT.md",
+      "questionbank/ged_original/GENERATION_PILOT.md",
+      "questionbank/ged_original/README.md",
+      "questionbank/ged_original/item_template.json"
+    ],
+    "textAndData": "All scenarios, values, prompt text, choices, and explanations were developed in-house from the abstract slots. Contexts and quantities are fictional. The two stand-alone equations use invented coefficients.",
+    "privateCalibrationMaterialsConsulted": false,
+    "media": []
+  },
+  "distractorRationales": {
+    "LE1": [
+      "A omits the 26 labels already available.",
+      "B swaps the starting amount and the per-sheet rate.",
+      "C adds 8 and s separately rather than multiplying them."
+    ],
+    "LE3": [
+      "B reverses the allowable direction.",
+      "C excludes exactly 180 pounds even though the stated maximum is inclusive.",
+      "D omits the props already on the cart."
+    ],
+    "LE5": [
+      "A reports the 5 additional minutes needed for a twelfth song as the time remaining.",
+      "C counts the partially available twelfth song as complete.",
+      "D allocates all 97 minutes to songs by omitting setup time."
+    ],
+    "LE6": [
+      "A uses the first whole minute when Scanner A is ahead by any amount.",
+      "B rounds the time boundary down to minute 22.",
+      "D counts Scanner B as scanning from minute zero."
+    ]
+  }
+}

@@ -1,0 +1,176 @@
+[
+  {
+    "id": "ged.science.v2-evidence-01.se1",
+    "subject": "science",
+    "skill": "scientific-evidence",
+    "variantGroup": "sci-evidence-aquarium-snails",
+    "passageGroup": null,
+    "passage": null,
+    "figure": null,
+    "difficulty": "easy",
+    "format": "choice",
+    "expectedSeconds": 60,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "Codex",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "Kira claims that the snails in her classroom aquarium spend more time near the bottom than near the surface. Which observation best supports her claim?",
+    "choices": [
+      "The snails moved faster when they were near the bottom than when they were near the surface.",
+      "Over one hour, the snails averaged 42 minutes near the bottom and 12 minutes near the surface.",
+      "The snails were easier to see near the bottom than near the surface.",
+      "The snails had more room to move near the bottom than near the surface."
+    ],
+    "solution": {
+      "answer": "Over one hour, the snails averaged 42 minutes near the bottom and 12 minutes near the surface.",
+      "explanation": "The observation compares how long the snails stayed in the two locations. They spent 42 minutes near the bottom and only 12 near the surface. To support a claim about time spent, look for evidence that measures time in each location."
+    }
+  },
+  {
+    "id": "ged.science.v2-evidence-01.se2",
+    "subject": "science",
+    "skill": "scientific-evidence",
+    "variantGroup": "sci-evidence-leaf-cover-runoff",
+    "passageGroup": null,
+    "passage": null,
+    "figure": null,
+    "difficulty": "easy",
+    "format": "choice",
+    "expectedSeconds": 60,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "Codex",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "Students set two identical trays of soil at the same slope. They covered the soil in one tray with dry leaves and poured the same amount of water over each tray. In all three trials, some soil washed out of both trays, but less soil washed out of the covered tray. Which conclusion follows from these observations?",
+    "choices": [
+      "The leaf cover kept more water in the covered tray.",
+      "The soil washed out mostly at the start of each trial.",
+      "The leaf cover would reduce soil loss by the same amount on a steeper slope.",
+      "Under the conditions tested, the leaf cover reduced how much soil washed out."
+    ],
+    "solution": {
+      "answer": "Under the conditions tested, the leaf cover reduced how much soil washed out.",
+      "explanation": "With the same slope and amount of water, less soil washed out of the covered tray in each trial. This supports a reduction in soil loss for the setup the students tested. Match the scope of a conclusion to the conditions and measurements in the study."
+    }
+  },
+  {
+    "id": "ged.science.v2-evidence-01.se3",
+    "subject": "science",
+    "skill": "scientific-evidence",
+    "variantGroup": "sci-evidence-sound-divider",
+    "passageGroup": null,
+    "passage": null,
+    "figure": null,
+    "difficulty": "medium",
+    "format": "choice",
+    "expectedSeconds": 90,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "Codex",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "A class used a sound meter to test whether a divider between a speaker and the meter reduced the sound reaching the meter. One student thinks the readings dropped because someone turned down the speaker.\n\nTest 1: The reading dropped 10 decibels when the divider was put in place. The speaker setting was unrecorded.\nTest 2: The reading dropped 5 decibels when the divider was put in place. The speaker setting was locked at the same level throughout.\n\nWhich test better addresses the student's explanation, and why?",
+    "choices": [
+      "Test 1, because the larger drop is stronger evidence that the divider caused it.",
+      "Test 1, because the larger drop shows the speaker was louder at the start.",
+      "Test 2, because the reading dropped while the speaker setting stayed fixed.",
+      "Test 2, because the smaller drop shows that the speaker was turned down only slightly."
+    ],
+    "solution": {
+      "answer": "Test 2, because the reading dropped while the speaker setting stayed fixed.",
+      "explanation": "In Test 2 the sound reading dropped even though nobody could turn down the speaker. The bigger drop in Test 1 could still include the effect of a change in the speaker setting. When two explanations compete, give more weight to a test that holds the factor in the competing explanation constant."
+    }
+  },
+  {
+    "id": "ged.science.v2-evidence-01.se4",
+    "subject": "science",
+    "skill": "scientific-evidence",
+    "variantGroup": "sci-evidence-dawn-fog-model",
+    "passageGroup": null,
+    "passage": null,
+    "figure": null,
+    "difficulty": "medium",
+    "format": "choice",
+    "expectedSeconds": 90,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "Codex",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "A classroom model predicts fog by dawn when the air temperature drops at least 4°C from evening to dawn and the wind speed at dawn is below 5 km/h. It predicts no fog if either condition fails. On which night does this model predict fog?",
+    "choices": [
+      "The temperature drops from 16°C to 12°C, and the dawn wind speed is 4 km/h.",
+      "The temperature drops from 18°C to 13°C, and the dawn wind speed is 5 km/h.",
+      "The temperature drops from 15°C to 12°C, and the dawn wind speed is 3 km/h.",
+      "The temperature drops from 17°C to 14°C, and the dawn wind speed is 6 km/h."
+    ],
+    "solution": {
+      "answer": "The temperature drops from 16°C to 12°C, and the dawn wind speed is 4 km/h.",
+      "explanation": "The temperature drops from 16°C to 12°C, exactly 4°C, which meets the minimum. The dawn wind speed of 4 km/h is also below 5 km/h. A prediction that depends on two conditions requires checking both conditions, including whether each cutoff is allowed."
+    }
+  },
+  {
+    "id": "ged.science.v2-evidence-01.se5",
+    "subject": "science",
+    "skill": "scientific-evidence",
+    "variantGroup": "sci-evidence-seedling-growth-rooms",
+    "passageGroup": null,
+    "passage": null,
+    "figure": null,
+    "difficulty": "medium",
+    "format": "choice",
+    "expectedSeconds": 90,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "Codex",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "Students put 12 bean seedlings in a cool room and 12 in a warm room. All seedlings got the same amount of water and the same kind of soil. The warm room's lamps stayed on four hours longer each day. After two weeks, the seedlings in the warm room had grown more in height on average. The students concluded that the higher temperature caused the extra growth. What leaves another explanation for the extra growth open?",
+    "choices": [
+      "The study used only bean seedlings, so other kinds of seedlings might grow differently.",
+      "The seedlings in the warmer room also got more hours of light, which could have affected their growth.",
+      "The study measured height, so the result leaves open how much the roots grew.",
+      "The trial lasted only two weeks, so the difference might change over a longer period."
+    ],
+    "solution": {
+      "answer": "The seedlings in the warmer room also got more hours of light, which could have affected their growth.",
+      "explanation": "The group that grew more had both higher temperatures and more hours of light. The longer light exposure could account for some or all of the extra growth. When two factors change together, the result cannot tell you how much either factor contributed."
+    }
+  },
+  {
+    "id": "ged.science.v2-evidence-01.se6",
+    "subject": "science",
+    "skill": "scientific-evidence",
+    "variantGroup": "sci-evidence-felt-wrap-cooling",
+    "passageGroup": null,
+    "passage": null,
+    "figure": null,
+    "difficulty": "hard",
+    "format": "choice",
+    "expectedSeconds": 120,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "Codex",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "A class tested whether a felt wrap slowed the cooling of water in a cup. In each test, students put equal amounts of water in two identical cups and wrapped one cup in felt. They measured the water temperature at the start and after ten minutes.\n\nStill air: The wrapped cup went from 50°C to 45°C. The bare cup went from 50°C to 42°C.\nAir from a fan blowing equally on both cups: The wrapped cup went from 55°C to 45°C. The bare cup went from 48°C to 42°C.\n\nWhich conclusion best fits both tests?",
+    "choices": [
+      "The wrap appeared to slow cooling in still air, and the fan test shows that the effect reverses in moving air.",
+      "The wrap appeared to speed up cooling in still air, and the unequal starting temperatures leave its effect in moving air uncertain.",
+      "The wrap appeared to slow cooling in both tests because the wrapped cup finished warmer each time.",
+      "The wrap appeared to slow cooling in still air, and the unequal starting temperatures leave its effect in moving air uncertain."
+    ],
+    "solution": {
+      "answer": "The wrap appeared to slow cooling in still air, and the unequal starting temperatures leave its effect in moving air uncertain.",
+      "explanation": "In still air, the wrapped cup cooled by 5°C and the bare cup by 8°C. With the fan, the wrapped cup cooled by 10°C and the bare cup by 6°C, but the two cups started at different temperatures. The larger drop in the wrapped cup could be due to its higher starting temperature. Compare changes over the same interval and check whether the starting conditions let you attribute those changes to the factor being tested."
+    }
+  }
+]

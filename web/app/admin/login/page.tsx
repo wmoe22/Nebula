@@ -1,7 +1,7 @@
 "use client";
 
 import { useRef, useState, type FormEvent } from "react";
-import Image from "next/image";
+import { NebulaLogo } from "@/components/NebulaLogo";
 import { useRouter } from "next/navigation";
 import { getSupabaseClient } from "@/lib/supabase";
 import { useI18n } from "@/lib/i18n";
@@ -63,16 +63,16 @@ export default function AdminLoginPage() {
           type="button"
           onClick={toggleLocale}
           lang={locale === "en" ? "my" : "en"}
-          className="admin-login-secondary min-h-11 rounded-lg border px-3 text-sm font-medium"
+          className="admin-login-secondary min-h-11 border px-3 text-sm font-medium"
         >
           {t.common.languageToggle}
         </button>
       </div>
       <div className="grid grid-cols-[minmax(0,1fr)] place-items-center pb-10 pt-6 sm:pb-16">
-        <div className="admin-login-card w-full max-w-md rounded-2xl border bg-white p-6 sm:p-9">
+        <div className="admin-login-card w-full max-w-md border p-6 sm:p-9">
           <div className="mb-7 flex items-center gap-3">
-            <Image src="/nebula-mark.svg" alt="" width={38} height={38} className="rounded-lg" />
-            <span className="text-lg font-semibold tracking-tight">Nebula</span>
+            <NebulaLogo alt="Nebula" size={64} />
+            <span lang="en" className="text-lg font-semibold tracking-tight">GED Prep</span>
           </div>
           <h1 className="text-2xl font-semibold tracking-tight sm:text-[1.75rem]">{t.auth.loginTitle}</h1>
           <p className="admin-login-muted mt-2 text-sm">{t.auth.loginSubtitle}</p>
@@ -90,7 +90,7 @@ export default function AdminLoginPage() {
                 required
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
-                className="admin-login-input mt-1.5 min-h-11 w-full rounded-lg border px-3 text-sm"
+                className="admin-login-input mt-1.5 min-h-11 w-full border px-3 text-sm"
               />
             </div>
             <div>
@@ -106,13 +106,13 @@ export default function AdminLoginPage() {
                   required
                   value={password}
                   onChange={(e) => setPassword(e.target.value)}
-                  className="admin-login-input min-h-11 min-w-0 flex-1 rounded-lg border px-3 text-sm"
+                  className="admin-login-input min-h-11 min-w-0 flex-1 border px-3 text-sm"
                 />
                 <button
                   type="button"
                   aria-controls="admin-password"
                   onClick={() => setPasswordVisible((visible) => !visible)}
-                  className="admin-login-secondary shrink-0 rounded-lg border px-3 text-sm font-medium"
+                  className="admin-login-secondary shrink-0 border px-3 text-sm font-medium"
                 >
                   {passwordVisible ? t.auth.hidePassword : t.auth.showPassword}
                 </button>
@@ -120,7 +120,7 @@ export default function AdminLoginPage() {
             </div>
 
             {error && (
-              <p role="alert" className="rounded-lg bg-red-50 px-3 py-2 text-sm text-red-800">
+              <p role="alert" className="px-3 py-2 text-sm">
                 {error}
               </p>
             )}
@@ -128,7 +128,7 @@ export default function AdminLoginPage() {
             <button
               type="submit"
               disabled={submitting}
-              className="admin-login-submit min-h-12 w-full rounded-lg px-4 py-2.5 text-sm font-semibold disabled:opacity-60"
+              className="admin-login-submit min-h-12 w-full px-4 py-2.5 text-sm font-semibold disabled:opacity-60"
             >
               {submitting ? t.auth.signingIn : t.auth.signIn}
             </button>

@@ -1,0 +1,31 @@
+[
+  {
+    "id": "ged.languagearts.v2-reading-01-pool-class-schedule",
+    "subject": "languageArts",
+    "skill": "reading-evidence",
+    "variantGroup": "v2-reading-01-pool-class-schedule",
+    "passageGroup": "v2-reading-01-pool-class-schedule",
+    "passage": "At the Mill Street Pool, beginner swimming lessons ran for six Thursdays in a row. The same families usually signed up each season. When the pool added a second Thursday class, both classes ended up with open places. Staff asked people who had inquired about lessons why they had decided against enrolling.\n\nSome people said their workdays changed from week to week. Others shared a car and could seldom count on having it every Thursday. The pool decided to offer the same beginner lesson twice a week at different times. Swimmers could reserve either session and, if their plans changed, move to an available place in the other one.\n\nThe first session on Saturday drew several swimmers who had never taken a class at the pool. As the weeks went on, some beginners switched back and forth between sessions. Staff started keeping one space open in each session until the day of the lesson so that people had a better chance of switching.",
+    "figure": null,
+    "difficulty": "medium",
+    "format": "choice",
+    "expectedSeconds": 90,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "reading-author-v2",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "Which statement best expresses the central idea of the passage?",
+    "choices": [
+      "Saturday lessons drew several swimmers who were new to the pool.",
+      "The pool expanded its lessons because the original Thursday class filled up.",
+      "Learning why people stayed away helped the pool design lessons they could attend.",
+      "The pool attracted more beginners by offering different lessons on different days."
+    ],
+    "solution": {
+      "answer": "Learning why people stayed away helped the pool design lessons they could attend.",
+      "explanation": "The first paragraph raises a problem that an extra Thursday class could not solve. The second explains what the pool learned and changed. The third shows how beginners used the new options. Saturday attendance is one result of that change. When two choices are true, check which one also explains the problem and the response."
+    }
+  }
+]

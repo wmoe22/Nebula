@@ -1,0 +1,16 @@
+00:00 +0: loading /tmp/ged-percent-flutter.Dsv1tX/test/ged_pilot_phone_test.dart
+00:00 +0: ED1 at 320 logical pixels
+ED1 production practice path passed (choice)
+00:01 +1: ED2 at 320 logical pixels
+ED2 production practice path passed (choice)
+00:01 +2: ED3 at 320 logical pixels
+ED3 full passage bounds Size(247.0, 416.0)
+ED3 production practice path passed (choice)
+00:02 +3: ED4 at 320 logical pixels
+ED4 production practice path passed (choice)
+00:02 +4: ED5 at 320 logical pixels
+ED5 production practice path passed (choice)
+00:03 +5: ED6 at 320 logical pixels
+ED6 full passage bounds Size(247.0, 728.0)
+ED6 production practice path passed (choice)
+00:04 +6: All tests passed!

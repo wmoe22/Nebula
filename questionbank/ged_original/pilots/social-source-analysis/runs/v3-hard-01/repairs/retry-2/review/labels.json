@@ -1,0 +1,12 @@
+{
+  "Q1": {
+    "prompt": "A historian wants to calculate the share of mill workers’ completed ferry trips from Larkport’s two terminals that actually left after 8 p.m. in the first week of the new timetable. Which records give enough information to calculate that share from their own tables, and why?",
+    "passage": "Record 1 · Fictional ferry log summary · Larkport dispatch office, October 8, 1912 · Clerk Ada Moss to the ferry superintendent\n\nRecord 2 · Fictional revenue report · Larkport ferry office, October 9, 1912 · Manager Felix Reed to the harbor board",
+    "choices": [
+      "Neither record. The log covers an earlier week, and the report groups trips by booked departure time.",
+      "Record 1 alone. The log gives the counts needed for the target week, while the report groups trips by booked departure time.",
+      "Record 2 alone. The report groups trips by actual departure time, while the log covers an earlier week.",
+      "Both records. Each gives enough information about actual departures from both terminals during the target week."
+    ]
+  }
+}

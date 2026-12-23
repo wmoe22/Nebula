@@ -1,0 +1,58 @@
+[
+  {
+    "label": "Q001",
+    "prompt": "A rain barrel held 18.5 liters of water. A gardener used 6.2 liters. How many liters are left in the barrel? Enter the number only.",
+    "format": "short",
+    "choices": []
+  },
+  {
+    "label": "Q002",
+    "prompt": "A clay sample must weigh more than 3/8 kilogram and less than 2/5 kilogram. Which sample meets both requirements?",
+    "format": "choice",
+    "choices": [
+      "0.35 kilogram",
+      "0.40 kilogram",
+      "0.38 kilogram",
+      "0.48 kilogram"
+    ]
+  },
+  {
+    "label": "Q003",
+    "prompt": "A bakery starts with 8.5 kilograms of flour, uses 2 3/4 kilograms, then receives 1.5 kilograms. It must keep at least 2.5 kilograms for later. The bakery packs any extra flour into bags that each hold 0.75 kilogram. What is the greatest number of full bags it can pack?",
+    "format": "choice",
+    "choices": [
+      "4 bags",
+      "6 bags",
+      "7 bags",
+      "9 bags"
+    ]
+  },
+  {
+    "label": "Q004",
+    "prompt": "A freight lift displays negative level numbers below street level and positive level numbers above it. The lift makes stops at levels −3, 5, and −12. Which list puts the stops in order from lowest to highest?",
+    "format": "choice",
+    "choices": [
+      "−3, 5, −12",
+      "−3, −12, 5",
+      "5, −3, −12",
+      "−12, −3, 5"
+    ]
+  },
+  {
+    "label": "Q005",
+    "prompt": "In a game that deducts points for errors, Lena begins a round with −3.5 points. She ends it with 4.25 points, and Mateo ends it with 6.75 points. Which calculation gives the net change in Lena’s score for the round?",
+    "format": "choice",
+    "choices": [
+      "4.25 − 3.5 = 0.75 points",
+      "6.75 − (−3.5) = 10.25 points",
+      "4.25 − (−3.5) = 7.75 points",
+      "−3.5 − 4.25 = −7.75 points"
+    ]
+  },
+  {
+    "label": "Q006",
+    "prompt": "A roll holds 2 1/8 meters of ribbon. Maya cuts off 3/4 meter. How many meters of ribbon remain? Enter the exact amount as a decimal, without units.",
+    "format": "short",
+    "choices": []
+  }
+]

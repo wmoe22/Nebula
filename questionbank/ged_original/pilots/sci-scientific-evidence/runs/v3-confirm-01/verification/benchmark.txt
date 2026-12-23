@@ -1,0 +1,5 @@
+ged.math.maintenance-response-frequency-median [(3, 3), (2, 3)]
+ged.socialstudies.seasonal-market-stall-gap [1, 3]
+Verified 24 comparisons against the blind mappings.
+target {'Tradeoff': 5, 'V1': 2, 'V2': 2}
+control {'V2': 7, 'V1': 2, 'Unresolved': 1, 'Tradeoff': 3, 'Tie': 2}

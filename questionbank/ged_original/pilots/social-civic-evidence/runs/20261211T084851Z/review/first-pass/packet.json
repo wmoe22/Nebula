@@ -1,0 +1,104 @@
+[
+  {
+    "slot": "CE1",
+    "format": "choice",
+    "passage": "Larchwick town charter (fictional)\n\nThe finance committee prepares the proposed annual budget. The town council adopts the final budget. The treasurer pays bills that the adopted budget authorizes. Residents may comment on spending proposals at a public meeting.",
+    "prompt": "The town has adopted its final annual budget. Which body had the authority to take that action?",
+    "choices": [
+      "The finance committee",
+      "The town council",
+      "The treasurer’s office",
+      "The residents at the public meeting"
+    ],
+    "tools": {
+      "calculator": false,
+      "formulaSheet": false,
+      "scratchPaper": true
+    }
+  },
+  {
+    "slot": "CE2",
+    "format": "choice",
+    "passage": "Rivenset Transit Board · Fare rule (fictional)\n\nBefore voting on a fare increase, the board must post the proposal and hold a public hearing. Once it approves a rate, the board must publish the new fare before it takes effect.",
+    "prompt": "Which action must the transit board take before it votes on a fare increase?",
+    "choices": [
+      "Start collecting the proposed fare.",
+      "Have riders vote on the fare increase.",
+      "Publish the approved fare.",
+      "Hold a public hearing on the proposal."
+    ],
+    "tools": {
+      "calculator": false,
+      "formulaSheet": false,
+      "scratchPaper": true
+    }
+  },
+  {
+    "slot": "CE3",
+    "format": "choice",
+    "passage": "U.S. Constitution, Article I, Section 7 (paraphrase)\n\nCongress can enact a bill over the president’s veto if at least two-thirds of those voting in each chamber agree to pass it again and a quorum is present in each chamber.\n\nHypothetical case: The president returns a vetoed bill to the House, where it began. The House votes again and exceeds two-thirds. The Senate then votes and reaches exactly two-thirds. Both chambers have a quorum.",
+    "prompt": "What is the result under this constitutional check?",
+    "choices": [
+      "Congress overrides the veto because both chambers meet the required threshold.",
+      "The veto stands because the Senate must exceed two-thirds.",
+      "The House overrides the veto by itself because the bill began there.",
+      "The original votes decide the bill’s status because both chambers had already passed it before the veto."
+    ],
+    "tools": {
+      "calculator": false,
+      "formulaSheet": false,
+      "scratchPaper": true
+    }
+  },
+  {
+    "slot": "CE4",
+    "format": "choice",
+    "passage": "Stonehaven City and Briar County · Swimming area agreement (fictional)\n\nThe city parks department can order temporary closures for repairs at city-run swimming areas. When an official water test shows contamination at any public swimming area in the county, the county health office has authority to order a closure for that reason. Site staff carry out closure orders by posting signs.\n\nAt a city-run swimming area, an official water test confirms contamination on a day when the city has no repairs scheduled.",
+    "prompt": "Under the agreement, who has authority to order the closure in this case?",
+    "choices": [
+      "The city parks department, because it operates the swimming area.",
+      "Site staff, because they post closure signs.",
+      "The county health office, because the water test confirmed contamination.",
+      "Both offices together, because the site is run by the city and lies in the county."
+    ],
+    "tools": {
+      "calculator": false,
+      "formulaSheet": false,
+      "scratchPaper": true
+    }
+  },
+  {
+    "slot": "CE5",
+    "format": "choice",
+    "passage": "Calderwake City Permit Office · Summary of a one-month trial (fictional)\n\nThe office kept separate records for people who arrived without an appointment, called walk-ins, and people with appointments. It tracked both the wait before reaching a counter and the time spent with a worker at the counter. The median describes the middle of the times when they are put in order. During the trial, a second counter opened each morning.",
+    "prompt": "Which finding directly supports the claim that the typical walk-in waited less before reaching a counter in the trial month than in the month immediately before?",
+    "choices": [
+      "The median wait for walk-ins was 15 minutes during the trial and 16 minutes in the month after it.",
+      "The median wait for walk-ins fell from 24 minutes in the month before the trial to 15 minutes during it.",
+      "The median wait for people with appointments fell from 22 minutes in the month before the trial to 12 minutes during it.",
+      "The median time with a worker at the counter for walk-ins fell from 13 minutes in the month before the trial to 9 minutes during it."
+    ],
+    "tools": {
+      "calculator": false,
+      "formulaSheet": false,
+      "scratchPaper": true
+    }
+  },
+  {
+    "slot": "CE6",
+    "format": "choice",
+    "passage": "Dunwick City grant panel · Decision rule and proposal evidence (fictional)\n\nFund the lowest-cost eligible plan. An eligible plan must cost at most $24,000 in its first year and offer weekly pantry pickup after 6 p.m. to at least 50 households that cannot use current pickup hours.\n\nMobile plan: The organizer argues it reaches more households overall. Its $22,000 proposal provides weekly evening pickup to 78 households, including 47 that cannot use current hours.\n\nLibrary plan: The organizer argues it reaches more households shut out by current hours. Its $23,400 proposal provides weekly evening pickup to 68 households, including 14 that can already use current hours. The other households cannot.",
+    "prompt": "Which decision is supported by the evidence and the panel’s rule?",
+    "choices": [
+      "Fund the mobile plan because it costs less and reaches more households overall.",
+      "Fund the library plan because it has the lower first-year cost.",
+      "Fund neither plan because the mobile plan reaches too few qualifying households and the library plan costs more than the mobile plan.",
+      "Fund the library plan because it reaches 54 households that cannot use current hours and stays within the cost cap."
+    ],
+    "tools": {
+      "calculator": false,
+      "formulaSheet": false,
+      "scratchPaper": true
+    }
+  }
+]

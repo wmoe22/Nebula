@@ -1,0 +1,45 @@
+{
+  "author": "Codex GPT-6.2 Sol author (scientific-evidence pilot)",
+  "model": "GPT-6.2 Sol",
+  "settings": {
+    "modelSelection": "explicit dispatch override",
+    "reasoningEffort": "medium",
+    "temperature": null,
+    "seed": null
+  },
+  "startedUtc": "2026-12-11T08:52:05Z",
+  "briefFrozenUtc": "2026-12-11T08:53:00Z",
+  "originalSubmissionUtc": "2026-12-11T08:54:27Z",
+  "retriesBeforeSubmission": 1,
+  "cost": null,
+  "provenance": {
+    "authoringInputs": [
+      "agent_prompts/sci/scientific-evidence.md",
+      "agent_prompts/README.md",
+      "questionbank/ged_original/BLUEPRINT.md",
+      "questionbank/ged_original/GENERATION_PILOT.md",
+      "questionbank/ged_original/README.md",
+      "questionbank/ged_original/item_template.json"
+    ],
+    "textAndData": "All studies are visibly labeled fictional. Measurements, scenarios and modeled conditions were developed in-house for instruction. All scientific relationships needed for the tasks are supplied in the stimuli.",
+    "privateCalibrationMaterialsConsulted": false,
+    "media": []
+  },
+  "contextsBySlot": {
+    "SE1": "life science",
+    "SE2": "Earth science",
+    "SE3": "Earth science",
+    "SE4": "physical science",
+    "SE5": "life science",
+    "SE6": "physical science"
+  },
+  "designNotes": {
+    "SE1": "Photos establish new leaves. A describes soil condition, B existing leaves, and D stem growth.",
+    "SE2": "End-to-end change is 5 versus 1 cm. B reverses the posts, C extends readings to the shore, and D infers lake volume.",
+    "SE3": "Orange grains support a source inference more directly than accumulation. A invents a time limit, B mistakes count increase for source identity, and C extends evidence about some grains to all grains.",
+    "SE4": "Hold force and track fixed while increasing load. A applies the model outside the track condition, C reverses the load effect, and D changes two factors.",
+    "SE5": "Starting height may differ. A invents a watering-frequency difference, C contradicts the stated equal amounts, and D contradicts the shared elapsed time.",
+    "SE6": "The seal ranking reverses across gates. B assumes gap width was isolated, C generalizes one gate's result to all wider gaps, and D treats one result as the result for both gates."
+  },
+  "preSubmissionRevision": "Before blind dispatch, tightened answer option length in SE3 and stated identical daily frequency in SE5 to rule out a competing interpretation."
+}

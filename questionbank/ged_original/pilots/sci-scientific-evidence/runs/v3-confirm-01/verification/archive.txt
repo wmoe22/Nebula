@@ -1,0 +1,59 @@
+questionbank/ged_original/pilots/sci-scientific-evidence/runs/v3-confirm-01/brief.md: OK
+questionbank/ged_original/pilots/sci-scientific-evidence/runs/v3-confirm-01/review/controls-editor.md: OK
+questionbank/ged_original/pilots/sci-scientific-evidence/runs/v3-confirm-01/review/controls-reader.md: OK
+questionbank/ged_original/pilots/sci-scientific-evidence/runs/v3-confirm-01/review/controls.json: OK
+questionbank/ged_original/pilots/sci-scientific-evidence/runs/v3-confirm-01/bank/batches/submission.json: OK
+questionbank/ged_original/pilots/sci-scientific-evidence/runs/v3-confirm-01/author-notes.md: OK
+questionbank/ged_original/pilots/sci-scientific-evidence/runs/v3-confirm-01/review/blind-editor.md: OK
+questionbank/ged_original/pilots/sci-scientific-evidence/runs/v3-confirm-01/review/blind-reader.md: OK
+questionbank/ged_original/pilots/sci-scientific-evidence/runs/v3-confirm-01/review/round-1/editor.json: OK
+questionbank/ged_original/pilots/sci-scientific-evidence/runs/v3-confirm-01/review/round-1/private-map.json: OK
+questionbank/ged_original/pilots/sci-scientific-evidence/runs/v3-confirm-01/review/round-1/reader.json: OK
+questionbank/ged_original/pilots/sci-scientific-evidence/runs/v3-confirm-01/review/round-1/learner/questions.json: OK
+questionbank/ged_original/pilots/sci-scientific-evidence/runs/v3-confirm-01/review/first.json: OK
+questionbank/ged_original/pilots/sci-scientific-evidence/runs/v3-confirm-01/review/second.json: OK
+questionbank/ged_original/pilots/sci-scientific-evidence/runs/v3-confirm-01/review/neither.json: OK
+questionbank/ged_original/pilots/sci-scientific-evidence/runs/v3-confirm-01/review/first.md: OK
+questionbank/ged_original/pilots/sci-scientific-evidence/runs/v3-confirm-01/review/second.md: OK
+questionbank/ged_original/pilots/sci-scientific-evidence/runs/v3-confirm-01/review/neither.md: OK
+questionbank/ged_original/pilots/sci-scientific-evidence/runs/v3-confirm-01/review/controls-check.md: OK
+questionbank/ged_original/pilots/sci-scientific-evidence/runs/v3-confirm-01/repairs/brief.md: OK
+questionbank/ged_original/pilots/sci-scientific-evidence/runs/v3-confirm-01/repairs/bank/batches/submission.json: OK
+questionbank/ged_original/pilots/sci-scientific-evidence/runs/v3-confirm-01/repairs/author-notes.md: OK
+questionbank/ged_original/pilots/sci-scientific-evidence/runs/v3-confirm-01/repairs/clarification/bank/batches/submission.json: OK
+questionbank/ged_original/pilots/sci-scientific-evidence/runs/v3-confirm-01/repairs/review/round-1/check.json: OK
+questionbank/ged_original/pilots/sci-scientific-evidence/runs/v3-confirm-01/repairs/review/round-1/editor.json: OK
+questionbank/ged_original/pilots/sci-scientific-evidence/runs/v3-confirm-01/repairs/review/round-1/private-map.json: OK
+questionbank/ged_original/pilots/sci-scientific-evidence/runs/v3-confirm-01/repairs/review/round-1/learner/questions.json: OK
+questionbank/ged_original/pilots/sci-scientific-evidence/runs/v3-confirm-01/repairs/review/first.json: OK
+questionbank/ged_original/pilots/sci-scientific-evidence/runs/v3-confirm-01/repairs/review/second.json: OK
+questionbank/ged_original/pilots/sci-scientific-evidence/runs/v3-confirm-01/repairs/review/neither.json: OK
+questionbank/ged_original/pilots/sci-scientific-evidence/runs/v3-confirm-01/repairs/review/blind-check.md: OK
+questionbank/ged_original/pilots/sci-scientific-evidence/runs/v3-confirm-01/repairs/review/first.md: OK
+questionbank/ged_original/pilots/sci-scientific-evidence/runs/v3-confirm-01/repairs/review/second.md: OK
+questionbank/ged_original/pilots/sci-scientific-evidence/runs/v3-confirm-01/review/ratings.csv: OK
+questionbank/ged_original/pilots/sci-scientific-evidence/runs/v3-confirm-01/review/editorial.md: OK
+questionbank/ged_original/pilots/sci-scientific-evidence/runs/v3-confirm-01/repairs/review/neither.md: OK
+questionbank/ged_original/pilots/sci-scientific-evidence/runs/v3-confirm-01/retry-2/brief.md: OK
+questionbank/ged_original/pilots/sci-scientific-evidence/runs/v3-confirm-01/retry-2/bank/batches/submission.json: OK
+questionbank/ged_original/pilots/sci-scientific-evidence/runs/v3-confirm-01/retry-2/author-notes.md: OK
+questionbank/ged_original/pilots/sci-scientific-evidence/runs/v3-confirm-01/review/controls-last-recheck.md: OK
+questionbank/ged_original/pilots/sci-scientific-evidence/runs/v3-confirm-01/review/controls-last.md: OK
+questionbank/ged_original/pilots/sci-scientific-evidence/runs/v3-confirm-01/retry-2/review/round-1/editor.json: OK
+questionbank/ged_original/pilots/sci-scientific-evidence/runs/v3-confirm-01/retry-2/review/round-1/last.json: OK
+questionbank/ged_original/pilots/sci-scientific-evidence/runs/v3-confirm-01/retry-2/review/round-1/private-map.json: OK
+questionbank/ged_original/pilots/sci-scientific-evidence/runs/v3-confirm-01/retry-2/review/round-1/learner/questions.json: OK
+questionbank/ged_original/pilots/sci-scientific-evidence/runs/v3-confirm-01/retry-2/review/neither.json: OK
+questionbank/ged_original/pilots/sci-scientific-evidence/runs/v3-confirm-01/retry-2/review/neither.md: OK
+questionbank/ged_original/pilots/sci-scientific-evidence/runs/v3-confirm-01/retry-2/review/blind-last.md: OK
+questionbank/ged_original/pilots/sci-scientific-evidence/runs/v3-confirm-01/repairs/review/ratings.csv: OK
+questionbank/ged_original/pilots/sci-scientific-evidence/runs/v3-confirm-01/repairs/review/editorial.md: OK
+questionbank/ged_original/pilots/sci-scientific-evidence/runs/v3-confirm-01/retry-2/review/ratings.csv: OK
+questionbank/ged_original/pilots/sci-scientific-evidence/runs/v3-confirm-01/retry-2/review/editorial.md: OK
+questionbank/ged_original/pilots/sci-scientific-evidence/runs/v3-confirm-01/candidates/batches/practice.json: OK
+questionbank/ged_original/pilots/sci-scientific-evidence/runs/v3-confirm-01/practice-review/batches/practice.json: OK
+v3-confirm-01 6 items matched to full packets and ratings
+repairs 3 items matched to full packets and ratings
+retry-2 1 items matched to full packets and ratings
+Full answers verified by text. Six practice drafts differ only in difficulty.
+Five candidates. SE5B remains separate.

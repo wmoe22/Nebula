@@ -1,0 +1,49 @@
+{
+  "reviewer": "Codex GPT-6.2 Sol independent reviewer (compare-arguments)",
+  "model": "GPT-6.2 Sol",
+  "settings": {
+    "modelSelection": "explicit dispatch override",
+    "reasoningEffort": "medium"
+  },
+  "started_at": "2026-12-11T08:43:45Z",
+  "completed_at": "2026-12-11T08:44:22Z",
+  "reviewed_at": "2026-12-11T08:44:22Z",
+  "verdicts": [
+    {
+      "slot": "CA1",
+      "verdict": "pass",
+      "critical": false,
+      "reason": "Both texts state clearly opposed Friday booking policies; the other details do not establish a disagreement."
+    },
+    {
+      "slot": "CA2",
+      "verdict": "pass",
+      "critical": false,
+      "reason": "Bent-cover counts address damage and the other options track time or capacity."
+    },
+    {
+      "slot": "CA3",
+      "verdict": "pass",
+      "critical": false,
+      "reason": "The correct choice represents the shared policy and attributes distinct reasons to both speakers."
+    },
+    {
+      "slot": "CA4",
+      "verdict": "repair",
+      "critical": false,
+      "reason": "The prompt identifies crowd size and the passage explicitly supplies the matched comparison. The key is correct, but the reasoning demand is below the commissioned medium level."
+    },
+    {
+      "slot": "CA5",
+      "verdict": "pass",
+      "critical": false,
+      "reason": "The trial observes renewals, so separate evidence or an assumption is needed about successful independent applications."
+    },
+    {
+      "slot": "CA6",
+      "verdict": "pass",
+      "critical": false,
+      "reason": "The correct evidence compares both local plans and both outcomes, including days with neither walking route open."
+    }
+  ]
+}

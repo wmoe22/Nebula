@@ -1,0 +1,1318 @@
+[
+  {
+    "slot": "SE1",
+    "catalog": [
+      {
+        "subject": "math",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.math.fixture-diagnostic",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "math-fixture-diagnostic",
+            "difficulty": "easy",
+            "topic": "Rates and percentages",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.math.fixture-practice",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "math-fixture-practice",
+            "difficulty": "easy",
+            "topic": "Rates and percentages",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "languageArts",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.languagearts.fixture-diagnostic",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "languagearts-fixture-diagnostic",
+            "difficulty": "easy",
+            "topic": "Reading comprehension",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.languagearts.fixture-practice",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "languagearts-fixture-practice",
+            "difficulty": "easy",
+            "topic": "Reading comprehension",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "science",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.science.fixture-diagnostic",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "science-fixture-diagnostic",
+            "difficulty": "easy",
+            "topic": "Experiments and data",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.science.scientific-evidence-mint-stem-new-leaves",
+            "skill": "scientific-evidence",
+            "format": "choice",
+            "prompt": "In a fictional classroom study, students check potted mint plants over one week. They claim that the plants produced new leaves during that week. Which observation most directly supports the claim?",
+            "expectedSeconds": 60,
+            "variantGroup": "scientific-evidence-mint-stem-new-leaves",
+            "difficulty": "easy",
+            "topic": "Reading scientific evidence",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "Photos of the same stems show pairs of leaves on day 7 that were absent on day 1.",
+              "explanation": "The photos compare the same stems at the start and end of the week. Leaves appear on day 7 that were absent on day 1. This directly shows that those stems produced leaves during the observation period."
+            },
+            "number": 2,
+            "choices": [
+              "The soil was drier at the end of the week than at the start.",
+              "Several leaves that were present at the start became darker.",
+              "Photos of the same stems show pairs of leaves on day 7 that were absent on day 1.",
+              "Several stems grew longer between the first and last day."
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "socialStudies",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.socialstudies.fixture-diagnostic",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "socialstudies-fixture-diagnostic",
+            "difficulty": "easy",
+            "topic": "Historical sources",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.socialstudies.fixture-practice",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "socialstudies-fixture-practice",
+            "difficulty": "easy",
+            "topic": "Historical sources",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      }
+    ],
+    "id": "ged.science.scientific-evidence-mint-stem-new-leaves",
+    "subject": "science",
+    "format": "choice",
+    "prompt": "In a fictional classroom study, students check potted mint plants over one week. They claim that the plants produced new leaves during that week. Which observation most directly supports the claim?",
+    "passage": null,
+    "choices": [
+      "The soil was drier at the end of the week than at the start.",
+      "Several leaves that were present at the start became darker.",
+      "Photos of the same stems show pairs of leaves on day 7 that were absent on day 1.",
+      "Several stems grew longer between the first and last day."
+    ],
+    "entry": "Photos of the same stems show pairs of leaves on day 7 that were absent on day 1.",
+    "asset": null,
+    "figurePath": null,
+    "description": null,
+    "explanation": "The photos compare the same stems at the start and end of the week. Leaves appear on day 7 that were absent on day 1. This directly shows that those stems produced leaves during the observation period.",
+    "probes": {}
+  },
+  {
+    "slot": "SE2",
+    "catalog": [
+      {
+        "subject": "math",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.math.fixture-diagnostic",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "math-fixture-diagnostic",
+            "difficulty": "easy",
+            "topic": "Rates and percentages",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.math.fixture-practice",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "math-fixture-practice",
+            "difficulty": "easy",
+            "topic": "Rates and percentages",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "languageArts",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.languagearts.fixture-diagnostic",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "languagearts-fixture-diagnostic",
+            "difficulty": "easy",
+            "topic": "Reading comprehension",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.languagearts.fixture-practice",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "languagearts-fixture-practice",
+            "difficulty": "easy",
+            "topic": "Reading comprehension",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "science",
+        "stimuli": {
+          "scientific-evidence-lakeshore-water-posts": "In a fictional lakeshore study, students measure water heights relative to a reference mark on each of two posts. The posts stand at different locations on the shore.\n\n1:00 p.m.: East 0 cm. West 0 cm.\n1:10 p.m.: East 4 cm above its mark. West 0 cm.\n1:20 p.m.: East 5 cm above its mark. West 1 cm above its mark."
+        },
+        "questions": [
+          {
+            "id": "ged.science.fixture-diagnostic",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "science-fixture-diagnostic",
+            "difficulty": "easy",
+            "topic": "Experiments and data",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.science.scientific-evidence-lakeshore-water-posts",
+            "skill": "scientific-evidence",
+            "format": "choice",
+            "prompt": "Which conclusion follows from these observations?",
+            "expectedSeconds": 60,
+            "variantGroup": "scientific-evidence-lakeshore-water-posts",
+            "difficulty": "easy",
+            "topic": "Reading scientific evidence",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "During the recorded period, the water rose more at the east post than at the west post.",
+              "explanation": "The recorded height rose 5 centimeters at the east post and 1 centimeter at the west post. The readings show a greater rise at the east post. Two post readings cannot show what happened at every point on the shore or establish a change in total lake volume."
+            },
+            "number": 2,
+            "choices": [
+              "During the recorded period, the water rose more at the east post than at the west post.",
+              "During the recorded period, the water rose more at the west post than at the east post.",
+              "The water rose by at least 5 centimeters at every point along the shore.",
+              "The rise at the east post proves that the total amount of water in the lake increased."
+            ],
+            "passageGroup": "science.scientific-evidence-lakeshore-water-posts",
+            "stimulus": "scientific-evidence-lakeshore-water-posts"
+          }
+        ]
+      },
+      {
+        "subject": "socialStudies",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.socialstudies.fixture-diagnostic",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "socialstudies-fixture-diagnostic",
+            "difficulty": "easy",
+            "topic": "Historical sources",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.socialstudies.fixture-practice",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "socialstudies-fixture-practice",
+            "difficulty": "easy",
+            "topic": "Historical sources",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      }
+    ],
+    "id": "ged.science.scientific-evidence-lakeshore-water-posts",
+    "subject": "science",
+    "format": "choice",
+    "prompt": "Which conclusion follows from these observations?",
+    "passage": "In a fictional lakeshore study, students measure water heights relative to a reference mark on each of two posts. The posts stand at different locations on the shore.\n\n1:00 p.m.: East 0 cm. West 0 cm.\n1:10 p.m.: East 4 cm above its mark. West 0 cm.\n1:20 p.m.: East 5 cm above its mark. West 1 cm above its mark.",
+    "choices": [
+      "During the recorded period, the water rose more at the east post than at the west post.",
+      "During the recorded period, the water rose more at the west post than at the east post.",
+      "The water rose by at least 5 centimeters at every point along the shore.",
+      "The rise at the east post proves that the total amount of water in the lake increased."
+    ],
+    "entry": "During the recorded period, the water rose more at the east post than at the west post.",
+    "asset": null,
+    "figurePath": null,
+    "description": null,
+    "explanation": "The recorded height rose 5 centimeters at the east post and 1 centimeter at the west post. The readings show a greater rise at the east post. Two post readings cannot show what happened at every point on the shore or establish a change in total lake volume.",
+    "probes": {}
+  },
+  {
+    "slot": "SE3",
+    "catalog": [
+      {
+        "subject": "math",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.math.fixture-diagnostic",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "math-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Rates and percentages",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.math.fixture-practice",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "math-fixture-practice",
+            "difficulty": "medium",
+            "topic": "Rates and percentages",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "languageArts",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.languagearts.fixture-diagnostic",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "languagearts-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Reading comprehension",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.languagearts.fixture-practice",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "languagearts-fixture-practice",
+            "difficulty": "medium",
+            "topic": "Reading comprehension",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "science",
+        "stimuli": {
+          "scientific-evidence-runoff-model-sand-source": "In a fictional runoff model, students place orange sand on the floor of a sloping channel. Water enters the channel from a tank. A cup below the channel collects the runoff. A student suggests that all grains found in the cup entered the channel with the tank water.\n\nObservation 1: The cup contains about twice as many grains after two minutes as after one minute.\n\nObservation 2: Some grains in the cup match the orange sand on the channel floor. A sample of water entering from the tank has no orange grains."
+        },
+        "questions": [
+          {
+            "id": "ged.science.fixture-diagnostic",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "science-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Experiments and data",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.science.scientific-evidence-runoff-model-sand-source",
+            "skill": "scientific-evidence",
+            "format": "choice",
+            "prompt": "Which statement best compares the observations as evidence against the student’s explanation?",
+            "expectedSeconds": 90,
+            "variantGroup": "scientific-evidence-runoff-model-sand-source",
+            "difficulty": "medium",
+            "topic": "Reading scientific evidence",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "Observation 2 is stronger because grain color helps trace a source, while the count alone does not.",
+              "explanation": "Either source could supply grains over time, so an increasing count alone cannot distinguish them. The colored grains match the sand placed in the channel, and the sampled incoming water contained no orange grains. This is evidence against the idea that all grains came from the tank. The color check only identifies a possible source for the orange grains."
+            },
+            "number": 2,
+            "choices": [
+              "Observation 1 is stronger because grains entering from the tank would stop collecting after one minute.",
+              "Observation 1 is stronger because an increase in grain count establishes that the grains came from the channel floor.",
+              "Observation 2 is stronger because it proves that every grain in the cup came from the channel floor.",
+              "Observation 2 is stronger because grain color helps trace a source, while the count alone does not."
+            ],
+            "passageGroup": "science.scientific-evidence-runoff-model-sand-source",
+            "stimulus": "scientific-evidence-runoff-model-sand-source"
+          }
+        ]
+      },
+      {
+        "subject": "socialStudies",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.socialstudies.fixture-diagnostic",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "socialstudies-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Historical sources",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.socialstudies.fixture-practice",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "socialstudies-fixture-practice",
+            "difficulty": "medium",
+            "topic": "Historical sources",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      }
+    ],
+    "id": "ged.science.scientific-evidence-runoff-model-sand-source",
+    "subject": "science",
+    "format": "choice",
+    "prompt": "Which statement best compares the observations as evidence against the student’s explanation?",
+    "passage": "In a fictional runoff model, students place orange sand on the floor of a sloping channel. Water enters the channel from a tank. A cup below the channel collects the runoff. A student suggests that all grains found in the cup entered the channel with the tank water.\n\nObservation 1: The cup contains about twice as many grains after two minutes as after one minute.\n\nObservation 2: Some grains in the cup match the orange sand on the channel floor. A sample of water entering from the tank has no orange grains.",
+    "choices": [
+      "Observation 1 is stronger because grains entering from the tank would stop collecting after one minute.",
+      "Observation 1 is stronger because an increase in grain count establishes that the grains came from the channel floor.",
+      "Observation 2 is stronger because it proves that every grain in the cup came from the channel floor.",
+      "Observation 2 is stronger because grain color helps trace a source, while the count alone does not."
+    ],
+    "entry": "Observation 2 is stronger because grain color helps trace a source, while the count alone does not.",
+    "asset": null,
+    "figurePath": null,
+    "description": null,
+    "explanation": "Either source could supply grains over time, so an increasing count alone cannot distinguish them. The colored grains match the sand placed in the channel, and the sampled incoming water contained no orange grains. This is evidence against the idea that all grains came from the tank. The color check only identifies a possible source for the orange grains.",
+    "probes": {}
+  },
+  {
+    "slot": "SE4",
+    "catalog": [
+      {
+        "subject": "math",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.math.fixture-diagnostic",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "math-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Rates and percentages",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.math.fixture-practice",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "math-fixture-practice",
+            "difficulty": "medium",
+            "topic": "Rates and percentages",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "languageArts",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.languagearts.fixture-diagnostic",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "languagearts-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Reading comprehension",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.languagearts.fixture-practice",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "languagearts-fixture-practice",
+            "difficulty": "medium",
+            "topic": "Reading comprehension",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "science",
+        "stimuli": {
+          "scientific-evidence-smooth-track-cart-model": "A fictional classroom model describes how a cart speeds up on a smooth track. The model says that for the same pushing force, a cart with a heavier load speeds up more slowly. The model does not predict whether a change in load outweighs a change in pushing force. It applies only on the smooth track.\n\nIn the first test, a student uses a light load and a small pushing force on the smooth track."
+        },
+        "questions": [
+          {
+            "id": "ged.science.fixture-diagnostic",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "science-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Experiments and data",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.science.scientific-evidence-smooth-track-cart-model",
+            "skill": "scientific-evidence",
+            "format": "choice",
+            "prompt": "For which next test does the model predict that the cart will speed up more slowly than in the first test?",
+            "expectedSeconds": 90,
+            "variantGroup": "scientific-evidence-smooth-track-cart-model",
+            "difficulty": "medium",
+            "topic": "Reading scientific evidence",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "Use a heavier load and the same small pushing force on the smooth track.",
+              "explanation": "The relationship applies on the smooth track with pushing force held constant. With those conditions met, a heavier load means the cart speeds up more slowly. The model does not cover rough tracks or determine the combined effect of increasing the load and the force."
+            },
+            "number": 2,
+            "choices": [
+              "Use a heavier load and the same small pushing force on a rough track.",
+              "Use a heavier load and the same small pushing force on the smooth track.",
+              "Use a lighter load and the same small pushing force on the smooth track.",
+              "Use a heavier load and a larger pushing force on the smooth track."
+            ],
+            "passageGroup": "science.scientific-evidence-smooth-track-cart-model",
+            "stimulus": "scientific-evidence-smooth-track-cart-model"
+          }
+        ]
+      },
+      {
+        "subject": "socialStudies",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.socialstudies.fixture-diagnostic",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "socialstudies-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Historical sources",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.socialstudies.fixture-practice",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "socialstudies-fixture-practice",
+            "difficulty": "medium",
+            "topic": "Historical sources",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      }
+    ],
+    "id": "ged.science.scientific-evidence-smooth-track-cart-model",
+    "subject": "science",
+    "format": "choice",
+    "prompt": "For which next test does the model predict that the cart will speed up more slowly than in the first test?",
+    "passage": "A fictional classroom model describes how a cart speeds up on a smooth track. The model says that for the same pushing force, a cart with a heavier load speeds up more slowly. The model does not predict whether a change in load outweighs a change in pushing force. It applies only on the smooth track.\n\nIn the first test, a student uses a light load and a small pushing force on the smooth track.",
+    "choices": [
+      "Use a heavier load and the same small pushing force on a rough track.",
+      "Use a heavier load and the same small pushing force on the smooth track.",
+      "Use a lighter load and the same small pushing force on the smooth track.",
+      "Use a heavier load and a larger pushing force on the smooth track."
+    ],
+    "entry": "Use a heavier load and the same small pushing force on the smooth track.",
+    "asset": null,
+    "figurePath": null,
+    "description": null,
+    "explanation": "The relationship applies on the smooth track with pushing force held constant. With those conditions met, a heavier load means the cart speeds up more slowly. The model does not cover rough tracks or determine the combined effect of increasing the load and the force.",
+    "probes": {}
+  },
+  {
+    "slot": "SE5",
+    "catalog": [
+      {
+        "subject": "math",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.math.fixture-diagnostic",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "math-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Rates and percentages",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.math.fixture-practice",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "math-fixture-practice",
+            "difficulty": "medium",
+            "topic": "Rates and percentages",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "languageArts",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.languagearts.fixture-diagnostic",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "languagearts-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Reading comprehension",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.languagearts.fixture-practice",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "languagearts-fixture-practice",
+            "difficulty": "medium",
+            "topic": "Reading comprehension",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "science",
+        "stimuli": {
+          "scientific-evidence-marigold-watering-schedule": "In a fictional classroom study, a class compares two groups of potted marigold seedlings. One group comes from a bench near the window and the other from a bench by the door. The class puts both groups on one shelf. Each day, they water the first group in the morning and the other in the afternoon, using the same amount of water. They measure height on day 10. The morning group is taller on average. A student concludes that morning watering made the seedlings grow more."
+        },
+        "questions": [
+          {
+            "id": "ged.science.fixture-diagnostic",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "science-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Experiments and data",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.science.scientific-evidence-marigold-watering-schedule",
+            "skill": "scientific-evidence",
+            "format": "choice",
+            "prompt": "Which plausible alternative explanation is left open by the measurements?",
+            "expectedSeconds": 90,
+            "variantGroup": "scientific-evidence-marigold-watering-schedule",
+            "difficulty": "medium",
+            "topic": "Reading scientific evidence",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "The morning group could already have been taller when the schedule began.",
+              "explanation": "The groups came from different benches and the class gives heights only for day 10. The morning group could have started taller even if both groups grew by the same amount. Initial heights would be needed to compare how much each group grew."
+            },
+            "number": 2,
+            "choices": [
+              "The afternoon group received water on fewer days than the morning group.",
+              "The morning group could already have been taller when the schedule began.",
+              "The morning group received more water at each watering than the afternoon group.",
+              "The afternoon group could have been measured on an earlier day than the morning group."
+            ],
+            "passageGroup": "science.scientific-evidence-marigold-watering-schedule",
+            "stimulus": "scientific-evidence-marigold-watering-schedule"
+          }
+        ]
+      },
+      {
+        "subject": "socialStudies",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.socialstudies.fixture-diagnostic",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "socialstudies-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Historical sources",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.socialstudies.fixture-practice",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "socialstudies-fixture-practice",
+            "difficulty": "medium",
+            "topic": "Historical sources",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      }
+    ],
+    "id": "ged.science.scientific-evidence-marigold-watering-schedule",
+    "subject": "science",
+    "format": "choice",
+    "prompt": "Which plausible alternative explanation is left open by the measurements?",
+    "passage": "In a fictional classroom study, a class compares two groups of potted marigold seedlings. One group comes from a bench near the window and the other from a bench by the door. The class puts both groups on one shelf. Each day, they water the first group in the morning and the other in the afternoon, using the same amount of water. They measure height on day 10. The morning group is taller on average. A student concludes that morning watering made the seedlings grow more.",
+    "choices": [
+      "The afternoon group received water on fewer days than the morning group.",
+      "The morning group could already have been taller when the schedule began.",
+      "The morning group received more water at each watering than the afternoon group.",
+      "The afternoon group could have been measured on an earlier day than the morning group."
+    ],
+    "entry": "The morning group could already have been taller when the schedule began.",
+    "asset": null,
+    "figurePath": null,
+    "description": null,
+    "explanation": "The groups came from different benches and the class gives heights only for day 10. The morning group could have started taller even if both groups grew by the same amount. Initial heights would be needed to compare how much each group grew.",
+    "probes": {}
+  },
+  {
+    "slot": "SE6",
+    "catalog": [
+      {
+        "subject": "math",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.math.fixture-diagnostic",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 120,
+            "variantGroup": "math-fixture-diagnostic",
+            "difficulty": "hard",
+            "topic": "Rates and percentages",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.math.fixture-practice",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 120,
+            "variantGroup": "math-fixture-practice",
+            "difficulty": "hard",
+            "topic": "Rates and percentages",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "languageArts",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.languagearts.fixture-diagnostic",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 120,
+            "variantGroup": "languagearts-fixture-diagnostic",
+            "difficulty": "hard",
+            "topic": "Reading comprehension",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.languagearts.fixture-practice",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 120,
+            "variantGroup": "languagearts-fixture-practice",
+            "difficulty": "hard",
+            "topic": "Reading comprehension",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "science",
+        "stimuli": {
+          "scientific-evidence-tabletop-gate-seal-trials": "In a fictional test of two seals, a group pours the same amount of water behind each tabletop gate and measures how much leaks past the seal in one minute. They test both seals twice at Gate 1, which has a narrow gap, and at Gate 2, which has a wider gap.\n\nGate 1 leakage: Foam seal 6 and 7 mL. Brush seal 10 and 11 mL.\nGate 2 leakage: Foam seal 14 and 15 mL. Brush seal 8 and 9 mL."
+        },
+        "questions": [
+          {
+            "id": "ged.science.fixture-diagnostic",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 120,
+            "variantGroup": "science-fixture-diagnostic",
+            "difficulty": "hard",
+            "topic": "Experiments and data",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.science.scientific-evidence-tabletop-gate-seal-trials",
+            "skill": "scientific-evidence",
+            "format": "choice",
+            "prompt": "Which conclusion best accounts for the findings and the limits of the comparison?",
+            "expectedSeconds": 120,
+            "variantGroup": "scientific-evidence-tabletop-gate-seal-trials",
+            "difficulty": "hard",
+            "topic": "Reading scientific evidence",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "Foam leaked less at Gate 1 and brush leaked less at Gate 2. The tests leave open which gate features explain the different results.",
+              "explanation": "At Gate 1, both foam readings are lower than both brush readings. At Gate 2, both brush readings are lower than both foam readings. This reversal supports judging performance for each tested gate. Because there is only one gate of each gap width, another difference between the gates could explain why the seals performed differently."
+            },
+            "number": 2,
+            "choices": [
+              "Foam leaked less at Gate 1 and brush leaked less at Gate 2. The tests leave open which gate features explain the different results.",
+              "Foam leaked less at Gate 1 and brush leaked less at Gate 2. The tests show that gap width alone caused the change.",
+              "Brush leaked less at Gate 2, so it should leak less at every gate with a wider gap than Gate 1.",
+              "Foam leaked less at Gate 1, so it was more effective across the two gates."
+            ],
+            "passageGroup": "science.scientific-evidence-tabletop-gate-seal-trials",
+            "stimulus": "scientific-evidence-tabletop-gate-seal-trials"
+          }
+        ]
+      },
+      {
+        "subject": "socialStudies",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.socialstudies.fixture-diagnostic",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 120,
+            "variantGroup": "socialstudies-fixture-diagnostic",
+            "difficulty": "hard",
+            "topic": "Historical sources",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.socialstudies.fixture-practice",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 120,
+            "variantGroup": "socialstudies-fixture-practice",
+            "difficulty": "hard",
+            "topic": "Historical sources",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      }
+    ],
+    "id": "ged.science.scientific-evidence-tabletop-gate-seal-trials",
+    "subject": "science",
+    "format": "choice",
+    "prompt": "Which conclusion best accounts for the findings and the limits of the comparison?",
+    "passage": "In a fictional test of two seals, a group pours the same amount of water behind each tabletop gate and measures how much leaks past the seal in one minute. They test both seals twice at Gate 1, which has a narrow gap, and at Gate 2, which has a wider gap.\n\nGate 1 leakage: Foam seal 6 and 7 mL. Brush seal 10 and 11 mL.\nGate 2 leakage: Foam seal 14 and 15 mL. Brush seal 8 and 9 mL.",
+    "choices": [
+      "Foam leaked less at Gate 1 and brush leaked less at Gate 2. The tests leave open which gate features explain the different results.",
+      "Foam leaked less at Gate 1 and brush leaked less at Gate 2. The tests show that gap width alone caused the change.",
+      "Brush leaked less at Gate 2, so it should leak less at every gate with a wider gap than Gate 1.",
+      "Foam leaked less at Gate 1, so it was more effective across the two gates."
+    ],
+    "entry": "Foam leaked less at Gate 1 and brush leaked less at Gate 2. The tests leave open which gate features explain the different results.",
+    "asset": null,
+    "figurePath": null,
+    "description": null,
+    "explanation": "At Gate 1, both foam readings are lower than both brush readings. At Gate 2, both brush readings are lower than both foam readings. This reversal supports judging performance for each tested gate. Because there is only one gate of each gap width, another difference between the gates could explain why the seals performed differently.",
+    "probes": {}
+  }
+]

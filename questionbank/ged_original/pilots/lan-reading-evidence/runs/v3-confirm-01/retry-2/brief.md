@@ -1,0 +1,3 @@
+# Final retry RE6A only
+
+Follow both earlier briefs. Preserve ID, scenario, format and target. In the clock scene, the owner reports the problem before Mina looks at it. This points strongly to starting with the owner's complaint, contradicting the intended cross-scene answer. Make their observations genuinely simultaneous or have both notice the same fault together with no hint of priority. Use natural connected prose. The fan scene should decide where she starts, without settling how she guides people. The clock should decide how she guides them, without settling where she starts. Require inference, with two convincing rivals under each mask and only one joint interpretation. Save concise notes.

@@ -1,0 +1,25 @@
+{
+  "reviewer": "Root Codex coordinator, separate from the repair author",
+  "scope": "Revised learner packet only.",
+  "locked_at_utc": "2026-12-11T09:00:57+00:00",
+  "solves": [
+    {
+      "slot": "SE4",
+      "response": "Compare Run 4 to Run 3.",
+      "difficulty": "medium",
+      "calculation": "Both use the smooth track with a 4 N push, and load goes from 0.5 to 1.0 kg. Applying the model checks both restrictions plus the direction of the load change."
+    },
+    {
+      "slot": "SE5",
+      "response": "Three seedlings were included in the morning group's starting average but were missing from its day-10 average.",
+      "difficulty": "medium",
+      "calculation": "The estimate pertains to the seedlings present on day 10. Their day-zero mean is unknown because the class used a larger group for that mean. Two time points suffice to compare endpoints for a matched group, while variety and an unwatered comparison address different claims."
+    },
+    {
+      "slot": "SE6",
+      "response": "The lower-average seal is different at each gate. At both gates, that seal also had a larger maximum leak than the other seal.",
+      "difficulty": "hard",
+      "calculation": "At Gate 1 foam has the lower mean, 8 versus 9, and the larger maximum, 14 versus 9. At Gate 2 brush has the lower mean, 7 versus 8, and the larger maximum, 11 versus 8. The two seals trade average performance against maximum at both gates. The study compares gates and does not isolate gap width as the cause."
+    }
+  ]
+}

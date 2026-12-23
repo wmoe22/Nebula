@@ -1,0 +1,51 @@
+# Scientific evidence · v3-confirm-02 retry 1 editorial review
+
+Both revisions pass for **medium-level scientific-evidence practice**. The keys are correct, and each item requires evidence from both data sets and the study design to justify its answer. Both studies present conflicting observations and preserve their intended adjustment outcomes. The answer choices supply the adjusted direction, the prompt gives the weighting rule, and the causal factor is explicit once the design is read. The two hard slots are unfilled. [Original brief](../../brief.md) · [Retry brief](../brief.md) · [Frozen revision](../bank/batches/submission.json) · [Ratings](ratings.csv)
+
+| Slot and item ID | Neutral label | Locked editor answer | Bank key | Assigned / reviewed demand | Retry verdict |
+| --- | --- | --- | --- | --- | --- |
+| SE6A · `ged.science.v3-confirm-02.se6a` | Q001 | D · 5 percentage points, growing surface | C | Hard, 120 seconds / medium | Pass for medium practice |
+| SE6B · `ged.science.v3-confirm-02.se6b` | Q002 | D · 0.5°C less, class schedules | A | Hard, 120 seconds / medium | Pass for medium practice |
+
+The author used GPT-6.2 Sol at medium reasoning. The independent editor and masked readers used GPT-6.2 Sol at high reasoning. The editor solved the separately shuffled packet before reveal and reported high confidence, moderate demand, and no recognition of either scenario. The editor had seen the separate calibration controls. The locked answers match the bank key text exactly. [Blind editor solve](blind-editor.md) · [Label map](round-1/private-map.json)
+
+## Evidence checks
+
+Letters below refer to the frozen bank order. Masked readers saw their own choice permutations. Each missing-data check left two credible options after reading the design, and the missing-design check left two credible explanations after computing the effect.
+
+| Evidence shown | SE6A · Greenhouse trays | SE6B · Classroom roofs |
+| --- | --- | --- |
+| [Set 1 and design](first.md) | C or D. The visible 20-point lead is consistent with either a 10- or 15-point deficit in the withheld schedule. Guessed D at low confidence in the margin. | A or C. The visible 3°C cooling deficit is consistent with either a 2°C or 1°C advantage in the withheld pair. Guessed A at low confidence in the margin. |
+| [Set 2 and design](second.md) | C or D. The visible 10-point deficit is consistent with either a 20- or 15-point lead in the withheld schedule. Guessed D at low confidence in the margin. | A or C. The visible 2°C advantage is consistent with either a 3°C or 4°C deficit in the withheld pair. Guessed A at low confidence in the margin. |
+| [Design only](neither.md) | C or D. The surface is identified, and the margin is unknown. Guessed D at low confidence. | A or C. The class change is identified, and the margin is unknown. Guessed A at low confidence. |
+| [Both data sets, design withheld](design.md) | B or C. The 5-point gap is verified. Both fertilizer and surface could affect sprouting. Guessed B at low confidence in the factor. | A or D. The 0.5°C gap is verified. Both classroom activity and shade could affect temperature. Guessed D at low confidence in the factor. |
+
+Three of the six data-mask guesses matched the key, all for the classroom item. Each guessed answer had an explicit alternative that fit the evidence. The masks show no evidence-based shortcut to a unique answer. The design masks remove the generic-caution shortcut from the originals. With the arithmetic fixed, swapping which competing factor varies would switch the greenhouse key from C to B and the classroom key from A to D. [Original verdicts](../../review/editorial.md) · [Author removal checks](../author-notes.md)
+
+## SE6A · Greenhouse trays
+
+**Key and reasoning.** Daily success rates are 90% new and 70% usual. Alternate-day rates are 30% new and 40% usual. Averaging the +20 and −10 percentage point differences gives +5 points. The worked solution reaches the same answer through 60% versus 55%. Random assignment within each schedule compares the combined setups. The surface changes with the mix, while fertilizer type and dose are the same across trays. The study leaves the surface's contribution unresolved. C is the unique supported option.
+
+**Evidence dependence.** Replace the hidden daily success count for the new setup with 17 of 20. Its daily lead becomes 15 points, and the weighted lead becomes 2.5 points. Alternatively, replace the hidden alternate-day usual count with 9 of 20. Its schedule advantage becomes 15 points, again yielding a 2.5-point overall lead. Each replacement preserves the opposing subgroup directions and the pooled new-setup lead. Between them they preserve either complete setup column, and the alternate-day replacement preserves the maximum and minimum rates. Pooling the supplied trays gives 70% versus 50%, a 20-point lead that earns no credit. The apparent advantage survives weighting but shrinks.
+
+**Shortest response path.** The denominators create a partial arithmetic shortcut. With equal weighting, a success in either 20-tray group contributes 2.5 points and a success in either 10-tray group contributes 5 points. The two 20-tray numerators, 18 and 8, are both even, so the difference must be a multiple of 5 points. Of the listed magnitudes, that leaves 5. This route uses both schedules and both setups while skipping the exact 10-tray counts and the full comparison of the opposing rates. It limits the reasoning mark and reinforces the medium difficulty judgment.
+
+**Distractors and explanation.** D gives the correct surface factor with the 2.5-point margin that results from comparing the new setup with the midpoint or dividing the sum of the schedule gaps by four. B computes the margin correctly and attributes it to fertilizer. A combines the two errors. The explanation checks both schedule rates, explains the midpoint and pooled errors, and identifies the randomized bundle as the limit on attribution. The distinction between the combined setup and a component transfers to other randomized comparisons.
+
+**Family.** The nearest reasoning neighbor is `stream-screen-flow-mix` from v3-confirm-01. It shares unequal subgroup representation, but uses observational sediment means where the pooled and within-flow rankings reverse. The greenhouse study uses binary success rates, opposing within-schedule results, and a randomized bundled intervention. The earlier marigold item shares watering context and uses before-and-after averages from unidentified subsets. These support the distinct family `ged.science.v3-confirm-02.greenhouse-trays`. [Stream comparison](../../../v3-confirm-01/repairs/review/editorial.md) · [Earlier science bank](../../../20261211t085205z-scientific-evidence/bank/batches/submission.json)
+
+## SE6B · Classroom roofs
+
+**Key and reasoning.** In the first pair, painted and reference rooms cool 4°C and 7°C. In the second they cool 3°C and 1°C. Equal weights give 3.5°C painted and 4°C reference, so the painted rooms cool 0.5°C less. They finish cooler on average, 25.5°C versus 27°C, which reverses the impression from comparing only endpoints. Afternoon classes began in the painted rooms when painting started, and all shades stayed closed. The class change can contribute to the gap, so the design cannot isolate paint. A is the unique supported option.
+
+**Evidence dependence.** With the first pair hidden, change the painted room's starting temperature to 28°C. The first pair's deficit becomes 4°C and the average deficit becomes 1°C. With the second pair hidden, change its painted room's starting temperature to 28°C. That pair's advantage becomes 1°C, again giving an average deficit of 1°C. Both replacements preserve the endpoint contrast, the opposing pair results, the largest drop of 7°C, and all reference-room readings. Raising the first reference room's starting temperature to 30°C while holding the painted data fixed also gives 1°C less cooling. The largest drop, a single room group, one pair by itself, and the 1.5°C endpoint gap fail to determine the answer.
+
+**Distractors and explanation.** C chooses the right causal factor and gives the 1°C sum of the signed cooling differences before dividing by two. D gives the right margin and attributes it to shades. B combines the two errors. The explanation shows the individual drops, group means, endpoint comparison, and held-constant condition. It explains why comparing changes does not by itself control a new difference that starts with treatment.
+
+**Family.** The roof-coating item `roof-coating-sensor-offset` shares the intervention and temperature outcome. Its reasoning corrects concurrent sensor values using calibration and evaluates unequal insulation. The felt-wrap study is closer numerically because it compares drops from unequal starts across two tests. The new study takes an average across paired before-and-after changes and evaluates a concurrent schedule change. The distinctive reasoning and scenario support `ged.science.v3-confirm-02.classroom-roofs`. [Roof sensor review](../../../v3-confirm-01/repairs/review/editorial.md) · [Felt-wrap review](../../../v2-evidence-01/review/editorial.md)
+
+## Format and disposition
+
+Both scenarios have documented fictional provenance and say so in the learner text. Both use four plain-text paragraphs, explicit units and weights, and four crossed choices. The isolated validator found two scientific-evidence drafts. The main bank is empty, so the family comparison uses earlier pilot records. The Flutter widget tests found the prompt and every choice, submitted each key, and awarded `1 of 1 correct` at 320 × 720 logical pixels. Learner pacing, physical-device reading, and human sign-off have no observations in this round. [Author notes](../author-notes.md) · [Bank validation](../verification/validator.txt) · [Widget log](../verification/widget.txt)
+
+The two retry rows record `pass` with critical code `none` for medium practice. The original first-pass count is 0 of 2, and verified hard coverage is 0 of 2. The confirmation's expansion requirement remains unmet. This is an independent AI editorial decision for the frozen revisions. Intake is outside the run's scope.

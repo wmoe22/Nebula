@@ -1,0 +1,70 @@
+{
+  "C2": [
+    {
+      "case": "canonical",
+      "response": "140",
+      "expected": "correct"
+    },
+    {
+      "case": "equivalent",
+      "response": "140 m/min",
+      "expected": "correct"
+    },
+    {
+      "case": "wrong",
+      "response": "1260",
+      "expected": "incorrect"
+    }
+  ],
+  "C4": [
+    {
+      "case": "canonical",
+      "response": "6",
+      "expected": "correct"
+    },
+    {
+      "case": "equivalent",
+      "response": "6 costumes/hour",
+      "expected": "correct"
+    },
+    {
+      "case": "wrong",
+      "response": "5.25",
+      "expected": "incorrect"
+    }
+  ],
+  "P4": [
+    {
+      "case": "canonical",
+      "response": "5.00",
+      "expected": "correct"
+    },
+    {
+      "case": "equivalent",
+      "response": "$5",
+      "expected": "correct"
+    },
+    {
+      "case": "wrong",
+      "response": "7.80",
+      "expected": "incorrect"
+    }
+  ],
+  "I3": [
+    {
+      "case": "canonical",
+      "response": "40",
+      "expected": "correct"
+    },
+    {
+      "case": "equivalent",
+      "response": "40 psi/min",
+      "expected": "correct"
+    },
+    {
+      "case": "wrong",
+      "response": "-40",
+      "expected": "incorrect"
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+label,answer,difficulty,reason
+Q1,B,medium,"Record 1 would let the historian subtract trips that actually left at or before 8 p.m. from total trips, but its week ends September 30. Record 2 covers October 1–7, but its groups use departure times printed at booking. The reader must check the date range and the meaning of the time field across both records. B is unambiguous even though the tables are described in prose."

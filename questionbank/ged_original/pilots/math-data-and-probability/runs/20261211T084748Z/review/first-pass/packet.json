@@ -1,0 +1,100 @@
+[
+  {
+    "slot": "DP1",
+    "format": "choice",
+    "passage": null,
+    "prompt": "The chart shows book donations by drop-off location during one morning. How many books were donated at the East location?",
+    "tools": {
+      "calculator": "basic",
+      "formulaSheet": false
+    },
+    "choices": [
+      "15 books",
+      "20 books",
+      "25 books",
+      "30 books"
+    ],
+    "figure": {
+      "file": "../../bank/media/book-drop-bar-chart.png",
+      "description": "The horizontal groups are North, East, and West. The vertical axis counts books donated from 0 to 30 in steps of 5. North has 15 books, East has 25 books, and West has 20 books."
+    }
+  },
+  {
+    "slot": "DP2",
+    "format": "short",
+    "passage": null,
+    "prompt": "Four envelopes weigh 16, 12, 19, and 14 grams. What is the range of the four weights? Enter the number of grams.",
+    "tools": {
+      "calculator": "basic",
+      "formulaSheet": false
+    },
+    "responseFields": [
+      {
+        "type": "text"
+      }
+    ]
+  },
+  {
+    "slot": "DP3",
+    "format": "choice",
+    "passage": "April wood: 13 sign-ups\nApril metal: 18 sign-ups\nMay wood: 17 sign-ups\nMay metal: 15 sign-ups",
+    "prompt": "A makerspace runs wood and metal workshops. Use both workshops to compare the combined number of sign-ups in April and May. How did the total change from April to May?",
+    "tools": {
+      "calculator": "basic",
+      "formulaSheet": false
+    },
+    "choices": [
+      "It increased by 4 sign-ups.",
+      "It decreased by 1 sign-up.",
+      "It increased by 7 sign-ups.",
+      "It increased by 1 sign-up."
+    ]
+  },
+  {
+    "slot": "DP4",
+    "format": "short",
+    "passage": "1 day: 2 requests\n2 days: 2 requests\n3 days: 1 request\n4 days: 3 requests\n5 days: 1 request",
+    "prompt": "The table shows repair times for nine maintenance requests. What is the median repair time? Enter the exact number of days.",
+    "tools": {
+      "calculator": "basic",
+      "formulaSheet": false
+    },
+    "responseFields": [
+      {
+        "type": "text"
+      }
+    ]
+  },
+  {
+    "slot": "DP5",
+    "format": "choice",
+    "passage": null,
+    "prompt": "A bag holds 5 white tokens, 4 orange tokens, and 3 purple tokens. One token is drawn at random, and each token is equally likely to be drawn. What is the probability that it is orange or purple?",
+    "tools": {
+      "calculator": "basic",
+      "formulaSheet": false
+    },
+    "choices": [
+      "7/12",
+      "5/12",
+      "1/3",
+      "2/3"
+    ]
+  },
+  {
+    "slot": "DP6",
+    "format": "choice",
+    "passage": null,
+    "prompt": "At a fair, a player chooses one jar and draws one ticket at random. Jar A holds 9 winning tickets among 24 tickets. Jar B holds 14 winning tickets among 40 tickets. The player wants the higher chance of a win. Which jar should the player choose, and by how many percentage points is its winning chance higher?",
+    "tools": {
+      "calculator": "basic",
+      "formulaSheet": false
+    },
+    "choices": [
+      "Jar B by 5.0 percentage points",
+      "Jar A by 2.5 percentage points",
+      "Jar B by 2.5 percentage points",
+      "Jar A by 5.0 percentage points"
+    ]
+  }
+]

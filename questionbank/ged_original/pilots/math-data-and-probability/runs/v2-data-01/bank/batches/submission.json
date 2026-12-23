@@ -1,0 +1,167 @@
+[
+  {
+    "id": "ged.math.dp-v2-data-01-seed-packet-count",
+    "subject": "math",
+    "skill": "data-and-probability",
+    "variantGroup": "dp-v2-data-01-seed-packet-count",
+    "passageGroup": "dp-v2-data-01-seed-exchange",
+    "passage": null,
+    "figure": {
+      "file": "dp-v2-data-01-seed-exchange.png",
+      "description": "Bar chart titled Garden seed exchange. The horizontal scale is seed packets collected, from 0 to 32 in steps of 4. Each station has a Saturday and a Sunday bar. Saturday and Sunday counts, respectively: Alder 28 and 16, Birch 8 and 32, Cedar 24 and 28, Maple 20 and 28."
+    },
+    "difficulty": "easy",
+    "format": "choice",
+    "expectedSeconds": 60,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "Codex",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "How many seed packets did the Birch station collect on Saturday?",
+    "choices": ["8 seed packets", "16 seed packets", "28 seed packets", "32 seed packets"],
+    "solution": {
+      "answer": "8 seed packets",
+      "explanation": "Find Birch and use the legend to pick its Saturday bar. The bar ends at 8 on the seed-packet scale."
+    }
+  },
+  {
+    "id": "ged.math.dp-v2-data-01-return-desk-range",
+    "subject": "math",
+    "skill": "data-and-probability",
+    "variantGroup": "dp-v2-data-01-return-desk-range",
+    "passageGroup": null,
+    "passage": null,
+    "figure": null,
+    "difficulty": "easy",
+    "format": "short",
+    "expectedSeconds": 60,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "Codex",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "Over five shifts at a library return desk, a volunteer counts 26, 18, 31, 24, and 28 returned books. What is the range of the five counts, in books? Enter a number.",
+    "choices": [],
+    "solution": {
+      "answer": "13",
+      "accepted": ["13"],
+      "explanation": "The greatest count is 31 and the least is 18. Subtract the least count from the greatest to find the range, 31 − 18 = 13 books."
+    }
+  },
+  {
+    "id": "ged.math.dp-v2-data-01-seed-packet-change",
+    "subject": "math",
+    "skill": "data-and-probability",
+    "variantGroup": "dp-v2-data-01-seed-packet-change",
+    "passageGroup": "dp-v2-data-01-seed-exchange",
+    "passage": null,
+    "figure": {
+      "file": "dp-v2-data-01-seed-exchange.png",
+      "description": "Bar chart titled Garden seed exchange. The horizontal scale is seed packets collected, from 0 to 32 in steps of 4. Each station has a Saturday and a Sunday bar. Saturday and Sunday counts, respectively: Alder 28 and 16, Birch 8 and 32, Cedar 24 and 28, Maple 20 and 28."
+    },
+    "difficulty": "medium",
+    "format": "choice",
+    "expectedSeconds": 90,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "Codex",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "Which statement correctly compares the seed-packet counts from Saturday to Sunday?",
+    "choices": [
+      "Alder collected 12 more packets on Sunday than on Saturday.",
+      "Birch collected 32 more packets on Sunday than on Saturday.",
+      "Cedar and Maple increased their counts by the same amount.",
+      "Maple's count increased by 4 more packets than Cedar's count did."
+    ],
+    "solution": {
+      "answer": "Maple's count increased by 4 more packets than Cedar's count did.",
+      "explanation": "Maple went from 20 to 28 packets, an increase of 8. Cedar went from 24 to 28 packets, an increase of 4. The difference between the increases is 8 − 4 = 4 packets."
+    }
+  },
+  {
+    "id": "ged.math.dp-v2-data-01-repair-cafe-median",
+    "subject": "math",
+    "skill": "data-and-probability",
+    "variantGroup": "dp-v2-data-01-repair-cafe-median",
+    "passageGroup": "dp-v2-data-01-repair-cafe",
+    "passage": null,
+    "figure": {
+      "file": "dp-v2-data-01-repair-cafe.png",
+      "description": "Table with columns Items brought and Number of visitors. One visitor brought 1 item, 2 visitors brought 2 items, 4 visitors brought 3 items, 5 visitors brought 4 items, and 6 visitors brought 5 items."
+    },
+    "difficulty": "medium",
+    "format": "short",
+    "expectedSeconds": 90,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "Codex",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "The table shows how many items each visitor brought to a repair café. What is the median number of items brought per visitor? Enter a number.",
+    "choices": [],
+    "solution": {
+      "answer": "4",
+      "accepted": ["4"],
+      "explanation": "The frequencies add up to 18 visitors, so use the 9th and 10th values in order. Seven visitors brought 3 items or fewer, and the next five brought 4 items each. The 9th and 10th values are both 4, so the median is 4."
+    }
+  },
+  {
+    "id": "ged.math.dp-v2-data-01-market-token-draw",
+    "subject": "math",
+    "skill": "data-and-probability",
+    "variantGroup": "dp-v2-data-01-market-token-draw",
+    "passageGroup": null,
+    "passage": null,
+    "figure": null,
+    "difficulty": "medium",
+    "format": "choice",
+    "expectedSeconds": 90,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "Codex",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "A craft market puts 12 tokens numbered 1 through 12 in a bag, with one token per number. One token is drawn at random, and every token is equally likely to be drawn. What is the probability that its number is a multiple of 3 or a multiple of 4?",
+    "choices": ["1/12", "4/12", "6/12", "7/12"],
+    "solution": {
+      "answer": "6/12",
+      "explanation": "The numbers that are multiples of 3 or 4 are 3, 4, 6, 8, 9, and 12. Count 12 once because it is on one token. Six of the 12 equally likely tokens meet the condition, so the probability is 6/12."
+    }
+  },
+  {
+    "id": "ged.math.dp-v2-data-01-striped-tile-comparison",
+    "subject": "math",
+    "skill": "data-and-probability",
+    "variantGroup": "dp-v2-data-01-striped-tile-comparison",
+    "passageGroup": null,
+    "passage": null,
+    "figure": null,
+    "difficulty": "hard",
+    "format": "choice",
+    "expectedSeconds": 120,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "Codex",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "Box A holds 18 tiles, including 8 striped tiles. Box B holds 27 tiles, including 11 striped tiles. All other tiles are plain. A worker removes 2 striped tiles and 1 plain tile from Box A, and 3 striped tiles and 4 plain tiles from Box B. Then one tile is drawn from each box. Each remaining tile in its box is equally likely to be drawn. Which statement compares the probabilities of drawing a striped tile?",
+    "choices": [
+      "Drawing a striped tile is more likely from Box A.",
+      "Drawing a striped tile is more likely from Box B.",
+      "The probability of drawing a striped tile is 60% for each box.",
+      "The probability of drawing a striped tile is 40% for each box."
+    ],
+    "solution": {
+      "answer": "The probability of drawing a striped tile is 40% for each box.",
+      "explanation": "Subtract every removed tile from each box's total. Box A has 8 − 2 = 6 striped tiles out of 18 − 2 − 1 = 15 tiles. Box B has 11 − 3 = 8 striped tiles out of 27 − 3 − 4 = 20 tiles. Both 6/15 and 8/20 equal 2/5, or 40%."
+    }
+  }
+]

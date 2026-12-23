@@ -19,72 +19,77 @@ class ProfileIdentityCard extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final colors = AppColors.of(context);
     final address = email?.trim() ?? '';
     final initial = address.isEmpty ? null : address[0].toUpperCase();
 
-    return IosGroupedSection(
-      children: [
-        Padding(
-          padding: const EdgeInsets.all(16),
-          child: Row(
-            children: [
-              Container(
-                width: 44,
-                height: 44,
-                decoration: BoxDecoration(
-                  color: colors.surfaceHigh,
-                  shape: BoxShape.circle,
-                ),
-                alignment: Alignment.center,
-                child: initial != null
-                    ? Text(
-                        initial,
-                        style: AppTypeScale.headline(
-                          context,
-                          fontWeight: FontWeight.w700,
-                          color: colors.primary,
-                        ),
-                      )
-                    : Icon(
-                        CupertinoIcons.person_fill,
-                        color: colors.primary,
-                        size: 20,
-                      ),
-              ),
-              const SizedBox(width: 14),
-              Expanded(
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    Text(
-                      displayName,
-                      maxLines: 1,
-                      overflow: TextOverflow.ellipsis,
-                      style: AppTypeScale.callout(
-                        context,
-                        fontWeight: FontWeight.w600,
-                      ),
+    return SurfaceCard(
+      featured: true,
+      padding: const EdgeInsets.all(AppSpacing.xl),
+      child: Row(
+        children: [
+          Container(
+            width: 44,
+            height: 44,
+            decoration: BoxDecoration(
+              color: NebulaTheme.mint.withValues(alpha: 0.15),
+              shape: BoxShape.circle,
+            ),
+            alignment: Alignment.center,
+            child: initial != null
+                ? Text(
+                    initial,
+                    style: AppTypeScale.headline(
+                      context,
+                      fontWeight: FontWeight.w700,
+                      color: NebulaTheme.mint,
                     ),
-                    if (address.isNotEmpty && displayName != address) ...[
-                      const SizedBox(height: 2),
-                      Text(address, style: AppTypeScale.footnote(context)),
-                    ],
-                    const SizedBox(height: 2),
-                    Text(
-                      accountStatus,
-                      style: AppTypeScale.caption1(
-                        context,
-                        color: colors.textMuted,
-                      ),
-                    ),
-                  ],
-                ),
-              ),
-            ],
+                  )
+                : Icon(
+                    CupertinoIcons.person_fill,
+                    color: NebulaTheme.mint,
+                    size: 20,
+                  ),
           ),
-        ),
-      ],
+          const SizedBox(width: 14),
+          Expanded(
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Text(
+                  displayName,
+                  maxLines: 1,
+                  overflow: TextOverflow.ellipsis,
+                  style: AppTypeScale.headline(
+                    context,
+                    color: NebulaTheme.onBanner,
+                    fontWeight: FontWeight.w600,
+                  ),
+                ),
+                if (address.isNotEmpty && displayName != address) ...[
+                  const SizedBox(height: 2),
+                  Text(
+                    address,
+                    style: AppTypeScale.footnote(
+                      context,
+                      color: NebulaTheme.onBanner,
+                    ),
+                  ),
+                ],
+                if (accountStatus != displayName) ...[
+                  const SizedBox(height: 2),
+                  Text(
+                    accountStatus,
+                    style: AppTypeScale.caption1(
+                      context,
+                      color: NebulaTheme.mint,
+                    ),
+                  ),
+                ],
+              ],
+            ),
+          ),
+        ],
+      ),
     );
   }
 }
@@ -168,10 +173,9 @@ class ProfileStudyPlanSection extends StatelessWidget {
       header: l10n.studyPlanHeader,
       children: [
         IosGroupedRow(
-          leading: Icon(
+          leading: AccentIcon(
             CupertinoIcons.calendar,
-            color: colors.primary,
-            size: 20,
+            color: NebulaTheme.accents(context).coral,
           ),
           title: Text(
             l10n.examDateLabel,
@@ -185,10 +189,9 @@ class ProfileStudyPlanSection extends StatelessWidget {
         ),
         if (dailyGoalMinutes case final int minutes)
           IosGroupedRow(
-            leading: Icon(
+            leading: AccentIcon(
               CupertinoIcons.clock,
-              color: colors.primary,
-              size: 20,
+              color: NebulaTheme.accents(context).teal,
             ),
             title: Text(
               l10n.dailyGoalLabel,

@@ -1,0 +1,31 @@
+[
+  {
+    "id": "ged.socialstudies.hall-stair-closure-performance",
+    "subject": "socialStudies",
+    "skill": "historical-arguments",
+    "variantGroup": "historical-arguments.hall-stair-closure-performance",
+    "passageGroup": "historical-arguments.hall-stair-closure-performance",
+    "passage": "Records from Bracken Hall’s summer concert planning, 1934 (fictional)\n\nApril 3 · Booking log: The orchestra reserves August 18 for one performance.\nMay 8 · Treasurer’s note: Ticket requests are running ahead of last year’s pace.\nMay 14 · Inspection report: The west stair must close for repairs by August 1. Under the hall’s permit, taking the stair out of service will reduce its admission limit from 300 people to 180.\nJune 2 · Manager’s notice: We already have 260 reservations for August 18. Under the new limit in effect that day, one show cannot seat everyone who has reserved. The orchestra will give two performances.",
+    "figure": null,
+    "difficulty": "medium",
+    "format": "choice",
+    "expectedSeconds": 90,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "OpenAI Codex (GPT-6.2 Sol, medium)",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "Which explanation for the decision to give a second performance is best supported by the records?",
+    "choices": [
+      "The increase in ticket requests led the manager to add a show to sell tickets to more people.",
+      "The upcoming repairs prompted the orchestra to make its first reservation for August 18.",
+      "The planned stair closure lowers the hall’s admission limit, so the manager adds a show for people with reservations.",
+      "The second show led to the higher number of ticket requests reported by the treasurer."
+    ],
+    "solution": {
+      "answer": "The planned stair closure lowers the hall’s admission limit, so the manager adds a show for people with reservations.",
+      "explanation": "The May 14 report ties a lower admission limit to the upcoming stair closure. The June 2 notice ties the additional show to a limit too low to seat everyone with a reservation. Together the records explain that the manager added a show to handle existing reservations under the lower capacity. The treasurer’s May 8 observation predates the decision and gives no explanation for it."
+    }
+  }
+]

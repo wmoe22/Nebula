@@ -1,0 +1,2 @@
+label,answer,difficulty,reason
+Q1,A,medium,"The seven days ending October 7 are October 1–7, the timetable’s first week. Record 1 covers both terminals and all completed mill-worker trips. Subtract the count of actual departures at or before 8 p.m. from the total, then divide by the total. Record 2 uses booking times, which cannot establish actual departure times. The date range and the treatment of trips that left at exactly 8 p.m. are clear."

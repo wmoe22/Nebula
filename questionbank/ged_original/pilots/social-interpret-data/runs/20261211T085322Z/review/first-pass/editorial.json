@@ -1,0 +1,45 @@
+{
+  "reviewer": "Pilot B independent reviewer",
+  "model": "GPT-6.2 Sol medium",
+  "started_at": "2026-12-11T09:00:05Z",
+  "completed_at": "2026-12-11T09:01:11Z",
+  "reviewed_at": "2026-12-11T09:01:11Z",
+  "verdicts": [
+    {
+      "slot": "ID1",
+      "verdict": "pass",
+      "critical": false,
+      "reason": "The chart, independent response, text alternative and reproduced source agree on South’s 24 trees."
+    },
+    {
+      "slot": "ID2",
+      "verdict": "pass",
+      "critical": false,
+      "reason": "The 1913 table row gives 48 homes and numeric equivalents behaved as intended."
+    },
+    {
+      "slot": "ID3",
+      "verdict": "repair",
+      "critical": false,
+      "reason": "Only the key says Cedar leads in July. The learner can choose it from July alone without comparing the May gap."
+    },
+    {
+      "slot": "ID4",
+      "verdict": "pass",
+      "critical": false,
+      "reason": "Season-specific denominators give 20% and 25%, with a 5-percentage-point increase and correct runtime scoring."
+    },
+    {
+      "slot": "ID5",
+      "verdict": "pass",
+      "critical": false,
+      "reason": "The key stays within the stated towns and period and alternatives test tie, denominator and projection limits."
+    },
+    {
+      "slot": "ID6",
+      "verdict": "pass",
+      "critical": false,
+      "reason": "Alder leads in count and Bridge in ward-specific rate. The distractors identify distinct count and denominator errors."
+    }
+  ]
+}

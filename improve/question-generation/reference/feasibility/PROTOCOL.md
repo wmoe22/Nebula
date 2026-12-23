@@ -1,0 +1,23 @@
+# Archived feasibility screen · 13 December 2026
+
+[Investigation](../impact-05-follow-up/RESULTS.md) supplies development examples. No changes to Impact 05. These are separate paired screens of selection and evidence testing. Earlier short author hints did not isolate pool selection from rewriting, and ordinary correct solves missed partial routes. No difficulty decisions.
+
+## Sampling and reference
+
+Use the recent four-choice Impact 04/05 cohorts with linked anonymous evidence, stable briefs and known scenario boundaries. Purposive nominations in prepare.py, six archive signals and six accepted controls per check, maximum twelve parents including exclusions. A uses numerical calculations with any weak signal and otherwise unblocked stems, versus accepted calculations. B uses two-reader bypass signals and accepted multi-input tasks across subjects. Use original content from verified maps even for losslessly recovered formatting. One per scenario across both lists, no repair derivatives. Exclude all investigation and development families including sibling settings. In particular remove AS2 because BS2 was inspected during control search. No replacement. Distinct settings may share mathematical operations or prose skills.
+
+Separate high reference solvers see anonymous originals and skill only. Lock their answers before comparison with map keys. Require key match and concordance with archive status for inclusion. For B require a specific bypass or defensible clean route and independently checked coherent probe with prediction fixed before editing. Exclude conflicts, invalid edits and uncertain cases before outcomes. Do not switch labels. Freeze final inclusion, predicted results, packets, references and code before authoring or evaluation. Private evidence in ignored work/ged-feasibility. No learner inference.
+
+## Dispatch
+
+All delegated assignments use gpt-6.2-sol, fork_turns none, local assigned files only. High except medium option authors. A direct and pool each receive identical anonymous skill, unchanged stem and correct text, no old distractors. Shared brief below. One batch each, three or ten per parent. Separate high ranker receives only pool and brief material, selects three unchanged indices per parent with rationale. Direct author screens its own set. No retries. Missing or invalid output counts as failure. Shuffle options, permute parents and rotate original/direct/ranked between three independent high panels, one version per parent per panel. No author or selector evaluates.
+
+> Give distinct wrong options in the same format as the key, each with a concise credible learner error. Check the full set for equivalent answers, duplicates, ambiguity and shortcuts skipping required information. Preserve every supplied field.
+
+B uses two independent high panels on the same originals. Both lock ordinary solves before any keys. One gets additional anonymous diagnostic copies and must record what remains inferable before reveal. Predictions and reference labels stay hidden. Rate only original items. No condition names, mapping, provenance or prior verdicts in evaluation. Receiving extra evidence is observable. Require a reproducible unique elimination on the original skipping a required input, not an answer guess, a legitimate equivalent route or merely a broken edit.
+
+## Budget and decisions
+
+A maximum six evaluation calls across three panels (two each, no repeat evaluations), one author call each plus one pool selection call. B ordinary two turns, aided three including probe, one panel each. Cap 15 elapsed minutes per condition from first dispatch through final judgment including queue delays. Reference setup separate. Record elapsed windows and available costs. Shared A review windows count equally. Hash solves before keys. No outcome-based tuning.
+
+A success per version requires correct locked answer, no weak choice (each needs a distinct credible error) and no critical defect including ambiguity or bypass. Compare ranked against direct on confirmed failures, report originals separately, ties by outcome, losses on controls relative to direct and archive. B detection requires reviewer flag and specific valid proof consistent with required skill, checked against reference. Count false alarms on controls. Report paired gains minus losses. For either to advance require six confirmed failures and six controls, net ≥2, no new criticals or additional control false alarms/regressions and within budget. Drop demonstrated harm or no gain on complete evidence. Marginal or incomplete evidence inconclusive. No extrapolation or combined rescue. Stop before Impact 06.

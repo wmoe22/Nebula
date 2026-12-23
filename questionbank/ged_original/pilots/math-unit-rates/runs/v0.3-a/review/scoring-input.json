@@ -1,0 +1,70 @@
+{
+  "C2": [
+    {
+      "case": "canonical",
+      "response": "6.5",
+      "expected": "correct"
+    },
+    {
+      "case": "equivalent",
+      "response": "6.5 gal/cycle",
+      "expected": "correct"
+    },
+    {
+      "case": "wrong",
+      "response": "6.0",
+      "expected": "incorrect"
+    }
+  ],
+  "C4": [
+    {
+      "case": "canonical",
+      "response": "3.75",
+      "expected": "correct"
+    },
+    {
+      "case": "equivalent",
+      "response": "3.75 residents reached per hour",
+      "expected": "correct"
+    },
+    {
+      "case": "wrong",
+      "response": "6.00",
+      "expected": "incorrect"
+    }
+  ],
+  "P4": [
+    {
+      "case": "canonical",
+      "response": "0.5",
+      "expected": "correct"
+    },
+    {
+      "case": "equivalent",
+      "response": "0.50",
+      "expected": "correct"
+    },
+    {
+      "case": "wrong",
+      "response": "1.1",
+      "expected": "incorrect"
+    }
+  ],
+  "I3": [
+    {
+      "case": "canonical",
+      "response": "4",
+      "expected": "correct"
+    },
+    {
+      "case": "equivalent",
+      "response": "4 cm/day",
+      "expected": "correct"
+    },
+    {
+      "case": "wrong",
+      "response": "9.2",
+      "expected": "incorrect"
+    }
+  ]
+}

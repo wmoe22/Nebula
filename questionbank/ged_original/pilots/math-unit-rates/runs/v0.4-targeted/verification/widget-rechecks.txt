@@ -1,0 +1,66 @@
+00:00 +0: original-stamp-pads at 320 logical pixels
+original-stamp-pads passage bounds Size(247.0, 130.0)
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.element (package:flutter_test/src/controller.dart:888:30)
+#2      WidgetController.ensureVisible (package:flutter_test/src/controller.dart:2389:32)
+#3      main.<anonymous closure>.tap (file:///tmp/ged-v04-flutter-4ia8ergi/mobile/test/targeted_test.dart:73:22)
+#4      main.<anonymous closure> (file:///tmp/ged-v04-flutter-4ia8ergi/mobile/test/targeted_test.dart:122:15)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1952:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  original-stamp-pads at 320 logical pixels
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:01 +0 -1: original-stamp-pads at 320 logical pixels [E]
+  Test failed. See exception logs above.
+  The test description was: original-stamp-pads at 320 logical pixels
+  
+00:01 +0 -1: repaired-stamp-pads at 320 logical pixels
+repaired-stamp-pads passage bounds Size(247.0, 104.0)
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following StateError was thrown running a test:
+Bad state: No element
+
+When the exception was thrown, this was the stack:
+#0      Iterable.single (dart:core/iterable.dart:694:25)
+#1      WidgetController.element (package:flutter_test/src/controller.dart:888:30)
+#2      WidgetController.ensureVisible (package:flutter_test/src/controller.dart:2389:32)
+#3      main.<anonymous closure>.tap (file:///tmp/ged-v04-flutter-4ia8ergi/mobile/test/targeted_test.dart:73:22)
+#4      main.<anonymous closure> (file:///tmp/ged-v04-flutter-4ia8ergi/mobile/test/targeted_test.dart:122:15)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1952:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+The test description was:
+  repaired-stamp-pads at 320 logical pixels
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:02 +0 -2: repaired-stamp-pads at 320 logical pixels [E]
+  Test failed. See exception logs above.
+  The test description was: repaired-stamp-pads at 320 logical pixels
+  
+00:02 +0 -2: original-tank-pressure at 320 logical pixels
+original-tank-pressure passage bounds Size(247.0, 156.0)
+00:02 +1 -2: repaired-tank-pressure at 320 logical pixels
+repaired-tank-pressure score canonical: correct
+repaired-tank-pressure score equivalent: correct
+repaired-tank-pressure score wrong signed response: incorrect
+repaired-tank-pressure passage bounds Size(194.9, 104.0)
+00:03 +2 -2: Some tests failed.
+
+Failing tests:
+  /tmp/ged-v04-flutter-4ia8ergi/mobile/test/targeted_test.dart: original-stamp-pads at 320 logical pixels
+  /tmp/ged-v04-flutter-4ia8ergi/mobile/test/targeted_test.dart: repaired-stamp-pads at 320 logical pixels

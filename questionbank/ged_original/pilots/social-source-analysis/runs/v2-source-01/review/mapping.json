@@ -1,0 +1,110 @@
+{
+  "1A": {
+    "slot": "SA6",
+    "version": 1,
+    "id": "ged.socialstudies.cannery-setup-time-records",
+    "solution": {
+      "answer": "Source A, because the worker describes what happened in both departments during that week.",
+      "explanation": "The last two sentences of Source A describe firsthand observations in packing and labeling during the first week of March. In packing, the worker signed in before setup. In labeling, the foreman waited until after setup. Source B covers more departments, but its visits took place in June and show practices several months later."
+    }
+  },
+  "1B": {
+    "slot": "SA6",
+    "version": 2,
+    "id": "ged.socialstudies.v2-source-01.sa6",
+    "solution": {
+      "answer": "Source B, because it records which counties ran notices and the issue dates of those notices.",
+      "explanation": "Source B gives the issue dates and identifies the counties, so a historian can compare how early notices appeared across counties. Source A gives firsthand evidence about one county’s newspaper and supplies the hearing date for the comparison. When choosing a source, check that its evidence covers the places and dates the question asks you to compare."
+    }
+  },
+  "2A": {
+    "slot": "SA2",
+    "version": 1,
+    "id": "ged.socialstudies.produce-exchange-delivery-ledger",
+    "solution": {
+      "answer": "The clerk compared crate weights with the farms’ bills.",
+      "explanation": "In the third sentence of the ledger entry, the clerk checks the crate weights against the amounts billed. That comparison connects the goods delivered with the charges the farms submitted. Recording weights alone would only show what was delivered."
+    }
+  },
+  "2B": {
+    "slot": "SA2",
+    "version": 2,
+    "id": "ged.socialstudies.v2-source-01.sa2",
+    "solution": {
+      "answer": "Four members who missed the noon meeting said they could now attend after work.",
+      "explanation": "The four members’ account connects their ability to attend with the time they finished work. To support an inference about why something changed, look for a detail that links the change to the specific reason in the question."
+    }
+  },
+  "3A": {
+    "slot": "SA3",
+    "version": 2,
+    "id": "ged.socialstudies.v2-source-01.sa3",
+    "solution": {
+      "answer": "People who operate shops on the block",
+      "explanation": "The handbill speaks to someone behind a counter, describes shoppers as people who might come inside, and asks the reader to display a card in a front window. To infer the audience, look for the role the writer assumes the reader has."
+    }
+  },
+  "3B": {
+    "slot": "SA3",
+    "version": 1,
+    "id": "ged.socialstudies.footbridge-toll-editorial",
+    "solution": {
+      "answer": "The writer favors a bridge that pedestrians can cross without a toll.",
+      "explanation": "The opening sentence recognizes the bridge’s benefit. The final two sentences compare the proposed toll with roads anyone can use without paying a separate charge and ask the council to offer pedestrians the same terms. The writer favors the bridge with toll-free access for pedestrians generally."
+    }
+  },
+  "4A": {
+    "slot": "SA1",
+    "version": 2,
+    "id": "ged.socialstudies.v2-source-01.sa1",
+    "solution": {
+      "answer": "To persuade the council to fund lighting on the path",
+      "explanation": "The committee directly asks the council to pay for lamps. When a letter makes a request, look for the action the writer asks the audience to take. The other details explain the request or give background."
+    }
+  },
+  "4B": {
+    "slot": "SA1",
+    "version": 1,
+    "id": "ged.socialstudies.market-shuttle-temporary-stop",
+    "solution": {
+      "answer": "To tell passengers where to board during the work",
+      "explanation": "The notice tells people where to catch the shuttle while Market Square is closed. The second sentence asks passengers to use the temporary stop until the square reopens. The final sentence says the schedule stays the same."
+    }
+  },
+  "5A": {
+    "slot": "SA4",
+    "version": 1,
+    "id": "ged.socialstudies.reading-room-evening-trial",
+    "solution": {
+      "answer": "Most Tuesday evening visitors had no daytime sign-ins in the previous three months.",
+      "explanation": "The third sentence compares who signed in during the trial with the prior daytime records. Most evening visitors did not appear in those records. The checkout totals show how many books were borrowed at two times, while the evening opening and its renewal show decisions about the schedule."
+    }
+  },
+  "5B": {
+    "slot": "SA4",
+    "version": 2,
+    "id": "ged.socialstudies.v2-source-01.sa4",
+    "solution": {
+      "answer": "On Saturdays, East Bank buses to the market will leave every 30 minutes.",
+      "explanation": "The Saturday interval for East Bank buses falls from an hour to 30 minutes. To test a claim about a change, find the evidence that matches the location, time, and kind of change named in the claim."
+    }
+  },
+  "6A": {
+    "slot": "SA5",
+    "version": 2,
+    "id": "ged.socialstudies.v2-source-01.sa5",
+    "solution": {
+      "answer": "The director expected people with daytime jobs to use the later hours.",
+      "explanation": "The director wrote before the vote and said, “I expect,” when describing who might use the room. A statement made while proposing a change can document the writer’s expectations. To establish a decision or an outcome, look for records from the vote or from after the change."
+    }
+  },
+  "6B": {
+    "slot": "SA5",
+    "version": 1,
+    "id": "ged.socialstudies.goods-platform-preopening-report",
+    "solution": {
+      "answer": "The manager expected that wagons could unload without blocking the passenger entrance.",
+      "explanation": "The report comes from the depot manager before the scheduled opening. Its last sentence gives the manager’s expectation about where wagons could unload. The date and authorship support an inference about that expectation. The report supplies no observations from after the opening and gives neither the drivers’ views nor the owners’ reasons."
+    }
+  }
+}

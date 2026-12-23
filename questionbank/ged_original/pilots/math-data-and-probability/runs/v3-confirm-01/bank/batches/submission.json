@@ -1,0 +1,110 @@
+[
+  {
+    "id": "ged.math.v3-confirm-01.dp4a",
+    "subject": "math",
+    "skill": "data-and-probability",
+    "variantGroup": "ged.math.v3-confirm-01.odd-median-garden-seedlings",
+    "passageGroup": "ged.math.v3-confirm-01.seedling-trays",
+    "passage": "A garden club counted the seedlings in each tray.\n\nSeedlings per tray | Number of trays\n3 | 8\n7 | 6\n11 | 2\n18 | 4\n26 | 5",
+    "figure": null,
+    "difficulty": "medium",
+    "format": "short",
+    "expectedSeconds": 90,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "Codex",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "What is the median number of seedlings per tray? Enter an exact number without units.",
+    "choices": [],
+    "solution": {
+      "answer": "7",
+      "accepted": ["7"],
+      "explanation": "The table counts 25 trays, so the median is the 13th observation in order. The first 8 trays have 3 seedlings each. Trays in positions 9 through 14 have 7 seedlings each, so position 13 gives a median of 7. The middle row shows 11, but each row represents a different number of trays. Use the frequencies to locate the center of the full list."
+    }
+  },
+  {
+    "id": "ged.math.v3-confirm-01.dp4b",
+    "subject": "math",
+    "skill": "data-and-probability",
+    "variantGroup": "ged.math.v3-confirm-01.even-median-repair-times",
+    "passageGroup": "ged.math.v3-confirm-01.bike-repair-times",
+    "passage": "A bike repair club recorded how long each repair took.\n\nMinutes per repair | Number of repairs\n2 | 4\n8 | 2\n13 | 6\n18 | 8\n28 | 4",
+    "figure": null,
+    "difficulty": "medium",
+    "format": "short",
+    "expectedSeconds": 90,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "Codex",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "What is the median repair time in minutes? Enter an exact number without units.",
+    "choices": [],
+    "solution": {
+      "answer": "15.5",
+      "accepted": ["15.5", "31/2"],
+      "explanation": "There are 24 repairs, so the two middle positions are 12 and 13. The first three rows account for 12 repairs, placing the 12th repair at 13 minutes. The 13th repair is the first repair in the next row, at 18 minutes. Taking just the 12th value would miss the other middle observation. When the total is even, average both middle values: (13 + 18) / 2 = 15.5."
+    }
+  },
+  {
+    "id": "ged.math.v3-confirm-01.dp6a",
+    "subject": "math",
+    "skill": "data-and-probability",
+    "variantGroup": "ged.math.v3-confirm-01.compare-probabilities-tile-additions",
+    "passageGroup": "ged.math.v3-confirm-01.art-fair-tile-pouches",
+    "passage": "At an art fair, pouch A holds 20 tiles, 8 with stars. Pouch B holds 15 tiles, 7 with stars. A volunteer adds 4 star tiles and 6 plain tiles to pouch A, then adds 2 star tiles and 1 plain tile to pouch B.\n\nAfter the additions, the volunteer draws one tile from each pouch. Every tile in a given pouch is equally likely to be drawn from that pouch.",
+    "figure": null,
+    "difficulty": "hard",
+    "format": "choice",
+    "expectedSeconds": 120,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "Codex",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "Which option gives both probabilities of drawing a star tile and compares them correctly?",
+    "choices": [
+      "A = 3/5, B = 1/2. A star is more likely from pouch A.",
+      "A = 2/5, B = 3/5. A star is more likely from pouch B.",
+      "A = 2/5, B = 1/2. A star is more likely from pouch B.",
+      "A = 3/5, B = 3/5. A star is equally likely from either pouch."
+    ],
+    "solution": {
+      "answer": "A = 2/5, B = 1/2. A star is more likely from pouch B.",
+      "explanation": "After the additions, pouch A has 12 star tiles out of 30, giving 12/30 = 2/5. Pouch B has 9 out of 18, giving 9/18 = 1/2. Since 2/5 is 4/10 and 1/2 is 5/10, a star is more likely from pouch B. Pouch A has more stars, but it also has more tiles. For equally likely outcomes, divide each updated favorable count by its own updated total before comparing."
+    }
+  },
+  {
+    "id": "ged.math.v3-confirm-01.dp6b",
+    "subject": "math",
+    "skill": "data-and-probability",
+    "variantGroup": "ged.math.v3-confirm-01.compare-probabilities-envelope-transfer",
+    "passageGroup": "ged.math.v3-confirm-01-reading-night-envelope-boxes",
+    "passage": "At a library reading night, box L holds 36 envelopes, 17 with prize slips. Box R holds 16 envelopes, 9 with prize slips. A librarian moves 3 envelopes from box R to box L. Two of the moved envelopes contain prize slips and one is empty.\n\nAfter the move, the librarian draws one envelope from each box. Every envelope in a given box is equally likely to be drawn from that box.",
+    "figure": null,
+    "difficulty": "hard",
+    "format": "choice",
+    "expectedSeconds": 120,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "Codex",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "Which option gives both probabilities of drawing an envelope with a prize slip and compares them correctly?",
+    "choices": [
+      "L = 19/36, R = 7/16. A prize slip is more likely from box L.",
+      "L = 19/39, R = 7/13. A prize slip is more likely from box R.",
+      "L = 19/36, R = 7/13. A prize slip is more likely from box R.",
+      "L = 19/39, R = 7/16. A prize slip is more likely from box L."
+    ],
+    "solution": {
+      "answer": "L = 19/39, R = 7/13. A prize slip is more likely from box R.",
+      "explanation": "Box L gains 3 envelopes and 2 prize slips, so its probability is 19/39. Box R loses those envelopes and prize slips, so its probability is 7/13. With a common denominator, 7/13 = 21/39, which is greater than 19/39. Keeping box L's old total of 36 gives the same winning box here, but the wrong probability for L. After a transfer, update the favorable count and total for both boxes before comparing their probabilities."
+    }
+  }
+]

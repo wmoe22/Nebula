@@ -148,3 +148,93 @@ class _AreaResponse extends StatelessWidget {
     );
   }
 }
+
+class _DrillChoice extends StatelessWidget {
+  const _DrillChoice({
+    required this.index,
+    required this.choice,
+    required this.selected,
+    required this.enabled,
+  });
+
+  final int index;
+  final String choice;
+  final bool selected;
+  final bool enabled;
+
+  @override
+  Widget build(BuildContext context) {
+    final colors = AppColors.of(context);
+    final dark = Theme.of(context).brightness == Brightness.dark;
+    final accent = dark ? NebulaTheme.mint : NebulaTheme.navy;
+    final radius = BorderRadius.circular(AppRadius.card);
+    final decoration = NebulaTheme.card(context);
+    final compact =
+        MediaQuery.sizeOf(context).width < 360 ||
+        MediaQuery.textScalerOf(context).scale(17) > 22;
+    return AnimatedContainer(
+      duration: const Duration(milliseconds: 160),
+      padding: EdgeInsets.all(selected ? 0 : 1),
+      decoration: selected
+          ? decoration.copyWith(
+              color: Color.alphaBlend(
+                (dark ? accent : NebulaTheme.accents(context).violet)
+                    .withValues(alpha: dark ? .12 : .08),
+                colors.surfaceLow,
+              ),
+              border: Border.all(color: accent, width: 2),
+            )
+          : decoration,
+      child: Material(
+        type: MaterialType.transparency,
+        clipBehavior: Clip.antiAlias,
+        borderRadius: radius,
+        child: RadioListTile<int>(
+          value: index,
+          enabled: enabled,
+          selected: selected,
+          controlAffinity: ListTileControlAffinity.trailing,
+          radioScaleFactor: compact ? 1 : 1.2,
+          fillColor: WidgetStateProperty.resolveWith(
+            (states) => states.contains(WidgetState.selected)
+                ? accent
+                : colors.controlBorder,
+          ),
+          contentPadding: EdgeInsets.symmetric(
+            horizontal: compact ? AppSpacing.sm : AppSpacing.lg,
+            vertical: AppSpacing.sm,
+          ),
+          secondary: CircleAvatar(
+            radius: compact ? 17 : 21,
+            backgroundColor: selected ? accent : colors.surfaceHigh,
+            foregroundColor: selected
+                ? (dark ? NebulaTheme.navy : NebulaTheme.onBanner)
+                : colors.textSecondary,
+            child: FittedBox(
+              child: Text(
+                String.fromCharCode(65 + index),
+                style: const TextStyle(
+                  fontSize: 19,
+                  fontWeight: FontWeight.w600,
+                ),
+              ),
+            ),
+          ),
+          title: Text(
+            choice,
+            style: choice.length <= 12
+                ? AppTypeScale.title2(
+                    context,
+                    color: selected ? accent : colors.textPrimary,
+                  )
+                : AppTypeScale.body(
+                    context,
+                    color: selected ? accent : colors.textPrimary,
+                    fontWeight: FontWeight.w600,
+                  ),
+          ),
+        ),
+      ),
+    );
+  }
+}

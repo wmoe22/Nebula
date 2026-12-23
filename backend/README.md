@@ -1,4 +1,6 @@
-# JLPT N5 Backend (FastAPI)
+# Nebula backend (FastAPI)
+
+See the [application overview](../docs/architecture/OVERVIEW.md) for the shared GED and JLPT services.
 
 ## Setup
 

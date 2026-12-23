@@ -1,0 +1,5 @@
+v0.1-baseline: 12 preserved drafts, validations and first-pass records, 5 scored anchor pairs, 12/12 app-scoring probes
+v0.2-development: 12 preserved drafts, validations and first-pass records, 5 scored anchor pairs, 12/12 app-scoring probes
+v0.3-a: 12 preserved drafts, validations and first-pass records, 5 scored anchor pairs, 12/12 app-scoring probes
+v0.3-b: 12 preserved drafts, validations and first-pass records, 5 scored anchor pairs, 12/12 app-scoring probes
+Verified 48 unique draft IDs and 48 unique variant groups.

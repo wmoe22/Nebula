@@ -1,0 +1,31 @@
+[
+  {
+    "id": "ged.science.experimental-design-chair-pad-sound-test",
+    "subject": "science",
+    "skill": "experimental-design",
+    "variantGroup": "experimental-design-chair-pad-sound-test",
+    "passageGroup": null,
+    "passage": null,
+    "figure": null,
+    "difficulty": "medium",
+    "format": "choice",
+    "expectedSeconds": 90,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "Codex GPT-6.2 Sol author (experimental-design pilot)",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "Students test how felt pads affect the sound level when a chair slides. They pull the same chair at a steady pace along two parallel paths marked on the same tile floor. They use the path beside a table when the chair has pads and the farther path when it has no pads. A sound meter stays on that table and records a reading as the chair passes the midpoint of each path.\n\nWhich change would best help the students tell whether the pads cause a difference in the sound readings?",
+    "choices": [
+      "Randomize which condition goes first for each pair of readings, keeping the path assigned to each condition.",
+      "Double the number of readings on each path, then compare the average reading for each condition.",
+      "Use the path beside the table for both conditions, keeping the meter in its original position.",
+      "Record background sound before each slide, then compare how much each chair reading rises above its background."
+    ],
+    "solution": {
+      "answer": "Use the path beside the table for both conditions, keeping the meter in its original position.",
+      "explanation": "The sound meter is closer to the chair with pads during its trials. The meter can register a different sound level when the same sound source is farther away. Using one path at the same pace in both conditions keeps the chair the same distance from the meter when the reading is taken. The presence of the pads is then the only intended change."
+    }
+  }
+]
