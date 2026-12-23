@@ -1,0 +1,6 @@
+PC1: slot metadata, learner-only packet, blind answer and blind difficulty verified
+PC2: slot metadata, learner-only packet, blind answer and blind difficulty verified
+PC3: slot metadata, learner-only packet, blind answer and blind difficulty verified
+PC4: slot metadata, learner-only packet, blind answer and blind difficulty verified
+PC5: slot metadata, learner-only packet, blind answer and blind difficulty verified
+PC6: slot metadata, learner-only packet, blind answer and blind difficulty verified

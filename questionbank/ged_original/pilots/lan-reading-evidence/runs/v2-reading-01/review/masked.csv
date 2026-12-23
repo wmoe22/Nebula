@@ -1,0 +1,13 @@
+label,choice,cue,confidence,reason
+Q01,A,lean,medium,"A connects the rehearsal to a change in how scenery moves. B and C look like examples the broader statement could cover, and D proposes a competing lesson about speed."
+Q02,A,guess,low,"A and D both make the phone check a pretext for sitting. The prompt gives no clue about who needs a seat, and C is plausible if there was an actual route change."
+Q03,D,lean,medium,"D captures a change from writing the account to inviting contributions. C also describes a change, but its claim about trusting records more than anything else is unusually absolute."
+Q04,C,lean,medium,"C connects discovering a barrier with redesigning the lessons. D also summarizes a possible outcome and would fit if the passage focused on the schedule and beginner attendance."
+Q05,C,decisive,high,"C shows people skipping the rack until a volunteer directs them back. B and D show uncertainty about which tool to choose after using the rack."
+Q06,C,guess,low,"Counting chairs could give Rafi a way to help, check questionable tags, or guide where stacks go. The prompt gives no context about Rafi or the state of the chairs."
+Q07,A,guess,low,"Four posters could show revisions, alternative designs, or a recurring flaw. The prompt gives no details about what Leo and Nessa did or said to distinguish those purposes."
+Q08,B,lean,medium,"B specifies both how the crate program works and why it helps shoppers. A and C could be details of that program, while D could be central if the passage concerns moving stock."
+Q09,D,decisive,high,"D describes a caller reporting an outage that happened at night, outside the morning rounds. The other details describe the rounds or how callers could identify and report a lamp."
+Q10,B,decisive,high,"B reports actual contributions after the change from people who lacked the year. The other choices establish the original process, mention materials, or describe a photo without a missing detail."
+Q11,B,lean,medium,"B supplies a storage change and an effect on visitors. A could describe one feature of that change, and D could fit if the passage focused on attracting visitors with a larger selection."
+Q12,D,decisive,high,"D gives visitors a way back to the entrance before completing the circuit. The other choices describe the full route, its signage, or its upkeep."

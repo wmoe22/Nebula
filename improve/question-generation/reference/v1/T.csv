@@ -1,0 +1,9 @@
+label,answer,confidence,reason
+T01,B,guess,Fractional percentage looks intentionally distinctive
+T02,C,lean,The limited morning window fits a compromise
+T03,A,lean,Two listed integers bracket and average to this value
+T04,B,guess,The quarter-chance rival is its complement
+T05,D,decisive,Measured attendance directly supports demand
+T06,B,lean,The opposite claim about chain costs suggests the financial focus
+T07,A,decisive,A political achievement supports the explicit claim about Greece
+T08,D,lean,This averages two listed integer alternatives

@@ -1,0 +1,56 @@
+{
+  "reviewer": "Codex GPT-6.2 Sol independent reviewer (civic-evidence)",
+  "model": "GPT-6.2 Sol",
+  "settings": {
+    "modelSelection": "explicit dispatch override",
+    "reasoningEffort": "medium",
+    "reviewInputs": "Learner packet only"
+  },
+  "startedUtc": "2026-12-11T08:54:34Z",
+  "endedUtc": "2026-12-11T08:54:52Z",
+  "cost": null,
+  "solves": [
+    {
+      "slot": "CE1",
+      "response": "The town council",
+      "choice": "B",
+      "difficulty": "easy",
+      "calculation": "The charter explicitly gives the town council the duty to adopt the final budget. The other parties propose, pay, or comment."
+    },
+    {
+      "slot": "CE2",
+      "response": "Hold a public hearing on the proposal.",
+      "choice": "D",
+      "difficulty": "easy",
+      "calculation": "The fare rule directly requires a public hearing before the board votes. Publishing the approved fare takes place after approval."
+    },
+    {
+      "slot": "CE3",
+      "response": "Congress overrides the veto because both chambers meet the required threshold.",
+      "choice": "A",
+      "difficulty": "medium",
+      "calculation": "The House exceeds the threshold, the Senate exactly meets the inclusive two-thirds threshold, and both have a quorum. The override depends on each chamber’s reconsideration vote."
+    },
+    {
+      "slot": "CE4",
+      "response": "The county health office, because the water test confirmed contamination.",
+      "choice": "C",
+      "difficulty": "easy",
+      "calculation": "The official test confirms contamination, the exact condition assigned to the county health office. The facts explicitly say no repairs are scheduled, and the passage distinguishes posting signs from ordering the closure."
+    },
+    {
+      "slot": "CE5",
+      "response": "The median wait for walk-ins fell from 24 minutes in the month before the trial to 15 minutes during it.",
+      "choice": "B",
+      "difficulty": "medium",
+      "calculation": "The target finding must describe the median, walk-ins, time before the counter, and the immediate before-to-during comparison. Only the fall from 24 to 15 minutes matches all the parts of the claim."
+    },
+    {
+      "slot": "CE6",
+      "response": "Fund the library plan because it reaches 54 households that cannot use current hours and stays within the cost cap.",
+      "choice": "D",
+      "difficulty": "hard",
+      "calculation": "The mobile plan costs less but reaches only 47 eligible households, below 50. The library plan reaches 68 − 14 = 54 eligible households and costs $23,400, which fits the cap. The cost comparison applies after the eligibility screen."
+    }
+  ]
+}

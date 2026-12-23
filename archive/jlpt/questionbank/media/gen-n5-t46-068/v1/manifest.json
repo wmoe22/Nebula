@@ -1,0 +1,87 @@
+{
+  "questionId": "gen-n5-t46-068",
+  "revision": "v1",
+  "source": "../../../gen/jlpt_n5_generated_test_46.json",
+  "audio": {
+    "file": "audio.mp3",
+    "provider": "ElevenLabs",
+    "model": "eleven_multilingual_v2",
+    "languageCode": "ja",
+    "voiceSettings": {
+      "stability": 0.55,
+      "similarity_boost": 0.75,
+      "speed": 0.85
+    },
+    "voices": {
+      "narrator": {
+        "name": "Sarah",
+        "id": "EXAVITQu4vr4xnSDxMaL"
+      },
+      "man": {
+        "name": "Daniel",
+        "id": "onwK4e9ZLuTAKqWW03F9"
+      },
+      "woman": {
+        "name": "Sarah",
+        "id": "EXAVITQu4vr4xnSDxMaL"
+      }
+    },
+    "leadingPauseMs": 250,
+    "turns": [
+      {
+        "role": "narrator",
+        "text": "女の人は何を切りますか。",
+        "addedPauseAfterMs": 1250
+      },
+      {
+        "role": "man",
+        "text": "この黄色い紙を、はさみで切ってください。",
+        "addedPauseAfterMs": 400
+      },
+      {
+        "role": "woman",
+        "text": "はい。",
+        "addedPauseAfterMs": 1050
+      },
+      {
+        "role": "narrator",
+        "text": "女の人は何を切りますか。",
+        "addedPauseAfterMs": 850
+      }
+    ],
+    "review": "Pending native Japanese listening review and device playback.",
+    "fileChecks": {
+      "durationSeconds": 13.4,
+      "sampleRateHz": 44100,
+      "channels": 1,
+      "bitRateKbps": 128,
+      "integratedLoudnessLufs": -18.0,
+      "truePeakDbtp": -3.0
+    },
+    "voiceSelection": "The tested Japanese library voices were restricted on this ElevenLabs plan. Sarah and Daniel are the repository presets."
+  },
+  "image": {
+    "file": "choices.png",
+    "editableSource": "choices.svg",
+    "source": "Original hand-authored vector illustration",
+    "displayOrder": "Read left to right, then top to bottom. Render choice numbers outside the illustrations.",
+    "choices": [
+      {
+        "number": 1,
+        "description": "Blue sheet of paper"
+      },
+      {
+        "number": 2,
+        "description": "White string"
+      },
+      {
+        "number": 3,
+        "description": "Yellow string"
+      },
+      {
+        "number": 4,
+        "description": "Yellow sheet of paper"
+      }
+    ]
+  }
+}

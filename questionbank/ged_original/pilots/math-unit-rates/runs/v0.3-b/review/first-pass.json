@@ -1,0 +1,282 @@
+[
+  {
+    "slot": "C1",
+    "itemId": "ged.math.ur03b.c1.prescription-labels",
+    "variantGroup": "ged.math.ur03b.c1.prescription-labels.v1",
+    "blindSolve": [
+      "2.5 labels per second",
+      "45 labels ÷ 18 seconds."
+    ],
+    "timedSolve": "pending",
+    "rules": {
+      "skill": "pass",
+      "correctness": "pass",
+      "answerDesign": "pass",
+      "stimulusFormat": "pass",
+      "explanation": "pass",
+      "originality": "pass"
+    },
+    "validated": true,
+    "accepted": true,
+    "critical": false,
+    "finding": "Reciprocal, subtraction and simplifying to 5 labels in 2 seconds before forgetting to normalize are distinct errors from given measurements.",
+    "causes": []
+  },
+  {
+    "slot": "C2",
+    "itemId": "ged.math.ur03b.c2.rowing-machine",
+    "variantGroup": "ged.math.ur03b.c2.rowing-machine.v1",
+    "blindSolve": [
+      "140",
+      "1260 meters ÷ 9 minutes."
+    ],
+    "timedSolve": "pending",
+    "rules": {
+      "skill": "pass",
+      "correctness": "pass",
+      "answerDesign": "pass",
+      "stimulusFormat": "pass",
+      "explanation": "pass",
+      "originality": "pass"
+    },
+    "validated": true,
+    "accepted": true,
+    "critical": false,
+    "finding": "A single direct distance-over-time division, explicit whole number instruction, and app support for the requested unit string.",
+    "causes": []
+  },
+  {
+    "slot": "C3",
+    "itemId": "ged.math.ur03b.c3.stamp-pads",
+    "variantGroup": "ged.math.ur03b.c3.stamp-pads.v1",
+    "blindSolve": [
+      "$3.00 per pad",
+      "School row shows $18 before fees for 6 pads. 18 ÷ 6."
+    ],
+    "timedSolve": "pending",
+    "rules": {
+      "skill": "pass",
+      "correctness": "pass",
+      "answerDesign": "pass",
+      "stimulusFormat": "fail",
+      "explanation": "pass",
+      "originality": "pass"
+    },
+    "validated": true,
+    "accepted": false,
+    "critical": false,
+    "finding": "The GED practice screen renders passage as plain Text. Markdown alignment markers are displayed literally and the four-column header wraps (about 385 px at the app's 17 px font versus 248 px available). Its units and row data remain recoverable, so the defect is editorial rather than critical.",
+    "causes": [
+      "markdown-table-in-plain-text"
+    ]
+  },
+  {
+    "slot": "C4",
+    "itemId": "ged.math.ur03b.c4.costume-alterations",
+    "variantGroup": "ged.math.ur03b.c4.costume-alterations.v1",
+    "blindSolve": [
+      "6",
+      "Four clock hours minus half-hour break gives 3.5 hours of work. 21 ÷ 3.5."
+    ],
+    "timedSolve": "pending",
+    "rules": {
+      "skill": "pass",
+      "correctness": "pass",
+      "answerDesign": "pass",
+      "stimulusFormat": "pass",
+      "explanation": "pass",
+      "originality": "pass"
+    },
+    "validated": true,
+    "accepted": true,
+    "critical": false,
+    "finding": "The half-hour break must be removed and completed costumes selected. Units, precision and answer match the blind solve.",
+    "causes": []
+  },
+  {
+    "slot": "P1",
+    "itemId": "ged.math.ur03b.p1.backup-transfer",
+    "variantGroup": "ged.math.ur03b.p1.backup-transfer.v1",
+    "blindSolve": [
+      "Drive A at 6 gigabytes per minute",
+      "A 30 ÷ 5 = 6; B 35 ÷ 7 = 5."
+    ],
+    "timedSolve": "pending",
+    "rules": {
+      "skill": "pass",
+      "correctness": "pass",
+      "answerDesign": "pass",
+      "stimulusFormat": "pass",
+      "explanation": "pass",
+      "originality": "pass"
+    },
+    "validated": true,
+    "accepted": true,
+    "critical": false,
+    "finding": "Comparing batch totals reverses the correct decision. The other options trace to reusing one elapsed time and subtracting heterogeneous quantities.",
+    "causes": []
+  },
+  {
+    "slot": "P2",
+    "itemId": "ged.math.ur03b.p2.air-filter-flow",
+    "variantGroup": "ged.math.ur03b.p2.air-filter-flow.v1",
+    "blindSolve": [
+      "Portable filter at 42 cubic meters per minute",
+      "A minute has 60 seconds. Portable 28 × 60/40 = 42; wall-mounted 40."
+    ],
+    "timedSolve": "pending",
+    "rules": {
+      "skill": "pass",
+      "correctness": "pass",
+      "answerDesign": "pass",
+      "stimulusFormat": "pass",
+      "explanation": "pass",
+      "originality": "pass"
+    },
+    "validated": true,
+    "accepted": true,
+    "critical": false,
+    "finding": "The seconds-to-minute conversion reverses the raw-volume ranking. The distinct distractors arise from confusing the two 40 values, adding elapsed seconds, and comparing raw volumes.",
+    "causes": []
+  },
+  {
+    "slot": "P3",
+    "itemId": "ged.math.ur03b.p3.linen-turnaround",
+    "variantGroup": "ged.math.ur03b.p3.linen-turnaround.v1",
+    "blindSolve": [
+      "Grove Linen at 36 tablecloths per hour",
+      "75 min = 1.25 hours. Grove 45 ÷ 1.25 = 36; Harbor 60 ÷ 2 = 30."
+    ],
+    "timedSolve": "pending",
+    "rules": {
+      "skill": "pass",
+      "correctness": "pass",
+      "answerDesign": "pass",
+      "stimulusFormat": "pass",
+      "explanation": "pass",
+      "originality": "pass"
+    },
+    "validated": true,
+    "accepted": true,
+    "critical": false,
+    "finding": "The minute conversion and both rates are necessary; the 0.75-hour and mixed-time options are specific and distinct.",
+    "causes": []
+  },
+  {
+    "slot": "P4",
+    "itemId": "ged.math.ur03b.p4.mobile-grooming",
+    "variantGroup": "ged.math.ur03b.p4.mobile-grooming.v1",
+    "blindSolve": [
+      "5.00",
+      "A needs two blocks at $96 for $192. B needs three at $54 for $162. Difference $30 per six completed appointments."
+    ],
+    "timedSolve": "pending",
+    "rules": {
+      "skill": "pass",
+      "correctness": "pass",
+      "answerDesign": "pass",
+      "stimulusFormat": "pass",
+      "explanation": "pass",
+      "originality": "pass"
+    },
+    "validated": true,
+    "accepted": true,
+    "critical": false,
+    "finding": "Two versus three blocks create asymmetric constraint effects. Nominal per-slot rates choose the wrong plan. The six-appointment denominator is explicit.",
+    "causes": []
+  },
+  {
+    "slot": "I1",
+    "itemId": "ged.math.ur03b.i1.orchard-collection",
+    "variantGroup": "ged.math.ur03b.i1.orchard-collection.v1",
+    "blindSolve": [
+      "The crew collected an average of 4 crates for each picker over the whole shift.",
+      "The denominator is pickers, and the rate covers the full shift."
+    ],
+    "timedSolve": "pending",
+    "rules": {
+      "skill": "pass",
+      "correctness": "pass",
+      "answerDesign": "pass",
+      "stimulusFormat": "pass",
+      "explanation": "pass",
+      "originality": "pass"
+    },
+    "validated": true,
+    "accepted": true,
+    "critical": false,
+    "finding": "Time, total output and reversal are distinct distractors. Each keeps the same orchard collection context.",
+    "causes": []
+  },
+  {
+    "slot": "I2",
+    "itemId": "ged.math.ur03b.i2.wool-spinning",
+    "variantGroup": "ged.math.ur03b.i2.wool-spinning.v1",
+    "blindSolve": [
+      "The spinner makes 37.5 meters of yarn per hour.",
+      "150 m ÷ 4 hours; 300 ÷ 8 confirms."
+    ],
+    "timedSolve": "pending",
+    "rules": {
+      "skill": "pass",
+      "correctness": "pass",
+      "answerDesign": "pass",
+      "stimulusFormat": "pass",
+      "explanation": "pass",
+      "originality": "pass"
+    },
+    "validated": true,
+    "accepted": true,
+    "critical": false,
+    "finding": "Non-unit graph scales and a noninteger rate are readable at phone width. The distractors trace to the plotted total, grid interval count and adding endpoints.",
+    "causes": []
+  },
+  {
+    "slot": "I3",
+    "itemId": "ged.math.ur03b.i3.diving-tank",
+    "variantGroup": "ged.math.ur03b.i3.diving-tank.v1",
+    "blindSolve": [
+      "40",
+      "Pressure fell 2700−2460=240 psi over 12−6=6 minutes. 240 ÷ 6."
+    ],
+    "timedSolve": "pending",
+    "rules": {
+      "skill": "pass",
+      "correctness": "pass",
+      "answerDesign": "pass",
+      "stimulusFormat": "fail",
+      "explanation": "pass",
+      "originality": "pass"
+    },
+    "validated": true,
+    "accepted": false,
+    "critical": false,
+    "finding": "The passage is a Markdown table rendered as raw text with a stripe of alignment punctuation. Its unit header spans about 353 px at 17 px against 248 px available, splitting the headers. Values and labels can be reconstructed, so the defect is editorial rather than critical.",
+    "causes": [
+      "markdown-table-in-plain-text"
+    ]
+  },
+  {
+    "slot": "I4",
+    "itemId": "ged.math.ur03b.i4.food-truck-propane",
+    "variantGroup": "ged.math.ur03b.i4.food-truck-propane.v1",
+    "blindSolve": [
+      "The amount remaining decreases by 1.50 pounds per hour.",
+      "(24−30) lb ÷ (8−4) h = −1.5."
+    ],
+    "timedSolve": "pending",
+    "rules": {
+      "skill": "pass",
+      "correctness": "pass",
+      "answerDesign": "pass",
+      "stimulusFormat": "pass",
+      "explanation": "pass",
+      "originality": "pass"
+    },
+    "validated": true,
+    "accepted": true,
+    "critical": false,
+    "finding": "Unplotted baseline and non-unit grid spacing require reading two observations. Both the rate and its negative direction are assessed.",
+    "causes": []
+  }
+]

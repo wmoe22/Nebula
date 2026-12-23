@@ -1,0 +1,31 @@
+[
+  {
+    "id": "ged.languagearts.v2-reading-01-print-room-proofs",
+    "subject": "languageArts",
+    "skill": "reading-evidence",
+    "variantGroup": "v2-reading-01-print-room-proofs",
+    "passageGroup": "v2-reading-01-print-room-proofs",
+    "passage": "Before the community theater’s open house, Mara pulled four old programs from a drawer. The covers listed the season, the title, and the director. Each program had a different director’s name on it. Each also had a slip tucked inside. One slip directed the audience to the school cafeteria while the theater roof was leaking. Another sent people to the library meeting room during repairs to the stage. The last two slips asked people to bring folding chairs to the back room of a store while the theater was being rewired. Mara laid all four programs open on a table.\n\nAcross the room, Ren had put out a photograph from a costume workshop. It showed three people holding a length of blue cloth. Ren wrote “June 9?” beneath the photo. “Somebody here will know for sure,” he said. Mara brought over a stack of blank cards. “I was there, and I still wonder what they made out of that cloth,” she said. She slid a card under the picture and put down a pencil. A woman who had stopped at the display picked up the pencil and began to write. “We cut it down the middle because we needed two long sleeves,” she read aloud. Mara left some cards by the photograph and carried the rest back to her own table.",
+    "figure": null,
+    "difficulty": "hard",
+    "format": "choice",
+    "expectedSeconds": 120,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "reading-author-v2",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "What does Mara’s response to the photograph suggest she hoped to do by setting out those four programs?",
+    "choices": [
+      "To collect memories of performances led by the same director.",
+      "To confirm dates of performances led by the same director.",
+      "To collect memories of performances moved to a different venue.",
+      "To confirm dates of performances moved to a different venue."
+    ],
+    "solution": {
+      "answer": "To collect memories of performances moved to a different venue.",
+      "explanation": "The slips in paragraph 1 show what the performances had in common. Each moved out of the theater, and the programs list different directors. In paragraph 2, Ren wonders about the date, and Mara prompts someone to record what happened. Mara takes more cards back to her own table, where they can serve the same purpose. To connect scenes, use the earlier details to identify what a character chose and the later actions to infer what the character hoped to accomplish."
+    }
+  }
+]

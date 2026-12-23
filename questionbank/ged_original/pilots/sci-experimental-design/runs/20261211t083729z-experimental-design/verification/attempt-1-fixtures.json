@@ -1,0 +1,218 @@
+[
+  {
+    "slot": "ED5",
+    "catalog": [
+      {
+        "subject": "math",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.math.fixture-diagnostic",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "math-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Rates and percentages",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.math.fixture-practice",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "math-fixture-practice",
+            "difficulty": "medium",
+            "topic": "Rates and percentages",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "languageArts",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.languagearts.fixture-diagnostic",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "languagearts-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Reading comprehension",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.languagearts.fixture-practice",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "languagearts-fixture-practice",
+            "difficulty": "medium",
+            "topic": "Reading comprehension",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "science",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.science.experimental-design-chair-pad-sound-test",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Students test how felt pads affect the sound level when a chair slides. They pull the same chair at a steady pace along two parallel paths marked on the same tile floor. They use the path beside a table when the chair has pads and the farther path when it has no pads. A sound meter stays on that table and records a reading as the chair passes the midpoint of each path.\n\nWhich change would best help the students tell whether the pads cause a difference in the sound readings?",
+            "expectedSeconds": 90,
+            "variantGroup": "experimental-design-chair-pad-sound-test",
+            "difficulty": "medium",
+            "topic": "Experiments and data",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "Use the path beside the table for both conditions, keeping the meter in its original position.",
+              "explanation": "The sound meter is closer to the chair with pads during its trials. The meter can register a different sound level when the same sound source is farther away. Using one path at the same pace in both conditions keeps the chair the same distance from the meter when the reading is taken. The presence of the pads is then the only intended change."
+            },
+            "number": 1,
+            "choices": [
+              "Randomize which condition goes first for each pair of readings, keeping the path assigned to each condition.",
+              "Double the number of readings on each path, then compare the average reading for each condition.",
+              "Use the path beside the table for both conditions, keeping the meter in its original position.",
+              "Record background sound before each slide, then compare how much each chair reading rises above its background."
+            ]
+          },
+          {
+            "id": "ged.science.fixture-diagnostic",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "science-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Experiments and data",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "socialStudies",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.socialstudies.fixture-diagnostic",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "socialstudies-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Historical sources",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.socialstudies.fixture-practice",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "socialstudies-fixture-practice",
+            "difficulty": "medium",
+            "topic": "Historical sources",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      }
+    ],
+    "id": "ged.science.experimental-design-chair-pad-sound-test",
+    "subject": "science",
+    "format": "choice",
+    "prompt": "Students test how felt pads affect the sound level when a chair slides. They pull the same chair at a steady pace along two parallel paths marked on the same tile floor. They use the path beside a table when the chair has pads and the farther path when it has no pads. A sound meter stays on that table and records a reading as the chair passes the midpoint of each path.\n\nWhich change would best help the students tell whether the pads cause a difference in the sound readings?",
+    "passage": null,
+    "choices": [
+      "Randomize which condition goes first for each pair of readings, keeping the path assigned to each condition.",
+      "Double the number of readings on each path, then compare the average reading for each condition.",
+      "Use the path beside the table for both conditions, keeping the meter in its original position.",
+      "Record background sound before each slide, then compare how much each chair reading rises above its background."
+    ],
+    "entry": "Use the path beside the table for both conditions, keeping the meter in its original position.",
+    "asset": null,
+    "figurePath": null,
+    "description": null,
+    "explanation": "The sound meter is closer to the chair with pads during its trials. The meter can register a different sound level when the same sound source is farther away. Using one path at the same pace in both conditions keeps the chair the same distance from the meter when the reading is taken. The presence of the pads is then the only intended change.",
+    "probes": {}
+  }
+]

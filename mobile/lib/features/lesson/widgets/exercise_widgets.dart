@@ -21,6 +21,7 @@ class OptionCardList extends StatelessWidget {
     required this.onSelect,
     this.eliminatedOptions = const {},
     this.onToggleEliminate,
+    this.textSizeFactor = 1,
   });
 
   final List<String> options;
@@ -30,6 +31,7 @@ class OptionCardList extends StatelessWidget {
   final ValueChanged<String> onSelect;
   final Set<String> eliminatedOptions;
   final ValueChanged<String>? onToggleEliminate;
+  final double textSizeFactor;
 
   @override
   Widget build(BuildContext context) {
@@ -40,6 +42,7 @@ class OptionCardList extends StatelessWidget {
             padding: const EdgeInsets.only(bottom: 10),
             child: _OptionTile(
               label: option,
+              textSizeFactor: textSizeFactor,
               isSelected: selectedOption == option,
               isCorrectOption: option == correctAnswer,
               isEliminated: !hasChecked && eliminatedOptions.contains(option),
@@ -58,6 +61,7 @@ class OptionCardList extends StatelessWidget {
 class _OptionTile extends StatelessWidget {
   const _OptionTile({
     required this.label,
+    required this.textSizeFactor,
     required this.isSelected,
     required this.isCorrectOption,
     required this.isEliminated,
@@ -67,6 +71,7 @@ class _OptionTile extends StatelessWidget {
   });
 
   final String label;
+  final double textSizeFactor;
   final bool isSelected;
   final bool isCorrectOption;
   final bool isEliminated;
@@ -93,13 +98,14 @@ class _OptionTile extends StatelessWidget {
       fillColor = colors.primaryContainer;
     }
 
+    const radius = BorderRadius.all(Radius.circular(AppRadius.md));
     return Material(
       color: fillColor,
-      borderRadius: BorderRadius.circular(16),
+      borderRadius: radius,
       child: InkWell(
         onTap: onTap,
         onLongPress: onToggleEliminate,
-        borderRadius: BorderRadius.circular(16),
+        borderRadius: radius,
         child: AnimatedContainer(
           duration: const Duration(milliseconds: 180),
           curve: Curves.easeOut,
@@ -107,7 +113,7 @@ class _OptionTile extends StatelessWidget {
           constraints: const BoxConstraints(minHeight: 60),
           padding: const EdgeInsets.fromLTRB(20, 14, 12, 14),
           decoration: BoxDecoration(
-            borderRadius: BorderRadius.circular(16),
+            borderRadius: radius,
             border: Border.all(
               color: borderColor,
               width: isSelected || (hasChecked && isCorrectOption) ? 2 : 1.5,
@@ -121,15 +127,18 @@ class _OptionTile extends StatelessWidget {
                   opacity: isEliminated ? 0.42 : 1.0,
                   child: Text(
                     label,
-                    style: TextStyle(
-                      fontSize: 16,
-                      fontWeight: FontWeight.w600,
-                      color: colors.textPrimary,
-                      decoration: isEliminated
-                          ? TextDecoration.lineThrough
-                          : TextDecoration.none,
-                      decorationThickness: 2,
-                    ),
+                    style:
+                        AppTypeScale.callout(
+                          context,
+                          scale: textSizeFactor,
+                          fontWeight: FontWeight.w600,
+                          color: colors.textPrimary,
+                        ).copyWith(
+                          decoration: isEliminated
+                              ? TextDecoration.lineThrough
+                              : TextDecoration.none,
+                          decorationThickness: 2,
+                        ),
                   ),
                 ),
               ),
@@ -184,9 +193,9 @@ class SentenceReorderExercise extends StatelessWidget {
       children: [
         Text(
           l10n.tapWordsHint,
-          style: TextStyle(
+          style: AppTypeScale.footnote(
+            context,
             color: AppColors.of(context).textMuted,
-            fontSize: 13,
           ),
         ),
         const SizedBox(height: 10),
@@ -195,7 +204,7 @@ class SentenceReorderExercise extends StatelessWidget {
           padding: const EdgeInsets.all(14),
           decoration: BoxDecoration(
             color: AppColors.of(context).surfaceLow,
-            borderRadius: BorderRadius.circular(16),
+            borderRadius: BorderRadius.circular(AppRadius.md),
             border: Border.all(color: AppColors.of(context).border, width: 1),
           ),
           child: selectedIndexes.isEmpty
@@ -203,8 +212,8 @@ class SentenceReorderExercise extends StatelessWidget {
                   alignment: Alignment.centerLeft,
                   child: Text(
                     l10n.reorderPlaceholder,
-                    style: TextStyle(
-                      fontSize: 13,
+                    style: AppTypeScale.footnote(
+                      context,
                       color: AppColors.of(context).textMuted,
                     ),
                   ),
@@ -481,7 +490,7 @@ class _KanjiDrawExerciseState extends State<KanjiDrawExercise> {
               height: _canvasDimension,
               decoration: BoxDecoration(
                 color: colors.surfaceLow,
-                borderRadius: BorderRadius.circular(18),
+                borderRadius: BorderRadius.circular(AppRadius.lg),
                 border: Border.all(color: colors.border, width: 1),
               ),
               clipBehavior: Clip.antiAlias,
@@ -494,6 +503,7 @@ class _KanjiDrawExerciseState extends State<KanjiDrawExercise> {
                         widget.targetKanji,
                         style: TextStyle(
                           fontSize: 168,
+                          fontFamily: 'NotoJapanese',
                           fontWeight: FontWeight.w500,
                           color: colors.textMuted.withValues(alpha: 0.22),
                         ),

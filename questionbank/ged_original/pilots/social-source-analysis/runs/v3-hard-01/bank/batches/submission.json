@@ -1,0 +1,60 @@
+[
+  {
+    "id": "ged.socialstudies.v3-hard-01.sa6a",
+    "subject": "socialStudies",
+    "skill": "source-analysis",
+    "variantGroup": "v3-hard-01.sa6a",
+    "passageGroup": "v3-hard-01.sa6a",
+    "passage": "Record 1 · Fictional ferry log · Larkport East Terminal, October 8, 1912 · Clerk Ada Moss to the ferry superintendent\nFor each day from October 1 through 7, I used the departure log and mill workers’ passes to count their completed trips from East Terminal. I entered separate totals for trips that left at or before 8 p.m. and trips that left later.\n\nRecord 2 · Fictional weekly report · Larkport ferry office, October 9, 1912 · Manager Felix Reed to the harbor board\nOur table covers mill workers’ trips from East and West terminals from October 1 through 7, the first week of the new timetable. For the week as a whole, we divided trips into those at or before 8 p.m. and those after 8 p.m., using the departure time each worker requested when booking.",
+    "figure": null,
+    "difficulty": "hard",
+    "format": "choice",
+    "expectedSeconds": 120,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "Codex",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "A historian asks what share of mill workers’ ferry trips from Larkport’s two terminals actually left after 8 p.m. during the first week of the new timetable. Which record is more useful for answering that question, and why?",
+    "choices": [
+      "Record 2, because its bookings cover both terminals under the new timetable, while Record 1 describes trips before the change.",
+      "Record 1, because it tracks actual departures under the new timetable, while Record 2 tracks the times workers requested.",
+      "Record 2, because it tracks actual departures under the new timetable at both terminals, while Record 1 covers only one.",
+      "Record 1, because it gives separate totals for each day under the new timetable, while Record 2 groups days together."
+    ],
+    "solution": {
+      "answer": "Record 1, because it tracks actual departures under the new timetable, while Record 2 tracks the times workers requested.",
+      "explanation": "Both records cover October 1–7. Record 1 counts completed trips at East Terminal by when they actually left. Record 2 adds West Terminal but groups trips by the times workers requested when booking. It is tempting to choose the report for its wider coverage, but requested times can differ from actual departures. Compare the period, the population covered, and exactly what each count measures. The daily breakdown adds little when the question asks for one share for the whole week."
+    }
+  },
+  {
+    "id": "ged.socialstudies.v3-hard-01.sa6b",
+    "subject": "socialStudies",
+    "skill": "source-analysis",
+    "variantGroup": "v3-hard-01.sa6b",
+    "passageGroup": "v3-hard-01.sa6b",
+    "passage": "Record 1 · Fictional municipal summary · Briarton welfare office, April 12, 1936 · Officer Nell Shaw to the town council\nOur office collected a return from every household in town. For the flood nights of April 4, 5, and 6, our table gives the number of households that spent at least one night away from home and the total number of households for the town’s three wards combined.\n\nRecord 2 · Fictional relief circular · Briarton North Ward, April 16, 1936 · Organizer Hugh Vale to relief committee volunteers\nWe drew a sample at random from the North Ward household register and spoke to every household selected. We asked whether the household had spent at least one night away from home on April 4, 5, or 6. We tallied how many said yes and how many households we interviewed.",
+    "figure": null,
+    "difficulty": "hard",
+    "format": "choice",
+    "expectedSeconds": 120,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "Codex",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "A historian asks what share of North Ward households spent at least one night away from home during Briarton’s April 4–6 flood. Which record is more useful for answering that question, and why?",
+    "choices": [
+      "Record 1, because it gives separate totals for each ward for the flood nights, while Record 2 uses a sample.",
+      "Record 2, because it shows who was still away on April 16, while Record 1 includes households that had returned.",
+      "Record 1, because its combined totals cover the flood nights, while Record 2 asks about nights after the flood.",
+      "Record 2, because it counts overnight absences during the flood in a sample of North Ward households, while Record 1 combines wards."
+    ],
+    "solution": {
+      "answer": "Record 2, because it counts overnight absences during the flood in a sample of North Ward households, while Record 1 combines wards.",
+      "explanation": "Record 2 was issued April 16, but it asks about the flood nights and gives the two counts needed to estimate the share for North Ward. Record 1 covers the same nights and reaches every household, but its combined totals cannot show which households were in North Ward. A larger count can hide the group the question asks about. Check whose results are reported, what counts toward the share, and when the events happened."
+    }
+  }
+]

@@ -1,0 +1,8 @@
+# Review without source records
+
+| Item | Forced guess | Confidence | Plausible rivals | Evidence from the visible item | Unique solution justified? |
+| --- | --- | --- | --- | --- | --- |
+| Q003 | C | Very low | A and B. D is weaker because both sites gain 22. | A, B, and C each give the school a 22-household gain and a comparison site a 10-household gain. The prompt omits the first week of evening pickup and gives no basis for choosing the library or town hall. C is an arbitrary pick among those three. | No |
+| Q001 | D | Moderate | C is the closest rival. A could be plausible if the watches were taken at another gate and registrations were the best available proxy for South Gate. | Morning watches at South Gate would measure the requested activity directly. D also describes an August change in the bulletin’s counting rule that would undermine the month-to-month comparison. The prompt gives neither the watch location nor what the bulletin counted. | No |
+| Q004 | A | Very low | B, C, and D are equally plausible. | Every choice compares a 12-percentage-point improvement with a 4-point improvement over the same months. The prompt identifies neither the route whose trip moved nor the appropriate comparison route. A is an arbitrary pick. | No |
+| Q002 | C | Moderate | D is the closest rival. B is plausible if A covers the evening and the petition reports trip totals. | A direct count of completed trips matching the requested time and direction would measure the target. Counting signers who made at least one trip gives each signer the same weight even if some crossed repeatedly. The prompt gives no way to verify what either record counted. | No |

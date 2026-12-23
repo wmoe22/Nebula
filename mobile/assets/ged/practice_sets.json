@@ -1,0 +1,2012 @@
+[
+  {
+    "subject": "math",
+    "stimuli": {},
+    "questions": [
+      {
+        "number": 1,
+        "prompt": "Mike borrowed $400 from his brother for six months. He agreed to pay simple interest at the annual rate of 5 percent. Including interest and principal, how much will Mike have paid his brother at the end of the six months?",
+        "choices": [
+          "$10",
+          "$120",
+          "$410",
+          "$500"
+        ],
+        "topic": "Rates and percentages",
+        "solution": {
+          "answer": "$410",
+          "explanation": "Six months is half a year, so the simple interest is $400 × 0.05 × 0.5 = $10. Add that interest to the $400 borrowed to get $410."
+        }
+      },
+      {
+        "number": 2,
+        "prompt": "What is the value of the expression 3(2x - y) + (3 + x)² when x = 4 and y = 5?",
+        "choices": [
+          "49",
+          "58",
+          "61",
+          "82"
+        ],
+        "topic": "Algebra",
+        "solution": {
+          "answer": "58",
+          "explanation": "Substitute 4 for x and 5 for y. The first term becomes 3(8 − 5) = 9, and the squared term becomes 7² = 49. Their sum is 58."
+        }
+      },
+      {
+        "number": 7,
+        "prompt": "Brad’s average golf score after six rounds was 81. For the first five rounds his scores were 78, 86, 82, 81, and 82. What was his score on the sixth round?",
+        "topic": "Number operations",
+        "solution": {
+          "answer": "77",
+          "accepted": [
+            "77",
+            "77 strokes"
+          ],
+          "explanation": "Six rounds with an average of 81 must total 486 strokes. The five listed scores sum to 409, leaving 486 − 409 = 77 strokes for the last round."
+        }
+      },
+      {
+        "number": 8,
+        "prompt": "A kayaker spends 2 hours paddling up a stream from point A to point B, quickly turns her kayak around, and immediately heads back downstream. It takes her only 1 hour to float back down the stream from point B to point A. If points A and B are 6 miles apart, what was the kayaker’s average rate of speed in miles per hour?",
+        "choices": [
+          "12 mph",
+          "6 mph",
+          "4 mph",
+          "2 mph"
+        ],
+        "topic": "Rates and percentages",
+        "solution": {
+          "answer": "4 mph",
+          "explanation": "The kayaker travels 6 miles in each direction, for 12 miles total. Divide by the 3 hours for both legs to find the average speed of 4 mph."
+        }
+      },
+      {
+        "number": 11,
+        "prompt": "A scientist measures the outside temperature at noon each day over a 3-day period.\n\nSaturday: −1 °F\nSunday: 2 °F\nMonday: −4 °F\n\nWhat was the average temperature on these three days?",
+        "topic": "Number operations",
+        "solution": {
+          "answer": "−1 °F",
+          "accepted": [
+            "-1",
+            "-1 °F",
+            "-1°F",
+            "-1 F",
+            "-1F",
+            "-1 degree Fahrenheit",
+            "-1 degrees Fahrenheit",
+            "-1 Fahrenheit"
+          ],
+          "explanation": "The three readings add to −1 + 2 − 4 = −3 °F. Divide by three to get an average of −1 °F."
+        }
+      },
+      {
+        "number": 12,
+        "prompt": "What is the value of 4⁷?",
+        "topic": "Algebra",
+        "solution": {
+          "answer": "16,384",
+          "accepted": [
+            "16384",
+            "16,384"
+          ],
+          "explanation": "The exponent means multiplying seven factors of 4. Since 4⁵ = 1,024 and 4² = 16, their product is 16,384."
+        }
+      },
+      {
+        "number": 19,
+        "prompt": "What is the 6th term in the sequence below? 1, 3, 7, 15, 31, __, 127",
+        "choices": [
+          "62",
+          "63",
+          "68",
+          "77"
+        ],
+        "topic": "Algebra",
+        "solution": {
+          "answer": "63",
+          "explanation": "Each term is twice the previous term plus 1. This gives 31 × 2 + 1 = 63, followed by 63 × 2 + 1 = 127."
+        }
+      },
+      {
+        "number": 20,
+        "prompt": "Evening tickets to a play are $24.50 each. Tickets for the afternoon show are $19 each. Janice wants to buy 6 tickets. Write an expression that shows how much less she would spend on the afternoon show.",
+        "topic": "Algebra",
+        "solution": {
+          "answer": "6 × ($24.50 − $19.00)",
+          "explanation": "Subtract the afternoon price from the evening price to get the savings per ticket, then multiply by six. Subtracting the two total costs, 6 × $24.50 − 6 × $19.00, gives the same $33 savings."
+        }
+      },
+      {
+        "number": 21,
+        "prompt": "In a certain state, the legislature has 100 seats. In 2010, Party X held 54 seats. In the 2012 election, the party gained two seats. If, in the 2014 election, Party X loses 6 seats, but gains 2 seats in the 2016 election, what will the absolute change in the number of seats held by Party X from 2010 to 2016 be?",
+        "topic": "Number operations",
+        "solution": {
+          "answer": "2 seats",
+          "accepted": [
+            "2",
+            "2 seats",
+            "two seats",
+            "two"
+          ],
+          "explanation": "Party X ends with 54 + 2 − 6 + 2 = 52 seats. The absolute change is the size of the difference between 52 and 54, which is 2 seats."
+        }
+      },
+      {
+        "number": 28,
+        "prompt": "Meg is an interior designer who is looking to place two chairs against an accent wall. She has four different chairs from which to choose, each a different color: yellow, red, green, and blue. How many different combinations of chairs can Meg use in her design?",
+        "topic": "Probability and counting",
+        "solution": {
+          "answer": "6 combinations",
+          "accepted": [
+            "6",
+            "six",
+            "6 combinations",
+            "six combinations",
+            "6 pairs",
+            "six pairs"
+          ],
+          "explanation": "There are four choices for the first chair and three for the second. Each pair is counted twice because choosing the same two chairs in the opposite order gives the same combination. Divide 4 × 3 by 2 to get 6."
+        }
+      },
+      {
+        "number": 30,
+        "prompt": "A market sells all varieties of pasta at a rate of 4 boxes for $5.00. Jennifer needs 3 boxes of ziti and 3 boxes of spaghetti. At this rate, how much will she spend for the pasta?",
+        "topic": "Rates and percentages",
+        "solution": {
+          "answer": "$7.50",
+          "accepted": [
+            "7.50",
+            "7.5",
+            "$7.50",
+            "$7.5",
+            "7.50 dollars",
+            "7.5 dollars",
+            "750 cents"
+          ],
+          "explanation": "The $5 price for four boxes is $1.25 per box. Jennifer needs six boxes, so she spends 6 × $1.25 = $7.50."
+        }
+      },
+      {
+        "number": 32,
+        "prompt": "If the area of circle O is 36π, what is its diameter?",
+        "choices": [
+          "6",
+          "6π",
+          "12",
+          "18"
+        ],
+        "topic": "Geometry",
+        "solution": {
+          "answer": "12",
+          "explanation": "Using A = πr², the area 36π gives r² = 36, so the radius is 6. The diameter is twice the radius, or 12."
+        }
+      },
+      {
+        "number": 33,
+        "prompt": "In 2011, Karen’s base salary was $52,500, and she earned an end-of-year bonus of $6,250. In 2012, her base salary was raised to $56,300 and her end-of-year bonus was $4,100. What was the percent increase or decrease in her overall earnings from 2011 to 2012? Round your answer to the nearest tenth of a percent.",
+        "topic": "Rates and percentages",
+        "solution": {
+          "answer": "2.8% increase",
+          "accepted": [
+            "2.8%",
+            "2.8 percent",
+            "+2.8%",
+            "2.8% increase",
+            "2.8 percent increase",
+            "increase of 2.8%",
+            "increase of 2.8 percent",
+            "increased by 2.8%",
+            "increased by 2.8 percent"
+          ],
+          "explanation": "Total earnings were $58,750 in 2011 and $60,400 in 2012. Divide the $1,650 increase by the original $58,750, then multiply by 100 and round to the nearest tenth to get a 2.8% increase."
+        }
+      },
+      {
+        "number": 34,
+        "prompt": "Imtaez works as a server in a restaurant. On a certain night, the servers at his restaurant can earn a 50 cent bonus each time the dinner special is ordered. In order to qualify for the bonus, a server must submit at least 10 dinner special orders. Complete a linear equation that models the total bonus a server can expect to earn based on the number of dinner specials ordered, where b is the total bonus in dollars and d is the number of dinner specials ordered.",
+        "topic": "Algebra",
+        "solution": {
+          "answer": "b = 0.50d for d ≥ 10",
+          "explanation": "The bonus is $0.50 per dinner special once the server qualifies. Multiply $0.50 by all d orders when d is at least 10. Below 10 orders, the server receives no bonus."
+        }
+      },
+      {
+        "number": 36,
+        "prompt": "A bag contains 12 red, 3 blue, 6 green, and 4 yellow marbles. If a marble is drawn from the bag at random, what is the probability that the marble will be either blue or yellow?",
+        "choices": [
+          "7%",
+          "12%",
+          "25%",
+          "28%"
+        ],
+        "topic": "Probability and counting",
+        "solution": {
+          "answer": "28%",
+          "explanation": "There are 3 blue and 4 yellow marbles out of 25 marbles total. The probability is 7 ÷ 25, which is 0.28 or 28%."
+        }
+      },
+      {
+        "number": 38,
+        "prompt": "Ten artists have entered an art show. There are three prizes to be awarded in the art show: first prize, second prize, and third prize. How many possible ways could those prizes be awarded among the ten artists?",
+        "topic": "Probability and counting",
+        "solution": {
+          "answer": "720 ways",
+          "accepted": [
+            "720",
+            "720 ways"
+          ],
+          "explanation": "Ten artists could win first prize, nine remain for second, and eight remain for third. The prizes are distinct, so multiply 10 × 9 × 8 to get 720 outcomes."
+        }
+      },
+      {
+        "number": 40,
+        "prompt": "At the end of baseball season, 5 percent of the children enrolled in a local youth baseball program will be chosen to play in the state tournament. If 12 children will be chosen to play in the tournament, how many children are enrolled in the program?",
+        "choices": [
+          "60",
+          "120",
+          "240",
+          "600"
+        ],
+        "topic": "Rates and percentages",
+        "solution": {
+          "answer": "240",
+          "explanation": "The 12 children chosen represent 0.05 of the total enrollment. Divide 12 by 0.05 to get 240 children."
+        }
+      },
+      {
+        "number": 44,
+        "prompt": "One number is 12 more than 3 times another number. The sum of the two numbers is −20. What are the numbers?",
+        "choices": [
+          "8 and 12",
+          "8 and −12",
+          "−2 and −18",
+          "−8 and −12"
+        ],
+        "topic": "Algebra",
+        "solution": {
+          "answer": "−8 and −12",
+          "explanation": "If one number is x, the other is 3x + 12. Their sum gives 4x + 12 = −20, so x = −8 and 3x + 12 = −12."
+        }
+      }
+    ],
+    "missingReferences": [
+      {
+        "number": 3,
+        "questionPage": 36,
+        "component": "Polynomial expressions in the answer choices"
+      },
+      {
+        "number": 4,
+        "questionPage": 36,
+        "component": "Fence layout and board width"
+      },
+      {
+        "number": 5,
+        "questionPage": 37,
+        "component": "Expression to evaluate"
+      },
+      {
+        "number": 6,
+        "questionPage": 37,
+        "component": "Box labels and weights"
+      },
+      {
+        "number": 9,
+        "questionPage": 39,
+        "component": "Quadrilateral with its dimensions"
+      },
+      {
+        "number": 10,
+        "questionPage": 39,
+        "component": "Algebraic expression and answer choices"
+      },
+      {
+        "number": 13,
+        "questionPage": 40,
+        "component": "Formula referencing spreadsheet cells"
+      },
+      {
+        "number": 14,
+        "questionPage": 41,
+        "component": "Expression to simplify and answer choices"
+      },
+      {
+        "number": 15,
+        "questionPage": 41,
+        "component": "Trapezoid with its dimensions"
+      },
+      {
+        "number": 16,
+        "questionPage": 42,
+        "component": "Printing cost function and variable definitions"
+      },
+      {
+        "number": 17,
+        "questionPage": 42,
+        "component": "Coordinate plane with labeled points and line equation"
+      },
+      {
+        "number": 18,
+        "questionPage": 43,
+        "component": "Line graph and equation choices"
+      },
+      {
+        "number": 22,
+        "questionPage": 46,
+        "component": "Cylinder dimensions and surface-area choices"
+      },
+      {
+        "number": 23,
+        "questionPage": 46,
+        "component": "Rational expression and answer choices"
+      },
+      {
+        "number": 24,
+        "questionPage": 47,
+        "component": "Sales by channel chart"
+      },
+      {
+        "number": 25,
+        "questionPage": 47,
+        "component": "Inequality and graph choices"
+      },
+      {
+        "number": 26,
+        "questionPage": 47,
+        "component": "Line equations and coordinate-pair choices"
+      },
+      {
+        "number": 27,
+        "questionPage": 48,
+        "component": "Cable diagram and length expressions"
+      },
+      {
+        "number": 29,
+        "questionPage": 49,
+        "component": "Household budget chart"
+      },
+      {
+        "number": 31,
+        "questionPage": 50,
+        "component": "Weekly counts and editable dot plot"
+      },
+      {
+        "number": 35,
+        "questionPage": 52,
+        "component": "System of equations and coordinate grid"
+      },
+      {
+        "number": 37,
+        "questionPage": 52,
+        "component": "Cone with its dimensions"
+      },
+      {
+        "number": 39,
+        "questionPage": 54,
+        "component": "Fraction values and interactive number line"
+      },
+      {
+        "number": 41,
+        "questionPage": 54,
+        "component": "Fractional duration in the repair-time list"
+      },
+      {
+        "number": 42,
+        "questionPage": 55,
+        "component": "Scientific notation in the answer choices"
+      },
+      {
+        "number": 43,
+        "questionPage": 55,
+        "component": "Line graph for reading slope"
+      },
+      {
+        "number": 45,
+        "questionPage": 56,
+        "component": "Equation for the proposed solutions"
+      },
+      {
+        "number": 46,
+        "questionPage": 57,
+        "component": "Equations in the matching table"
+      }
+    ]
+  },
+  {
+    "subject": "languageArts",
+    "stimuli": {
+      "1": "Excerpted from “Sizing Up the Interviewer”\n\n1. It is intrinsic to human nature to take the measure of the people we meet. We do it all the time, automatically. We develop an instinctive way of reading others that is sometimes the saving of us and at other times can prove to be our undoing. It is this instinct that makes us form instant, lifelong relationships with some people or causes us to give a wide berth to others because we get a “funny” feeling about them. With some careful consideration and planning, though, these “feelings” can be honed into a useful tool for gauging the personality and character of interviewers and, by extension, their expectations of potential employees. Let’s examine some clues.\n\n2. Their e-mail. You can tell a lot about your interviewer by his or her e-mail messages. Some interviewers are very warm, writing in a conversational style, addressing you by your first name. Others are witty, mixing little jokes and humorous remarks in with job-related questions. Still others get right down to business—no chit-chat or informality. Before you ever meet the interviewer, you begin to form certain “pictures” of the person, based on his or her approach and style. But it still remains for you to check him or her out face-to-face.\n\n3. Their office. Let’s begin with the physical setting of interviewers’ offices. Some put a desk the size of a 747 between themselves and you. This is a clear message to you to keep your distance. A straightbacked, rigid chair for the applicant says, “O.K. Let’s get down to business, and then you leave so I can get back to mine.” Here, you would be advised to adopt a crisp, businesslike style, with brief, professional answers. And, for heaven’s sake, don’t touch that desk!\n\n4. Then, there is the homey, comfortable environment—kids’ pictures on the desk, executive “toys” around, soft chairs, and a sofa. There may not even be a desk between the applicant and the interviewer, but rather two chairs grouped around a coffee table. This environment invites more intimacy. It says, “Be yourself. Tell me about who you are so I can get to know you.” Here, your manner, though still professional, should be relaxed and open, more personable. It would be a mistake with this employer to sit ramrod straight and give cool, truncated responses to the questions.\n\nby Fred Jandt and Mary Nemnich, Indianapolis: JIST Works.",
+      "7": "Excerpted from The Living Is Easy\n\n1. He gave them each a copper, too, though he could hardly spare it, what with four of them to feed and Mama wanting yard goods and buttons and ribbons to keep herself feeling proud of the way she kept her children. Time was, he gave them kisses for toting his bucket. But the day Cleo brazenly said, I don’t want a kiss, I want a copper, the rest of them shamefacedly said it after her. Most times Pa had a struggle to dig down so deep. Four coppers a day, six days a week, was half a day’s pay gone up in smoke for candy.\n\n2. Pa couldn’t bring himself to tell Mama. She would have wrung out of him that Cleo had been the one started it. And Cleo was his eldest. A man who loved his wife couldn’t help loving his first-born best, the child of his fiercest passion. When that firstborn was a girl, she could trample on his heart, and he would swear on a stack of Bibles that it didn’t hurt.\n\n3. The sisters put their coppers in their pinafore pockets and skipped back through the woods. Midway Cleo stopped and pointed to a towering oak. “You all want to bet me a copper I can’t swing by my feet from up in that tree?”\n\n4. Lily clapped her hands to her eyes. “I doesn’t want to bet you,” she implored. “I ain’t fixing to see you fall.”\n\n5. Serena said severely, “You bust your neck, you see if Mama don’t bust it again.”\n\n6. Charity said tremulously, “Cleo, what would us do if our sister was dead?”\n\n7. Cleo saw herself dressed up fine as Josie Beauchamp, stretched out in a coffin with her sisters sobbing beside it, and Pa with his Sunday handkerchief holding his tears, and Mama crying, I loved you best, Cleo. I never said it when you were alive. And I’m sorry, sorry, I waited to say it after you were gone.\n\n8. “You hold my copper, Charity. And if I die, you can have it.”\n\n9. Lily opened two of her fingers and peeped through the crack. “Cleo, I’ll give you mine if you don’t make me see you hanging upside down.” It was one thing to hear Cleo tell about herself. It was another thing to see her fixing to kill herself.\n\n10. “Me, too,” said Serena, with a little sob, more for the copper than for Cleo, whom she briefly hated for compelling unnecessary sacrifice.\n\nDorothy West, excerpt from The Living is Easy. Copyright 1948,© 1975 by Dorothy West. Reprinted with the permission of The Permissions Company, Inc., on behalf of The Feminist Press at the City University of New York, www.feministpress.org.",
+      "13": "Painting a Room\n\nWould you like to redecorate a room in your home? Painting ____ new look. First, remove the furniture, or move it to the center of the room and cover it with drop cloths. Prepare the room by ____ a coat of primer if necessary. Now you’re ready to paint. Use a brush to paint a clean line along all edges where paint stops, such as where the wall meets the door frame, and in places where the ceiling meets a wall of a different color. This is called “cutting in.” The next step ____ to paint the room in the following order: ceiling, walls, trim, doors, and windows. Put no more than 3/4 of an inch of paint in the paint pan. Run your roller through the paint, being careful not to overload the roller. Apply paint to the ceiling and walls in a “W” or “Z” zigzag pattern. Spread the paint evenly by rolling either side to side or up and down, using gentle strokes so as not to leave roller marks. After finishing an area, look for spots you ____ over them with your relatively dry roller.",
+      "17": "Starting a Community Garden\n\n(A)\n\n(1) In many cities, neighborhood groups are forming community gardens in vacant lots, in parks, or on rooftops. (2) These gardens ____ to work with nature while making the neighborhood more beautiful. (3) If you ____ people are truly interested in the project. (4) If they are, organize a meeting of interested people, and choose someone to be the garden coordinator. (5) Form committees for tasks like finding money for the garden.\n\n(B) (6) Once your group is organized, approach a sponsor—a group or individual who can support your garden. (7) Keep in mind that contributions of seeds, tools, and land are just as important as money. (8) Schools, churches, citizen groups, and private businesses are all potential sponsors.\n\n(C)\n\n(9) Find out how the land has been used in the past to avoid places that may be contaminated. (10) Pick a site that gets at least six hours of direct sunlight a day, and make sure that water is available. (11) Contact the owner of the site try to get a lease that allows you to use the land for at least three years.\n\n(D)\n\n(12) After choosing a site, the group of gardeners needs to decide how to organize the garden. (13) What size should each plot be, and how will plots be assigned? (14) Finally, establish a procedure to follow so that the garden stays tidy and peaceful.",
+      "21": "Excerpted from Small Business for Dummies\n\n1. The domestic automakers had a huge market share coming into the 1970s but, unfortunately, were upsetting customers left and right. The Detroit auto manufacturers were able to keep their costs low and profits high in part by producing sub-par cars. Sure, their cars looked nice on the auto dealer’s lot, but after a short time in use, many of the U.S.-manufactured cars developed far more problems than their foreign equivalents. And, to add insult to injury, U.S. auto customers didn’t get particularly good customer service when they brought their cars in for needed tune-ups and repairs.\n\n2. The chief bean counters and the management of the major U.S. automakers weren’t considering the bigger picture when they analyzed their companies’ financial statements during the 1970s. These companies were too focused on their short-term profitability and weren’t considering the after-sales service that was required as a result of their initially shoddy products.\n\n3. Not surprisingly, the U.S. automakers lost tremendous market share at the expense of the best foreign automakers during the 1970s and 1980s. In fact, one of the big four U.S. automakers—Chrysler— nearly went bankrupt and was saved only because of a government bailout.\n\n4. In the long run, the Detroit automakers learned the hard way that getting your product right the first time is less costly and more profitable than retrenching to play catch-up. Customers aren’t stupid, and if you continually sell them shoddy merchandise (especially when better merchandise is available from other sources), they won’t come back the next time they’re in the market for the products and services you have to offer. What’s more, they’ll tell others of their lousy experience with your company.\n\n5. Although the major U.S. automakers ultimately got their act together in the 1990s and have stopped the erosion of market share, they still feel the financial pain from the millions of customers they alienated and lost to foreign competitors in the two preceding decades.\n\nFrom Small Business for Dummies by Eric Tyson and Jim Schell, Foster City, Calif.: IDG Books, 2000.",
+      "28": "Excerpted from “The Twins”\n\n1. After a while, there was a ring at the back door. The children scampered in from the garden, while Jennie answered the ring.\n\n2. “Baker,” said the man.\n\n3. “Oh, yes,” said Jennie: “wait, I’ll get my purse.”\n\n4. I went on writing my letter, only half hearing the sound of Jennie’s small-change as she, presumably, paid the baker’s man.\n\n5. In a moment, Marjie was by my side.\n\n6. “Hallo,” I said.\n\n7. Marjie did not answer.\n\n8. “Hallo, Marjie,” I said. “Have you come to keep me company?”\n\n9. “Listen,” said little Marjie in a whisper, looking over her shoulder. “Listen.”\n\n10. “Yes,” I said.\n\n11. She looked over her shoulder again, as if afraid her mother might come in.\n\n12. “Will you give me half-a-crown?” whispered Marjie, holding out her hand.\n\n13. “Well,” I said, “what do you want it for?”\n\n14. “I want it,” said Marjie, looking furtively behind her again.\n\n15. “Would your mummy want you to have it?” I said.\n\n16. “Give me half-a-crown,” said Marjie.\n\n17. “I’d rather not,” I said. “But I’ll tell you what, I’ll buy you a—”\n\n18. But Marjie had fled, out of the door, into the kitchen. “She’d rather not,” I heard her say to someone.\n\n19. Presently, Jennie came in, looking upset.\n\n20. “Oh,” she said, “I hope you didn’t feel hurt. I only wanted to pay the baker, and I hadn’t enough change. He hadn’t any either; so just on the spur of the moment I sent Marjie for a loan of half-a-crown till tonight. But I shouldn’t have done it. I never borrow anything as a rule.”\n\n21. “Well, of course!” I said. “Of course I’ll lend you half-a-crown. I’ve got plenty of change. I didn’t understand and I got the message all wrong; I thought she wanted it for herself and that you wouldn’t like that.”\n\n22. Jennie looked doubtful. I funked explaining the whole of Marjie’s act. It isn’t easy to give evidence against a child of five.\n\n23. “Oh, they never ask for money,” said Jennie. “I would never allow them to ask for anything. They never do that.”\n\n24. “I’m sure they don’t,” I said, floundering a bit.\n\nBy Muriel Spark, from ALL THE STORIES OF MURIEL SPARK, copyright © 1953, 1957, 1958, 1961, 1964, 1967, 1985, 1987, 1989, 1994, 1995, 1996, 1997 by Muriel Spark. Copyright © 1985 by Copyright Administration Limited. Reprinted by permission of New Directions Publishing Corp.",
+      "35": "How Should We Measure the Rate of Poverty?\n\n1. The rate of poverty appears to be increasing. Each year, the U.S. Census Bureau estimates the rate of poverty, or how many people in the U.S. are living in poverty. According to the Census Bureau, about 15.9 percent of the U.S. population was poor in 2011. That was a 15.3 percent increase over 2010. Moreover, the rate of poverty rose each year from 2007 to 2011.\n\n2. It has been argued that the estimated rate of poverty is too low—that, in fact, more Americans are poor. To understand this, it is important first to understand how the Census Bureau determines who is poor. The Bureau surveys people about their income and then compares that income to the official “poverty threshold” (often called the “poverty line”). This poverty threshold varies depending on age, family size, and number of children. For example, in 2011 the poverty threshold for a single individual under 65 was $11,702. For a family of four, it was $23,021.\n\n3. Some researchers have argued that these poverty thresholds do not account for taxes, living expenses, medical costs, or differences in cost of living. For example, in a major city, higher rents may leave individuals with less money for food. If the poverty thresholds were adjusted to account for these considerations, the estimated rate of poverty might be higher.\n\n4. A panel of experts has proposed a different measure of poverty, which they call the Supplemental Poverty Measure, or SPM.\n\n5. Why does it matter how many people are considered poor by the Census Bureau? One answer is that the Bureau’s estimate of the rate of poverty is used by the federal government to allot resources to states and local communities. Local governments also use the estimate to figure out how many people are eligible for anti-poverty programs.",
+      "42": "Glenwood Community Improvement Council Member:\n\nAs a member of the Glenwood Community Improvement Council, I fully support spending money to beautify our public parks. Over the last few years, several of our community parks have fallen into disrepair. Walking paths through the parks are not clearly marked, graffiti is visible on picnic shelters, and garden areas are overgrown with weeds. My neighbors tell me that they do not visit our parks because of the parks’ condition. Some even said that they worry the parks are dangerous! We should spend money to ensure that our parks are good places to spend time with your family. Improving and maintaining the parks would have a positive effect on crime and vandalism. If the parks are established as a source of pride for all of the community, vandals will be less likely to deface them. Well-maintained basketball and volleyball courts, picnic areas, and special events such as concerts in the parks would provide activities for the whole town and help neighbors spend time together. Furthermore, beautiful public spaces are essential to community pride. Without community pride, Glenwood residents and others are unlikely to invest in creating and supporting small businesses. And small businesses are the heart of a thriving community. We must present Glenwood as a beautiful place to live in order to attract successful entrepreneurs from the surrounding area. If we do so, our investment in the parks will quickly pay for itself. Thus, we must improve our public parks.\n\nConcerned Local Business Owner:\n\nI think I speak for most of the business owners in Glenwood when I say that spending money to improve parks would be a complete waste of resources. The parks are not popular, and we do not know that they would become popular after being improved. If we want a shining example of our town’s successes to attract businesses, our growing business district is all we need! In the last four years, six new businesses have moved into vacant locations on Main Street. On top of that, several restaurants and shops downtown have survived the recent economic downturn and are now seeing more customers. The city should do more to support these businesses. We should spend money to improve the infrastructure and appearance of the downtown business district. Improvements could be made to streetlights, signs, and building exteriors along our historic Main Street. We also currently are not able to plant public flower beds or clean and maintain the sidewalks. Investments in these areas would make downtown inviting to both customers and small business owners. Beautifying our town is important if we want economic growth. But we should make sure that our beautification efforts are in the most important places. Clearly, beautifying downtown would help us build a healthy local economy. And once we have done so, then we can put money toward our parks.",
+      "46": "Sick Building Syndrome\n\nDo you ____ Do you experience symptoms such as coughing, sneezing, nausea, headaches and difficulty breathing? Do these ____ If so, you may be working in a sick building. “Sick building syndrome” is a term that refers to working in a building that makes you sick. The syndrome may be caused by improper building design. Over the past 20 years, architects have designed office buildings with an eye to saving energy. The buildings are tightly sealed so that little heat escapes, and the air inside the buildings is recirculated to avoid the cost of heating fresh air. Although this design reduces energy costs, the lack of ventilation causes a buildup of toxins in the air. On the other hand, ____ the syndrome. Even if ____ originally opened to let in fresh air, adding insulation, caulking, and weather stripping at a later date may have made the windows airtight. Toxins in the air come from a variety of sources. Biological agents, including bacteria, viruses, fungi, and pollen, may be found in poorly maintained air circulation systems and dirty washrooms. The deadly gas carbon monoxide can seep into a building’s air through an improperly ventilated garage or a leaky duct. Formaldehyde is frequently found in furniture, paneling, draperies, glues, and upholstery. It is possible to “cure” a sick building. Steps to take include eliminating tobacco smoke, providing good ventilation, keeping the ventilation system in good repair, and removing all sources of pollution.",
+      "50": "Save Compton Point!\n\n(A)\n\n(1) Compton Point, home to many animal species that are threatened with extinction, now faces a threat of its own. (2) Developers are attempting to change the zoning in order to build a hotel, a tourist center, and an observation tower. (3) If they succeed in getting the rights to build, construction will begin next August.\n\n(B)\n\n(4) Sam Wanamaker, director of the Society for the Protection of Nature, warns that construction of the development is likely to drive out more than 30 animal species that live on the point. (5) ____\n\n(C)\n\n(6) The Compton Point area is zoned as natural parkland. (7) There are several other areas in the county that are zoned as natural parkland. (8) However, because this project is potentially so lucrative for the city, the zoning board seems to be bending to the will of the developers.\n\n(D)\n\n(9) Developers argue that the new jobs ____ (10) Certainly, everyone in the community agrees that the economy around here could use a lift, but this is not the way to do it. (E)\n\n(11) Register your opposition to the development of Compton Point! (12) Come to a demonstration at 10 a.m. on ____ (13) Bring signs with slogans that tell how you feel. (14) A strong turnout at this demonstration ____ will send a message to developers.",
+      "essay": "Passage A: Why Physical Education Should No Longer Be a Requirement for Graduation\n\nThis is the text of Councilwoman Juanita Sanchez’s speech at last week’s school board meeting.\n\nThe job market is increasingly competitive. Because of this, we must ensure that our students’ education fully prepares them to succeed in the future. A limited budget and limited time during the school day force us to make difficult decisions concerning what we teach. We must be willing to make these decisions with the best interests of our students at heart. With these goals in mind, I support the proposal to eliminate physical education as a core requirement for high school graduation in our district.\n\nTime spent completing physical education requirements is time away from more productive educational pursuits. While our state’s standardized test scores have continued to rise in past years, we are still seeing results that are below average in both mathematics and reading. Added instructional time is necessary to see our test scores meet the standards set for us. This additional time spent on core subjects will also better prepare students for a pursuit of higher education after high school graduation.\n\nNo one is suggesting that physical education and fitness classes be completely eliminated from our curriculum. Physical education is a worthwhile pursuit and should be provided for those students who are interested. But it should be an elective, or optional, course in the same way that music, art, and theater classes are offered as electives. Thus, this outdated requirement will no longer get in the way of more academically important pursuits.\n\nPassage B: Physical Education Is an Important Requirement for Students\n\nLetter from concerned parent published in the City Journal newspaper\n\nNo one would disagree that preparing our students for a successful future is essential. Changes need to be made in order to help our children compete for college scholarships and career advancement. But as we make these changes, we have to be careful not to cause more harm than good. The current proposal places us in danger of damaging successful programs in our efforts to make improvements.\n\nHaving a healthy lifestyle is at least as important to a happy and successful future as mathematics and reading skills are. We currently are in the middle of an epidemic of health problems caused by lack of physical fitness among the children in our community. In our state, almost 20 percent of children between the ages of 12 and 18 are classified as obese. And obesity is linked to a number of life threatening health problems including diabetes and heart disease. Thus, this is a trend that we must make every effort to reverse.\n\nPrograms to offer healthier lunch choices for students have already been introduced. It would be ridiculous to now eliminate requirements that teach our children about other aspects of healthy living. What good is longer time spent in so-called “core classes” if students aren’t healthy enough to fully participate?\n\nI understand that the School Board members have students’ best interests at heart. And I agree that it is important to find ways to improve the math and reading scores of our students. Unfortunately, the current plan to eliminate physical education will do much more harm than good. There is a reason P.E. has been a part of our school curriculum for so many years!"
+    },
+    "questions": [
+      {
+        "number": 1,
+        "prompt": "The purpose of this article is to",
+        "choices": [
+          "raise awareness about incompetent interviewers",
+          "describe types of interviewers and how to approach them",
+          "guarantee a perfect interview with an employer",
+          "explain how to email an interviewer"
+        ],
+        "topic": "Informational reading",
+        "stimulus": "1",
+        "solution": {
+          "answer": "describe types of interviewers and how to approach them",
+          "explanation": "The authors describe what interviewers’ messages and offices reveal about their personalities. They then suggest how applicants can adjust their tone for different interviewers."
+        }
+      },
+      {
+        "number": 2,
+        "prompt": "Which of the following is a generalization made in paragraph 1 but NOT supported with evidence?",
+        "choices": [
+          "Your “feelings” can be honed into a useful tool for gauging the personality and character of interviewers.",
+          "An interviewer’s office can tell you a great deal about that interviewer.",
+          "Our ability to “read” others makes us form instant, lifelong relationships with some people.",
+          "There is more than one type of clue you can use to gauge the personality of your interviewer."
+        ],
+        "topic": "Informational reading",
+        "stimulus": "1",
+        "solution": {
+          "answer": "Our ability to “read” others makes us form instant, lifelong relationships with some people.",
+          "explanation": "Paragraph 1 asserts that instinct can produce immediate, lasting relationships. The later examples explain how to assess interviewers, so they leave that relationship claim unsupported."
+        }
+      },
+      {
+        "number": 3,
+        "prompt": "Which of the following are contrasted in this passage?",
+        "choices": [
+          "interviewers who welcome questions about themselves and those who do not",
+          "interviewers who frequently use email and interviewers who do not",
+          "interviewers who ask difficult questions and interviewers who ask very few questions",
+          "interviewers with homey, comfortable offices and interviewers whose offices seem less welcoming"
+        ],
+        "topic": "Informational reading",
+        "stimulus": "1",
+        "solution": {
+          "answer": "interviewers with homey, comfortable offices and interviewers whose offices seem less welcoming",
+          "explanation": "Paragraphs 3 and 4 contrast the large desk and rigid chair of a formal office with softer seating and personal objects in a welcoming office."
+        }
+      },
+      {
+        "number": 4,
+        "prompt": "Which of the following is an assumption the author of this passage makes?",
+        "choices": [
+          "Interviewers have some influence or control over their office arrangements.",
+          "Because email can be impersonal, it is a poor way to communicate with a potential employer.",
+          "Managers who enjoy chatting informally with employees never have large desks in the middle of their offices.",
+          "In preparing for a job interview, it is more important to “read” your interviewer than to research the company where you have applied to work."
+        ],
+        "topic": "Informational reading",
+        "stimulus": "1",
+        "solution": {
+          "answer": "Interviewers have some influence or control over their office arrangements.",
+          "explanation": "The authors read the desk and seating as clues to the interviewer’s preferences. That inference assumes the interviewer has some say in how the office is arranged."
+        }
+      },
+      {
+        "number": 5,
+        "prompt": "In what order do the following claims appear in the passage? Enter the letters in order.\n\nA. The author claims that an interviewer’s email style tells you something about that interviewer.\n\nB. The author claims that the arrangement of an interviewer’s office tells you something about that interviewer.\n\nC. The author makes a generalization about how your ability to “read” an interviewer can be useful.\n\nD. The author cites specific evidence about why an interviewer’s email style may be helpful to you.",
+        "topic": "Informational reading",
+        "stimulus": "1",
+        "solution": {
+          "answer": "C → A → D → B",
+          "explanation": "The introduction first says that reading people can help in interviews. The email section then makes its claim and gives examples. The discussion of the office comes after that.",
+          "accepted": [
+            "CADB",
+            "C A D B",
+            "C, A, D, B",
+            "C,A,D,B",
+            "C-A-D-B",
+            "C → A → D → B"
+          ]
+        }
+      },
+      {
+        "number": 6,
+        "prompt": "Which of the following best summarizes the author’s main point?",
+        "choices": [
+          "You should never respond to an interviewer who expects crisp answers with a rambling story about yourself.",
+          "You should focus on details when attempting to understand your interviewer, since details are important.",
+          "You should help your interviewer get to know you during the interview and beforehand.",
+          "You should try to understand your interviewer’s personality and tailor your responses to him or her accordingly."
+        ],
+        "topic": "Informational reading",
+        "stimulus": "1",
+        "solution": {
+          "answer": "You should try to understand your interviewer’s personality and tailor your responses to him or her accordingly.",
+          "explanation": "The email and office examples both help applicants read the interviewer’s style. The authors recommend brief, formal responses in one setting and a more relaxed manner in another."
+        }
+      },
+      {
+        "number": 7,
+        "prompt": "Which of the following would Cleo probably enjoy?",
+        "choices": [
+          "jumping from a roof before an audience",
+          "sewing clothes with her mother",
+          "reading a good book",
+          "treating her sisters to candy"
+        ],
+        "topic": "Literary reading",
+        "stimulus": "7",
+        "solution": {
+          "answer": "jumping from a roof before an audience",
+          "explanation": "Cleo challenges her sisters to watch her swing upside down from a tall oak. Jumping from a roof before an audience fits her taste for daring stunts and attention."
+        }
+      },
+      {
+        "number": 8,
+        "prompt": "Whose point of view is explained by this quote from paragraph 2? “A man who loved his wife couldn’t help loving his first-born best, the child of his fiercest passion.”",
+        "choices": [
+          "Cleo’s",
+          "Mama’s",
+          "the narrator’s",
+          "Pa’s"
+        ],
+        "topic": "Literary reading",
+        "stimulus": "7",
+        "solution": {
+          "answer": "Pa’s",
+          "explanation": "Paragraph 2 explains Pa’s special affection for his first child and his reluctance to tell Mama that Cleo asked for the coins. The narrator is describing Pa’s point of view."
+        }
+      },
+      {
+        "number": 9,
+        "prompt": "Put the plot elements in order from earliest to latest. Enter the letters in order.\n\nA. Cleo envisions her own funeral.\n\nB. Cleo’s sisters offer her their coppers.\n\nC. One day Cleo said that she did not want a kiss but wanted a copper instead.\n\nD. Cleo asks her sisters to bet on whether she can swing from her feet in an oak tree.",
+        "topic": "Literary reading",
+        "stimulus": "7",
+        "solution": {
+          "answer": "C → D → A → B",
+          "explanation": "Cleo first asks Pa for a coin in place of a kiss. Later she challenges her sisters at the oak, imagines her funeral, and gets offers of coins from Lily and Serena.",
+          "accepted": [
+            "CDAB",
+            "C D A B",
+            "C, D, A, B",
+            "C,D,A,B",
+            "C-D-A-B",
+            "C → D → A → B"
+          ]
+        }
+      },
+      {
+        "number": 10,
+        "prompt": "Why did Serena offer Cleo her own copper?",
+        "choices": [
+          "Serena wanted Cleo to get in trouble for taking the others’ money.",
+          "Serena had placed a bet that Cleo could not swing from the oak tree.",
+          "Serena felt that she had no choice but to give Cleo her copper to stop Cleo from doing something unsafe.",
+          "Serena wanted to show how much she loved her sister."
+        ],
+        "topic": "Literary reading",
+        "stimulus": "7",
+        "solution": {
+          "answer": "Serena felt that she had no choice but to give Cleo her copper to stop Cleo from doing something unsafe.",
+          "explanation": "Lily offers her coin to stop Cleo from hanging upside down, and Serena joins her despite resenting the sacrifice. Serena feels pressured to give up the coin because Cleo might hurt herself."
+        }
+      },
+      {
+        "number": 11,
+        "prompt": "What is meant by the following quote from paragraph 1? “Most times Pa had a struggle to dig down so deep.”",
+        "choices": [
+          "It was difficult for Pa to find it within himself to be generous.",
+          "Pa had so few coins that they were usually far down in his pockets.",
+          "Pa often searched for reasons not to give coppers to Cleo and her sisters.",
+          "Pa could not really afford to give Cleo and her sisters money."
+        ],
+        "topic": "Literary reading",
+        "stimulus": "7",
+        "solution": {
+          "answer": "Pa could not really afford to give Cleo and her sisters money.",
+          "explanation": "Pa can barely spare the coins, and the four daily payments add up to half a day’s pay each week. Digging deep refers to the financial strain."
+        }
+      },
+      {
+        "number": 12,
+        "prompt": "Which of the following statements best describes the theme of the passage?",
+        "choices": [
+          "Cleo is wrong to take advantage of her sisters and her father.",
+          "Cleo’s boldness and her family’s love for her sometimes make them feel powerless to resist her.",
+          "Cleo’s longing to be loved makes her vulnerable.",
+          "Cleo and her sisters are becoming greedy as they learn how to extract money from each other and from their parents."
+        ],
+        "topic": "Literary reading",
+        "stimulus": "7",
+        "solution": {
+          "answer": "Cleo’s boldness and her family’s love for her sometimes make them feel powerless to resist her.",
+          "explanation": "Pa keeps paying Cleo because he favors her, and her sisters offer her their coins to stop the stunt. Her family’s affection makes it hard for them to refuse her."
+        }
+      },
+      {
+        "number": 13,
+        "prompt": "Painting ____ new look.",
+        "choices": [
+          "is a fast inexpensive way to give that room a hole",
+          "are a fast, and inexpensive way to give that room a whole",
+          "is a fast and inexpensive way to giving that room a whole",
+          "is a fast and inexpensive way to give that room a whole"
+        ],
+        "topic": "Grammar and usage",
+        "stimulus": "13",
+        "solution": {
+          "answer": "is a fast and inexpensive way to give that room a whole",
+          "explanation": "The activity described by ‘painting’ takes the singular verb ‘is.’ The passage means an entirely new look, so ‘whole’ is the right spelling, and ‘a way to give’ uses the base form of the verb."
+        }
+      },
+      {
+        "number": 14,
+        "prompt": "Prepare the room by ____ a coat of primer if necessary.",
+        "choices": [
+          "stripping paint and excess wallpaper, fill cracks, and add",
+          "strip paint and wallpaper, fill cracks, and add",
+          "stripping paint and wallpaper, fill cracks, and adding",
+          "stripping paint and wallpaper, filling cracks, and adding"
+        ],
+        "topic": "Grammar and usage",
+        "stimulus": "13",
+        "solution": {
+          "answer": "stripping paint and wallpaper, filling cracks, and adding",
+          "explanation": "After ‘by,’ the three preparation steps are parallel. The verbs all use the same form in ‘stripping,’ ‘filling,’ and ‘adding.’"
+        }
+      },
+      {
+        "number": 15,
+        "prompt": "The next step ____ to paint the room in the following order: ceiling, walls, trim, doors, and windows.",
+        "choices": [
+          "was",
+          "being",
+          "is",
+          "had been"
+        ],
+        "topic": "Grammar and usage",
+        "stimulus": "13",
+        "solution": {
+          "answer": "is",
+          "explanation": "The passage gives instructions in the present. The singular subject ‘the next step’ takes ‘is,’ which links it to what the reader should do."
+        }
+      },
+      {
+        "number": 16,
+        "prompt": "After finishing an area, look for spots you ____ over them with your relatively dry roller.",
+        "choices": [
+          "missed, and go",
+          "missed, and going",
+          "missed go",
+          "missed, but go"
+        ],
+        "topic": "Grammar and usage",
+        "stimulus": "13",
+        "solution": {
+          "answer": "missed, and go",
+          "explanation": "The sentence directs the reader to look for missed spots and then go over them. ‘Look’ and ‘go’ are parallel commands, and ‘and’ connects the two related actions."
+        }
+      },
+      {
+        "number": 17,
+        "prompt": "These gardens ____ to work with nature while making the neighborhood more beautiful.",
+        "choices": [
+          "is an ideal way for both children, and adults",
+          "are an ideal way for both children and adults",
+          "are an ideal way for both children, and adults,",
+          "ideal, since both children and adults"
+        ],
+        "topic": "Grammar and usage",
+        "stimulus": "17",
+        "solution": {
+          "answer": "are an ideal way for both children and adults",
+          "explanation": "The plural subject ‘these gardens’ takes ‘are.’ ‘Both children and adults’ is a single paired phrase and needs no comma between its two parts."
+        }
+      },
+      {
+        "number": 18,
+        "prompt": "If you ____ people are truly interested in the project.",
+        "choices": [
+          "will like to start a community garden, first determine whether",
+          "would like to start a community garden, first determine whether",
+          "would like to start a community garden first determine whether",
+          "would like to start a community garden, first determine weather"
+        ],
+        "topic": "Grammar and usage",
+        "stimulus": "17",
+        "solution": {
+          "answer": "would like to start a community garden, first determine whether",
+          "explanation": "‘Would like’ makes the condition natural, and the comma separates that opening condition from the instruction. ‘Whether’ introduces an indirect yes-or-no question about people’s interest."
+        }
+      },
+      {
+        "number": 19,
+        "prompt": "Which sentence would be most effective if inserted at the beginning of paragraph C?",
+        "choices": [
+          "Next, choose a site for the garden.",
+          "Land use is a very significant factor.",
+          "We all know that you are going to need land for your garden.",
+          "Learn about the history of your site."
+        ],
+        "topic": "Editing and revision",
+        "stimulus": "17",
+        "solution": {
+          "answer": "Next, choose a site for the garden.",
+          "explanation": "Paragraph C covers choosing a safe site with suitable sunlight and water, then securing access. ‘Next’ signals the new step, and the rest of the sentence introduces the entire paragraph."
+        }
+      },
+      {
+        "number": 20,
+        "prompt": "Which of the following would improve the effectiveness of paragraph A?",
+        "choices": [
+          "Start a new paragraph before sentence 2.",
+          "Start a new paragraph before sentence 3.",
+          "Combine sentences 2 and 3 into a compound sentence.",
+          "Combine paragraphs A and B."
+        ],
+        "topic": "Editing and revision",
+        "stimulus": "17",
+        "solution": {
+          "answer": "Start a new paragraph before sentence 3.",
+          "explanation": "Sentences 1 and 2 introduce community gardens and their benefits. Sentence 3 shifts to actions the reader can take, so it is a natural place to begin a new paragraph."
+        }
+      },
+      {
+        "prompt": "While Councilwoman Sanchez makes her case for the benefits of eliminating physical education from the required curriculum, the editorial response identifies the drawbacks of this proposal.\n\nIn your response, analyze both the speech and the editorial. Explain which position you believe is best supported by its advocate. Use relevant and specific evidence from both sources to support your response.",
+        "stimulus": "essay",
+        "topic": "Extended response",
+        "solution": {
+          "answer": "Sample thesis: The parent makes the stronger case for keeping physical education by citing a local obesity figure and explaining the health risks, although the letter leaves the effect of mandatory classes unproven.",
+          "explanation": "Compare the quality of both arguments. Sanchez uses below-average math and reading scores to argue for more time in core classes, but she gives no evidence that replacing PE will raise scores. The parent cites the local obesity rate and links fitness to students’ health, though the letter does not show how the requirement affects that rate. A strong response can favor either passage if it evaluates both and supports its judgment with specific evidence."
+        }
+      },
+      {
+        "number": 21,
+        "prompt": "The passage states that in the 1970s and 1980s, the management of the major U.S. automakers was too focused on which of the following?",
+        "choices": [
+          "attractiveness of the cars they manufactured",
+          "after-sales service",
+          "manufacturing shoddy merchandise",
+          "short-term profitability"
+        ],
+        "topic": "Informational reading",
+        "stimulus": "21",
+        "solution": {
+          "answer": "short-term profitability",
+          "explanation": "Paragraph 2 says the automakers focused on short-term profits. They overlooked what it would cost to service and repair products after the sale."
+        }
+      },
+      {
+        "number": 22,
+        "prompt": "According to the passage, which of the following is a lesson learned by the Detroit automakers?",
+        "choices": [
+          "Getting your product right the first time is more profitable than fixing mistakes later.",
+          "Servicing your product is not profitable and therefore unimportant.",
+          "Bankruptcy is profitable for large companies due to government bailouts.",
+          "It is easy to win back customers a company has lost to a competitor."
+        ],
+        "topic": "Informational reading",
+        "stimulus": "21",
+        "solution": {
+          "answer": "Getting your product right the first time is more profitable than fixing mistakes later.",
+          "explanation": "Paragraph 4 says that building a good product from the start costs less and earns more over time. Repeated failures drive customers away and damage the company’s reputation."
+        }
+      },
+      {
+        "number": 23,
+        "prompt": "What do the authors suggest was one of the goals of foreign automakers?\n\nForeign automakers",
+        "choices": [
+          "studied and then improved on the design of U.S. cars",
+          "deliberately underpriced their cars to get a share of the U.S. market",
+          "wanted to build quality cars with few repair problems",
+          "put short-term profitability above all else"
+        ],
+        "topic": "Informational reading",
+        "stimulus": "21",
+        "solution": {
+          "answer": "wanted to build quality cars with few repair problems",
+          "explanation": "The authors contrast American cars with foreign models that developed fewer problems in use. The comparison supports the inference that foreign automakers aimed for quality and reliability."
+        }
+      },
+      {
+        "number": 24,
+        "prompt": "The author uses the phrase “chief bean counters” most probably in order to",
+        "choices": [
+          "underscore the fact that customers will not return once they have had a poor experience with a certain company",
+          "argue that foreign automakers provided better customer service than U.S. automakers",
+          "emphasize U.S. automakers’ preoccupation with keeping costs low and profits high in the short term, at the expense of their long-term outlook",
+          "indicate that domestic automakers enjoyed tremendous market share at the beginning of the 1970s"
+        ],
+        "topic": "Informational reading",
+        "stimulus": "21",
+        "solution": {
+          "answer": "emphasize U.S. automakers’ preoccupation with keeping costs low and profits high in the short term, at the expense of their long-term outlook",
+          "explanation": "‘Chief bean counters’ points to managers’ focus on the figures in their financial statements. Their emphasis on short-term savings kept them from considering the later cost of repairs and customer dissatisfaction."
+        }
+      },
+      {
+        "number": 25,
+        "prompt": "Which statements describe causes, and which describe effects? Label each letter as a cause or an effect.\n\nA. U.S. automakers manufactured cars of low quality.\n\nB. A customer chooses not to do business with a company.\n\nC. A customer has a bad experience when doing business with a company.\n\nD. U.S. automakers lost business to foreign automakers in the 1970s and 1980s.",
+        "topic": "Informational reading",
+        "stimulus": "21",
+        "solution": {
+          "answer": "A and C are causes. B and D are effects.",
+          "explanation": "The passage traces poor products and a bad customer experience to customers leaving and the automakers losing business. A bad experience is also an intermediate effect of poor quality, so explain which link in the chain you mean."
+        }
+      },
+      {
+        "number": 26,
+        "prompt": "Which of the following best describes the authors’ tone toward U.S. automakers?",
+        "choices": [
+          "critical",
+          "proud",
+          "approving",
+          "arrogant"
+        ],
+        "topic": "Informational reading",
+        "stimulus": "21",
+        "solution": {
+          "answer": "critical",
+          "explanation": "The authors call the cars subpar, criticize the poor service, and attribute the losses to management’s approach. Those judgments establish a critical tone."
+        }
+      },
+      {
+        "number": 27,
+        "prompt": "Later, the authors advise: “As a small-business owner, remember that if you don’t get your product right the first time, you may not have a second chance.”\n\nBased on this information and the excerpt, who did get a second chance?",
+        "choices": [
+          "U.S. automakers",
+          "foreign automakers",
+          "small-business owners",
+          "the government"
+        ],
+        "topic": "Informational reading",
+        "stimulus": "21",
+        "solution": {
+          "answer": "U.S. automakers",
+          "explanation": "Chrysler survived through a government bailout, and paragraph 5 says major U.S. automakers improved and stopped losing market share in the 1990s. They had a chance to recover."
+        }
+      },
+      {
+        "number": 28,
+        "prompt": "What does Marjie’s looking over her shoulder suggest to the narrator?\n\nThe narrator thinks Marjie",
+        "choices": [
+          "is imagining what she’ll do with the money",
+          "has forgotten something in the other room",
+          "is shy and lacks confidence",
+          "is hoping her mother won’t hear her asking for money"
+        ],
+        "topic": "Literary reading",
+        "stimulus": "28",
+        "solution": {
+          "answer": "is hoping her mother won’t hear her asking for money",
+          "explanation": "Marjie whispers and keeps checking behind her. The narrator explicitly imagines that she is afraid her mother might come in and hear the request."
+        }
+      },
+      {
+        "number": 29,
+        "prompt": "Which of the following becomes evident during the discussion between Jennie and the narrator?",
+        "choices": [
+          "Jennie knows the narrator wanted to lend her the money.",
+          "Jennie can’t believe that the narrator wouldn’t lend her the money.",
+          "Jennie is perplexed when the narrator blames Marjie.",
+          "The narrator and Jennie eventually forget the misunderstanding."
+        ],
+        "topic": "Literary reading",
+        "stimulus": "28",
+        "solution": {
+          "answer": "Jennie can’t believe that the narrator wouldn’t lend her the money.",
+          "explanation": "Jennie arrives visibly upset after hearing Marjie report the refusal. Her doubtful look when the narrator explains the mix-up suggests that the refusal surprised her and is still hard to account for."
+        }
+      },
+      {
+        "number": 30,
+        "prompt": "If Jennie were criticized by her boss at work, what would she most likely do?",
+        "choices": [
+          "resent it in silence",
+          "discuss it defensively",
+          "not take it seriously",
+          "argue forcefully"
+        ],
+        "topic": "Literary reading",
+        "stimulus": "28",
+        "solution": {
+          "answer": "discuss it defensively",
+          "explanation": "When the narrator raises the possibility that Marjie was asking for herself, Jennie repeatedly insists that her children never ask for money. She responds to the implied criticism by defending her family."
+        }
+      },
+      {
+        "number": 31,
+        "prompt": "The first person point of view allows the reader to know",
+        "choices": [
+          "the narrator’s thoughts",
+          "the thoughts and actions of all characters",
+          "only the actions of the narrator",
+          "Marjie’s opinions about the narrator"
+        ],
+        "topic": "Literary reading",
+        "stimulus": "28",
+        "solution": {
+          "answer": "the narrator’s thoughts",
+          "explanation": "The story is told by the person writing the letter. Readers hear that narrator’s private thoughts about Marjie and Jennie, while the other characters’ thoughts are inferred from their words and actions."
+        }
+      },
+      {
+        "number": 32,
+        "prompt": "What kind of relationship do Jennie and the narrator have?",
+        "choices": [
+          "They are cool and indifferent to each other.",
+          "They frequently disagree on matters.",
+          "They know each other but are not close.",
+          "Jennie takes advantage of the narrator."
+        ],
+        "topic": "Literary reading",
+        "stimulus": "28",
+        "solution": {
+          "answer": "They know each other but are not close.",
+          "explanation": "Jennie is comfortable enough to ask for a small loan but anxious about offending the narrator. The narrator is equally careful about embarrassing Jennie, which suggests a polite acquaintance without much familiarity."
+        }
+      },
+      {
+        "number": 33,
+        "prompt": "Which of the following best describes the situation presented in this excerpt?",
+        "choices": [
+          "humorous",
+          "sad",
+          "uncomfortable",
+          "sentimental"
+        ],
+        "topic": "Literary reading",
+        "stimulus": "28",
+        "solution": {
+          "answer": "uncomfortable",
+          "explanation": "The misunderstanding leaves Jennie upset and the narrator flustered. Both try to explain themselves without embarrassing the child or offending each other."
+        }
+      },
+      {
+        "number": 34,
+        "prompt": "Match Obedient, Diplomatic, and Proud to the characters Marjie, Jennie, and the narrator. Use each description once.",
+        "topic": "Literary reading",
+        "stimulus": "28",
+        "solution": {
+          "answer": "Marjie is obedient, Jennie is proud, and the narrator is diplomatic.",
+          "explanation": "Marjie attempts to carry out her mother’s request for change. Jennie emphasizes that she avoids borrowing and that her children do not ask for money. The narrator chooses words carefully to avoid blaming Marjie or embarrassing Jennie."
+        }
+      },
+      {
+        "number": 36,
+        "prompt": "Which of the following is a supporting detail, rather than a main idea, in paragraph 1?",
+        "choices": [
+          "The rate of poverty rose each year from 2007 to 2011.",
+          "The rate of poverty appears to be increasing.",
+          "The Census Bureau may underestimate the number of people living in poverty.",
+          "Differences in cost of living should be accounted for in how the government measures poverty."
+        ],
+        "topic": "Informational reading",
+        "stimulus": "35",
+        "solution": {
+          "answer": "The rate of poverty rose each year from 2007 to 2011.",
+          "explanation": "The yearly rise from 2007 through 2011 is specific evidence for the paragraph’s broader claim that poverty appears to be increasing."
+        }
+      },
+      {
+        "number": 38,
+        "prompt": "Which of the following describes a cause and effect relationship mentioned in the passage?",
+        "choices": [
+          "The poverty thresholds cause individuals to have lower income.",
+          "The Census Bureau’s estimated rate of poverty can cause government officials to care about poverty.",
+          "Higher rents can cause people to have less money for food.",
+          "The SPM would cause more money to be spent on programs for senior citizens."
+        ],
+        "topic": "Informational reading",
+        "stimulus": "35",
+        "solution": {
+          "answer": "Higher rents can cause people to have less money for food.",
+          "explanation": "Paragraph 3 gives high city rents as an example of a living cost that can leave people with less money to buy food."
+        }
+      },
+      {
+        "number": 41,
+        "prompt": "This piece was most likely written by someone who ________________.",
+        "choices": [
+          "worries that the government spends too much money on anti-poverty programs",
+          "thinks poverty is too emotional a topic to be discussed publicly",
+          "wants governmental actions to be based on an accurate estimate of the rate of poverty",
+          "thinks that there is little that government can do about poverty"
+        ],
+        "topic": "Informational reading",
+        "stimulus": "35",
+        "solution": {
+          "answer": "wants governmental actions to be based on an accurate estimate of the rate of poverty",
+          "explanation": "The author explains why the official measure might underestimate poverty and why the estimate matters. Governments use it to allocate resources and decide who can receive help."
+        }
+      },
+      {
+        "number": 42,
+        "prompt": "The topic of both passages is",
+        "choices": [
+          "the best way to enjoy public spaces",
+          "what businesses should exist in Glenwood",
+          "whether beautification projects create economic growth",
+          "how best to spend public money"
+        ],
+        "topic": "Informational reading",
+        "stimulus": "42",
+        "solution": {
+          "answer": "how best to spend public money",
+          "explanation": "The council member favors spending public money on parks, while the business owner favors spending it downtown. Both discuss which use of local funds would help Glenwood most."
+        }
+      },
+      {
+        "number": 43,
+        "prompt": "The writers of the passages disagree about which of the following claims about Glenwood Public Parks?",
+        "choices": [
+          "They are in a state of disrepair.",
+          "They are a current source of pride for the community.",
+          "Improving them is a good use of funds right now.",
+          "Park activities can lower the amount of crime."
+        ],
+        "topic": "Informational reading",
+        "stimulus": "42",
+        "solution": {
+          "answer": "Improving them is a good use of funds right now.",
+          "explanation": "The council member wants to spend money on the parks now. The business owner wants downtown to receive the investment first, leaving any park spending for later."
+        }
+      },
+      {
+        "number": 44,
+        "prompt": "How does the local business owner feel about projects that improve the appearance of the city?",
+        "choices": [
+          "They are good when done in the best locations.",
+          "They are always a waste of taxpayer money.",
+          "The city parks are good enough the way they are.",
+          "They have no impact on local business."
+        ],
+        "topic": "Informational reading",
+        "stimulus": "42",
+        "solution": {
+          "answer": "They are good when done in the best locations.",
+          "explanation": "The owner explicitly supports beautification when it targets the areas that matter most for economic growth. In this case, that means the downtown business district."
+        }
+      },
+      {
+        "number": 45,
+        "prompt": "Which of the following would the two writers most likely agree on?",
+        "choices": [
+          "Improving Glenwood Public Parks will have an immediate impact on local business.",
+          "Investing in our community is important for the future of Glenwood.",
+          "The parks would be used regularly if they were in better repair.",
+          "Public activities are more important than encouraging new local business."
+        ],
+        "topic": "Informational reading",
+        "stimulus": "42",
+        "solution": {
+          "answer": "Investing in our community is important for the future of Glenwood.",
+          "explanation": "Both writers want public investments that will attract and support local businesses. They disagree about where the money should go first."
+        }
+      },
+      {
+        "number": 46,
+        "prompt": "Do you ____",
+        "choices": [
+          "often feel sick when at you’re workplace?",
+          "often feel sickly when at your workplace?",
+          "often feel sick when at your workplace?",
+          "often feeling sick when at your workplace?"
+        ],
+        "topic": "Grammar and usage",
+        "stimulus": "46",
+        "solution": {
+          "answer": "often feel sick when at your workplace?",
+          "explanation": "‘Do you’ takes the base form ‘feel,’ and ‘your’ is the possessive form needed before ‘workplace.’ ‘Feel sick’ is the natural phrasing for the symptoms described."
+        }
+      },
+      {
+        "number": 47,
+        "prompt": "Do these ____",
+        "choices": [
+          "symptoms seem to disappear magically once you leave work?",
+          "symptoms seem to disappear once you leave work magically?",
+          "symptoms seems to disappear once you leave work magically?",
+          "symptoms seem to disappear once magically you leave work?"
+        ],
+        "topic": "Grammar and usage",
+        "stimulus": "46",
+        "solution": {
+          "answer": "symptoms seem to disappear magically once you leave work?",
+          "explanation": "The plural subject ‘symptoms’ takes ‘seem.’ Placing ‘magically’ next to ‘disappear’ makes clear that the symptoms seem to vanish, while leaving work marks when that happens."
+        }
+      },
+      {
+        "number": 48,
+        "prompt": "On the other hand, ____ the syndrome.",
+        "choices": [
+          "an older building isn’t necessarily immune to",
+          "an older isn’t necessarily immune to",
+          "an older isn’t necessarily immune too",
+          "an older building isn’t necessarily immune, to"
+        ],
+        "topic": "Grammar and usage",
+        "stimulus": "46",
+        "solution": {
+          "answer": "an older building isn’t necessarily immune to",
+          "explanation": "The sentence needs a complete subject, ‘an older building,’ and the expression is ‘immune to.’ The contrast adds that the syndrome can affect older buildings too."
+        }
+      },
+      {
+        "number": 49,
+        "prompt": "Even if ____ originally opened to let in fresh air, adding insulation, caulking, and weather stripping at a later date may have made the windows airtight.",
+        "choices": [
+          "them",
+          "it",
+          "the building",
+          "the windows"
+        ],
+        "topic": "Grammar and usage",
+        "stimulus": "46",
+        "solution": {
+          "answer": "the windows",
+          "explanation": "The thing that could originally be opened to let in fresh air was the windows. Naming them directly makes the sentence clear and connects to ‘the windows airtight’ at the end."
+        }
+      },
+      {
+        "number": 50,
+        "prompt": "Which sentence best completes paragraph B at (5)?",
+        "choices": [
+          "Tourism increases both air pollution and litter, which will further reduce the animals’ chances for survival.",
+          "Air pollution from tourist traffic will further reduce the animals’ chances for survival, not to mention litter left behind by floods of tourists.",
+          "Air pollution from tourist traffic and also litter from tourists flooding through the area will further reduce the animals’ chances for survival.",
+          "Tourism will further reduce animals’ chances for survival because of air pollution from tourist traffic and floods of litter from tourists."
+        ],
+        "topic": "Editing and revision",
+        "stimulus": "50",
+        "solution": {
+          "answer": "Tourism increases both air pollution and litter, which will further reduce the animals’ chances for survival.",
+          "explanation": "The paragraph explains how the project threatens animals. The concise sentence about added air pollution and litter continues that argument. The option beginning ‘Tourism will further reduce’ makes nearly the same point with wordier phrasing, so compare the options for clarity.",
+          "selfReview": true
+        }
+      },
+      {
+        "number": 51,
+        "prompt": "Which revision would improve the effectiveness of paragraph C?",
+        "choices": [
+          "remove sentence 6",
+          "move sentence 6 to follow sentence 7",
+          "remove sentence 7",
+          "move sentence 7 to follow sentence 8"
+        ],
+        "topic": "Editing and revision",
+        "stimulus": "50",
+        "solution": {
+          "answer": "remove sentence 7",
+          "explanation": "Sentence 7 shifts attention to other natural parklands. Deleting it keeps the paragraph focused on Compton Point’s zoning and the threat that zoning may change."
+        }
+      },
+      {
+        "number": 52,
+        "prompt": "Developers argue that the new jobs ____",
+        "choices": [
+          "resulting from their development would boost the region’s sagging economy, and the influx of tourism would too.",
+          "and influx of tourism resulting from their development would boost the region’s sagging economy.",
+          "resulting from their development would help along the economy of the region. The influx of tourism would too.",
+          "and also the influx of tourism, that would result from their development, would cause the region’s economy to boost."
+        ],
+        "topic": "Grammar and usage",
+        "stimulus": "50",
+        "solution": {
+          "answer": "and influx of tourism resulting from their development would boost the region’s sagging economy.",
+          "explanation": "The phrase joins jobs and tourism into one compound subject with a shared verb. Both benefits clearly fall within what the developers claim would boost the economy."
+        }
+      },
+      {
+        "number": 53,
+        "prompt": "Come to a demonstration at 10 a.m. on ____",
+        "choices": [
+          "Saturday, May 7, in front of the mayor’s office 34 wilton road.",
+          "saturday, May 7, in front of the mayor’s office, 34 Wilton road.",
+          "Saturday, may 7, in front of the mayor’s office, 34 Wilton road.",
+          "Saturday, May 7, in front of the mayor’s office, 34 Wilton Road."
+        ],
+        "topic": "Grammar and usage",
+        "stimulus": "50",
+        "solution": {
+          "answer": "Saturday, May 7, in front of the mayor’s office, 34 Wilton Road.",
+          "explanation": "Both the weekday and month are capitalized, as are the words in the proper street name ‘Wilton Road.’ The comma after the office name separates it from the street address."
+        }
+      }
+    ],
+    "missingReferences": [
+      {
+        "number": 35,
+        "questionPage": 25,
+        "component": "Poverty estimates bar graph for the shared passage"
+      },
+      {
+        "number": 37,
+        "questionPage": 26,
+        "component": "Poverty estimates bar graph for the shared passage"
+      },
+      {
+        "number": 39,
+        "questionPage": 26,
+        "component": "Poverty estimates bar graph and sorting columns"
+      },
+      {
+        "number": 40,
+        "questionPage": 27,
+        "component": "Poverty estimates bar graph for the shared passage"
+      }
+    ]
+  },
+  {
+    "subject": "socialStudies",
+    "stimuli": {
+      "5": "The Consumer Price Index (CPI) is a measure of the average prices paid by consumers for a typical assortment of goods and services, including housing, food, clothing, transportation, recreation, and medical care. A higher CPI indicates that prices have risen. The table below shows the CPI for several years, as well as the percent change in CPI over the previous year.\n\n2008 — CPI 215.3, change 3.8\n2009 — CPI 214.5, change -0.4\n2010 — CPI 218.1, change 1.6\n2011 — CPI 224.9, change 3.2\n2012 — CPI 229.6, change 2.1\n\nSource: Bureau of Labor Statistics",
+      "8": "The Effect of World War II on Industry\n\n1939 — Manufacturing index 100, corporate profits before taxes $6.4 billion, after taxes $5 billion\n1940 — Manufacturing index 116, corporate profits before taxes $9.3 billion, after taxes $6.5 billion\n1941 — Manufacturing index 154, corporate profits before taxes $17 billion, after taxes $9.4 billion",
+      "16": "Acts of Parliament Directed at the American Colonies\n\nRevenue Act of 1764 (Sugar Act) — Imposed duties (tariffs) on foreign sugar and luxuries to raise money for Great Britain\n\nQuartering Act of 1765 — Required colonists to provide food and shelter for British soldiers\n\nStamp Act of 1765 — Required colonists to purchase revenue stamps for all important documents, including legal documents, newspapers, and ads\n\nDeclaratory Act of 1766 — Asserted the right of Parliament to make laws for the colonies\n\nTownshend Acts of 1767 — Imposed new duties on the import of tea, glass, and paper",
+      "20": "Important Political Documents\n\n1215 Magna Carta — Limited the power of the English king and granted rights to the nobles\n\n1620 Mayflower Compact — Set rules by which the Pilgrims would govern themselves in Plymouth colony\n\n1628 Petition of Right — Limited the English king’s powers further\n\n1636 Great Fundamentals — Established the first basic system of laws in the English colonies, in Massachusetts Bay Colony\n\n1688 English Bill of Rights — Declared that the king rules with the consent of the people’s representatives in Parliament; granted ordinary people certain rights",
+      "27": "Most cases that arise under federal law are tried in the federal court system. The federal court system has several levels of courts and several routes by which cases may be appealed to a higher court."
+    },
+    "questions": [
+      {
+        "number": 2,
+        "prompt": "In an opinion poll, people were asked, “In politics, as of today, do you consider yourself a Republican, a Democrat, or an independent?” The chart below represents the results, by month, for the first six months of 2013.\n\nJan 2013 — Republicans 27, Independents 38, Democrats 33\nFeb 2013 — Republicans 28, Independents 38, Democrats 32\nMar 2013 — Republicans 27, Independents 36, Democrats 35\nApr 2013 — Republicans 26, Independents 40, Democrats 33\nMay 2013 — Republicans 28, Independents 39, Democrats 32\nJun 2013 — Republicans 26, Independents 41, Democrats 31\n\nSource: Gallup\n\nDuring the first six months of 2013, what percent of the people surveyed, on average, considered themselves independents? (Assume that the same number of people were surveyed each month.) Round your answer to the nearest percentage.",
+        "topic": "Civics and government",
+        "solution": {
+          "answer": "39%",
+          "explanation": "Use the six independent percentages because the sample sizes are equal. Their sum is 232, and 232 ÷ 6 is about 38.67%, which rounds to 39%.",
+          "accepted": [
+            "39%",
+            "39",
+            "39 percent",
+            "39 per cent",
+            "0.39"
+          ]
+        }
+      },
+      {
+        "number": 5,
+        "prompt": "For the years included in the table, what was the median percent change in CPI over the previous year?",
+        "topic": "Economics",
+        "stimulus": "5",
+        "solution": {
+          "answer": "2.1%",
+          "explanation": "The percentage changes in ascending order are −0.4%, 1.6%, 2.1%, 3.2%, and 3.8%. With five values, the median is the third value, 2.1%.",
+          "accepted": [
+            "2.1%",
+            "2.1",
+            "2.1 percent",
+            "2.1 per cent",
+            "0.021"
+          ]
+        }
+      },
+      {
+        "number": 6,
+        "prompt": "The 15th Amendment to the Constitution, ratified in 1870, declared that U.S. citizens’ right to vote “shall not be denied . . . on account of race.” However, some states found ways to continue to restrict voting rights for almost a century. For example, Mississippi’s 1890 constitution restricted African Americans’ voting rights by imposing a poll tax and a literacy test. In the Voting Rights Act of 1965, Congress outlawed such restrictions and put protections in place for minority voters.\n\nIn which two years were voting rights expanded in the United States?",
+        "topic": "U.S. history",
+        "solution": {
+          "answer": "1870 and 1965",
+          "explanation": "The Fifteenth Amendment was ratified in 1870 and prohibited denying the vote on the basis of race. The Voting Rights Act of 1965 addressed barriers that states had used to restrict voting.",
+          "accepted": [
+            "1870 and 1965",
+            "1870, 1965",
+            "1870 & 1965",
+            "1870 1965",
+            "1965 and 1870",
+            "1965, 1870",
+            "1965 & 1870",
+            "1965 1870",
+            "1870/1965",
+            "1965/1870"
+          ]
+        }
+      },
+      {
+        "number": 7,
+        "prompt": "Like the ancient Chinese, the ancient Greeks thought that a sound political system and well-established social relationships were necessary for a stable society. Greek rule was decentralized, and as a result, many political structures coexisted. In contrast, Chinese rule was largely centralized, and a single political system prevailed. The Greeks placed more value on councils, participation, and law; the Chinese, on bureaucracy, hierarchy, and rules.\n\nBased on the paragraph, what did the ancient Greeks and the ancient Chinese have in common in regard to politics and government?",
+        "choices": [
+          "Both governed through a hierarchical bureaucracy.",
+          "Both valued a stable political framework for society.",
+          "Both had centralized councils.",
+          "Both had decentralized political systems."
+        ],
+        "topic": "World history",
+        "solution": {
+          "answer": "Both valued a stable political framework for society.",
+          "explanation": "The opening sentence identifies a shared belief. Both societies saw a sound political system as necessary for stability."
+        }
+      },
+      {
+        "number": 8,
+        "prompt": "Which of the following best explains why the war had the effect on industry indicated by the chart?",
+        "choices": [
+          "Even before the United States entered the war, corporate profits had increased sharply.",
+          "Manufacturing output increased by over 50 percent in two years.",
+          "The war created a huge demand for military equipment and supplies.",
+          "With men gone to serve as soldiers, more women were employed in factories."
+        ],
+        "topic": "U.S. history",
+        "stimulus": "8",
+        "solution": {
+          "answer": "The war created a huge demand for military equipment and supplies.",
+          "explanation": "Demand for military equipment and supplies gave factories more orders to fill. That increase in demand helps explain the rise in manufacturing output and corporate profits."
+        }
+      },
+      {
+        "number": 9,
+        "prompt": "The U.S. president has a great deal of influence over foreign policy. In part, this is because international relations often require quick and decisive action, which is best undertaken by an individual. In times of foreign crisis, the public usually rallies to the support of the president, at least at first.\n\nWhich of the following values probably underlies Americans’ initial approval of a president’s emergency foreign policy actions?",
+        "choices": [
+          "patriotism",
+          "imperialism",
+          "self-expression",
+          "self-sacrifice"
+        ],
+        "topic": "Civics and government",
+        "solution": {
+          "answer": "patriotism",
+          "explanation": "The passage describes people rallying around their national leader in a foreign crisis. Patriotism, or loyalty to one’s country, best explains that initial support."
+        }
+      },
+      {
+        "number": 10,
+        "prompt": "To combat the anticompetitive nature of monopolies or “trusts” such as US Steel, Standard Oil, and the American Tobacco Company, the U.S. Congress passed the Sherman Antitrust Act in 1890. That act made it illegal for an individual to monopolize or conspire to monopolize an industry or to act with others to restrain trade or commerce among the States or abroad. While the Sherman Antitrust Act was, and remains, very influential, it was not sufficient to solve all of the problems raised by monopolies. Because of its broad language and its focus on the intent to create monopolies, courts interpreted the Sherman Antitrust Act differently and inconsistently in the many cases to which it was applied. As a result, Congress passed the Clayton Antitrust Act in 1914, which targeted specific actions—such as favorable price discrimination and exclusive dealings contracts—that were used to create monopolies.\n\nIn the passage above, the writer’s main point is that",
+        "choices": [
+          "courts struck down the Sherman Antitrust Act because its broad language made it unconstitutional",
+          "problems with consistently enforcing the Sherman Antitrust Act led to further legislation to prevent monopolies",
+          "monopolies like US Steel, Standard Oil, and the American Tobacco Company successfully avoided prosecution under the Sherman Antitrust Act",
+          "the Sherman Antitrust Act ended monopolies like US Steel, Standard Oil, and the American Tobacco Company, but did not prevent new monopolies from arising"
+        ],
+        "topic": "Economics",
+        "solution": {
+          "answer": "problems with consistently enforcing the Sherman Antitrust Act led to further legislation to prevent monopolies",
+          "explanation": "The Sherman Act’s broad wording led courts to interpret it inconsistently. Congress responded with the Clayton Act, which targeted specific practices used to create monopolies."
+        }
+      },
+      {
+        "number": 11,
+        "prompt": "Since the mid-twentieth century, environmental scientists have been warning the United States about the impact of unchecked carbon emissions into the atmosphere, a threat that many researchers conclude has already led to climate change. Of the many long-term dangers of climate change, which refers to the trend toward greater global temperature extremes, some of the most destructive involve lengthy droughts, diminishing fresh water supplies, and decreased world food production. Although some point to the potential benefits of the temperature changes in particular hemispheres, benefits such as longer growing seasons and more temperate climates for certain populations, the hazards far outweigh any potential advantages. Since the United States has the second highest rate of carbon emissions per person, it must lead the way by dramatically cutting industrial emissions and finding alternate sources of fuel that do not release carbon dioxide as a byproduct. Positive efforts are underway, particularly through the Environmental Protection Agency, which has fostered several international partnerships to limit the production of carbon dioxide, among other greenhouse gases.\n\nFor each statement, say whether the author would agree, disagree, or does not address it.\n\nA. The United States has failed to take any action against carbon emissions.\n\nB. The dangers of climate change are more significant than the possible benefits.\n\nC. Wind energy is preferable to solar energy.\n\nD. Climate change will not impact the world food supply.",
+        "topic": "Geography and environment",
+        "solution": {
+          "answer": "A. Disagree\nB. Agree\nC. Not addressed\nD. Disagree",
+          "explanation": "The author gives EPA partnerships as an example of action and says the dangers outweigh the possible benefits. The passage leaves the choice between wind and solar open and lists reduced food production as a risk."
+        }
+      },
+      {
+        "number": 15,
+        "prompt": "In the late 1800s, industrialization caused a large-scale migration from rural to urban areas in the United States. Parents who moved to cities with their children left behind the social support of their extended families. In addition, city families found that children, who were an asset on the farm because they could work at an early age, were more of an economic drawback in the city. As a consequence, the birthrate dropped during this period and average family size shrank.\n\nWhich of the following is the best summary of this passage?",
+        "choices": [
+          "Industrialization led to increased urbanization in the late 1800s.",
+          "City families lost the social support of their extended families back on the farm.",
+          "Industrialization and urbanization caused many changes in family life in the late 1800s.",
+          "In the late 1800s, average family size shrank due to the fall in the birthrate."
+        ],
+        "topic": "U.S. history",
+        "solution": {
+          "answer": "Industrialization and urbanization caused many changes in family life in the late 1800s.",
+          "explanation": "The passage links industrialization and the movement to cities to several changes in families. It describes lost support from extended family, changes in the economic role of children, and smaller families."
+        }
+      },
+      {
+        "number": 16,
+        "prompt": "How did the Declaratory Act differ from all the other acts of Parliament shown in the chart?",
+        "choices": [
+          "It did not involve the quartering of British soldiers.",
+          "It related only to the import of luxury goods.",
+          "It did not impose direct economic costs on the colonists.",
+          "It was enacted long after the other acts of Parliament."
+        ],
+        "topic": "U.S. history",
+        "stimulus": "16",
+        "solution": {
+          "answer": "It did not impose direct economic costs on the colonists.",
+          "explanation": "The Declaratory Act asserted Parliament’s authority to make laws for the colonies. The other acts imposed duties, required paid stamps, or required colonists to provide food and shelter."
+        }
+      },
+      {
+        "number": 17,
+        "prompt": "The information in this chart would have been most useful for the writing of which of the following documents?",
+        "choices": [
+          "the Declaration of Independence, which explained why the colonies broke away from Great Britain",
+          "the Articles of Confederation, which established a central government consisting of a congress",
+          "the U.S. Constitution, which established the structure of government for the newly independent nation",
+          "Washington’s Farewell Address, in which he warned the new nation of policies and practices he thought unwise"
+        ],
+        "topic": "U.S. history",
+        "stimulus": "16",
+        "solution": {
+          "answer": "the Declaration of Independence, which explained why the colonies broke away from Great Britain",
+          "explanation": "The chart lists British laws that burdened the colonies and asserted Parliament’s authority. Those laws provide background for the grievances used to explain independence."
+        }
+      },
+      {
+        "number": 20,
+        "prompt": "What do the Mayflower Compact and the Great Fundamentals have in common?",
+        "choices": [
+          "Both limited the power of the king.",
+          "Both granted rights to the nobles.",
+          "Both established methods of self-government in English colonies.",
+          "Both applied to the government in England."
+        ],
+        "topic": "Civics and government",
+        "stimulus": "20",
+        "solution": {
+          "answer": "Both established methods of self-government in English colonies.",
+          "explanation": "The Mayflower Compact set rules for colonists to govern themselves, and the Great Fundamentals laid out laws for a colonial government. Both organized government in English colonies."
+        }
+      },
+      {
+        "number": 21,
+        "prompt": "One of the major grievances the American colonists had against the British was that the British taxed the colonists without granting them representation in the British Parliament. Part of the Declaration of Independence is a list of political and economic rights that American colonists complained that the British king had deprived them of.\n\nBy which of the following documents were the writers of the Declaration probably most influenced as they drafted their list?",
+        "choices": [
+          "the Mayflower Compact",
+          "the Petition of Right",
+          "the Great Fundamentals",
+          "the English Bill of Rights"
+        ],
+        "topic": "U.S. history",
+        "stimulus": "20",
+        "solution": {
+          "answer": "the English Bill of Rights",
+          "explanation": "The chart links the English Bill of Rights to both representative consent and individual rights. The colonists’ complaints about taxation and rights draw on those same principles."
+        }
+      },
+      {
+        "number": 22,
+        "prompt": "Which document first set limits on the British monarch’s powers?",
+        "choices": [
+          "the Magna Carta",
+          "the Mayflower Compact",
+          "the Petition of Right",
+          "the English Bill of Rights"
+        ],
+        "topic": "Civics and government",
+        "stimulus": "20",
+        "solution": {
+          "answer": "the Magna Carta",
+          "explanation": "The chart dates the Magna Carta to 1215 and says it limited the king’s power. The Petition of Right and English Bill of Rights came later."
+        }
+      },
+      {
+        "number": 23,
+        "prompt": "The civil rights movement of the 1950s and 1960s inspired historians to reinterpret slavery’s impact on U.S. society in general and on African Americans in particular. One interpretation that emerged was that slaves and owners were always in conflict and that slavery was destructive. The extent of slavery’s destructiveness was debated. Some historians argued that slavery destroyed the culture and self-respect of the slaves and their descendants. Others thought that slaves overcame hardship by developing a unique African American culture that included, among many different things, strong religious and musical traditions.\n\nBased on the paragraph, which of the following statements is an opinion rather than a fact?",
+        "choices": [
+          "The civil rights movement took place during the middle of the twentieth century.",
+          "The civil rights movement caused historians to take another look at slavery.",
+          "Historians debated slavery’s negative effects on slaves and their descendants.",
+          "Slavery destroyed the culture of the slaves, diminishing their self-respect."
+        ],
+        "topic": "U.S. history",
+        "solution": {
+          "answer": "Slavery destroyed the culture of the slaves, diminishing their self-respect.",
+          "explanation": "The passage presents the claim about the destruction of culture and self-respect as one group of historians’ interpretation. It also describes a competing interpretation about the development of African American culture."
+        }
+      },
+      {
+        "number": 28,
+        "prompt": "The U.S. Constitution established only the Supreme Court, but it gave Congress the power to create inferior (lower) federal courts.\n\nWhich of the following is the most likely reason that Congress established other federal courts?",
+        "choices": [
+          "The justices of the U.S. Supreme Court were not well versed enough in the law to handle all federal cases.",
+          "The volume and variety of federal cases were too great for a single court to handle.",
+          "A system of inferior federal courts gave the United States prestige in the eyes of the rest of the world.",
+          "The Supreme Court’s power to interpret the Constitution was established in Marbury v. Madison."
+        ],
+        "topic": "Civics and government",
+        "stimulus": "27",
+        "solution": {
+          "answer": "The volume and variety of federal cases were too great for a single court to handle.",
+          "explanation": "Lower courts divide the workload of federal cases. The passage also describes several levels of courts through which cases can be appealed."
+        }
+      },
+      {
+        "number": 34,
+        "prompt": "Constitutional guarantees of fairness and equality under the law, our basic civil liberties, are called due process of law. The Fifth and Fourteenth Amendments state that government shall not deprive anyone of “life, liberty, or property, without due process of law.” The Fifth Amendment protects people from actions of the federal government. The Fourteenth protects people specifically from actions of governments of the individual states.\n\nWhat is a main difference between the Fifth and Fourteenth Amendments?",
+        "choices": [
+          "The Fifth Amendment applies to adults, and the Fourteenth Amendment, to children.",
+          "The Fifth Amendment applies to due process, and the Fourteenth - Amendment, to freedom of speech.",
+          "The Fifth Amendment applies to the federal government, and the Fourteenth Amendment, to state governments.",
+          "The Fifth Amendment applies to life, and the Fourteenth Amendment, to liberty."
+        ],
+        "topic": "Civics and government",
+        "solution": {
+          "answer": "The Fifth Amendment applies to the federal government, and the Fourteenth Amendment, to state governments.",
+          "explanation": "Both amendments protect due process. The Fifth restricts the federal government, and the Fourteenth restricts state governments."
+        }
+      }
+    ],
+    "missingReferences": [
+      {
+        "number": 1,
+        "questionPage": 58,
+        "component": "U.S. imports and exports graph"
+      },
+      {
+        "number": 3,
+        "questionPage": 60,
+        "component": "GDP per capita map with point selection"
+      },
+      {
+        "number": 4,
+        "questionPage": 60,
+        "component": "GDP per capita map and country ordering"
+      },
+      {
+        "number": 12,
+        "questionPage": 66,
+        "component": "Map of forced relocation of Indigenous nations"
+      },
+      {
+        "number": 13,
+        "questionPage": 67,
+        "component": "Map of forced relocation of Indigenous nations"
+      },
+      {
+        "number": 14,
+        "questionPage": 67,
+        "component": "Political cartoon about access to Congress"
+      },
+      {
+        "number": 18,
+        "questionPage": 70,
+        "component": "World hunger map and its legend"
+      },
+      {
+        "number": 19,
+        "questionPage": 70,
+        "component": "World hunger map and its legend"
+      },
+      {
+        "number": 24,
+        "questionPage": 74,
+        "component": "Apple supply and demand graph"
+      },
+      {
+        "number": 25,
+        "questionPage": 74,
+        "component": "Apple supply and demand graph"
+      },
+      {
+        "number": 26,
+        "questionPage": 75,
+        "component": "Civil War map and state classification table"
+      },
+      {
+        "number": 27,
+        "questionPage": 76,
+        "component": "Federal court system diagram"
+      },
+      {
+        "number": 29,
+        "questionPage": 77,
+        "component": "Federal court system diagram"
+      },
+      {
+        "number": 30,
+        "questionPage": 78,
+        "component": "World War I poster"
+      },
+      {
+        "number": 31,
+        "questionPage": 79,
+        "component": "World map projections for comparison"
+      },
+      {
+        "number": 32,
+        "questionPage": 80,
+        "component": "World map projections for comparison"
+      },
+      {
+        "number": 33,
+        "questionPage": 81,
+        "component": "Frontier map with fortification labels"
+      }
+    ]
+  },
+  {
+    "subject": "science",
+    "stimuli": {
+      "14": "Melting and Boiling Points (°F)\n\nMercury — melting –38, boiling 675\nBromine — melting 19, boiling 138\nIron — melting 2,795, boiling 5,184\nCarbon — melting 6,420, boiling 8,720\nGold — melting 1,945, boiling 5,379",
+      "21": "The Five Largest Asteroids\n\nCeres — distance (Earth = 1) 2.77, orbit 4.6 years\nPallas — distance (Earth = 1) 2.77, orbit 4.6 years\nVesta — distance (Earth = 1) 2.36, orbit 3.6 years\nHygeia — distance (Earth = 1) 3.13, orbit 5.5 years\nInteramnia — distance (Earth = 1) 3.06, orbit 5.4 years",
+      "32": "Rainfall in 5 Cities in California (inches)\n\nCrescent City — 2008–2009 49.35, 2009–2010 62.77\nEureka — 2008–2009 29.75, 2009–2010 44.51\nUkiah — 2008–2009 22.68, 2009–2010 40.52\nRedding — 2008–2009 23.71, 2009–2010 30.45\nSacramento — 2008–2009 16.33, 2009–2010 20.74\n\nSource: Golden Gate Weather Services"
+    },
+    "questions": [
+      {
+        "number": 2,
+        "prompt": "Sleep may have evolved in humans for several reasons. First, people were unable to hunt, gather food, or travel in the dark. Second, sleep provides an opportunity to repair our body’s cells, especially those in the brain. Third, our body temperature is lower during sleep, which conserves energy. Fourth, during deep sleep the pituitary gland releases a growth hormone, so sleep may play a role in growth.\n\nWhich of the following is the best title for this paragraph?",
+        "choices": [
+          "“Sleep and Growth”",
+          "“Our Brains During Sleep”",
+          "“Why We Sleep”",
+          "“The Role of Deep Sleep”"
+        ],
+        "topic": "Life science",
+        "solution": {
+          "answer": "“Why We Sleep”",
+          "explanation": "The paragraph lists several possible reasons humans sleep, including conserving energy, making repairs, and supporting growth. The other titles cover individual details rather than the whole paragraph."
+        }
+      },
+      {
+        "number": 3,
+        "prompt": "You MAY use your calculator on this question.\n\nA scientist shines a laser through six beakers, each containing a different liquid substance, and measures the laser beam’s angle of refraction. The scientist records her measurements for liquids A–E in the table below; her measurement for liquid F is lost.\n\nA — angle (degrees) 15\nB — angle (degrees) 32\nC — angle (degrees) 12\nD — angle (degrees) 47\nE — angle (degrees) 15\nF — angle (degrees) ?\n\nHowever, the scientist recalls that the mean of all six angle measurements was 23 degrees. What must the laser beam’s angle of refraction through liquid F have been?",
+        "topic": "Experiments and data",
+        "solution": {
+          "answer": "17°",
+          "accepted": [
+            "17",
+            "17°",
+            "17 degrees",
+            "17 degree"
+          ],
+          "explanation": "Six measurements with a mean of 23° must sum to 138°. The five known measurements sum to 121°, so the missing angle is 138° − 121° = 17°."
+        }
+      },
+      {
+        "number": 8,
+        "prompt": "Following the scientific method, a researcher conducted an experiment using houseplants. Match each action to its step. Enter the letters in the order shown.\n\nFormulate a question\nCollect data\nForm a hypothesis\nTest the hypothesis\nDraw a conclusion\n\nA. For 6 weeks, the scientist used water at 75 degrees to water plants in Group A and used water at 55 degrees to water plants in Group B. He recorded their growth during this period.\n\nB. The scientist wondered whether water at different temperatures might affect houseplants differently.\n\nC. The scientist researched the growth rate of plants at various greenhouses, some of which use cool water and some of which use warm water to water their plants.\n\nD. At the end of 6 weeks, the plants in Group A were, on average, 2\" taller than plants in Group B. The scientist interpreted this to mean that warm water is better for plants than cool water.\n\nE. The scientist guessed that warm water might be better for plants than cool water.",
+        "topic": "Experiments and data",
+        "solution": {
+          "answer": "B, C, E, A, D",
+          "accepted": [
+            "B, C, E, A, D",
+            "B,C,E,A,D",
+            "B C E A D",
+            "BCEAD",
+            "B-C-E-A-D"
+          ],
+          "explanation": "B asks the question and C gathers background observations. E gives a prediction, A tests that prediction using two groups, and D draws a conclusion from the results."
+        }
+      },
+      {
+        "number": 9,
+        "prompt": "Atoms are composed of protons (positive charge), neutrons (no charge), and electrons (negative charge). Because an atom has an equal number of protons and electrons, it has a total charge of zero.\n\nWhat would happen if an atom lost an electron?",
+        "choices": [
+          "Its charge would become positive.",
+          "Its charge would become negative.",
+          "Its charge would remain neutral.",
+          "Its neutrons would gain a positive charge."
+        ],
+        "topic": "Physical science",
+        "solution": {
+          "answer": "Its charge would become positive.",
+          "explanation": "Removing a negatively charged electron leaves the atom with one more proton than electron. The excess positive charge makes it a positive ion."
+        }
+      },
+      {
+        "number": 10,
+        "prompt": "Weathering is the breaking down of rock by rain, frost, wind, and other elements. No transport is involved in weathering. The weathered rock remains in place. Weathering can be physical, involving abrasion —the wearing away of a surface—or changes in temperature; it can be chemical, involving chemical reactions; or it can be organic, involving the action of living things.\n\nWhich of the following is an example of physical weathering?",
+        "choices": [
+          "the cracking of granite from the expansion of freezing water",
+          "the breakdown of calcite by reaction with acids in fertilizer",
+          "the transport of sand by the wind",
+          "the breakdown of crumbling rock in the soil by burrowing worms"
+        ],
+        "topic": "Earth and space science",
+        "solution": {
+          "answer": "the cracking of granite from the expansion of freezing water",
+          "explanation": "Water expands when it freezes, and the pressure can split the granite in place. That breaks the rock mechanically without a chemical reaction or movement to a new location."
+        }
+      },
+      {
+        "number": 11,
+        "prompt": "When removed from the body, large organs live only a few hours or days under cold conditions. Therefore, organ transplants must be performed quickly. Many organs go to waste because the organ cannot be transported to an appropriate patient in the short time available. Unfortunately, it is not yet possible to freeze large organs to preserve them for a longer period. That’s because they contain many different types of cells, all of which react differently to freezing. Some cells are even destroyed by the ice crystals that form during freezing.\n\nWhich of the following studies is most likely to yield information that might help solve the specific problem of freezing whole organs for transplant?",
+        "choices": [
+          "how the time it takes to locate patients who need organs can be decreased",
+          "how the time it takes to transport organs to their destinations can be decreased",
+          "how special fluids keep insects alive during subfreezing weather",
+          "how radioactive isotopes can be used to diagnose the condition of donated organs"
+        ],
+        "topic": "Life science",
+        "solution": {
+          "answer": "how special fluids keep insects alive during subfreezing weather",
+          "explanation": "The passage identifies freezing damage as the specific obstacle. Learning how organisms survive subfreezing temperatures could suggest ways to protect cells when they freeze."
+        }
+      },
+      {
+        "number": 14,
+        "prompt": "Which of the following statements is supported by the information in the chart?",
+        "choices": [
+          "Mercury and bromine are liquids at room temperature.",
+          "Iron has a higher melting point than carbon.",
+          "Iron has a higher boiling point than gold.",
+          "Mercury, bromine, iron, carbon, and gold are all metals."
+        ],
+        "topic": "Physical science",
+        "stimulus": "14",
+        "solution": {
+          "answer": "Mercury and bromine are liquids at room temperature.",
+          "explanation": "Ordinary room temperature lies above the melting point and below the boiling point of both mercury and bromine in the table. In that temperature range, both substances are liquid."
+        }
+      },
+      {
+        "number": 15,
+        "prompt": "In 1969, the U.S. Surgeon General announced that infectious bacterial diseases would soon become a thing of the past because antibiotic drugs had become so effective against them. However, since that time, strains of disease-causing bacteria that are resistant to antibiotics have evolved. Some types of pneumonia and gastrointestinal infections are now untreatable by antibiotics. About 17 million people worldwide still die annually from infectious diseases. Which of the following best explains why the U.S. Surgeon General’s prediction was wrong?",
+        "choices": [
+          "Antibiotic drugs are not effective against most disease-causing bacteria.",
+          "Infectious diseases are also caused by viruses and parasites.",
+          "Infectious diseases have remained a problem outside the United States.",
+          "Bacteria quickly evolved resistance to antibiotic drugs."
+        ],
+        "topic": "Life science",
+        "solution": {
+          "answer": "Bacteria quickly evolved resistance to antibiotic drugs.",
+          "explanation": "The prediction assumed antibiotics would continue to work against bacterial infections. The passage explains that resistant bacteria evolved, so some infections no longer respond to those treatments."
+        }
+      },
+      {
+        "number": 16,
+        "prompt": "A student did an experiment to see how far a ball would roll on different surfaces. She made five different ramps, each with a - different surface: a plain pine board, a painted board, a board covered with sandpaper, a board covered with artificial turf, and a board covered with shag carpet. She set up his experiment on a smooth, level floor. To make the ramps, she raised one end of each board with a book. She collected four copies of the science textbook her class was using and set up four of the ramps with these books. She couldn’t find a fifth copy of the book, so she used a thinner science study guide to set up the fifth ramp. She rolled a tennis ball down each ramp and measured how far the ball traveled each time. Then she compiled his data and drew conclusions.\n\nWhy was the student’s experiment flawed?",
+        "choices": [
+          "The student should have used a ball with a smooth surface rather than a tennis ball.",
+          "The student should have used books of the same height for all of the ramps.",
+          "The student should not have used sandpaper as one of the surfaces.",
+          "For a control, the student should have rolled the ball across a piece of wood that was level."
+        ],
+        "topic": "Experiments and data",
+        "solution": {
+          "answer": "The student should have used books of the same height for all of the ramps.",
+          "explanation": "A thinner book changes the height and angle of one ramp. To compare surfaces fairly, keep ramp height the same and change only the surface."
+        }
+      },
+      {
+        "number": 17,
+        "prompt": "A solid rubber ball and a hollow rubber ball of the same size and material are dropped simultaneously, in a complete vacuum, from a height of 100 meters above sea level. Which ball will have a greater speed after falling 2 meters?",
+        "choices": [
+          "The solid ball will have the greater speed.",
+          "The hollow ball will have the greater speed.",
+          "Both balls will have the same speed.",
+          "There is not sufficient information to determine which ball will have the greater speed."
+        ],
+        "topic": "Physical science",
+        "solution": {
+          "answer": "Both balls will have the same speed.",
+          "explanation": "In a vacuum, air resistance is absent and gravity accelerates both balls equally. Starting from rest and falling the same distance gives them the same speed."
+        }
+      },
+      {
+        "number": 21,
+        "prompt": "Which of the following statements is supported by the information in the chart?",
+        "choices": [
+          "Pallas is further away from the sun than Hygeia is.",
+          "Of the five largest asteroids, Vesta has the longest orbital period.",
+          "The five largest asteroids are all farther from the sun than Earth is.",
+          "Of the five largest asteroids, only Interamnia takes more than five years to orbit the sun."
+        ],
+        "topic": "Earth and space science",
+        "stimulus": "21",
+        "solution": {
+          "answer": "The five largest asteroids are all farther from the sun than Earth is.",
+          "explanation": "The table expresses distance relative to Earth, whose value is 1. Every listed asteroid has a distance greater than 1, even Vesta at 2.36."
+        }
+      },
+      {
+        "number": 22,
+        "prompt": "The American lobster, Homerus americanus, is typically bluish-green to brown in coloration. However, a rare genetic mutation, estimated to occur in 1 in 2 million lobsters, can result in a bright blue-colored shell. In 2011, 220 million pounds of lobsters, typically weighing 1–9 pounds each, were caught; two blue lobsters were reported in that time.\n\nIn 2011, the experimental probability of catching a blue lobster was ____ the estimated probability of a lobster having the blue mutation.",
+        "choices": [
+          "greater than",
+          "approximately the same as",
+          "less than"
+        ],
+        "topic": "Life science",
+        "solution": {
+          "answer": "less than",
+          "explanation": "At about 1–9 pounds each, 220 million pounds represents tens of millions of lobsters or more. Two reported blue lobsters among that many is a smaller observed proportion than one in two million."
+        }
+      },
+      {
+        "number": 24,
+        "prompt": "In a chemical reaction, the atoms of the reactants are rearranged to form products with different chemical and physical properties. A catalyst is a substance that speeds the rate at which a chemical reaction takes place. The catalyst itself is unchanged at the end of the reaction. In which of the following reactions is a catalyst at work?",
+        "choices": [
+          "when an acid is neutralized, as when hydrochloric acid is added to sodium hydroxide yielding sodium chloride and water",
+          "when food is digested, as when an enzyme in saliva called ptyalin breaks down starch into sugars without itself changing",
+          "when copper is oxidized by combining with nitric acid to yield copper nitrate, nitrogen dioxide, and water",
+          "when baking soda is heated, causing the sodium bicarbonate to break down, yielding carbon dioxide gas as a byproduct"
+        ],
+        "topic": "Physical science",
+        "solution": {
+          "answer": "when food is digested, as when an enzyme in saliva called ptyalin breaks down starch into sugars without itself changing",
+          "explanation": "Ptyalin accelerates the breakdown of starch and is unchanged by the reaction. That matches the passage’s definition of a catalyst."
+        }
+      },
+      {
+        "number": 25,
+        "prompt": "For five years, researchers at the University of Wisconsin Medical School ran an experiment in which they evaluated the hearing of 3,753 people between the ages of 48 and 92. Of the group, 46 percent were nonsmokers, 30.3 percent were former smokers, and 14.7 percent still smoked. The scientists found that smokers were nearly 1.7 times as likely as nonsmokers to suffer hearing loss. The study suggests that age-related hearing loss might be preventable.\n\nWhich of the following statements is most likely to have been the researchers’ hypothesis?",
+        "choices": [
+          "Smoking has been shown to harm health in many different ways.",
+          "People can reduce their chances of developing age-related hearing loss by not smoking.",
+          "The University of Wisconsin study group consisted of 3,753 people between the ages of 48 and 92.",
+          "Smokers were nearly 1.7 times as likely as nonsmokers to suffer hearing loss."
+        ],
+        "topic": "Experiments and data",
+        "solution": {
+          "answer": "People can reduce their chances of developing age-related hearing loss by not smoking.",
+          "explanation": "The hypothesis is a testable prediction about how smoking status relates to hearing loss. The 1.7-times figure is a result the researchers found after gathering data."
+        }
+      },
+      {
+        "number": 28,
+        "prompt": "During various periods in Earth’s history, average global temperatures have dropped, resulting in ice ages. During an ice age, glaciers cover large regions of Earth. Scientists disagree about what causes ice ages. One hypothesis suggests that there have been long term changes in Earth’s orbit, causing the planet to periodically move farther from the sun. Another view proposes that a periodic increase in volcanic activity increases the dust in the atmosphere, blocking the sun’s rays. Still another hypothesis suggests that changes in Earth’s own radiant energy cause ice ages. And finally, other scientists propose that changes in the direction of ocean currents cause ice ages.\n\nWhich of the following statements is a fact and NOT an opinion or hypothesis?",
+        "choices": [
+          "During an ice age, temperatures drop and ice covers vast areas of Earth.",
+          "Changes in Earth’s orbit cause temperature fluctuations and ice ages.",
+          "Large amounts of volcanic dust blocking the sun’s energy cause ice ages.",
+          "Changes in Earth’s own radiant energy cause ice ages."
+        ],
+        "topic": "Earth and space science",
+        "solution": {
+          "answer": "During an ice age, temperatures drop and ice covers vast areas of Earth.",
+          "explanation": "The passage describes falling temperatures and widespread ice as observed features of an ice age. It introduces the other choices as proposed explanations for why ice ages occur."
+        }
+      },
+      {
+        "number": 30,
+        "prompt": "In 1861, Charles Darwin, a naturalist who formulated the theory of evolution, remarked that the science of geology had made much progress in his lifetime. He wrote, “About thirty years ago there was much talk that geologists ought only to observe and not theorize; and I well remember someone saying that at this rate a man might as well go into a gravel-pit and count the pebbles and describe the colors. How odd it is that anyone should not see that all observation must be for or against some view if it is to be of any service!”\n\nWhich of the following statements best summarizes Darwin’s view of the role of observation in science?",
+        "choices": [
+          "Observation is the best way to gather facts about any aspect of nature.",
+          "Observation is useful as long as it is supported by statistics.",
+          "Observation should be used only in the field of geology.",
+          "Observation is useful as long as the results are used to support or disprove a hypothesis."
+        ],
+        "topic": "Experiments and data",
+        "solution": {
+          "answer": "Observation is useful as long as the results are used to support or disprove a hypothesis.",
+          "explanation": "Darwin says observations should count for or against a view. He uses the example of counting pebbles to show why collecting facts without a question can be unhelpful."
+        }
+      },
+      {
+        "number": 31,
+        "prompt": "The four types of processes that create minerals in Earth’s crust are called magmatic, hydrothermal, metamorphic, and surficial. Magmatic processes involve the heating and cooling of magma deep inside the Earth’s mantle to form crystals. Hydrothermal processes are caused by the movement of water within Earth’s crust. Metamorphic processes involve combinations of heat, pressure, time, water, and various solutions to change existing mineral deposits and form new ones. Surficial processes are physical processes that affect rock at Earth’s surface or in the loose material—soil and dust—that covers Earth’s crust.\n\nMatch each mineral-forming process to an example. Enter the letters in the order shown.\n\nMagmatic\nHydrothermal\nMetamorphic\nSurficial\n\nA. Wind eroding away the softer components in sandstone\n\nB. A gradual increase in temperature in the mantle, followed by a sudden drop in temperature\n\nC. Movement of seawater through fractured rock underground\n\nD. Fault lines fracturing rock into particles underground and then those particles undergoing great heat and pressure",
+        "topic": "Earth and space science",
+        "solution": {
+          "answer": "B, C, D, A",
+          "accepted": [
+            "B, C, D, A",
+            "B,C,D,A",
+            "B C D A",
+            "BCDA",
+            "B-C-D-A"
+          ],
+          "explanation": "B involves heating and cooling in the mantle, while C involves underground water. D describes heat and pressure acting on existing rock, and A is erosion at the surface."
+        }
+      },
+      {
+        "number": 32,
+        "prompt": "Which city had the median increase in rainfall between the two time periods displayed in the table?",
+        "topic": "Experiments and data",
+        "stimulus": "32",
+        "solution": {
+          "answer": "Crescent City",
+          "accepted": [
+            "Crescent City",
+            "Crescent City, California",
+            "Crescent City, CA"
+          ],
+          "explanation": "The rainfall increases in order are 4.41, 6.74, 13.42, 14.76, and 17.84 inches. The middle value is 13.42 inches, the increase for Crescent City."
+        }
+      },
+      {
+        "number": 33,
+        "prompt": "Brock’s physics teacher asked the class to conduct an experiment. Match each part of Brock’s experiment to a step in the outline. Enter the letters in the order shown.\n\nFormulate a question\nCollect data\nForm a hypothesis\nTest the hypothesis\nDraw a conclusion\n\nA. Brock placed wooden cubes that were 1 cc, 10 cc, and 100 cc in water. He observed their buoyancy. Then he placed iron cubes of 1 cc, 10 cc, and 100 cc in water and observed their buoyancy.\n\nB. Brock noted that ice floats in water, whether it is a small ice cube or a huge iceberg.\n\nC. Brock said: “Since all wooden cubes float and all iron cubes sink, size does not affect the buoyancy of an object in water.”\n\nD. Brock asked, “Does size affect the buoyancy of an object in water?”\n\nE. Brock thought: “For an object made of a given material, increasing the size of the object won’t affect its buoyancy in water.”",
+        "topic": "Experiments and data",
+        "solution": {
+          "answer": "D, B, E, A, C",
+          "accepted": [
+            "D, B, E, A, C",
+            "D,B,E,A,C",
+            "D B E A C",
+            "DBEAC",
+            "D-B-E-A-C"
+          ],
+          "explanation": "D asks the question, B records a related observation, and E predicts the result. A tests the prediction with different cubes, and C states Brock’s conclusion."
+        }
+      },
+      {
+        "number": 35,
+        "prompt": "One property of a gas is that its molecules spread out to fill their container. Which of the following best illustrates this property of gases?",
+        "choices": [
+          "A teacher’s perfume can be detected at the back of the classroom.",
+          "Rain puddles evaporate more quickly when the sun comes out.",
+          "Water is produced when hydrogen gas is burned in oxygen gas.",
+          "Liquid oxygen is denser than gaseous oxygen."
+        ],
+        "topic": "Physical science",
+        "solution": {
+          "answer": "A teacher’s perfume can be detected at the back of the classroom.",
+          "explanation": "Perfume vapor spreads through the surrounding air from its source. Reaching the back of the room illustrates how gas molecules spread to fill the available space."
+        }
+      },
+      {
+        "number": 36,
+        "prompt": "The gravitational force between two celestial objects can be calculated using the formula F = Gm₁m₂/d², where m₁ and m₂ are the masses of the two objects, d is the distance between them, and F is measured in newtons. If the mass of the sun is 2 × 10³⁰ kg, the mass of the Earth is 6 × 10²⁴ kg, the distance from the Earth to the sun is 1.5 × 10¹¹ m, and the gravitational constant G is 6.67 × 10⁻¹¹ N m² kg⁻², what is the gravitational force between the Earth and the sun?",
+        "choices": [
+          "5.34 × 10¹¹ N",
+          "3.56 × 10²² N",
+          "5.34 × 10³³ N",
+          "3.56 × 10⁴⁴ N"
+        ],
+        "topic": "Physical science",
+        "solution": {
+          "answer": "3.56 × 10²² N",
+          "explanation": "Multiply G by the two masses, then divide by the square of the distance. Using the numbers given, (6.67 × 10⁻¹¹)(2 × 10³⁰)(6 × 10²⁴) ÷ (1.5 × 10¹¹)² is about 3.56 × 10²² N."
+        }
+      }
+    ],
+    "missingReferences": [
+      {
+        "number": 1,
+        "questionPage": 83,
+        "component": "Diagram of forces on an airplane"
+      },
+      {
+        "number": 4,
+        "questionPage": 85,
+        "component": "Nitrogen cycle diagram"
+      },
+      {
+        "number": 5,
+        "questionPage": 85,
+        "component": "Nitrogen cycle diagram"
+      },
+      {
+        "number": 6,
+        "questionPage": 85,
+        "component": "Nitrogen cycle diagram"
+      },
+      {
+        "number": 7,
+        "questionPage": 86,
+        "component": "Solubility versus temperature graph"
+      },
+      {
+        "number": 12,
+        "questionPage": 89,
+        "component": "Animal images for selecting radial symmetry"
+      },
+      {
+        "number": 13,
+        "questionPage": 90,
+        "component": "Hydrogen peroxide reaction diagram"
+      },
+      {
+        "number": 18,
+        "questionPage": 93,
+        "component": "Blood pressure classification diagram"
+      },
+      {
+        "number": 19,
+        "questionPage": 94,
+        "component": "Titration curve with pH and volume axes"
+      },
+      {
+        "number": 20,
+        "questionPage": 95,
+        "component": "Dog and sheep teeth diagrams"
+      },
+      {
+        "number": 23,
+        "questionPage": 97,
+        "component": "Volcano cross-section diagram"
+      },
+      {
+        "number": 26,
+        "questionPage": 99,
+        "component": "Elemental composition graphs for humans and bacteria"
+      },
+      {
+        "number": 27,
+        "questionPage": 100,
+        "component": "Wheel and axle and screw diagrams"
+      },
+      {
+        "number": 29,
+        "questionPage": 101,
+        "component": "Molecular structures of ether and ethanol"
+      },
+      {
+        "number": 34,
+        "questionPage": 104,
+        "component": "Reservoir level graph with selectable points"
+      }
+    ]
+  }
+]

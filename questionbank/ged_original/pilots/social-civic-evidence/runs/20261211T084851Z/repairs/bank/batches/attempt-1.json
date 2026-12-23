@@ -1,0 +1,31 @@
+[
+  {
+    "id": "ged.socialstudies.county-city-swimming-closure-authority",
+    "subject": "socialStudies",
+    "skill": "civic-evidence",
+    "variantGroup": "civic-evidence.county-city-swimming-closure-authority",
+    "passageGroup": "civic-evidence.county-city-swimming-closure-authority",
+    "passage": "Stonehaven City and Briar County · Swimming area agreement (fictional)\n\nThe city parks department may order a closure at a city-run swimming area if a repair plan puts the public entrance inside an active work zone. The county health office can order a water-safety closure when the county laboratory confirms contamination. Site staff put closure orders into effect by posting signs.\n\nAt a city-run swimming area, parks crews begin replacing boards along the only entrance, which the repair plan shows inside the active work zone. A county health inspector takes a water sample after a field test suggests contamination. The sample has been sent to the county laboratory and the result is pending.",
+    "figure": null,
+    "difficulty": "medium",
+    "format": "choice",
+    "expectedSeconds": 90,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "OpenAI Codex (GPT-6.2 Sol, medium)",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "Who has authority under the agreement to order a temporary closure at this point?",
+    "choices": [
+      "The county health office, because its inspector took a sample after the field test.",
+      "The city parks department, because the repair plan puts the public entrance in an active work zone.",
+      "Both offices, because the city has begun repairs and the county is investigating the water.",
+      "Site staff, because they are responsible for posting closure signs."
+    ],
+    "solution": {
+      "answer": "The city parks department, because the repair plan puts the public entrance in an active work zone.",
+      "explanation": "The city’s repair trigger is met because the entrance is inside the active work zone. The county investigation is underway, and the county laboratory has yet to confirm contamination. Under the agreement, site staff carry out an order after the authorized office issues it."
+    }
+  }
+]

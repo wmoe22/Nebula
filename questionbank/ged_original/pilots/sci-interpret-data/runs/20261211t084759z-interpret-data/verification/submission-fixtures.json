@@ -1,0 +1,1321 @@
+[
+  {
+    "slot": "ID1",
+    "catalog": [
+      {
+        "subject": "math",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.math.fixture-diagnostic",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "math-fixture-diagnostic",
+            "difficulty": "easy",
+            "topic": "Rates and percentages",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.math.fixture-practice",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "math-fixture-practice",
+            "difficulty": "easy",
+            "topic": "Rates and percentages",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "languageArts",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.languagearts.fixture-diagnostic",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "languagearts-fixture-diagnostic",
+            "difficulty": "easy",
+            "topic": "Reading comprehension",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.languagearts.fixture-practice",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "languagearts-fixture-practice",
+            "difficulty": "easy",
+            "topic": "Reading comprehension",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "science",
+        "stimuli": {
+          "interpret-data-lamp-light-meter-readings": "Students place a light meter at different distances from a lamp. The readings are in lux.\n\nDistance 15 cm: 840 lux.\nDistance 30 cm: 360 lux.\nDistance 45 cm: 160 lux."
+        },
+        "questions": [
+          {
+            "id": "ged.science.fixture-diagnostic",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "science-fixture-diagnostic",
+            "difficulty": "easy",
+            "topic": "Experiments and data",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.science.interpret-data-lamp-light-meter-readings",
+            "skill": "interpret-data",
+            "format": "short",
+            "prompt": "What was the light meter reading, in lux, at 30 centimeters? Enter only the number.",
+            "expectedSeconds": 60,
+            "variantGroup": "interpret-data-lamp-light-meter-readings",
+            "difficulty": "easy",
+            "topic": "Experiments and data",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "360",
+              "explanation": "The row labeled 30 cm gives a reading of 360 lux.",
+              "accepted": [
+                "360",
+                "360.0"
+              ]
+            },
+            "number": 2,
+            "passageGroup": "science.interpret-data-lamp-light-meter-readings",
+            "stimulus": "interpret-data-lamp-light-meter-readings"
+          }
+        ]
+      },
+      {
+        "subject": "socialStudies",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.socialstudies.fixture-diagnostic",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "socialstudies-fixture-diagnostic",
+            "difficulty": "easy",
+            "topic": "Historical sources",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.socialstudies.fixture-practice",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "socialstudies-fixture-practice",
+            "difficulty": "easy",
+            "topic": "Historical sources",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      }
+    ],
+    "id": "ged.science.interpret-data-lamp-light-meter-readings",
+    "subject": "science",
+    "format": "short",
+    "prompt": "What was the light meter reading, in lux, at 30 centimeters? Enter only the number.",
+    "passage": "Students place a light meter at different distances from a lamp. The readings are in lux.\n\nDistance 15 cm: 840 lux.\nDistance 30 cm: 360 lux.\nDistance 45 cm: 160 lux.",
+    "choices": [],
+    "entry": "360.0",
+    "asset": null,
+    "figurePath": null,
+    "description": null,
+    "explanation": "The row labeled 30 cm gives a reading of 360 lux.",
+    "probes": {
+      "360": "correct",
+      "360.0": "correct",
+      "361": "incorrect"
+    }
+  },
+  {
+    "slot": "ID2",
+    "catalog": [
+      {
+        "subject": "math",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.math.fixture-diagnostic",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "math-fixture-diagnostic",
+            "difficulty": "easy",
+            "topic": "Rates and percentages",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.math.fixture-practice",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "math-fixture-practice",
+            "difficulty": "easy",
+            "topic": "Rates and percentages",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "languageArts",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.languagearts.fixture-diagnostic",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "languagearts-fixture-diagnostic",
+            "difficulty": "easy",
+            "topic": "Reading comprehension",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.languagearts.fixture-practice",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "languagearts-fixture-practice",
+            "difficulty": "easy",
+            "topic": "Reading comprehension",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "science",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.science.fixture-diagnostic",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "science-fixture-diagnostic",
+            "difficulty": "easy",
+            "topic": "Experiments and data",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.science.interpret-data-dry-sample-mass",
+            "skill": "interpret-data",
+            "format": "choice",
+            "prompt": "Students weighed one dry sample from each bin. Which measurement correctly reports the mass of the sample from bin B?",
+            "expectedSeconds": 60,
+            "variantGroup": "interpret-data-dry-sample-mass",
+            "difficulty": "easy",
+            "topic": "Experiments and data",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "45 grams",
+              "explanation": "Find the bar above bin B. Its top is halfway between 40 and 50 on the mass axis, and the axis is in grams. The mass is 45 grams."
+            },
+            "number": 2,
+            "choices": [
+              "30 grams",
+              "45 grams",
+              "45 kilograms",
+              "50 grams"
+            ],
+            "passageGroup": "science.interpret-data-dry-sample-mass",
+            "figure": {
+              "asset": "assets/ged/media/sample-bin-mass.png",
+              "description": "Bar chart titled Dry sample mass. The horizontal axis shows sample bins A, B, and C. The vertical axis shows mass in grams from 0 to 50, with labels every 10 grams. The sample from bin A has a mass of 30 grams. The sample from bin B has a mass of 45 grams. The sample from bin C has a mass of 20 grams."
+            }
+          }
+        ]
+      },
+      {
+        "subject": "socialStudies",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.socialstudies.fixture-diagnostic",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "socialstudies-fixture-diagnostic",
+            "difficulty": "easy",
+            "topic": "Historical sources",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.socialstudies.fixture-practice",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "socialstudies-fixture-practice",
+            "difficulty": "easy",
+            "topic": "Historical sources",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      }
+    ],
+    "id": "ged.science.interpret-data-dry-sample-mass",
+    "subject": "science",
+    "format": "choice",
+    "prompt": "Students weighed one dry sample from each bin. Which measurement correctly reports the mass of the sample from bin B?",
+    "passage": null,
+    "choices": [
+      "30 grams",
+      "45 grams",
+      "45 kilograms",
+      "50 grams"
+    ],
+    "entry": "45 grams",
+    "asset": "assets/ged/media/sample-bin-mass.png",
+    "figurePath": "/home/wmoe/Programming/Work/testtake/questionbank/ged_original/pilots/sci-interpret-data/runs/20261211t084759z-interpret-data/bank/media/sample-bin-mass.png",
+    "description": "Bar chart titled Dry sample mass. The horizontal axis shows sample bins A, B, and C. The vertical axis shows mass in grams from 0 to 50, with labels every 10 grams. The sample from bin A has a mass of 30 grams. The sample from bin B has a mass of 45 grams. The sample from bin C has a mass of 20 grams.",
+    "explanation": "Find the bar above bin B. Its top is halfway between 40 and 50 on the mass axis, and the axis is in grams. The mass is 45 grams.",
+    "probes": {}
+  },
+  {
+    "slot": "ID3",
+    "catalog": [
+      {
+        "subject": "math",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.math.fixture-diagnostic",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "math-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Rates and percentages",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.math.fixture-practice",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "math-fixture-practice",
+            "difficulty": "medium",
+            "topic": "Rates and percentages",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "languageArts",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.languagearts.fixture-diagnostic",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "languagearts-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Reading comprehension",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.languagearts.fixture-practice",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "languagearts-fixture-practice",
+            "difficulty": "medium",
+            "topic": "Reading comprehension",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "science",
+        "stimuli": {
+          "interpret-data-two-tray-water-readings": "A student monitors the mass of water in two shallow trays.\n\nMinute 5: Tray P has 26 g. Tray Q has 22 g.\nMinute 10: Tray P has 19 g. Tray Q has 19 g.\nMinute 15: Tray P has 12 g. Tray Q has 15 g."
+        },
+        "questions": [
+          {
+            "id": "ged.science.fixture-diagnostic",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "science-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Experiments and data",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.science.interpret-data-two-tray-water-readings",
+            "skill": "interpret-data",
+            "format": "choice",
+            "prompt": "Which statement correctly compares the trays across all three readings?",
+            "expectedSeconds": 90,
+            "variantGroup": "interpret-data-two-tray-water-readings",
+            "difficulty": "medium",
+            "topic": "Experiments and data",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "Tray P had more water at minute 5, the same amount at minute 10, and less at minute 15.",
+              "explanation": "At minute 5, Tray P has 26 g and Tray Q has 22 g. Both have 19 g at minute 10. At minute 15, Tray P has 12 g and Tray Q has 15 g, so Tray P now has less water."
+            },
+            "number": 2,
+            "choices": [
+              "Tray P had less water at minute 5, the same amount at minute 10, and more at minute 15.",
+              "Tray P had more water at minute 5, the same amount at minute 10, and the same amount at minute 15.",
+              "Tray P had more water at minute 5, more water at minute 10, and less at minute 15.",
+              "Tray P had more water at minute 5, the same amount at minute 10, and less at minute 15."
+            ],
+            "passageGroup": "science.interpret-data-two-tray-water-readings",
+            "stimulus": "interpret-data-two-tray-water-readings"
+          }
+        ]
+      },
+      {
+        "subject": "socialStudies",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.socialstudies.fixture-diagnostic",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "socialstudies-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Historical sources",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.socialstudies.fixture-practice",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "socialstudies-fixture-practice",
+            "difficulty": "medium",
+            "topic": "Historical sources",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      }
+    ],
+    "id": "ged.science.interpret-data-two-tray-water-readings",
+    "subject": "science",
+    "format": "choice",
+    "prompt": "Which statement correctly compares the trays across all three readings?",
+    "passage": "A student monitors the mass of water in two shallow trays.\n\nMinute 5: Tray P has 26 g. Tray Q has 22 g.\nMinute 10: Tray P has 19 g. Tray Q has 19 g.\nMinute 15: Tray P has 12 g. Tray Q has 15 g.",
+    "choices": [
+      "Tray P had less water at minute 5, the same amount at minute 10, and more at minute 15.",
+      "Tray P had more water at minute 5, the same amount at minute 10, and the same amount at minute 15.",
+      "Tray P had more water at minute 5, more water at minute 10, and less at minute 15.",
+      "Tray P had more water at minute 5, the same amount at minute 10, and less at minute 15."
+    ],
+    "entry": "Tray P had more water at minute 5, the same amount at minute 10, and less at minute 15.",
+    "asset": null,
+    "figurePath": null,
+    "description": null,
+    "explanation": "At minute 5, Tray P has 26 g and Tray Q has 22 g. Both have 19 g at minute 10. At minute 15, Tray P has 12 g and Tray Q has 15 g, so Tray P now has less water.",
+    "probes": {}
+  },
+  {
+    "slot": "ID4",
+    "catalog": [
+      {
+        "subject": "math",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.math.fixture-diagnostic",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "math-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Rates and percentages",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.math.fixture-practice",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "math-fixture-practice",
+            "difficulty": "medium",
+            "topic": "Rates and percentages",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "languageArts",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.languagearts.fixture-diagnostic",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "languagearts-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Reading comprehension",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.languagearts.fixture-practice",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "languagearts-fixture-practice",
+            "difficulty": "medium",
+            "topic": "Reading comprehension",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "science",
+        "stimuli": {
+          "interpret-data-freezer-probe-recovery": "A temperature probe records readings inside a freezer after the door closes.\n\nMinute 4: −2.46 °C.\nMinute 8: −4.57 °C.\nMinute 12: −6.12 °C."
+        },
+        "questions": [
+          {
+            "id": "ged.science.fixture-diagnostic",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "science-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Experiments and data",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.science.interpret-data-freezer-probe-recovery",
+            "skill": "interpret-data",
+            "format": "short",
+            "prompt": "How many degrees Celsius lower was the reading at minute 12 than at minute 4? Round to the nearest tenth. Enter only the number.",
+            "expectedSeconds": 90,
+            "variantGroup": "interpret-data-freezer-probe-recovery",
+            "difficulty": "medium",
+            "topic": "Experiments and data",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "3.7",
+              "explanation": "Compare the readings for minutes 4 and 12. Subtract the lower temperature from the higher: (−2.46) − (−6.12) = 3.66 °C. The temperature was 3.7 °C lower to the nearest tenth.",
+              "accepted": [
+                "3.7",
+                "3.70"
+              ]
+            },
+            "number": 2,
+            "passageGroup": "science.interpret-data-freezer-probe-recovery",
+            "stimulus": "interpret-data-freezer-probe-recovery"
+          }
+        ]
+      },
+      {
+        "subject": "socialStudies",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.socialstudies.fixture-diagnostic",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "socialstudies-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Historical sources",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.socialstudies.fixture-practice",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "socialstudies-fixture-practice",
+            "difficulty": "medium",
+            "topic": "Historical sources",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      }
+    ],
+    "id": "ged.science.interpret-data-freezer-probe-recovery",
+    "subject": "science",
+    "format": "short",
+    "prompt": "How many degrees Celsius lower was the reading at minute 12 than at minute 4? Round to the nearest tenth. Enter only the number.",
+    "passage": "A temperature probe records readings inside a freezer after the door closes.\n\nMinute 4: −2.46 °C.\nMinute 8: −4.57 °C.\nMinute 12: −6.12 °C.",
+    "choices": [],
+    "entry": "3.70",
+    "asset": null,
+    "figurePath": null,
+    "description": null,
+    "explanation": "Compare the readings for minutes 4 and 12. Subtract the lower temperature from the higher: (−2.46) − (−6.12) = 3.66 °C. The temperature was 3.7 °C lower to the nearest tenth.",
+    "probes": {
+      "3.7": "correct",
+      "3.70": "correct",
+      "4.7": "incorrect"
+    }
+  },
+  {
+    "slot": "ID5",
+    "catalog": [
+      {
+        "subject": "math",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.math.fixture-diagnostic",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "math-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Rates and percentages",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.math.fixture-practice",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "math-fixture-practice",
+            "difficulty": "medium",
+            "topic": "Rates and percentages",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "languageArts",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.languagearts.fixture-diagnostic",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "languagearts-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Reading comprehension",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.languagearts.fixture-practice",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "languagearts-fixture-practice",
+            "difficulty": "medium",
+            "topic": "Reading comprehension",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "science",
+        "stimuli": {
+          "interpret-data-courtyard-paving-temperature": "On one afternoon, a class measures the temperature of two spots on the same courtyard walkway, one sunny and one shaded. Both spots are brick.\n\nNoon: Sunny spot 35 °C. Shaded spot 27 °C.\n2 p.m.: Sunny spot 39 °C. Shaded spot 29 °C.\n4 p.m.: Sunny spot 32 °C. Shaded spot 28 °C."
+        },
+        "questions": [
+          {
+            "id": "ged.science.fixture-diagnostic",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "science-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Experiments and data",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.science.interpret-data-courtyard-paving-temperature",
+            "skill": "interpret-data",
+            "format": "choice",
+            "prompt": "Which conclusion is supported by the measurements?",
+            "expectedSeconds": 90,
+            "variantGroup": "interpret-data-courtyard-paving-temperature",
+            "difficulty": "medium",
+            "topic": "Experiments and data",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "The sunny spot was warmer at all three readings, with the largest measured difference at 2 p.m.",
+              "explanation": "The sunny spot was warmer by 8 °C at noon, 10 °C at 2 p.m., and 4 °C at 4 p.m. The largest measured difference was at 2 p.m. The class observed only two spots on one afternoon, so the measurements establish that comparison within those readings."
+            },
+            "number": 2,
+            "choices": [
+              "The sunny spot was warmer at all three readings, with the largest measured difference at 2 p.m.",
+              "The sunny spot was warmer at all three readings, with the largest measured difference at noon.",
+              "The sunny spot was warmer at all three readings, so it will be warmer at the same times on other days.",
+              "The sunny spot was warmer at all three readings, so sunlight alone accounts for the temperature differences."
+            ],
+            "passageGroup": "science.interpret-data-courtyard-paving-temperature",
+            "stimulus": "interpret-data-courtyard-paving-temperature"
+          }
+        ]
+      },
+      {
+        "subject": "socialStudies",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.socialstudies.fixture-diagnostic",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "socialstudies-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Historical sources",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.socialstudies.fixture-practice",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "socialstudies-fixture-practice",
+            "difficulty": "medium",
+            "topic": "Historical sources",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      }
+    ],
+    "id": "ged.science.interpret-data-courtyard-paving-temperature",
+    "subject": "science",
+    "format": "choice",
+    "prompt": "Which conclusion is supported by the measurements?",
+    "passage": "On one afternoon, a class measures the temperature of two spots on the same courtyard walkway, one sunny and one shaded. Both spots are brick.\n\nNoon: Sunny spot 35 °C. Shaded spot 27 °C.\n2 p.m.: Sunny spot 39 °C. Shaded spot 29 °C.\n4 p.m.: Sunny spot 32 °C. Shaded spot 28 °C.",
+    "choices": [
+      "The sunny spot was warmer at all three readings, with the largest measured difference at 2 p.m.",
+      "The sunny spot was warmer at all three readings, with the largest measured difference at noon.",
+      "The sunny spot was warmer at all three readings, so it will be warmer at the same times on other days.",
+      "The sunny spot was warmer at all three readings, so sunlight alone accounts for the temperature differences."
+    ],
+    "entry": "The sunny spot was warmer at all three readings, with the largest measured difference at 2 p.m.",
+    "asset": null,
+    "figurePath": null,
+    "description": null,
+    "explanation": "The sunny spot was warmer by 8 °C at noon, 10 °C at 2 p.m., and 4 °C at 4 p.m. The largest measured difference was at 2 p.m. The class observed only two spots on one afternoon, so the measurements establish that comparison within those readings.",
+    "probes": {}
+  },
+  {
+    "slot": "ID6",
+    "catalog": [
+      {
+        "subject": "math",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.math.fixture-diagnostic",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 120,
+            "variantGroup": "math-fixture-diagnostic",
+            "difficulty": "hard",
+            "topic": "Rates and percentages",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.math.fixture-practice",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 120,
+            "variantGroup": "math-fixture-practice",
+            "difficulty": "hard",
+            "topic": "Rates and percentages",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "languageArts",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.languagearts.fixture-diagnostic",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 120,
+            "variantGroup": "languagearts-fixture-diagnostic",
+            "difficulty": "hard",
+            "topic": "Reading comprehension",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.languagearts.fixture-practice",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 120,
+            "variantGroup": "languagearts-fixture-practice",
+            "difficulty": "hard",
+            "topic": "Reading comprehension",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "science",
+        "stimuli": {
+          "interpret-data-slider-pull-force": "Students test two slider materials under the same tray. For each load, they measure the force it takes to keep the tray moving at a steady speed. They want to use a single slider material in a demonstration where the pulling force must be 25 newtons or less for every load they use."
+        },
+        "questions": [
+          {
+            "id": "ged.science.fixture-diagnostic",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 120,
+            "variantGroup": "science-fixture-diagnostic",
+            "difficulty": "hard",
+            "topic": "Experiments and data",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.science.interpret-data-slider-pull-force",
+            "skill": "interpret-data",
+            "format": "choice",
+            "prompt": "Which conclusion about choosing a slider material is supported by the results?",
+            "expectedSeconds": 120,
+            "variantGroup": "interpret-data-slider-pull-force",
+            "difficulty": "hard",
+            "topic": "Experiments and data",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "Only Material B meets the limit for all four tested loads. Loads above 4 kilograms would require further testing.",
+              "explanation": "Material B needs 15, 20, 25, and 25 newtons, so it meets the 25-newton limit at every measured load. Material A needs 30 newtons at 4 kilograms, which exceeds the limit. The test stops at 4 kilograms, so further measurements are needed to judge heavier loads."
+            },
+            "number": 2,
+            "choices": [
+              "Only Material A meets the limit for all four tested loads because it needs less force for the first three loads.",
+              "Both materials meet the limit for all four tested loads because both meet it for the 3-kilogram load.",
+              "Only Material B meets the limit for all four tested loads. Loads above 4 kilograms would require further testing.",
+              "Only Material B meets the limit for all loads of 4 kilograms or more because its last two readings are equal."
+            ],
+            "passageGroup": "science.interpret-data-slider-pull-force",
+            "stimulus": "interpret-data-slider-pull-force",
+            "figure": {
+              "asset": "assets/ged/media/slider-force.png",
+              "description": "Line chart titled Force needed to pull a tray. The horizontal axis shows load in kilograms at 1, 2, 3, and 4. The vertical axis shows force in newtons from 0 to 30, labeled every 5 newtons. Material A is a solid line with circles. Its force at loads of 1, 2, 3, and 4 kilograms is 10, 15, 20, and 30 newtons, respectively. Material B is a dashed line with squares. Its force at the same four loads is 15, 20, 25, and 25 newtons, respectively."
+            }
+          }
+        ]
+      },
+      {
+        "subject": "socialStudies",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.socialstudies.fixture-diagnostic",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 120,
+            "variantGroup": "socialstudies-fixture-diagnostic",
+            "difficulty": "hard",
+            "topic": "Historical sources",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.socialstudies.fixture-practice",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 120,
+            "variantGroup": "socialstudies-fixture-practice",
+            "difficulty": "hard",
+            "topic": "Historical sources",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      }
+    ],
+    "id": "ged.science.interpret-data-slider-pull-force",
+    "subject": "science",
+    "format": "choice",
+    "prompt": "Which conclusion about choosing a slider material is supported by the results?",
+    "passage": "Students test two slider materials under the same tray. For each load, they measure the force it takes to keep the tray moving at a steady speed. They want to use a single slider material in a demonstration where the pulling force must be 25 newtons or less for every load they use.",
+    "choices": [
+      "Only Material A meets the limit for all four tested loads because it needs less force for the first three loads.",
+      "Both materials meet the limit for all four tested loads because both meet it for the 3-kilogram load.",
+      "Only Material B meets the limit for all four tested loads. Loads above 4 kilograms would require further testing.",
+      "Only Material B meets the limit for all loads of 4 kilograms or more because its last two readings are equal."
+    ],
+    "entry": "Only Material B meets the limit for all four tested loads. Loads above 4 kilograms would require further testing.",
+    "asset": "assets/ged/media/slider-force.png",
+    "figurePath": "/home/wmoe/Programming/Work/testtake/questionbank/ged_original/pilots/sci-interpret-data/runs/20261211t084759z-interpret-data/bank/media/slider-force.png",
+    "description": "Line chart titled Force needed to pull a tray. The horizontal axis shows load in kilograms at 1, 2, 3, and 4. The vertical axis shows force in newtons from 0 to 30, labeled every 5 newtons. Material A is a solid line with circles. Its force at loads of 1, 2, 3, and 4 kilograms is 10, 15, 20, and 30 newtons, respectively. Material B is a dashed line with squares. Its force at the same four loads is 15, 20, 25, and 25 newtons, respectively.",
+    "explanation": "Material B needs 15, 20, 25, and 25 newtons, so it meets the 25-newton limit at every measured load. Material A needs 30 newtons at 4 kilograms, which exceeds the limit. The test stops at 4 kilograms, so further measurements are needed to judge heavier loads.",
+    "probes": {}
+  }
+]

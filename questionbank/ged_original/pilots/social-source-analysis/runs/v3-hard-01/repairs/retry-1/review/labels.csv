@@ -1,0 +1,3 @@
+label,answer,confidence,reason
+Q1,A,guess,"The stem emphasizes the first week and actual departures, which matches the two limitations in A. The source labels do not establish table contents. B remains possible if only the log has suitable counts, C if only the report does, and D if both do."
+Q2,D,guess,"The stem emphasizes distinct households across nights and the entire ward, which matches the two limitations in D. The source labels do not establish table contents. A remains possible if both records have suitable counts, B if only the summary does, and C if only the circular does."

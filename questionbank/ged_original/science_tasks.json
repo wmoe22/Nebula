@@ -1,0 +1,18 @@
+{
+  "version":1, "subject":"science", "status":"draft", "placement":"practice",
+  "officialApproximatePercent":{"life":40,"physical":40,"earth-space":20,"sharedItems":50,"dok2or3":60},
+  "scenarioSizes":[2,3],
+  "practiceFamilies":{"1":"Comprehend scientific presentations","2":"Investigation design","3":"Reason from data","4":"Evaluate conclusions","5":"Reconcile findings","6":"Express information","7":"Apply models and theories","8":"Probability and statistics"},
+  "depthByPractice":{
+    "1.a":[1,2,3],"1.b":[2],"1.c":[2],
+    "2.a":[2,3],"2.b":[2,3],"2.c":[2,3],"2.d":[1,2,3],"2.e":[2,3],
+    "3.a":[2,3],"3.b":[2,3],"3.c":[2,3],"3.d":[2,3],
+    "4.a":[2,3],"5.a":[2,3],"6.a":[2],"6.b":[1,2],"6.c":[2,3],
+    "7.a":[2,3],"7.b":[2],"8.a":[1,2],"8.b":[1,2],"8.c":[2]
+  },
+  "taskRouting":{"experimental-design":[39,40,41],"interpret-data":[42,43,44],"scientific-evidence":[45,46,47],"quantitative-reasoning":[48,49,50]},
+  "comparisonForm":{"items":36,"minutes":90,"calculator":"allowed","responses":{"choice":28,"entry":2,"match":3,"mark":2,"inline":1}},
+  "suggestedWords":{"standalone":[40,110],"longProtocol":[120,170]},
+  "controls":{"choice":"choice","entry":"short","inline":null,"mark":"select-area","match":null,"order":"drag-drop"},
+  "visualRoles":["none","essential","optional","feedback"]
+}

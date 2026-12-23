@@ -1,0 +1,176 @@
+[
+  {
+    "id": "ged.languagearts.v2-reading-01-market-crates",
+    "subject": "languageArts",
+    "skill": "reading-evidence",
+    "variantGroup": "v2-reading-01-market-crates",
+    "passageGroup": "v2-reading-01-market-crates",
+    "passage": "At the Saturday market, shoppers used to carry jars, bunches of greens, and cartons of eggs in several bags. The market now keeps a stack of shallow crates by the entrance. A shopper can take one, fill it at several stalls, then use it to carry everything to the bus stop or parking lot.\n\nThe crates belong to the market. Shoppers can leave them on a rack near either exit or bring them back the next Saturday. At the end of each market day, volunteers move the returned crates to the entrance for the next group of shoppers.",
+    "figure": null,
+    "difficulty": "easy",
+    "format": "choice",
+    "expectedSeconds": 60,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "reading-author-v2",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "Which statement best expresses the central idea of the passage?",
+    "choices": [
+      "Volunteers move the crates to the market entrance at the end of each day.",
+      "The market lends reusable crates to make shoppers’ purchases easier to carry.",
+      "Market shoppers usually buy more than they can carry in a single trip.",
+      "The market uses crates to move goods from its stalls to storage."
+    ],
+    "solution": {
+      "answer": "The market lends reusable crates to make shoppers’ purchases easier to carry.",
+      "explanation": "The first paragraph explains what the crates help shoppers do. The second shows how returning them makes that service possible each week. The detail about volunteers explains one step in the process. To find a central idea, look for a statement that accounts for the main work of every paragraph."
+    }
+  },
+  {
+    "id": "ged.languagearts.v2-reading-01-dark-path-log",
+    "subject": "languageArts",
+    "skill": "reading-evidence",
+    "variantGroup": "v2-reading-01-dark-path-log",
+    "passageGroup": "v2-reading-01-dark-path-log",
+    "passage": "The town checked the lamps along a riverside path every Friday morning, when the lamps were switched off. Staff noted cracked covers and leaning poles during those rounds. To learn about problems that arose after dark, the town added a phone line for people who used the path at night. Small signs gave the phone number and identified each lamp by number.\n\nOne evening, a runner called to say that Lamp 12 went black every few minutes. A worker visited after sunset the following day and saw the lamp go out twice. The town later added the number to signs at both ends of the path.",
+    "figure": null,
+    "difficulty": "easy",
+    "format": "choice",
+    "expectedSeconds": 60,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "reading-author-v2",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "Which detail best supports the claim that the phone line helped the town learn about problems it could miss on its morning rounds?",
+    "choices": [
+      "Staff checked for cracked covers and leaning poles during their rounds.",
+      "Small signs gave each lamp a number that callers could refer to.",
+      "The town put the phone number at both ends of the path.",
+      "A runner reported that Lamp 12 repeatedly went out at night."
+    ],
+    "solution": {
+      "answer": "A runner reported that Lamp 12 repeatedly went out at night.",
+      "explanation": "The runner’s call gave the town a specific report of a lamp failing while it was supposed to be on. Morning crews checked the path while the lamps were off. The signs explain how the town collected reports. For direct evidence, choose a detail that shows the claimed result actually occurring."
+    }
+  },
+  {
+    "id": "ged.languagearts.v2-reading-01-pool-class-schedule",
+    "subject": "languageArts",
+    "skill": "reading-evidence",
+    "variantGroup": "v2-reading-01-pool-class-schedule",
+    "passageGroup": "v2-reading-01-pool-class-schedule",
+    "passage": "At the Mill Street Pool, beginner swimming lessons ran for six Thursdays in a row. The same families usually signed up each season. When the pool added a second Thursday class, both classes ended up with open places. Staff asked people who had inquired about lessons why they had decided against enrolling.\n\nSome people said their workdays changed from week to week. Others shared a car and could seldom count on having it every Thursday. The pool decided to offer the same beginner lesson twice a week at different times. Swimmers could reserve either session and, if their plans changed, move to an available place in the other one.\n\nThe first session on Saturday drew several swimmers who had never taken a class at the pool. As the weeks went on, some beginners switched back and forth between sessions. Staff started keeping one space open in each session until the day of the lesson so that people had a better chance of switching.",
+    "figure": null,
+    "difficulty": "medium",
+    "format": "choice",
+    "expectedSeconds": 90,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "reading-author-v2",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "Which statement best expresses the central idea of the passage?",
+    "choices": [
+      "Saturday lessons drew several swimmers who were new to the pool.",
+      "The pool expanded its lessons because the original Thursday class filled up.",
+      "Learning why people stayed away helped the pool design lessons they could attend.",
+      "The pool attracted more beginners by offering different lessons on different days."
+    ],
+    "solution": {
+      "answer": "Learning why people stayed away helped the pool design lessons they could attend.",
+      "explanation": "The first paragraph raises a problem that an extra class at the same time could not solve. The second explains what the pool learned and changed. The third shows how beginners used the new options. Saturday attendance is one result of that change. When two choices are true, check which one also explains the problem and the response."
+    }
+  },
+  {
+    "id": "ged.languagearts.v2-reading-01-station-bench",
+    "subject": "languageArts",
+    "skill": "reading-evidence",
+    "variantGroup": "v2-reading-01-station-bench",
+    "passageGroup": "v2-reading-01-station-bench",
+    "passage": "The train was due in seven minutes when Ana and her father reached the platform. The bench by the ticket machine was empty. Her father tightened his grip on his bag and kept walking toward the painted line. At the station the week before, he had waved away the arm she offered when he stopped to rest halfway up the stairs.\n\nAna stopped at the bench. “I need to check which stop comes after Mill Road,” she said, holding up her phone. “The sun’s right on my screen.” The screen was shaded where she stood. She sat anyway.\n\nHer father looked at the tracks, then came back and sat beside her. He took a long breath and told her the whole route from memory. When the train pulled in, Ana’s screen still showed the message she’d been reading on the bus.",
+    "figure": null,
+    "difficulty": "medium",
+    "format": "choice",
+    "expectedSeconds": 90,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "reading-author-v2",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "Why does Ana most likely say she needs to check the route on her phone?",
+    "choices": [
+      "She wants to give her father a reason to sit without offering help directly.",
+      "She wants to see if her father remembers the route before they board.",
+      "She wants her father to stop walking so they can check for a route change.",
+      "She wants to sit down herself without admitting that she needs a rest."
+    ],
+    "solution": {
+      "answer": "She wants to give her father a reason to sit without offering help directly.",
+      "explanation": "Ana remembers that her father turned down her offer of help when he needed to rest. She uses the phone as a reason to stop even though its screen is already in shade, and she never opens the route. Her father joins her and takes a long breath. To infer motive, compare what the character says with what the character actually does and what those actions make possible."
+    }
+  },
+  {
+    "id": "ged.languagearts.v2-reading-01-tool-library-first-visit",
+    "subject": "languageArts",
+    "skill": "reading-evidence",
+    "variantGroup": "v2-reading-01-tool-library-first-visit",
+    "passageGroup": "v2-reading-01-tool-library-first-visit",
+    "passage": "On Saturday mornings, the tool library set a rack of loan cards next to the entrance. Each card showed a tool and gave a brief description of what it could do. Members took a card to the desk, where a volunteer found the tool for them. Regular borrowers used the rack without stopping to read the sign above it.\n\nFor a month, volunteers made notes about the rack. They watched one new member read three cards before choosing a clamp. Another new member brought two cards to the desk and asked which tool would fit a narrow space. Some new members walked past the rack and waited by the desk until a volunteer walked them back to get a card.\n\nThe library kept the cards in the rack but moved the sign from above the rack to the entry door. The staff wanted to see whether new members would stop at the rack sooner after coming in.",
+    "figure": null,
+    "difficulty": "medium",
+    "format": "choice",
+    "expectedSeconds": 90,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "reading-author-v2",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "Which sentence best supports the inference that some new members were unsure when to use the card rack?",
+    "choices": [
+      "Each card showed a tool and gave a brief description of what it could do.",
+      "They watched one new member read three cards before choosing a clamp.",
+      "Some new members walked past the rack and waited by the desk until a volunteer walked them back to get a card.",
+      "Another new member brought two cards to the desk and asked which tool would fit a narrow space."
+    ],
+    "solution": {
+      "answer": "Some new members walked past the rack and waited by the desk until a volunteer walked them back to get a card.",
+      "explanation": "The members who waited at the desk started using the rack after a volunteer led them back to it. That sequence shows uncertainty about when to use the rack. The new members who read or compared cards had already started using it and were deciding which tool to borrow. When several details concern the same object, ask which one shows the specific difficulty named in the inference."
+    }
+  },
+  {
+    "id": "ged.languagearts.v2-reading-01-print-room-proofs",
+    "subject": "languageArts",
+    "skill": "reading-evidence",
+    "variantGroup": "v2-reading-01-print-room-proofs",
+    "passageGroup": "v2-reading-01-print-room-proofs",
+    "passage": "On the morning the neighborhood print room opened to visitors, Nessa took down a row of finished posters. She pinned up four old prints of the same concert poster in their place. In the first, the building behind the band was barely visible. In the next, the windows were sharp, but the name of the band faded at one end. The fourth had both details. “There’s space in the hall for the others,” her coworker said. Nessa left the four posters up and moved a worktable closer to the wall.\n\nBy noon, Leo was showing two visitors how to print a flyer. He made several copies before the edge of the border printed all the way around. As one visitor leaned toward the table, Leo stacked the earlier copies and slipped them under a sheet of paper. He held the last copy up for everyone to see.\n\nNessa brought over another stool. She put the finished flyer at the far end of the table, slid the earlier copies out, and laid them beside one another near the visitors. “Which setting did you change between these two?” she asked Leo. He looked from one copy to the next and reached for the scrap of paper where he’d been writing down the settings.",
+    "figure": null,
+    "difficulty": "hard",
+    "format": "choice",
+    "expectedSeconds": 120,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "reading-author-v2",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "How does Nessa’s interaction with Leo help explain why she chose the four posters for the wall?",
+    "choices": [
+      "She wanted visitors to see how earlier attempts can guide changes to a print.",
+      "She wanted visitors to compare different designs before choosing one to print.",
+      "She wanted visitors to learn which printing settings they should copy for their own projects.",
+      "She wanted visitors to see how the same printing flaw can appear in different designs."
+    ],
+    "solution": {
+      "answer": "She wanted visitors to see how earlier attempts can guide changes to a print.",
+      "explanation": "The wall shows successive versions of one poster, including versions where some details worked and others did not. At the table, Nessa brings earlier flyers back into view and asks what changed between two copies. Her question shows what she wants the visitors to look for in the four posters. When a later action sheds light on an earlier one, identify what the actions have in common and what the later action adds."
+    }
+  }
+]

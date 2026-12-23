@@ -1,0 +1,1308 @@
+[
+  {
+    "slot": "GM1",
+    "catalog": [
+      {
+        "subject": "math",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.math.fixture-diagnostic",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "math-fixture-diagnostic",
+            "difficulty": "easy",
+            "topic": "Rates and percentages",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.math.studio-floor-protective-mat",
+            "skill": "geometry-measurement",
+            "format": "choice",
+            "prompt": "A ceramics studio is buying a mat that will cover its entire rectangular floor. Which measurement should the studio use to estimate how much mat material it needs?",
+            "expectedSeconds": 60,
+            "variantGroup": "studio-floor-protective-mat",
+            "difficulty": "easy",
+            "topic": "Geometry",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "The floor area in square feet",
+              "explanation": "The mat covers the two-dimensional floor. Measure the space inside the floor’s edges in square feet."
+            },
+            "number": 2,
+            "choices": [
+              "The floor perimeter in feet",
+              "The floor area in square feet",
+              "The floor diagonal in feet",
+              "The room volume in cubic feet"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "languageArts",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.languagearts.fixture-diagnostic",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "languagearts-fixture-diagnostic",
+            "difficulty": "easy",
+            "topic": "Reading comprehension",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.languagearts.fixture-practice",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "languagearts-fixture-practice",
+            "difficulty": "easy",
+            "topic": "Reading comprehension",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "science",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.science.fixture-diagnostic",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "science-fixture-diagnostic",
+            "difficulty": "easy",
+            "topic": "Experiments and data",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.science.fixture-practice",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "science-fixture-practice",
+            "difficulty": "easy",
+            "topic": "Experiments and data",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "socialStudies",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.socialstudies.fixture-diagnostic",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "socialstudies-fixture-diagnostic",
+            "difficulty": "easy",
+            "topic": "Historical sources",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.socialstudies.fixture-practice",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "socialstudies-fixture-practice",
+            "difficulty": "easy",
+            "topic": "Historical sources",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      }
+    ],
+    "id": "ged.math.studio-floor-protective-mat",
+    "subject": "math",
+    "format": "choice",
+    "prompt": "A ceramics studio is buying a mat that will cover its entire rectangular floor. Which measurement should the studio use to estimate how much mat material it needs?",
+    "passage": null,
+    "choices": [
+      "The floor perimeter in feet",
+      "The floor area in square feet",
+      "The floor diagonal in feet",
+      "The room volume in cubic feet"
+    ],
+    "entry": "The floor area in square feet",
+    "asset": null,
+    "figurePath": null,
+    "description": null,
+    "explanation": "The mat covers the two-dimensional floor. Measure the space inside the floor’s edges in square feet.",
+    "probes": {}
+  },
+  {
+    "slot": "GM2",
+    "catalog": [
+      {
+        "subject": "math",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.math.fixture-diagnostic",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "math-fixture-diagnostic",
+            "difficulty": "easy",
+            "topic": "Rates and percentages",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.math.square-exhibit-brass-edge",
+            "skill": "geometry-measurement",
+            "format": "short",
+            "prompt": "A square exhibit platform has sides 7.5 feet long. A metal strip will go along all four edges. How many feet of strip are needed? Enter the exact number in feet.",
+            "expectedSeconds": 60,
+            "variantGroup": "square-exhibit-brass-edge",
+            "difficulty": "easy",
+            "topic": "Geometry",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "30",
+              "explanation": "The four sides each measure 7.5 feet. Add them or multiply by 4: 4 × 7.5 = 30 feet.",
+              "accepted": [
+                "30",
+                "30 feet",
+                "30 ft"
+              ]
+            },
+            "number": 2
+          }
+        ]
+      },
+      {
+        "subject": "languageArts",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.languagearts.fixture-diagnostic",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "languagearts-fixture-diagnostic",
+            "difficulty": "easy",
+            "topic": "Reading comprehension",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.languagearts.fixture-practice",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "languagearts-fixture-practice",
+            "difficulty": "easy",
+            "topic": "Reading comprehension",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "science",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.science.fixture-diagnostic",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "science-fixture-diagnostic",
+            "difficulty": "easy",
+            "topic": "Experiments and data",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.science.fixture-practice",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "science-fixture-practice",
+            "difficulty": "easy",
+            "topic": "Experiments and data",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "socialStudies",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.socialstudies.fixture-diagnostic",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "socialstudies-fixture-diagnostic",
+            "difficulty": "easy",
+            "topic": "Historical sources",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.socialstudies.fixture-practice",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "socialstudies-fixture-practice",
+            "difficulty": "easy",
+            "topic": "Historical sources",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      }
+    ],
+    "id": "ged.math.square-exhibit-brass-edge",
+    "subject": "math",
+    "format": "short",
+    "prompt": "A square exhibit platform has sides 7.5 feet long. A metal strip will go along all four edges. How many feet of strip are needed? Enter the exact number in feet.",
+    "passage": null,
+    "choices": [],
+    "entry": "30 feet",
+    "asset": null,
+    "figurePath": null,
+    "description": null,
+    "explanation": "The four sides each measure 7.5 feet. Add them or multiply by 4: 4 × 7.5 = 30 feet.",
+    "probes": {
+      "30": "correct",
+      "30 feet": "correct",
+      "30 ft": "correct",
+      "30.0": "correct",
+      "31": "incorrect"
+    }
+  },
+  {
+    "slot": "GM3",
+    "catalog": [
+      {
+        "subject": "math",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.math.fixture-diagnostic",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "math-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Rates and percentages",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.math.triangle-sign-side-choice",
+            "skill": "geometry-measurement",
+            "format": "choice",
+            "prompt": "A shop will print a design on the triangular sign shown. Triangle area equals (base × perpendicular height) ÷ 2. Which calculation gives the sign’s area? The diagram is not to scale.",
+            "expectedSeconds": 90,
+            "variantGroup": "triangle-sign-side-choice",
+            "difficulty": "medium",
+            "topic": "Geometry",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "(15 × 8) ÷ 2",
+              "explanation": "The 8-foot edge meets the 15-foot edge at a right angle. They supply the perpendicular height and base. Divide their product by 2 to get 60 square feet."
+            },
+            "number": 2,
+            "choices": [
+              "15 × 8",
+              "(15 × 17) ÷ 2",
+              "(15 × 8) ÷ 2",
+              "8 + 15 + 17"
+            ],
+            "passageGroup": "math.triangle-sign-side-choice",
+            "figure": {
+              "asset": "assets/ged/media/triangle-panel.png",
+              "description": "A right triangle has a horizontal 15-foot base and a vertical 8-foot left side. A right-angle marker is at their meeting point. The slanted side is 17 feet. The diagram is not to scale."
+            }
+          }
+        ]
+      },
+      {
+        "subject": "languageArts",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.languagearts.fixture-diagnostic",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "languagearts-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Reading comprehension",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.languagearts.fixture-practice",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "languagearts-fixture-practice",
+            "difficulty": "medium",
+            "topic": "Reading comprehension",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "science",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.science.fixture-diagnostic",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "science-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Experiments and data",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.science.fixture-practice",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "science-fixture-practice",
+            "difficulty": "medium",
+            "topic": "Experiments and data",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "socialStudies",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.socialstudies.fixture-diagnostic",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "socialstudies-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Historical sources",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.socialstudies.fixture-practice",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "socialstudies-fixture-practice",
+            "difficulty": "medium",
+            "topic": "Historical sources",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      }
+    ],
+    "id": "ged.math.triangle-sign-side-choice",
+    "subject": "math",
+    "format": "choice",
+    "prompt": "A shop will print a design on the triangular sign shown. Triangle area equals (base × perpendicular height) ÷ 2. Which calculation gives the sign’s area? The diagram is not to scale.",
+    "passage": null,
+    "choices": [
+      "15 × 8",
+      "(15 × 17) ÷ 2",
+      "(15 × 8) ÷ 2",
+      "8 + 15 + 17"
+    ],
+    "entry": "(15 × 8) ÷ 2",
+    "asset": "assets/ged/media/triangle-panel.png",
+    "figurePath": "/home/wmoe/Programming/Work/testtake/questionbank/ged_original/pilots/math-geometry-measurement/runs/20261211T084134Z/bank/media/triangle-panel.png",
+    "description": "A right triangle has a horizontal 15-foot base and a vertical 8-foot left side. A right-angle marker is at their meeting point. The slanted side is 17 feet. The diagram is not to scale.",
+    "explanation": "The 8-foot edge meets the 15-foot edge at a right angle. They supply the perpendicular height and base. Divide their product by 2 to get 60 square feet.",
+    "probes": {}
+  },
+  {
+    "slot": "GM4",
+    "catalog": [
+      {
+        "subject": "math",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.math.fixture-diagnostic",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "math-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Rates and percentages",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.math.rectangular-water-tank-mixed-units",
+            "skill": "geometry-measurement",
+            "format": "short",
+            "prompt": "A rectangular tank is 0.8 meter long, 30 centimeters wide, and 0.5 meter tall. Volume = length × width × height, and 1 meter = 100 centimeters. What is its volume in cubic meters? Enter the exact decimal.",
+            "expectedSeconds": 90,
+            "variantGroup": "rectangular-water-tank-mixed-units",
+            "difficulty": "medium",
+            "topic": "Geometry",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "0.12",
+              "explanation": "Convert the width to meters: 30 ÷ 100 = 0.30 meter. Multiply all three lengths in meters: 0.8 × 0.30 × 0.5 = 0.12 cubic meter.",
+              "accepted": [
+                "0.12",
+                ".12",
+                "0.12 cubic meters"
+              ]
+            },
+            "number": 2
+          }
+        ]
+      },
+      {
+        "subject": "languageArts",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.languagearts.fixture-diagnostic",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "languagearts-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Reading comprehension",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.languagearts.fixture-practice",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "languagearts-fixture-practice",
+            "difficulty": "medium",
+            "topic": "Reading comprehension",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "science",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.science.fixture-diagnostic",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "science-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Experiments and data",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.science.fixture-practice",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "science-fixture-practice",
+            "difficulty": "medium",
+            "topic": "Experiments and data",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "socialStudies",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.socialstudies.fixture-diagnostic",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "socialstudies-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Historical sources",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.socialstudies.fixture-practice",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "socialstudies-fixture-practice",
+            "difficulty": "medium",
+            "topic": "Historical sources",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      }
+    ],
+    "id": "ged.math.rectangular-water-tank-mixed-units",
+    "subject": "math",
+    "format": "short",
+    "prompt": "A rectangular tank is 0.8 meter long, 30 centimeters wide, and 0.5 meter tall. Volume = length × width × height, and 1 meter = 100 centimeters. What is its volume in cubic meters? Enter the exact decimal.",
+    "passage": null,
+    "choices": [],
+    "entry": ".12",
+    "asset": null,
+    "figurePath": null,
+    "description": null,
+    "explanation": "Convert the width to meters: 30 ÷ 100 = 0.30 meter. Multiply all three lengths in meters: 0.8 × 0.30 × 0.5 = 0.12 cubic meter.",
+    "probes": {
+      "0.12": "correct",
+      ".12": "correct",
+      "0.12 cubic meters": "correct",
+      "0.120": "correct",
+      "1.12": "incorrect"
+    }
+  },
+  {
+    "slot": "GM5",
+    "catalog": [
+      {
+        "subject": "math",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.math.fixture-diagnostic",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "math-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Rates and percentages",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.math.rectangular-birdwatching-enclosure",
+            "skill": "geometry-measurement",
+            "format": "choice",
+            "prompt": "A rectangular outdoor enclosure has a perimeter of 54 meters. Its length is 5 meters greater than its width. The perimeter is twice the sum of the length and width. What is the width?",
+            "expectedSeconds": 90,
+            "variantGroup": "rectangular-birdwatching-enclosure",
+            "difficulty": "medium",
+            "topic": "Geometry",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "11 meters",
+              "explanation": "Half the perimeter is 27 meters, the sum of the length and width. Subtract the extra 5 meters of length to leave two widths totaling 22 meters. Divide by 2 to find a width of 11 meters."
+            },
+            "number": 2,
+            "choices": [
+              "16 meters",
+              "22 meters",
+              "27 meters",
+              "11 meters"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "languageArts",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.languagearts.fixture-diagnostic",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "languagearts-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Reading comprehension",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.languagearts.fixture-practice",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "languagearts-fixture-practice",
+            "difficulty": "medium",
+            "topic": "Reading comprehension",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "science",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.science.fixture-diagnostic",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "science-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Experiments and data",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.science.fixture-practice",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "science-fixture-practice",
+            "difficulty": "medium",
+            "topic": "Experiments and data",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "socialStudies",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.socialstudies.fixture-diagnostic",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "socialstudies-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Historical sources",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.socialstudies.fixture-practice",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "socialstudies-fixture-practice",
+            "difficulty": "medium",
+            "topic": "Historical sources",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      }
+    ],
+    "id": "ged.math.rectangular-birdwatching-enclosure",
+    "subject": "math",
+    "format": "choice",
+    "prompt": "A rectangular outdoor enclosure has a perimeter of 54 meters. Its length is 5 meters greater than its width. The perimeter is twice the sum of the length and width. What is the width?",
+    "passage": null,
+    "choices": [
+      "16 meters",
+      "22 meters",
+      "27 meters",
+      "11 meters"
+    ],
+    "entry": "11 meters",
+    "asset": null,
+    "figurePath": null,
+    "description": null,
+    "explanation": "Half the perimeter is 27 meters, the sum of the length and width. Subtract the extra 5 meters of length to leave two widths totaling 22 meters. Divide by 2 to find a width of 11 meters.",
+    "probes": {}
+  },
+  {
+    "slot": "GM6",
+    "catalog": [
+      {
+        "subject": "math",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.math.fixture-diagnostic",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 120,
+            "variantGroup": "math-fixture-diagnostic",
+            "difficulty": "hard",
+            "topic": "Rates and percentages",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.math.l-shaped-floor-tile-cartons",
+            "skill": "geometry-measurement",
+            "format": "choice",
+            "prompt": "The shaded L-shaped floor shown will be tiled. Rectangular area equals length × width. A carton contains enough tile for 6 square feet of floor. Ignoring waste, what is the smallest number of whole cartons needed? The diagram is not to scale.",
+            "expectedSeconds": 120,
+            "variantGroup": "l-shaped-floor-tile-cartons",
+            "difficulty": "hard",
+            "topic": "Geometry",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "17 cartons",
+              "explanation": "The 13-by-9-foot outer rectangle is 117 square feet. Remove the 5-by-4-foot corner, leaving 117 − 20 = 97 square feet. Sixteen cartons cover 96 square feet, and seventeen cover 102 square feet. At least 17 cartons are needed."
+            },
+            "number": 2,
+            "choices": [
+              "16 cartons",
+              "17 cartons",
+              "18 cartons",
+              "20 cartons"
+            ],
+            "passageGroup": "math.l-shaped-floor-tile-cartons",
+            "figure": {
+              "asset": "assets/ged/media/l-shaped-floor.png",
+              "description": "The shaded L-shaped floor fills a 13-foot-wide, 9-foot-tall rectangle except for a rectangular cutout in the upper right corner. The cutout is 5 feet wide and 4 feet tall. All corners are right angles. The diagram is not to scale."
+            }
+          }
+        ]
+      },
+      {
+        "subject": "languageArts",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.languagearts.fixture-diagnostic",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 120,
+            "variantGroup": "languagearts-fixture-diagnostic",
+            "difficulty": "hard",
+            "topic": "Reading comprehension",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.languagearts.fixture-practice",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 120,
+            "variantGroup": "languagearts-fixture-practice",
+            "difficulty": "hard",
+            "topic": "Reading comprehension",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "science",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.science.fixture-diagnostic",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 120,
+            "variantGroup": "science-fixture-diagnostic",
+            "difficulty": "hard",
+            "topic": "Experiments and data",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.science.fixture-practice",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 120,
+            "variantGroup": "science-fixture-practice",
+            "difficulty": "hard",
+            "topic": "Experiments and data",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "socialStudies",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.socialstudies.fixture-diagnostic",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 120,
+            "variantGroup": "socialstudies-fixture-diagnostic",
+            "difficulty": "hard",
+            "topic": "Historical sources",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.socialstudies.fixture-practice",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 120,
+            "variantGroup": "socialstudies-fixture-practice",
+            "difficulty": "hard",
+            "topic": "Historical sources",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      }
+    ],
+    "id": "ged.math.l-shaped-floor-tile-cartons",
+    "subject": "math",
+    "format": "choice",
+    "prompt": "The shaded L-shaped floor shown will be tiled. Rectangular area equals length × width. A carton contains enough tile for 6 square feet of floor. Ignoring waste, what is the smallest number of whole cartons needed? The diagram is not to scale.",
+    "passage": null,
+    "choices": [
+      "16 cartons",
+      "17 cartons",
+      "18 cartons",
+      "20 cartons"
+    ],
+    "entry": "17 cartons",
+    "asset": "assets/ged/media/l-shaped-floor.png",
+    "figurePath": "/home/wmoe/Programming/Work/testtake/questionbank/ged_original/pilots/math-geometry-measurement/runs/20261211T084134Z/bank/media/l-shaped-floor.png",
+    "description": "The shaded L-shaped floor fills a 13-foot-wide, 9-foot-tall rectangle except for a rectangular cutout in the upper right corner. The cutout is 5 feet wide and 4 feet tall. All corners are right angles. The diagram is not to scale.",
+    "explanation": "The 13-by-9-foot outer rectangle is 117 square feet. Remove the 5-by-4-foot corner, leaving 117 − 20 = 97 square feet. Sixteen cartons cover 96 square feet, and seventeen cover 102 square feet. At least 17 cartons are needed.",
+    "probes": {}
+  }
+]

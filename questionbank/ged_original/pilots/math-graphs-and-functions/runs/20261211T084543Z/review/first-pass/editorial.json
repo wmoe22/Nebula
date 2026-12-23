@@ -1,0 +1,43 @@
+{
+  "started_at": "2026-12-11T08:47:29Z",
+  "completed_at": "2026-12-11T08:48:44Z",
+  "reviewed_at": "2026-12-11T08:48:44Z",
+  "verdicts": [
+    {
+      "slot": "GF1",
+      "verdict": "pass",
+      "critical": false,
+      "reason": "Graph, renderer data and text equivalent agree on the keyed input and output."
+    },
+    {
+      "slot": "GF2",
+      "verdict": "pass",
+      "critical": false,
+      "reason": "Clear labeled row, correct direct read and usable numeric response instructions."
+    },
+    {
+      "slot": "GF3",
+      "verdict": "pass",
+      "critical": false,
+      "reason": "Each incorrect rule fits just one pair, so the match requires checking another pair or deriving the rule."
+    },
+    {
+      "slot": "GF4",
+      "verdict": "pass",
+      "critical": false,
+      "reason": "Correct signed rate from two labeled observations and explicit response instructions."
+    },
+    {
+      "slot": "GF5",
+      "verdict": "repair",
+      "critical": false,
+      "reason": "Reviewed easy versus an intended medium. One immediate t=0 substitution gives the key. Strengthen the inference and specify the start of timing."
+    },
+    {
+      "slot": "GF6",
+      "verdict": "pass",
+      "critical": false,
+      "reason": "Correct comparison of different fixed fees and rates and unique first whole-bench result under strict inequality."
+    }
+  ]
+}

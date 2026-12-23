@@ -1,0 +1,152 @@
+[
+  {
+    "benchmark": "unit-rates-local-1",
+    "brief": "v0.2",
+    "batch": "v0.2-development",
+    "slot": "C1",
+    "itemId": "ged.math.ur02.wax-pouring",
+    "anchorId": "math-number-sense-practice-5-q18",
+    "verdict": "weaker",
+    "dimensions": {
+      "demand": "comparable",
+      "clarityStimulus": "comparable",
+      "answerDesign": "weaker",
+      "explanation": "comparable"
+    },
+    "evidence": "Same direct division and clear units. The 25 distractor requires inventing six clock readings; the anchor’s three alternatives arise directly from operations on the two given quantities."
+  },
+  {
+    "benchmark": "unit-rates-local-1",
+    "brief": "v0.2",
+    "batch": "v0.2-development",
+    "slot": "C2",
+    "itemId": "ged.math.ur02.bottle-deposit",
+    "anchorId": "math-number-sense-chapter-practice-q22",
+    "verdict": "stronger",
+    "dimensions": {
+      "demand": "comparable",
+      "clarityStimulus": "comparable",
+      "answerDesign": "stronger",
+      "explanation": "comparable"
+    },
+    "evidence": "Both are single direct prose divisions. The draft specifies monetary precision and supports equivalent normalized response strings. The decimal arithmetic does not change the one-step evidence."
+  },
+  {
+    "benchmark": "unit-rates-local-1",
+    "brief": "v0.2",
+    "batch": "v0.2-development",
+    "slot": "C3",
+    "itemId": "ged.math.ur02.mural-tiles",
+    "anchorId": "math-decimal-operations-practice-2-2-q25",
+    "verdict": "stronger",
+    "dimensions": {
+      "demand": "stronger",
+      "clarityStimulus": "comparable",
+      "answerDesign": "stronger",
+      "explanation": "comparable"
+    },
+    "evidence": "Both require table extraction and division. The draft provides no operation hint, uses both quantities from the target row, and ties all wrong choices to a reciprocal or a specific misread of the table."
+  },
+  {
+    "benchmark": "unit-rates-local-1",
+    "brief": "v0.2",
+    "batch": "v0.2-development",
+    "slot": "C4",
+    "itemId": "ged.math.ur02.bike-workshop",
+    "anchorId": null,
+    "verdict": "unmatched",
+    "evidence": "Practice 9.2 Q1 and Q2 present two redundant proportional pairs with a supplied slope method. Each can be solved with one division from either full pair. The multi-leg speed question in GED tests.pdf is choice. No credible medium short prose anchor requiring learners to identify or assemble the relevant quantities."
+  },
+  {
+    "benchmark": "unit-rates-local-1",
+    "brief": "v0.2",
+    "batch": "v0.2-development",
+    "slot": "P1",
+    "itemId": "ged.math.ur02.vegetable-boxes",
+    "anchorId": null,
+    "verdict": "unmatched",
+    "evidence": "No easy choice anchor found that compares two same-unit rates from parallel quantities. Direct distance/time items compute only one rate. The brake test uses graph-derived deceleration against a stated benchmark, with a margin."
+  },
+  {
+    "benchmark": "unit-rates-local-1",
+    "brief": "v0.2",
+    "batch": "v0.2-development",
+    "slot": "P2",
+    "itemId": "ged.math.ur02.ev-charging",
+    "anchorId": null,
+    "verdict": "unmatched",
+    "evidence": "Data, Statistics, and Probability Practice 10 Q3 compares graph-derived deceleration against a stated rate in identical units. The introductory acceleration example is worked. Neither requires converting units in a two-rate decision."
+  },
+  {
+    "benchmark": "unit-rates-local-1",
+    "brief": "v0.2",
+    "batch": "v0.2-development",
+    "slot": "P3",
+    "itemId": "ged.math.ur02.catalog-photos",
+    "anchorId": null,
+    "verdict": "unmatched",
+    "evidence": "No second distinct choice anchor with a necessary conversion in a two-rate comparison. Decimal operations conversion items and Slope and Equations worked conversion examples calculate or transform one rate."
+  },
+  {
+    "benchmark": "unit-rates-local-1",
+    "brief": "v0.2",
+    "batch": "v0.2-development",
+    "slot": "P4",
+    "itemId": "ged.math.ur02.refrigerated-storage",
+    "anchorId": null,
+    "verdict": "unmatched",
+    "evidence": "The potato-chip comparison in Data Practice 10 Q1 compares percentages of totals from two graphs without a real-world decision constraint. Systems Practice 10 plan comparisons model costs or breakeven, not constrained numeric comparison of two unit rates."
+  },
+  {
+    "benchmark": "unit-rates-local-1",
+    "brief": "v0.2",
+    "batch": "v0.2-development",
+    "slot": "I1",
+    "itemId": "ged.math.ur02.sign-language-captioning",
+    "anchorId": null,
+    "verdict": "unmatched",
+    "evidence": "Unit-rate definitions are in instruction or worked examples. Exercises using a supplied rate generally ask for multiplication, division, or a graph rather than a choice interpreting the meaning of the rate."
+  },
+  {
+    "benchmark": "unit-rates-local-1",
+    "brief": "v0.2",
+    "batch": "v0.2-development",
+    "slot": "I2",
+    "itemId": "ged.math.ur02.reclaimed-timber",
+    "anchorId": "math-slope-practice-9-2-q6",
+    "verdict": "stronger",
+    "dimensions": {
+      "demand": "comparable",
+      "clarityStimulus": "stronger",
+      "answerDesign": "comparable",
+      "explanation": "stronger"
+    },
+    "evidence": "Two non-origin points and a noninteger result produce comparable scale and rate work. The graph’s scale and text equivalent are explicit. The explanation connects both changes to square feet per hour rather than only presenting a quotient."
+  },
+  {
+    "benchmark": "unit-rates-local-1",
+    "brief": "v0.2",
+    "batch": "v0.2-development",
+    "slot": "I3",
+    "itemId": "ged.math.ur02.seed-bank-humidity",
+    "anchorId": null,
+    "verdict": "unmatched",
+    "evidence": "Slope Practice 9.2 Q3 is an unlabelled contextual ordered-pair list with a supplied slope instruction. Its proportional points permit using y/x directly. No credible contextual short-response anchor requiring interpretation of a labeled table's constant change was found."
+  },
+  {
+    "benchmark": "unit-rates-local-1",
+    "brief": "v0.2",
+    "batch": "v0.2-development",
+    "slot": "I4",
+    "itemId": "ged.math.ur02.freight-locker",
+    "anchorId": "math-slope-practice-9-2-q7",
+    "verdict": "weaker",
+    "dimensions": {
+      "demand": "weaker",
+      "clarityStimulus": "comparable",
+      "answerDesign": "comparable",
+      "explanation": "stronger"
+    },
+    "evidence": "The intercept is off the plotted data and observations have unequal spacing, but the closest two marks differ by exactly one tick on each axis. The correct rate follows from a single 10 ÷ 2 step. The anchor’s uneven intervals and fractional time readings require more discriminating denominator handling. The draft shows the full signed change calculation."
+  }
+]

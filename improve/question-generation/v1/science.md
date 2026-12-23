@@ -1,0 +1,30 @@
+# V1 editorial screen · science
+
+Provisional ratings from the [rubric](../QUALITY_STANDARD.md). Open a slot for its original report. [Dimension marks](ratings.csv) · [Limitations](SUMMARY.md)
+
+| Slot | First pass | Points | Triage | Evidence or next check |
+| --- | --- | ---: | --- | --- |
+| [ED1](../../../questionbank/ged_original/pilots/sci-experimental-design/runs/20261211t083729z-experimental-design/RESULTS.md) | pass | 83 | human check | Distinguish strip length from the measured displacement. |
+| [ED2](../../../questionbank/ged_original/pilots/sci-experimental-design/runs/20261211t083729z-experimental-design/RESULTS.md) | pass | 83 | human check | A temperature drop is a difference. Explicitly distinguish it from final temperature. |
+| [ED3](../../../questionbank/ged_original/pilots/sci-experimental-design/runs/20261211t083729z-experimental-design/RESULTS.md) | pass | 88 | human review | Keep diameter and release mark fixed when selecting setups. |
+| [ED4](../../../questionbank/ged_original/pilots/sci-experimental-design/runs/20261211t083729z-experimental-design/RESULTS.md) | pass | 90 | human review | Wet mass includes the dry towel. Checking baseline mass teaches control of confounding. |
+| [ED5](../../../questionbank/ged_original/pilots/sci-experimental-design/runs/20261211t083729z-experimental-design/RESULTS.md) | repair | 74 | revise | Other controls may be dismissed without weighing speed. Include a plausible competing control. |
+| [ED6](../../../questionbank/ged_original/pilots/sci-experimental-design/runs/20261211t083729z-experimental-design/RESULTS.md) | pass | 88 | human review | Same-day comparison matters. Check for an option that matches only one condition. |
+| [QR1](../../../questionbank/ged_original/pilots/sci-quantitative-reasoning/runs/20261211t084429z-quantitative-reasoning/RESULTS.md) | pass | 84 | human check | The 18 over 6 calculation is simple. Avoid treating a similar rate item as fresh evidence. |
+| [QR2](../../../questionbank/ged_original/pilots/sci-quantitative-reasoning/runs/20261211t084429z-quantitative-reasoning/RESULTS.md) | pass | 85 | human review | Keep density per cubic centimeter distinct from total mass and reciprocal units. |
+| [QR3](../../../questionbank/ged_original/pilots/sci-quantitative-reasoning/runs/20261211t084429z-quantitative-reasoning/RESULTS.md) | pass | 88 | human review | Difference then conversion gives 230 mL. Probe 0.23 without conversion. |
+| [QR4](../../../questionbank/ged_original/pilots/sci-quantitative-reasoning/runs/20261211t084429z-quantitative-reasoning/RESULTS.md) | pass | 90 | human review | The area is 0.20 square meters. The 300-newton option distinguishes unit mistakes. |
+| [QR5](../../../questionbank/ged_original/pilots/sci-quantitative-reasoning/runs/20261211t084429z-quantitative-reasoning/RESULTS.md) | pass | 88 | human review | Use each starting sample as the denominator. Cross-check the raw-count comparison. |
+| [QR6](../../../questionbank/ged_original/pilots/sci-quantitative-reasoning/runs/20261211t084429z-quantitative-reasoning/RESULTS.md) | pass | 88 | human review | Compare delivered volumes after losses. Check that time alone cannot select a pump. |
+| [ID1](../../../questionbank/ged_original/pilots/sci-interpret-data/runs/20261211t084759z-interpret-data/RESULTS.md) | pass | 83 | human check | Lookup at 30 cm is direct. Mention tracing the row to the lux column. |
+| [ID2](../../../questionbank/ged_original/pilots/sci-interpret-data/runs/20261211t084759z-interpret-data/RESULTS.md) | pass | 85 | human review | The midpoint is 45 grams. The kilograms option separates scale and unit errors. |
+| [ID3](../../../questionbank/ged_original/pilots/sci-interpret-data/runs/20261211t084759z-interpret-data/RESULTS.md) | pass | 88 | human review | Require the tie at minute ten as well as the order before and after. |
+| [ID4](../../../questionbank/ged_original/pilots/sci-interpret-data/runs/20261211t084759z-interpret-data/RESULTS.md) | pass | 88 | human review | Subtract negative readings carefully. Keep direction distinct from magnitude. |
+| [ID5](../../../questionbank/ged_original/pilots/sci-interpret-data/runs/20261211t084759z-interpret-data/RESULTS.md) | pass | 88 | human review | A maximum observed gap at 2 p.m. does not establish a daily maximum. |
+| [ID6](../../../questionbank/ged_original/pilots/sci-interpret-data/runs/20261211t084759z-interpret-data/RESULTS.md) | repair | 79 | revise | Only one option explicitly asks for further testing. Balance caution across alternatives. |
+| [SE1](../../../questionbank/ged_original/pilots/sci-scientific-evidence/runs/20261211t085205z-scientific-evidence/RESULTS.md) | pass | 83 | human check | Photos of the same stems support new growth. Preserve the paired observations. |
+| [SE2](../../../questionbank/ged_original/pilots/sci-scientific-evidence/runs/20261211t085205z-scientific-evidence/RESULTS.md) | pass | 83 | human check | The observed rises differ by four centimeters. Avoid extrapolating beyond the period. |
+| [SE3](../../../questionbank/ged_original/pilots/sci-scientific-evidence/runs/20261211t085205z-scientific-evidence/RESULTS.md) | pass | 90 | human review | A rising count fits both sources. The distinguishing evidence must favor one. |
+| [SE4](../../../questionbank/ged_original/pilots/sci-scientific-evidence/runs/20261211t085205z-scientific-evidence/RESULTS.md) | repair | 74 | revise | The smooth-track restriction eliminates alternatives too easily. Make both restrictions necessary. |
+| [SE5](../../../questionbank/ged_original/pilots/sci-scientific-evidence/runs/20261211t085205z-scientific-evidence/RESULTS.md) | repair | 74 | revise | Missing baseline makes initial height salient. Competing explanations should fit the same claim. |
+| [SE6](../../../questionbank/ged_original/pilots/sci-scientific-evidence/runs/20261211t085205z-scientific-evidence/RESULTS.md) | repair | 79 | revise | The cautious option stands out. Require reconciliation of both gates and causal limits. |

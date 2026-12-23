@@ -105,6 +105,7 @@ class KanjiMatcher {
         text: kanji,
         style: const TextStyle(
           fontSize: 24,
+          fontFamily: 'NotoJapanese',
           fontWeight: FontWeight.w600,
           color: Colors.black,
         ),
@@ -120,7 +121,9 @@ class KanjiMatcher {
 
     final picture = recorder.endRecording();
     final image = await picture.toImage(gridSize, gridSize);
+    picture.dispose();
     final byteData = await image.toByteData(format: ui.ImageByteFormat.rawRgba);
+    image.dispose();
     if (byteData == null) {
       return List<bool>.filled(gridSize * gridSize, false);
     }

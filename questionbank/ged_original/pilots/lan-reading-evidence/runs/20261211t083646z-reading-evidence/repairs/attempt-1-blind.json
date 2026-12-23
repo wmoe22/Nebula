@@ -1,0 +1,19 @@
+{
+  "reviewer": "Root Codex coordinator, separate from repair authors",
+  "scope": "Revised learner packet only. No model key or assigned label inspected before lock.",
+  "locked_at_utc": "2026-12-11T08:43:35+00:00",
+  "solves": [
+    {
+      "slot": "RE5",
+      "response": "“Mae brought back the same envelope and left it at the table with only the street written on the form.”",
+      "difficulty": "medium",
+      "calculation": "The first paragraph identifies a donor who withheld an envelope because a date was uncertain. Her later deposit of the same envelope without a date shows that the new rule let her contribute. The first incident, rule change, and aggregate count each establish part of the story with less direct evidence for this individual."
+    },
+    {
+      "slot": "RE6",
+      "response": "He starts to include details learned from other people alongside the details he has checked himself.",
+      "difficulty": "hard",
+      "calculation": "At first Cal returned his niece’s contribution and retained uniform captions with checked facts. The visitor supplies a distinct fact about the flood and Cal leaves it next to his typed caption. The two facts complement each other, have no conflict, and the checked fact remains in place."
+    }
+  ]
+}

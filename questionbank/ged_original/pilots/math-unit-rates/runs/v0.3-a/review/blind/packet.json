@@ -1,0 +1,167 @@
+{
+  "tool": "Basic calculator allowed",
+  "slots": {
+    "C1": {
+      "Item 1": {
+        "prompt": "During a meteor shower, a volunteer recorded 8 meteors in 4 hours. On average, how many meteors did the volunteer record per hour?",
+        "passage": null,
+        "choices": [
+          "0.5 meteors per hour",
+          "2.0 meteors per hour",
+          "4.0 meteors per hour",
+          "32.0 meteors per hour"
+        ],
+        "response": "choice"
+      },
+      "Item 2": {
+        "prompt": "A truck travels 275 miles in 5 hours. What is its average speed in miles per hour? Choices: 1375, 280, 270, 55.",
+        "response": "choice"
+      }
+    },
+    "C2": {
+      "Item 1": {
+        "prompt": "A driver goes 248 miles in 4 hours. Give the average speed in miles per hour as a written response.",
+        "response": "short"
+      },
+      "Item 2": {
+        "prompt": "A café dishwasher uses 39 gallons of water in 6 identical wash cycles. How many gallons does it use per cycle? Give your answer to the nearest tenth.",
+        "passage": null,
+        "choices": [],
+        "response": "short"
+      }
+    },
+    "C3": {
+      "Item 1": {
+        "prompt": "The table shows the length and price of three fabric bolts. How much does the linen cost per yard?\n\nBolt | Length (yd) | Price\nLinen | 12 | $90\nDenim | 8 | $64\nCanvas | 10 | $101",
+        "passage": null,
+        "choices": [
+          "$8.00 per yard",
+          "$8.50 per yard",
+          "$30.00 per yard",
+          "$7.50 per yard"
+        ],
+        "response": "choice"
+      },
+      "Item 2": {
+        "prompt": "Cereal | Net weight (oz) | Servings per box\nToasted Oats | 22.8 | 19\nCrisp Rice | 16.9 | 13\nHoney Mix | 12.5 | 10\nToasted Oats costs $4.94 a box. What is the cost per serving? Hint: divide price by servings. Choices: $0.49, $0.29, $0.26, $0.22.",
+        "response": "choice"
+      }
+    },
+    "C4": {
+      "Item 1": {
+        "prompt": "Five volunteers make callbacks for a community survey. The volunteers spend 12 hours making calls in total. They reach 45 residents and leave messages for 27 others. On average, how many residents do the volunteers reach per hour of calling time? Give your answer to the nearest hundredth.",
+        "passage": null,
+        "choices": [],
+        "response": "short"
+      }
+    },
+    "P1": {
+      "Item 1": {
+        "prompt": "At a sports arena, Gate A scans 72 tickets in 6 minutes and Gate B scans 65 tickets in 5 minutes. Which gate scans more tickets per minute, and what is that gate’s rate?",
+        "passage": null,
+        "choices": [
+          "Gate B, 13 tickets per minute",
+          "Gate A, 12 tickets per minute",
+          "Gate B, 1 ticket per minute",
+          "Gate A, 66 tickets per minute"
+        ],
+        "response": "choice"
+      }
+    },
+    "P2": {
+      "Item 1": {
+        "prompt": "Plotter A uses 4 milliliters of ink for every 5 copies of a map. Plotter B uses 0.95 milliliters for one copy of the same map. Which plotter uses less ink per copy, and what is its rate in milliliters per copy? Round to the nearest hundredth if needed.",
+        "passage": null,
+        "choices": [
+          "Plotter B, 0.95 milliliters per copy",
+          "Plotter A, 0.15 milliliters per copy",
+          "Plotter A, 0.80 milliliters per copy",
+          "Plotter B, 1.05 milliliters per copy"
+        ],
+        "response": "choice"
+      }
+    },
+    "P3": {
+      "Item 1": {
+        "prompt": "At cruising speed, Ferry A uses 16 liters of fuel every 15 minutes. Ferry B uses 52 liters every hour. Which ferry uses less fuel per hour, and what is its rate?",
+        "passage": null,
+        "choices": [
+          "Ferry A, 16 liters per hour",
+          "Ferry A, 4 liters per hour",
+          "Ferry B, 13 liters per hour",
+          "Ferry B, 52 liters per hour"
+        ],
+        "response": "choice"
+      }
+    },
+    "P4": {
+      "Item 1": {
+        "prompt": "A stage has an 800-watt power supply for lights. A bar of Model A draws 200 watts and produces 1,400 lumens. A bar of Model B draws 320 watts and produces 2,600 lumens. For each model, consider the setup with the greatest number of whole bars of that model that can run at the same time on the supply.\n\nBy how many lumens per watt of supplied capacity does the brighter setup exceed the other? Use 800 watts as the denominator for each setup, even when some capacity is unused. Give your answer to the nearest tenth.",
+        "passage": null,
+        "choices": [],
+        "response": "short"
+      }
+    },
+    "I1": {
+      "Item 1": {
+        "prompt": "Customers can buy a 6-hour audiobook as a paid download or download a free sample. The narrator receives $1.25 in royalties per paid download. What does that rate mean?",
+        "passage": null,
+        "choices": [
+          "The narrator earns $1.25 for each hour of the audiobook.",
+          "The narrator earns $1.25 for each download, including free samples.",
+          "The narrator earns $1.25 for each paid download.",
+          "The narrator earns $1 for each 1.25 paid downloads."
+        ],
+        "response": "choice"
+      }
+    },
+    "I2": {
+      "Item 1": {
+        "prompt": "Find calls made per hour of work from the graph. Horizontal axis: hours. Vertical axis: calls. Plotted points: (0, 0), (4, 73). Choices in calls per hour: 0.055, 17.25, 18.25, 69.",
+        "response": "choice",
+        "figure": "I2-1.png"
+      },
+      "Item 2": {
+        "prompt": "The graph shows how much meltwater an ice sculpture has produced since it began melting. Use the points at 2 hours and 6 hours. What was the average rate of melting during that time?",
+        "passage": null,
+        "choices": [
+          "1.00 liter of meltwater per hour",
+          "1.50 liters of meltwater per hour",
+          "2.25 liters of meltwater per hour",
+          "6.00 liters of meltwater per hour"
+        ],
+        "response": "choice",
+        "figure": "I2-2.png",
+        "description": "The horizontal axis is Time (hours), labeled 0, 2, 4, 6, and 8. The vertical axis is Total meltwater (liters), labeled 0, 3, 6, 9, and 12. A straight line connects points at (0 hours, 0 liters), (2 hours, 3 liters), (6 hours, 9 liters), and (8 hours, 12 liters)."
+      }
+    },
+    "I3": {
+      "Item 1": {
+        "prompt": "A greenhouse worker measures the length of a vine after tying it to a support. The vine grows at a constant rate. How many centimeters does it grow per day? Enter a whole number.\n\nDays since tying | Length (cm)\n2 | 34\n5 | 46\n9 | 62",
+        "passage": null,
+        "choices": [],
+        "response": "short"
+      }
+    },
+    "I4": {
+      "Item 1": {
+        "prompt": "A carpet installer takes 1 hour to gather tools and travel to each job. Use the graph to find her installation time per unit area. Horizontal axis: square yards installed. Vertical axis: total hours. Points: (40, 1.5), (100, 2.25), (300, 4.75). Choices in hours per square yard: 0.0125, 0.01625, 0.0375, 80.",
+        "response": "choice",
+        "figure": "I4-1.png"
+      },
+      "Item 2": {
+        "prompt": "A warehouse hoist lifts identical crates together on a platform. The cargo margin is how many more kilograms the hoist can carry before reaching its load limit. The graph shows the margin for three loads. How does the cargo margin change for each additional crate?",
+        "passage": null,
+        "choices": [
+          "It decreases by 1.5 kilograms per crate.",
+          "It decreases by 1.0 kilogram per crate.",
+          "It increases by 1.5 kilograms per crate.",
+          "It decreases by 12.0 kilograms per crate."
+        ],
+        "response": "choice",
+        "figure": "I4-2.png",
+        "description": "The horizontal axis is Number of crates, labeled 0, 4, 8, 12, 16, 20, and 24. The vertical axis is Cargo margin (kilograms), labeled from 0 to 60 by sixes. The three marked points show these observations: 4 crates and 54 kilograms, 12 crates and 42 kilograms, and 24 crates and 24 kilograms."
+      }
+    }
+  }
+}

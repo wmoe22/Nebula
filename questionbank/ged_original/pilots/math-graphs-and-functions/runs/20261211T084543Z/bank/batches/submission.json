@@ -1,0 +1,177 @@
+[
+  {
+    "id": "ged.math.noticeboard-note-count-graph",
+    "subject": "math",
+    "skill": "graphs-and-functions",
+    "variantGroup": "noticeboard-note-count-graph",
+    "passageGroup": "noticeboard-note-count-graph",
+    "passage": null,
+    "figure": {
+      "file": "noticeboard-notes.png",
+      "description": "The horizontal axis is days after opening, from 0 to 4 in steps of 1 day. The vertical axis is notes pinned, from 0 to 10 in steps of 2 notes. The connected points (day, notes) are (0, 2), (1, 4), (2, 6), (3, 8), and (4, 10)."
+    },
+    "difficulty": "easy",
+    "format": "choice",
+    "expectedSeconds": 60,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "codex-coordinator-functions",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "The graph shows how many notes were pinned to a community noticeboard after it opened. How many notes were pinned 3 days after opening?",
+    "choices": [
+      "6 notes",
+      "8 notes",
+      "3 notes",
+      "10 notes"
+    ],
+    "solution": {
+      "answer": "8 notes",
+      "explanation": "Locate 3 on the horizontal axis and move up to the plotted point. Its vertical value is 8 notes."
+    }
+  },
+  {
+    "id": "ged.math.clay-press-batch-table",
+    "subject": "math",
+    "skill": "graphs-and-functions",
+    "variantGroup": "clay-press-batch-table",
+    "passageGroup": "clay-press-batch-table",
+    "passage": "2 cycles: 14 clay blanks\n3 cycles: 21 clay blanks\n4 cycles: 28 clay blanks\n5 cycles: 35 clay blanks",
+    "figure": null,
+    "difficulty": "easy",
+    "format": "short",
+    "expectedSeconds": 60,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "codex-coordinator-functions",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "A clay press makes the same number of blanks per cycle. How many blanks does it make in 4 cycles? Enter the number of blanks.",
+    "choices": [],
+    "solution": {
+      "answer": "28",
+      "explanation": "Find the row labeled 4 cycles. That row shows 28 blanks.",
+      "accepted": [
+        "28",
+        "28 blanks"
+      ]
+    }
+  },
+  {
+    "id": "ged.math.quilt-raffle-code-pairs",
+    "subject": "math",
+    "skill": "graphs-and-functions",
+    "variantGroup": "quilt-raffle-code-pairs",
+    "passageGroup": "quilt-raffle-code-pairs",
+    "passage": "Input x = 2: output y = 7\nInput x = 4: output y = 13\nInput x = 6: output y = 19",
+    "figure": null,
+    "difficulty": "medium",
+    "format": "choice",
+    "expectedSeconds": 90,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "codex-coordinator-functions",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "A raffle log converts an input code x to an output number y. Which equation fits all the input and output pairs?",
+    "choices": [
+      "y = 2x + 3",
+      "y = 4x − 5",
+      "y = 2x + 5",
+      "y = 3x + 1"
+    ],
+    "solution": {
+      "answer": "y = 3x + 1",
+      "explanation": "For x = 2, 4, and 6, the rule y = 3x + 1 gives 7, 13, and 19. Each other rule matches only one of the listed pairs."
+    }
+  },
+  {
+    "id": "ged.math.fountain-reservoir-falling-rate",
+    "subject": "math",
+    "skill": "graphs-and-functions",
+    "variantGroup": "fountain-reservoir-falling-rate",
+    "passageGroup": "fountain-reservoir-falling-rate",
+    "passage": "2 hours after shutdown: 26 liters\n5 hours after shutdown: 14 liters",
+    "figure": null,
+    "difficulty": "medium",
+    "format": "short",
+    "expectedSeconds": 90,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "codex-coordinator-functions",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "A fountain reservoir loses water at a constant rate. Use the table to find the signed rate of change in liters per hour. Use a minus sign for a decrease. Enter only the number.",
+    "choices": [],
+    "solution": {
+      "answer": "-4",
+      "explanation": "From hour 2 to hour 5 the amount changes by 14 − 26 = −12 liters. Divide by the elapsed 3 hours to get −4 liters per hour.",
+      "accepted": [
+        "-4",
+        "−4"
+      ]
+    }
+  },
+  {
+    "id": "ged.math.cart-beacon-distance-intercept",
+    "subject": "math",
+    "skill": "graphs-and-functions",
+    "variantGroup": "cart-beacon-distance-intercept",
+    "passageGroup": null,
+    "passage": null,
+    "figure": null,
+    "difficulty": "medium",
+    "format": "choice",
+    "expectedSeconds": 90,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "codex-coordinator-functions",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "A cart rolls toward a beacon. Its distance from the beacon is d = 18 − 1.5t, where d is in meters and t is seconds since timing began. What does 18 represent?",
+    "choices": [
+      "The cart covered 18 meters each second.",
+      "The cart took 18 seconds to reach the beacon.",
+      "The cart started 18 meters from the beacon.",
+      "The cart had 18 meters left after 1.5 seconds."
+    ],
+    "solution": {
+      "answer": "The cart started 18 meters from the beacon.",
+      "explanation": "At t = 0 the cart is 18 meters from the beacon, since no time-dependent change has occurred. The value 18 is the starting distance."
+    }
+  },
+  {
+    "id": "ged.math.event-bench-rental-crossover",
+    "subject": "math",
+    "skill": "graphs-and-functions",
+    "variantGroup": "event-bench-rental-crossover",
+    "passageGroup": "event-bench-rental-crossover",
+    "passage": "Supplier B\n2 benches: $24 total\n6 benches: $44 total",
+    "figure": null,
+    "difficulty": "hard",
+    "format": "choice",
+    "expectedSeconds": 120,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "codex-coordinator-functions",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "Two suppliers rent benches by the whole bench. Each charges a fixed fee plus a constant amount per bench. Supplier A charges 26 + 3n dollars for n benches. The table shows two totals for Supplier B. What is the smallest whole number of benches for which Supplier A is cheaper?",
+    "choices": [
+      "5 benches",
+      "6 benches",
+      "8 benches",
+      "7 benches"
+    ],
+    "solution": {
+      "answer": "7 benches",
+      "explanation": "Supplier B rises by (44 − 24) ÷ (6 − 2) = 5 dollars per bench. Its fixed fee is 24 − 5 × 2 = 14 dollars. The two suppliers tie at 6 benches. Supplier A rises by only 3 dollars per extra bench, so it first becomes cheaper at 7 benches."
+    }
+  }
+]

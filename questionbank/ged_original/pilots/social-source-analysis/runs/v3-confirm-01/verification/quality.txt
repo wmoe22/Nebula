@@ -1,0 +1,5 @@
+ged.socialstudies.v3-confirm-01.sa4a	73	revise
+ged.socialstudies.v3-confirm-01.sa4b	68	revise
+ged.socialstudies.v3-confirm-01.sa6a	—	block
+ged.socialstudies.v3-confirm-01.sa6b	—	block
+{'revise': 2, 'block': 2}

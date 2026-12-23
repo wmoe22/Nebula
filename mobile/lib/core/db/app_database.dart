@@ -41,11 +41,13 @@ class CachedQuestions extends Table {
   TextColumn get type => text()();
   TextColumn get skill => text()();
   TextColumn get grammarTag => text()();
+  TextColumn get conceptId => text().nullable()();
   TextColumn get promptJa => text()();
   TextColumn get promptMy => text()();
   TextColumn get optionsJson => text()();
   TextColumn get correctAnswer => text()();
   TextColumn get explanationMy => text()();
+  TextColumn get explanationEn => text().nullable()();
   TextColumn get audioUrl => text().nullable()();
   TextColumn get localAudioPath => text().nullable()();
 
@@ -113,7 +115,7 @@ class AppDatabase extends _$AppDatabase {
       );
 
   @override
-  int get schemaVersion => 4;
+  int get schemaVersion => 5;
 
   @override
   MigrationStrategy get migration => MigrationStrategy(
@@ -128,6 +130,10 @@ class AppDatabase extends _$AppDatabase {
       }
       if (from < 4) {
         await m.addColumn(cachedLessons, cachedLessons.studyCardsJson);
+      }
+      if (from < 5) {
+        await m.addColumn(cachedQuestions, cachedQuestions.conceptId);
+        await m.addColumn(cachedQuestions, cachedQuestions.explanationEn);
       }
     },
   );
@@ -202,11 +208,13 @@ class AppDatabase extends _$AppDatabase {
               type: q.type.wireValue,
               skill: q.skill.wireValue,
               grammarTag: q.grammarTag,
+              conceptId: Value(q.conceptId),
               promptJa: q.promptJa,
               promptMy: q.promptMy,
               optionsJson: jsonEncode(q.options),
               correctAnswer: q.correctAnswer,
               explanationMy: q.explanationMy,
+              explanationEn: Value(q.explanationEn),
               audioUrl: Value(q.audioUrl),
               localAudioPath: Value(localAudio),
             ),
@@ -277,26 +285,7 @@ class AppDatabase extends _$AppDatabase {
               ..where((t) => t.lessonId.equals(lessonId))
               ..orderBy([(t) => OrderingTerm.asc(t.sortOrder)]))
             .get();
-    return rows.map((r) {
-      final decoded = (jsonDecode(r.optionsJson) as List<dynamic>)
-          .map((e) => e.toString())
-          .toList();
-      return QuestionItem(
-        id: r.id,
-        lessonId: r.lessonId,
-        sortOrder: r.sortOrder,
-        type: ExerciseType.fromWire(r.type),
-        skill: SkillType.fromWire(r.skill),
-        grammarTag: r.grammarTag,
-        promptJa: r.promptJa,
-        promptMy: r.promptMy,
-        options: decoded,
-        correctAnswer: r.correctAnswer,
-        explanationMy: r.explanationMy,
-        audioUrl: r.audioUrl,
-        localAudioPath: r.localAudioPath,
-      );
-    }).toList();
+    return rows.map(_mapQuestion).toList();
   }
 
   Future<void> deleteCachedUnit(String unitId) async {
@@ -422,11 +411,17 @@ class AppDatabase extends _$AppDatabase {
         type: q.type.wireValue,
         skill: q.skill.wireValue,
         grammarTag: q.grammarTag,
+        conceptId: q.conceptId == null
+            ? const Value.absent()
+            : Value(q.conceptId),
         promptJa: q.promptJa,
         promptMy: q.promptMy,
         optionsJson: jsonEncode(q.options),
         correctAnswer: q.correctAnswer,
         explanationMy: q.explanationMy,
+        explanationEn: q.explanationEn == null
+            ? const Value.absent()
+            : Value(q.explanationEn),
         audioUrl: Value(q.audioUrl),
       ),
     );
@@ -537,6 +532,50 @@ class AppDatabase extends _$AppDatabase {
     return select(localLessonResults).get();
   }
 
+  Future<void> clearAccountProgress() => transaction(() async {
+    await delete(localQuestionAttempts).go();
+    await delete(localLessonResults).go();
+    await delete(localDailyActivity).go();
+  });
+
+  Future<void> mergeRestoredProgress({
+    required List<LocalLessonResultsCompanion> lessons,
+    required List<LocalQuestionAttemptsCompanion> attempts,
+    required List<LocalDailyActivityData> days,
+  }) {
+    return batch((batch) {
+      batch.insertAll(
+        localLessonResults,
+        lessons,
+        mode: InsertMode.insertOrIgnore,
+      );
+      batch.insertAll(
+        localQuestionAttempts,
+        attempts,
+        mode: InsertMode.insertOrIgnore,
+      );
+      for (final day in days) {
+        batch.insert(
+          localDailyActivity,
+          day,
+          onConflict:
+              DoUpdate<$LocalDailyActivityTable, LocalDailyActivityData>(
+                (old) => LocalDailyActivityCompanion.custom(
+                  xp: FunctionCallExpression<int>('max', [
+                    old.xp,
+                    Variable(day.xp),
+                  ]),
+                  minutes: FunctionCallExpression<int>('max', [
+                    old.minutes,
+                    Variable(day.minutes),
+                  ]),
+                ),
+              ),
+        );
+      }
+    });
+  }
+
   Future<List<LocalQuestionAttempt>> getUnsyncedQuestionAttempts() async {
     return (select(
       localQuestionAttempts,
@@ -561,11 +600,13 @@ class AppDatabase extends _$AppDatabase {
       type: ExerciseType.fromWire(r.type),
       skill: SkillType.fromWire(r.skill),
       grammarTag: r.grammarTag,
+      conceptId: r.conceptId,
       promptJa: r.promptJa,
       promptMy: r.promptMy,
       options: decoded,
       correctAnswer: r.correctAnswer,
       explanationMy: r.explanationMy,
+      explanationEn: r.explanationEn,
       audioUrl: r.audioUrl,
       localAudioPath: r.localAudioPath,
     );

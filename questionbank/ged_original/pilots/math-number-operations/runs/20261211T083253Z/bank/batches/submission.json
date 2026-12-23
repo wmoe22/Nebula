@@ -1,0 +1,172 @@
+[
+  {
+    "id": "ged.math.number-operations.freight-lift-levels",
+    "subject": "math",
+    "skill": "number-operations",
+    "variantGroup": "number-operations.freight-lift-levels",
+    "passageGroup": null,
+    "passage": null,
+    "figure": null,
+    "difficulty": "easy",
+    "format": "choice",
+    "expectedSeconds": 60,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "OpenAI Codex (GPT-6)",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "A freight lift displays negative level numbers below street level and positive level numbers above it. The lift makes stops at levels −3, 5, and −12. Which list puts the stops in order from lowest to highest?",
+    "choices": [
+      "−3, 5, −12",
+      "−3, −12, 5",
+      "5, −3, −12",
+      "−12, −3, 5"
+    ],
+    "solution": {
+      "answer": "−12, −3, 5",
+      "explanation": "Level −12 is 12 levels below street level, so it is lower than level −3. Level 5 is above street level. From lowest to highest, the order is −12, −3, 5."
+    }
+  },
+  {
+    "id": "ged.math.number-operations.rain-barrel-water-used",
+    "subject": "math",
+    "skill": "number-operations",
+    "variantGroup": "number-operations.rain-barrel-water-used",
+    "passageGroup": null,
+    "passage": null,
+    "figure": null,
+    "difficulty": "easy",
+    "format": "short",
+    "expectedSeconds": 60,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "OpenAI Codex (GPT-6)",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "A rain barrel held 18.5 liters of water. A gardener used 6.2 liters. How many liters are left in the barrel? Enter the number only.",
+    "choices": [],
+    "solution": {
+      "answer": "12.3",
+      "explanation": "Subtract the liters used from the starting amount. Line up the decimal points to subtract tenths from tenths. 18.5 − 6.2 = 12.3 liters.",
+      "accepted": [
+        "12.3"
+      ]
+    }
+  },
+  {
+    "id": "ged.math.number-operations.clay-sample-weight-window",
+    "subject": "math",
+    "skill": "number-operations",
+    "variantGroup": "number-operations.clay-sample-weight-window",
+    "passageGroup": null,
+    "passage": null,
+    "figure": null,
+    "difficulty": "medium",
+    "format": "choice",
+    "expectedSeconds": 90,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "OpenAI Codex (GPT-6)",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "A clay sample must weigh more than 3/8 kilogram and less than 2/5 kilogram. Which sample meets both requirements?",
+    "choices": [
+      "0.35 kilogram",
+      "0.40 kilogram",
+      "0.38 kilogram",
+      "0.48 kilogram"
+    ],
+    "solution": {
+      "answer": "0.38 kilogram",
+      "explanation": "Convert the limits to decimals. Since 3/8 = 375/1,000 = 0.375 and 2/5 = 4/10 = 0.4, the sample must weigh more than 0.375 kilogram and less than 0.4 kilogram. Only 0.38 kilogram fits. A sample weighing 0.40 kilogram is exactly at the upper limit."
+    }
+  },
+  {
+    "id": "ged.math.number-operations.ribbon-length-remaining",
+    "subject": "math",
+    "skill": "number-operations",
+    "variantGroup": "number-operations.ribbon-length-remaining",
+    "passageGroup": null,
+    "passage": null,
+    "figure": null,
+    "difficulty": "medium",
+    "format": "short",
+    "expectedSeconds": 90,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "OpenAI Codex (GPT-6)",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "A roll holds 2 1/8 meters of ribbon. Maya cuts off 3/4 meter. How many meters of ribbon remain? Enter the exact amount as a decimal, without units.",
+    "choices": [],
+    "solution": {
+      "answer": "1.375",
+      "explanation": "Write 3/4 as 6/8. Regroup 2 1/8 as 1 9/8, then subtract 6/8 to get 1 3/8 meters. Since 3/8 = 0.375, the exact decimal amount is 1.375 meters.",
+      "accepted": [
+        "1.375"
+      ]
+    }
+  },
+  {
+    "id": "ged.math.number-operations.bike-tune-up-member-price",
+    "subject": "math",
+    "skill": "number-operations",
+    "variantGroup": "number-operations.bike-tune-up-member-price",
+    "passageGroup": null,
+    "passage": null,
+    "figure": null,
+    "difficulty": "medium",
+    "format": "choice",
+    "expectedSeconds": 90,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "OpenAI Codex (GPT-6)",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "A bike shop charges $18.50 for a tune-up and $6.25 for a bike light. Members get $4.75 off a tune-up. Sam is a member and buys only a tune-up. Which calculation shows how much Sam pays?",
+    "choices": [
+      "$18.50 − $4.75 = $13.75",
+      "$18.50 + $4.75 = $23.25",
+      "$18.50 − $6.25 = $12.25",
+      "$18.50 + $6.25 − $4.75 = $20.00"
+    ],
+    "solution": {
+      "answer": "$18.50 − $4.75 = $13.75",
+      "explanation": "Sam pays for the tune-up, so start with $18.50. The member discount reduces that price by $4.75. Subtract to get $13.75. Sam does not buy the light, so its price does not enter the calculation."
+    }
+  },
+  {
+    "id": "ged.math.number-operations.bakery-flour-full-bags",
+    "subject": "math",
+    "skill": "number-operations",
+    "variantGroup": "number-operations.bakery-flour-full-bags",
+    "passageGroup": null,
+    "passage": null,
+    "figure": null,
+    "difficulty": "hard",
+    "format": "choice",
+    "expectedSeconds": 120,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "OpenAI Codex (GPT-6)",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "A bakery starts with 8.5 kilograms of flour, uses 2 3/4 kilograms, then receives 1.5 kilograms. It must keep at least 2.5 kilograms for later. The bakery packs any extra flour into bags that each hold 0.75 kilogram. What is the greatest number of full bags it can pack?",
+    "choices": [
+      "4 bags",
+      "6 bags",
+      "7 bags",
+      "9 bags"
+    ],
+    "solution": {
+      "answer": "6 bags",
+      "explanation": "After using 2.75 kilograms and receiving 1.5 kilograms, the bakery has 8.5 − 2.75 + 1.5 = 7.25 kilograms. Set aside 2.5 kilograms, leaving 4.75 kilograms for bags. Six bags use 4.5 kilograms, while seven bags would need 5.25 kilograms. The bakery can fill at most 6 bags."
+    }
+  }
+]

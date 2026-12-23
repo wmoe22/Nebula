@@ -1,0 +1,26 @@
+[
+  {
+    "label": "Q001",
+    "prompt": "From which box is an envelope with a prize slip more likely, and by how many percentage points? Round the difference to the nearest tenth of a percentage point.",
+    "format": "choice",
+    "passage": "At a library reading night, box L holds 50 envelopes, 23 with prize slips. Box R holds 43 envelopes, 18 with prize slips. A librarian moves 12 envelopes from box R to box L. Two of those envelopes contain prize slips and 10 are empty.\n\nAfter the move, the librarian draws one envelope from each box. Every envelope in a given box is equally likely to be drawn from that box.",
+    "choices": [
+      "Box R by 1.6 percentage points.",
+      "Box L by 12.8 percentage points.",
+      "Box L by 3.1 percentage points.",
+      "Box R by 11.3 percentage points."
+    ]
+  },
+  {
+    "label": "Q002",
+    "prompt": "From which pouch is a star tile more likely, and by how many percentage points? Round the difference to the nearest tenth of a percentage point.",
+    "format": "choice",
+    "passage": "At an art fair, pouch A holds 30 tiles, 16 with stars. Pouch B holds 47 tiles, 22 with stars. A volunteer adds 2 star tiles and 3 plain tiles to pouch A, then adds 7 star tiles and 5 plain tiles to pouch B.\n\nAfter the additions, the volunteer draws one tile from each pouch. Every tile in a given pouch is equally likely to be drawn from that pouch.",
+    "choices": [
+      "Pouch B by 10.3 percentage points.",
+      "Pouch A by 2.3 percentage points.",
+      "Pouch B by 1.7 percentage points.",
+      "Pouch A by 10.8 percentage points."
+    ]
+  }
+]

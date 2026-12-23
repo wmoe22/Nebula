@@ -1,0 +1,235 @@
+{
+  "version": 1,
+  "subject": "languageArts",
+  "placement": "practice",
+  "status": "draft",
+  "readingPoolPercent": {
+    "literary": 25,
+    "informational": 75
+  },
+  "informationalContexts": [
+    "science",
+    "social studies",
+    "workplace"
+  ],
+  "profiles": {
+    "fiction": {
+      "pool": "literary",
+      "sourceWords": [
+        400,
+        900
+      ],
+      "responses": [
+        6,
+        8
+      ],
+      "skills": [
+        "reading-evidence"
+      ],
+      "operations": [
+        "theme",
+        "supporting detail",
+        "inference",
+        "sequence",
+        "character motivation",
+        "character development",
+        "viewpoint",
+        "tone",
+        "figurative meaning",
+        "vocabulary in context"
+      ],
+      "formats": [
+        "choice",
+        "drag-drop"
+      ],
+      "minimumDistinctOperations": 3
+    },
+    "informational": {
+      "pool": "informational",
+      "sourceWords": [
+        400,
+        900
+      ],
+      "responses": [
+        6,
+        8
+      ],
+      "skills": [
+        "reading-evidence"
+      ],
+      "operations": [
+        "central idea",
+        "supporting detail",
+        "inference",
+        "summary",
+        "structure",
+        "paragraph function",
+        "cause and effect",
+        "sequence",
+        "author purpose",
+        "vocabulary in context"
+      ],
+      "formats": [
+        "choice",
+        "drag-drop"
+      ],
+      "minimumDistinctOperations": 3
+    },
+    "argument": {
+      "pool": "informational",
+      "sourceWords": [
+        400,
+        900
+      ],
+      "responses": [
+        6,
+        8
+      ],
+      "skills": [
+        "reading-evidence",
+        "compare-arguments"
+      ],
+      "operations": [
+        "claim",
+        "supporting evidence",
+        "relevance",
+        "sufficiency",
+        "assumption",
+        "flawed reasoning",
+        "supported conclusion",
+        "counterargument"
+      ],
+      "formats": [
+        "choice",
+        "drag-drop"
+      ],
+      "minimumDistinctOperations": 3
+    },
+    "text-with-graphic": {
+      "pool": "informational",
+      "sourceWords": [
+        400,
+        900
+      ],
+      "responses": [
+        6,
+        8
+      ],
+      "skills": [
+        "reading-evidence",
+        "compare-arguments"
+      ],
+      "operations": [
+        "integrate text and graphic",
+        "supporting evidence",
+        "central idea",
+        "qualify a claim",
+        "cause and effect",
+        "inference",
+        "graphic function"
+      ],
+      "formats": [
+        "choice",
+        "drag-drop",
+        "select-area"
+      ],
+      "minimumDistinctOperations": 3
+    },
+    "paired": {
+      "pool": "informational",
+      "sourceWords": [
+        400,
+        900
+      ],
+      "responses": [
+        6,
+        8
+      ],
+      "skills": [
+        "reading-evidence",
+        "compare-arguments"
+      ],
+      "operations": [
+        "compare claims",
+        "agreement",
+        "disagreement",
+        "evaluate support",
+        "counterargument",
+        "competing interpretations",
+        "synthesis",
+        "assumption"
+      ],
+      "formats": [
+        "choice",
+        "drag-drop"
+      ],
+      "minimumDistinctOperations": 3
+    },
+    "editing": {
+      "pool": null,
+      "sourceWords": [
+        350,
+        450
+      ],
+      "responses": [
+        4,
+        8
+      ],
+      "skills": [
+        "grammar-and-usage",
+        "editing-and-revision"
+      ],
+      "operations": [
+        "agreement",
+        "pronoun reference",
+        "verb tense",
+        "fragment",
+        "run-on",
+        "punctuation",
+        "capitalization",
+        "modifier",
+        "parallelism",
+        "usage",
+        "conciseness",
+        "transition",
+        "sentence placement",
+        "organization",
+        "register",
+        "sentence combination"
+      ],
+      "formats": [
+        "dropdown",
+        "choice",
+        "drag-drop"
+      ],
+      "minimumDistinctOperations": 3
+    },
+    "extended-response": {
+      "pool": null,
+      "sourceWords": [
+        550,
+        650
+      ],
+      "responses": [
+        1,
+        1
+      ],
+      "skills": [
+        "extended-response"
+      ],
+      "operations": [
+        "evaluate competing arguments"
+      ],
+      "formats": [
+        "essay"
+      ],
+      "minimumDistinctOperations": 1,
+      "expectedSeconds": 2700,
+      "traitMaxima": [
+        2,
+        2,
+        2
+      ]
+    }
+  }
+}

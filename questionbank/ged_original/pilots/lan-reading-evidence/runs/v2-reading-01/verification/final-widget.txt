@@ -1,0 +1,8 @@
+00:00 +0: loading /home/wmoe/Programming/Work/testtake/mobile/test/ged_science_pilot_test.dart
+00:00 +0: ged.languagearts.v2-reading-01-market-crates at 320 logical pixels
+00:01 +1: ged.languagearts.v2-reading-01-dark-path-log at 320 logical pixels
+00:02 +2: ged.languagearts.v2-reading-01-pool-class-schedule at 320 logical pixels
+00:02 +3: ged.languagearts.v2-reading-01-station-bench at 320 logical pixels
+00:03 +4: ged.languagearts.v2-reading-01-tool-library-first-visit at 320 logical pixels
+00:03 +5: ged.languagearts.v2-reading-01-print-room-proofs at 320 logical pixels
+00:04 +6: All tests passed!

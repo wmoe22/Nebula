@@ -1,0 +1,19 @@
+{
+  "started_at": "2026-12-11T08:58:47Z",
+  "completed_at": "2026-12-11T08:59:39Z",
+  "reviewed_at": "2026-12-11T08:59:39Z",
+  "verdicts": [
+    {
+      "slot": "XR1",
+      "verdict": "pass",
+      "critical": false,
+      "reason": "Two defensible positions, specific evidence and trial limitations for both; the model addresses navigation, staffing, organization and clarity. Initial rubric navigation is an app issue."
+    },
+    {
+      "slot": "XR2",
+      "verdict": "pass",
+      "critical": false,
+      "reason": "Two defensible recommendations; the model fairly weighs first-time uptake, revenue, distinct baselines, the counterargument and the proposed deadline. Initial rubric navigation is an app issue."
+    }
+  ]
+}

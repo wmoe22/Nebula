@@ -1,0 +1,68 @@
+[
+  {
+    "label": "Q001",
+    "prompt": "Which statement is supported for the towns and years shown?",
+    "format": "choice",
+    "passage": "Canal district access counts, 2023 and 2024 (fictional instructional data)\nPercentage of households in each town within 1 kilometer of a public canal crossing\n\nWillow: 50% in 2023; 60% in 2024\nReed: 50% in 2023; 45% in 2024\nAlder: 40% in 2023; 40% in 2024",
+    "choices": [
+      "Willow was the only town where the share living within 1 kilometer of a crossing increased.",
+      "Willow had a higher share living within 1 kilometer of a crossing than either other town in both years.",
+      "Reed had the fewest households within 1 kilometer of a crossing in 2024.",
+      "Willow will have a larger share living within 1 kilometer of a crossing in 2025 than it did in 2024."
+    ]
+  },
+  {
+    "label": "Q002",
+    "prompt": "How many homes did the town connect to its water system in 1913? Enter the number only.",
+    "format": "short",
+    "passage": "Rook’s End waterworks register (fictional instructional data)\nNewly connected homes by year\n\n1911: 31 homes\n1912: 39 homes\n1913: 48 homes\n1914: 43 homes",
+    "choices": []
+  },
+  {
+    "label": "Q003",
+    "prompt": "By how many percentage points did the share who walked to work increase from spring to autumn? Enter the number only.",
+    "format": "short",
+    "passage": "Shore Ward commute surveys, 2025 (fictional instructional data)\nCounts of surveyed employed adults and those who walked to work\n\nSpring: 400 surveyed; 80 walked\nAutumn: 420 surveyed; 105 walked",
+    "choices": []
+  },
+  {
+    "label": "Q004",
+    "prompt": "Which conclusion best evaluates the newsletter’s claim using the data?",
+    "format": "choice",
+    "passage": "Rindle City emergency-alert enrollment at the end of 2025 (fictional instructional data)\n\nAlder Ward: 360 households enrolled out of 600 eligible\nCreek Ward: 260 households enrolled out of 500 eligible\nBridge Ward: 180 households enrolled out of 240 eligible\n\nA city newsletter claims that Alder had both the most households enrolled and the highest share of eligible households enrolled.",
+    "choices": [
+      "Both parts are correct because Alder recorded the most enrollments and had the largest number of eligible households.",
+      "Only the first part is correct. Alder had the most enrollments, while Bridge had the highest enrollment rate at 75%.",
+      "Both parts are wrong because Bridge had the highest enrollment rate, so it must also have had the most households enrolled.",
+      "Only the first part is correct. Alder accounted for 45% of all enrollments across the three wards, which is its enrollment rate."
+    ]
+  },
+  {
+    "label": "Q005",
+    "prompt": "How many street trees did the city plant in the South ward in 2024?",
+    "format": "choice",
+    "passage": "Bramblewick street-tree register, 2024 (fictional instructional data). The chart counts new street trees planted by the city in each ward.",
+    "choices": [
+      "12 trees",
+      "24 trees",
+      "18 trees",
+      "30 trees"
+    ],
+    "figure": {
+      "file": "Q005.png",
+      "description": "Bar chart titled Street trees planted, 2024. The horizontal axis lists four city wards. The vertical axis is the number of trees planted, from 0 to 36 in steps of 6 trees. North has 18 trees, East has 30, South has 24, and West has 12."
+    }
+  },
+  {
+    "label": "Q006",
+    "prompt": "How did the gap in occupied stalls between the markets change from May to July?",
+    "format": "choice",
+    "passage": "Stalls occupied on the first Saturday of each month, 2025 (fictional instructional data)\n\nMay — Cedar Market: 18 stalls; Moss Market: 34 stalls\nJune — Cedar Market: 23 stalls; Moss Market: 30 stalls\nJuly — Cedar Market: 28 stalls; Moss Market: 27 stalls",
+    "choices": [
+      "It narrowed from 16 stalls to 10 stalls, with Cedar Market moving ahead.",
+      "It narrowed from 7 stalls to 1 stall, with Cedar Market moving ahead.",
+      "It narrowed from 16 stalls to 1 stall, with Moss Market still ahead.",
+      "It narrowed from 16 stalls to 1 stall, with Cedar Market moving ahead."
+    ]
+  }
+]

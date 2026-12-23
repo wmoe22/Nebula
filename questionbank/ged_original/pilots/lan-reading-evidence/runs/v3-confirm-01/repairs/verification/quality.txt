@@ -1,0 +1,3 @@
+ged.languagearts.v3-confirm-01.re6a	72	revise
+ged.languagearts.v3-confirm-01.re6b	78	human check
+{'revise': 1, 'human check': 1}

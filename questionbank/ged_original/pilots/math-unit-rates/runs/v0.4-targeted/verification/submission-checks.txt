@@ -1,0 +1,6 @@
+C1 ged.math.ur04.c1: slot metadata, fresh IDs and applicable stimulus markup checked
+C2 ged.math.ur04.c2: slot metadata, fresh IDs and applicable stimulus markup checked
+P1 ged.math.ur04.p1: slot metadata, fresh IDs and applicable stimulus markup checked
+P2 ged.math.ur04.p2: slot metadata, fresh IDs and applicable stimulus markup checked
+I1 ged.math.ur04.i1: slot metadata, fresh IDs and applicable stimulus markup checked
+I2 ged.math.ur04.i2: slot metadata, fresh IDs and applicable stimulus markup checked

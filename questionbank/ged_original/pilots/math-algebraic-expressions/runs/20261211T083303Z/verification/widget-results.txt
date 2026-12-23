@@ -1,0 +1,22 @@
+00:00 +0: loading /tmp/ged-percent-flutter.Dsv1tX/test/ged_pilot_phone_test.dart
+00:00 +0: AE1 at 320 logical pixels
+AE1 production practice path passed (choice)
+00:01 +1: AE2 at 320 logical pixels
+AE2 scoring "27" → correct
+AE2 scoring "27.0" → correct
+AE2 scoring "+27" → correct
+AE2 scoring "28" → incorrect
+AE2 production practice path passed (short)
+00:02 +2: AE3 at 320 logical pixels
+AE3 production practice path passed (choice)
+00:02 +3: AE4 at 320 logical pixels
+AE4 scoring "-22" → correct
+AE4 scoring "−22" → correct
+AE4 scoring "-22.0" → correct
+AE4 scoring "-21" → incorrect
+AE4 production practice path passed (short)
+00:03 +4: AE5 at 320 logical pixels
+AE5 production practice path passed (choice)
+00:03 +5: AE6 at 320 logical pixels
+AE6 production practice path passed (choice)
+00:04 +6: All tests passed!

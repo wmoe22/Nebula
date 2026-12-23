@@ -1,0 +1,6 @@
+Subject | Runs | Editorial passes | Repairs | Repairs rated easier
+math | 7 | 38 | 4 | 3
+sci | 4 | 19 | 5 | 5
+lan | 5 | 22 | 4 | 4
+social | 4 | 19 | 5 | 4
+Total | 20 | 98 | 18 | 16

@@ -271,6 +271,34 @@ class ProgressSyncResponse(BaseModel):
     synced_days: int
 
 
+class RestoredLessonResult(LessonResultSyncItem):
+    xp: int
+
+
+class RestoredQuestionAttempt(BaseModel):
+    id: SyncClientId
+    question_id: UUID
+    skill: SkillType
+    correct: bool
+    attempted_at: datetime
+    next_review_at: datetime | None
+    review_stage: int
+
+
+class RestoredDailyActivity(BaseModel):
+    activity_date: date
+    xp: int
+    minutes: int
+
+
+class ProgressRestoreResponse(BaseModel):
+    exam_date: date | None
+    daily_goal: Literal[5, 10, 15, 20, 30] | None
+    lesson_results: list[RestoredLessonResult]
+    question_attempts: list[RestoredQuestionAttempt]
+    daily_activity: list[RestoredDailyActivity]
+
+
 ReportReason = Literal["wrong_answer", "unclear_burmese", "audio_issue", "typo", "other"]
 
 

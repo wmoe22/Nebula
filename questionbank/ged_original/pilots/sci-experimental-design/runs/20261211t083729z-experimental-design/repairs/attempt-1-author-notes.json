@@ -1,0 +1,26 @@
+{
+  "slot": "ED5",
+  "attempt": 1,
+  "author": "Codex GPT-6.2 Sol author (experimental-design pilot)",
+  "model": "GPT-6.2 Sol",
+  "settings": {
+    "modelSelection": "explicit dispatch override",
+    "reasoningEffort": "medium"
+  },
+  "startedUtc": "2026-12-11T08:42:10Z",
+  "submittedUtc": "2026-12-11T08:42:55Z",
+  "cost": null,
+  "repairCause": "The original names sliding speed as its weakness and has just one choice mentioning pace control. The revised procedure requires inferring that path assignment changes the source-to-meter distance.",
+  "provenance": "Original fictional classroom scenario and method. The revision uses the original draft and first-pass editorial finding. It presents no observed measurements or media.",
+  "variables": {
+    "manipulated": "Presence of felt pads",
+    "measured": "Sound level when the chair passes the path midpoint",
+    "controlled": "Same chair, tile floor, steady pace, meter and measurement position relative to the path in the keyed revision",
+    "confoundedInDraftMethod": "Distance between chair and meter is linked to pad condition."
+  },
+  "distractors": {
+    "A": "Order randomization can reduce order effects, but path-to-meter distance remains linked to pad condition.",
+    "B": "More trials can improve precision but leave the systematic distance difference.",
+    "D": "Background measurement can address ambient noise but does not fix source-to-meter distance."
+  }
+}

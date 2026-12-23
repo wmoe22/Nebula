@@ -1,0 +1,68 @@
+[
+  {
+    "label": "Q001",
+    "prompt": "The day after a morning meeting, Tessa described what the supervisor had promised at the meeting. At the time of the promise, the results were still being checked.\n\nWhich verb form correctly completes Tessa’s report?\n\nHe said that the lab [blank] the results by the end of that day.",
+    "format": "choice",
+    "choices": [
+      "had sent",
+      "has sent",
+      "sends",
+      "would send"
+    ]
+  },
+  {
+    "label": "Q002",
+    "prompt": "A workshop supervisor wrote the following note about the start of a shift.\n\nThe supply truck was delayed, the crew sorted the tools already on site.\n\nWhich revision fixes the sentence boundary and keeps the meaning of the note?",
+    "format": "choice",
+    "choices": [
+      "The supply truck was delayed because the crew sorted the tools already on site.",
+      "The supply truck was delayed the crew sorted the tools already on site.",
+      "The supply truck was delayed. The crew sorted the tools already on site.",
+      "Although the supply truck was delayed and the crew sorted the tools already on site."
+    ]
+  },
+  {
+    "label": "Q003",
+    "prompt": "The park office’s radio takes AA batteries, and its wall clock takes AAA batteries. In the supply guide, both devices are named in one sentence. Choose the word that pairs each device with its correct battery type.\n\nThe radio and wall clock use AA and AAA batteries, [blank].",
+    "format": "dropdown",
+    "choices": [
+      "interchangeably",
+      "respectively",
+      "alternately",
+      "simultaneously"
+    ]
+  },
+  {
+    "label": "Q004",
+    "prompt": "A supervisor is writing a question in a team message. Choose the punctuation mark that completes the sentence.\n\nCan we move the supply delivery to Tuesday[blank]",
+    "format": "dropdown",
+    "choices": [
+      "?",
+      ".",
+      ",",
+      ":"
+    ]
+  },
+  {
+    "label": "Q005",
+    "prompt": "A dock report must make this sequence clear. The driver unloaded the crates first. Faisal then counted them. Lea compared his count with the delivery log before asking the driver to sign.\n\nDraft: After unloading the crates, Faisal counted them while Lea checked his total against the delivery log and asked the driver to sign.\n\nWhich revision assigns each action to the right person and keeps that sequence?",
+    "format": "choice",
+    "choices": [
+      "After unloading the crates, Faisal counted them. Lea checked his total against the delivery log before she asked the driver to sign.",
+      "After the driver unloaded the crates, Faisal counted them. Lea checked his total against the delivery log before she asked the driver to sign.",
+      "After the driver unloaded the crates, Faisal counted them. Before checking his total against the delivery log, Lea asked the driver to sign.",
+      "While the driver unloaded the crates, Faisal counted them. Lea checked his total against the delivery log before she asked the driver to sign."
+    ]
+  },
+  {
+    "label": "Q006",
+    "prompt": "A print shop is updating its closing checklist. Which verb form correctly completes the sentence?\n\nThe two print technicians [blank] the paper trays after each shift.",
+    "format": "choice",
+    "choices": [
+      "checks",
+      "checking",
+      "check",
+      "to check"
+    ]
+  }
+]

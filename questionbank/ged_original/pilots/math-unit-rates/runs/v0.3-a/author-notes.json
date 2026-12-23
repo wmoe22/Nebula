@@ -1,0 +1,106 @@
+[
+  {
+    "slot": "C1",
+    "itemId": "ged.math.ur03a.c1",
+    "provenance": "Original situation and numbers written for the assigned meteor shower context.",
+    "distractors": {
+      "0.5 meteors per hour": "Reverse the quantities: 4 hours ÷ 8 meteors = 0.5 hours per meteor. Report that value as meteors per hour.",
+      "4.0 meteors per hour": "Subtract the 4 hours from the count of 8 meteors: 8 − 4 = 4.",
+      "32.0 meteors per hour": "Multiply the 8 meteors by the 4 hours: 8 × 4 = 32."
+    }
+  },
+  {
+    "slot": "C2",
+    "itemId": "ged.math.ur03a.c2",
+    "provenance": "Original situation and numbers written for the assigned café dishwasher context.",
+    "distractors": {}
+  },
+  {
+    "slot": "C3",
+    "itemId": "ged.math.ur03a.c3",
+    "provenance": "Original fabric lengths and prices organized in an original three-row table.",
+    "distractors": {
+      "$8.00 per yard": "Read the denim row instead of the linen row and calculate $64 ÷ 8 = $8.00.",
+      "$8.50 per yard": "Pool all three rows: ($90 + $64 + $101) ÷ (12 + 8 + 10) = $255 ÷ 30 = $8.50.",
+      "$30.00 per yard": "Use the three listed bolts as the denominator rather than the linen length: $90 ÷ 3 = $30.00."
+    }
+  },
+  {
+    "slot": "C4",
+    "itemId": "ged.math.ur03a.c4",
+    "provenance": "Original situation and numbers written for the assigned community survey callback context.",
+    "distractors": {}
+  },
+  {
+    "slot": "P1",
+    "itemId": "ged.math.ur03a.p1",
+    "provenance": "Original situation and numbers written for the assigned arena ticket-scanning context.",
+    "distractors": {
+      "Gate A, 12 tickets per minute": "Select Gate A because 72 tickets exceeds 65, then compute 72 ÷ 6 = 12 for the gate already selected.",
+      "Gate B, 1 ticket per minute": "Find both rates and select Gate B, then report the size of the lead, 65 ÷ 5 − 72 ÷ 6 = 1, as Gate B’s rate.",
+      "Gate A, 66 tickets per minute": "Subtract time from ticket count: 72 − 6 = 66 for Gate A and 65 − 5 = 60 for Gate B. Choose the larger result."
+    }
+  },
+  {
+    "slot": "P2",
+    "itemId": "ged.math.ur03a.p2",
+    "provenance": "Original situation and numbers written for the assigned map plotter ink context.",
+    "distractors": {
+      "Plotter B, 0.95 milliliters per copy": "Compare the amounts 0.95 milliliters and 4 milliliters directly and select the smaller amount, ignoring that 4 milliliters covers 5 copies.",
+      "Plotter A, 0.15 milliliters per copy": "Identify Plotter A as the lower rate, then report the savings 0.95 − (4 ÷ 5) = 0.15 as that plotter’s rate.",
+      "Plotter B, 1.05 milliliters per copy": "Compute copies per milliliter for both: 5 ÷ 4 = 1.25 and 1 ÷ 0.95 rounds to 1.05. Choose the smaller inverted rate and label it milliliters per copy."
+    }
+  },
+  {
+    "slot": "P3",
+    "itemId": "ged.math.ur03a.p3",
+    "provenance": "Original situation and numbers written for the assigned ferry fuel context.",
+    "distractors": {
+      "Ferry A, 16 liters per hour": "Compare 16 liters and 52 liters directly, treating Ferry A’s 15-minute quantity as an hourly quantity.",
+      "Ferry A, 4 liters per hour": "Find the four intervals in an hour and divide instead of multiplying: 16 ÷ 4 = 4. Compare this with 52.",
+      "Ferry B, 13 liters per hour": "Find four 15-minute intervals per hour. Convert Ferry A correctly to 64 liters per hour, but divide Ferry B’s 52 by 4 as well: 52 ÷ 4 = 13 liters per 15 minutes. Compare 13 with 64."
+    }
+  },
+  {
+    "slot": "P4",
+    "itemId": "ged.math.ur03a.p4",
+    "provenance": "Original whole-bar comparison and numeric values written for the assigned stage lighting power budget context.",
+    "distractors": {}
+  },
+  {
+    "slot": "I1",
+    "itemId": "ged.math.ur03a.i1",
+    "provenance": "Original situation and numbers written for the assigned audiobook royalty context.",
+    "distractors": {
+      "The narrator earns $1.25 for each hour of the audiobook.": "Use the 6-hour duration as the clue for the denominator and treat $1.25 as the royalty for one hour.",
+      "The narrator earns $1.25 for each download, including free samples.": "Drop the word ‘paid’ from the denominator and include the free samples mentioned in the prompt.",
+      "The narrator earns $1 for each 1.25 paid downloads.": "Reverse the roles of 1 paid download and $1.25 in royalties."
+    }
+  },
+  {
+    "slot": "I2",
+    "itemId": "ged.math.ur03a.i2",
+    "provenance": "Original proportional data and monochrome PNG plotted from the exact observations invented for this item.",
+    "distractors": {
+      "1.00 liter of meltwater per hour": "From hour 2 to hour 6 the line moves 2 horizontal grid intervals and 2 vertical grid intervals. Divide 2 ÷ 2 = 1 without applying the labeled axis scales.",
+      "2.25 liters of meltwater per hour": "Use the final volume of 9 liters instead of the change in volume, then divide by the 4-hour interval: 9 ÷ (6 − 2) = 2.25.",
+      "6.00 liters of meltwater per hour": "Report the change in volume, 9 − 3 = 6 liters, without dividing by the 4-hour interval."
+    }
+  },
+  {
+    "slot": "I3",
+    "itemId": "ged.math.ur03a.i3",
+    "provenance": "Original vine measurements organized in an original three-row table with a constant rate of change.",
+    "distractors": {}
+  },
+  {
+    "slot": "I4",
+    "itemId": "ged.math.ur03a.i4",
+    "provenance": "Original hoist measurements and monochrome PNG plotted from three invented observations. The implied starting margin is 60 kilograms, and the graph shows only the three observed loads.",
+    "distractors": {
+      "It decreases by 1.0 kilogram per crate.": "Divide the ending margin by the ending crate count: 24 kilograms ÷ 24 crates = 1. Use the downward pattern of the points to select ‘decreases.’",
+      "It increases by 1.5 kilograms per crate.": "Compute (54 − 42) ÷ (12 − 4) = 1.5 but read the positive result as an increase, even though the margin moves from 54 to 42 as crates are added.",
+      "It decreases by 12.0 kilograms per crate.": "Subtract the first two margins: 54 − 42 = 12. Report the decrease across 8 crates as the decrease per crate."
+    }
+  }
+]

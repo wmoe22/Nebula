@@ -1,0 +1,11 @@
+## What would a correct answer show?
+
+Before drafting, finish this sentence in your private notes. “A learner who gets this right can ___ because they used ___.” Keep the assigned operation. Direct retrieval and short calculations are valuable when they test a useful distinction.
+
+1. **Choose the evidence.** For a detail question, pick a fact that helps the reader follow an action, constraint or consequence. Keep the answer explicit if the assignment calls for retrieval. Give each sibling a distinct job. Keep context used by another question and check that no sibling supplies the answer.
+2. **Make the decision clear.** Read the stem aloud once. Cut repeated instructions and show an expression or diagram once. Keep necessary order, units, precision and response format. If the learner must reread the directions to identify the operation, rewrite them before submission.
+3. **Build the closest wrong answer first.** Name the specific partial understanding that would lead a learner to choose it. Keep irrelevant features parallel. If the task asks how a policy raises money for a given goal, hold the goal constant and vary what gets charged. If learners must infer both goal and mechanism, include a credible rival for each. Holding the goal constant would give away half that task.
+4. **Try the shortest route.** Cover the decisive evidence and its equivalents. With the choices fixed, discard options a learner can dismiss by phrasing, implausibility, units or common knowledge. Why would someone still choose the closest rival? Restore the evidence and name what settles it. If the learner can match one repeated phrase, explain what understanding that match actually shows. For an entry, try to obtain the value without that evidence. Accept any sound method that exercises the skill.
+5. **Check the claim again.** Try the item beside its siblings. If a reliable shortcut skips the assigned operation, redesign before submission. If the task is sound but the distinction is thin, improve the competing answer or choose a more useful detail. Preserve the source when only the question needs work.
+
+Keep one line per item in the existing private notes with the skill, shortest route, likely mistake and decisive evidence. Keep these notes out of learner and blind packets.

@@ -1,0 +1,181 @@
+[
+  {
+    "id": "ged.math.ur04.c1",
+    "subject": "math",
+    "skill": "unit-rates",
+    "variantGroup": "ur04-garden-tours",
+    "passageGroup": null,
+    "passage": null,
+    "figure": null,
+    "difficulty": "easy",
+    "format": "choice",
+    "expectedSeconds": 60,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "GPT-6.2 Sol (medium)",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "At a botanical garden, 96 visitors attended 8 guided tours in one day. What was the average number of visitors per tour?",
+    "choices": [
+      "8 visitors per tour",
+      "12 visitors per tour",
+      "88 visitors per tour",
+      "96 visitors per tour"
+    ],
+    "solution": {
+      "answer": "12 visitors per tour",
+      "explanation": "Divide 96 visitors by 8 tours. The quotient is 12 visitors per tour."
+    }
+  },
+  {
+    "id": "ged.math.ur04.c2",
+    "subject": "math",
+    "skill": "unit-rates",
+    "variantGroup": "ur04-beach-cleanup",
+    "passageGroup": "ur04-beach-cleanup-log",
+    "passage": "North zone: 42 pounds of litter collected. 8 bags filled.\nSouth zone: 57 pounds of litter collected. 12 bags filled.\nDune zone: 55 pounds of litter collected. 10 bags filled.",
+    "figure": null,
+    "difficulty": "medium",
+    "format": "short",
+    "expectedSeconds": 90,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "GPT-6.2 Sol (medium)",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "For the South zone, what was the average weight of litter per bag? Enter the number of pounds per bag as a decimal.",
+    "choices": [],
+    "solution": {
+      "answer": "4.75",
+      "accepted": [
+        "4.75",
+        "4.750",
+        "4.7500",
+        "4.75000"
+      ],
+      "explanation": "The South zone log shows 57 pounds of litter in 12 bags. Divide 57 pounds by 12 bags to get 4.75 pounds per bag."
+    }
+  },
+  {
+    "id": "ged.math.ur04.p1",
+    "subject": "math",
+    "skill": "unit-rates",
+    "variantGroup": "ur04-postal-sorting",
+    "passageGroup": null,
+    "passage": null,
+    "figure": null,
+    "difficulty": "easy",
+    "format": "choice",
+    "expectedSeconds": 60,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "GPT-6.2 Sol (medium)",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "A postal worker sorted 132 letters for Route Oak in 12 minutes and 104 letters for Route Pine in 8 minutes. Which route’s letters were sorted at the faster average rate?",
+    "choices": [
+      "Route Oak at 11 letters per minute",
+      "Route Oak at 132 letters per minute",
+      "Route Pine at 13 letters per minute",
+      "Route Pine at 8 letters per minute"
+    ],
+    "solution": {
+      "answer": "Route Pine at 13 letters per minute",
+      "explanation": "Divide the number of letters by the time in minutes for each route. For Route Oak, 132 letters divided by 12 minutes is 11 letters per minute. For Route Pine, 104 letters divided by 8 minutes is 13 letters per minute. Route Pine was faster because 13 is greater than 11."
+    }
+  },
+  {
+    "id": "ged.math.ur04.p2",
+    "subject": "math",
+    "skill": "unit-rates",
+    "variantGroup": "ur04-soil-hopper",
+    "passageGroup": null,
+    "passage": null,
+    "figure": null,
+    "difficulty": "medium",
+    "format": "choice",
+    "expectedSeconds": 90,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "GPT-6.2 Sol (medium)",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "A soil hopper released 3,600 grams of soil in 12 minutes during Trial 1. It released 6.4 kilograms of soil in 16 minutes during Trial 2. Use 1 kilogram = 1,000 grams. Which trial released soil at the faster average rate, in kilograms per minute?",
+    "choices": [
+      "Trial 1 at 300 kilograms per minute",
+      "Trial 1 at 0.3 kilograms per minute",
+      "Trial 2 at 6.4 kilograms per minute",
+      "Trial 2 at 0.4 kilograms per minute"
+    ],
+    "solution": {
+      "answer": "Trial 2 at 0.4 kilograms per minute",
+      "explanation": "For Trial 1, multiply 3,600 grams by 1 kilogram / 1,000 grams. The grams cancel, leaving 3.6 kilograms. Divide 3.6 kilograms by 12 minutes to get 0.3 kilograms per minute. For Trial 2, divide 6.4 kilograms by 16 minutes to get 0.4 kilograms per minute. Trial 2 was faster because 0.4 is greater than 0.3."
+    }
+  },
+  {
+    "id": "ged.math.ur04.i1",
+    "subject": "math",
+    "skill": "unit-rates",
+    "variantGroup": "ur04-library-repair",
+    "passageGroup": "ur04-library-repair-log",
+    "passage": "After 2 hours, 74 books still need repair.\nAfter 5 hours, 56 books still need repair.\nAfter 9 hours, 32 books still need repair.",
+    "figure": null,
+    "difficulty": "medium",
+    "format": "short",
+    "expectedSeconds": 90,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "GPT-6.2 Sol (medium)",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "At this rate, how many fewer books need repair for each additional hour? Enter a positive number in books per hour.",
+    "choices": [],
+    "solution": {
+      "answer": "6",
+      "accepted": [
+        "6",
+        "6.0",
+        "6.00",
+        "6.000"
+      ],
+      "explanation": "From hour 2 to hour 5, the number of books still needing repair dropped by 74 − 56 = 18 books over 5 − 2 = 3 hours. Divide 18 books by 3 hours to get 6 books per hour. That means 6 fewer books need repair for each additional hour."
+    }
+  },
+  {
+    "id": "ged.math.ur04.i2",
+    "subject": "math",
+    "skill": "unit-rates",
+    "variantGroup": "ur04-parking-occupancy",
+    "passageGroup": "ur04-parking-occupancy-graph",
+    "passage": null,
+    "figure": {
+      "file": "parking-garage-occupancy.png",
+      "description": "Graph with Minutes after opening on the horizontal axis and Number of parked cars on the vertical axis. The plotted observations, connected from left to right, are 10 minutes and 30 parked cars, 30 minutes and 70 parked cars, and 60 minutes and 130 parked cars. The horizontal tick interval is 10 minutes and the vertical tick interval is 10 cars."
+    },
+    "difficulty": "hard",
+    "format": "choice",
+    "expectedSeconds": 120,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "GPT-6.2 Sol (medium)",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "The graph shows how many cars were parked in a garage after it opened. Which statement describes the change in the number of parked cars for each additional minute during the period shown?",
+    "choices": [
+      "The number of parked cars increases by 2 cars per minute.",
+      "The number of parked cars increases by 1 car per minute.",
+      "The number of parked cars increases by 3 cars per minute.",
+      "The number of parked cars decreases by 2 cars per minute."
+    ],
+    "solution": {
+      "answer": "The number of parked cars increases by 2 cars per minute.",
+      "explanation": "From 10 minutes to 30 minutes after opening, the number of parked cars changed by 70 − 30 = 40 cars over 30 − 10 = 20 minutes. Divide the increase of 40 cars by 20 minutes to get an increase of 2 parked cars per minute."
+    }
+  }
+]

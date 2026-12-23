@@ -1,0 +1,104 @@
+[
+  {
+    "slot": "SA1",
+    "format": "choice",
+    "passage": "Marrowick Transit Office · Market shuttle notice · October 8, 1974 (fictional)\n\nStarting Monday, the market shuttle will stop beside the post office while Market Square is being resurfaced. Please use the temporary stop until the square reopens. The shuttle will keep its usual schedule.",
+    "prompt": "What is the main purpose of the notice?",
+    "choices": [
+      "To explain why the shuttle schedule is changing",
+      "To tell passengers where to board during the work",
+      "To invite residents to comment on the resurfacing",
+      "To encourage passengers to use the post office"
+    ],
+    "tools": {
+      "calculator": false,
+      "formulaSheet": false,
+      "scratchPaper": true
+    }
+  },
+  {
+    "slot": "SA2",
+    "format": "choice",
+    "passage": "Elm Reach Produce Exchange · Shipping clerk’s daily ledger · August 19, 1931 (fictional)\n\nThe delivery truck arrived just after dawn. I wrote the weight of each crate in the ledger. Before the driver left, I checked the crate weights against the amounts the farms had billed. I filed the signed receipt with the day’s mail.",
+    "prompt": "Which detail best supports the inference that the clerk used the delivery to verify what the exchange owed?",
+    "choices": [
+      "The truck arrived just after dawn.",
+      "The clerk wrote each crate’s weight in the ledger.",
+      "The clerk filed the signed receipt with the mail.",
+      "The clerk compared crate weights with the farms’ bills."
+    ],
+    "tools": {
+      "calculator": false,
+      "formulaSheet": false,
+      "scratchPaper": true
+    }
+  },
+  {
+    "slot": "SA3",
+    "format": "choice",
+    "passage": "The Oakmarsh Weekly · Newspaper editorial · June 2, 1916 (fictional)\n\nThe new footbridge would save mill workers a long walk. Yet the plan calls for a toll at each crossing, paid even by those who cross twice a day. The council maintains roads with public funds, and no one pays to bring a wagon into town. Surely it can find a way for pedestrians to cross this river on the same terms.",
+    "prompt": "Which statement best describes the editorial writer’s position on the footbridge proposal?",
+    "choices": [
+      "The writer favors a bridge that pedestrians can cross without a toll.",
+      "The writer prefers that the council improve roads before building a bridge.",
+      "The writer accepts a toll because the bridge will shorten workers’ trips.",
+      "The writer wants the council to exempt mill workers from the toll and charge other pedestrians."
+    ],
+    "tools": {
+      "calculator": false,
+      "formulaSheet": false,
+      "scratchPaper": true
+    }
+  },
+  {
+    "slot": "SA4",
+    "format": "choice",
+    "passage": "Garnett Street Library · Board meeting minutes · May 28, 1937 (fictional)\n\nDuring a trial last month, the library kept its reading room open on Tuesday evenings. Fewer books were checked out on Tuesday evenings than on Saturday mornings. Most people who signed in on Tuesday evenings had no daytime entries in the previous three months’ sign-in records. The board approved another month of evening hours.",
+    "prompt": "Which detail best supports the inference that the trial reached people who had not been using the reading room during regular hours?",
+    "choices": [
+      "The room opened on Tuesday evenings during the trial.",
+      "Fewer books were checked out on Tuesday evenings than on Saturday mornings.",
+      "Most Tuesday evening visitors had no daytime sign-ins in the previous three months.",
+      "The board approved another month of evening hours."
+    ],
+    "tools": {
+      "calculator": false,
+      "formulaSheet": false,
+      "scratchPaper": true
+    }
+  },
+  {
+    "slot": "SA5",
+    "format": "choice",
+    "passage": "Bell Orchard Rail Depot · Manager’s report to the depot owners · June 3, 1912 (fictional)\n\nA new goods platform is scheduled to open July 1. Wagons now line up at the passenger entrance because that is the only unloading point. The extra platform should let wagons unload without blocking the entrance.",
+    "prompt": "Which claim can a historian support with this report, given who wrote it and when?",
+    "choices": [
+      "Wagon drivers expected they would have shorter waits when the new platform opened.",
+      "The manager expected that wagons could unload without blocking the passenger entrance.",
+      "The manager confirmed that the new platform kept the entrance clear once it opened.",
+      "The owners chose to build the platform because wagons were delaying passenger trains."
+    ],
+    "tools": {
+      "calculator": false,
+      "formulaSheet": false,
+      "scratchPaper": true
+    }
+  },
+  {
+    "slot": "SA6",
+    "format": "choice",
+    "passage": "Source A · Cannery worker Ida Venn’s letter to her sister · March 7, 1912 (fictional)\nA new rule took effect March 1. Foremen are to write down when we begin setting up. In packing this week, I signed in before I stacked the trays. When I filled in over in labeling, the foreman waited until we had set out the jars.\n\nSource B · Cannery inspector’s report to the owners · June 18, 1912 (fictional)\nI visited all four departments this month. Every foreman, including those in packing and labeling, now records each worker’s start time before setup.",
+    "prompt": "A historian wants to know whether packing and labeling followed the same timekeeping practice in the first week of March. Which source is more useful, and why?",
+    "choices": [
+      "Source A, because the rule’s start date establishes when both departments began to follow it.",
+      "Source B, because visiting all four departments gives a wider view of the cannery.",
+      "Source B, because the consistency the inspector observed shows how the rule was applied in its first week.",
+      "Source A, because the worker describes what happened in both departments during that week."
+    ],
+    "tools": {
+      "calculator": false,
+      "formulaSheet": false,
+      "scratchPaper": true
+    }
+  }
+]

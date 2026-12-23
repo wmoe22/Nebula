@@ -5,27 +5,49 @@ import '../theme/app_theme.dart';
 import 'app_logo.dart';
 import 'ios_feedback.dart';
 
+class AccentIcon extends StatelessWidget {
+  const AccentIcon(this.icon, {super.key, required this.color, this.size = 36});
+  final IconData icon;
+  final Color color;
+  final double size;
+
+  @override
+  Widget build(BuildContext context) {
+    final dark = Theme.of(context).brightness == Brightness.dark;
+    return Container(
+      width: size,
+      height: size,
+      decoration: BoxDecoration(
+        color: color.withValues(alpha: dark ? 0.16 : 0.11),
+        borderRadius: BorderRadius.circular(size * 0.29),
+      ),
+      child: Icon(icon, size: size * 0.56, color: color),
+    );
+  }
+}
+
 class SurfaceCard extends StatelessWidget {
   const SurfaceCard({
     super.key,
     required this.child,
     this.padding = const EdgeInsets.all(20),
+    this.featured = false,
   });
 
   final Widget child;
   final EdgeInsetsGeometry padding;
+  final bool featured;
 
   @override
   Widget build(BuildContext context) {
-    final colors = AppColors.of(context);
-    return Container(
-      decoration: BoxDecoration(
-        color: colors.surfaceLow,
-        borderRadius: BorderRadius.circular(AppRadius.md),
-        border: Border.all(color: colors.border, width: 0.5),
+    return DecoratedBox(
+      decoration: NebulaTheme.card(context, featured: featured),
+      child: Material(
+        type: MaterialType.transparency,
+        borderRadius: BorderRadius.circular(AppRadius.card),
+        clipBehavior: Clip.antiAlias,
+        child: Padding(padding: padding, child: child),
       ),
-      clipBehavior: Clip.antiAlias,
-      child: Padding(padding: padding, child: child),
     );
   }
 }
@@ -44,7 +66,7 @@ class IosGroupedSection extends StatelessWidget {
       children: [
         if (header != null) ...[
           Padding(
-            padding: const EdgeInsets.only(left: 16, bottom: 10),
+            padding: const EdgeInsets.only(bottom: AppSpacing.md),
             child: Text(
               header!.toUpperCase(),
               style: AppTypeScale.footnote(
@@ -55,13 +77,8 @@ class IosGroupedSection extends StatelessWidget {
             ),
           ),
         ],
-        Container(
-          decoration: BoxDecoration(
-            color: AppColors.of(context).surfaceLow,
-            borderRadius: BorderRadius.circular(AppRadius.md),
-            border: Border.all(color: AppColors.of(context).border, width: 0.5),
-          ),
-          clipBehavior: Clip.antiAlias,
+        SurfaceCard(
+          padding: EdgeInsets.zero,
           child: Column(
             mainAxisSize: MainAxisSize.min,
             children: [
@@ -570,7 +587,7 @@ class IosStateView extends StatelessWidget {
 
     final iconColor = _kind == _IosStateKind.error
         ? colors.error
-        : colors.textMuted;
+        : NebulaTheme.accents(context).teal;
 
     return Center(
       child: Padding(
@@ -579,7 +596,7 @@ class IosStateView extends StatelessWidget {
           mainAxisSize: MainAxisSize.min,
           children: [
             if (icon != null) ...[
-              Icon(icon, size: 40, color: iconColor),
+              AccentIcon(icon!, size: 56, color: iconColor),
               const SizedBox(height: AppSpacing.md),
             ],
             if (title != null)

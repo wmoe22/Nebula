@@ -1,0 +1,180 @@
+[
+  {
+    "id": "ged.science.interpret-data-lamp-light-meter-readings",
+    "subject": "science",
+    "skill": "interpret-data",
+    "variantGroup": "interpret-data-lamp-light-meter-readings",
+    "passageGroup": "interpret-data-lamp-light-meter-readings",
+    "passage": "Students place a light meter at different distances from a lamp. The readings are in lux.\n\nDistance 15 cm: 840 lux.\nDistance 30 cm: 360 lux.\nDistance 45 cm: 160 lux.",
+    "figure": null,
+    "difficulty": "easy",
+    "format": "short",
+    "expectedSeconds": 60,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "Codex GPT-6.2 Sol author (interpret-data pilot)",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "What was the light meter reading, in lux, at 30 centimeters? Enter only the number.",
+    "choices": [],
+    "solution": {
+      "answer": "360",
+      "accepted": [
+        "360",
+        "360.0"
+      ],
+      "explanation": "The row labeled 30 cm gives a reading of 360 lux."
+    }
+  },
+  {
+    "id": "ged.science.interpret-data-dry-sample-mass",
+    "subject": "science",
+    "skill": "interpret-data",
+    "variantGroup": "interpret-data-dry-sample-mass",
+    "passageGroup": "interpret-data-dry-sample-mass",
+    "passage": null,
+    "figure": {
+      "file": "sample-bin-mass.png",
+      "description": "Bar chart titled Dry sample mass. The horizontal axis shows sample bins A, B, and C. The vertical axis shows mass in grams from 0 to 50, with labels every 10 grams. The sample from bin A has a mass of 30 grams. The sample from bin B has a mass of 45 grams. The sample from bin C has a mass of 20 grams."
+    },
+    "difficulty": "easy",
+    "format": "choice",
+    "expectedSeconds": 60,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "Codex GPT-6.2 Sol author (interpret-data pilot)",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "Students weighed one dry sample from each bin. Which measurement correctly reports the mass of the sample from bin B?",
+    "choices": [
+      "30 grams",
+      "45 grams",
+      "45 kilograms",
+      "50 grams"
+    ],
+    "solution": {
+      "explanation": "Find the bar above bin B. Its top is halfway between 40 and 50 on the mass axis, and the axis is in grams. The mass is 45 grams.",
+      "answer": "45 grams"
+    }
+  },
+  {
+    "id": "ged.science.interpret-data-two-tray-water-readings",
+    "subject": "science",
+    "skill": "interpret-data",
+    "variantGroup": "interpret-data-two-tray-water-readings",
+    "passageGroup": "interpret-data-two-tray-water-readings",
+    "passage": "A student monitors the mass of water in two shallow trays.\n\nMinute 5: Tray P has 26 g. Tray Q has 22 g.\nMinute 10: Tray P has 19 g. Tray Q has 19 g.\nMinute 15: Tray P has 12 g. Tray Q has 15 g.",
+    "figure": null,
+    "difficulty": "medium",
+    "format": "choice",
+    "expectedSeconds": 90,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "Codex GPT-6.2 Sol author (interpret-data pilot)",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "Which statement correctly compares the trays across all three readings?",
+    "choices": [
+      "Tray P had less water at minute 5, the same amount at minute 10, and more at minute 15.",
+      "Tray P had more water at minute 5, the same amount at minute 10, and the same amount at minute 15.",
+      "Tray P had more water at minute 5, more water at minute 10, and less at minute 15.",
+      "Tray P had more water at minute 5, the same amount at minute 10, and less at minute 15."
+    ],
+    "solution": {
+      "explanation": "At minute 5, Tray P has 26 g and Tray Q has 22 g. Both have 19 g at minute 10. At minute 15, Tray P has 12 g and Tray Q has 15 g, so Tray P now has less water.",
+      "answer": "Tray P had more water at minute 5, the same amount at minute 10, and less at minute 15."
+    }
+  },
+  {
+    "id": "ged.science.interpret-data-freezer-probe-recovery",
+    "subject": "science",
+    "skill": "interpret-data",
+    "variantGroup": "interpret-data-freezer-probe-recovery",
+    "passageGroup": "interpret-data-freezer-probe-recovery",
+    "passage": "A temperature probe records readings inside a freezer after the door closes.\n\nMinute 4: −2.46 °C.\nMinute 8: −4.57 °C.\nMinute 12: −6.12 °C.",
+    "figure": null,
+    "difficulty": "medium",
+    "format": "short",
+    "expectedSeconds": 90,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "Codex GPT-6.2 Sol author (interpret-data pilot)",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "How many degrees Celsius lower was the reading at minute 12 than at minute 4? Round to the nearest tenth. Enter only the number.",
+    "choices": [],
+    "solution": {
+      "answer": "3.7",
+      "accepted": [
+        "3.7",
+        "3.70"
+      ],
+      "explanation": "Compare the readings for minutes 4 and 12. Subtract the lower temperature from the higher: (−2.46) − (−6.12) = 3.66 °C. The temperature was 3.7 °C lower to the nearest tenth."
+    }
+  },
+  {
+    "id": "ged.science.interpret-data-courtyard-paving-temperature",
+    "subject": "science",
+    "skill": "interpret-data",
+    "variantGroup": "interpret-data-courtyard-paving-temperature",
+    "passageGroup": "interpret-data-courtyard-paving-temperature",
+    "passage": "On one afternoon, a class measures the temperature of two spots on the same courtyard walkway, one sunny and one shaded. Both spots are brick.\n\nNoon: Sunny spot 35 °C. Shaded spot 27 °C.\n2 p.m.: Sunny spot 39 °C. Shaded spot 29 °C.\n4 p.m.: Sunny spot 32 °C. Shaded spot 28 °C.",
+    "figure": null,
+    "difficulty": "medium",
+    "format": "choice",
+    "expectedSeconds": 90,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "Codex GPT-6.2 Sol author (interpret-data pilot)",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "Which conclusion is supported by the measurements?",
+    "choices": [
+      "The sunny spot was warmer at all three readings, with the largest measured difference at 2 p.m.",
+      "The sunny spot was warmer at all three readings, with the largest measured difference at noon.",
+      "The sunny spot was warmer at all three readings, so it will be warmer at the same times on other days.",
+      "The sunny spot was warmer at all three readings, so sunlight alone accounts for the temperature differences."
+    ],
+    "solution": {
+      "explanation": "The sunny spot was warmer by 8 °C at noon, 10 °C at 2 p.m., and 4 °C at 4 p.m. The largest measured difference was at 2 p.m. The class observed only two spots on one afternoon, so the measurements establish that comparison within those readings.",
+      "answer": "The sunny spot was warmer at all three readings, with the largest measured difference at 2 p.m."
+    }
+  },
+  {
+    "id": "ged.science.interpret-data-slider-pull-force",
+    "subject": "science",
+    "skill": "interpret-data",
+    "variantGroup": "interpret-data-slider-pull-force",
+    "passageGroup": "interpret-data-slider-pull-force",
+    "passage": "Students test two slider materials under the same tray. For each load, they measure the force it takes to keep the tray moving at a steady speed. They want to use a single slider material in a demonstration where the pulling force must be 25 newtons or less for every load they use.",
+    "figure": {
+      "file": "slider-force.png",
+      "description": "Line chart titled Force needed to pull a tray. The horizontal axis shows load in kilograms at 1, 2, 3, and 4. The vertical axis shows force in newtons from 0 to 30, labeled every 5 newtons. Material A is a solid line with circles. Its force at loads of 1, 2, 3, and 4 kilograms is 10, 15, 20, and 30 newtons, respectively. Material B is a dashed line with squares. Its force at the same four loads is 15, 20, 25, and 25 newtons, respectively."
+    },
+    "difficulty": "hard",
+    "format": "choice",
+    "expectedSeconds": 120,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "Codex GPT-6.2 Sol author (interpret-data pilot)",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "Which conclusion about choosing a slider material is supported by the results?",
+    "choices": [
+      "Only Material A meets the limit for all four tested loads because it needs less force for the first three loads.",
+      "Both materials meet the limit for all four tested loads because both meet it for the 3-kilogram load.",
+      "Only Material B meets the limit for all four tested loads. Loads above 4 kilograms would require further testing.",
+      "Only Material B meets the limit for all loads of 4 kilograms or more because its last two readings are equal."
+    ],
+    "solution": {
+      "explanation": "Material B needs 15, 20, 25, and 25 newtons, so it meets the 25-newton limit at every measured load. Material A needs 30 newtons at 4 kilograms, which exceeds the limit. The test stops at 4 kilograms, so further measurements are needed to judge heavier loads.",
+      "answer": "Only Material B meets the limit for all four tested loads. Loads above 4 kilograms would require further testing."
+    }
+  }
+]

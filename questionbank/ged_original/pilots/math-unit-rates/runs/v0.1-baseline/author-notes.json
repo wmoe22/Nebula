@@ -1,0 +1,106 @@
+[
+  {
+    "slot": "C1",
+    "itemId": "ged.math.ur01.c1",
+    "provenance": "Original hardware-store situation. The price and number of copies were invented for this item.",
+    "distractors": {
+      "$3.00": "Uses the remainder from whole-number division as the price.",
+      "$4.30": "Treats the remainder of 3 dollars as 30 cents for each copy.",
+      "$5.00": "Rounds the exact price to the nearest whole dollar."
+    }
+  },
+  {
+    "slot": "C2",
+    "itemId": "ged.math.ur01.c2",
+    "provenance": "Original greenhouse situation with an invented seed total and tray count.",
+    "distractors": {}
+  },
+  {
+    "slot": "C3",
+    "itemId": "ged.math.ur01.c3",
+    "provenance": "Original trail maintenance situation and table. All section labels and work totals were invented.",
+    "distractors": {
+      "13.5 meters per hour": "Uses the Ridge distance with the Creek time: 108 ÷ 8.",
+      "15.0 meters per hour": "Computes the rate for the Creek row: 120 ÷ 8.",
+      "14.2 meters per hour": "Divides the combined distance by the combined time for all three rows and rounds to one decimal place."
+    }
+  },
+  {
+    "slot": "C4",
+    "itemId": "ged.math.ur01.c4",
+    "provenance": "Original aquarium-testing situation with invented volumes and tube counts.",
+    "distractors": {}
+  },
+  {
+    "slot": "P1",
+    "itemId": "ged.math.ur01.p1",
+    "provenance": "Original pottery-firing comparison with invented electricity rates.",
+    "distractors": {
+      "Kiln B at 4.2 kilowatt-hours per hour": "Interprets the criterion as using more electricity per hour.",
+      "Kiln B at 3.6 kilowatt-hours per hour": "Identifies the smaller rate but assigns it to the second kiln.",
+      "Kiln A at 4.2 kilowatt-hours per hour": "Identifies the lower-use kiln but copies the second kiln’s rate."
+    }
+  },
+  {
+    "slot": "P2",
+    "itemId": "ged.math.ur01.p2",
+    "provenance": "Original film digitization comparison with invented throughput figures.",
+    "distractors": {
+      "Studio A digitizes 1 more foot per minute.": "Converts both rates to feet per minute and reverses which rate is larger.",
+      "Studio A digitizes 353 more feet per minute.": "Subtracts 7 from 360 before putting both rates in the same units.",
+      "Studio B digitizes 60 more feet per minute.": "Compares both rates in feet per hour and reports the hourly difference as a difference per minute."
+    }
+  },
+  {
+    "slot": "P3",
+    "itemId": "ged.math.ur01.p3",
+    "provenance": "Original insulation price comparison with invented prices and roll lengths. Uses the standard feet-to-yards relationship.",
+    "distractors": {
+      "Roll B at $0.90 per yard": "Divides $27 by 30 feet and reports dollars per foot as dollars per yard.",
+      "Roll A at $3.00 per yard": "Finds both rates in dollars per yard and selects the more expensive rate.",
+      "Roll B at $0.30 per yard": "Multiplies 30 feet by 3 to convert to yards, then divides $27 by the resulting 90."
+    }
+  },
+  {
+    "slot": "P4",
+    "itemId": "ged.math.ur01.p4",
+    "provenance": "Original festival order with invented bag sizes, prices, delivery fees, and weight requirement.",
+    "distractors": {}
+  },
+  {
+    "slot": "I1",
+    "itemId": "ged.math.ur01.i1",
+    "provenance": "Original audio-player situation with a chosen playback rate and independently written options.",
+    "distractors": {
+      "In 1.25 minutes of listening, you hear 1 minute of the recording.": "Swaps time spent listening and duration played.",
+      "In 1 minute of listening, you hear 0.25 minute of the recording.": "Reports only the extra audio beyond normal speed as the entire amount.",
+      "In 1 minute of listening, you hear 2.25 minutes of the recording.": "Treats the full playback rate as an increase above the usual 1 minute."
+    }
+  },
+  {
+    "slot": "I2",
+    "itemId": "ged.math.ur01.i2",
+    "provenance": "Original rain collection data and graph. The PNG was drawn from invented coordinates with draw_figures.py.",
+    "distractors": {
+      "6 gallons per hour": "Reads the increase over the first 2-hour interval as the increase in 1 hour.",
+      "8 gallons per hour": "Uses the final value on the time axis as the number of gallons per hour.",
+      "24 gallons per hour": "Uses the total gallons collected by the end as the amount collected in 1 hour."
+    }
+  },
+  {
+    "slot": "I3",
+    "itemId": "ged.math.ur01.i3",
+    "provenance": "Original proofing cabinet warm-up situation and invented time and temperature table.",
+    "distractors": {}
+  },
+  {
+    "slot": "I4",
+    "itemId": "ged.math.ur01.i4",
+    "provenance": "Original transit card starting balance and ride data. The graph was drawn from invented coordinates with draw_figures.py.",
+    "distractors": {
+      "It decreases by $8.00 per ride.": "Uses the ending balance as the amount of the decrease per ride.",
+      "It decreases by $5.00 per ride.": "Reads the decrease across a two-ride interval and treats it as a change over one ride.",
+      "It decreases by $3.50 per ride.": "Divides the starting balance by the number of rides, as if the last ride used up the balance."
+    }
+  }
+]

@@ -1,0 +1,7 @@
+label,choice,cue,confidence,reason
+Q001,D,decisive,0.99,"The runner's call identifies an intermittent nighttime outage that morning rounds could miss. The other details describe how the town inspected lamps or made reporting possible."
+Q002,D,guess,0.55,"Comparing versions of one image gives the posters a clear purpose as a group. The worktable exchange could just as plausibly have focused on differences between papers."
+Q003,A,guess,0.48,"Checking the route could give Ana a reason to pause so her father can sit. The same excuse could cover her own wish to rest, and the prompt gives no clue about who needs the break."
+Q004,A,lean,0.94,"The borrower explicitly says watching someone led to knowing what to do. The other comments could describe copying or trying the action before understanding it."
+Q005,B,lean,0.91,"The lending program connects the crates and the shoppers' difficulty carrying purchases. The alternatives sound like a routine, a generalization, or a separate use for the crates."
+Q006,C,lean,0.69,"The statement explains both how the pool identified the problem and how that informed the lessons. D could be central if the passage emphasizes the variety of lessons and the increase in beginners."

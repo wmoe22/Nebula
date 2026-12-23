@@ -1,0 +1,50 @@
+[
+  {
+    "label": "Q002",
+    "prompt": "Which conclusion correctly explains the higher August bulletin total and compares the observed number of unloadings per morning at South Gate?",
+    "format": "choice",
+    "passage": "Fictional record A | 4 September 1936 | Levett market office | Clerk Nora Buck’s bulletin worksheet for the market board\nThe bulletin labels its July and August totals “Delivery carts.” The worksheet records 24 new cart registrations in each month. The July bulletin total came from that column alone. For August the clerk also added the 18 renewals from the separate renewal column. The office entered registrations and renewals when the papers were filed, whether the cart came to the market or not.\n\nFictional record B | 5 September 1936 | Levett market South Gate | Inspector Amos Ellis’s monthly summary for the market board\nThe inspector watched from opening until noon on each observation day. A cart visit counted only when goods came off the cart at the gate. The inspector logged 20 unloadings over four July observation mornings and 40 over eight August observation mornings.",
+    "choices": [
+      "The bulletin counted only new registrations in August. Unloadings per observation morning rose.",
+      "The bulletin added renewals in August. Unloadings per observation morning stayed the same.",
+      "The bulletin counted only new registrations in August. Unloadings per observation morning stayed the same.",
+      "The bulletin added renewals in August. Unloadings per observation morning rose."
+    ]
+  },
+  {
+    "label": "Q004",
+    "prompt": "Which finding best supports the inference that the September timetable change for travel to the early shift helped more workers arrive before their shift began?",
+    "format": "choice",
+    "passage": "Fictional record | 3 October 1978 | Orven Mill transit office | Dispatcher Lena Vale’s memo to shift supervisors\nThe September timetable changed both Routes 3 and 4, which carry workers on the mill’s early shift. Route 3 moved its trip home to just after the shift ended. Route 4 moved its trip to the mill so that it arrived before the shift began. Route 2 carries afternoon-shift workers, and Route 5 carries the noon maintenance crew. Timekeepers compared August and September, counting riders who reached the mill before the bell for their own shift. The number rose by 14 on each of the four routes.",
+    "choices": [
+      "On Route 5, 14 more riders reached the mill before their shift bell in September than in August.",
+      "On Route 3, 14 more riders reached the mill before their shift bell in September than in August.",
+      "On Route 4, 14 more riders reached the mill before their shift bell in September than in August.",
+      "On Route 2, 14 more riders reached the mill before their shift bell in September than in August."
+    ]
+  },
+  {
+    "label": "Q001",
+    "prompt": "Which reading of the two sources correctly addresses whether the public crossed the west-bank footbridge on June 12 and whether the petition count reflects detour requests gathered after June 12?",
+    "format": "choice",
+    "passage": "Fictional record A | 20 June 1912 | Marlet Ward works office | Bridge attendant Ira Penn’s tally instructions and extract for the works committee\nAt the start of each day, the attendant turned to a clean page. For the west-bank footbridge, the attendant entered one stroke whenever someone from the public reached the far bank. Staff and contractors were left out. The page headed June 12 shows 31 strokes in the west-bank column.\n\nFictional record B | 19 June 1912 | Marlet Ward clerk’s office | Clerk Estelle Kern’s packet summary for the works committee\nThe cover date is the day the clerk bundled the forms. The office took petitions for a detour in two periods: June 5–11 and June 13–18. The first period’s forms were filed under K, the second period’s under M. The total on this cover is 46. All the forms in the packet are filed under K.",
+    "choices": [
+      "A verifies public crossings on June 12. B counts requests gathered before June 12.",
+      "A verifies public crossings on June 12. B counts requests gathered after June 12.",
+      "A shows only permission to cross on June 12. B counts requests gathered after June 12.",
+      "A shows only permission to cross on June 12. B counts requests gathered before June 12."
+    ]
+  },
+  {
+    "label": "Q003",
+    "prompt": "Which finding best supports the inference that the trial of evening pickup helped more households collect water as soon as evening service began?",
+    "format": "choice",
+    "passage": "Fictional record | 4 October 1993 | Denset relief office | Coordinator Ruth Soma’s report to the town council\nAfter the flood, households could collect bottled water in the school courtyard each morning. At its September 8 meeting, the council approved a trial of evening pickup at the same site. A notice went up the next week, but crews needed time to repair the courtyard lights. The trial opened on September 20 and ran through October 3. The table shows how many more households collected water each week than the week before: September 6–12, 24; September 13–19, 31; September 20–26, 19; September 27–October 3, 19.",
+    "choices": [
+      "Nineteen more households collected water during September 27–October 3 than during the previous week.",
+      "Thirty-one more households collected water during September 13–19 than during the previous week.",
+      "Nineteen more households collected water during September 20–26 than during the previous week.",
+      "Twenty-four more households collected water during September 6–12 than during the previous week."
+    ]
+  }
+]

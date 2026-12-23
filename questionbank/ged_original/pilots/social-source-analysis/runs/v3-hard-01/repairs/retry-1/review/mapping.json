@@ -1,0 +1,34 @@
+{
+  "full": {
+    "Q1": "ged.socialstudies.v3-hard-01.sa6a",
+    "Q2": "ged.socialstudies.v3-hard-01.sa6b"
+  },
+  "repeat": {
+    "Q1": "ged.socialstudies.v3-hard-01.sa6b",
+    "Q2": "ged.socialstudies.v3-hard-01.sa6a"
+  },
+  "none": {
+    "Q1": "ged.socialstudies.v3-hard-01.sa6b",
+    "Q2": "ged.socialstudies.v3-hard-01.sa6a"
+  },
+  "labels": {
+    "Q1": "ged.socialstudies.v3-hard-01.sa6a",
+    "Q2": "ged.socialstudies.v3-hard-01.sa6b"
+  },
+  "first": {
+    "Q1": "ged.socialstudies.v3-hard-01.sa6a",
+    "Q2": "ged.socialstudies.v3-hard-01.sa6b"
+  },
+  "second": {
+    "Q1": "ged.socialstudies.v3-hard-01.sa6a",
+    "Q2": "ged.socialstudies.v3-hard-01.sa6b"
+  },
+  "change1": {
+    "Q1": "ged.socialstudies.v3-hard-01.sa6a",
+    "Q2": "ged.socialstudies.v3-hard-01.sa6b"
+  },
+  "change2": {
+    "Q1": "ged.socialstudies.v3-hard-01.sa6b",
+    "Q2": "ged.socialstudies.v3-hard-01.sa6a"
+  }
+}

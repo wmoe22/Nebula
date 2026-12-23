@@ -1,0 +1,1306 @@
+[
+  {
+    "slot": "ED1",
+    "catalog": [
+      {
+        "subject": "math",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.math.fixture-diagnostic",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "math-fixture-diagnostic",
+            "difficulty": "easy",
+            "topic": "Rates and percentages",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.math.fixture-practice",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "math-fixture-practice",
+            "difficulty": "easy",
+            "topic": "Rates and percentages",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "languageArts",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.languagearts.fixture-diagnostic",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "languagearts-fixture-diagnostic",
+            "difficulty": "easy",
+            "topic": "Reading comprehension",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.languagearts.fixture-practice",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "languagearts-fixture-practice",
+            "difficulty": "easy",
+            "topic": "Reading comprehension",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "science",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.science.experimental-design-cardstock-strip-length",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Four strips cut from the same sheet of cardstock have equal widths but different lengths. A student clamps 2 centimeters of each strip to a table, hangs the same small weight from its free end, and measures how far the end bends downward. Which variable does the student intentionally change?",
+            "expectedSeconds": 60,
+            "variantGroup": "experimental-design-cardstock-strip-length",
+            "difficulty": "easy",
+            "topic": "Experiments and data",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "The length of the strip",
+              "explanation": "The student tests strips with different lengths, so length is the variable intentionally changed. The distance the end bends is measured. The cardstock, strip width, length under the clamp, and hanging weight stay the same."
+            },
+            "number": 1,
+            "choices": [
+              "The width of the strip",
+              "The length of the strip",
+              "The weight hung from the strip",
+              "The distance the end bends downward"
+            ]
+          },
+          {
+            "id": "ged.science.fixture-diagnostic",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "science-fixture-diagnostic",
+            "difficulty": "easy",
+            "topic": "Experiments and data",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "socialStudies",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.socialstudies.fixture-diagnostic",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "socialstudies-fixture-diagnostic",
+            "difficulty": "easy",
+            "topic": "Historical sources",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.socialstudies.fixture-practice",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "socialstudies-fixture-practice",
+            "difficulty": "easy",
+            "topic": "Historical sources",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      }
+    ],
+    "id": "ged.science.experimental-design-cardstock-strip-length",
+    "subject": "science",
+    "format": "choice",
+    "prompt": "Four strips cut from the same sheet of cardstock have equal widths but different lengths. A student clamps 2 centimeters of each strip to a table, hangs the same small weight from its free end, and measures how far the end bends downward. Which variable does the student intentionally change?",
+    "passage": null,
+    "choices": [
+      "The width of the strip",
+      "The length of the strip",
+      "The weight hung from the strip",
+      "The distance the end bends downward"
+    ],
+    "entry": "The length of the strip",
+    "asset": null,
+    "figurePath": null,
+    "description": null,
+    "explanation": "The student tests strips with different lengths, so length is the variable intentionally changed. The distance the end bends is measured. The cardstock, strip width, length under the clamp, and hanging weight stay the same.",
+    "probes": {}
+  },
+  {
+    "slot": "ED2",
+    "catalog": [
+      {
+        "subject": "math",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.math.fixture-diagnostic",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "math-fixture-diagnostic",
+            "difficulty": "easy",
+            "topic": "Rates and percentages",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.math.fixture-practice",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "math-fixture-practice",
+            "difficulty": "easy",
+            "topic": "Rates and percentages",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "languageArts",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.languagearts.fixture-diagnostic",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "languagearts-fixture-diagnostic",
+            "difficulty": "easy",
+            "topic": "Reading comprehension",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.languagearts.fixture-practice",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "languagearts-fixture-practice",
+            "difficulty": "easy",
+            "topic": "Reading comprehension",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "science",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.science.experimental-design-cup-sleeve-cooling",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Students test different insulating sleeves on identical cups of warm water. Each cup starts with the same amount of water at the same temperature. After 10 minutes in the same room, students subtract each cup's final water temperature from its starting water temperature. Which outcome do the students compare across sleeves?",
+            "expectedSeconds": 60,
+            "variantGroup": "experimental-design-cup-sleeve-cooling",
+            "difficulty": "easy",
+            "topic": "Experiments and data",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "The decrease in water temperature over 10 minutes",
+              "explanation": "Subtracting the final water temperature from the starting temperature gives the decrease in water temperature. The students compare this decrease across sleeve types. They keep the cups, starting water temperature, amount of water, room, and elapsed time the same."
+            },
+            "number": 1,
+            "choices": [
+              "The starting temperature of the water",
+              "The temperature of the air around the cups",
+              "The difference between the final water temperature and the air temperature",
+              "The decrease in water temperature over 10 minutes"
+            ]
+          },
+          {
+            "id": "ged.science.fixture-diagnostic",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "science-fixture-diagnostic",
+            "difficulty": "easy",
+            "topic": "Experiments and data",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "socialStudies",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.socialstudies.fixture-diagnostic",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "socialstudies-fixture-diagnostic",
+            "difficulty": "easy",
+            "topic": "Historical sources",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.socialstudies.fixture-practice",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "socialstudies-fixture-practice",
+            "difficulty": "easy",
+            "topic": "Historical sources",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      }
+    ],
+    "id": "ged.science.experimental-design-cup-sleeve-cooling",
+    "subject": "science",
+    "format": "choice",
+    "prompt": "Students test different insulating sleeves on identical cups of warm water. Each cup starts with the same amount of water at the same temperature. After 10 minutes in the same room, students subtract each cup's final water temperature from its starting water temperature. Which outcome do the students compare across sleeves?",
+    "passage": null,
+    "choices": [
+      "The starting temperature of the water",
+      "The temperature of the air around the cups",
+      "The difference between the final water temperature and the air temperature",
+      "The decrease in water temperature over 10 minutes"
+    ],
+    "entry": "The decrease in water temperature over 10 minutes",
+    "asset": null,
+    "figurePath": null,
+    "description": null,
+    "explanation": "Subtracting the final water temperature from the starting temperature gives the decrease in water temperature. The students compare this decrease across sleeve types. They keep the cups, starting water temperature, amount of water, room, and elapsed time the same.",
+    "probes": {}
+  },
+  {
+    "slot": "ED3",
+    "catalog": [
+      {
+        "subject": "math",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.math.fixture-diagnostic",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "math-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Rates and percentages",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.math.fixture-practice",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "math-fixture-practice",
+            "difficulty": "medium",
+            "topic": "Rates and percentages",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "languageArts",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.languagearts.fixture-diagnostic",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "languagearts-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Reading comprehension",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.languagearts.fixture-practice",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "languagearts-fixture-practice",
+            "difficulty": "medium",
+            "topic": "Reading comprehension",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "science",
+        "stimuli": {
+          "experimental-design-toy-car-wheel-material": "A class uses the same toy car body, ramp, and floor in four setups. The car is released without a push. In each trial the class measures how far it rolls across the floor after leaving the ramp.\n\nSetup 1: Rubber wheels, 3 cm in diameter, lower start mark.\nSetup 2: Rubber wheels, 5 cm in diameter, higher start mark.\nSetup 3: Plastic wheels, 3 cm in diameter, lower start mark.\nSetup 4: Plastic wheels, 5 cm in diameter, lower start mark."
+        },
+        "questions": [
+          {
+            "id": "ged.science.experimental-design-toy-car-wheel-material",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Which two setups should the class compare to test the effect of wheel material on the distance the car rolls?",
+            "expectedSeconds": 90,
+            "variantGroup": "experimental-design-toy-car-wheel-material",
+            "difficulty": "medium",
+            "topic": "Experiments and data",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "Setups 1 and 3",
+              "explanation": "Setups 1 and 3 use wheels of the same diameter and release the car from the same mark. The wheels differ in material, so this pair tests material while holding the other listed conditions constant."
+            },
+            "number": 1,
+            "choices": [
+              "Setups 1 and 3",
+              "Setups 1 and 4",
+              "Setups 2 and 3",
+              "Setups 2 and 4"
+            ],
+            "passageGroup": "science.experimental-design-toy-car-wheel-material",
+            "stimulus": "experimental-design-toy-car-wheel-material"
+          },
+          {
+            "id": "ged.science.fixture-diagnostic",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "science-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Experiments and data",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "socialStudies",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.socialstudies.fixture-diagnostic",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "socialstudies-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Historical sources",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.socialstudies.fixture-practice",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "socialstudies-fixture-practice",
+            "difficulty": "medium",
+            "topic": "Historical sources",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      }
+    ],
+    "id": "ged.science.experimental-design-toy-car-wheel-material",
+    "subject": "science",
+    "format": "choice",
+    "prompt": "Which two setups should the class compare to test the effect of wheel material on the distance the car rolls?",
+    "passage": "A class uses the same toy car body, ramp, and floor in four setups. The car is released without a push. In each trial the class measures how far it rolls across the floor after leaving the ramp.\n\nSetup 1: Rubber wheels, 3 cm in diameter, lower start mark.\nSetup 2: Rubber wheels, 5 cm in diameter, higher start mark.\nSetup 3: Plastic wheels, 3 cm in diameter, lower start mark.\nSetup 4: Plastic wheels, 5 cm in diameter, lower start mark.",
+    "choices": [
+      "Setups 1 and 3",
+      "Setups 1 and 4",
+      "Setups 2 and 3",
+      "Setups 2 and 4"
+    ],
+    "entry": "Setups 1 and 3",
+    "asset": null,
+    "figurePath": null,
+    "description": null,
+    "explanation": "Setups 1 and 3 use wheels of the same diameter and release the car from the same mark. The wheels differ in material, so this pair tests material while holding the other listed conditions constant.",
+    "probes": {}
+  },
+  {
+    "slot": "ED4",
+    "catalog": [
+      {
+        "subject": "math",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.math.fixture-diagnostic",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "math-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Rates and percentages",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.math.fixture-practice",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "math-fixture-practice",
+            "difficulty": "medium",
+            "topic": "Rates and percentages",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "languageArts",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.languagearts.fixture-diagnostic",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "languagearts-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Reading comprehension",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.languagearts.fixture-practice",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "languagearts-fixture-practice",
+            "difficulty": "medium",
+            "topic": "Reading comprehension",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "science",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.science.experimental-design-paper-towel-water-retention",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "A class tests which brand of paper towel holds the most water after dripping. Students cut equal-size sheets from each brand and record each sheet's dry mass. They soak each sheet for 5 seconds, hold it above the water for 5 seconds, and then measure its wet mass on the same scale. They rank the brands by wet mass alone. What is the main problem with their comparison?",
+            "expectedSeconds": 90,
+            "variantGroup": "experimental-design-paper-towel-water-retention",
+            "difficulty": "medium",
+            "topic": "Experiments and data",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "It counts each sheet's starting mass along with the mass of water it still holds.",
+              "explanation": "Wet mass includes both the dry sheet and the water it still holds. Equal-size sheets from different brands can have different dry masses. Subtracting each sheet's dry mass from its wet mass gives the mass of water the sheet retained under the test conditions."
+            },
+            "number": 1,
+            "choices": [
+              "It favors sheets with more surface area because the students used different sheet sizes.",
+              "It includes the water that dripped out before the wet mass was measured.",
+              "It counts each sheet's starting mass along with the mass of water it still holds.",
+              "It favors sheets that absorbed water over a longer time because the soak times differed."
+            ]
+          },
+          {
+            "id": "ged.science.fixture-diagnostic",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "science-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Experiments and data",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "socialStudies",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.socialstudies.fixture-diagnostic",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "socialstudies-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Historical sources",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.socialstudies.fixture-practice",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "socialstudies-fixture-practice",
+            "difficulty": "medium",
+            "topic": "Historical sources",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      }
+    ],
+    "id": "ged.science.experimental-design-paper-towel-water-retention",
+    "subject": "science",
+    "format": "choice",
+    "prompt": "A class tests which brand of paper towel holds the most water after dripping. Students cut equal-size sheets from each brand and record each sheet's dry mass. They soak each sheet for 5 seconds, hold it above the water for 5 seconds, and then measure its wet mass on the same scale. They rank the brands by wet mass alone. What is the main problem with their comparison?",
+    "passage": null,
+    "choices": [
+      "It favors sheets with more surface area because the students used different sheet sizes.",
+      "It includes the water that dripped out before the wet mass was measured.",
+      "It counts each sheet's starting mass along with the mass of water it still holds.",
+      "It favors sheets that absorbed water over a longer time because the soak times differed."
+    ],
+    "entry": "It counts each sheet's starting mass along with the mass of water it still holds.",
+    "asset": null,
+    "figurePath": null,
+    "description": null,
+    "explanation": "Wet mass includes both the dry sheet and the water it still holds. Equal-size sheets from different brands can have different dry masses. Subtracting each sheet's dry mass from its wet mass gives the mass of water the sheet retained under the test conditions.",
+    "probes": {}
+  },
+  {
+    "slot": "ED5",
+    "catalog": [
+      {
+        "subject": "math",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.math.fixture-diagnostic",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "math-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Rates and percentages",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.math.fixture-practice",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "math-fixture-practice",
+            "difficulty": "medium",
+            "topic": "Rates and percentages",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "languageArts",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.languagearts.fixture-diagnostic",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "languagearts-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Reading comprehension",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.languagearts.fixture-practice",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "languagearts-fixture-practice",
+            "difficulty": "medium",
+            "topic": "Reading comprehension",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "science",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.science.experimental-design-chair-pad-sound-test",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Students want to test whether felt pads on chair legs change the sound level when a chair slides. They pull the same chair along the same marked path with and without pads. A sound meter stays in one place. During the first trials, the students notice that the chair moves at different speeds. Which change best addresses that weakness while preserving the outcome they want to measure?",
+            "expectedSeconds": 90,
+            "variantGroup": "experimental-design-chair-pad-sound-test",
+            "difficulty": "medium",
+            "topic": "Experiments and data",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "Use evenly spaced floor marks and a steady beat to guide the chair at the same pace in both conditions.",
+              "explanation": "Using evenly spaced marks and a steady beat helps keep sliding speed similar with and without pads. The pad condition can still change, and the students can still compare sound level using the same chair, path, and meter position."
+            },
+            "number": 1,
+            "choices": [
+              "Use evenly spaced floor marks and a steady beat to guide the chair at the same pace in both conditions.",
+              "Move the sound meter closer to the path so it picks up the sound of each trial more clearly.",
+              "Give each condition its own volunteer and ask the volunteers to choose a comfortable pace.",
+              "Record the time it takes the chair to slide along the path instead of recording the sound level."
+            ]
+          },
+          {
+            "id": "ged.science.fixture-diagnostic",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "science-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Experiments and data",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "socialStudies",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.socialstudies.fixture-diagnostic",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "socialstudies-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Historical sources",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.socialstudies.fixture-practice",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "socialstudies-fixture-practice",
+            "difficulty": "medium",
+            "topic": "Historical sources",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      }
+    ],
+    "id": "ged.science.experimental-design-chair-pad-sound-test",
+    "subject": "science",
+    "format": "choice",
+    "prompt": "Students want to test whether felt pads on chair legs change the sound level when a chair slides. They pull the same chair along the same marked path with and without pads. A sound meter stays in one place. During the first trials, the students notice that the chair moves at different speeds. Which change best addresses that weakness while preserving the outcome they want to measure?",
+    "passage": null,
+    "choices": [
+      "Use evenly spaced floor marks and a steady beat to guide the chair at the same pace in both conditions.",
+      "Move the sound meter closer to the path so it picks up the sound of each trial more clearly.",
+      "Give each condition its own volunteer and ask the volunteers to choose a comfortable pace.",
+      "Record the time it takes the chair to slide along the path instead of recording the sound level."
+    ],
+    "entry": "Use evenly spaced floor marks and a steady beat to guide the chair at the same pace in both conditions.",
+    "asset": null,
+    "figurePath": null,
+    "description": null,
+    "explanation": "Using evenly spaced marks and a steady beat helps keep sliding speed similar with and without pads. The pad condition can still change, and the students can still compare sound level using the same chair, path, and meter position.",
+    "probes": {}
+  },
+  {
+    "slot": "ED6",
+    "catalog": [
+      {
+        "subject": "math",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.math.fixture-diagnostic",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 120,
+            "variantGroup": "math-fixture-diagnostic",
+            "difficulty": "hard",
+            "topic": "Rates and percentages",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.math.fixture-practice",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 120,
+            "variantGroup": "math-fixture-practice",
+            "difficulty": "hard",
+            "topic": "Rates and percentages",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "languageArts",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.languagearts.fixture-diagnostic",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 120,
+            "variantGroup": "languagearts-fixture-diagnostic",
+            "difficulty": "hard",
+            "topic": "Reading comprehension",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.languagearts.fixture-practice",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 120,
+            "variantGroup": "languagearts-fixture-practice",
+            "difficulty": "hard",
+            "topic": "Reading comprehension",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "science",
+        "stimuli": {
+          "experimental-design-windowsill-ice-trays": "A class wants to find out whether a layer of cardboard under a tray changes how much ice melts in the tray after 12 minutes. The class has two identical trays and two windowsill spots that each hold one tray. One spot receives more direct sunlight than the other, and the amount of sunshine can differ from day to day. The class can test for one 12-minute period on each of two days. It uses equal starting masses of ice and weighs the liquid water after each trial.\n\nProcedure 1: Use the same spot on both days. Test a tray with cardboard on the first day and a tray without cardboard on the second day.\n\nProcedure 2: Test one tray with cardboard and one without it at the same time each day. Switch which spot has the cardboard tray on the second day."
+        },
+        "questions": [
+          {
+            "id": "ged.science.experimental-design-windowsill-ice-trays",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Which procedure better isolates the effect of the cardboard, and why?",
+            "expectedSeconds": 120,
+            "variantGroup": "experimental-design-windowsill-ice-trays",
+            "difficulty": "hard",
+            "topic": "Experiments and data",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "Procedure 2, because both conditions are tested each day and each condition uses both spots.",
+              "explanation": "Procedure 2 compares both conditions at the same time on each day, so one condition does not get tested exclusively on a sunnier day. Switching spots also means neither condition always gets the sunnier spot. Procedure 1 uses a single spot but ties the cardboard condition to the day, so a difference could be due to day-to-day sunshine."
+            },
+            "number": 1,
+            "choices": [
+              "Procedure 1, because using the same spot means both trials get the same amount of sunshine.",
+              "Procedure 2, because both conditions are tested each day and each condition uses both spots.",
+              "Procedure 1, because using equal masses of ice accounts for sunlight differences between the two days.",
+              "Procedure 2, because switching spots makes the spots receive the same amount of sunshine."
+            ],
+            "passageGroup": "science.experimental-design-windowsill-ice-trays",
+            "stimulus": "experimental-design-windowsill-ice-trays"
+          },
+          {
+            "id": "ged.science.fixture-diagnostic",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 120,
+            "variantGroup": "science-fixture-diagnostic",
+            "difficulty": "hard",
+            "topic": "Experiments and data",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "socialStudies",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.socialstudies.fixture-diagnostic",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 120,
+            "variantGroup": "socialstudies-fixture-diagnostic",
+            "difficulty": "hard",
+            "topic": "Historical sources",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.socialstudies.fixture-practice",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 120,
+            "variantGroup": "socialstudies-fixture-practice",
+            "difficulty": "hard",
+            "topic": "Historical sources",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      }
+    ],
+    "id": "ged.science.experimental-design-windowsill-ice-trays",
+    "subject": "science",
+    "format": "choice",
+    "prompt": "Which procedure better isolates the effect of the cardboard, and why?",
+    "passage": "A class wants to find out whether a layer of cardboard under a tray changes how much ice melts in the tray after 12 minutes. The class has two identical trays and two windowsill spots that each hold one tray. One spot receives more direct sunlight than the other, and the amount of sunshine can differ from day to day. The class can test for one 12-minute period on each of two days. It uses equal starting masses of ice and weighs the liquid water after each trial.\n\nProcedure 1: Use the same spot on both days. Test a tray with cardboard on the first day and a tray without cardboard on the second day.\n\nProcedure 2: Test one tray with cardboard and one without it at the same time each day. Switch which spot has the cardboard tray on the second day.",
+    "choices": [
+      "Procedure 1, because using the same spot means both trials get the same amount of sunshine.",
+      "Procedure 2, because both conditions are tested each day and each condition uses both spots.",
+      "Procedure 1, because using equal masses of ice accounts for sunlight differences between the two days.",
+      "Procedure 2, because switching spots makes the spots receive the same amount of sunshine."
+    ],
+    "entry": "Procedure 2, because both conditions are tested each day and each condition uses both spots.",
+    "asset": null,
+    "figurePath": null,
+    "description": null,
+    "explanation": "Procedure 2 compares both conditions at the same time on each day, so one condition does not get tested exclusively on a sunnier day. Switching spots also means neither condition always gets the sunnier spot. Procedure 1 uses a single spot but ties the cardboard condition to the day, so a difference could be due to day-to-day sunshine.",
+    "probes": {}
+  }
+]

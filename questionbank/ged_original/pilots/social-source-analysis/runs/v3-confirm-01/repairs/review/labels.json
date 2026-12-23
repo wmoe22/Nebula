@@ -1,0 +1,50 @@
+[
+  {
+    "label": "Q004",
+    "prompt": "Which comparison best supports the inference that moving a trip to the mill helped early-shift riders arrive before the bell?",
+    "format": "choice",
+    "passage": "Fictional record | 3 October 1978 | Orven Mill transit office | Dispatcher Lena Vale’s memo to shift supervisors",
+    "choices": [
+      "From August to September, the on-time arrival rate rose 12 percentage points on Route 3 and 4 on Route 5.",
+      "From August to September, the on-time arrival rate rose 12 percentage points on Route 4 and 4 on Route 2.",
+      "From August to September, the on-time arrival rate rose 12 percentage points on Route 4 and 4 on Route 5.",
+      "From August to September, the on-time arrival rate rose 12 percentage points on Route 3 and 4 on Route 2."
+    ]
+  },
+  {
+    "label": "Q001",
+    "prompt": "A historian wants to know whether carts unloaded more often per morning at South Gate in August than in July. Which assessment best explains which record is more useful?",
+    "format": "choice",
+    "passage": "Fictional record A | 4 September 1936 | Levett market office | Clerk Nora Buck’s bulletin worksheet for the market board\n\nFictional record B | 5 September 1936 | Levett market inspection office | Inspector Amos Ellis’s monthly summary for the market board",
+    "choices": [
+      "Record A is more useful. The bulletin counts only new registrations in both months, while B compares watches at a different gate.",
+      "Record B is more useful. The watches show the same morning average in both months, while A adds renewals to August’s new registrations.",
+      "Record B is more useful. The watches show the same morning average in both months, while A counts only new registrations in both months.",
+      "Record A is more useful. The bulletin counts both new registrations and renewals in August, while B compares watches at a different gate."
+    ]
+  },
+  {
+    "label": "Q003",
+    "prompt": "Which comparison best supports the inference that evening pickup helped the school site serve more households in its first week of evening service?",
+    "format": "choice",
+    "passage": "Fictional record | 4 October 1993 | Denset relief office | Coordinator Ruth Soma’s report to the town council",
+    "choices": [
+      "Between the weeks of September 6–12 and 13–19, the school gained 22 households and the library gained 22.",
+      "Between the weeks of September 13–19 and 20–26, the school gained 22 households and the library gained 10.",
+      "Between the weeks of September 13–19 and 20–26, the school gained 22 households and town hall gained 10.",
+      "Between the weeks of September 6–12 and 13–19, the school gained 22 households and town hall gained 10."
+    ]
+  },
+  {
+    "label": "Q002",
+    "prompt": "A historian wants to know how many trips the public made across the west-bank footbridge to the east bank on the morning of June 12. Which assessment best explains which record is more useful?",
+    "format": "choice",
+    "passage": "Fictional record A | 20 June 1912 | Marlet Ward works office | Bridge attendant Ira Penn’s tally instructions and extract for the works committee\n\nFictional record B | 19 June 1912 | Marlet Ward clerk’s office | Clerk Estelle Kern’s petition summary for the works committee",
+    "choices": [
+      "Record A is more useful. It counts completed morning trips, while B counts petition signers who reported making at least one.",
+      "Record B is more useful. It counts petition signers who reported making at least one morning trip, while A counts evening trips.",
+      "Record A is more useful. It counts completed morning trips, while B counts the morning trips reported by petition signers.",
+      "Record B is more useful. It counts the morning trips reported by petition signers, while A counts evening trips."
+    ]
+  }
+]

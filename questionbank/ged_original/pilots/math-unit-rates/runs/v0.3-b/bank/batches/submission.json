@@ -1,0 +1,363 @@
+[
+  {
+    "id": "ged.math.ur03b.c1.prescription-labels",
+    "subject": "math",
+    "skill": "unit-rates",
+    "variantGroup": "ged.math.ur03b.c1.prescription-labels.v1",
+    "passageGroup": null,
+    "passage": null,
+    "figure": null,
+    "difficulty": "easy",
+    "format": "choice",
+    "expectedSeconds": 60,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "GPT-6.2 Sol (medium)",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "A pharmacy printer prints 45 prescription labels in 18 seconds. At what rate does it print, in labels per second?",
+    "choices": [
+      "0.4 labels per second",
+      "2.5 labels per second",
+      "5.0 labels per second",
+      "27.0 labels per second"
+    ],
+    "solution": {
+      "answer": "2.5 labels per second",
+      "explanation": "Divide 45 labels by 18 seconds. The quotient is 2.5 labels per second."
+    }
+  },
+  {
+    "id": "ged.math.ur03b.c2.rowing-machine",
+    "subject": "math",
+    "skill": "unit-rates",
+    "variantGroup": "ged.math.ur03b.c2.rowing-machine.v1",
+    "passageGroup": null,
+    "passage": null,
+    "figure": null,
+    "difficulty": "easy",
+    "format": "short",
+    "expectedSeconds": 60,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "GPT-6.2 Sol (medium)",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "A rowing machine shows a distance of 1,260 meters after a 9-minute workout. What was the average distance per minute? Enter a whole number in meters per minute.",
+    "choices": [],
+    "solution": {
+      "answer": "140",
+      "explanation": "Divide the distance traveled by the workout time: 1,260 meters ÷ 9 minutes = 140 meters per minute.",
+      "accepted": [
+        "140",
+        "140 meters per minute",
+        "140 m/min"
+      ]
+    }
+  },
+  {
+    "id": "ged.math.ur03b.c3.stamp-pads",
+    "subject": "math",
+    "skill": "unit-rates",
+    "variantGroup": "ged.math.ur03b.c3.stamp-pads.v1",
+    "passageGroup": "ged.math.ur03b.c3.stamp-pads.stimulus",
+    "passage": "| Pack | Pads | Price before delivery | Delivery fee |\n| --- | ---: | ---: | ---: |\n| School | 6 | $18.00 | $6.00 |\n| Office | 8 | $20.00 | $4.00 |",
+    "figure": null,
+    "difficulty": "medium",
+    "format": "choice",
+    "expectedSeconds": 90,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "GPT-6.2 Sol (medium)",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "What is the price per ink stamp pad in the School pack before the delivery fee? Give the price to the nearest cent.",
+    "choices": [
+      "$4.00 per pad",
+      "$1.00 per pad",
+      "$2.50 per pad",
+      "$3.00 per pad"
+    ],
+    "solution": {
+      "answer": "$3.00 per pad",
+      "explanation": "The School pack costs $18.00 before delivery and contains 6 pads. Divide $18.00 by 6 pads to get $3.00 per pad."
+    }
+  },
+  {
+    "id": "ged.math.ur03b.c4.costume-alterations",
+    "subject": "math",
+    "skill": "unit-rates",
+    "variantGroup": "ged.math.ur03b.c4.costume-alterations.v1",
+    "passageGroup": null,
+    "passage": null,
+    "figure": null,
+    "difficulty": "medium",
+    "format": "short",
+    "expectedSeconds": 90,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "GPT-6.2 Sol (medium)",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "A community theater volunteer had 28 costumes to alter. Between 1 p.m. and 5 p.m., the volunteer finished 21 costumes and took a 30-minute break. What was the average number of costumes finished per hour of work? Enter a whole number in costumes per hour.",
+    "choices": [],
+    "solution": {
+      "answer": "6",
+      "explanation": "The four-hour window includes a half-hour break, so the volunteer worked 3.5 hours. Divide the 21 finished costumes by 3.5 hours of work to get 6 costumes per hour.",
+      "accepted": [
+        "6",
+        "6 costumes per hour",
+        "6 costumes/hour"
+      ]
+    }
+  },
+  {
+    "id": "ged.math.ur03b.p1.backup-transfer",
+    "subject": "math",
+    "skill": "unit-rates",
+    "variantGroup": "ged.math.ur03b.p1.backup-transfer.v1",
+    "passageGroup": null,
+    "passage": null,
+    "figure": null,
+    "difficulty": "easy",
+    "format": "choice",
+    "expectedSeconds": 60,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "GPT-6.2 Sol (medium)",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "Drive A backed up 30 gigabytes in 5 minutes. Drive B backed up 35 gigabytes in 7 minutes. Which drive backed up more gigabytes per minute, and at what rate?",
+    "choices": [
+      "Drive B at 5 gigabytes per minute",
+      "Drive B at 7 gigabytes per minute",
+      "Drive A at 6 gigabytes per minute",
+      "Drive B at 28 gigabytes per minute"
+    ],
+    "solution": {
+      "answer": "Drive A at 6 gigabytes per minute",
+      "explanation": "Divide gigabytes by minutes for each drive. Drive A backed up 30 ÷ 5 = 6 gigabytes per minute. Drive B backed up 35 ÷ 7 = 5 gigabytes per minute. Drive A had the higher rate."
+    }
+  },
+  {
+    "id": "ged.math.ur03b.p2.air-filter-flow",
+    "subject": "math",
+    "skill": "unit-rates",
+    "variantGroup": "ged.math.ur03b.p2.air-filter-flow.v1",
+    "passageGroup": null,
+    "passage": null,
+    "figure": null,
+    "difficulty": "medium",
+    "format": "choice",
+    "expectedSeconds": 90,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "GPT-6.2 Sol (medium)",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "A portable filter moves 28 cubic meters of air in 40 seconds. A wall-mounted filter moves 40 cubic meters in 1 minute. Which filter moves more air per minute, and at what rate?",
+    "choices": [
+      "Portable filter at 42 cubic meters per minute",
+      "Portable filter at 48 cubic meters per minute",
+      "Portable filter at 60 cubic meters per minute",
+      "Wall-mounted filter at 40 cubic meters per minute"
+    ],
+    "solution": {
+      "answer": "Portable filter at 42 cubic meters per minute",
+      "explanation": "A minute has 60 seconds, or 1.5 intervals of 40 seconds. Multiply the portable filter’s 28 cubic meters by 1.5 to get 42 cubic meters per minute. That exceeds the wall-mounted filter’s 40 cubic meters per minute."
+    }
+  },
+  {
+    "id": "ged.math.ur03b.p3.linen-turnaround",
+    "subject": "math",
+    "skill": "unit-rates",
+    "variantGroup": "ged.math.ur03b.p3.linen-turnaround.v1",
+    "passageGroup": null,
+    "passage": null,
+    "figure": null,
+    "difficulty": "medium",
+    "format": "choice",
+    "expectedSeconds": 90,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "GPT-6.2 Sol (medium)",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "Harbor Linen washed 60 tablecloths in 2 hours. Grove Linen washed 45 tablecloths in 75 minutes. Which service washed more tablecloths per hour, and at what rate?",
+    "choices": [
+      "Harbor Linen at 30 tablecloths per hour",
+      "Grove Linen at 36 tablecloths per hour",
+      "Grove Linen at 60 tablecloths per hour",
+      "Harbor Linen at 48 tablecloths per hour"
+    ],
+    "solution": {
+      "answer": "Grove Linen at 36 tablecloths per hour",
+      "explanation": "Harbor Linen washed 60 ÷ 2 = 30 tablecloths per hour. Grove Linen’s 75 minutes equal 75 ÷ 60 = 1.25 hours, so it washed 45 ÷ 1.25 = 36 tablecloths per hour. Grove Linen had the higher rate."
+    }
+  },
+  {
+    "id": "ged.math.ur03b.p4.mobile-grooming",
+    "subject": "math",
+    "skill": "unit-rates",
+    "variantGroup": "ged.math.ur03b.p4.mobile-grooming.v1",
+    "passageGroup": null,
+    "passage": null,
+    "figure": null,
+    "difficulty": "hard",
+    "format": "short",
+    "expectedSeconds": 120,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "GPT-6.2 Sol (medium)",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "A mobile pet groomer has six appointments and will hire help using one plan. Plan A charges $96 per block and covers up to 5 appointments per block. Plan B charges $54 per block and covers up to 2 appointments per block. The groomer must buy whole blocks under a single plan and book enough blocks to cover all six appointments. How many dollars less per completed appointment does the cheaper plan cost? Divide each plan’s total cost by the six completed appointments, even if some spaces are unused. Give the difference to the nearest cent.",
+    "choices": [],
+    "solution": {
+      "answer": "5.00",
+      "explanation": "One block under Plan A covers at most 5 appointments, so six appointments require two blocks at a total cost of $192. Plan B requires three blocks at a total cost of $162. Divide each cost by the six completed appointments. Plan A costs $32.00 per appointment and Plan B costs $27.00 per appointment. Plan B costs $5.00 less per appointment.",
+      "accepted": [
+        "5.00",
+        "5",
+        "5.0",
+        "$5.00",
+        "$5",
+        "$5.0",
+        "5 dollars",
+        "5.00 dollars",
+        "$5.00 per completed appointment"
+      ]
+    }
+  },
+  {
+    "id": "ged.math.ur03b.i1.orchard-collection",
+    "subject": "math",
+    "skill": "unit-rates",
+    "variantGroup": "ged.math.ur03b.i1.orchard-collection.v1",
+    "passageGroup": null,
+    "passage": null,
+    "figure": null,
+    "difficulty": "easy",
+    "format": "choice",
+    "expectedSeconds": 60,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "GPT-6.2 Sol (medium)",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "Six orchard pickers collected pears during a three-hour shift. The crew averaged 4 crates per picker for the shift. What does this rate mean?",
+    "choices": [
+      "The crew collected an average of 4 crates for each picker over the whole shift.",
+      "The crew collected an average of 4 crates for each hour of the shift.",
+      "The crew collected a total of 4 crates over the whole shift.",
+      "The crew averaged 4 pickers for each crate collected over the whole shift."
+    ],
+    "solution": {
+      "answer": "The crew collected an average of 4 crates for each picker over the whole shift.",
+      "explanation": "The numerator counts crates of pears, and the denominator counts pickers. The rate says how many crates the crew collected for each picker on average during the whole shift."
+    }
+  },
+  {
+    "id": "ged.math.ur03b.i2.wool-spinning",
+    "subject": "math",
+    "skill": "unit-rates",
+    "variantGroup": "ged.math.ur03b.i2.wool-spinning.v1",
+    "passageGroup": "ged.math.ur03b.i2.wool-spinning.stimulus",
+    "passage": null,
+    "figure": {
+      "file": "ur03b-wool-spinning.png",
+      "description": "A straight line on axes for spinning time in hours and yarn made in meters. The time scale runs from 0 to 8 by 2, and the yarn scale runs from 0 to 300 by 50. The plotted points at 0, 4, and 8 hours show 0, 150, and 300 meters of yarn, respectively."
+    },
+    "difficulty": "medium",
+    "format": "choice",
+    "expectedSeconds": 90,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "GPT-6.2 Sol (medium)",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "The graph shows how much yarn a spinner makes at a steady pace. Which statement gives the spinner’s rate?",
+    "choices": [
+      "The spinner makes 150.0 meters of yarn per hour.",
+      "The spinner makes 75.0 meters of yarn per hour.",
+      "The spinner makes 37.5 meters of yarn per hour.",
+      "The spinner makes 112.5 meters of yarn per hour."
+    ],
+    "solution": {
+      "answer": "The spinner makes 37.5 meters of yarn per hour.",
+      "explanation": "From hour 4 to hour 8, the amount of yarn increases from 150 to 300 meters. Divide the 150-meter increase by the 4-hour interval to get 37.5 meters of yarn per hour."
+    }
+  },
+  {
+    "id": "ged.math.ur03b.i3.diving-tank",
+    "subject": "math",
+    "skill": "unit-rates",
+    "variantGroup": "ged.math.ur03b.i3.diving-tank.v1",
+    "passageGroup": "ged.math.ur03b.i3.diving-tank.stimulus",
+    "passage": "| Elapsed time (minutes) | Tank pressure (psi) |\n| ---: | ---: |\n| 6 | 2,700 |\n| 12 | 2,460 |\n| 21 | 2,100 |",
+    "figure": null,
+    "difficulty": "medium",
+    "format": "short",
+    "expectedSeconds": 90,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "GPT-6.2 Sol (medium)",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "The table records a diving tank’s pressure during a test. The pressure fell at a constant rate. By how many pounds per square inch (psi) did it decrease per minute? Enter a whole number in psi per minute.",
+    "choices": [],
+    "solution": {
+      "answer": "40",
+      "explanation": "From minute 6 to minute 12, the pressure drops by 2,700 − 2,460 = 240 psi over 12 − 6 = 6 minutes. Divide 240 psi by 6 minutes to get a decrease of 40 psi per minute. The next interval gives the same rate, 360 psi over 9 minutes.",
+      "accepted": [
+        "40",
+        "40 psi per minute",
+        "40 psi/min",
+        "40 pounds per square inch per minute"
+      ]
+    }
+  },
+  {
+    "id": "ged.math.ur03b.i4.food-truck-propane",
+    "subject": "math",
+    "skill": "unit-rates",
+    "variantGroup": "ged.math.ur03b.i4.food-truck-propane.v1",
+    "passageGroup": "ged.math.ur03b.i4.food-truck-propane.stimulus",
+    "passage": null,
+    "figure": {
+      "file": "ur03b-food-truck-propane.png",
+      "description": "A graph with time since opening in hours on the horizontal axis and propane remaining in pounds on the vertical axis. The horizontal scale runs from 0 to 16 by 2, and the vertical scale runs from 0 to 33 by 3. Three observations are plotted: 30 pounds at hour 4, 24 pounds at hour 8, and 12 pounds at hour 16."
+    },
+    "difficulty": "hard",
+    "format": "choice",
+    "expectedSeconds": 120,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "GPT-6.2 Sol (medium)",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "A food truck uses propane at a steady rate. The graph shows the amount remaining in the tank at three times after the truck opened. What does the graph show about how the amount remaining changes?",
+    "choices": [
+      "The amount remaining decreases by 0.75 pounds per hour.",
+      "The amount remaining increases by 1.50 pounds per hour.",
+      "The amount remaining decreases by 3.00 pounds per hour.",
+      "The amount remaining decreases by 1.50 pounds per hour."
+    ],
+    "solution": {
+      "answer": "The amount remaining decreases by 1.50 pounds per hour.",
+      "explanation": "From hour 4 to hour 8, the amount remaining goes from 30 pounds to 24 pounds. The amount falls by 6 pounds in 4 hours. Divide 6 pounds by 4 hours to get a decrease of 1.50 pounds per hour."
+    }
+  }
+]

@@ -1,0 +1,1318 @@
+[
+  {
+    "slot": "ID1",
+    "catalog": [
+      {
+        "subject": "math",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.math.fixture-diagnostic",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "math-fixture-diagnostic",
+            "difficulty": "easy",
+            "topic": "Rates and percentages",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.math.fixture-practice",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "math-fixture-practice",
+            "difficulty": "easy",
+            "topic": "Rates and percentages",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "languageArts",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.languagearts.fixture-diagnostic",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "languagearts-fixture-diagnostic",
+            "difficulty": "easy",
+            "topic": "Reading comprehension",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.languagearts.fixture-practice",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "languagearts-fixture-practice",
+            "difficulty": "easy",
+            "topic": "Reading comprehension",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "science",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.science.fixture-diagnostic",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "science-fixture-diagnostic",
+            "difficulty": "easy",
+            "topic": "Experiments and data",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.science.fixture-practice",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "science-fixture-practice",
+            "difficulty": "easy",
+            "topic": "Experiments and data",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "socialStudies",
+        "stimuli": {
+          "interpret-data.city-street-tree-counts": "Bramblewick street-tree register, 2024 (fictional instructional data). The chart counts new street trees planted by the city in each ward."
+        },
+        "questions": [
+          {
+            "id": "ged.socialstudies.city-street-tree-counts",
+            "skill": "interpret-data",
+            "format": "choice",
+            "prompt": "How many street trees did the city plant in the South ward in 2024?",
+            "expectedSeconds": 60,
+            "variantGroup": "interpret-data.city-street-tree-counts",
+            "difficulty": "easy",
+            "topic": "Numbers and graphs",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "24 trees",
+              "explanation": "Locate South on the horizontal axis. The top of the South bar aligns with 24 on the vertical axis, which gives the number of new street trees planted there."
+            },
+            "number": 1,
+            "choices": [
+              "12 trees",
+              "24 trees",
+              "18 trees",
+              "30 trees"
+            ],
+            "passageGroup": "socialStudies.interpret-data.city-street-tree-counts",
+            "stimulus": "interpret-data.city-street-tree-counts",
+            "figure": {
+              "asset": "assets/ged/media/street-trees-2024.png",
+              "description": "Bar chart titled Street trees planted, 2024. The horizontal axis lists four city wards. The vertical axis is the number of trees planted, from 0 to 36 in steps of 6 trees. North has 18 trees, East has 30, South has 24, and West has 12."
+            }
+          },
+          {
+            "id": "ged.socialstudies.fixture-diagnostic",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "socialstudies-fixture-diagnostic",
+            "difficulty": "easy",
+            "topic": "Historical sources",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      }
+    ],
+    "id": "ged.socialstudies.city-street-tree-counts",
+    "subject": "socialStudies",
+    "format": "choice",
+    "prompt": "How many street trees did the city plant in the South ward in 2024?",
+    "passage": "Bramblewick street-tree register, 2024 (fictional instructional data). The chart counts new street trees planted by the city in each ward.",
+    "choices": [
+      "12 trees",
+      "24 trees",
+      "18 trees",
+      "30 trees"
+    ],
+    "entry": "24 trees",
+    "asset": "assets/ged/media/street-trees-2024.png",
+    "figurePath": "/home/wmoe/Programming/Work/testtake/questionbank/ged_original/pilots/social-interpret-data/runs/20261211T085322Z/bank/media/street-trees-2024.png",
+    "description": "Bar chart titled Street trees planted, 2024. The horizontal axis lists four city wards. The vertical axis is the number of trees planted, from 0 to 36 in steps of 6 trees. North has 18 trees, East has 30, South has 24, and West has 12.",
+    "explanation": "Locate South on the horizontal axis. The top of the South bar aligns with 24 on the vertical axis, which gives the number of new street trees planted there.",
+    "probes": {}
+  },
+  {
+    "slot": "ID2",
+    "catalog": [
+      {
+        "subject": "math",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.math.fixture-diagnostic",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "math-fixture-diagnostic",
+            "difficulty": "easy",
+            "topic": "Rates and percentages",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.math.fixture-practice",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "math-fixture-practice",
+            "difficulty": "easy",
+            "topic": "Rates and percentages",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "languageArts",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.languagearts.fixture-diagnostic",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "languagearts-fixture-diagnostic",
+            "difficulty": "easy",
+            "topic": "Reading comprehension",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.languagearts.fixture-practice",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "languagearts-fixture-practice",
+            "difficulty": "easy",
+            "topic": "Reading comprehension",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "science",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.science.fixture-diagnostic",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "science-fixture-diagnostic",
+            "difficulty": "easy",
+            "topic": "Experiments and data",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.science.fixture-practice",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "science-fixture-practice",
+            "difficulty": "easy",
+            "topic": "Experiments and data",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "socialStudies",
+        "stimuli": {
+          "interpret-data.historical-water-connections-table": "Rook’s End waterworks register (fictional instructional data)\nNewly connected homes by year\n\n1911: 31 homes\n1912: 39 homes\n1913: 48 homes\n1914: 43 homes"
+        },
+        "questions": [
+          {
+            "id": "ged.socialstudies.fixture-diagnostic",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "socialstudies-fixture-diagnostic",
+            "difficulty": "easy",
+            "topic": "Historical sources",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.socialstudies.historical-water-connections-table",
+            "skill": "interpret-data",
+            "format": "short",
+            "prompt": "How many homes did the town connect to its water system in 1913? Enter the number only.",
+            "expectedSeconds": 60,
+            "variantGroup": "interpret-data.historical-water-connections-table",
+            "difficulty": "easy",
+            "topic": "Numbers and graphs",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "48",
+              "explanation": "Read the row labeled 1913. It lists 48 homes newly connected that year.",
+              "accepted": [
+                "48"
+              ]
+            },
+            "number": 2,
+            "passageGroup": "socialStudies.interpret-data.historical-water-connections-table",
+            "stimulus": "interpret-data.historical-water-connections-table"
+          }
+        ]
+      }
+    ],
+    "id": "ged.socialstudies.historical-water-connections-table",
+    "subject": "socialStudies",
+    "format": "short",
+    "prompt": "How many homes did the town connect to its water system in 1913? Enter the number only.",
+    "passage": "Rook’s End waterworks register (fictional instructional data)\nNewly connected homes by year\n\n1911: 31 homes\n1912: 39 homes\n1913: 48 homes\n1914: 43 homes",
+    "choices": [],
+    "entry": "48.0",
+    "asset": null,
+    "figurePath": null,
+    "description": null,
+    "explanation": "Read the row labeled 1913. It lists 48 homes newly connected that year.",
+    "probes": {
+      "48": "correct",
+      "48.0": "correct",
+      "49": "incorrect"
+    }
+  },
+  {
+    "slot": "ID3",
+    "catalog": [
+      {
+        "subject": "math",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.math.fixture-diagnostic",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "math-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Rates and percentages",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.math.fixture-practice",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "math-fixture-practice",
+            "difficulty": "medium",
+            "topic": "Rates and percentages",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "languageArts",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.languagearts.fixture-diagnostic",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "languagearts-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Reading comprehension",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.languagearts.fixture-practice",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "languagearts-fixture-practice",
+            "difficulty": "medium",
+            "topic": "Reading comprehension",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "science",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.science.fixture-diagnostic",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "science-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Experiments and data",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.science.fixture-practice",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "science-fixture-practice",
+            "difficulty": "medium",
+            "topic": "Experiments and data",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "socialStudies",
+        "stimuli": {
+          "interpret-data.seasonal-market-stall-gap": "Stalls occupied on the first Saturday of each month, 2025 (fictional instructional data)\n\nMay — Cedar Market: 18 stalls; Moss Market: 34 stalls\nJune — Cedar Market: 23 stalls; Moss Market: 30 stalls\nJuly — Cedar Market: 28 stalls; Moss Market: 27 stalls"
+        },
+        "questions": [
+          {
+            "id": "ged.socialstudies.fixture-diagnostic",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "socialstudies-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Historical sources",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.socialstudies.seasonal-market-stall-gap",
+            "skill": "interpret-data",
+            "format": "choice",
+            "prompt": "How did the gap in occupied stalls between the markets change from May to July?",
+            "expectedSeconds": 90,
+            "variantGroup": "interpret-data.seasonal-market-stall-gap",
+            "difficulty": "medium",
+            "topic": "Numbers and graphs",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "It narrowed from 16 stalls to 1 stall, with Cedar Market moving ahead.",
+              "explanation": "In May, Moss led by 34 − 18 = 16 stalls. In July, Cedar had 28 stalls and Moss had 27, so Cedar led by 1 stall. The gap narrowed and the market in front changed."
+            },
+            "number": 2,
+            "choices": [
+              "It narrowed from 16 stalls to 7 stalls, with Moss Market still ahead.",
+              "It widened from 7 stalls to 16 stalls, with Moss Market still ahead.",
+              "It narrowed from 16 stalls to 1 stall, with Moss Market still ahead.",
+              "It narrowed from 16 stalls to 1 stall, with Cedar Market moving ahead."
+            ],
+            "passageGroup": "socialStudies.interpret-data.seasonal-market-stall-gap",
+            "stimulus": "interpret-data.seasonal-market-stall-gap"
+          }
+        ]
+      }
+    ],
+    "id": "ged.socialstudies.seasonal-market-stall-gap",
+    "subject": "socialStudies",
+    "format": "choice",
+    "prompt": "How did the gap in occupied stalls between the markets change from May to July?",
+    "passage": "Stalls occupied on the first Saturday of each month, 2025 (fictional instructional data)\n\nMay — Cedar Market: 18 stalls; Moss Market: 34 stalls\nJune — Cedar Market: 23 stalls; Moss Market: 30 stalls\nJuly — Cedar Market: 28 stalls; Moss Market: 27 stalls",
+    "choices": [
+      "It narrowed from 16 stalls to 7 stalls, with Moss Market still ahead.",
+      "It widened from 7 stalls to 16 stalls, with Moss Market still ahead.",
+      "It narrowed from 16 stalls to 1 stall, with Moss Market still ahead.",
+      "It narrowed from 16 stalls to 1 stall, with Cedar Market moving ahead."
+    ],
+    "entry": "It narrowed from 16 stalls to 1 stall, with Cedar Market moving ahead.",
+    "asset": null,
+    "figurePath": null,
+    "description": null,
+    "explanation": "In May, Moss led by 34 − 18 = 16 stalls. In July, Cedar had 28 stalls and Moss had 27, so Cedar led by 1 stall. The gap narrowed and the market in front changed.",
+    "probes": {}
+  },
+  {
+    "slot": "ID4",
+    "catalog": [
+      {
+        "subject": "math",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.math.fixture-diagnostic",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "math-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Rates and percentages",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.math.fixture-practice",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "math-fixture-practice",
+            "difficulty": "medium",
+            "topic": "Rates and percentages",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "languageArts",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.languagearts.fixture-diagnostic",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "languagearts-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Reading comprehension",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.languagearts.fixture-practice",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "languagearts-fixture-practice",
+            "difficulty": "medium",
+            "topic": "Reading comprehension",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "science",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.science.fixture-diagnostic",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "science-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Experiments and data",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.science.fixture-practice",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "science-fixture-practice",
+            "difficulty": "medium",
+            "topic": "Experiments and data",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "socialStudies",
+        "stimuli": {
+          "interpret-data.walking-commute-share-change": "Shore Ward commute surveys, 2025 (fictional instructional data)\nCounts of surveyed employed adults and those who walked to work\n\nSpring: 400 surveyed; 80 walked\nAutumn: 420 surveyed; 105 walked"
+        },
+        "questions": [
+          {
+            "id": "ged.socialstudies.fixture-diagnostic",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "socialstudies-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Historical sources",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.socialstudies.walking-commute-share-change",
+            "skill": "interpret-data",
+            "format": "short",
+            "prompt": "By how many percentage points did the share who walked to work increase from spring to autumn? Enter the number only.",
+            "expectedSeconds": 90,
+            "variantGroup": "interpret-data.walking-commute-share-change",
+            "difficulty": "medium",
+            "topic": "Numbers and graphs",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "5",
+              "explanation": "For each survey, divide the number who walked by the number surveyed in that season. Spring was 80/400 = 20%; autumn was 105/420 = 25%. The difference is 5 percentage points.",
+              "accepted": [
+                "5"
+              ]
+            },
+            "number": 2,
+            "passageGroup": "socialStudies.interpret-data.walking-commute-share-change",
+            "stimulus": "interpret-data.walking-commute-share-change"
+          }
+        ]
+      }
+    ],
+    "id": "ged.socialstudies.walking-commute-share-change",
+    "subject": "socialStudies",
+    "format": "short",
+    "prompt": "By how many percentage points did the share who walked to work increase from spring to autumn? Enter the number only.",
+    "passage": "Shore Ward commute surveys, 2025 (fictional instructional data)\nCounts of surveyed employed adults and those who walked to work\n\nSpring: 400 surveyed; 80 walked\nAutumn: 420 surveyed; 105 walked",
+    "choices": [],
+    "entry": "5.0",
+    "asset": null,
+    "figurePath": null,
+    "description": null,
+    "explanation": "For each survey, divide the number who walked by the number surveyed in that season. Spring was 80/400 = 20%; autumn was 105/420 = 25%. The difference is 5 percentage points.",
+    "probes": {
+      "5": "correct",
+      "5.0": "correct",
+      "6": "incorrect"
+    }
+  },
+  {
+    "slot": "ID5",
+    "catalog": [
+      {
+        "subject": "math",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.math.fixture-diagnostic",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "math-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Rates and percentages",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.math.fixture-practice",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "math-fixture-practice",
+            "difficulty": "medium",
+            "topic": "Rates and percentages",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "languageArts",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.languagearts.fixture-diagnostic",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "languagearts-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Reading comprehension",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.languagearts.fixture-practice",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "languagearts-fixture-practice",
+            "difficulty": "medium",
+            "topic": "Reading comprehension",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "science",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.science.fixture-diagnostic",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "science-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Experiments and data",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.science.fixture-practice",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "science-fixture-practice",
+            "difficulty": "medium",
+            "topic": "Experiments and data",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "socialStudies",
+        "stimuli": {
+          "interpret-data.canal-crossing-access-survey": "Canal district access counts, 2023 and 2024 (fictional instructional data)\nPercentage of households in each town within 1 kilometer of a public canal crossing\n\nWillow: 50% in 2023; 60% in 2024\nReed: 50% in 2023; 45% in 2024\nAlder: 40% in 2023; 40% in 2024"
+        },
+        "questions": [
+          {
+            "id": "ged.socialstudies.canal-crossing-access-survey",
+            "skill": "interpret-data",
+            "format": "choice",
+            "prompt": "Which statement is supported for the towns and years shown?",
+            "expectedSeconds": 90,
+            "variantGroup": "interpret-data.canal-crossing-access-survey",
+            "difficulty": "medium",
+            "topic": "Numbers and graphs",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "Willow was the only town where the share living within 1 kilometer of a crossing increased.",
+              "explanation": "Willow’s share rose from 50% to 60%, Reed’s fell from 50% to 45%, and Alder’s stayed at 40%. Willow tied with Reed in 2023. The displayed shares apply to the listed period, and the number of households in each town would be needed to compare counts."
+            },
+            "number": 1,
+            "choices": [
+              "Willow was the only town where the share living within 1 kilometer of a crossing increased.",
+              "Willow had a higher share living within 1 kilometer of a crossing than either other town in both years.",
+              "Reed had the fewest households within 1 kilometer of a crossing in 2024.",
+              "Willow will have a larger share living within 1 kilometer of a crossing in 2025 than it did in 2024."
+            ],
+            "passageGroup": "socialStudies.interpret-data.canal-crossing-access-survey",
+            "stimulus": "interpret-data.canal-crossing-access-survey"
+          },
+          {
+            "id": "ged.socialstudies.fixture-diagnostic",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "socialstudies-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Historical sources",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      }
+    ],
+    "id": "ged.socialstudies.canal-crossing-access-survey",
+    "subject": "socialStudies",
+    "format": "choice",
+    "prompt": "Which statement is supported for the towns and years shown?",
+    "passage": "Canal district access counts, 2023 and 2024 (fictional instructional data)\nPercentage of households in each town within 1 kilometer of a public canal crossing\n\nWillow: 50% in 2023; 60% in 2024\nReed: 50% in 2023; 45% in 2024\nAlder: 40% in 2023; 40% in 2024",
+    "choices": [
+      "Willow was the only town where the share living within 1 kilometer of a crossing increased.",
+      "Willow had a higher share living within 1 kilometer of a crossing than either other town in both years.",
+      "Reed had the fewest households within 1 kilometer of a crossing in 2024.",
+      "Willow will have a larger share living within 1 kilometer of a crossing in 2025 than it did in 2024."
+    ],
+    "entry": "Willow was the only town where the share living within 1 kilometer of a crossing increased.",
+    "asset": null,
+    "figurePath": null,
+    "description": null,
+    "explanation": "Willow’s share rose from 50% to 60%, Reed’s fell from 50% to 45%, and Alder’s stayed at 40%. Willow tied with Reed in 2023. The displayed shares apply to the listed period, and the number of households in each town would be needed to compare counts.",
+    "probes": {}
+  },
+  {
+    "slot": "ID6",
+    "catalog": [
+      {
+        "subject": "math",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.math.fixture-diagnostic",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 120,
+            "variantGroup": "math-fixture-diagnostic",
+            "difficulty": "hard",
+            "topic": "Rates and percentages",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.math.fixture-practice",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 120,
+            "variantGroup": "math-fixture-practice",
+            "difficulty": "hard",
+            "topic": "Rates and percentages",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "languageArts",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.languagearts.fixture-diagnostic",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 120,
+            "variantGroup": "languagearts-fixture-diagnostic",
+            "difficulty": "hard",
+            "topic": "Reading comprehension",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.languagearts.fixture-practice",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 120,
+            "variantGroup": "languagearts-fixture-practice",
+            "difficulty": "hard",
+            "topic": "Reading comprehension",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "science",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.science.fixture-diagnostic",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 120,
+            "variantGroup": "science-fixture-diagnostic",
+            "difficulty": "hard",
+            "topic": "Experiments and data",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.science.fixture-practice",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 120,
+            "variantGroup": "science-fixture-practice",
+            "difficulty": "hard",
+            "topic": "Experiments and data",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "socialStudies",
+        "stimuli": {
+          "interpret-data.alert-enrollment-count-versus-rate": "Rindle City emergency-alert enrollment at the end of 2025 (fictional instructional data)\n\nAlder Ward: 360 households enrolled out of 600 eligible\nCreek Ward: 260 households enrolled out of 500 eligible\nBridge Ward: 180 households enrolled out of 240 eligible\n\nA city newsletter claims that Alder had both the most households enrolled and the highest share of eligible households enrolled."
+        },
+        "questions": [
+          {
+            "id": "ged.socialstudies.alert-enrollment-count-versus-rate",
+            "skill": "interpret-data",
+            "format": "choice",
+            "prompt": "Which conclusion best evaluates the newsletter’s claim using the data?",
+            "expectedSeconds": 120,
+            "variantGroup": "interpret-data.alert-enrollment-count-versus-rate",
+            "difficulty": "hard",
+            "topic": "Numbers and graphs",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "Only the first part is correct. Alder had the most enrollments, while Bridge had the highest enrollment rate at 75%.",
+              "explanation": "Alder’s 360 enrollments are the largest count. The rates divide each ward’s enrollments by that ward’s eligible households: Alder 360/600 = 60%, Creek 260/500 = 52%, and Bridge 180/240 = 75%. Bridge leads on rate, so only the count portion of the claim is correct."
+            },
+            "number": 1,
+            "choices": [
+              "Both parts are correct because Alder recorded the most enrollments and had the largest number of eligible households.",
+              "Only the first part is correct. Alder had the most enrollments, while Bridge had the highest enrollment rate at 75%.",
+              "Both parts are wrong because Bridge had the highest enrollment rate, so it must also have had the most households enrolled.",
+              "Only the first part is correct. Alder accounted for 45% of all enrollments across the three wards, which is its enrollment rate."
+            ],
+            "passageGroup": "socialStudies.interpret-data.alert-enrollment-count-versus-rate",
+            "stimulus": "interpret-data.alert-enrollment-count-versus-rate"
+          },
+          {
+            "id": "ged.socialstudies.fixture-diagnostic",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 120,
+            "variantGroup": "socialstudies-fixture-diagnostic",
+            "difficulty": "hard",
+            "topic": "Historical sources",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      }
+    ],
+    "id": "ged.socialstudies.alert-enrollment-count-versus-rate",
+    "subject": "socialStudies",
+    "format": "choice",
+    "prompt": "Which conclusion best evaluates the newsletter’s claim using the data?",
+    "passage": "Rindle City emergency-alert enrollment at the end of 2025 (fictional instructional data)\n\nAlder Ward: 360 households enrolled out of 600 eligible\nCreek Ward: 260 households enrolled out of 500 eligible\nBridge Ward: 180 households enrolled out of 240 eligible\n\nA city newsletter claims that Alder had both the most households enrolled and the highest share of eligible households enrolled.",
+    "choices": [
+      "Both parts are correct because Alder recorded the most enrollments and had the largest number of eligible households.",
+      "Only the first part is correct. Alder had the most enrollments, while Bridge had the highest enrollment rate at 75%.",
+      "Both parts are wrong because Bridge had the highest enrollment rate, so it must also have had the most households enrolled.",
+      "Only the first part is correct. Alder accounted for 45% of all enrollments across the three wards, which is its enrollment rate."
+    ],
+    "entry": "Only the first part is correct. Alder had the most enrollments, while Bridge had the highest enrollment rate at 75%.",
+    "asset": null,
+    "figurePath": null,
+    "description": null,
+    "explanation": "Alder’s 360 enrollments are the largest count. The rates divide each ward’s enrollments by that ward’s eligible households: Alder 360/600 = 60%, Creek 260/500 = 52%, and Bridge 180/240 = 75%. Bridge leads on rate, so only the count portion of the claim is correct.",
+    "probes": {}
+  }
+]

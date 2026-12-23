@@ -1,0 +1,61 @@
+[
+  {
+    "label": "Q001",
+    "prompt": "On a test track, a toy cart travels 18 meters in 6 seconds. What is its average speed in meters per second? Enter only the number.",
+    "format": "short",
+    "choices": []
+  },
+  {
+    "label": "Q002",
+    "prompt": "If each pump runs for 15 minutes, which delivers more water into the channel, and by how much?",
+    "format": "choice",
+    "passage": "A classroom model of a stream uses a pump to send water into a channel. Some water goes through a bypass tube and returns to the source. The rest goes into the channel. The class can install either of two pumps.\n\nPump A moves 240 mL every 4 minutes. One fifth of that volume goes through the bypass tube.\n\nPump B moves 210 mL every 3 minutes. One third of that volume goes through the bypass tube.\n\nEach pump moves water at a constant rate when it is running.",
+    "choices": [
+      "Pump A delivers 170 mL more.",
+      "Pump B delivers 150 mL more.",
+      "Pump A delivers 20 mL more.",
+      "Pump B delivers 330 mL more."
+    ]
+  },
+  {
+    "label": "Q003",
+    "prompt": "How much water evaporated from Tray B, in milliliters? Enter only the number.",
+    "format": "short",
+    "passage": "Students record the volume of water in three trays at the start and end of a classroom evaporation test. No water is added or spilled.\n\nTray A: Start 0.80 L, end 0.65 L.\nTray B: Start 0.72 L, end 0.49 L.\nTray C: Start 0.95 L, end 0.48 L.\n\n1 liter = 1,000 milliliters.",
+    "choices": []
+  },
+  {
+    "label": "Q004",
+    "prompt": "What is the average pressure the container exerts on the table?",
+    "format": "choice",
+    "passage": "A container rests on a table. Its entire rectangular base touches the table. The base measures 0.50 meter by 0.40 meter. The container and its contents exert a downward force of 60 newtons.\n\nBase area = length × width.\nAverage pressure = force ÷ base area.\nA force in newtons divided by an area in square meters gives pressure in pascals.",
+    "choices": [
+      "12 pascals",
+      "300 pascals",
+      "300 newtons",
+      "120 pascals"
+    ]
+  },
+  {
+    "label": "Q005",
+    "prompt": "A class calculates that a sample cut from a uniform tile has a density of 2.6 grams per cubic centimeter. What does this result mean?",
+    "format": "choice",
+    "choices": [
+      "The entire sample has a mass of 2.6 grams.",
+      "The entire sample has a volume of 2.6 cubic centimeters.",
+      "One gram of the tile material occupies 2.6 cubic centimeters.",
+      "One cubic centimeter of the tile material has a mass of 2.6 grams."
+    ]
+  },
+  {
+    "label": "Q006",
+    "prompt": "Students pour water containing small beads through two mesh screens. Screen A catches 36 of its sample’s 48 beads. Screen B catches 42 of its sample’s 60 beads. Which conclusion about the proportion of beads caught is supported by the test?",
+    "format": "choice",
+    "choices": [
+      "Screen A caught the larger share. It caught 75%, and Screen B caught 70%.",
+      "Screen B caught the larger share. It caught 42 beads, and Screen A caught 36.",
+      "Screen B caught the larger share. It let through 30%, and Screen A let through 25%.",
+      "The screens caught equal shares. Each screen caught more than half of its starting beads."
+    ]
+  }
+]

@@ -1,0 +1,23 @@
+00:00 +0: loading /tmp/ged-percent-flutter.Dsv1tX/test/ged_pilot_phone_test.dart
+00:00 +0: QR1 at 320 logical pixels
+QR1 scoring "3" → correct
+QR1 scoring "3.0" → correct
+QR1 scoring "4" → incorrect
+QR1 production practice path passed (short)
+00:01 +1: QR2 at 320 logical pixels
+QR2 production practice path passed (choice)
+00:02 +2: QR3 at 320 logical pixels
+QR3 scoring "230" → correct
+QR3 scoring "230.0" → correct
+QR3 scoring "231" → incorrect
+QR3 full passage bounds Size(247.0, 286.0)
+QR3 production practice path passed (short)
+00:02 +3: QR4 at 320 logical pixels
+QR4 full passage bounds Size(247.0, 364.0)
+QR4 production practice path passed (choice)
+00:02 +4: QR5 at 320 logical pixels
+QR5 production practice path passed (choice)
+00:03 +5: QR6 at 320 logical pixels
+QR6 full passage bounds Size(247.0, 520.0)
+QR6 production practice path passed (choice)
+00:03 +6: All tests passed!

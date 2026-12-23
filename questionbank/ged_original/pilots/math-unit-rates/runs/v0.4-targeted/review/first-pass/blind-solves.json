@@ -1,0 +1,87 @@
+{
+  "C1": {
+    "answer": "12 visitors per tour",
+    "reasoning": "Divide 96 visitors by 8 tours, giving 12 visitors per tour. Verify 12 × 8 = 96.",
+    "units": "visitors per tour",
+    "tentative_concerns": [],
+    "targeted_evidence": {
+      "distractors": {
+        "8 visitors per tour": "Copies the number of tours as a rate.",
+        "88 visitors per tour": "Subtracts 8 from 96 instead of dividing.",
+        "96 visitors per tour": "Copies the total attendance as a rate."
+      }
+    }
+  },
+  "C2": {
+    "answer": "4.75",
+    "reasoning": "Read both values from the South zone row. Divide 57 pounds by 12 bags to get exactly 4.75 pounds per bag. The quotient is a terminating decimal, so no rounding is needed.",
+    "units": "pounds per bag",
+    "tentative_concerns": [
+      "Wrapped row legibility still needs production-widget verification."
+    ],
+    "targeted_evidence": {
+      "row_clarity": "North zone explicitly states 42 pounds and 8 bags. South zone explicitly states 57 pounds and 12 bags. Dune zone explicitly states 55 pounds and 10 bags. Each line begins with a zone label and supplies both complete units in plain text. Each quantity retains its unit when wrapped, and the period separates the two quantities within a row.",
+      "precision": "4.75 is exact; the other rows do not enter the computation."
+    }
+  },
+  "P1": {
+    "answer": "Route Pine at 13 letters per minute",
+    "reasoning": "Route Oak: 132 letters ÷ 12 minutes = 11 letters per minute. Route Pine: 104 letters ÷ 8 minutes = 13 letters per minute. Pine is faster because 13 > 11.",
+    "units": "letters per minute",
+    "tentative_concerns": [],
+    "targeted_evidence": {
+      "totals_only": "Comparing totals ranks Oak above Pine because 132 > 104, the reverse of the rate ranking. Both routes use letters and minutes, so the units are already comparable.",
+      "distractors": {
+        "Route Oak at 11 letters per minute": "Calculates Oak’s rate correctly but chooses the route with more total letters.",
+        "Route Oak at 132 letters per minute": "Chooses the larger letter total and reports that total as a rate without using time.",
+        "Route Pine at 8 letters per minute": "Reports Pine’s stated duration as a rate."
+      }
+    }
+  },
+  "P2": {
+    "answer": "Trial 2 at 0.4 kilograms per minute",
+    "reasoning": "Trial 1 uses grams while Trial 2 uses kilograms, and both durations are in minutes. For Trial 1, (3,600 g / 12 min) × (1 kg / 1,000 g) = 0.3 kg/min. Grams cancel between the mass rate numerator and the conversion factor denominator. Trial 2 is 6.4 kg / 16 min = 0.4 kg/min. Trial 2 is faster because 0.4 > 0.3.",
+    "units": "kilograms per minute",
+    "tentative_concerns": [],
+    "targeted_evidence": {
+      "raw_number_comparison": "Comparing 3,600 > 6.4 directly is invalid because they represent masses in different units and span different durations. Even dividing by time without converting gives 300 g/min and 0.4 kg/min. Comparing 300 > 0.4 as raw numbers still ranks Trial 1 first, reversing the correct ranking, because the two rates express mass in different units.",
+      "alternative_route": "Convert Trial 2 to 6,400 g and compare in grams per minute. Trial 1 is 300 g/min and Trial 2 is 400 g/min.",
+      "distractors": {
+        "Trial 1 at 300 kilograms per minute": "Computes 3,600 ÷ 12, relabels grams per minute as kilograms per minute, and chooses the larger raw number.",
+        "Trial 1 at 0.3 kilograms per minute": "Computes a valid converted rate but treats the smaller rate as the faster rate.",
+        "Trial 2 at 6.4 kilograms per minute": "Copies the released mass from Trial 2 as a rate and ignores its 16-minute duration."
+      }
+    }
+  },
+  "I1": {
+    "answer": "6",
+    "reasoning": "From hour 2 to hour 5, the number needing repair drops by 74 − 56 = 18 books in 5 − 2 = 3 hours, so 18/3 = 6 fewer books for each additional hour. From hour 5 to hour 9, it drops by 56 − 32 = 24 books in 4 hours, giving the same rate. The signed change is −6 books per hour, and the prompt asks for the positive amount of decrease.",
+    "units": "books per hour",
+    "tentative_concerns": [
+      "Wrapped row legibility still needs production-widget verification."
+    ],
+    "targeted_evidence": {
+      "row_clarity": "Each line labels its elapsed time with ‘After’ and ‘hours’ and attaches ‘books still need repair’ to the corresponding count. The 2-hour, 5-hour, and 9-hour observations repeat the same complete label and unit structure in plain text.",
+      "reasoning_route": "The number of books still needing repair is a remaining total at each time, so use the change in books over the change in time. No single observed remaining total divided by its elapsed time produces 6."
+    }
+  },
+  "I2": {
+    "answer": "The number of parked cars increases by 2 cars per minute.",
+    "reasoning": "Use the first two marked observations, (10 minutes, 30 cars) and (30 minutes, 70 cars). The change is (70 − 30) cars ÷ (30 − 10) minutes = +40/20 = +2 cars per minute. The positive sign means that the number of parked cars rises by 2 for each additional minute over the period shown. The next pair confirms the rate with +60 cars in +30 minutes.",
+    "units": "cars per minute",
+    "tentative_concerns": [
+      "The source PNG was visually inspected at its supplied size of 720 × 648 pixels. The 320 logical px production-widget render is still pending."
+    ],
+    "targeted_evidence": {
+      "figure": "The horizontal axis reads ‘Minutes after opening’ and labels 0 through 60 by tens. The vertical axis reads ‘Number of parked cars’ and labels 0 through 140 by tens. The connected marked observations are (10, 30), (30, 70), and (60, 130), matching the description.",
+      "easiest_marked_pair": "The first pair spans 2 horizontal tick intervals and 4 vertical tick intervals, the fewest intervals of any marked pair. The shortest span between marked observations is 20 minutes.",
+      "single_cell_and_ticks": "A single grid cell spans 10 minutes and 10 cars, so its diagonal represents 1 car/minute, different from the +2 slope. There is no marked pair one tick apart on the horizontal axis or vertical axis. A reader can use visible unmarked line intersections such as (10, 30) and (20, 50), which span one horizontal tick and two vertical ticks. The reader still has to read two plotted values and account for a 20-car rise in 10 minutes.",
+      "single_observation_ratios": "30/10 = 3, 70/30 = 7/3, and 130/60 = 13/6 cars per minute. None equals 2. The first observed count is 30 cars at minute 10, and the represented line extrapolates to 10 cars at minute 0. The actual plot begins at minute 10.",
+      "distractors": {
+        "The number of parked cars increases by 1 car per minute.": "Divides one vertical tick step of 10 cars by one horizontal tick step of 10 minutes as if the plotted line followed a single-cell diagonal.",
+        "The number of parked cars increases by 3 cars per minute.": "Divides the first observed total of 30 cars by its elapsed time of 10 minutes.",
+        "The number of parked cars decreases by 2 cars per minute.": "Finds the correct magnitude but reverses the subtraction on one axis or reads the direction of change backwards."
+      }
+    }
+  }
+}

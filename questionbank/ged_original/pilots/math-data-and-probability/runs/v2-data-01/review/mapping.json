@@ -1,0 +1,124 @@
+{
+  "1A": {
+    "slot": "DP1",
+    "version": 1,
+    "id": "ged.math.book-drop-location-bar-chart",
+    "solution": {
+      "answer": "25 books",
+      "explanation": "The top of the East bar lines up with 25 on the vertical axis, which counts donated books."
+    }
+  },
+  "1B": {
+    "slot": "DP1",
+    "version": 2,
+    "id": "ged.math.dp-v2-data-01-seed-packet-count",
+    "solution": {
+      "answer": "8 seed packets",
+      "explanation": "Find Birch and use the legend to pick its Saturday bar. The bar ends at 8 on the seed-packet scale."
+    }
+  },
+  "2A": {
+    "slot": "DP4",
+    "version": 2,
+    "id": "ged.math.dp-v2-data-01-repair-cafe-median",
+    "solution": {
+      "answer": "4",
+      "accepted": [
+        "4"
+      ],
+      "explanation": "The frequencies add up to 18 visitors, so use the 9th and 10th values in order. Seven visitors brought 3 items or fewer, and the next five brought 4 items each. The 9th and 10th values are both 4, so the median is 4."
+    }
+  },
+  "2B": {
+    "slot": "DP4",
+    "version": 1,
+    "id": "ged.math.maintenance-response-frequency-median",
+    "solution": {
+      "answer": "3",
+      "explanation": "The median is the fifth observation when the nine times are ordered. The first four observations are 1, 1, 2, and 2 days. The fifth is 3 days.",
+      "accepted": [
+        "3",
+        "3 days"
+      ]
+    }
+  },
+  "3A": {
+    "slot": "DP3",
+    "version": 1,
+    "id": "ged.math.makerspace-two-month-workshop-count",
+    "solution": {
+      "answer": "It increased by 1 sign-up.",
+      "explanation": "The April total was 13 + 18 = 31. The May total was 17 + 15 = 32. The total increased by 32 − 31 = 1 sign-up."
+    }
+  },
+  "3B": {
+    "slot": "DP3",
+    "version": 2,
+    "id": "ged.math.dp-v2-data-01-seed-packet-change",
+    "solution": {
+      "answer": "Maple's count increased by 4 more packets than Cedar's count did.",
+      "explanation": "Maple went from 20 to 28 packets, an increase of 8. Cedar went from 24 to 28 packets, an increase of 4. The difference between the increases is 8 − 4 = 4 packets."
+    }
+  },
+  "4A": {
+    "slot": "DP6",
+    "version": 2,
+    "id": "ged.math.dp-v2-data-01-striped-tile-comparison",
+    "solution": {
+      "answer": "The probability of drawing a striped tile is 40% for each box.",
+      "explanation": "Subtract every removed tile from each box's total. Box A has 8 − 2 = 6 striped tiles out of 18 − 2 − 1 = 15 tiles. Box B has 11 − 3 = 8 striped tiles out of 27 − 3 − 4 = 20 tiles. Both 6/15 and 8/20 equal 2/5, or 40%."
+    }
+  },
+  "4B": {
+    "slot": "DP6",
+    "version": 1,
+    "id": "ged.math.festival-jar-odds-margin",
+    "solution": {
+      "answer": "Jar A by 2.5 percentage points",
+      "explanation": "Jar A has a chance of 9 ÷ 24 = 37.5%. Jar B has a chance of 14 ÷ 40 = 35%. Compare those chances: 37.5 − 35 = 2.5 percentage points in favor of Jar A."
+    }
+  },
+  "5A": {
+    "slot": "DP2",
+    "version": 2,
+    "id": "ged.math.dp-v2-data-01-return-desk-range",
+    "solution": {
+      "answer": "13",
+      "accepted": [
+        "13"
+      ],
+      "explanation": "The greatest count is 31 and the least is 18. Subtract the least count from the greatest to find the range, 31 − 18 = 13 books."
+    }
+  },
+  "5B": {
+    "slot": "DP2",
+    "version": 1,
+    "id": "ged.math.stationery-envelope-weight-range",
+    "solution": {
+      "answer": "7",
+      "explanation": "Subtract the smallest weight from the largest: 19 − 12 = 7 grams.",
+      "accepted": [
+        "7",
+        "7 grams"
+      ]
+    }
+  },
+  "6A": {
+    "slot": "DP5",
+    "version": 1,
+    "id": "ged.math.mixed-color-bag-probability",
+    "solution": {
+      "answer": "7/12",
+      "explanation": "There are 4 + 3 = 7 favorable tokens out of 5 + 4 + 3 = 12 equally likely tokens. The probability is 7/12."
+    }
+  },
+  "6B": {
+    "slot": "DP5",
+    "version": 2,
+    "id": "ged.math.dp-v2-data-01-market-token-draw",
+    "solution": {
+      "answer": "6/12",
+      "explanation": "The numbers that are multiples of 3 or 4 are 3, 4, 6, 8, 9, and 12. Count 12 once because it is on one token. Six of the 12 equally likely tokens meet the condition, so the probability is 6/12."
+    }
+  }
+}

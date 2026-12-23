@@ -1,0 +1,98 @@
+[
+  {
+    "slot": "LE1",
+    "format": "choice",
+    "passage": null,
+    "prompt": "A seed library has 26 labels ready to use. Each sheet it prints adds 8 more labels. Let s be the number of sheets printed and L be the total number of labels available. Which equation relates L to s?",
+    "tools": {
+      "calculator": "basic",
+      "formulaSheet": false
+    },
+    "choices": [
+      "L = 8s",
+      "L = 26s + 8",
+      "L = 26 + 8 + s",
+      "L = 26 + 8s"
+    ]
+  },
+  {
+    "slot": "LE2",
+    "format": "short",
+    "passage": null,
+    "prompt": "Solve for x.\n\nx/4 = -3.5\n\nEnter only the number.",
+    "tools": {
+      "calculator": "basic",
+      "formulaSheet": false
+    },
+    "responseFields": [
+      {
+        "type": "text",
+        "instructions": "Enter only the number."
+      }
+    ]
+  },
+  {
+    "slot": "LE3",
+    "format": "choice",
+    "passage": null,
+    "prompt": "A theater cart can hold at most 180 pounds of cargo. Props weighing 36 pounds are already on the cart. Each carton to be added weighs 12 pounds. Let c be the number of cartons added. Which inequality shows how many cartons can be added without exceeding the cargo limit?",
+    "tools": {
+      "calculator": "basic",
+      "formulaSheet": false
+    },
+    "choices": [
+      "36 + 12c ≤ 180",
+      "36 + 12c ≥ 180",
+      "36 + 12c < 180",
+      "12c ≤ 180"
+    ]
+  },
+  {
+    "slot": "LE4",
+    "format": "short",
+    "passage": null,
+    "prompt": "Solve for x.\n\n4(2x - 3) = 4x + 2\n\nEnter your answer as a decimal.",
+    "tools": {
+      "calculator": "basic",
+      "formulaSheet": false
+    },
+    "responseFields": [
+      {
+        "type": "text",
+        "instructions": "Enter your answer as a decimal."
+      }
+    ]
+  },
+  {
+    "slot": "LE5",
+    "format": "choice",
+    "passage": null,
+    "prompt": "A music club has 97 minutes in a recording booth. Setup takes 18 minutes, and recording each song takes 7 minutes. If the club records as many complete songs as possible, how many songs can it record and how much booth time will remain?",
+    "tools": {
+      "calculator": "basic",
+      "formulaSheet": false
+    },
+    "choices": [
+      "11 songs with 5 minutes left",
+      "11 songs with 2 minutes left",
+      "12 songs with no time left",
+      "13 songs with 6 minutes left"
+    ]
+  },
+  {
+    "slot": "LE6",
+    "format": "choice",
+    "passage": null,
+    "prompt": "Two scanners start warming up at the same time. Scanner A warms up for 8 minutes, then scans 6 pages per minute. Scanner B warms up for 2 minutes, then scans 4 pages per minute. Neither scans during warm-up.\n\nA technician compares the page counts at the end of each whole minute. At which minute will Scanner A first have scanned at least 5 more pages than Scanner B?",
+    "tools": {
+      "calculator": "basic",
+      "formulaSheet": false
+    },
+    "choices": [
+      "Minute 21",
+      "Minute 22",
+      "Minute 23",
+      "Minute 27"
+    ]
+  }
+]

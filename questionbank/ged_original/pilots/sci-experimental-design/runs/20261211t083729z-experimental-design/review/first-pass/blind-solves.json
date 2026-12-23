@@ -1,0 +1,50 @@
+{
+  "reviewer": "OpenAI Codex, independent reviewer",
+  "model": "GPT-6.2 Sol",
+  "settings": {
+    "reasoningEffort": "medium",
+    "sampling": "Inherited, exact values unavailable",
+    "calculator": false,
+    "formulaSheet": false
+  },
+  "started_at": "2026-12-11T08:40:59Z",
+  "completed_at": "2026-12-11T08:41:16Z",
+  "solves": [
+    {
+      "slot": "ED1",
+      "response": "The length of the strip",
+      "difficulty": "easy",
+      "calculation": "The cardstock and widths are the same, and the student uses equal clamp lengths and loads. Strip length is varied deliberately. The end deflection is the measured response."
+    },
+    {
+      "slot": "ED2",
+      "response": "The decrease in water temperature over 10 minutes",
+      "difficulty": "easy",
+      "calculation": "Starting water temperature minus the water temperature after 10 minutes gives the temperature decrease for each sleeve."
+    },
+    {
+      "slot": "ED3",
+      "response": "Setups 1 and 3",
+      "difficulty": "medium",
+      "calculation": "Both setups use 3 cm wheels and the lower start mark. Setup 1 uses rubber and setup 3 uses plastic. The other pairs also vary wheel diameter or start height."
+    },
+    {
+      "slot": "ED4",
+      "response": "It counts each sheet's starting mass along with the mass of water it still holds.",
+      "difficulty": "medium",
+      "calculation": "Wet mass is the sum of dry sheet mass and retained water mass. Different starting masses can change the ranking, so the class should compare wet mass minus dry mass."
+    },
+    {
+      "slot": "ED5",
+      "response": "Use evenly spaced floor marks and a steady beat to guide the chair at the same pace in both conditions.",
+      "difficulty": "easy",
+      "calculation": "The prompt singles out inconsistent speed. Matching the distance moved on each beat standardizes speed, and the sound meter can still measure sound for both conditions. It is the only option that fixes the named variable."
+    },
+    {
+      "slot": "ED6",
+      "response": "Procedure 2, because both conditions are tested each day and each condition uses both spots.",
+      "difficulty": "hard",
+      "calculation": "Testing both conditions at the same time exposes them to the same day's overall sunshine. Switching spots then gives each condition one trial in each position and makes the design less sensitive to the difference in direct sun. Procedure 1 leaves the treatment tied to the day."
+    }
+  ]
+}

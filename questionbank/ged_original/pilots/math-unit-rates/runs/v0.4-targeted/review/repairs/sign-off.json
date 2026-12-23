@@ -1,0 +1,60 @@
+{
+  "Item 1": {
+    "source_id": "ged.math.ur01.c1",
+    "original_slot": "C1",
+    "key": "$4.50",
+    "key_agreement": true,
+    "editorial_sign_off": "approved",
+    "finding": "The repair preserves direct rate calculation and replaces the overlapping remainder distractors and unsupported whole-dollar rounding with reciprocal, remainder-as-decimal, and subtraction errors."
+  },
+  "Item 2": {
+    "source_id": "ged.math.ur01.p1",
+    "original_slot": "P1",
+    "key": "Kiln B at 3.50 kilowatt-hours per hour",
+    "key_agreement": true,
+    "editorial_sign_off": "approved",
+    "finding": "The repair requires normalizing both totals to one hour. The distractors select the higher normalized rate, treat the lower total as an hourly rate, or reverse the winning rate."
+  },
+  "Item 3": {
+    "source_id": "ged.math.ur02.wax-pouring",
+    "original_slot": "C1",
+    "key": "30 grams per minute",
+    "key_agreement": true,
+    "editorial_sign_off": "approved",
+    "finding": "The unsupported clock-reading error is replaced by adding the given mass and duration. Subtraction and multiplication remain distinct errors using the same stated inputs."
+  },
+  "Item 4": {
+    "source_id": "ged.math.ur02.sign-language-captioning",
+    "original_slot": "I1",
+    "key": "In one hour of editing, the team captions 4 minutes of video.",
+    "key_agreement": true,
+    "editorial_sign_off": "approved",
+    "finding": "All three alternatives stay within the stated captioning task and follow from distinct errors in interpreting the quantities or time units."
+  },
+  "Item 5": {
+    "source_id": "ged.math.ur03a.p2",
+    "original_slot": "P2",
+    "key": "Plotter A, 0.80 milliliters per copy",
+    "key_agreement": true,
+    "editorial_sign_off": "approved",
+    "finding": "The revised comparison requires converting microliters to milliliters and normalizing the copy count. The stated factor suffices, and the wrong choices still follow from original-amount comparison, savings reported as the rate, and rate reversal."
+  },
+  "Item 6": {
+    "source_id": "ged.math.ur03b.c3.stamp-pads",
+    "original_slot": "C3",
+    "key": "$3.00 per pad",
+    "key_agreement": true,
+    "editorial_sign_off": "approved",
+    "finding": "The labeled sentences remove Markdown syntax and preserve all quantities and their roles. The three distractors still follow from the passage.",
+    "device_verification": "pending separate 320 logical px app check"
+  },
+  "Item 7": {
+    "source_id": "ged.math.ur03b.i3.diving-tank",
+    "original_slot": "I3",
+    "key": "40",
+    "key_agreement": true,
+    "editorial_sign_off": "approved",
+    "finding": "The original repair objective was a compact plain-text table. The new header gives both units, removes the Markdown alignment line, and preserves every observation. The blind concern about units on every row applies to the targeted rubric, beyond this historic repair’s objective. The numeric blind response 40 agrees with the stored key text and accepted variants.",
+    "device_verification": "pending separate 320 logical px app check"
+  }
+}

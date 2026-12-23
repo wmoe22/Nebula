@@ -1,0 +1,60 @@
+[
+  {
+    "id": "ged.languagearts.v3-confirm-01.re6a",
+    "subject": "languageArts",
+    "skill": "reading-evidence",
+    "variantGroup": "repair-cafe-choosing-what-to-check",
+    "passageGroup": "repair-cafe-fan-foot-and-clock-hands",
+    "passage": "At the repair café a visitor brought Mina a desk fan. He said the speed dial would stick halfway around. While he was talking, Mina set the fan on the bench. It rocked when she pressed on the base. She left the dial alone, put a strip of tape beside the foot that lifted, and set out a flashlight and a screwdriver. Someone called her to the next bench. She told the visitor to begin with the spot she had marked when he had room to work.\n\nThe next Saturday a neighbor showed Mina a clock. He said the hands got caught around twelve, then turned the knob slowly until Mina saw them catch. He reached for a screwdriver. Mina held a dark card behind the brass hands so he could see the gap between them. Standing the clock up, he turned the knob and saw the hands touch. With the clock lying flat, he watched them clear each other. He reached for the screwdriver again. Mina asked what the change in position had shown him about why the hands caught.",
+    "figure": null,
+    "difficulty": "hard",
+    "format": "choice",
+    "expectedSeconds": 120,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "Codex",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "What do the two scenes suggest about how Mina guides people at the repair café?",
+    "choices": [
+      "She starts with the fault she notices and helps the owner practice fixing it.",
+      "She starts with the fault the owner reports and helps the owner work out its cause.",
+      "She starts with the fault she notices and helps the owner work out its cause.",
+      "She starts with the fault the owner reports and helps the owner practice fixing it."
+    ],
+    "solution": {
+      "answer": "She starts with the fault she notices and helps the owner work out its cause.",
+      "explanation": "The visitor tells Mina about a sticking dial, but she directs him to the foot that lifts when she presses on the base. Marking the foot and setting out tools could prepare him to examine it or fix it. With the clock, Mina makes it easier for the neighbor to compare what the hands do in two positions, then asks what that comparison tells him. The screwdriver may suggest she is teaching a repair, but her question keeps the focus on the cause. Look for what determines where a character starts and what their next action helps someone learn."
+    }
+  },
+  {
+    "id": "ged.languagearts.v3-confirm-01.re6b",
+    "subject": "languageArts",
+    "skill": "reading-evidence",
+    "variantGroup": "radio-directions-finding-trouble-spots",
+    "passageGroup": "radio-directions-awnings-and-school-path",
+    "passage": "During Eddie’s first week at the neighborhood radio station, the city notice and the station’s copy both placed a temporary bus stop “beside Park Bakery.” After a bulletin, a caller said she had ended up at the bakery’s kitchen entrance down a side lane. Eddie walked the route with her. At the corner she showed him the red awning over the kitchen entrance and the blue awning over the bus stop. They crossed to the stop and waited under the blue awning. In the next bulletin Eddie described the stop by the color of its awning.\n\nMonths later, Eddie checked the directions for volunteers covering a broadcast at the school. The district map sent them left at a fork in the path. The station’s old directions sent them right. Sal, a volunteer, walked both branches with Eddie and found the right branch led to a locked gate. The left branch led to the door with the brass school plaque. Sal suggested naming the plaque. Eddie pointed out that from the fork they could already see the basketball hoops up the left path. He wrote the hoops into the directions and crossed out the line about the plaque.",
+    "figure": null,
+    "difficulty": "hard",
+    "format": "choice",
+    "expectedSeconds": 120,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "Codex",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "What approach to revising directions do Eddie’s edits in both scenes suggest?",
+    "choices": [
+      "He uses walk-throughs to find trouble spots and adds cues that help people catch a wrong turn early.",
+      "He compares written directions to find trouble spots and adds cues that help people catch a wrong turn early.",
+      "He uses walk-throughs to find trouble spots and adds cues that help people confirm they have arrived.",
+      "He compares written directions to find trouble spots and adds cues that help people confirm they have arrived."
+    ],
+    "solution": {
+      "answer": "He uses walk-throughs to find trouble spots and adds cues that help people catch a wrong turn early.",
+      "explanation": "The two written sources agree about the bakery. Walking with the caller shows Eddie why that wording can send someone to the kitchen entrance. The awning works as a cue both from the corner and from the stop, so that edit alone leaves two purposes open. At the school the map and old directions disagree, and the walk also shows what can go wrong. Eddie replaces a sign of arrival with a landmark people can see while choosing a path. Compare where the character learns about the trouble with when the revised wording can help someone."
+    }
+  }
+]

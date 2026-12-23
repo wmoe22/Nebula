@@ -1,11 +1,11 @@
 {
-    "name": "jlpt_n5_mobile",
-    "short_name": "jlpt_n5_mobile",
+    "name": "Nebula GED Prep",
+    "short_name": "Nebula GED Prep",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",
     "theme_color": "#0175C2",
-    "description": "A new Flutter project.",
+    "description": "Text-only GED practice sets.",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [

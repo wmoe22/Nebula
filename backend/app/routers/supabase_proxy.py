@@ -80,6 +80,17 @@ def _is_path_allowed(path: str, method: str, schema: str) -> bool:
             if endpoint in _AUTH_POST_ENDPOINTS:
                 return method == "POST"
             return method in _AUTH_READ_ENDPOINTS.get(endpoint, ())
+        case ["rest", "v1", "ged_exposure"]:
+            return schema == "public" and method in ("GET", "HEAD", "POST")
+        case [
+            "rest",
+            "v1",
+            "rpc",
+            "ged_practice_sets" | "ged_practice_available" | "ged_practice_index" | "ged_practice_questions",
+        ]:
+            return schema == "public" and method == "POST"
+        case ["storage", "v1", "object", "ged-admin-figures", name]:
+            return method == "GET" and name.endswith(".png")
         case ["rest", "v1", table]:
             return method in ("GET", "HEAD") and table in _READABLE_RESOURCES.get(schema, ())
         case ["storage", "v1", "object", "public", "audio", _, *_]:
@@ -101,7 +112,8 @@ async def proxy_supabase(
             detail="SUPABASE_URL is not configured on backend.",
         )
 
-    schema = request.headers.get("accept-profile", "public")
+    profile_header = "accept-profile" if request.method in ("GET", "HEAD") else "content-profile"
+    schema = request.headers.get(profile_header, "public")
     if not _is_path_allowed(path, request.method, schema):
         raise HTTPException(
             status_code=status.HTTP_403_FORBIDDEN,
@@ -154,6 +166,8 @@ async def proxy_supabase(
         for key, value in upstream.headers.items()
         if key.lower() not in _STRIPPED_RESPONSE_HEADERS
     }
+    if path.startswith(("rest/v1/rpc/ged_practice_", "storage/v1/object/ged-admin-figures/")):
+        response_headers["cache-control"] = "private, no-store"
     if request.method == "HEAD" and "content-encoding" not in upstream.headers:
         content_length = upstream.headers.get("content-length")
         if content_length is not None:

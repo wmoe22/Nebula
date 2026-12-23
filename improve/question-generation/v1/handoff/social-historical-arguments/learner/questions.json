@@ -1,0 +1,74 @@
+[
+  {
+    "label": "Q001",
+    "prompt": "Which detail directly supports the claim that the move was intended to make it easier for some voters to enter the polling room?",
+    "format": "choice",
+    "passage": "Granwick Election Board · Minutes of its October 3, 1930 meeting (fictional)\n\nThe board moved the Ward 4 polling room from the second floor of town hall to a school. The clerk said every household in the ward would receive the new address by mail. The chair said voters who had trouble climbing stairs could enter the new room through a street-level door. The polls would open at the usual hour.",
+    "choices": [
+      "Voters who had trouble with stairs could use a street-level entrance.",
+      "The board moved the polling room to a school.",
+      "Every household in the ward would receive the new address.",
+      "The polls would open at the usual hour."
+    ]
+  },
+  {
+    "label": "Q002",
+    "prompt": "A historian claims that workers whose children attended the nursery were late for morning shifts less often after it opened. Which additional source would best test that claim?",
+    "format": "choice",
+    "passage": "Willowstitch Mill employee bulletin · November 30, 1927 (fictional)\n\nA nursery for employees’ children will open December 5. The mill hopes that a nearby child care option will make it easier for employees to arrive at the start of their shifts.",
+    "choices": [
+      "A nursery report showing how many children attended each week during the winter after it opened.",
+      "Morning shift clock-in records from before and after opening, matched to the nursery’s attendance logs.",
+      "Morning shift clock-in totals for the whole mill before and after opening, with no breakdown by nursery use.",
+      "Letters written before opening in which employees describe how they expect to use the nursery."
+    ]
+  },
+  {
+    "label": "Q003",
+    "prompt": "Which explanation for the decision to give a second performance is best supported by the records?",
+    "format": "choice",
+    "passage": "Records from Bracken Hall’s summer concert planning, 1934 (fictional)\n\nApril 3 · Booking log: The orchestra reserves August 18 for one performance.\nMay 8 · Treasurer’s note: Ticket requests are running ahead of last year’s pace.\nMay 14 · Inspection report: The west stair must close for repairs by August 1. Under the hall’s permit, taking the stair out of service will reduce its admission limit from 300 people to 180.\nJune 2 · Manager’s notice: We already have 260 reservations for August 18. Under the new limit in effect that day, one show cannot seat everyone who has reserved. The orchestra will give two performances.",
+    "choices": [
+      "The increase in ticket requests led the manager to add a show to sell tickets to more people.",
+      "The upcoming repairs prompted the orchestra to make its first reservation for August 18.",
+      "The planned stair closure lowers the hall’s admission limit, so the manager adds a show for people with reservations.",
+      "The second show led to the higher number of ticket requests reported by the treasurer."
+    ]
+  },
+  {
+    "label": "Q004",
+    "prompt": "How do the writers differ in their interpretation of the mill’s first season?",
+    "format": "choice",
+    "passage": "Source A · Cedar Vale Farmers’ Association newsletter · October 6, 1919 (fictional)\nThe new cooperative mill ground 600 sacks of grain and stopped twice for repairs. Before it opened, taking grain to Ridgeport took a whole day. For local farms, having a mill nearby was an improvement even in a season with breakdowns.\n\nSource B · Cooperative treasurer’s letter to members · October 10, 1919 (fictional)\nThe mill ground 600 sacks of grain and stopped twice for repairs. During the closures, growers had to decide on short notice whether to wait or haul grain away. After this first season, the cooperative still needs to prove its service is dependable.",
+    "choices": [
+      "They agree it closed twice but disagree on how much grain it ground.",
+      "The first writer says the mill stopped for repairs and the second says it stayed open.",
+      "The first writer treats the season as proof that farmers paid less, while the second says their costs rose.",
+      "The first writer values the new local option, while the second questions how reliably growers could use it."
+    ]
+  },
+  {
+    "label": "Q005",
+    "prompt": "A historian claims that padded trucks caused pear bruising to decline across the county. Which conclusion best fits both documents?",
+    "format": "choice",
+    "passage": "Source A · Millstone County Pear Growers’ Association report · November 1936 (fictional)\nThree of the eight member farms submitted shipment records. Each of the three reported a lower share of crates with bruised pears after replacing freight wagons with padded trucks. All three also began packing pears in shallower crates.\n\nSource B · Eastbar Produce Market receiving clerk’s note · September 1936 (fictional)\nA padded truck and a freight wagon delivered pears from Millstone County this morning. A smaller share of the truck’s crates contained bruised pears. The pears on the truck also traveled in shallower crates.",
+    "choices": [
+      "The clerk’s same-day comparison establishes that truck padding reduced bruising across the county.",
+      "Both documents identify shallower crates as the only cause of reduced bruising.",
+      "Both documents report less bruising in the truck shipments they describe, but crate depth also varies and coverage is limited.",
+      "The clerk’s comparison overturns the growers’ reports, because the two deliveries used crates of different depths."
+    ]
+  },
+  {
+    "label": "Q006",
+    "prompt": "On which point do both accounts agree?",
+    "format": "choice",
+    "passage": "Source A · The Larkspur Courier, news item · January 12, 1925 (fictional)\nTwelve vendors opened the winter market in the old drill hall on Saturday. By noon, customers had filled the aisles.\n\nSource B · Stallholder Ada Fell’s diary · January 12, 1925 (fictional)\nTwelve of us set up in the old drill hall on Saturday for the opening of the winter market. The aisles stayed nearly empty until after noon.",
+    "choices": [
+      "Customers filled the aisles before noon.",
+      "The aisles stayed nearly empty until after noon.",
+      "The winter market opened in the drill hall.",
+      "The market opened with fewer than twelve vendors."
+    ]
+  }
+]

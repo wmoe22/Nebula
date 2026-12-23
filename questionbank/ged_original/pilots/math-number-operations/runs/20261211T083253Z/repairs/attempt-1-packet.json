@@ -1,0 +1,19 @@
+[
+  {
+    "slot": "NO5",
+    "format": "choice",
+    "passage": null,
+    "prompt": "In a game that deducts points for errors, Lena begins a round with −3.5 points. She ends it with 4.25 points, and Mateo ends it with 6.75 points. Which calculation gives the net change in Lena’s score for the round?",
+    "choices": [
+      "4.25 − 3.5 = 0.75 points",
+      "6.75 − (−3.5) = 10.25 points",
+      "4.25 − (−3.5) = 7.75 points",
+      "−3.5 − 4.25 = −7.75 points"
+    ],
+    "tools": {
+      "calculator": false,
+      "formulaSheet": false,
+      "scratchPaper": true
+    }
+  }
+]

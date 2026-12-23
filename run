@@ -137,7 +137,7 @@ case "${1:-}" in
     done
     if [[ "$TUNNEL" == "0" ]]; then
       echo "MCP: http://127.0.0.1:$MCP_PORT/mcp"
-      exec uv --directory "$ROOT_DIR/mcp-code-review" run code-review-mcp \
+      exec uv --directory "$ROOT_DIR/tools/mcp-code-review" run code-review-mcp \
         --repo-root "$ROOT_DIR" "${MCP_ARGS[@]}" \
         --transport streamable-http --host 127.0.0.1 --port "$MCP_PORT"
     fi
@@ -160,7 +160,7 @@ case "${1:-}" in
     trap 'exit 143' TERM
     MCP_ORIGIN="127.0.0.1:$MCP_PORT"
     MCP_URL="http://$MCP_ORIGIN/mcp"
-    uv --directory "$ROOT_DIR/mcp-code-review" run code-review-mcp \
+    uv --directory "$ROOT_DIR/tools/mcp-code-review" run code-review-mcp \
       --repo-root "$ROOT_DIR" "${MCP_ARGS[@]}" \
       --transport streamable-http --host 127.0.0.1 --port "$MCP_PORT" \
       --allowed-host "$MCP_ORIGIN" --json-response &

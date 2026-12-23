@@ -1,0 +1,5 @@
+left,right,match,reason
+P08,P07,yes,"Both use a two-measure table and ask the reader to select the named column and average the two middle values of an even-sized set. The numbers of rows leave the intended work comparable."
+P01,P04,yes,"Both use a short policy passage with multiple actors and ask the reader to identify the writer's position on the proposal. One signals stance through evaluative language and the other through an endorsement whose terms appear earlier. The difference affects difficulty more than the central task."
+P03,P05,yes,"Both are single-draw word problems that ask for a percentage after one category has been partially removed. Each requires the favorable count and the revised total."
+P06,P02,yes,"Both use short opinion passages and ask which stated fact functions as evidence for the writer's position. Each offers the opinion and other contextual facts among the alternatives."

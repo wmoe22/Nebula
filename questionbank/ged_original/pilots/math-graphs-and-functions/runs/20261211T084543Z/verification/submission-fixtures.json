@@ -1,0 +1,1315 @@
+[
+  {
+    "slot": "GF1",
+    "catalog": [
+      {
+        "subject": "math",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.math.fixture-diagnostic",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "math-fixture-diagnostic",
+            "difficulty": "easy",
+            "topic": "Rates and percentages",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.math.noticeboard-note-count-graph",
+            "skill": "graphs-and-functions",
+            "format": "choice",
+            "prompt": "The graph shows how many notes were pinned to a community noticeboard after it opened. How many notes were pinned 3 days after opening?",
+            "expectedSeconds": 60,
+            "variantGroup": "noticeboard-note-count-graph",
+            "difficulty": "easy",
+            "topic": "Graphs and functions",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "8 notes",
+              "explanation": "Locate 3 on the horizontal axis and move up to the plotted point. Its vertical value is 8 notes."
+            },
+            "number": 2,
+            "choices": [
+              "6 notes",
+              "8 notes",
+              "3 notes",
+              "10 notes"
+            ],
+            "passageGroup": "math.noticeboard-note-count-graph",
+            "figure": {
+              "asset": "assets/ged/media/noticeboard-notes.png",
+              "description": "The horizontal axis is days after opening, from 0 to 4 in steps of 1 day. The vertical axis is notes pinned, from 0 to 10 in steps of 2 notes. The connected points (day, notes) are (0, 2), (1, 4), (2, 6), (3, 8), and (4, 10)."
+            }
+          }
+        ]
+      },
+      {
+        "subject": "languageArts",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.languagearts.fixture-diagnostic",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "languagearts-fixture-diagnostic",
+            "difficulty": "easy",
+            "topic": "Reading comprehension",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.languagearts.fixture-practice",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "languagearts-fixture-practice",
+            "difficulty": "easy",
+            "topic": "Reading comprehension",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "science",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.science.fixture-diagnostic",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "science-fixture-diagnostic",
+            "difficulty": "easy",
+            "topic": "Experiments and data",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.science.fixture-practice",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "science-fixture-practice",
+            "difficulty": "easy",
+            "topic": "Experiments and data",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "socialStudies",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.socialstudies.fixture-diagnostic",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "socialstudies-fixture-diagnostic",
+            "difficulty": "easy",
+            "topic": "Historical sources",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.socialstudies.fixture-practice",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "socialstudies-fixture-practice",
+            "difficulty": "easy",
+            "topic": "Historical sources",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      }
+    ],
+    "id": "ged.math.noticeboard-note-count-graph",
+    "subject": "math",
+    "format": "choice",
+    "prompt": "The graph shows how many notes were pinned to a community noticeboard after it opened. How many notes were pinned 3 days after opening?",
+    "passage": null,
+    "choices": [
+      "6 notes",
+      "8 notes",
+      "3 notes",
+      "10 notes"
+    ],
+    "entry": "8 notes",
+    "asset": "assets/ged/media/noticeboard-notes.png",
+    "figurePath": "/home/wmoe/Programming/Work/testtake/questionbank/ged_original/pilots/math-graphs-and-functions/runs/20261211T084543Z/bank/media/noticeboard-notes.png",
+    "description": "The horizontal axis is days after opening, from 0 to 4 in steps of 1 day. The vertical axis is notes pinned, from 0 to 10 in steps of 2 notes. The connected points (day, notes) are (0, 2), (1, 4), (2, 6), (3, 8), and (4, 10).",
+    "explanation": "Locate 3 on the horizontal axis and move up to the plotted point. Its vertical value is 8 notes.",
+    "probes": {}
+  },
+  {
+    "slot": "GF2",
+    "catalog": [
+      {
+        "subject": "math",
+        "stimuli": {
+          "clay-press-batch-table": "2 cycles: 14 clay blanks\n3 cycles: 21 clay blanks\n4 cycles: 28 clay blanks\n5 cycles: 35 clay blanks"
+        },
+        "questions": [
+          {
+            "id": "ged.math.clay-press-batch-table",
+            "skill": "graphs-and-functions",
+            "format": "short",
+            "prompt": "A clay press makes the same number of blanks per cycle. How many blanks does it make in 4 cycles? Enter the number of blanks.",
+            "expectedSeconds": 60,
+            "variantGroup": "clay-press-batch-table",
+            "difficulty": "easy",
+            "topic": "Graphs and functions",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "28",
+              "explanation": "Find the row labeled 4 cycles. That row shows 28 blanks.",
+              "accepted": [
+                "28",
+                "28 blanks"
+              ]
+            },
+            "number": 1,
+            "passageGroup": "math.clay-press-batch-table",
+            "stimulus": "clay-press-batch-table"
+          },
+          {
+            "id": "ged.math.fixture-diagnostic",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "math-fixture-diagnostic",
+            "difficulty": "easy",
+            "topic": "Rates and percentages",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "languageArts",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.languagearts.fixture-diagnostic",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "languagearts-fixture-diagnostic",
+            "difficulty": "easy",
+            "topic": "Reading comprehension",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.languagearts.fixture-practice",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "languagearts-fixture-practice",
+            "difficulty": "easy",
+            "topic": "Reading comprehension",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "science",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.science.fixture-diagnostic",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "science-fixture-diagnostic",
+            "difficulty": "easy",
+            "topic": "Experiments and data",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.science.fixture-practice",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "science-fixture-practice",
+            "difficulty": "easy",
+            "topic": "Experiments and data",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "socialStudies",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.socialstudies.fixture-diagnostic",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "socialstudies-fixture-diagnostic",
+            "difficulty": "easy",
+            "topic": "Historical sources",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.socialstudies.fixture-practice",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "socialstudies-fixture-practice",
+            "difficulty": "easy",
+            "topic": "Historical sources",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      }
+    ],
+    "id": "ged.math.clay-press-batch-table",
+    "subject": "math",
+    "format": "short",
+    "prompt": "A clay press makes the same number of blanks per cycle. How many blanks does it make in 4 cycles? Enter the number of blanks.",
+    "passage": "2 cycles: 14 clay blanks\n3 cycles: 21 clay blanks\n4 cycles: 28 clay blanks\n5 cycles: 35 clay blanks",
+    "choices": [],
+    "entry": "28 blanks",
+    "asset": null,
+    "figurePath": null,
+    "description": null,
+    "explanation": "Find the row labeled 4 cycles. That row shows 28 blanks.",
+    "probes": {
+      "28": "correct",
+      "28 blanks": "correct",
+      "28.0": "correct",
+      "29": "incorrect"
+    }
+  },
+  {
+    "slot": "GF3",
+    "catalog": [
+      {
+        "subject": "math",
+        "stimuli": {
+          "quilt-raffle-code-pairs": "Input x = 2: output y = 7\nInput x = 4: output y = 13\nInput x = 6: output y = 19"
+        },
+        "questions": [
+          {
+            "id": "ged.math.fixture-diagnostic",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "math-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Rates and percentages",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.math.quilt-raffle-code-pairs",
+            "skill": "graphs-and-functions",
+            "format": "choice",
+            "prompt": "A raffle log converts an input code x to an output number y. Which equation fits all the input and output pairs?",
+            "expectedSeconds": 90,
+            "variantGroup": "quilt-raffle-code-pairs",
+            "difficulty": "medium",
+            "topic": "Graphs and functions",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "y = 3x + 1",
+              "explanation": "For x = 2, 4, and 6, the rule y = 3x + 1 gives 7, 13, and 19. Each other rule matches only one of the listed pairs."
+            },
+            "number": 2,
+            "choices": [
+              "y = 2x + 3",
+              "y = 4x − 5",
+              "y = 2x + 5",
+              "y = 3x + 1"
+            ],
+            "passageGroup": "math.quilt-raffle-code-pairs",
+            "stimulus": "quilt-raffle-code-pairs"
+          }
+        ]
+      },
+      {
+        "subject": "languageArts",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.languagearts.fixture-diagnostic",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "languagearts-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Reading comprehension",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.languagearts.fixture-practice",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "languagearts-fixture-practice",
+            "difficulty": "medium",
+            "topic": "Reading comprehension",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "science",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.science.fixture-diagnostic",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "science-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Experiments and data",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.science.fixture-practice",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "science-fixture-practice",
+            "difficulty": "medium",
+            "topic": "Experiments and data",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "socialStudies",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.socialstudies.fixture-diagnostic",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "socialstudies-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Historical sources",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.socialstudies.fixture-practice",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "socialstudies-fixture-practice",
+            "difficulty": "medium",
+            "topic": "Historical sources",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      }
+    ],
+    "id": "ged.math.quilt-raffle-code-pairs",
+    "subject": "math",
+    "format": "choice",
+    "prompt": "A raffle log converts an input code x to an output number y. Which equation fits all the input and output pairs?",
+    "passage": "Input x = 2: output y = 7\nInput x = 4: output y = 13\nInput x = 6: output y = 19",
+    "choices": [
+      "y = 2x + 3",
+      "y = 4x − 5",
+      "y = 2x + 5",
+      "y = 3x + 1"
+    ],
+    "entry": "y = 3x + 1",
+    "asset": null,
+    "figurePath": null,
+    "description": null,
+    "explanation": "For x = 2, 4, and 6, the rule y = 3x + 1 gives 7, 13, and 19. Each other rule matches only one of the listed pairs.",
+    "probes": {}
+  },
+  {
+    "slot": "GF4",
+    "catalog": [
+      {
+        "subject": "math",
+        "stimuli": {
+          "fountain-reservoir-falling-rate": "2 hours after shutdown: 26 liters\n5 hours after shutdown: 14 liters"
+        },
+        "questions": [
+          {
+            "id": "ged.math.fixture-diagnostic",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "math-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Rates and percentages",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.math.fountain-reservoir-falling-rate",
+            "skill": "graphs-and-functions",
+            "format": "short",
+            "prompt": "A fountain reservoir loses water at a constant rate. Use the table to find the signed rate of change in liters per hour. Use a minus sign for a decrease. Enter only the number.",
+            "expectedSeconds": 90,
+            "variantGroup": "fountain-reservoir-falling-rate",
+            "difficulty": "medium",
+            "topic": "Graphs and functions",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "-4",
+              "explanation": "From hour 2 to hour 5 the amount changes by 14 − 26 = −12 liters. Divide by the elapsed 3 hours to get −4 liters per hour.",
+              "accepted": [
+                "-4",
+                "−4"
+              ]
+            },
+            "number": 2,
+            "passageGroup": "math.fountain-reservoir-falling-rate",
+            "stimulus": "fountain-reservoir-falling-rate"
+          }
+        ]
+      },
+      {
+        "subject": "languageArts",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.languagearts.fixture-diagnostic",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "languagearts-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Reading comprehension",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.languagearts.fixture-practice",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "languagearts-fixture-practice",
+            "difficulty": "medium",
+            "topic": "Reading comprehension",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "science",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.science.fixture-diagnostic",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "science-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Experiments and data",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.science.fixture-practice",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "science-fixture-practice",
+            "difficulty": "medium",
+            "topic": "Experiments and data",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "socialStudies",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.socialstudies.fixture-diagnostic",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "socialstudies-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Historical sources",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.socialstudies.fixture-practice",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "socialstudies-fixture-practice",
+            "difficulty": "medium",
+            "topic": "Historical sources",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      }
+    ],
+    "id": "ged.math.fountain-reservoir-falling-rate",
+    "subject": "math",
+    "format": "short",
+    "prompt": "A fountain reservoir loses water at a constant rate. Use the table to find the signed rate of change in liters per hour. Use a minus sign for a decrease. Enter only the number.",
+    "passage": "2 hours after shutdown: 26 liters\n5 hours after shutdown: 14 liters",
+    "choices": [],
+    "entry": "−4",
+    "asset": null,
+    "figurePath": null,
+    "description": null,
+    "explanation": "From hour 2 to hour 5 the amount changes by 14 − 26 = −12 liters. Divide by the elapsed 3 hours to get −4 liters per hour.",
+    "probes": {
+      "-4": "correct",
+      "−4": "correct",
+      "-4.0": "correct",
+      "-3": "incorrect"
+    }
+  },
+  {
+    "slot": "GF5",
+    "catalog": [
+      {
+        "subject": "math",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.math.cart-beacon-distance-intercept",
+            "skill": "graphs-and-functions",
+            "format": "choice",
+            "prompt": "A cart rolls toward a beacon. Its distance from the beacon is d = 18 − 1.5t, where d is in meters and t is seconds since timing began. What does 18 represent?",
+            "expectedSeconds": 90,
+            "variantGroup": "cart-beacon-distance-intercept",
+            "difficulty": "medium",
+            "topic": "Graphs and functions",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "The cart started 18 meters from the beacon.",
+              "explanation": "At t = 0 the cart is 18 meters from the beacon, since no time-dependent change has occurred. The value 18 is the starting distance."
+            },
+            "number": 1,
+            "choices": [
+              "The cart covered 18 meters each second.",
+              "The cart took 18 seconds to reach the beacon.",
+              "The cart started 18 meters from the beacon.",
+              "The cart had 18 meters left after 1.5 seconds."
+            ]
+          },
+          {
+            "id": "ged.math.fixture-diagnostic",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "math-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Rates and percentages",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "languageArts",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.languagearts.fixture-diagnostic",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "languagearts-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Reading comprehension",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.languagearts.fixture-practice",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "languagearts-fixture-practice",
+            "difficulty": "medium",
+            "topic": "Reading comprehension",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "science",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.science.fixture-diagnostic",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "science-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Experiments and data",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.science.fixture-practice",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "science-fixture-practice",
+            "difficulty": "medium",
+            "topic": "Experiments and data",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "socialStudies",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.socialstudies.fixture-diagnostic",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "socialstudies-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Historical sources",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.socialstudies.fixture-practice",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "socialstudies-fixture-practice",
+            "difficulty": "medium",
+            "topic": "Historical sources",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      }
+    ],
+    "id": "ged.math.cart-beacon-distance-intercept",
+    "subject": "math",
+    "format": "choice",
+    "prompt": "A cart rolls toward a beacon. Its distance from the beacon is d = 18 − 1.5t, where d is in meters and t is seconds since timing began. What does 18 represent?",
+    "passage": null,
+    "choices": [
+      "The cart covered 18 meters each second.",
+      "The cart took 18 seconds to reach the beacon.",
+      "The cart started 18 meters from the beacon.",
+      "The cart had 18 meters left after 1.5 seconds."
+    ],
+    "entry": "The cart started 18 meters from the beacon.",
+    "asset": null,
+    "figurePath": null,
+    "description": null,
+    "explanation": "At t = 0 the cart is 18 meters from the beacon, since no time-dependent change has occurred. The value 18 is the starting distance.",
+    "probes": {}
+  },
+  {
+    "slot": "GF6",
+    "catalog": [
+      {
+        "subject": "math",
+        "stimuli": {
+          "event-bench-rental-crossover": "Supplier B\n2 benches: $24 total\n6 benches: $44 total"
+        },
+        "questions": [
+          {
+            "id": "ged.math.event-bench-rental-crossover",
+            "skill": "graphs-and-functions",
+            "format": "choice",
+            "prompt": "Two suppliers rent benches by the whole bench. Each charges a fixed fee plus a constant amount per bench. Supplier A charges 26 + 3n dollars for n benches. The table shows two totals for Supplier B. What is the smallest whole number of benches for which Supplier A is cheaper?",
+            "expectedSeconds": 120,
+            "variantGroup": "event-bench-rental-crossover",
+            "difficulty": "hard",
+            "topic": "Graphs and functions",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "7 benches",
+              "explanation": "Supplier B rises by (44 − 24) ÷ (6 − 2) = 5 dollars per bench. Its fixed fee is 24 − 5 × 2 = 14 dollars. The two suppliers tie at 6 benches. Supplier A rises by only 3 dollars per extra bench, so it first becomes cheaper at 7 benches."
+            },
+            "number": 1,
+            "choices": [
+              "5 benches",
+              "6 benches",
+              "8 benches",
+              "7 benches"
+            ],
+            "passageGroup": "math.event-bench-rental-crossover",
+            "stimulus": "event-bench-rental-crossover"
+          },
+          {
+            "id": "ged.math.fixture-diagnostic",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 120,
+            "variantGroup": "math-fixture-diagnostic",
+            "difficulty": "hard",
+            "topic": "Rates and percentages",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "languageArts",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.languagearts.fixture-diagnostic",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 120,
+            "variantGroup": "languagearts-fixture-diagnostic",
+            "difficulty": "hard",
+            "topic": "Reading comprehension",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.languagearts.fixture-practice",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 120,
+            "variantGroup": "languagearts-fixture-practice",
+            "difficulty": "hard",
+            "topic": "Reading comprehension",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "science",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.science.fixture-diagnostic",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 120,
+            "variantGroup": "science-fixture-diagnostic",
+            "difficulty": "hard",
+            "topic": "Experiments and data",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.science.fixture-practice",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 120,
+            "variantGroup": "science-fixture-practice",
+            "difficulty": "hard",
+            "topic": "Experiments and data",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "socialStudies",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.socialstudies.fixture-diagnostic",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 120,
+            "variantGroup": "socialstudies-fixture-diagnostic",
+            "difficulty": "hard",
+            "topic": "Historical sources",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.socialstudies.fixture-practice",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 120,
+            "variantGroup": "socialstudies-fixture-practice",
+            "difficulty": "hard",
+            "topic": "Historical sources",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      }
+    ],
+    "id": "ged.math.event-bench-rental-crossover",
+    "subject": "math",
+    "format": "choice",
+    "prompt": "Two suppliers rent benches by the whole bench. Each charges a fixed fee plus a constant amount per bench. Supplier A charges 26 + 3n dollars for n benches. The table shows two totals for Supplier B. What is the smallest whole number of benches for which Supplier A is cheaper?",
+    "passage": "Supplier B\n2 benches: $24 total\n6 benches: $44 total",
+    "choices": [
+      "5 benches",
+      "6 benches",
+      "8 benches",
+      "7 benches"
+    ],
+    "entry": "7 benches",
+    "asset": null,
+    "figurePath": null,
+    "description": null,
+    "explanation": "Supplier B rises by (44 − 24) ÷ (6 − 2) = 5 dollars per bench. Its fixed fee is 24 − 5 × 2 = 14 dollars. The two suppliers tie at 6 benches. Supplier A rises by only 3 dollars per extra bench, so it first becomes cheaper at 7 benches.",
+    "probes": {}
+  }
+]

@@ -2,6 +2,13 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:jlpt_n5_mobile/core/config/app_config.dart';
 
 void main() {
+  test('settings links default to the public Nebula pages', () {
+    const site = 'https://nebula-ged-prep.vercel.app';
+    expect(AppConfig.supportUrl, Uri.parse('$site/support'));
+    expect(AppConfig.privacyPolicyUrl, Uri.parse('$site/privacy'));
+    expect(AppConfig.termsOfServiceUrl, Uri.parse('$site/terms'));
+  });
+
   group('AppConfig proxy resolution', () {
     test('defaults to apiBaseUrl/supabase when directSupabase is false', () {
       final resolved = AppConfig.resolveSupabaseUrl(

@@ -1,0 +1,13 @@
+label,choice,cue,confidence,reason
+T01,D,decisive,0.99,"The runner reported a recurring nighttime outage that morning inspections could miss."
+T02,D,lean,0.84,"The loan program ties the market, shoppers, and crates together. A could fit a passage focused on the market's handling of goods."
+T03,C,lean,0.87,"The rehearsal explanation can encompass both the small pieces and the wall. D could fit a passage centered on solving the wall problem."
+T04,B,lean,0.69,"B connects the reasons people stayed away with the new lesson design. A could be central if the passage emphasizes the increase in attendance."
+T05,D,guess,0.39,"Four posters could show successive attempts, as D implies, or different designs with a shared flaw, as in A. They could also be candidates for selection, as in C."
+T06,B,guess,0.38,"Checking the route could give her father a reason to sit, as in B, or cover her own need for rest, as in C. The wording gives no indication of who needs to sit."
+T07,C,decisive,0.99,"Residents who lacked a date still submitted their photographs after the change, directly linking incomplete information with participation."
+T08,B,decisive,0.99,"Members bypassed the starting rack and waited until a volunteer brought them back to select a card. In C the borrower has already found the cards."
+T09,B,lean,0.83,"A new storage arrangement could include the picture labels and explain why visitors can begin independently. A could fit a passage about attracting visitors with a wider selection."
+T10,D,lean,0.63,"D describes a change from Cal preparing the display alone to others being able to contribute. B also describes a credible change in how he handles the display's evidence."
+T11,A,guess,0.38,"Counting could give Rafi a role, as in A, or provide a fresh count after changes, as in C. The question gives no context for why Nia asks him."
+T12,C,decisive,0.99,"The return path at the first junction provides an explicit way to leave the trail before completing the circuit."

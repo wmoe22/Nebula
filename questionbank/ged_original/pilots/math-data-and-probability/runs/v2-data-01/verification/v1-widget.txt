@@ -1,0 +1,8 @@
+00:00 +0: loading /home/wmoe/Programming/Work/testtake/mobile/test/ged_science_pilot_test.dart
+00:00 +0: ged.math.book-drop-location-bar-chart at 320 logical pixels
+00:01 +1: ged.math.stationery-envelope-weight-range at 320 logical pixels
+00:02 +2: ged.math.makerspace-two-month-workshop-count at 320 logical pixels
+00:03 +3: ged.math.maintenance-response-frequency-median at 320 logical pixels
+00:03 +4: ged.math.mixed-color-bag-probability at 320 logical pixels
+00:04 +5: ged.math.festival-jar-odds-margin at 320 logical pixels
+00:04 +6: All tests passed!

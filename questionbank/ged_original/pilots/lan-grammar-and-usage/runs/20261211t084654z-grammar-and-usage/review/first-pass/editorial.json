@@ -1,0 +1,49 @@
+{
+  "reviewer": "Codex GPT-6.2 Sol independent reviewer (grammar-and-usage)",
+  "model": "GPT-6.2 Sol",
+  "settings": {
+    "modelSelection": "explicit dispatch override",
+    "reasoningEffort": "medium"
+  },
+  "started_at": "2026-12-11T08:51:25Z",
+  "completed_at": "2026-12-11T08:51:58Z",
+  "reviewed_at": "2026-12-11T08:51:58Z",
+  "verdicts": [
+    {
+      "slot": "GU1",
+      "verdict": "pass",
+      "critical": false,
+      "reason": "The plural subject requires the simple-present base form."
+    },
+    {
+      "slot": "GU2",
+      "verdict": "pass",
+      "critical": false,
+      "reason": "Direct-question punctuation uniquely completes the single dropdown position."
+    },
+    {
+      "slot": "GU3",
+      "verdict": "pass",
+      "critical": false,
+      "reason": "The promised action follows the past promise, requiring future-in-the-past in the given choices."
+    },
+    {
+      "slot": "GU4",
+      "verdict": "pass",
+      "critical": false,
+      "reason": "The ordered correspondence reported in the context uniquely supports respectively."
+    },
+    {
+      "slot": "GU5",
+      "verdict": "pass",
+      "critical": false,
+      "reason": "A period corrects the comma splice and preserves both statements without adding causality."
+    },
+    {
+      "slot": "GU6",
+      "verdict": "pass",
+      "critical": false,
+      "reason": "The revision resolves modifier attachment, correctly assigns the actors, and preserves the stated order."
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "batch": "v0.3-b",
+  "slots": 12,
+  "acceptances": 10,
+  "criticalFailures": 0,
+  "pairVerdicts": {
+    "stronger": 4,
+    "weaker": 1,
+    "unmatched": 7
+  },
+  "failureCauses": {
+    "markdown-table-in-plain-text": 2
+  }
+}

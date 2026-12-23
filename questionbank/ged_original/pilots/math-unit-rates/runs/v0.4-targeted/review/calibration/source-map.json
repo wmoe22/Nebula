@@ -1,0 +1,32 @@
+{
+  "Item 1": {
+    "run": "v0.3-b",
+    "bank": "bank",
+    "id": "ged.math.ur03b.c3.stamp-pads"
+  },
+  "Item 2": {
+    "run": "v0.1-baseline",
+    "bank": "bank",
+    "id": "ged.math.ur01.c3"
+  },
+  "Item 3": {
+    "run": "v0.2-development",
+    "bank": "bank",
+    "id": "ged.math.ur02.freight-locker"
+  },
+  "Item 4": {
+    "run": "v0.3-a",
+    "bank": "bank",
+    "id": "ged.math.ur03a.p2"
+  },
+  "Item 5": {
+    "run": "v0.3-a",
+    "bank": "bank",
+    "id": "ged.math.ur03a.i4"
+  },
+  "Item 6": {
+    "run": "v0.2-development",
+    "bank": "bank",
+    "id": "ged.math.ur02.wax-pouring"
+  }
+}

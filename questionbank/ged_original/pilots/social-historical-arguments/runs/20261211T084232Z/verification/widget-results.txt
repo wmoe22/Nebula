@@ -1,0 +1,20 @@
+00:00 +0: loading /tmp/ged-percent-flutter.Dsv1tX/test/ged_pilot_phone_test.dart
+00:00 +0: HA1 at 320 logical pixels
+HA1 full passage bounds Size(247.0, 416.0)
+HA1 production practice path passed (choice)
+00:01 +1: HA2 at 320 logical pixels
+HA2 full passage bounds Size(247.0, 390.0)
+HA2 production practice path passed (choice)
+00:02 +2: HA3 at 320 logical pixels
+HA3 full passage bounds Size(247.0, 624.0)
+HA3 production practice path passed (choice)
+00:02 +3: HA4 at 320 logical pixels
+HA4 full passage bounds Size(247.0, 260.0)
+HA4 production practice path passed (choice)
+00:02 +4: HA5 at 320 logical pixels
+HA5 full passage bounds Size(247.0, 546.0)
+HA5 production practice path passed (choice)
+00:03 +5: HA6 at 320 logical pixels
+HA6 full passage bounds Size(247.0, 624.0)
+HA6 production practice path passed (choice)
+00:03 +6: All tests passed!

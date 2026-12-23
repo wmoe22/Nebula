@@ -1,0 +1,285 @@
+{
+  "C1": {
+    "key_agreement": {
+      "agrees": true,
+      "independent_answer": "12 visitors per tour",
+      "submitted_answer": "12 visitors per tour"
+    },
+    "common_criteria": {
+      "skill": {
+        "verdict": "pass",
+        "evidence": "Computes an average rate from one division, appropriate to the easy calculation slot."
+      },
+      "correctness": {
+        "verdict": "pass",
+        "evidence": "96 visitors ÷ 8 tours = 12 visitors per tour, with one correct option."
+      },
+      "answers": {
+        "verdict": "pass",
+        "evidence": "Four distinct choices in visitors per tour. The wrong choices use the denominator as the rate, subtract 96 − 8, or reuse the numerator as the rate."
+      },
+      "stimulus_and_format": {
+        "verdict": "pass",
+        "evidence": "Standalone question with complete counts and a direct average-per-tour prompt."
+      },
+      "explanation": {
+        "verdict": "pass",
+        "evidence": "Names the attendance numerator and tour denominator with units and reports the contextual quotient."
+      },
+      "originality": {
+        "verdict": "pass",
+        "evidence": "Author records invented data and original wording in the assigned botanical garden scenario."
+      }
+    },
+    "targeted_checks": {
+      "single_pair_rate": {
+        "verdict": "pass",
+        "evidence": "Divides total attendance by number of tours and expresses the result per tour."
+      }
+    },
+    "first_pass_editorial_verdict": "pass",
+    "critical": false,
+    "failure_causes": []
+  },
+  "C2": {
+    "key_agreement": {
+      "agrees": true,
+      "independent_answer": "4.75",
+      "submitted_answer": "4.75"
+    },
+    "common_criteria": {
+      "skill": {
+        "verdict": "pass",
+        "evidence": "Selects the named zone from three rows and calculates its average rate."
+      },
+      "correctness": {
+        "verdict": "pass",
+        "evidence": "South gives 57 pounds for 12 bags, and 57 ÷ 12 = 4.75 exactly."
+      },
+      "answers": {
+        "verdict": "pass",
+        "evidence": "The decimal response and pounds-per-bag units are explicit. The canonical value and every listed trailing-zero equivalent are numerically identical."
+      },
+      "stimulus_and_format": {
+        "verdict": "pass",
+        "evidence": "The populated passage group contains three plain-text rows, each with a zone label and both units on the same row. All row values attach to plain-language labels, and the sentences allow sensible wrapping.",
+        "production_widget_verification": "pending independent verification"
+      },
+      "explanation": {
+        "verdict": "pass",
+        "evidence": "Identifies the South zone and explains which quantities to divide, with units."
+      },
+      "originality": {
+        "verdict": "pass",
+        "evidence": "Author records invented counts and weights and original wording in the assigned cleanup scenario."
+      }
+    },
+    "targeted_checks": {
+      "row_local_clarity": {
+        "verdict": "pass",
+        "evidence": "Each line repeats zone, pounds of litter, and bags filled. North and Dune yield different rates (5.25 and 5.5 pounds per bag), so row selection matters."
+      },
+      "decimal_precision": {
+        "verdict": "pass",
+        "evidence": "4.75 is exact and the prompt requests a decimal."
+      }
+    },
+    "first_pass_editorial_verdict": "pass",
+    "critical": false,
+    "failure_causes": []
+  },
+  "P1": {
+    "key_agreement": {
+      "agrees": true,
+      "independent_answer": "Route Pine at 13 letters per minute",
+      "submitted_answer": "Route Pine at 13 letters per minute"
+    },
+    "common_criteria": {
+      "skill": {
+        "verdict": "pass",
+        "evidence": "Compares average rates in common units using the explicit faster-rate criterion."
+      },
+      "correctness": {
+        "verdict": "pass",
+        "evidence": "Oak sorts 132 ÷ 12 = 11 letters/minute and Pine sorts 104 ÷ 8 = 13 letters/minute, so Pine is faster."
+      },
+      "answers": {
+        "verdict": "pass",
+        "evidence": "The two Oak choices share a route but identify different errors. The 11 choice correctly normalizes Oak’s rate, then selects the route by total letters. The 132 choice skips normalization and presents total letters as a per-minute rate. The Pine-at-8 choice copies elapsed minutes into the rate."
+      },
+      "stimulus_and_format": {
+        "verdict": "pass",
+        "evidence": "The short prompt labels both route/count/time sets. Choices use parallel syntax and the same units."
+      },
+      "explanation": {
+        "verdict": "pass",
+        "evidence": "Works out both normalized rates and compares them explicitly."
+      },
+      "originality": {
+        "verdict": "pass",
+        "evidence": "Author records invented sorting counts and times and original wording in the assigned postal scenario."
+      }
+    },
+    "targeted_checks": {
+      "totals_reversal": {
+        "verdict": "pass",
+        "evidence": "Oak’s total is larger (132 > 104), but Pine’s rate is higher (13 > 11 letters per minute)."
+      },
+      "distinct_distractors": {
+        "verdict": "pass",
+        "evidence": "Correct normalization followed by the wrong comparison criterion produces Oak at 11. Skipping division and treating the total as a rate produces Oak at 132. Substituting the time as a rate produces Pine at 8."
+      }
+    },
+    "first_pass_editorial_verdict": "pass",
+    "critical": false,
+    "failure_causes": []
+  },
+  "P2": {
+    "key_agreement": {
+      "agrees": true,
+      "independent_answer": "Trial 2 at 0.4 kilograms per minute",
+      "submitted_answer": "Trial 2 at 0.4 kilograms per minute"
+    },
+    "common_criteria": {
+      "skill": {
+        "verdict": "pass",
+        "evidence": "Compares average mass rates with grams and kilograms, a supplied conversion factor, and the faster-rate criterion."
+      },
+      "correctness": {
+        "verdict": "pass",
+        "evidence": "Trial 1 is 0.3 kg/min and Trial 2 is 0.4 kg/min, so Trial 2 is faster."
+      },
+      "answers": {
+        "verdict": "pass",
+        "evidence": "Four distinct choices in kilograms per minute. The distractors reflect skipped conversion after division, reversal of the faster comparison after correct conversion, and using mass as the rate."
+      },
+      "stimulus_and_format": {
+        "verdict": "pass",
+        "evidence": "Both trial observations associate mass and elapsed time with the right trial. The prompt explicitly supplies the conversion and target rate units."
+      },
+      "explanation": {
+        "verdict": "pass",
+        "evidence": "Multiplies by the explicit factor 1 kg / 1,000 g, explains how grams cancel, then divides each mass by time and compares the rates."
+      },
+      "originality": {
+        "verdict": "pass",
+        "evidence": "Author records invented trial data and original wording in the assigned scenario. The standard metric relation is provided in the prompt."
+      }
+    },
+    "targeted_checks": {
+      "unit_cancellation": {
+        "verdict": "pass",
+        "evidence": "(3,600 g / 12 min) × (1 kg / 1,000 g) = 0.3 kg/min. The original gram units cancel. Trial 2 gives 6.4 kg / 16 min = 0.4 kg/min."
+      },
+      "raw_numbers_reverse_ranking": {
+        "verdict": "pass",
+        "evidence": "Ignoring units gives 3,600 > 6.4 for totals and 300 > 0.4 after elapsed-time division. Both raw comparisons choose Trial 1 incorrectly. Different mass units invalidate both comparisons, and the raw totals also cover different durations. The author notes document both reversals."
+      }
+    },
+    "first_pass_editorial_verdict": "pass",
+    "critical": false,
+    "failure_causes": []
+  },
+  "I1": {
+    "key_agreement": {
+      "agrees": true,
+      "independent_answer": "6",
+      "submitted_answer": "6"
+    },
+    "common_criteria": {
+      "skill": {
+        "verdict": "pass",
+        "evidence": "Interprets a constant rate of decrease from changes in remaining counts across unequal intervals."
+      },
+      "correctness": {
+        "verdict": "pass",
+        "evidence": "The log implies −18/3 = −24/4 = −6 books per hour, so the requested positive magnitude is 6."
+      },
+      "answers": {
+        "verdict": "pass",
+        "evidence": "The prompt asks for a positive number in books per hour. The canonical value and the listed decimal equivalents are all 6."
+      },
+      "stimulus_and_format": {
+        "verdict": "pass",
+        "evidence": "The populated passage group uses three distinct plain-text rows with elapsed-hour and remaining-book labels in each. Row values stay associated through their sentence structure.",
+        "production_widget_verification": "pending independent verification"
+      },
+      "explanation": {
+        "verdict": "pass",
+        "evidence": "Shows the changes in books and hours, then translates the quotient to 6 fewer books per additional hour."
+      },
+      "originality": {
+        "verdict": "pass",
+        "evidence": "Author records invented times and remaining counts and original wording in the assigned library scenario."
+      }
+    },
+    "targeted_checks": {
+      "unequal_intervals_and_direction": {
+        "verdict": "pass",
+        "evidence": "From hours 2 to 5, 18 fewer books over 3 hours gives 6 fewer per hour. From hours 5 to 9, 24 fewer books over 4 hours gives the same rate. The question explicitly asks for the positive magnitude."
+      },
+      "row_local_clarity": {
+        "verdict": "pass",
+        "evidence": "Each observation independently labels the elapsed time in hours and the remaining number of books still needing repair."
+      }
+    },
+    "first_pass_editorial_verdict": "pass",
+    "critical": false,
+    "failure_causes": []
+  },
+  "I2": {
+    "key_agreement": {
+      "agrees": true,
+      "independent_answer": "The number of parked cars increases by 2 cars per minute.",
+      "submitted_answer": "The number of parked cars increases by 2 cars per minute."
+    },
+    "common_criteria": {
+      "skill": {
+        "verdict": "pass",
+        "evidence": "Reads two points from a nonzero-start graph, computes the signed change per minute, and interprets the result."
+      },
+      "correctness": {
+        "verdict": "pass",
+        "evidence": "The marked points are (10, 30), (30, 70), and (60, 130). Their consecutive rates are +40/20 = +60/30 = +2 cars per minute."
+      },
+      "answers": {
+        "verdict": "pass",
+        "evidence": "Four distinct contextual statements. The wrong options match the one-tick ratio, the first total/time quotient, and a sign reversal from inconsistent subtraction order."
+      },
+      "stimulus_and_format": {
+        "verdict": "pass",
+        "evidence": "The source PNG at 720 × 648 pixels has readable axis labels and observations. The supplied text alternative gives both axes, exact observations, and both tick scales in plain text. The author records a 320-pixel-wide rendering without specifying a production widget. The independent 320 logical px production-widget result is pending.",
+        "production_widget_verification": "pending independent verification"
+      },
+      "explanation": {
+        "verdict": "pass",
+        "evidence": "Uses the closest marked observations to show a 40-car increase over 20 minutes and states the per-minute increase."
+      },
+      "originality": {
+        "verdict": "pass",
+        "evidence": "Author records an original plot rendered from a local source using invented data and original wording for the assigned garage scenario."
+      }
+    },
+    "targeted_checks": {
+      "nonzero_start_and_uneven_observations": {
+        "verdict": "pass",
+        "evidence": "The implied intercept is 10 cars at minute zero. The graph starts at minute 10 and has consecutive observation gaps of 20 and 30 minutes."
+      },
+      "easiest_pair_and_sign": {
+        "verdict": "pass",
+        "evidence": "From the first two marked observations, Δcars = +40 and Δminutes = +20, so the count rises by 2 cars per additional minute."
+      },
+      "no_grid_cell_shortcut": {
+        "verdict": "pass",
+        "evidence": "The closest marked pair spans two horizontal and four vertical ticks. A one-vertical-tick to one-horizontal-tick ratio gives 10 cars / 10 min = 1 car/min. An unmarked grid intersection permits a one-horizontal-tick interval only if the reader determines the plotted rise of two vertical ticks."
+      },
+      "no_displayed_total_time_shortcut": {
+        "verdict": "pass",
+        "evidence": "The three displayed total/time ratios are 3, 7/3, and 13/6 cars per minute, none equal to 2."
+      }
+    },
+    "first_pass_editorial_verdict": "pass",
+    "critical": false,
+    "failure_causes": []
+  }
+}

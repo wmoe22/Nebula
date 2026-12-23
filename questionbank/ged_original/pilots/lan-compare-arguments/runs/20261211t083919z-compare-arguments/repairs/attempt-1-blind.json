@@ -1,0 +1,13 @@
+{
+  "reviewer": "Root Codex coordinator, separate from repair author",
+  "scope": "Revised learner packet only.",
+  "locked_at_utc": "2026-12-11T08:47:19+00:00",
+  "solves": [
+    {
+      "slot": "CA4",
+      "response": "Luis’s comparison is stronger because he tests each door setup with an equally large group.",
+      "difficulty": "medium",
+      "calculation": "The real-session evidence is relevant but crowd size and door count vary together in Rosa’s comparison. In Luis’s two rehearsals, attendance is 50 each time and the usual registration steps are used. This better tests whether the added door changed the wait and does not show what happens at other crowd sizes."
+    }
+  ]
+}

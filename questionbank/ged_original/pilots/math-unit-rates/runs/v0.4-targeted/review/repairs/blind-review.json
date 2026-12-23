@@ -1,0 +1,65 @@
+{
+  "Item 1": {
+    "answer": "$4.50",
+    "reasoning": "Divide $27 by 6 equal-price copies to get $4.50 per copy. A price of $4.50 for each of 6 copies totals $27.",
+    "verdict": "passes",
+    "evidence": [
+      "The stated total and equal copy prices give a unique exact answer in dollars per copy. The choices inherit per-copy context from the prompt.",
+      "$0.22 reverses the division, 6 ÷ 27, and rounds it as currency. $4.30 comes from recording the quotient and remainder of 27 ÷ 6, 4 remainder 3, as dollars and tenths. $21.00 comes from subtracting 6 from 27."
+    ]
+  },
+  "Item 2": {
+    "answer": "Kiln B at 3.50 kilowatt-hours per hour",
+    "reasoning": "Kiln A uses 36 kWh ÷ 8 h = 4.50 kWh/h. Kiln B uses 42 kWh ÷ 12 h = 3.50 kWh/h. B has the lower rate. At these rates, each over 24 hours would use 108 kWh and 84 kWh, respectively.",
+    "verdict": "passes",
+    "evidence": [
+      "The original totals give the wrong order because 36 is less than 42 and the durations differ. Both electric energy totals and durations already share units, which fits a same-unit comparison.",
+      "A at 4.50 selects A by its lower total and calculates its actual rate. A at 36.00 treats the lower total directly as a rate. B at 0.29 reverses its division, 12 ÷ 42, then relabels the result."
+    ]
+  },
+  "Item 3": {
+    "answer": "30 grams per minute",
+    "reasoning": "Divide 150 grams by 5 minutes to get 30 grams per minute. Multiplying 30 g/min by 5 min verifies the total.",
+    "verdict": "passes",
+    "evidence": [
+      "155 adds 5 to 150. 145 subtracts 5 from 150. 750 multiplies 150 by 5. Each wrong option uses a distinct arithmetic operation on the supplied quantities.",
+      "The explicit duration and average-rate phrasing give a single answer with no rounding."
+    ]
+  },
+  "Item 4": {
+    "answer": "In one hour of editing, the team captions 4 minutes of video.",
+    "reasoning": "The numerator measures the length of video captioned and the denominator measures the editing time. Therefore one hour of editing yields four minutes of captioned video. Equivalently, the same rate is one minute of video per 15 minutes of editing.",
+    "verdict": "passes",
+    "evidence": [
+      "Four hours per one minute reverses the 4:1 quantity pairing. Four minutes per one minute keeps the numbers and replaces an editing hour with a minute. Fifteen minutes per hour misreports the 60 ÷ 4 = 15 editing minutes per video minute as output in an hour.",
+      "The wording distinguishes video duration from editing time, and one choice correctly preserves both roles and units."
+    ]
+  },
+  "Item 5": {
+    "answer": "Plotter A, 0.80 milliliters per copy",
+    "reasoning": "For A, (4,000 µL ÷ 5 copies) × (1 mL / 1,000 µL) = 0.80 mL/copy, with microliters canceling. B uses 0.95 mL/copy, so A uses less. Alternatively 0.95 mL/copy equals 950 µL/copy, so B uses 4,750 µL per 5 copies versus A’s 4,000 µL.",
+    "verdict": "passes",
+    "evidence": [
+      "The ink quantities use microliters and milliliters and cover different copy counts. Comparing 4,000 with 0.95 gives the wrong order. Comparing 800 with 0.95 after normalizing the batch alone also gives the wrong order because the volume units still differ.",
+      "B at 0.95 follows from either raw comparison. A at 0.15 reports the mL/copy difference instead of A’s rate. B at 1.05 comes from 1 ÷ 0.95, rounding a reciprocal in copies per milliliter and labeling it as milliliters per copy."
+    ]
+  },
+  "Item 6": {
+    "answer": "$3.00 per pad",
+    "reasoning": "Read the School pack’s price of $18 before delivery and divide by its 6 pads. The result is exactly $3.00 per pad, and 6 pads at this rate cost $18.",
+    "verdict": "passes",
+    "evidence": [
+      "$4.00 includes delivery, ($18 + $6) ÷ 6. $1.00 uses only the delivery fee, $6 ÷ 6. $2.50 uses the Office pack’s price and quantity, $20 ÷ 8.",
+      "Both plain-text rows identify the pack, quantity in pads, price before delivery, and delivery fee with currency notation. The wording remains intelligible if a row wraps."
+    ]
+  },
+  "Item 7": {
+    "answer": 40,
+    "reasoning": "From 6 to 12 minutes, pressure changes by 2,460 − 2,700 = −240 psi over 6 minutes, so the signed rate is −40 psi/min. From 12 to 21 minutes, the pressure drops another 360 psi over 9 minutes, confirming that it falls by 40 psi for each additional minute. The prompt asks for the whole-number magnitude of the decrease, so enter 40.",
+    "verdict": "format concern",
+    "evidence": [
+      "The table supports exactly one contextual answer and the words ‘by how many … did it decrease’ specify the positive magnitude. Independent endpoint calculation gives (2,700 − 2,100) ÷ (21 − 6) = 40 psi/min.",
+      "The plain-text header provides both units, and the rows are short. The row values rely on the shared heading and omit their own min and psi labels, so the literal complete-row-units criterion is unmet."
+    ]
+  }
+}

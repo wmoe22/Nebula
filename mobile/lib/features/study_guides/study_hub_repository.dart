@@ -314,12 +314,12 @@ Future<void> showMiniLessonSheet(
                   ),
                   decoration: BoxDecoration(
                     color: colors.primaryContainer,
-                    borderRadius: BorderRadius.circular(8),
+                    borderRadius: BorderRadius.circular(AppRadius.sm),
                   ),
                   child: Text(
                     l10n.isBurmese ? 'လေ့လာရန်' : 'Concept',
-                    style: TextStyle(
-                      fontSize: 11,
+                    style: AppTypeScale.caption1(
+                      context,
                       fontWeight: FontWeight.w700,
                       color: colors.primary,
                     ),
@@ -338,8 +338,8 @@ Future<void> showMiniLessonSheet(
               const SizedBox(height: 10),
               Text(
                 l10n.isBurmese ? 'မတိုင်မီ လိုအပ်သည်' : 'Before this',
-                style: TextStyle(
-                  fontSize: 12,
+                style: AppTypeScale.caption1(
+                  context,
                   fontWeight: FontWeight.w700,
                   color: colors.textMuted,
                 ),
@@ -351,7 +351,10 @@ Future<void> showMiniLessonSheet(
                 children: [
                   for (final prereq in lesson.prerequisiteConcepts)
                     ActionChip(
-                      label: Text(prereq, style: const TextStyle(fontSize: 12)),
+                      label: Text(
+                        prereq,
+                        style: AppTypeScale.caption1(context),
+                      ),
                       onPressed: () {
                         Navigator.of(sheetCtx).pop();
                         showMiniLessonSheet(context, ref, prereq);
@@ -363,9 +366,8 @@ Future<void> showMiniLessonSheet(
             const SizedBox(height: 14),
             Text(
               lesson.bodyFor(l10n.isBurmese),
-              style: TextStyle(
-                fontSize: 15,
-                height: 1.55,
+              style: AppTypeScale.subheadline(
+                context,
                 color: colors.textPrimary,
               ),
             ),

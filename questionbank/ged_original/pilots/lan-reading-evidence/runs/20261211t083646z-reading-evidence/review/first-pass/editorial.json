@@ -1,0 +1,43 @@
+{
+  "reviewed_at": "2026-12-11T08:41:37Z",
+  "started_at": "2026-12-11T08:40:45Z",
+  "completed_at": "2026-12-11T08:41:37Z",
+  "verdicts": [
+    {
+      "slot": "RE1",
+      "verdict": "pass",
+      "critical": false,
+      "reason": "Whole-passage central idea reflects the shift from staff retrieval to visitor access. Alternatives are narrower or unsupported."
+    },
+    {
+      "slot": "RE2",
+      "verdict": "pass",
+      "critical": false,
+      "reason": "The path at the first junction supports the stated claim directly. The other quoted details do not establish a short route."
+    },
+    {
+      "slot": "RE3",
+      "verdict": "pass",
+      "critical": false,
+      "reason": "The correct option links the first plan and the selective revision. Alternatives describe individual results or overgeneralize."
+    },
+    {
+      "slot": "RE4",
+      "verdict": "pass",
+      "critical": false,
+      "reason": "The original motive is supported by Rafi withdrawing and Nia hiding the available counts, with plausible surface interpretations."
+    },
+    {
+      "slot": "RE5",
+      "verdict": "repair",
+      "critical": false,
+      "reason": "The only answer reporting both incomplete information and a contribution after the change is conspicuous. The requested medium evidence discrimination is absent."
+    },
+    {
+      "slot": "RE6",
+      "verdict": "repair",
+      "critical": false,
+      "reason": "The beginning and end support the inference, but a cue in the ending and weak competing readings reduce the demand to medium."
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "reviewer": "Root Codex coordinator, independent of repair author",
+  "scope": "Revised learner packet only.",
+  "locked_at_utc": "2026-12-11T08:59:55+00:00",
+  "solves": [
+    {
+      "slot": "ER6",
+      "response": "Revision B works best. It leads with the shared deadline and code rule, includes substitute collectors at both locations, and keeps the plate message after parking.",
+      "difficulty": "hard",
+      "calculation": "Both versions put the deadline first and give separate pickup steps. Revision A signals substitute collection only inside and changes the curbside order by requesting the plate number on the way. Revision B states the substitute/code rule for either location up front and preserves park before sending. The cross-method constraint also rules out option D."
+    }
+  ]
+}

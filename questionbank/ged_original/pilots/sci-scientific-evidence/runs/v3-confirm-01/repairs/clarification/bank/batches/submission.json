@@ -1,0 +1,31 @@
+[
+  {
+    "id": "ged.science.v3-confirm-01.se5b",
+    "subject": "science",
+    "skill": "scientific-evidence",
+    "variantGroup": "conveyor-guide-arrivals",
+    "passageGroup": null,
+    "passage": null,
+    "figure": null,
+    "difficulty": "medium",
+    "format": "choice",
+    "expectedSeconds": 90,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "Codex",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "Fictional study: In two timed conveyor runs, the crew fed 40 boxes onto the belt at the same rate. Only a side guide was added for the second run. The end counter recorded 28 hits without the guide and 35 with it. A worker claimed that fewer boxes fell off before reaching the counter, raising the count. Another worker suggested that the guide made some boxes trigger the counter twice.\n\nVideo showed that every box that reached the counter was counted exactly once in both runs. Falls before the counter dropped from 8 to 3. Some boxes were still on the belt when time ran out.\n\nWhat does the video show about the higher count and how much of the increase in arrivals fewer falls could account for?",
+    "choices": [
+      "The added hits were from distinct boxes. Fewer falls could account for only part of the increase in arrivals.",
+      "The added hits were from distinct boxes. Fewer falls could account for the entire increase in arrivals.",
+      "Some of the added hits were repeat counts. Fewer falls could account for the entire increase in arrivals.",
+      "Some of the added hits were repeat counts. Fewer falls could account for only part of the increase in arrivals."
+    ],
+    "solution": {
+      "answer": "The added hits were from distinct boxes. Fewer falls could account for only part of the increase in arrivals.",
+      "explanation": "The video confirms that the count went up by seven distinct arrivals (35 − 28), ruling out repeat hits. In the box totals, five fewer falls (8 − 3) account for five of the seven added arrivals. These counts cannot tell us which individual boxes the guide kept from falling. Four boxes were still on the belt at the end of the first run (40 − 28 − 8), compared with two in the second (40 − 35 − 3). That difference accounts for the remaining two arrivals in the box totals. The tempting all-falls explanation accepts the count check but skips comparing the changes. Check what a measurement counts, then quantify how much of the change the proposed explanation can account for."
+    }
+  }
+]

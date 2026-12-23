@@ -1,0 +1,70 @@
+{
+  "C2": [
+    {
+      "case": "canonical",
+      "response": "0.35",
+      "expected": "correct"
+    },
+    {
+      "case": "equivalent",
+      "response": "$.35",
+      "expected": "correct"
+    },
+    {
+      "case": "wrong",
+      "response": "0.035",
+      "expected": "incorrect"
+    }
+  ],
+  "C4": [
+    {
+      "case": "canonical",
+      "response": "6",
+      "expected": "correct"
+    },
+    {
+      "case": "equivalent",
+      "response": "6.0",
+      "expected": "correct"
+    },
+    {
+      "case": "wrong",
+      "response": "8",
+      "expected": "incorrect"
+    }
+  ],
+  "P4": [
+    {
+      "case": "canonical",
+      "response": "2.50",
+      "expected": "correct"
+    },
+    {
+      "case": "equivalent",
+      "response": "$2.5",
+      "expected": "correct"
+    },
+    {
+      "case": "wrong",
+      "response": "1.00",
+      "expected": "incorrect"
+    }
+  ],
+  "I3": [
+    {
+      "case": "canonical",
+      "response": "2",
+      "expected": "correct"
+    },
+    {
+      "case": "equivalent",
+      "response": "2.00",
+      "expected": "correct"
+    },
+    {
+      "case": "wrong",
+      "response": "-2",
+      "expected": "incorrect"
+    }
+  ]
+}

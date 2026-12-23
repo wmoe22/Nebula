@@ -1,0 +1,1322 @@
+[
+  {
+    "slot": "RE1",
+    "catalog": [
+      {
+        "subject": "math",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.math.fixture-diagnostic",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "math-fixture-diagnostic",
+            "difficulty": "easy",
+            "topic": "Rates and percentages",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.math.fixture-practice",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "math-fixture-practice",
+            "difficulty": "easy",
+            "topic": "Rates and percentages",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "languageArts",
+        "stimuli": {
+          "reading-evidence-art-room-supplies-passage": "At the community art room, visitors used to wait at the desk for someone to find their supplies. Now the brushes, paper, and other materials sit on low, open shelves. Picture labels help visitors find what they need and put it back when they finish. Staff still answer questions about projects, but visitors can gather their own supplies as soon as they arrive."
+        },
+        "questions": [
+          {
+            "id": "ged.languagearts.fixture-diagnostic",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "languagearts-fixture-diagnostic",
+            "difficulty": "easy",
+            "topic": "Reading comprehension",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.languagearts.reading-evidence-art-room-supplies",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Which statement best expresses the central idea of the passage?",
+            "expectedSeconds": 60,
+            "variantGroup": "reading-evidence-art-room-supplies",
+            "difficulty": "easy",
+            "topic": "Reading comprehension",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "A change in how supplies are stored lets visitors get started on their own.",
+              "explanation": "Paragraph 1 contrasts the old wait at the desk with the new shelves and labels. Those changes let visitors gather materials on their own as soon as they arrive. Returning supplies is one benefit of the labels within the larger change."
+            },
+            "number": 2,
+            "choices": [
+              "Picture labels show visitors where to put materials back.",
+              "A change in how supplies are stored lets visitors get started on their own.",
+              "Staff now spend most of their time teaching visitors how to make art.",
+              "The art room put more kinds of supplies on display to attract new visitors."
+            ],
+            "passageGroup": "languageArts.reading-evidence-art-room-supplies-passage",
+            "stimulus": "reading-evidence-art-room-supplies-passage"
+          }
+        ]
+      },
+      {
+        "subject": "science",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.science.fixture-diagnostic",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "science-fixture-diagnostic",
+            "difficulty": "easy",
+            "topic": "Experiments and data",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.science.fixture-practice",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "science-fixture-practice",
+            "difficulty": "easy",
+            "topic": "Experiments and data",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "socialStudies",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.socialstudies.fixture-diagnostic",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "socialstudies-fixture-diagnostic",
+            "difficulty": "easy",
+            "topic": "Historical sources",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.socialstudies.fixture-practice",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "socialstudies-fixture-practice",
+            "difficulty": "easy",
+            "topic": "Historical sources",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      }
+    ],
+    "id": "ged.languagearts.reading-evidence-art-room-supplies",
+    "subject": "languageArts",
+    "format": "choice",
+    "prompt": "Which statement best expresses the central idea of the passage?",
+    "passage": "At the community art room, visitors used to wait at the desk for someone to find their supplies. Now the brushes, paper, and other materials sit on low, open shelves. Picture labels help visitors find what they need and put it back when they finish. Staff still answer questions about projects, but visitors can gather their own supplies as soon as they arrive.",
+    "choices": [
+      "Picture labels show visitors where to put materials back.",
+      "A change in how supplies are stored lets visitors get started on their own.",
+      "Staff now spend most of their time teaching visitors how to make art.",
+      "The art room put more kinds of supplies on display to attract new visitors."
+    ],
+    "entry": "A change in how supplies are stored lets visitors get started on their own.",
+    "asset": null,
+    "figurePath": null,
+    "description": null,
+    "explanation": "Paragraph 1 contrasts the old wait at the desk with the new shelves and labels. Those changes let visitors gather materials on their own as soon as they arrive. Returning supplies is one benefit of the labels within the larger change.",
+    "probes": {}
+  },
+  {
+    "slot": "RE2",
+    "catalog": [
+      {
+        "subject": "math",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.math.fixture-diagnostic",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "math-fixture-diagnostic",
+            "difficulty": "easy",
+            "topic": "Rates and percentages",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.math.fixture-practice",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "math-fixture-practice",
+            "difficulty": "easy",
+            "topic": "Rates and percentages",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "languageArts",
+        "stimuli": {
+          "reading-evidence-short-trail-route-passage": "The Pine Bend trail starts at the edge of a public garden. The full circuit passes an old pump house. A sign near the entrance shows the distance around the circuit. At the first junction, a separate path leads straight back to the entrance. Garden volunteers check the trail markers each spring."
+        },
+        "questions": [
+          {
+            "id": "ged.languagearts.fixture-diagnostic",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "languagearts-fixture-diagnostic",
+            "difficulty": "easy",
+            "topic": "Reading comprehension",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.languagearts.reading-evidence-short-trail-route",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Which detail best supports the claim that visitors can try the trail without walking the entire circuit?",
+            "expectedSeconds": 60,
+            "variantGroup": "reading-evidence-short-trail-route",
+            "difficulty": "easy",
+            "topic": "Reading comprehension",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "“At the first junction, a separate path leads straight back to the entrance.”",
+              "explanation": "The sentence about the first junction in paragraph 1 identifies a route that takes visitors back to the entrance before they finish the circuit. The distance sign describes the full walk. It does not show that a shorter route exists."
+            },
+            "number": 2,
+            "choices": [
+              "“The full circuit passes an old pump house.”",
+              "“A sign near the entrance shows the distance around the circuit.”",
+              "“Garden volunteers check the trail markers each spring.”",
+              "“At the first junction, a separate path leads straight back to the entrance.”"
+            ],
+            "passageGroup": "languageArts.reading-evidence-short-trail-route-passage",
+            "stimulus": "reading-evidence-short-trail-route-passage"
+          }
+        ]
+      },
+      {
+        "subject": "science",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.science.fixture-diagnostic",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "science-fixture-diagnostic",
+            "difficulty": "easy",
+            "topic": "Experiments and data",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.science.fixture-practice",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "science-fixture-practice",
+            "difficulty": "easy",
+            "topic": "Experiments and data",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "socialStudies",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.socialstudies.fixture-diagnostic",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "socialstudies-fixture-diagnostic",
+            "difficulty": "easy",
+            "topic": "Historical sources",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.socialstudies.fixture-practice",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 60,
+            "variantGroup": "socialstudies-fixture-practice",
+            "difficulty": "easy",
+            "topic": "Historical sources",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      }
+    ],
+    "id": "ged.languagearts.reading-evidence-short-trail-route",
+    "subject": "languageArts",
+    "format": "choice",
+    "prompt": "Which detail best supports the claim that visitors can try the trail without walking the entire circuit?",
+    "passage": "The Pine Bend trail starts at the edge of a public garden. The full circuit passes an old pump house. A sign near the entrance shows the distance around the circuit. At the first junction, a separate path leads straight back to the entrance. Garden volunteers check the trail markers each spring.",
+    "choices": [
+      "“The full circuit passes an old pump house.”",
+      "“A sign near the entrance shows the distance around the circuit.”",
+      "“Garden volunteers check the trail markers each spring.”",
+      "“At the first junction, a separate path leads straight back to the entrance.”"
+    ],
+    "entry": "“At the first junction, a separate path leads straight back to the entrance.”",
+    "asset": null,
+    "figurePath": null,
+    "description": null,
+    "explanation": "The sentence about the first junction in paragraph 1 identifies a route that takes visitors back to the entrance before they finish the circuit. The distance sign describes the full walk. It does not show that a shorter route exists.",
+    "probes": {}
+  },
+  {
+    "slot": "RE3",
+    "catalog": [
+      {
+        "subject": "math",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.math.fixture-diagnostic",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "math-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Rates and percentages",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.math.fixture-practice",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "math-fixture-practice",
+            "difficulty": "medium",
+            "topic": "Rates and percentages",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "languageArts",
+        "stimuli": {
+          "reading-evidence-theater-scene-changes-passage": "The crew at a small theater wanted to shorten the pause between scenes. They fastened a bench and several small pieces of scenery to wheeled platforms. They mounted a tall painted wall on the same kind of platform. The plan was to roll each piece offstage as soon as the lights went down.\n\nDuring rehearsal, the bench and other small pieces rolled away quickly. The tall wall turned easily on the stage, but its platform was too wide for the narrow exit. Rather than abandon the trial, the crew left the small pieces on wheels and split the wall into two panels that could be carried through the exit. They tested the revised plan at the next rehearsal."
+        },
+        "questions": [
+          {
+            "id": "ged.languagearts.fixture-diagnostic",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "languagearts-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Reading comprehension",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.languagearts.reading-evidence-theater-scene-changes",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Which statement best expresses the central idea of the passage?",
+            "expectedSeconds": 90,
+            "variantGroup": "reading-evidence-theater-scene-changes",
+            "difficulty": "medium",
+            "topic": "Reading comprehension",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "The crew used a rehearsal to learn which scenery needed a different way offstage.",
+              "explanation": "Paragraph 1 establishes the plan to move all the scenery on platforms. Paragraph 2 shows what the trial revealed and how the plan changed. The two details about the bench and the wall each cover only one part of that result."
+            },
+            "number": 2,
+            "choices": [
+              "The crew used a rehearsal to learn which scenery needed a different way offstage.",
+              "Wheeled platforms made the bench and other small pieces easier to move.",
+              "The tall wall needed to be divided into panels to fit through the exit.",
+              "The crew found that carrying scenery offstage was faster than rolling it."
+            ],
+            "passageGroup": "languageArts.reading-evidence-theater-scene-changes-passage",
+            "stimulus": "reading-evidence-theater-scene-changes-passage"
+          }
+        ]
+      },
+      {
+        "subject": "science",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.science.fixture-diagnostic",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "science-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Experiments and data",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.science.fixture-practice",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "science-fixture-practice",
+            "difficulty": "medium",
+            "topic": "Experiments and data",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "socialStudies",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.socialstudies.fixture-diagnostic",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "socialstudies-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Historical sources",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.socialstudies.fixture-practice",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "socialstudies-fixture-practice",
+            "difficulty": "medium",
+            "topic": "Historical sources",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      }
+    ],
+    "id": "ged.languagearts.reading-evidence-theater-scene-changes",
+    "subject": "languageArts",
+    "format": "choice",
+    "prompt": "Which statement best expresses the central idea of the passage?",
+    "passage": "The crew at a small theater wanted to shorten the pause between scenes. They fastened a bench and several small pieces of scenery to wheeled platforms. They mounted a tall painted wall on the same kind of platform. The plan was to roll each piece offstage as soon as the lights went down.\n\nDuring rehearsal, the bench and other small pieces rolled away quickly. The tall wall turned easily on the stage, but its platform was too wide for the narrow exit. Rather than abandon the trial, the crew left the small pieces on wheels and split the wall into two panels that could be carried through the exit. They tested the revised plan at the next rehearsal.",
+    "choices": [
+      "The crew used a rehearsal to learn which scenery needed a different way offstage.",
+      "Wheeled platforms made the bench and other small pieces easier to move.",
+      "The tall wall needed to be divided into panels to fit through the exit.",
+      "The crew found that carrying scenery offstage was faster than rolling it."
+    ],
+    "entry": "The crew used a rehearsal to learn which scenery needed a different way offstage.",
+    "asset": null,
+    "figurePath": null,
+    "description": null,
+    "explanation": "Paragraph 1 establishes the plan to move all the scenery on platforms. Paragraph 2 shows what the trial revealed and how the plan changed. The two details about the bench and the wall each cover only one part of that result.",
+    "probes": {}
+  },
+  {
+    "slot": "RE4",
+    "catalog": [
+      {
+        "subject": "math",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.math.fixture-diagnostic",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "math-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Rates and percentages",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.math.fixture-practice",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "math-fixture-practice",
+            "difficulty": "medium",
+            "topic": "Rates and percentages",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "languageArts",
+        "stimuli": {
+          "reading-evidence-folding-chair-count-passage": "Rafi stood near the folding chairs while the other volunteers set up the hall. A few minutes earlier, he had spilled a tray of entrance tickets. “I can finish those,” another volunteer had said, taking the tray. Since then, Rafi had stepped back every time someone passed with a box or a stack of programs.\n\nNia glanced from Rafi to the chairs. Each stack already had its total written on a tag. She turned the tags toward the wall and handed Rafi a clipboard. “Can you count the chairs for me? I need your numbers before I can finish the floor plan.” Rafi pulled a chair forward and started to count."
+        },
+        "questions": [
+          {
+            "id": "ged.languagearts.fixture-diagnostic",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "languagearts-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Reading comprehension",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.languagearts.reading-evidence-folding-chair-count",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Why does Nia most likely ask Rafi to count the chairs?",
+            "expectedSeconds": 90,
+            "variantGroup": "reading-evidence-folding-chair-count",
+            "difficulty": "medium",
+            "topic": "Reading comprehension",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "She wants him to feel that the group still needs his help.",
+              "explanation": "In paragraph 1, Rafi withdraws after another volunteer takes over his task. In paragraph 2, Nia sees him standing apart, hides totals she already has, and tells him that his count will help her finish. These details suggest she is giving him a way to contribute again."
+            },
+            "number": 2,
+            "choices": [
+              "She suspects that recent changes made the counts on the tags inaccurate.",
+              "She wants him to keep the volunteers from carrying more chairs into the hall.",
+              "She wants him to feel that the group still needs his help.",
+              "She needs him to decide where the chair stacks belong on the floor plan."
+            ],
+            "passageGroup": "languageArts.reading-evidence-folding-chair-count-passage",
+            "stimulus": "reading-evidence-folding-chair-count-passage"
+          }
+        ]
+      },
+      {
+        "subject": "science",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.science.fixture-diagnostic",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "science-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Experiments and data",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.science.fixture-practice",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "science-fixture-practice",
+            "difficulty": "medium",
+            "topic": "Experiments and data",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "socialStudies",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.socialstudies.fixture-diagnostic",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "socialstudies-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Historical sources",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.socialstudies.fixture-practice",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "socialstudies-fixture-practice",
+            "difficulty": "medium",
+            "topic": "Historical sources",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      }
+    ],
+    "id": "ged.languagearts.reading-evidence-folding-chair-count",
+    "subject": "languageArts",
+    "format": "choice",
+    "prompt": "Why does Nia most likely ask Rafi to count the chairs?",
+    "passage": "Rafi stood near the folding chairs while the other volunteers set up the hall. A few minutes earlier, he had spilled a tray of entrance tickets. “I can finish those,” another volunteer had said, taking the tray. Since then, Rafi had stepped back every time someone passed with a box or a stack of programs.\n\nNia glanced from Rafi to the chairs. Each stack already had its total written on a tag. She turned the tags toward the wall and handed Rafi a clipboard. “Can you count the chairs for me? I need your numbers before I can finish the floor plan.” Rafi pulled a chair forward and started to count.",
+    "choices": [
+      "She suspects that recent changes made the counts on the tags inaccurate.",
+      "She wants him to keep the volunteers from carrying more chairs into the hall.",
+      "She wants him to feel that the group still needs his help.",
+      "She needs him to decide where the chair stacks belong on the floor plan."
+    ],
+    "entry": "She wants him to feel that the group still needs his help.",
+    "asset": null,
+    "figurePath": null,
+    "description": null,
+    "explanation": "In paragraph 1, Rafi withdraws after another volunteer takes over his task. In paragraph 2, Nia sees him standing apart, hides totals she already has, and tells him that his count will help her finish. These details suggest she is giving him a way to contribute again.",
+    "probes": {}
+  },
+  {
+    "slot": "RE5",
+    "catalog": [
+      {
+        "subject": "math",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.math.fixture-diagnostic",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "math-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Rates and percentages",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.math.fixture-practice",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "math-fixture-practice",
+            "difficulty": "medium",
+            "topic": "Rates and percentages",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "languageArts",
+        "stimuli": {
+          "reading-evidence-photograph-intake-passage": "Volunteers at a neighborhood archive invited residents to donate old photographs. At the first collection event, visitors received a form with spaces for the location, date, and photographer’s name. The completed form went into an envelope with the photograph.\n\nAt the second event, volunteers asked residents to write down whatever they remembered and leave the other spaces empty. The volunteers kept a few sample envelopes near the table. Three residents who said they did not know the year of their photographs turned in envelopes after the change. One resident brought a photograph of a shop that had since closed."
+        },
+        "questions": [
+          {
+            "id": "ged.languagearts.fixture-diagnostic",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "languagearts-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Reading comprehension",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.languagearts.reading-evidence-photograph-intake",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Which detail most strongly supports the inference that the change made it easier to contribute photographs with incomplete information?",
+            "expectedSeconds": 90,
+            "variantGroup": "reading-evidence-photograph-intake",
+            "difficulty": "medium",
+            "topic": "Reading comprehension",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "“Three residents who said they did not know the year of their photographs turned in envelopes after the change.”",
+              "explanation": "The third sentence of paragraph 2 reports that people who lacked a particular detail still made donations after the change. The first form, the sample envelopes, and the shop photo are relevant details about the event, but none shows that residents contributed without complete information."
+            },
+            "number": 2,
+            "choices": [
+              "“At the first collection event, visitors received a form with spaces for the location, date, and photographer’s name.”",
+              "“Three residents who said they did not know the year of their photographs turned in envelopes after the change.”",
+              "“The volunteers kept a few sample envelopes near the table.”",
+              "“One resident brought a photograph of a shop that had since closed.”"
+            ],
+            "passageGroup": "languageArts.reading-evidence-photograph-intake-passage",
+            "stimulus": "reading-evidence-photograph-intake-passage"
+          }
+        ]
+      },
+      {
+        "subject": "science",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.science.fixture-diagnostic",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "science-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Experiments and data",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.science.fixture-practice",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "science-fixture-practice",
+            "difficulty": "medium",
+            "topic": "Experiments and data",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "socialStudies",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.socialstudies.fixture-diagnostic",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "socialstudies-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Historical sources",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.socialstudies.fixture-practice",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "socialstudies-fixture-practice",
+            "difficulty": "medium",
+            "topic": "Historical sources",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      }
+    ],
+    "id": "ged.languagearts.reading-evidence-photograph-intake",
+    "subject": "languageArts",
+    "format": "choice",
+    "prompt": "Which detail most strongly supports the inference that the change made it easier to contribute photographs with incomplete information?",
+    "passage": "Volunteers at a neighborhood archive invited residents to donate old photographs. At the first collection event, visitors received a form with spaces for the location, date, and photographer’s name. The completed form went into an envelope with the photograph.\n\nAt the second event, volunteers asked residents to write down whatever they remembered and leave the other spaces empty. The volunteers kept a few sample envelopes near the table. Three residents who said they did not know the year of their photographs turned in envelopes after the change. One resident brought a photograph of a shop that had since closed.",
+    "choices": [
+      "“At the first collection event, visitors received a form with spaces for the location, date, and photographer’s name.”",
+      "“Three residents who said they did not know the year of their photographs turned in envelopes after the change.”",
+      "“The volunteers kept a few sample envelopes near the table.”",
+      "“One resident brought a photograph of a shop that had since closed.”"
+    ],
+    "entry": "“Three residents who said they did not know the year of their photographs turned in envelopes after the change.”",
+    "asset": null,
+    "figurePath": null,
+    "description": null,
+    "explanation": "The third sentence of paragraph 2 reports that people who lacked a particular detail still made donations after the change. The first form, the sample envelopes, and the shop photo are relevant details about the event, but none shows that residents contributed without complete information.",
+    "probes": {}
+  },
+  {
+    "slot": "RE6",
+    "catalog": [
+      {
+        "subject": "math",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.math.fixture-diagnostic",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 120,
+            "variantGroup": "math-fixture-diagnostic",
+            "difficulty": "hard",
+            "topic": "Rates and percentages",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.math.fixture-practice",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 120,
+            "variantGroup": "math-fixture-practice",
+            "difficulty": "hard",
+            "topic": "Rates and percentages",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "languageArts",
+        "stimuli": {
+          "reading-evidence-cal-photo-display-passage": "Cal had spent a week making captions for the neighborhood photographs. When his niece offered to write one for the picture of the wooden fence, he thanked her and pulled a fresh card from his own stack instead. He checked the street name on a map, typed the caption, and fixed it beneath the frame. From the door, the row of cards looked as even as the frames.\n\nThat afternoon a man in a faded work shirt stopped at the fence picture. “We put those rails up after the alley flooded,” he told the girl beside him. She pointed to a pale square on one of the boards and asked what had been there. Cal had studied the photograph for days, but he had never noticed the square. Before leaving, the man wrote the year of the flood on a slip from his pocket.\n\nCal unlocked the display case before closing. He left the typed card under the fence picture and propped the man’s slip beside it. Then he put the rest of his blank cards on the ledge outside the case and set two sharpened pencils across the stack."
+        },
+        "questions": [
+          {
+            "id": "ged.languagearts.fixture-diagnostic",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 120,
+            "variantGroup": "languagearts-fixture-diagnostic",
+            "difficulty": "hard",
+            "topic": "Reading comprehension",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.languagearts.reading-evidence-cal-photo-display",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "What does the difference between how Cal prepares the display and how he leaves it suggest about him?",
+            "expectedSeconds": 120,
+            "variantGroup": "reading-evidence-cal-photo-display",
+            "difficulty": "hard",
+            "topic": "Reading comprehension",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "He goes from writing the account himself to inviting others to add what they know.",
+              "explanation": "In paragraph 1, Cal writes his own card after his niece offers to help. The visitor raises details Cal missed in paragraph 2. In paragraph 3, Cal keeps the original caption, adds the visitor’s note, and puts blank cards and pencils within reach. The contrast shows that Cal now welcomes other people’s information as part of the display."
+            },
+            "number": 2,
+            "choices": [
+              "He becomes less interested in getting the details about the neighborhood right.",
+              "He decides that the display should explain how the flood changed the whole neighborhood.",
+              "He goes from trusting the photographs to trusting written records more than anything else.",
+              "He goes from writing the account himself to inviting others to add what they know."
+            ],
+            "passageGroup": "languageArts.reading-evidence-cal-photo-display-passage",
+            "stimulus": "reading-evidence-cal-photo-display-passage"
+          }
+        ]
+      },
+      {
+        "subject": "science",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.science.fixture-diagnostic",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 120,
+            "variantGroup": "science-fixture-diagnostic",
+            "difficulty": "hard",
+            "topic": "Experiments and data",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.science.fixture-practice",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 120,
+            "variantGroup": "science-fixture-practice",
+            "difficulty": "hard",
+            "topic": "Experiments and data",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "socialStudies",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.socialstudies.fixture-diagnostic",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 120,
+            "variantGroup": "socialstudies-fixture-diagnostic",
+            "difficulty": "hard",
+            "topic": "Historical sources",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.socialstudies.fixture-practice",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 120,
+            "variantGroup": "socialstudies-fixture-practice",
+            "difficulty": "hard",
+            "topic": "Historical sources",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      }
+    ],
+    "id": "ged.languagearts.reading-evidence-cal-photo-display",
+    "subject": "languageArts",
+    "format": "choice",
+    "prompt": "What does the difference between how Cal prepares the display and how he leaves it suggest about him?",
+    "passage": "Cal had spent a week making captions for the neighborhood photographs. When his niece offered to write one for the picture of the wooden fence, he thanked her and pulled a fresh card from his own stack instead. He checked the street name on a map, typed the caption, and fixed it beneath the frame. From the door, the row of cards looked as even as the frames.\n\nThat afternoon a man in a faded work shirt stopped at the fence picture. “We put those rails up after the alley flooded,” he told the girl beside him. She pointed to a pale square on one of the boards and asked what had been there. Cal had studied the photograph for days, but he had never noticed the square. Before leaving, the man wrote the year of the flood on a slip from his pocket.\n\nCal unlocked the display case before closing. He left the typed card under the fence picture and propped the man’s slip beside it. Then he put the rest of his blank cards on the ledge outside the case and set two sharpened pencils across the stack.",
+    "choices": [
+      "He becomes less interested in getting the details about the neighborhood right.",
+      "He decides that the display should explain how the flood changed the whole neighborhood.",
+      "He goes from trusting the photographs to trusting written records more than anything else.",
+      "He goes from writing the account himself to inviting others to add what they know."
+    ],
+    "entry": "He goes from writing the account himself to inviting others to add what they know.",
+    "asset": null,
+    "figurePath": null,
+    "description": null,
+    "explanation": "In paragraph 1, Cal writes his own card after his niece offers to help. The visitor raises details Cal missed in paragraph 2. In paragraph 3, Cal keeps the original caption, adds the visitor’s note, and puts blank cards and pencils within reach. The contrast shows that Cal now welcomes other people’s information as part of the display.",
+    "probes": {}
+  }
+]

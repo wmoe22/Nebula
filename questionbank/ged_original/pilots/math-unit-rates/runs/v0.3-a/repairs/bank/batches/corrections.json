@@ -1,0 +1,31 @@
+[
+  {
+    "id": "ged.math.ur03a.p2",
+    "subject": "math",
+    "skill": "unit-rates",
+    "variantGroup": "ur03a-plotter-ink",
+    "passageGroup": null,
+    "passage": null,
+    "figure": null,
+    "difficulty": "medium",
+    "format": "choice",
+    "expectedSeconds": 90,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "GPT-6.2 Sol (medium)",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "Plotter A uses 4,000 microliters of ink for every 5 copies of a map. Plotter B uses 0.95 milliliters for one copy of the same map. There are 1,000 microliters in 1 milliliter. Which plotter uses less ink per copy, and what is its rate in milliliters per copy? Round to the nearest hundredth if needed.",
+    "choices": [
+      "Plotter B, 0.95 milliliters per copy",
+      "Plotter A, 0.15 milliliters per copy",
+      "Plotter A, 0.80 milliliters per copy",
+      "Plotter B, 1.05 milliliters per copy"
+    ],
+    "solution": {
+      "answer": "Plotter A, 0.80 milliliters per copy",
+      "explanation": "Convert Plotter A’s ink to milliliters: 4,000 ÷ 1,000 = 4 milliliters for five copies. Divide by five copies to get 0.80 milliliters per copy. Plotter B uses 0.95 milliliters per copy. Since 0.80 is less than 0.95, Plotter A uses less ink per copy."
+    }
+  }
+]

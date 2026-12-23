@@ -1,0 +1,152 @@
+[
+  {
+    "benchmark": "unit-rates-local-1",
+    "brief": "v0.3",
+    "batch": "v0.3-a",
+    "slot": "C1",
+    "itemId": "ged.math.ur03a.c1",
+    "anchorId": "math-number-sense-practice-5-q18",
+    "verdict": "stronger",
+    "dimensions": {
+      "demand": "comparable",
+      "clarityStimulus": "comparable",
+      "answerDesign": "stronger",
+      "explanation": "comparable"
+    },
+    "evidence": "Both require direct division, with comparable context. The draft adds the rate-specific reciprocal distractor alongside two distinct operation errors."
+  },
+  {
+    "benchmark": "unit-rates-local-1",
+    "brief": "v0.3",
+    "batch": "v0.3-a",
+    "slot": "C2",
+    "itemId": "ged.math.ur03a.c2",
+    "anchorId": "math-number-sense-chapter-practice-q22",
+    "verdict": "stronger",
+    "dimensions": {
+      "demand": "comparable",
+      "clarityStimulus": "comparable",
+      "answerDesign": "stronger",
+      "explanation": "comparable"
+    },
+    "evidence": "The app item requests a tenth and accepts both numeric and correct unit-bearing equivalents. The single direct division and explanation match."
+  },
+  {
+    "benchmark": "unit-rates-local-1",
+    "brief": "v0.3",
+    "batch": "v0.3-a",
+    "slot": "C3",
+    "itemId": "ged.math.ur03a.c3",
+    "anchorId": "math-decimal-operations-practice-2-2-q25",
+    "verdict": "stronger",
+    "dimensions": {
+      "demand": "stronger",
+      "clarityStimulus": "comparable",
+      "answerDesign": "stronger",
+      "explanation": "comparable"
+    },
+    "evidence": "The draft requires selecting both values from an unhinted table and has reproducible distractors for wrong row, pooled rows and wrong divisor. The explanations both connect the target row to division."
+  },
+  {
+    "benchmark": "unit-rates-local-1",
+    "brief": "v0.3",
+    "batch": "v0.3-a",
+    "slot": "C4",
+    "itemId": "ged.math.ur03a.c4",
+    "anchorId": null,
+    "verdict": "unmatched",
+    "evidence": "Practice 9.2 Q1 and Q2 present two redundant proportional pairs with a supplied slope method. Each can be solved with one division from either full pair. The multi-leg speed question in GED tests.pdf is choice. No credible medium short prose anchor requiring learners to identify or assemble the relevant quantities."
+  },
+  {
+    "benchmark": "unit-rates-local-1",
+    "brief": "v0.3",
+    "batch": "v0.3-a",
+    "slot": "P1",
+    "itemId": "ged.math.ur03a.p1",
+    "anchorId": null,
+    "verdict": "unmatched",
+    "evidence": "No easy choice anchor found that compares two same-unit rates from parallel quantities. Direct distance/time items compute only one rate. The brake test uses graph-derived deceleration against a stated benchmark, with a margin."
+  },
+  {
+    "benchmark": "unit-rates-local-1",
+    "brief": "v0.3",
+    "batch": "v0.3-a",
+    "slot": "P2",
+    "itemId": "ged.math.ur03a.p2",
+    "anchorId": null,
+    "verdict": "unmatched",
+    "evidence": "Data, Statistics, and Probability Practice 10 Q3 compares graph-derived deceleration against a stated rate in identical units. The introductory acceleration example is worked. Neither requires converting units in a two-rate decision."
+  },
+  {
+    "benchmark": "unit-rates-local-1",
+    "brief": "v0.3",
+    "batch": "v0.3-a",
+    "slot": "P3",
+    "itemId": "ged.math.ur03a.p3",
+    "anchorId": null,
+    "verdict": "unmatched",
+    "evidence": "No second distinct choice anchor with a necessary conversion in a two-rate comparison. Decimal operations conversion items and Slope and Equations worked conversion examples calculate or transform one rate."
+  },
+  {
+    "benchmark": "unit-rates-local-1",
+    "brief": "v0.3",
+    "batch": "v0.3-a",
+    "slot": "P4",
+    "itemId": "ged.math.ur03a.p4",
+    "anchorId": null,
+    "verdict": "unmatched",
+    "evidence": "The potato-chip comparison in Data Practice 10 Q1 compares percentages of totals from two graphs without a real-world decision constraint. Systems Practice 10 plan comparisons model costs or breakeven, not constrained numeric comparison of two unit rates."
+  },
+  {
+    "benchmark": "unit-rates-local-1",
+    "brief": "v0.3",
+    "batch": "v0.3-a",
+    "slot": "I1",
+    "itemId": "ged.math.ur03a.i1",
+    "anchorId": null,
+    "verdict": "unmatched",
+    "evidence": "Unit-rate definitions are in instruction or worked examples. Exercises using a supplied rate generally ask for multiplication, division, or a graph rather than a choice interpreting the meaning of the rate."
+  },
+  {
+    "benchmark": "unit-rates-local-1",
+    "brief": "v0.3",
+    "batch": "v0.3-a",
+    "slot": "I2",
+    "itemId": "ged.math.ur03a.i2",
+    "anchorId": "math-slope-practice-9-2-q6",
+    "verdict": "stronger",
+    "dimensions": {
+      "demand": "comparable",
+      "clarityStimulus": "stronger",
+      "answerDesign": "stronger",
+      "explanation": "stronger"
+    },
+    "evidence": "A non-unit scale and non-origin interval give comparable demand. Explicit axis scales, a text equivalent, distinct graph misreadings and a two-change solution improve the presentation and feedback."
+  },
+  {
+    "benchmark": "unit-rates-local-1",
+    "brief": "v0.3",
+    "batch": "v0.3-a",
+    "slot": "I3",
+    "itemId": "ged.math.ur03a.i3",
+    "anchorId": null,
+    "verdict": "unmatched",
+    "evidence": "Slope Practice 9.2 Q3 is an unlabelled contextual ordered-pair list with a supplied slope instruction. Its proportional points permit using y/x directly. No credible contextual short-response anchor requiring interpretation of a labeled table's constant change was found."
+  },
+  {
+    "benchmark": "unit-rates-local-1",
+    "brief": "v0.3",
+    "batch": "v0.3-a",
+    "slot": "I4",
+    "itemId": "ged.math.ur03a.i4",
+    "anchorId": "math-slope-practice-9-2-q7",
+    "verdict": "stronger",
+    "dimensions": {
+      "demand": "comparable",
+      "clarityStimulus": "stronger",
+      "answerDesign": "stronger",
+      "explanation": "stronger"
+    },
+    "evidence": "Both require comparing observations with a nonzero unplotted start. The draft also asks the learner to identify a decreasing direction and uses parallel statements. It demonstrates the actual pair and quotient where the anchor gives the setup verbally without arithmetic."
+  }
+]

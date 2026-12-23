@@ -1,0 +1,12 @@
+{
+  "C2": [
+    {"case": "canonical", "input": "4.75", "expected": "correct"},
+    {"case": "equivalent decimal", "input": "4.750", "expected": "correct"},
+    {"case": "wrong-zone quotient", "input": "5.25", "expected": "incorrect"}
+  ],
+  "I1": [
+    {"case": "canonical", "input": "6", "expected": "correct"},
+    {"case": "equivalent decimal", "input": "6.00", "expected": "correct"},
+    {"case": "wrong sign for magnitude", "input": "-6", "expected": "incorrect"}
+  ]
+}

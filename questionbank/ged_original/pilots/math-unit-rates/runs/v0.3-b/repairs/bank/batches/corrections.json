@@ -1,0 +1,61 @@
+[
+  {
+    "id": "ged.math.ur03b.c3.stamp-pads",
+    "subject": "math",
+    "skill": "unit-rates",
+    "variantGroup": "ged.math.ur03b.c3.stamp-pads.v1",
+    "passageGroup": "ged.math.ur03b.c3.stamp-pads.stimulus",
+    "passage": "School pack: 6 pads, $18 before delivery, $6 delivery.\nOffice pack: 8 pads, $20 before delivery, $4 delivery.",
+    "figure": null,
+    "difficulty": "medium",
+    "format": "choice",
+    "expectedSeconds": 90,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "GPT-6.2 Sol (medium)",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "What is the price per ink stamp pad in the School pack before the delivery fee? Give the price to the nearest cent.",
+    "choices": [
+      "$4.00 per pad",
+      "$1.00 per pad",
+      "$2.50 per pad",
+      "$3.00 per pad"
+    ],
+    "solution": {
+      "answer": "$3.00 per pad",
+      "explanation": "The School pack costs $18.00 before delivery and contains 6 pads. Divide $18.00 by 6 pads to get $3.00 per pad."
+    }
+  },
+  {
+    "id": "ged.math.ur03b.i3.diving-tank",
+    "subject": "math",
+    "skill": "unit-rates",
+    "variantGroup": "ged.math.ur03b.i3.diving-tank.v1",
+    "passageGroup": "ged.math.ur03b.i3.diving-tank.stimulus",
+    "passage": "Time (min) | Pressure (psi)\n6 | 2,700\n12 | 2,460\n21 | 2,100",
+    "figure": null,
+    "difficulty": "medium",
+    "format": "short",
+    "expectedSeconds": 90,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "GPT-6.2 Sol (medium)",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "The table records a diving tank’s pressure during a test. The pressure fell at a constant rate. By how many pounds per square inch (psi) did it decrease per minute? Enter a whole number in psi per minute.",
+    "choices": [],
+    "solution": {
+      "answer": "40",
+      "explanation": "From minute 6 to minute 12, the pressure drops by 2,700 − 2,460 = 240 psi over 12 − 6 = 6 minutes. Divide 240 psi by 6 minutes to get a decrease of 40 psi per minute. The next interval gives the same rate, 360 psi over 9 minutes.",
+      "accepted": [
+        "40",
+        "40 psi per minute",
+        "40 psi/min",
+        "40 pounds per square inch per minute"
+      ]
+    }
+  }
+]

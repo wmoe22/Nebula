@@ -1,0 +1,2 @@
+label,answer,confidence,reason
+Q1,A,guess,"The stem emphasizes the first week and actual departures, which matches the two limitations in A. The source labels do not establish table contents. B remains possible if only the log has suitable counts, C if only the report does, and D if both do."

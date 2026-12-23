@@ -1,0 +1,2 @@
+label,answer,difficulty,reason
+Q1,D,medium,"The seven days ending October 7 match the timetable’s first seven calendar days, October 1–7. Record 1 counts all completed mill workers’ trips from both terminals and the trips that actually left at or before 8 p.m. Subtracting that count from the total and dividing by the total gives the requested share. Record 2 classifies trips by booked departure time. No ambiguity affects the answer."

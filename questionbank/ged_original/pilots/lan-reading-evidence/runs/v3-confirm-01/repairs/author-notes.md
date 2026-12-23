@@ -1,0 +1,23 @@
+# Reading evidence retry
+
+Both passages are original, in-house fictional revisions of the repair café and radio station drafts for this run. They retain the original item IDs and target. The passage and variant group names identify the revised text. Both items are drafted at hard difficulty with a 120-second target. The checks below are author checks.
+
+## RE6A — Repair café
+
+The shortest solution is to notice which problem Mina marks at the fan bench, then ask what she wants the clock owner to learn from changing the clock’s position.
+
+- Paragraph 1, fan scene. The owner reports that “the speed dial would stick halfway around.” Mina starts from what she sees instead. “It rocked when she pressed on the base.” “She left the dial alone, put a strip of tape beside the foot that lifted, and set out a flashlight and a screwdriver.” Her departure leaves the visitor’s eventual task open. Both examining the cause and preparing to fix it fit the tools and the marked spot.
+- Paragraph 2, clock scene. The owner “said the hands got caught around twelve” and demonstrates the fault “until Mina saw them catch.” The report and Mina’s observation point to the same issue. The comparison of the hands touching upright and clearing each other flat culminates in “Mina asked what the change in position had shown him about why the hands caught.” That question establishes the immediate purpose of the comparison.
+- With paragraph 2 hidden, A and C remain equally viable. Both start from the fault Mina observes. The flashlight and screwdriver could help the visitor explore why the foot lifts or begin fixing it. B and D require Mina to prioritize the dial the owner reports.
+- With paragraph 1 hidden, B and C remain equally viable. Both explain the comparison as a way to investigate the cause. The owner reports the catching hands and Mina sees them catch before she acts, leaving either basis for choosing the issue viable. A and D treat the setup as practice fixing the clock, though Mina guides a comparison and asks for an explanation.
+- With both paragraphs, C remains. A can attract readers who interpret the presence of tools as proof of repair instruction. B can attract readers who use the clock owner’s report and Mina’s final question to answer without the fan scene. D combines those shortcuts. The choices alone supply two plausible ways to choose a fault and two plausible goals, with each wording repeated once. No choice names either tool or either object.
+
+## RE6B — Radio station directions
+
+The shortest solution is to identify where Eddie discovers the bakery wording can lead someone astray, then compare when a volunteer can see the hoops with when they can see the plaque.
+
+- Paragraph 1, bus stop scene. The opening sentence says the city notice and the station’s copy both placed the temporary bus stop “beside Park Bakery.” Eddie “walked the route with her” and sees the red and blue awnings from the corner. They then “waited under the blue awning” at the stop. Replacing the bakery name with a color works at both points. At the corner it helps the rider reject the side lane. At the stop it confirms where to wait.
+- Paragraph 2, school scene. “The district map sent them left at a fork in the path. The station’s old directions sent them right.” The comparison exposes a questionable turn, and the walk establishes that one branch leads to a locked gate. Eddie observes that “from the fork they could already see the basketball hoops up the left path.” He then “wrote the hoops into the directions and crossed out the line about the plaque.” The discarded plaque marked the destination and the retained hoops can guide a choice at the fork.
+- With paragraph 2 hidden, A and C remain equally viable. Both account for the walk revealing the confusion. The awning is visible at the corner and at the place where the rider waits. B and D depend on a conflict between sources that agree.
+- With paragraph 1 hidden, A and B remain equally viable. Both explain choosing a cue at the fork. The opposing written routes and the walk down both branches each expose the same decision point. C and D miss the significance of dropping the plaque in favor of a cue visible earlier.
+- With both paragraphs, A remains. B can attract readers who apply the school’s conflicting sources to the bus bulletin. C can attract readers who assume landmarks mainly confirm arrival because the rider waits under the awning. D combines those readings. The awning’s usefulness in two places is the tricky case. No option names a landmark or mentions both edits, and each method and purpose appears in two choices.

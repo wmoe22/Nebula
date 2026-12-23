@@ -1,0 +1,26 @@
+00:00 +0: loading /tmp/ged-percent-flutter.Dsv1tX/test/ged_pilot_phone_test.dart
+00:00 +0: GF1 at 320 logical pixels
+GF1 production practice path passed (choice)
+00:01 +1: GF2 at 320 logical pixels
+GF2 scoring "28" → correct
+GF2 scoring "28 blanks" → correct
+GF2 scoring "28.0" → correct
+GF2 scoring "29" → incorrect
+GF2 full passage bounds Size(184.2, 104.0)
+GF2 production practice path passed (short)
+00:02 +2: GF3 at 320 logical pixels
+GF3 full passage bounds Size(188.4, 78.0)
+GF3 production practice path passed (choice)
+00:03 +3: GF4 at 320 logical pixels
+GF4 scoring "-4" → correct
+GF4 scoring "−4" → correct
+GF4 scoring "-4.0" → correct
+GF4 scoring "-3" → incorrect
+GF4 full passage bounds Size(247.0, 78.0)
+GF4 production practice path passed (short)
+00:03 +4: GF5 at 320 logical pixels
+GF5 production practice path passed (choice)
+00:03 +5: GF6 at 320 logical pixels
+GF6 full passage bounds Size(159.3, 78.0)
+GF6 production practice path passed (choice)
+00:04 +6: All tests passed!

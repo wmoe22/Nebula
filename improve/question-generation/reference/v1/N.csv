@@ -1,0 +1,49 @@
+label,answer,confidence,reason
+N01,A,lean,The director’s expected users fit a proposal letter. The other choices require evidence of approval or later outcomes.
+N02,C,guess,This option combines a substantial cooling and light wind. The model thresholds are missing.
+N03,B,decisive,Gaps can hide intermediate forms and make gradual changes appear abrupt.
+N04,A,lean,A set of four prints suggests a sequence of revisions. Showing several designs is also plausible without the dialogue.
+N05,C,decisive,A nighttime failure creates the exact kind of problem a morning round could miss.
+N06,D,guess,The adjacent whole-number options could be the two middle counts. The game data are missing.
+N07,D,decisive,Most particles crossed without obstruction. The rare rebounds indicate a small dense region.
+N08,NA,unknown,The counts or frequency distribution are missing.
+N09,B,lean,Unequal initial temperatures confound the fan comparison. The still-air results are needed to distinguish B from C.
+N10,D,decisive,Holding the speaker setting fixed rules out turning it down as the cause of the observed drop.
+N11,A,guess,The answer set suggests complementary percentages may be a distractor. Box counts are missing.
+N12,D,decisive,Recruitment into the Union forces strengthened the Union war effort against the Confederacy.
+N13,A,decisive,County and publication-date records supply both variables needed for the comparison.
+N14,B,lean,The democratic innovation directly supports the apparent judgment about Greek civilization. The historian’s argument is missing.
+N15,C,lean,The benefits claim can encompass the behavioral examples and workplace application. The overall passage emphasis is missing.
+N16,A,lean,Melt accelerated by water beneath ice could increase the projected rise. The missing setup determines whether water or rock is relevant.
+N17,D,lean,D explains why the scheduling changes worked. B is plausible if the passage centers on the changes themselves.
+N18,B,decisive,Hearts and diamonds together account for two of the four equally represented suits in a standard deck.
+N19,A,guess,References to operating hours and trains suggest a request for longer access. A lighting request could also tie those details together.
+N20,C,guess,The monthly counts are missing. The choices provide no basis for finding the total.
+N21,D,guess,The qualified description allows for subtext. The interaction is missing and could support frankness instead.
+N22,C,decisive,Members who missed the noon meeting explicitly connect their later availability to the end of work.
+N23,A,lean,The supernatural interpretation could resolve a discrepancy between observation and the father’s account. The scene is missing.
+N24,D,lean,Time spent in each area is direct evidence for an apparent location preference. The claim itself is missing.
+N25,C,decisive,The gesture of acceptance conveys anticipation. Grief and bitterness describe immediate or recurring feelings.
+N26,NA,unknown,The five daily distances are missing.
+N27,B,lean,The superlative claim gives the length figure and species comparisons a common purpose. The passage focus is missing.
+N28,A,lean,Small-retailer costs could unify the policy critique. Consumer benefit is plausible if the author favors the rule.
+N29,C,guess,An initial four green chips in five would give this result after removing one green chip. The starting counts and prior draw are missing.
+N30,C,guess,The annual counts are missing. Calendar order gives no way to determine the mean or closest value.
+N31,D,guess,The comparison of two changes could be the intended chart reading. The plotted values are missing.
+N32,NA,unknown,The five book counts are missing.
+N33,A,guess,The options suggest 32 could be Birch’s other-day count. Saturday’s value requires the chart.
+N34,C,lean,Checking the phone can give her father a face-saving reason to rest. B would fit if Ana showed signs of fatigue.
+N35,A,lean,The conclusion stays with the measured outcome under the tested conditions. The observations are missing.
+N36,A,decisive,Walking past the rack and needing to be redirected shows uncertainty about when to get a card.
+N37,B,decisive,Light varied along with temperature and independently provides an explanation for more growth.
+N38,D,lean,The protagonist’s flaw and downfall directly support a focus on tragedy. C could fit a broader discussion of theater.
+N39,C,guess,Parking guidance could address visitors arriving by car. The absent handbill could instead ask residents to act.
+N40,D,lean,The lending program connects the crates and their benefit for shoppers. The passage emphasis is missing.
+N41,B,decisive,Polonium provides an experimentally relevant explanation for ore having more radioactivity than pure uranium.
+N42,B,lean,Adams’s best-known letter to John advocated for women. The packet omits the letter that would confirm it.
+N43,C,decisive,The interval applies to the exact day and route named in the question.
+N44,B,lean,The purchasing-power comparison is concrete support. D could also serve as evidence for a policy recommendation.
+N45,D,decisive,Among 1 through 12 there are six distinct multiples after counting 12 once.
+N46,A,decisive,Bird predation supplies the mechanism linking snake-driven bird losses to more spiders.
+N47,B,decisive,Tax and expense records together represent money coming in and money going out.
+N48,C,decisive,Evaporation in the open jar could lower the water without plant uptake.

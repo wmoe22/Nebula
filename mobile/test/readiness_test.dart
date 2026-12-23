@@ -202,7 +202,7 @@ void main() {
     },
   );
 
-  testWidgets('ProfileScreen displays overall readiness and 4 skills', (
+  testWidgets('Practice progress shows accuracy for each skill when opened', (
     tester,
   ) async {
     final db = AppDatabase(NativeDatabase.memory());
@@ -234,6 +234,10 @@ void main() {
     );
     await tester.pumpAndSettle();
 
+    final progress = find.text('Recent progress');
+    await tester.scrollUntilVisible(progress, 200);
+    await tester.tap(progress);
+    await tester.pumpAndSettle();
     expect(find.text('100%'), findsWidgets);
     expect(find.text('Vocab'), findsWidgets);
     expect(find.text('Grammar'), findsWidgets);

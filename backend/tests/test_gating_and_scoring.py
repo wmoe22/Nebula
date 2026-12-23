@@ -9,7 +9,7 @@ Covers bugs found in review:
 
 from datetime import datetime, timedelta, timezone
 from typing import Any
-from uuid import uuid4
+from uuid import UUID, uuid4
 
 import jwt
 from fastapi.security import HTTPAuthorizationCredentials
@@ -26,7 +26,7 @@ from app.mock_test_service import (
 from app.readiness import compute_readiness
 from app.routers.study_hub import is_pro_entitlement
 from app.supabase_client import get_supabase_client
-from test_mock_tests import TEST_SECRET, FakeMockTestSupabase
+from test_mock_tests import LESSON_ID, TEST_SECRET, FakeMockTestSupabase
 
 
 def _settings(**overrides: Any) -> Settings:
@@ -90,16 +90,21 @@ def test_expired_pro_cannot_generate_standard_after_diagnostic() -> None:
     assert res.status_code == 402
 
 
-def test_free_user_first_standard_and_diagnostic_allowed() -> None:
+def test_first_free_exam_uses_the_baseline_diagnostic_even_for_older_clients() -> None:
     fake = FakeMockTestSupabase()
     client = _client(fake)
     headers = _headers()
-    assert client.post(
-        "/mock-tests/generate", json={"mode": "standard"}, headers=headers
-    ).status_code == 200
-    assert client.post(
-        "/mock-tests/generate", json={"mode": "diagnostic"}, headers=headers
-    ).status_code == 200
+    for mode in ("standard", "diagnostic"):
+        result = client.post(
+            "/mock-tests/generate",
+            json={"mode": mode, "question_count": 91, "duration_seconds": 5400},
+            headers=headers,
+        )
+        assert result.status_code == 200
+        assert result.json()["mode"] == "diagnostic"
+        assert result.json()["duration_seconds"] == 900
+        assert list(fake.tests.values())[-1]["generated_mode"] == "diagnostic"
+    assert fake.requested_exam_sets == [UUID(LESSON_ID), UUID(LESSON_ID)]
 
 
 def test_free_user_repeat_diagnostic_blocked() -> None:

@@ -1,0 +1,152 @@
+[
+  {
+    "benchmark": "unit-rates-local-1",
+    "brief": "v0.1",
+    "batch": "v0.1-baseline",
+    "slot": "C1",
+    "itemId": "ged.math.ur01.c1",
+    "anchorId": "math-number-sense-practice-5-q18",
+    "verdict": "weaker",
+    "dimensions": {
+      "demand": "comparable",
+      "clarityStimulus": "comparable",
+      "answerDesign": "weaker",
+      "explanation": "stronger"
+    },
+    "evidence": "The exact one-division task and clarity match. The baseline uses two remainder handling variants and an unrequested whole-dollar rounding distractor. Anchor choices follow three distinct operations (+, −, ×). The generated explanation explicitly names numerator and denominator."
+  },
+  {
+    "benchmark": "unit-rates-local-1",
+    "brief": "v0.1",
+    "batch": "v0.1-baseline",
+    "slot": "C2",
+    "itemId": "ged.math.ur01.c2",
+    "anchorId": "math-number-sense-chapter-practice-q22",
+    "verdict": "stronger",
+    "dimensions": {
+      "demand": "comparable",
+      "clarityStimulus": "comparable",
+      "answerDesign": "stronger",
+      "explanation": "comparable"
+    },
+    "evidence": "One equal-group division with a clear written response. The draft includes an explicit whole-number direction and a checked set of numeric equivalents. Both explanations show the same division logic."
+  },
+  {
+    "benchmark": "unit-rates-local-1",
+    "brief": "v0.1",
+    "batch": "v0.1-baseline",
+    "slot": "C3",
+    "itemId": "ged.math.ur01.c3",
+    "anchorId": "math-decimal-operations-practice-2-2-q25",
+    "verdict": "stronger",
+    "dimensions": {
+      "demand": "stronger",
+      "clarityStimulus": "comparable",
+      "answerDesign": "stronger",
+      "explanation": "comparable"
+    },
+    "evidence": "Both require table selection. Draft supplies no operation hint and distractors target demonstrable mixed-row, wrong-row and pooled-data readings. Explanations identify the relevant row and show division."
+  },
+  {
+    "benchmark": "unit-rates-local-1",
+    "brief": "v0.1",
+    "batch": "v0.1-baseline",
+    "slot": "C4",
+    "itemId": "ged.math.ur01.c4",
+    "anchorId": null,
+    "verdict": "unmatched",
+    "evidence": "Practice 9.2 Q1 and Q2 present two redundant proportional pairs with a supplied slope method. Each can be solved with one division from either full pair. The multi-leg speed question in GED tests.pdf is choice. No credible medium short prose anchor requiring learners to identify or assemble the relevant quantities."
+  },
+  {
+    "benchmark": "unit-rates-local-1",
+    "brief": "v0.1",
+    "batch": "v0.1-baseline",
+    "slot": "P1",
+    "itemId": "ged.math.ur01.p1",
+    "anchorId": null,
+    "verdict": "unmatched",
+    "evidence": "No easy choice anchor found that compares two same-unit rates from parallel quantities. Direct distance/time items compute only one rate. The brake test uses graph-derived deceleration against a stated benchmark, with a margin."
+  },
+  {
+    "benchmark": "unit-rates-local-1",
+    "brief": "v0.1",
+    "batch": "v0.1-baseline",
+    "slot": "P2",
+    "itemId": "ged.math.ur01.p2",
+    "anchorId": null,
+    "verdict": "unmatched",
+    "evidence": "Data, Statistics, and Probability Practice 10 Q3 compares graph-derived deceleration against a stated rate in identical units. The introductory acceleration example is worked. Neither requires converting units in a two-rate decision."
+  },
+  {
+    "benchmark": "unit-rates-local-1",
+    "brief": "v0.1",
+    "batch": "v0.1-baseline",
+    "slot": "P3",
+    "itemId": "ged.math.ur01.p3",
+    "anchorId": null,
+    "verdict": "unmatched",
+    "evidence": "No second distinct choice anchor with a necessary conversion in a two-rate comparison. Decimal operations conversion items and Slope and Equations worked conversion examples calculate or transform one rate."
+  },
+  {
+    "benchmark": "unit-rates-local-1",
+    "brief": "v0.1",
+    "batch": "v0.1-baseline",
+    "slot": "P4",
+    "itemId": "ged.math.ur01.p4",
+    "anchorId": null,
+    "verdict": "unmatched",
+    "evidence": "The potato-chip comparison in Data Practice 10 Q1 compares percentages of totals from two graphs without a real-world decision constraint. Systems Practice 10 plan comparisons model costs or breakeven, not constrained numeric comparison of two unit rates."
+  },
+  {
+    "benchmark": "unit-rates-local-1",
+    "brief": "v0.1",
+    "batch": "v0.1-baseline",
+    "slot": "I1",
+    "itemId": "ged.math.ur01.i1",
+    "anchorId": null,
+    "verdict": "unmatched",
+    "evidence": "Unit-rate definitions are in instruction or worked examples. Exercises using a supplied rate generally ask for multiplication, division, or a graph rather than a choice interpreting the meaning of the rate."
+  },
+  {
+    "benchmark": "unit-rates-local-1",
+    "brief": "v0.1",
+    "batch": "v0.1-baseline",
+    "slot": "I2",
+    "itemId": "ged.math.ur01.i2",
+    "anchorId": "math-slope-practice-9-2-q6",
+    "verdict": "weaker",
+    "dimensions": {
+      "demand": "weaker",
+      "clarityStimulus": "comparable",
+      "answerDesign": "comparable",
+      "explanation": "comparable"
+    },
+    "evidence": "Uniform two-hour intervals and small whole numbers make the rate 6 ÷ 2 immediately available at every step. The anchor requires 73 ÷ 4 from plotted points and more discriminating decimal answers. Both graphs and keys are usable."
+  },
+  {
+    "benchmark": "unit-rates-local-1",
+    "brief": "v0.1",
+    "batch": "v0.1-baseline",
+    "slot": "I3",
+    "itemId": "ged.math.ur01.i3",
+    "anchorId": null,
+    "verdict": "unmatched",
+    "evidence": "Slope Practice 9.2 Q3 is an unlabelled contextual ordered-pair list with a supplied slope instruction. Its proportional points permit using y/x directly. No credible contextual short-response anchor requiring interpretation of a labeled table's constant change was found."
+  },
+  {
+    "benchmark": "unit-rates-local-1",
+    "brief": "v0.1",
+    "batch": "v0.1-baseline",
+    "slot": "I4",
+    "itemId": "ged.math.ur01.i4",
+    "anchorId": "math-slope-practice-9-2-q7",
+    "verdict": "weaker",
+    "dimensions": {
+      "demand": "weaker",
+      "clarityStimulus": "comparable",
+      "answerDesign": "comparable",
+      "explanation": "stronger"
+    },
+    "evidence": "The plotted intercept and repeated $5 change per two rides supply a simpler route than the anchor’s unplotted intercept and uneven intervals with decimal total hours. The signed-rate explanation explicitly computes both changes."
+  }
+]

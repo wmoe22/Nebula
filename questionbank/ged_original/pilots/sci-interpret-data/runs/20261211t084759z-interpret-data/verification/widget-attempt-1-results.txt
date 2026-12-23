@@ -1,0 +1,5 @@
+00:00 +0: loading /tmp/ged-percent-flutter.Dsv1tX/test/ged_pilot_phone_test.dart
+00:00 +0: ID6 at 320 logical pixels
+ID6 full passage bounds Size(247.0, 442.0)
+ID6 production practice path passed (choice)
+00:02 +1: All tests passed!

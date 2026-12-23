@@ -1,0 +1,77 @@
+[
+  {
+    "slot": "C1",
+    "itemId": "ged.math.ur04.c1",
+    "provenance": "Original wording and invented attendance figures for a fictional botanical garden. No external sources.",
+    "distractors": {
+      "8 visitors per tour": "Reports the number of tours, 8, as the number of visitors per tour.",
+      "88 visitors per tour": "Subtracts the 8 tours from the 96 visitors instead of dividing.",
+      "96 visitors per tour": "Treats the total of 96 visitors across all 8 tours as the count for one tour."
+    },
+    "correctOptionReasoning": "Divide the 96 visitors across the 8 tours to obtain the average of 12 visitors per tour."
+  },
+  {
+    "slot": "C2",
+    "itemId": "ged.math.ur04.c2",
+    "provenance": "Original wording and invented weights and bag counts for a fictional beach cleanup. No external sources.",
+    "distractors": {},
+    "responseReasoning": "Use the South zone row. Its total weight of 57 pounds divided by 12 bags gives the canonical decimal 4.75. Accepted equivalents add trailing zeroes to that decimal.",
+    "plausibleErrors": {
+      "5.25": "Uses the North zone row (42 ÷ 8).",
+      "5.5": "Uses the Dune zone row (55 ÷ 10)."
+    }
+  },
+  {
+    "slot": "P1",
+    "itemId": "ged.math.ur04.p1",
+    "provenance": "Original wording and invented sorting counts and times for a fictional postal worker. No external sources.",
+    "distractors": {
+      "Route Oak at 11 letters per minute": "Computes Oak’s rate correctly but ranks routes by their total letters (132 versus 104) instead of their rates.",
+      "Route Oak at 132 letters per minute": "Treats Oak’s total of 132 letters as its per-minute rate and chooses Oak based on the larger total.",
+      "Route Pine at 8 letters per minute": "Reports Pine’s sorting time of 8 minutes as a rate in letters per minute."
+    },
+    "correctOptionReasoning": "Route Oak averages 132 ÷ 12 = 11 letters per minute. Route Pine averages 104 ÷ 8 = 13 letters per minute. Pine’s normalized rate is larger even though Oak’s total is larger."
+  },
+  {
+    "slot": "P2",
+    "itemId": "ged.math.ur04.p2",
+    "provenance": "Original wording and invented trial masses and times for a fictional soil hopper. The conversion is the standard metric relationship and is given in the item. No external sources.",
+    "distractors": {
+      "Trial 1 at 300 kilograms per minute": "Divides 3,600 grams by 12 minutes to get 300 grams per minute, then treats 300 as kilograms per minute and ranks it above 0.4.",
+      "Trial 1 at 0.3 kilograms per minute": "Converts and divides correctly for Trial 1, then selects the smaller rate as faster.",
+      "Trial 2 at 6.4 kilograms per minute": "Reports the 6.4 kilograms released over 16 minutes as the amount released in one minute."
+    },
+    "correctOptionReasoning": "Trial 1 averages 0.3 kg/min after the conversion and Trial 2 averages 0.4 kg/min. The larger rate is Trial 2’s.",
+    "rawComparison": "Comparing the raw totals 3,600 and 6.4 selects Trial 1 incorrectly. Comparing the raw numbers after dividing by time, 300 and 0.4, also selects Trial 1 incorrectly if the mass units are ignored."
+  },
+  {
+    "slot": "I1",
+    "itemId": "ged.math.ur04.i1",
+    "provenance": "Original wording and invented elapsed times and counts for a fictional library repair log. No external sources.",
+    "distractors": {},
+    "responseReasoning": "The first interval is 18 fewer books in 3 hours. The second is 24 fewer books in 4 hours. Each gives 6 fewer books per hour. The prompt supplies the direction and asks for a positive number. Accepted equivalents express the whole number with zero decimal places or trailing zeroes.",
+    "plausibleErrors": {
+      "18": "Reports the decrease from the first interval without dividing by 3 hours.",
+      "24": "Reports the decrease from the second interval without dividing by 4 hours."
+    }
+  },
+  {
+    "slot": "I2",
+    "itemId": "ged.math.ur04.i2",
+    "provenance": "Original wording, invented observations, and original plot for a fictional parking garage. The PNG was rendered from figure-sources/parking_garage.py with Pillow. No external data or chart sources.",
+    "distractors": {
+      "The number of parked cars increases by 1 car per minute.": "Uses a single vertical tick of 10 cars divided by a single horizontal tick of 10 minutes as the slope, without using the observations.",
+      "The number of parked cars increases by 3 cars per minute.": "Divides the first observed total (30 parked cars) by its elapsed time (10 minutes), using the displayed total as the numerator.",
+      "The number of parked cars decreases by 2 cars per minute.": "Subtracts 70 cars from 30 cars, but subtracts the times in chronological order (30 − 10). This gives the correct magnitude with the wrong sign."
+    },
+    "correctOptionReasoning": "Occupancy rises by 40 cars from 10 to 30 minutes, so the signed rate is +40 cars / 20 minutes = +2 cars per minute. It rises by 60 cars over the next 30 minutes at the same rate.",
+    "figureChecks": {
+      "startingAmount": "10 parked cars at opening, implied by the data and absent from the plotted observations. The line begins at the first observed point (10 minutes, 30 parked cars).",
+      "nearestPair": "The 10- and 30-minute points differ by 20 minutes and 40 cars. They span two horizontal grid intervals and four vertical grid intervals.",
+      "unevenIntervals": "Consecutive time gaps are 20 minutes and 30 minutes.",
+      "tickRatio": "One vertical tick per horizontal tick gives +10 cars / 10 minutes = +1 car per minute.",
+      "totalTimeRatios": "30/10 = 3, 70/30 = 7/3, and 130/60 = 13/6 cars per minute. All differ from +2 cars per minute.",
+      "phoneWidth": "Checked a 320-pixel-wide rendering for readable axes, ticks, and observation markers."
+    }
+  }
+]

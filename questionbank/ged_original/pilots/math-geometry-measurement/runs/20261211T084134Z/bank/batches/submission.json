@@ -1,0 +1,182 @@
+[
+  {
+    "id": "ged.math.studio-floor-protective-mat",
+    "subject": "math",
+    "skill": "geometry-measurement",
+    "variantGroup": "studio-floor-protective-mat",
+    "passageGroup": null,
+    "passage": null,
+    "figure": null,
+    "difficulty": "easy",
+    "format": "choice",
+    "expectedSeconds": 60,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "codex-coordinator-geometry",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "A ceramics studio is buying a mat that will cover its entire rectangular floor. Which measurement should the studio use to estimate how much mat material it needs?",
+    "choices": [
+      "The floor perimeter in feet",
+      "The floor area in square feet",
+      "The floor diagonal in feet",
+      "The room volume in cubic feet"
+    ],
+    "solution": {
+      "answer": "The floor area in square feet",
+      "explanation": "The mat covers the two-dimensional floor. Measure the space inside the floor’s edges in square feet."
+    }
+  },
+  {
+    "id": "ged.math.square-exhibit-brass-edge",
+    "subject": "math",
+    "skill": "geometry-measurement",
+    "variantGroup": "square-exhibit-brass-edge",
+    "passageGroup": null,
+    "passage": null,
+    "figure": null,
+    "difficulty": "easy",
+    "format": "short",
+    "expectedSeconds": 60,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "codex-coordinator-geometry",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "A square exhibit platform has sides 7.5 feet long. A metal strip will go along all four edges. How many feet of strip are needed? Enter the exact number in feet.",
+    "choices": [],
+    "solution": {
+      "answer": "30",
+      "explanation": "The four sides each measure 7.5 feet. Add them or multiply by 4: 4 × 7.5 = 30 feet.",
+      "accepted": [
+        "30",
+        "30 feet",
+        "30 ft"
+      ]
+    }
+  },
+  {
+    "id": "ged.math.triangle-sign-side-choice",
+    "subject": "math",
+    "skill": "geometry-measurement",
+    "variantGroup": "triangle-sign-side-choice",
+    "passageGroup": "triangle-sign-side-choice",
+    "passage": null,
+    "figure": {
+      "file": "triangle-panel.png",
+      "description": "A right triangle has a horizontal 15-foot base and a vertical 8-foot left side. A right-angle marker is at their meeting point. The slanted side is 17 feet. The diagram is not to scale."
+    },
+    "difficulty": "medium",
+    "format": "choice",
+    "expectedSeconds": 90,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "codex-coordinator-geometry",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "A shop will print a design on the triangular sign shown. Triangle area equals (base × perpendicular height) ÷ 2. Which calculation gives the sign’s area? The diagram is not to scale.",
+    "choices": [
+      "15 × 8",
+      "(15 × 17) ÷ 2",
+      "(15 × 8) ÷ 2",
+      "8 + 15 + 17"
+    ],
+    "solution": {
+      "answer": "(15 × 8) ÷ 2",
+      "explanation": "The 8-foot edge meets the 15-foot edge at a right angle. They supply the perpendicular height and base. Divide their product by 2 to get 60 square feet."
+    }
+  },
+  {
+    "id": "ged.math.rectangular-water-tank-mixed-units",
+    "subject": "math",
+    "skill": "geometry-measurement",
+    "variantGroup": "rectangular-water-tank-mixed-units",
+    "passageGroup": null,
+    "passage": null,
+    "figure": null,
+    "difficulty": "medium",
+    "format": "short",
+    "expectedSeconds": 90,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "codex-coordinator-geometry",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "A rectangular tank is 0.8 meter long, 30 centimeters wide, and 0.5 meter tall. Volume = length × width × height, and 1 meter = 100 centimeters. What is its volume in cubic meters? Enter the exact decimal.",
+    "choices": [],
+    "solution": {
+      "answer": "0.12",
+      "explanation": "Convert the width to meters: 30 ÷ 100 = 0.30 meter. Multiply all three lengths in meters: 0.8 × 0.30 × 0.5 = 0.12 cubic meter.",
+      "accepted": [
+        "0.12",
+        ".12",
+        "0.12 cubic meters"
+      ]
+    }
+  },
+  {
+    "id": "ged.math.rectangular-birdwatching-enclosure",
+    "subject": "math",
+    "skill": "geometry-measurement",
+    "variantGroup": "rectangular-birdwatching-enclosure",
+    "passageGroup": null,
+    "passage": null,
+    "figure": null,
+    "difficulty": "medium",
+    "format": "choice",
+    "expectedSeconds": 90,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "codex-coordinator-geometry",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "A rectangular outdoor enclosure has a perimeter of 54 meters. Its length is 5 meters greater than its width. The perimeter is twice the sum of the length and width. What is the width?",
+    "choices": [
+      "16 meters",
+      "22 meters",
+      "27 meters",
+      "11 meters"
+    ],
+    "solution": {
+      "answer": "11 meters",
+      "explanation": "Half the perimeter is 27 meters, the sum of the length and width. Subtract the extra 5 meters of length to leave two widths totaling 22 meters. Divide by 2 to find a width of 11 meters."
+    }
+  },
+  {
+    "id": "ged.math.l-shaped-floor-tile-cartons",
+    "subject": "math",
+    "skill": "geometry-measurement",
+    "variantGroup": "l-shaped-floor-tile-cartons",
+    "passageGroup": "l-shaped-floor-tile-cartons",
+    "passage": null,
+    "figure": {
+      "file": "l-shaped-floor.png",
+      "description": "The shaded L-shaped floor fills a 13-foot-wide, 9-foot-tall rectangle except for a rectangular cutout in the upper right corner. The cutout is 5 feet wide and 4 feet tall. All corners are right angles. The diagram is not to scale."
+    },
+    "difficulty": "hard",
+    "format": "choice",
+    "expectedSeconds": 120,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "codex-coordinator-geometry",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "The shaded L-shaped floor shown will be tiled. Rectangular area equals length × width. A carton contains enough tile for 6 square feet of floor. Ignoring waste, what is the smallest number of whole cartons needed? The diagram is not to scale.",
+    "choices": [
+      "16 cartons",
+      "17 cartons",
+      "18 cartons",
+      "20 cartons"
+    ],
+    "solution": {
+      "answer": "17 cartons",
+      "explanation": "The 13-by-9-foot outer rectangle is 117 square feet. Remove the 5-by-4-foot corner, leaving 117 − 20 = 97 square feet. Sixteen cartons cover 96 square feet, and seventeen cover 102 square feet. At least 17 cartons are needed."
+    }
+  }
+]

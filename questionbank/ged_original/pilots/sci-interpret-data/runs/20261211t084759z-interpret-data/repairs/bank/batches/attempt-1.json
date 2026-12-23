@@ -1,0 +1,34 @@
+[
+  {
+    "id": "ged.science.interpret-data-slider-pull-force",
+    "subject": "science",
+    "skill": "interpret-data",
+    "variantGroup": "interpret-data-slider-pull-force",
+    "passageGroup": "interpret-data-slider-pull-force",
+    "passage": "The graph shows the force students measured to keep a loaded tray moving at a steady speed with each of two slider materials. For a demonstration, the students can choose the slider material separately for each load. A material can be used when its measured pulling force is at or below the limit for that load.\n\nPulling force limits:\n1 kg load: 16 N.\n2 kg load: 18 N.\n3 kg load: 25 N.\n4 kg load: 27 N.",
+    "figure": {
+      "file": "slider-force.png",
+      "description": "Line chart titled Force needed to pull a tray. The horizontal axis shows load in kilograms at 1, 2, 3, and 4. The vertical axis shows force in newtons from 0 to 30, labeled every 5 newtons. Material A is a solid line with circles. Its force at loads of 1, 2, 3, and 4 kilograms is 10, 15, 20, and 30 newtons, respectively. Material B is a dashed line with squares. Its force at the same four loads is 15, 20, 25, and 25 newtons, respectively."
+    },
+    "difficulty": "hard",
+    "format": "choice",
+    "expectedSeconds": 120,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "Codex GPT-6.2 Sol author (interpret-data pilot)",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "Which recommendation is supported by both the graph and the force limits?",
+    "choices": [
+      "Either material works at 1 kg. Only A works at 2 and 3 kg, and only B works at 4 kg.",
+      "Either material works at 1 and 3 kg. Only B works at 2 kg, and only A works at 4 kg.",
+      "Either material works at 1 and 3 kg. Only A works at 2 kg, and only B works at 4 kg.",
+      "Either material works at 1 and 3 kg. Only A works at 2 kg, and only B works at 4 kg and heavier loads."
+    ],
+    "solution": {
+      "answer": "Either material works at 1 and 3 kg. Only A works at 2 kg, and only B works at 4 kg.",
+      "explanation": "At 1 kg, both 10 N and 15 N are within the 16 N limit. At 2 kg, A needs 15 N and B needs 20 N, so only A is within the 18 N limit. At 3 kg, A needs 20 N and B needs 25 N, so both meet the 25 N limit. At 4 kg, A needs 30 N and B needs 25 N, so only B meets the 27 N limit. The graph and table cover only the four tested loads."
+    }
+  }
+]

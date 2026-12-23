@@ -1,0 +1,20 @@
+00:00 +0: loading /tmp/ged-percent-flutter.Dsv1tX/test/ged_pilot_phone_test.dart
+00:00 +0: NO1 at 320 logical pixels
+NO1 production practice path passed (choice)
+00:01 +1: NO2 at 320 logical pixels
+NO2 scoring "12.3" → correct
+NO2 scoring "12.30" → correct
+NO2 scoring "13.3" → incorrect
+NO2 production practice path passed (short)
+00:02 +2: NO3 at 320 logical pixels
+NO3 production practice path passed (choice)
+00:03 +3: NO4 at 320 logical pixels
+NO4 scoring "1.375" → correct
+NO4 scoring "1.3750" → correct
+NO4 scoring "2.375" → incorrect
+NO4 production practice path passed (short)
+00:03 +4: NO5 at 320 logical pixels
+NO5 production practice path passed (choice)
+00:03 +5: NO6 at 320 logical pixels
+NO6 production practice path passed (choice)
+00:04 +6: All tests passed!

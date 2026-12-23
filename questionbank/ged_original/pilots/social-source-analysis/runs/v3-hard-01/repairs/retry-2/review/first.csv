@@ -1,0 +1,2 @@
+label,answer,confidence,reason
+Q1,D,lean,"Record 1 counts all completed mill-worker trips at both terminals and those that actually left at or before 8 p.m. Subtracting the second count from the first gives the numerator, and the first gives the denominator. The excerpt does not say when the new timetable started, so the earlier-week claim in A and B cannot be ruled out. Only Record 2's heading is visible, leaving its actual-time claims in A and C and its booked-time claims in B and D unverified."

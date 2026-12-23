@@ -1,0 +1,3 @@
+label,answer,confidence,reason
+Q1,B,lean,"B explicitly describes counting overnight absences during the flood among North Ward households. D remains viable if its ward totals identify distinct households that spent at least one night away and give a denominator. A pools wards and C measures who was away at a later date."
+Q2,C,lean,"C explicitly covers actual departures during the new timetable at both terminals. B remains viable if Record 1 covers both terminals and Record 2 gives requested times. A cites daily detail without establishing departure time or terminal coverage. D relies on bookings."

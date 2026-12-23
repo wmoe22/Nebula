@@ -1,0 +1,49 @@
+{
+  "solve_started_at_utc": "2026-12-11T08:17:54Z",
+  "solve_ended_at_utc": "2026-12-11T08:18:01Z",
+  "scope": "Learner packet only. Difficulty estimates are qualitative judgments for calculator-allowed GED Math practice.",
+  "solves": [
+    {
+      "slot": "PC1",
+      "response": "-15",
+      "calculation": "Subtract the starting amount from the ending amount: 204 - 240 = -36. Divide by the starting amount and convert to a percent: (-36 / 240) × 100 = -15%.",
+      "difficulty": "easy",
+      "difficulty_reason": "The starting and ending values are explicit, and the item asks for one standard calculation with an exact integer result."
+    },
+    {
+      "slot": "PC2",
+      "response": "25.0%",
+      "calculation": "Use the small kiln figures for Week 1 and Week 2. The drop is 144 - 108 = 36 therms, so (36 / 144) × 100 = 25.0%.",
+      "difficulty": "medium",
+      "difficulty_reason": "The learner must select both small-kiln values from four rows and identify Week 1 as the denominator. The arithmetic is straightforward once the values are selected."
+    },
+    {
+      "slot": "PC3",
+      "response": "$250.00",
+      "calculation": "The ending fee is 118% of the original. Divide $295 by 1.18 to get $250.00.",
+      "difficulty": "medium",
+      "difficulty_reason": "The learner must recognize that the known fee is the result of the increase and reverse the multiplier."
+    },
+    {
+      "slot": "PC4",
+      "response": "800",
+      "calculation": "The two multipliers are 1.15 and 0.80. Their product is 0.92, so the Monday amount is 736 / 0.92 = 800 gallons.",
+      "difficulty": "hard",
+      "difficulty_reason": "The learner must model two successive changes, reverse their combined effect, and supply an exact number without choices. The prompt identifies the base for the second change."
+    },
+    {
+      "slot": "PC5",
+      "response": "11.0 percentage points",
+      "calculation": "Subtract the spring share from the fall share: 58 - 47 = 11 percentage points.",
+      "difficulty": "easy",
+      "difficulty_reason": "Recognizing percentage points leads directly to one subtraction."
+    },
+    {
+      "slot": "PC6",
+      "response": "8 percentage points and 25.0%",
+      "calculation": "The difference is 32 - 24 = 8 percentage points. The May share is the base for the relative decrease, so (8 / 32) × 100 = 25.0%.",
+      "difficulty": "medium",
+      "difficulty_reason": "The learner has to distinguish two measures of the same change and calculate both. The prompt supplies the denominator and sign convention."
+    }
+  ]
+}

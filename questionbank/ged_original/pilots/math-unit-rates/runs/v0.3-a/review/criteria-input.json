@@ -1,0 +1,68 @@
+{
+  "notes": {
+    "C1": {
+      "finding": "Direct division and independent reciprocal, subtraction and multiplication errors. All alternatives follow from the two measurements."
+    },
+    "C2": {
+      "finding": "Clear equal cycles, numeric precision and canonical/equivalent grading."
+    },
+    "C3": {
+      "finding": "Compact three-row table fits at phone width. Wrong row, pooled rates and using three listed bolts as the divisor give distinct values."
+    },
+    "C4": {
+      "finding": "Identifies reached residents and total calling hours without including messages or using volunteer headcount. No rounding ambiguity."
+    },
+    "P1": {
+      "finding": "Total throughput and unit-rate rankings disagree. Each distractor represents a different operation or decision error."
+    },
+    "P2": {
+      "fails": [
+        "skill"
+      ],
+      "causes": [
+        "medium-comparison-no-unit-conversion"
+      ],
+      "finding": "Ink per five copies is normalized to ink per copy by division, using milliliters and copies on both sides throughout. This measures unit-rate comparison but omits the required unit conversion, making it closer to P1 demand. The numerical key is correct."
+    },
+    "P3": {
+      "finding": "Quarter-hour-to-hour conversion reverses the raw amount ranking. Each choice can be traced to distinct use of the conversion factor."
+    },
+    "P4": {
+      "finding": "Asymmetric four-bar versus two-bar feasibility changes the model ranking from per-bar efficiency. The supplied denominator is explicit and the short-answer grader accepts equivalents."
+    },
+    "I1": {
+      "finding": "Three parallel royalty statements trace to duration, paid-status scope, and reversed rate. The prompt supplies all three cues."
+    },
+    "I2": {
+      "finding": "Two non-origin points, equal screen increments with different unit scales, correct plotted values and a matching accessible description. Scale and final-total distractors measure meaningful misreadings."
+    },
+    "I3": {
+      "finding": "Observed starting length is nonzero, and unequal day intervals support the same difference quotient. Compact table and input direction are clear."
+    },
+    "I4": {
+      "finding": "Exact graph points have no marked origin or one-grid-step pair. Wrong options represent absolute endpoint ratio, signed-direction reversal and unnormalized change. The accessible description matches the figure."
+    }
+  },
+  "pairs": {
+    "C1": [
+      "CCSC",
+      "Both require direct division, with comparable context. The draft adds the rate-specific reciprocal distractor alongside two distinct operation errors."
+    ],
+    "C2": [
+      "CCSC",
+      "The app item requests a tenth and accepts both numeric and correct unit-bearing equivalents. The single direct division and explanation match."
+    ],
+    "C3": [
+      "SCSC",
+      "The draft requires selecting both values from an unhinted table and has reproducible distractors for wrong row, pooled rows and wrong divisor. The explanations both connect the target row to division."
+    ],
+    "I2": [
+      "CSSS",
+      "A non-unit scale and non-origin interval give comparable demand. Explicit axis scales, a text equivalent, distinct graph misreadings and a two-change solution improve the presentation and feedback."
+    ],
+    "I4": [
+      "CSSS",
+      "Both require comparing observations with a nonzero unplotted start. The draft also asks the learner to identify a decreasing direction and uses parallel statements. It demonstrates the actual pair and quotient where the anchor gives the setup verbally without arithmetic."
+    ]
+  }
+}

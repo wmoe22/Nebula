@@ -1,0 +1,19 @@
+{
+  "reviewer": "Pilot B independent reviewer, GPT-6.2 Sol medium",
+  "locked_at_utc": "2026-12-11T08:50:27Z",
+  "started_at_utc": "2026-12-11T08:49:56Z",
+  "model": "GPT-6.2 Sol",
+  "settings": {
+    "reasoningEffort": "medium",
+    "context": "Learner repair packet only. Basic calculator allowed and unused.",
+    "cost": null
+  },
+  "solves": [
+    {
+      "slot": "GF5",
+      "response": "Cart A started 3 meters farther away and approaches 0.3 meter per second faster.",
+      "difficulty": "medium",
+      "calculation": "At t = 0 the cart distances are 18 meters and 15 meters. A starts 3 meters farther away. The coefficients are −1.5 and −1.2, which give approach speeds of 1.5 and 1.2 meters per second. A approaches 0.3 meter per second faster."
+    }
+  ]
+}

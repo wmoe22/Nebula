@@ -1,0 +1,13 @@
+{
+  "reviewer": "Root Codex coordinator, separate from repair author",
+  "scope": "Revised learner packet only.",
+  "locked_at_utc": "2026-12-11T08:52:15+00:00",
+  "solves": [
+    {
+      "slot": "HA5",
+      "response": "The planned stair closure lowers the hall’s admission limit, so the manager adds a show for people with reservations.",
+      "difficulty": "medium",
+      "calculation": "The May inspection establishes that closing the west stair brings capacity down to 180. The June notice reports 260 existing reservations and the extra show, which distinguishes preserving access for current reservations from generating new demand. The original booking and early ticket note precede the second show."
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "Q01": {
+    "prompt": "Which statement best expresses the central idea of the passage?",
+    "choices": [
+      "The crew used a rehearsal to learn which scenery needed a different way offstage.",
+      "Wheeled platforms made the bench and other small pieces easier to move.",
+      "The tall wall needed to be divided into panels to fit through the exit.",
+      "The crew found that carrying scenery offstage was faster than rolling it."
+    ]
+  },
+  "Q02": {
+    "prompt": "Why does Ana most likely say she needs to check the route on her phone?",
+    "choices": [
+      "She wants to give her father a reason to sit without offering help directly.",
+      "She wants to see if her father remembers the route before they board.",
+      "She wants her father to stop walking so they can check for a route change.",
+      "She wants to sit down herself without admitting that she needs a rest."
+    ]
+  },
+  "Q03": {
+    "prompt": "What does the difference between how Cal prepares the display and how he leaves it suggest about him?",
+    "choices": [
+      "He becomes less interested in getting the details about the neighborhood right.",
+      "He decides that the display should explain how the flood changed the whole neighborhood.",
+      "He goes from trusting the photographs to trusting written records more than anything else.",
+      "He goes from writing the account himself to inviting others to add what they know."
+    ]
+  },
+  "Q04": {
+    "prompt": "Which statement best expresses the central idea of the passage?",
+    "choices": [
+      "Saturday lessons drew several swimmers who were new to the pool.",
+      "The pool expanded its lessons because the original Thursday class filled up.",
+      "Learning why people stayed away helped the pool design lessons they could attend.",
+      "The pool attracted more beginners by offering different lessons on different days."
+    ]
+  },
+  "Q05": {
+    "prompt": "Which sentence best supports the inference that some new members were unsure when to use the card rack?",
+    "choices": [
+      "Each card showed a tool and gave a brief description of what it could do.",
+      "They watched one new member read three cards before choosing a clamp.",
+      "Some new members walked past the rack and waited by the desk until a volunteer walked them back to get a card.",
+      "Another new member brought two cards to the desk and asked which tool would fit a narrow space."
+    ]
+  },
+  "Q06": {
+    "prompt": "Why does Nia most likely ask Rafi to count the chairs?",
+    "choices": [
+      "She suspects that recent changes made the counts on the tags inaccurate.",
+      "She wants him to keep the volunteers from carrying more chairs into the hall.",
+      "She wants him to feel that the group still needs his help.",
+      "She needs him to decide where the chair stacks belong on the floor plan."
+    ]
+  },
+  "Q07": {
+    "prompt": "How does Nessa’s interaction with Leo help explain why she chose the four posters for the wall?",
+    "choices": [
+      "She wanted visitors to see how earlier attempts can guide changes to a print.",
+      "She wanted visitors to compare different designs before choosing one to print.",
+      "She wanted visitors to learn which printing settings they should copy for their own projects.",
+      "She wanted visitors to see how the same printing flaw can appear in different designs."
+    ]
+  },
+  "Q08": {
+    "prompt": "Which statement best expresses the central idea of the passage?",
+    "choices": [
+      "Volunteers move the crates to the market entrance at the end of each day.",
+      "The market lends reusable crates to make shoppers’ purchases easier to carry.",
+      "Market shoppers usually buy more than they can carry in a single trip.",
+      "The market uses crates to move goods from its stalls to storage."
+    ]
+  },
+  "Q09": {
+    "prompt": "Which detail best supports the claim that the phone line helped the town learn about problems it could miss on its morning rounds?",
+    "choices": [
+      "Staff checked for cracked covers and leaning poles during their rounds.",
+      "Small signs gave each lamp a number that callers could refer to.",
+      "The town put the phone number at both ends of the path.",
+      "A runner reported that Lamp 12 repeatedly went out at night."
+    ]
+  },
+  "Q10": {
+    "prompt": "Which detail most strongly supports the inference that the change made it easier to contribute photographs with incomplete information?",
+    "choices": [
+      "“At the first collection event, visitors received a form with spaces for the location, date, and photographer’s name.”",
+      "“Three residents who said they did not know the year of their photographs turned in envelopes after the change.”",
+      "“The volunteers kept a few sample envelopes near the table.”",
+      "“One resident brought a photograph of a shop that had since closed.”"
+    ]
+  },
+  "Q11": {
+    "prompt": "Which statement best expresses the central idea of the passage?",
+    "choices": [
+      "Picture labels show visitors where to put materials back.",
+      "A change in how supplies are stored lets visitors get started on their own.",
+      "Staff now spend most of their time teaching visitors how to make art.",
+      "The art room put more kinds of supplies on display to attract new visitors."
+    ]
+  },
+  "Q12": {
+    "prompt": "Which detail best supports the claim that visitors can try the trail without walking the entire circuit?",
+    "choices": [
+      "“The full circuit passes an old pump house.”",
+      "“A sign near the entrance shows the distance around the circuit.”",
+      "“Garden volunteers check the trail markers each spring.”",
+      "“At the first junction, a separate path leads straight back to the entrance.”"
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+Version | Slot | Pair | Masked ID | Choice | Key | Cue | Passage words
+2 | RE5 | 1A | Q05 | C | C | decisive | 157
+1 | RE5 | 1B | Q10 | B | B | decisive | 99
+1 | RE2 | 2A | Q12 | D | D | decisive | 52
+2 | RE2 | 2B | Q09 | D | D | decisive | 106
+1 | RE4 | 3A | Q06 | C | C | guess | 111
+2 | RE4 | 3B | Q02 | A | A | guess | 141
+2 | RE3 | 4A | Q04 | C | C | lean | 163
+1 | RE3 | 4B | Q01 | A | A | lean | 118
+2 | RE1 | 5A | Q08 | B | B | lean | 98
+1 | RE1 | 5B | Q11 | B | B | lean | 63
+1 | RE6 | 6A | Q03 | D | D | lean | 190
+2 | RE6 | 6B | Q07 | A | A | guess | 211
+V1 matches: 6/6 {'decisive': 2, 'guess': 1, 'lean': 3}
+V2 matches: 6/6 {'decisive': 2, 'guess': 2, 'lean': 2}
+Version | Slot | Control ID | Choice | Key | Cue
+2 | RE2 | T01 | D | D | decisive
+2 | RE1 | T02 | D | D | lean
+1 | RE3 | T03 | C | C | lean
+2 | RE3 | T04 | B | B | lean
+2 | RE6 | T05 | D | D | guess
+2 | RE4 | T06 | B | B | guess
+1 | RE5 | T07 | C | C | decisive
+2 | RE5 | T08 | B | B | decisive
+1 | RE1 | T09 | B | B | lean
+1 | RE6 | T10 | D | D | lean
+1 | RE4 | T11 | A | A | guess
+1 | RE2 | T12 | C | C | decisive
+Control V1 matches: 6/6 {'lean': 3, 'decisive': 2, 'guess': 1}
+Control V2 matches: 6/6 {'decisive': 2, 'lean': 2, 'guess': 2}
+Final | Label | Slot | Choice | Key | Cue
+Final | Q001 | RE2 | D | D | decisive
+Final | Q002 | RE6 | D | D | guess
+Final | Q003 | RE4 | A | A | guess
+Final | Q004 | RE5 | A | B | lean
+Final | Q005 | RE1 | B | B | lean
+Final | Q006 | RE3 | C | C | lean

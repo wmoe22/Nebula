@@ -1,0 +1,73 @@
+[
+  {
+    "label": "Q001",
+    "prompt": "Choose the transition that best connects the sentences in this visitor notice.\n\nThe garden crew will close the east gate while unloading equipment Thursday morning. [blank], please enter by the west gate that morning.",
+    "format": "dropdown",
+    "choices": [
+      "For example",
+      "Similarly",
+      "In contrast",
+      "As a result"
+    ]
+  },
+  {
+    "label": "Q002",
+    "prompt": "The writer wants to put shared instructions first, then give each group the steps for its pickup method. The revision must preserve who can collect the order and the order of the curbside steps. Which evaluation correctly compares the revisions?",
+    "format": "choice",
+    "passage": "Original memo\nIf you are collecting inside, show your order code at the service counter. All orders must be picked up by 6 p.m. Friday. For curbside pickup, park at the loading door, then send your plate number and wait in your car until the clerk arrives. The clerk will ask for the order code. At either location, someone else can collect the order using your code.\n\nRevision A\nClaim your order by 6 p.m. Friday.\nCounter pickup: Show your code at the counter. If someone collects for you, give them your code to show at the counter.\nCurbside pickup: Send your plate number on your way. Park by the loading door and stay in your car until the clerk arrives. Show the clerk your order code.\n\nRevision B\nClaim your order by 6 p.m. Friday. At either location, you or the person collecting for you will need your order code.\nCounter pickup: Show the code at the service counter.\nCurbside pickup: Park at the loading door, send your plate number, and stay in your car until the clerk arrives. Show the clerk your order code.",
+    "choices": [
+      "Revision A works best. It states the common deadline first and repeats the code requirement in each section, so either pickup method clearly allows someone else to collect.",
+      "Revision B works best. It leads with the shared deadline and code rule, includes substitute collectors at both locations, and keeps the plate message after parking.",
+      "Revision A works best. Its separate sections make each process easy to scan, and sending the plate number early preserves the original curbside sequence.",
+      "Revision B works best. Its opening covers the shared instructions and allows either person to collect inside, while leaving curbside pickup for the original customer."
+    ]
+  },
+  {
+    "label": "Q003",
+    "prompt": "Which revision of the final sentence makes clear who updated the numbers while keeping the order of events?",
+    "format": "choice",
+    "passage": "Layla checks the room numbers against the building directory. When she finds a change, Iris updates the plan and sends it back for a final check. Today Iris sent Layla the revised plan after she updated the room numbers.",
+    "choices": [
+      "After Iris updated the room numbers, she sent the revised plan to Layla.",
+      "After Layla updated the room numbers, Iris sent her the revised plan.",
+      "Before Iris updated the room numbers, she sent the revised plan to Layla.",
+      "After Iris updated the room numbers, Layla sent her the revised plan."
+    ]
+  },
+  {
+    "label": "Q004",
+    "prompt": "Where should the writer insert this sentence so its reference is clear and the steps are in order?\n\nDuring that visit, the coordinator photographs each proposed display area.",
+    "format": "choice",
+    "passage": "(1) The arts center handles two types of event requests. (2) Routine requests go through an online form. (3) Requests to hang work on the walls require a walk-through with a coordinator. (4) The coordinator uses these photographs to choose a space that can support the work. (5) Once a space is chosen, the coordinator sends the schedule to the applicant.",
+    "choices": [
+      "After sentence 1",
+      "After sentence 2",
+      "After sentence 3",
+      "After sentence 4"
+    ]
+  },
+  {
+    "label": "Q005",
+    "prompt": "The supervisor wants the guide to tell new volunteers what to do when a tray’s seal is torn, even if the date is still good. Which sentence should the writer add for that purpose?",
+    "format": "choice",
+    "passage": "Orientation draft for new pantry volunteers: Check the seal and the date on every donated meal tray. Trays that pass both checks go into cold storage. The sorting station has a blue bin marked “Hold” and a clipboard for recording why a tray was set aside.",
+    "choices": [
+      "If the seal is torn, put the tray in the hold bin and record the torn seal on the clipboard.",
+      "If the seal is torn but the date is still good, record the tear and move the tray to cold storage.",
+      "If the seal is torn, put the tray in the hold bin and record the use-by date on the clipboard.",
+      "If the seal is torn, ask the supervisor at the end of the shift whether to set the tray aside."
+    ]
+  },
+  {
+    "label": "Q006",
+    "prompt": "Which revision removes the repetition and keeps all the information in the drop-off notice?",
+    "format": "choice",
+    "passage": "At the present time, we currently accept used winter coats on weekday mornings.",
+    "choices": [
+      "We accept winter coats every morning.",
+      "We currently accept used winter coats on weekday mornings.",
+      "We will begin accepting used winter coats on weekday mornings.",
+      "On weekday mornings we currently accept used winter coats at this time."
+    ]
+  }
+]

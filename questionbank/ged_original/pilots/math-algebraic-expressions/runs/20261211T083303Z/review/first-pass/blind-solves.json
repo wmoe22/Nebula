@@ -1,0 +1,51 @@
+{
+  "reviewer": "OpenAI Codex (GPT-6), independent number operations pilot author",
+  "model": "GPT-6",
+  "settings": {
+    "reasoningEffort": "Inherited. Exact value unavailable.",
+    "sampling": "Inherited. Exact values unavailable.",
+    "inputs": "Learner packet in a separate reviewer context",
+    "calculator": false,
+    "formulaSheet": false
+  },
+  "startedAtUtc": "2026-12-11T08:35:26Z",
+  "completedAtUtc": "2026-12-11T08:35:39Z",
+  "solves": [
+    {
+      "slot": 1,
+      "response": "p ÷ 6",
+      "difficulty": "easy",
+      "calculation": "Split a total of p into six equal shares, giving p ÷ 6 packets per table."
+    },
+    {
+      "slot": 2,
+      "response": "27",
+      "difficulty": "easy",
+      "calculation": "Substitute 6 for m. The product is 4 × 6 = 24, and 24 + 3 = 27."
+    },
+    {
+      "slot": 3,
+      "response": "9 + 6m",
+      "difficulty": "medium",
+      "calculation": "The board uses a fixed 9 feet. The microphones together use 6 × m feet. Adding both parts gives 9 + 6m feet."
+    },
+    {
+      "slot": 4,
+      "response": "-22",
+      "difficulty": "medium",
+      "calculation": "3(−2) = −6 and (−4)² = 16. Subtracting 16 from −6 gives −22."
+    },
+    {
+      "slot": 5,
+      "response": "11x − 12",
+      "difficulty": "medium",
+      "calculation": "Distribute the 4 to get 8x − 12, then add 3x to get 11x − 12."
+    },
+    {
+      "slot": 6,
+      "response": "−y − 9",
+      "difficulty": "hard",
+      "calculation": "Distribute 3 and −2 to get 6y − 15 − 8y + 6 + y. Combine the variable terms to get −y and the constants to get −9."
+    }
+  ]
+}

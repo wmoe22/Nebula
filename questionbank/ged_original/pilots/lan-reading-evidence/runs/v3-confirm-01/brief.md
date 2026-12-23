@@ -1,0 +1,9 @@
+# Language Arts · V3 confirmation 01
+
+languageArts / reading-evidence. IDs ged.languagearts.v3-confirm-01.re5a, re5b, re6a, re6b (repeat prefix). No outside tools. Four independent original accessible passages, one per item. Use exactly two paragraphs separated by one blank line per passage.
+
+RE5A/B medium choice 90 seconds. Select strongest evidence for an inference. Four true, verbatim, similarly sized quotations need contextual attribution to the right actor, event or condition. No single quote, word overlap or obvious tone should settle the question without the text. Include a tricky case.
+RE6A/B hard choice 120 seconds. Integrate two scenes to infer implication, purpose or character development. Each paragraph alone must leave at least two live choices. Together rule out all rivals. Neither mentioning both events nor reading the ending alone should work. Include a tricky case. Avoid mechanical fact matching. Record remaining alternatives with either scene hidden.
+For both tasks record exact evidence locations and context-free cues. Keep the stem in prompt and text in passage.
+
+Submit four distinct fictional scenarios, in order, bank template fields, practice / draft / in-house / author Codex. Null reviewer and independentAnswer. Unique descriptive variantGroup and unique passageGroup where passage provided, figure null. Phone-readable plain text. For choice items write four distinct plausible options and use exact answer text. Explain decisive reasoning, a likely error and a reusable principle. Private notes include provenance, shortest method, distractor errors and targeted checks. Preserve original and all retries. Require both fresh keys, targeted skill and no critical failures per task for expansion. Track difficulty separately. Stop after two failed targeted retries. No intake.

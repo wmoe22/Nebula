@@ -1,0 +1,18 @@
+# Editing and revision first-pass editorial review
+
+Reviewer GPT-6.2 Sol, medium reasoning effort. All answers were locked before the key, difficulty labels, provenance, and calibration materials were opened. The six independent answers agree with the keys. The coordinator confirmed phone-width app checks passed, including the dropdown.
+
+| Slot | Verdict and difficulty | Key and editing criterion | Distractor checks |
+| --- | --- | --- | --- |
+| ER1 | Pass. Easy intended and reviewed. | B removes the repeated current-time phrase. It retains present acceptance, used winter coats and weekday mornings. | A drops the used-coat qualifier and broadens the days. C moves the start to the future. D repeats the time phrase in new wording. |
+| ER2 | Pass. Easy intended and reviewed. | D gives “As a result, please enter by the west gate that morning.” The second sentence supplies an action that follows from the closure. The supplied comma fits the chosen insertion. | A frames a consequence as an example. B claims there is a parallel. C treats a resulting action as a contrast. |
+| ER3 | Pass. Medium intended and reviewed. | A names Iris as updater and sender and Layla as recipient. The preceding paragraph assigns Iris the update and return, and the key keeps that sequence. | B changes the updater, C places the return first, and D reverses the sender and recipient. |
+| ER4 | Pass. Medium intended and reviewed. | C puts the inserted sentence immediately after the walk-through, giving “that visit” an antecedent. It introduces the photographs before sentence 4 refers to “these photographs.” | A and B place “that visit” before the walk-through is introduced. D leaves “these photographs” unexplained at their first appearance. |
+| ER5 | Pass. Medium intended and reviewed. | A gives the new volunteer the immediate destination and the reason to record. The draft reserves cold storage for trays that pass both checks and provides a Hold bin and reason log. | B ignores the failed seal check. C logs the date rather than the reason for the hold. D postpones the decision and supplies no action at sorting time. |
+| ER6 | Repair. Hard intended, medium reviewed. | D identifies that B puts the group-wide deadline first and preserves separate pickup requirements, including sending a plate number upon arrival. Both revisions place the same deadline first and keep the code assigned to counter pickup. The conspicuous arrival-versus-before-leaving difference decides the answer by itself. | A treats a change of instruction as useful despite the requirement to preserve meaning. B incorrectly claims A preserves the timing. C incorrectly says B follows the original information order. |
+
+The original choices use the plain-text and marked-dropdown structures the bank supports. The cases ask for meaning or organization decisions within supplied audience and task constraints. The author records fictional original drafts and distinct scenario families. Reviewer calibration examined transitions and order in Connecting Ideas and concision and organization in Polishing Your Writing. The pilot material is independently developed.
+
+To repair ER6, make both alternatives credible responses to a multi-constraint revision request. Give each a clearly traceable strength and make the weaker revision change a condition readers could miss. The keyed comparison should establish both the deadline's prominence and two materially different instructions or exceptions that must remain attached to the right group. A fresh blind review should verify the key and hard-level reasoning.
+
+Five slots pass. ER6 requires a noncritical difficulty repair.

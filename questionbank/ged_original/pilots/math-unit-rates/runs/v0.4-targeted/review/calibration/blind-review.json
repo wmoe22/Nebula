@@ -1,0 +1,60 @@
+{
+  "Item 1": {
+    "answer": "$3.00 per pad",
+    "reasoning": "Divide the School pack’s $18.00 price before delivery by 6 pads. The result is exactly $3.00 per pad. Multiplying $3.00 per pad by 6 pads also verifies the answer.",
+    "verdict": "weak",
+    "evidence": [
+      "The School row and the price-before-delivery column determine a single answer to the nearest cent.",
+      "$4.00 comes from ($18 + $6) ÷ 6, including delivery. $1.00 comes from $6 ÷ 6, using only the delivery fee. $2.50 comes from $20 ÷ 8, reading the Office row.",
+      "The Markdown header separator and unlabeled row values fail the phone-width format criterion. A wrapped row separates the values from the headings that give them meaning."
+    ]
+  },
+  "Item 2": {
+    "answer": "18.0 meters per hour",
+    "reasoning": "The Ridge row shows 108 meters in 6 hours, so 108 m ÷ 6 h = 18 m/h. Six hours at that rate yields 108 meters.",
+    "verdict": "borderline",
+    "evidence": [
+      "13.5 is 108 ÷ 8, pairing Ridge distance with Creek time. 15.0 is 120 ÷ 8, using Creek data. 14.2 is the combined rate, (120 + 108 + 99) ÷ (8 + 6 + 9), rounded to match the choice precision.",
+      "Plain-text column headings communicate quantities and units, and the short rows are easy to scan. Each row depends on the headings for units and does not carry them independently.",
+      "Each hour on Ridge corresponds to 18 meters at the average rate. The choices require computing a named rate from one row, with no choice that distinguishes contextual interpretations."
+    ]
+  },
+  "Item 3": {
+    "answer": "The total charge increases by $5 each day.",
+    "reasoning": "The nearest marked pair is (2 days, $20) and (4 days, $30). The changes are +$10 and +2 days, so the rate is +$5/day. The 4-to-10 day pair gives +$30 ÷ 6 days, confirming that the charge rises by $5 for each additional day.",
+    "verdict": "weak",
+    "evidence": [
+      "The plot agrees with the description at (2, 20), (4, 30), and (10, 60). A 760×530 PNG was proportionally resized to a 320-pixel-wide image preview. All axes, tick labels, and marked observations were readable in the preview.",
+      "A horizontal tick is 2 days and a vertical tick is $10. The easiest pair spans precisely one interval on each axis, so the one-tick shortcut gives $10 ÷ 2 = $5 per day. The graph fails the check that this shortcut must not yield the answer.",
+      "Dividing one total by its time gives $10, $7.50, or $6 per day. The fitted initial charge is $10. The $6 choice comes from $60 ÷ 10. The negative $5 choice reverses the direction of the change. $4 comes from ($60 − $20) ÷ 10, using the final day in place of elapsed time."
+    ]
+  },
+  "Item 4": {
+    "answer": "Plotter A, 0.80 milliliters per copy",
+    "reasoning": "Plotter A uses 4 mL ÷ 5 copies = 0.80 mL/copy. Plotter B uses 0.95 mL/copy. A is lower. Comparing equal batches gives 4 mL versus 4.75 mL for 5 copies.",
+    "verdict": "weak",
+    "evidence": [
+      "Comparing 4 with 0.95 gives the wrong order because the measurements cover 5 copies and 1 copy. Both ink quantities are in milliliters, so no conversion between physical units occurs. The item fails the unit-conversion comparison criterion.",
+      "B at 0.95 follows from comparing original numeric amounts. A at 0.15 reports the rate difference, 0.95 − 0.80. B at 1.05 comes from 1 ÷ 0.95 rounded to hundredths, treating copies per milliliter as milliliters per copy."
+    ]
+  },
+  "Item 5": {
+    "answer": "It decreases by 1.5 kilograms per crate.",
+    "reasoning": "The closest marked pair moves from 4 crates and 54 kg to 12 crates and 42 kg. The margin changes by −12 kg over +8 crates, so the rate is −1.5 kg per crate. The remaining pair gives (24 − 42) kg ÷ (24 − 12) crates = −1.5 kg per crate. Each additional crate reduces remaining capacity by 1.5 kg.",
+    "verdict": "weak",
+    "evidence": [
+      "The plot agrees with the description at (4, 54), (12, 42), and (24, 24). A 660×450 PNG was proportionally resized to a 320-pixel-wide image preview. Axis labels, tick labels, and all three marks were readable in the preview.",
+      "One horizontal tick is 4 crates and one vertical tick is 6 kg. The nearest pair spans two ticks right and two ticks down, fixing the sign and making the one-tick shortcut −6 ÷ 4 = −1.5. The graph fails the check that this shortcut must not yield the answer.",
+      "A single margin divided by its crate count gives 13.5, 3.5, or 1 kg per crate. The fitted initial margin is 60 kg. The decrease of 1.0 uses the last point’s 24 ÷ 24 with the observed direction. The increase of 1.5 reverses the sign. The decrease of 12.0 uses the nearest pair’s 12 kg change without dividing by the 8-crate change."
+    ]
+  },
+  "Item 6": {
+    "answer": "30 grams per minute",
+    "reasoning": "Divide the 150 grams of wax by the 5 minutes spent pouring. This yields 30 g/min. Five equal shares of 30 grams sum to 150 grams.",
+    "verdict": "borderline",
+    "evidence": [
+      "145 comes from subtracting 5 from 150. 750 comes from multiplying 150 by 5. Both use stated numbers in a distinct wrong operation.",
+      "25 would result from 150 ÷ 6, but the stimulus states an elapsed duration of 5 minutes and contains no observation or wording that would support a plausible six-minute reading. This distractor fails the stated-data check."
+    ]
+  }
+}

@@ -17,7 +17,12 @@ port = 54323
 
 [auth]
 enabled = true
+# Local development only. Hosted Auth uses https://nebula-ged-prep.vercel.app.
 site_url = "http://localhost:3000"
+
+[auth.email.template.recovery]
+subject = "Your Nebula GED Prep password reset code"
+content_path = "./supabase/templates/recovery.html"
 
 [storage]
 enabled = true

@@ -1,0 +1,49 @@
+{
+  "reviewer": "Codex GPT-6.2 Sol independent reviewer (historical-arguments)",
+  "model": "GPT-6.2 Sol",
+  "settings": {
+    "modelSelection": "explicit dispatch override",
+    "reasoningEffort": "medium"
+  },
+  "started_at": "2026-12-11T08:47:13Z",
+  "completed_at": "2026-12-11T08:47:51Z",
+  "reviewed_at": "2026-12-11T08:47:51Z",
+  "verdicts": [
+    {
+      "slot": "HA1",
+      "verdict": "pass",
+      "critical": false,
+      "reason": "Both dated accounts agree on the venue and give different crowd descriptions."
+    },
+    {
+      "slot": "HA2",
+      "verdict": "pass",
+      "critical": false,
+      "reason": "The street-level door is the direct evidence for easier physical entry; the statement records the intended benefit."
+    },
+    {
+      "slot": "HA3",
+      "verdict": "pass",
+      "critical": false,
+      "reason": "Both accounts report the same tallies and draw different lessons about proximity and reliability."
+    },
+    {
+      "slot": "HA4",
+      "verdict": "pass",
+      "critical": false,
+      "reason": "Linked nursery and before-after clock records measure the subgroup and outcome actually claimed."
+    },
+    {
+      "slot": "HA5",
+      "verdict": "repair",
+      "critical": false,
+      "reason": "The manager's notice states the causal link directly, so the timeline is unnecessary and the demands fall below the intended medium slot."
+    },
+    {
+      "slot": "HA6",
+      "verdict": "pass",
+      "critical": false,
+      "reason": "The key recognizes the shared observed pattern, unmatched crate depth, and narrow coverage."
+    }
+  ]
+}

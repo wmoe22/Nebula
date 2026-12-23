@@ -1,0 +1,167 @@
+{
+  "tool": "Basic calculator allowed",
+  "slots": {
+    "C1": {
+      "Item 1": {
+        "prompt": "A hardware store charges $27 to make 6 copies of a key. Each copy costs the same. How much does the store charge per copy?",
+        "passage": null,
+        "choices": [
+          "$3.00",
+          "$4.50",
+          "$4.30",
+          "$5.00"
+        ],
+        "response": "choice"
+      },
+      "Item 2": {
+        "prompt": "A truck travels 275 miles in 5 hours. What is its average speed in miles per hour? Choices: 1375, 280, 270, 55.",
+        "response": "choice"
+      }
+    },
+    "C2": {
+      "Item 1": {
+        "prompt": "A driver goes 248 miles in 4 hours. Give the average speed in miles per hour as a written response.",
+        "response": "short"
+      },
+      "Item 2": {
+        "prompt": "A greenhouse worker plants 126 seeds and puts the same number in each of 9 seedling trays. How many seeds does the worker put in each tray? Enter a whole number.",
+        "passage": null,
+        "choices": [],
+        "response": "short"
+      }
+    },
+    "C3": {
+      "Item 1": {
+        "prompt": "A trail crew records the distance it resurfaced and the time it worked on each section.\n\nSection | Meters | Hours\nCreek | 120 | 8\nRidge | 108 | 6\nGrove | 99 | 9\n\nOn the Ridge section, how many meters did the crew resurface per hour?",
+        "passage": null,
+        "choices": [
+          "13.5 meters per hour",
+          "15.0 meters per hour",
+          "14.2 meters per hour",
+          "18.0 meters per hour"
+        ],
+        "response": "choice"
+      },
+      "Item 2": {
+        "prompt": "Cereal | Net weight (oz) | Servings per box\nToasted Oats | 22.8 | 19\nCrisp Rice | 16.9 | 13\nHoney Mix | 12.5 | 10\nToasted Oats costs $4.94 a box. What is the cost per serving? Hint: divide price by servings. Choices: $0.49, $0.29, $0.26, $0.22.",
+        "response": "choice"
+      }
+    },
+    "C4": {
+      "Item 1": {
+        "prompt": "An aquarium holds 96 liters of water. For a water quality test, a technician takes a 240-milliliter sample from the aquarium. The test kit has 12 tubes, and the technician divides the entire sample equally among 8 of them. How many milliliters of water are in each filled tube? Enter a whole number.",
+        "passage": null,
+        "choices": [],
+        "response": "short"
+      }
+    },
+    "P1": {
+      "Item 1": {
+        "prompt": "A potter compares two kilns that take the same time to fire a batch. Kiln A uses 3.6 kilowatt-hours of electricity per hour. Kiln B uses 4.2 kilowatt-hours of electricity per hour. Which kiln uses less electricity per hour, and what is its rate?",
+        "passage": null,
+        "choices": [
+          "Kiln A at 3.6 kilowatt-hours per hour",
+          "Kiln B at 4.2 kilowatt-hours per hour",
+          "Kiln B at 3.6 kilowatt-hours per hour",
+          "Kiln A at 4.2 kilowatt-hours per hour"
+        ],
+        "response": "choice"
+      }
+    },
+    "P2": {
+      "Item 1": {
+        "prompt": "Studio A digitizes 360 feet of film per hour. Studio B digitizes 7 feet of film per minute. At these rates, which studio digitizes more film per minute, and how many more feet does it digitize in one minute?",
+        "passage": null,
+        "choices": [
+          "Studio A digitizes 1 more foot per minute.",
+          "Studio A digitizes 353 more feet per minute.",
+          "Studio B digitizes 1 more foot per minute.",
+          "Studio B digitizes 60 more feet per minute."
+        ],
+        "response": "choice"
+      }
+    },
+    "P3": {
+      "Item 1": {
+        "prompt": "A builder compares two rolls of insulation with the same width and thickness. Roll A costs $36 for 12 yards. Roll B costs $27 for 30 feet. There are 3 feet in 1 yard. Which roll costs less per yard, and what is its cost per yard?",
+        "passage": null,
+        "choices": [
+          "Roll B at $0.90 per yard",
+          "Roll B at $2.70 per yard",
+          "Roll A at $3.00 per yard",
+          "Roll B at $0.30 per yard"
+        ],
+        "response": "choice"
+      }
+    },
+    "P4": {
+      "Item 1": {
+        "prompt": "A festival needs at least 150 pounds of ice from one supplier. Supplier A sells 40-pound bags for $16 each and charges a $16 delivery fee per order. Supplier B sells 30-pound bags for $15 each and charges a $6 delivery fee per order.\n\nFor each supplier, use the fewest whole bags that meet the festival's needs. What is the difference between the suppliers’ total delivered costs per pound of ice purchased? Give your answer in dollars per pound to the nearest cent.",
+        "passage": null,
+        "choices": [],
+        "response": "short"
+      }
+    },
+    "I1": {
+      "Item 1": {
+        "prompt": "An audio player plays 1.25 minutes of a recording per minute of listening. What does this rate mean?",
+        "passage": null,
+        "choices": [
+          "In 1.25 minutes of listening, you hear 1 minute of the recording.",
+          "In 1 minute of listening, you hear 0.25 minute of the recording.",
+          "In 1 minute of listening, you hear 2.25 minutes of the recording.",
+          "In 1 minute of listening, you hear 1.25 minutes of the recording."
+        ],
+        "response": "choice"
+      }
+    },
+    "I2": {
+      "Item 1": {
+        "prompt": "Find calls made per hour of work from the graph. Horizontal axis: hours. Vertical axis: calls. Plotted points: (0, 0), (4, 73). Choices in calls per hour: 0.055, 17.25, 18.25, 69.",
+        "response": "choice",
+        "figure": "I2-1.png"
+      },
+      "Item 2": {
+        "prompt": "The graph shows the total amount of water a rain barrel collects during steady rain. How much water does the barrel collect per hour?",
+        "passage": null,
+        "choices": [
+          "3 gallons per hour",
+          "6 gallons per hour",
+          "8 gallons per hour",
+          "24 gallons per hour"
+        ],
+        "response": "choice",
+        "figure": "I2-2.png",
+        "description": "Line graph with Time (hours) on the horizontal axis, marked from 0 to 8 by 2, and Water collected (gallons) on the vertical axis, marked from 0 to 30 by 6. The straight line connects marked points at (0, 0), (2, 6), (4, 12), (6, 18), and (8, 24)."
+      }
+    },
+    "I3": {
+      "Item 1": {
+        "prompt": "The temperature inside a bakery's proofing cabinet rises at a constant rate while it warms up. The table shows the temperature at different times.\n\nTime (min) | Temperature (°F)\n2 | 72\n6 | 78\n10 | 84\n14 | 90\n\nBy how many degrees Fahrenheit does the temperature rise per minute? Give your answer to the nearest tenth.",
+        "passage": null,
+        "choices": [],
+        "response": "short"
+      }
+    },
+    "I4": {
+      "Item 1": {
+        "prompt": "A carpet installer takes 1 hour to gather tools and travel to each job. Use the graph to find her installation time per unit area. Horizontal axis: square yards installed. Vertical axis: total hours. Points: (40, 1.5), (100, 2.25), (300, 4.75). Choices in hours per square yard: 0.0125, 0.01625, 0.0375, 80.",
+        "response": "choice",
+        "figure": "I4-1.png"
+      },
+      "Item 2": {
+        "prompt": "The graph shows the balance on a prepaid transit card after several rides. Each ride costs the same fare. How does the card balance change per ride?",
+        "passage": null,
+        "choices": [
+          "It decreases by $8.00 per ride.",
+          "It decreases by $5.00 per ride.",
+          "It decreases by $2.50 per ride.",
+          "It decreases by $3.50 per ride."
+        ],
+        "response": "choice",
+        "figure": "I4-2.png",
+        "description": "Line graph with Rides taken on the horizontal axis, marked from 0 to 8 by 2, and Card balance (dollars) on the vertical axis, marked from 0 to 32 by 4. The straight line connects marked points at (0, 28), (2, 23), (4, 18), (6, 13), and (8, 8)."
+      }
+    }
+  }
+}

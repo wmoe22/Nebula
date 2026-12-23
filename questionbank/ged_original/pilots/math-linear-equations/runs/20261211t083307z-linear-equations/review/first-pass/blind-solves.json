@@ -1,0 +1,49 @@
+{
+  "reviewer": "Codex GPT-6 (independent pilot B reviewer)",
+  "model": "Codex GPT-6",
+  "settings": {
+    "context": "Learner packet only. Basic calculator permitted by packet and unused. No formula sheet.",
+    "modelConfiguration": "Inherited settings. Exact snapshot and sampling parameters unavailable.",
+    "modelCost": null
+  },
+  "startedAtUtc": "2026-12-11T08:35:04Z",
+  "endedAtUtc": "2026-12-11T08:35:23Z",
+  "solves": [
+    {
+      "slot": "LE1",
+      "response": "L = 26 + 8s",
+      "difficulty": "easy",
+      "calculation": "At zero sheets there are 26 labels. Eight labels from each of s sheets add 8s. Direct fixed amount plus per-sheet amount."
+    },
+    {
+      "slot": "LE2",
+      "response": "-14",
+      "difficulty": "easy",
+      "calculation": "Multiply both sides by 4 to get x = 4(−3.5) = −14."
+    },
+    {
+      "slot": "LE3",
+      "response": "36 + 12c ≤ 180",
+      "difficulty": "medium",
+      "calculation": "The cargo weighs 36 + 12c pounds. At most includes 180, so the inequality points to the upper bound and includes equality."
+    },
+    {
+      "slot": "LE4",
+      "response": "3.5",
+      "difficulty": "medium",
+      "calculation": "Distribute to get 8x − 12 = 4x + 2. Subtract 4x and add 12 to obtain 4x = 14. Divide by 4 to obtain 3.5."
+    },
+    {
+      "slot": "LE5",
+      "response": "11 songs with 2 minutes left",
+      "difficulty": "medium",
+      "calculation": "There are 97 − 18 = 79 minutes for songs. Eleven songs use 77 minutes, while twelve would take 84 minutes. Subtract 77 from 79 for the 2-minute remainder."
+    },
+    {
+      "slot": "LE6",
+      "response": "Minute 23",
+      "difficulty": "hard",
+      "calculation": "Scanner A cannot lead before finishing warm-up. At t ≥ 8, the difference is 6(t − 8) − 4(t − 2) = 2t − 40. The difference is at least 5 once t ≥ 22.5. The first whole minute is 23, with a lead of 6 pages. At minute 22 the lead is 4 pages."
+    }
+  ]
+}

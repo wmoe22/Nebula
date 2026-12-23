@@ -1,0 +1,94 @@
+{
+  "C1": {
+    "Item 1": [
+      "55",
+      "275 miles ÷ 5 hours."
+    ],
+    "Item 2": [
+      "2.5 labels per second",
+      "45 labels ÷ 18 seconds."
+    ]
+  },
+  "C2": {
+    "Item 1": [
+      "140",
+      "1260 meters ÷ 9 minutes."
+    ],
+    "Item 2": [
+      "62",
+      "248 miles ÷ 4 hours."
+    ]
+  },
+  "C3": {
+    "Item 1": [
+      "$0.26",
+      "$4.94 ÷ 19 servings from the named row."
+    ],
+    "Item 2": [
+      "$3.00 per pad",
+      "School row shows $18 before fees for 6 pads. 18 ÷ 6."
+    ]
+  },
+  "C4": {
+    "Item 1": [
+      "6",
+      "Four clock hours minus half-hour break gives 3.5 hours of work. 21 ÷ 3.5."
+    ]
+  },
+  "P1": {
+    "Item 1": [
+      "Drive A at 6 gigabytes per minute",
+      "A 30 ÷ 5 = 6; B 35 ÷ 7 = 5."
+    ]
+  },
+  "P2": {
+    "Item 1": [
+      "Portable filter at 42 cubic meters per minute",
+      "A minute has 60 seconds. Portable 28 × 60/40 = 42; wall-mounted 40."
+    ]
+  },
+  "P3": {
+    "Item 1": [
+      "Grove Linen at 36 tablecloths per hour",
+      "75 min = 1.25 hours. Grove 45 ÷ 1.25 = 36; Harbor 60 ÷ 2 = 30."
+    ]
+  },
+  "P4": {
+    "Item 1": [
+      "5.00",
+      "A needs two blocks at $96 for $192. B needs three at $54 for $162. Difference $30 per six completed appointments."
+    ]
+  },
+  "I1": {
+    "Item 1": [
+      "The crew collected an average of 4 crates for each picker over the whole shift.",
+      "The denominator is pickers, and the rate covers the full shift."
+    ]
+  },
+  "I2": {
+    "Item 1": [
+      "The spinner makes 37.5 meters of yarn per hour.",
+      "150 m ÷ 4 hours; 300 ÷ 8 confirms."
+    ],
+    "Item 2": [
+      "18.25 calls per hr",
+      "73 ÷ 4 calls per hour."
+    ]
+  },
+  "I3": {
+    "Item 1": [
+      "40",
+      "Pressure fell 2700−2460=240 psi over 12−6=6 minutes. 240 ÷ 6."
+    ]
+  },
+  "I4": {
+    "Item 1": [
+      "The amount remaining decreases by 1.50 pounds per hour.",
+      "(24−30) lb ÷ (8−4) h = −1.5."
+    ],
+    "Item 2": [
+      "0.0125 hr per sq yd",
+      "(2.25−1.5) h ÷ (100−40) sq yd."
+    ]
+  }
+}

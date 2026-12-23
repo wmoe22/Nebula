@@ -1,0 +1,8 @@
+# Blind control review
+
+| Item | Answer and shortest method | Difficulty and ambiguity | Shortcuts and recognition |
+| --- | --- | --- | --- |
+| C1 | **2 days.** The median is the fifth of nine requests. Three took one day, and the cumulative count reaches five at two days. | Easy. The day and request labels make the unit of observation clear. | Taking the median of the frequency counts accidentally gives 2. Taking the middle duration row gives 3. I did not recognize the item from prior exposure. |
+| C2 | **D (fourth choice).** In May, Moss led by 34 − 18 = 16. In July, Cedar led by 28 − 27 = 1. The gap narrowed and Cedar moved ahead. | Easy. The endpoints and market labels make the requested comparison clear. | July alone gives a one-stall gap with Cedar ahead, which uniquely identifies D and lets a reader skip May. I did not recognize the item from prior exposure. |
+| C3 | **A (first choice).** In May, Moss led by 16. In July, Cedar led by 1. | Very easy as presented. The wording and data are identical to C2, with a different choice list. | Seeing that Cedar had more occupied stalls in July is enough to select A. It is the only choice with Cedar ahead, so a reader can skip both subtractions and May entirely. I recognized the passage, prompt, and correct answer text from C2 in this set. |
+| C4 | **3 days.** The median is the fifth of nine requests. Four took at most two days, and the next request took three days. | Easy. The frequency table supports a unique answer. | Taking the middle duration row, taking the midpoint of the range, or rounding the mean to a whole day all accidentally give 3. I recognized the format and prompt from C1. The changed counts put the fifth request in a different row. |

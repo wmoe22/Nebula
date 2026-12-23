@@ -1,0 +1,176 @@
+[
+  {
+    "id": "ged.math.seed-packets-per-table",
+    "subject": "math",
+    "skill": "algebraic-expressions",
+    "variantGroup": "math-seed-packets-per-table",
+    "passageGroup": null,
+    "passage": null,
+    "figure": null,
+    "difficulty": "easy",
+    "format": "choice",
+    "expectedSeconds": 60,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "Codex GPT-6 (pilot B)",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "A volunteer divides p seed packets equally among 6 tables. Which expression gives the number of packets each table receives?",
+    "choices": [
+      "6p",
+      "p − 6",
+      "p ÷ 6",
+      "6 ÷ p"
+    ],
+    "solution": {
+      "answer": "p ÷ 6",
+      "explanation": "The p packets are the total being shared. Dividing that total by the 6 tables gives p ÷ 6 packets per table."
+    }
+  },
+  {
+    "id": "ged.math.evaluate-four-m-plus-three",
+    "subject": "math",
+    "skill": "algebraic-expressions",
+    "variantGroup": "math-evaluate-four-m-plus-three",
+    "passageGroup": null,
+    "passage": null,
+    "figure": null,
+    "difficulty": "easy",
+    "format": "short",
+    "expectedSeconds": 60,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "Codex GPT-6 (pilot B)",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "What is the value of 4m + 3 when m = 6? Enter a number.",
+    "choices": [],
+    "solution": {
+      "answer": "27",
+      "accepted": [
+        "27",
+        "27.0",
+        "+27"
+      ],
+      "explanation": "Replace m with 6. Multiply 4 by 6 to get 24, then add 3 to get 27."
+    }
+  },
+  {
+    "id": "ged.math.stage-crew-cable-length",
+    "subject": "math",
+    "skill": "algebraic-expressions",
+    "variantGroup": "math-stage-crew-cable-length",
+    "passageGroup": null,
+    "passage": null,
+    "figure": null,
+    "difficulty": "medium",
+    "format": "choice",
+    "expectedSeconds": 90,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "Codex GPT-6 (pilot B)",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "A stage crew uses 9 feet of cable to connect the control board and 6 more feet of cable for each microphone. Let m be the number of microphones. Which expression gives the total length of cable the crew uses, in feet?",
+    "choices": [
+      "9 + 6m",
+      "6 + 9m",
+      "15m",
+      "6(m + 9)"
+    ],
+    "solution": {
+      "answer": "9 + 6m",
+      "explanation": "The control board uses 9 feet. The microphones use 6 feet per microphone times m microphones, or 6m feet. Add these two lengths to get 9 + 6m feet."
+    }
+  },
+  {
+    "id": "ged.math.evaluate-negative-input-square",
+    "subject": "math",
+    "skill": "algebraic-expressions",
+    "variantGroup": "math-evaluate-negative-input-square",
+    "passageGroup": null,
+    "passage": null,
+    "figure": null,
+    "difficulty": "medium",
+    "format": "short",
+    "expectedSeconds": 90,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "Codex GPT-6 (pilot B)",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "What is the value of 3a − b^2 when a = −2 and b = −4? The notation b^2 means b squared. Enter a number.",
+    "choices": [],
+    "solution": {
+      "answer": "-22",
+      "accepted": [
+        "-22",
+        "−22",
+        "-22.0"
+      ],
+      "explanation": "Substitute to get 3(−2) − (−4)^2. Squaring −4 gives 16 because (−4) × (−4) = 16. Multiply 3 by −2 to get −6. Then subtract 16 to get −22."
+    }
+  },
+  {
+    "id": "ged.math.distribute-and-collect-single-group",
+    "subject": "math",
+    "skill": "algebraic-expressions",
+    "variantGroup": "math-distribute-and-collect-single-group",
+    "passageGroup": null,
+    "passage": null,
+    "figure": null,
+    "difficulty": "medium",
+    "format": "choice",
+    "expectedSeconds": 90,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "Codex GPT-6 (pilot B)",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "Which expression is equivalent to 4(2x − 3) + 3x?",
+    "choices": [
+      "11x − 3",
+      "5x − 12",
+      "11x + 12",
+      "11x − 12"
+    ],
+    "solution": {
+      "answer": "11x − 12",
+      "explanation": "Multiply each term inside the parentheses by 4 to get 8x − 12. Add the outside 3x to 8x. The x-terms combine to 11x, with −12 as the constant."
+    }
+  },
+  {
+    "id": "ged.math.distribute-and-collect-two-groups",
+    "subject": "math",
+    "skill": "algebraic-expressions",
+    "variantGroup": "math-distribute-and-collect-two-groups",
+    "passageGroup": null,
+    "passage": null,
+    "figure": null,
+    "difficulty": "hard",
+    "format": "choice",
+    "expectedSeconds": 120,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "Codex GPT-6 (pilot B)",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "Which expression is equivalent to 3(2y − 5) − 2(4y − 3) + y?",
+    "choices": [
+      "−y − 21",
+      "−y − 9",
+      "3y − 9",
+      "−2y − 8"
+    ],
+    "solution": {
+      "answer": "−y − 9",
+      "explanation": "The first group expands to 6y − 15. Distribute −2 to both terms of the second group to get −8y + 6. Including the outside y, the variable terms add to (6 − 8 + 1)y = −y and the constants add to −15 + 6 = −9. The expression simplifies to −y − 9."
+    }
+  }
+]

@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "subject": "math",
+  "status": "draft",
+  "placement": "practice",
+  "domainPercent": {"quantitative": 45, "algebraic": 55},
+  "profiles": {
+    "unit-rates": {"domain":"quantitative","tasks":["01","02","03"],"decision":"Normalize denominators, units and usable time before comparing."},
+    "percent-change": {"domain":"quantitative","tasks":["04","05","06"],"decision":"Identify the base, direction and whether to work backward."},
+    "number-operations": {"domain":"quantitative","tasks":["07","08","09"],"decision":"Choose a representation and handle signs, powers and precision."},
+    "algebraic-expressions": {"domain":"algebraic","tasks":["10","11","12"],"decision":"Construct or transform expressions while preserving equivalence and domain."},
+    "linear-equations": {"domain":"algebraic","tasks":["13","14","15"],"decision":"Model constraints, solve equations or inequalities and check feasibility."},
+    "graphs-and-functions": {"domain":"algebraic","tasks":["16","17","18"],"decision":"Connect points, rules, tables and graphs and interpret parameters."},
+    "geometry-measurement": {"domain":"quantitative","tasks":["19","20","21"],"decision":"Identify the requested measure, recover missing dimensions and check units."},
+    "data-and-probability": {"domain":"quantitative","tasks":["22","23","24"],"decision":"Choose an appropriate summary, counting method or sample space."}
+  },
+  "calibration": {
+    "slots":46, "minutes":115, "noCalculatorOpening":5, "standalonePercent":[90,100],
+    "responses":{"choice":28,"entry":11,"plot":4,"assemble":2,"match":1},
+    "suggestedPromptWords":{"symbolic":[10,35],"application":[30,80]}
+  },
+  "adminFormatByAction":{"choice":"choice","entry":"short","order":"drag-drop","region":"select-area","menu":"dropdown","plot":null,"assemble":null,"match":null},
+  "visualRoles":["none","essential","optional","feedback"],
+  "formulaSheet":["unused","available","required"]
+}

@@ -1,0 +1,8 @@
+00:00 +0: loading /tmp/ged-percent-flutter.Dsv1tX/test/ged_pilot_phone_test.dart
+00:00 +0: RE5 at 320 logical pixels
+RE5 full passage bounds Size(247.0, 546.0)
+RE5 production practice path passed (choice)
+00:01 +1: RE6 at 320 logical pixels
+RE6 full passage bounds Size(247.0, 910.0)
+RE6 production practice path passed (choice)
+00:02 +2: All tests passed!

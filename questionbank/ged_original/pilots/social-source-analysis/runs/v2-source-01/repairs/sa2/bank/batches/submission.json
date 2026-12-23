@@ -1,0 +1,31 @@
+[
+  {
+    "id": "ged.socialstudies.v2-source-01.sa2",
+    "subject": "socialStudies",
+    "skill": "source-analysis",
+    "variantGroup": "v2-source-01-fairgrounds-hearing",
+    "passageGroup": "v2-source-01-fairgrounds-hearing",
+    "passage": "Clayburn town clerk’s report to the town council, April 1978 (fictional).\n\nBefore the hearing on the future of the old fairgrounds, the planning office arranged a radio announcement. Park volunteers posted notices in shops, library staff included the date in their newsletter, and the local paper ran an article.\n\nA survey asked attendees where they first learned of the hearing. Eight named the paper, five named the shop notices, six named the radio, and nine named the newsletter.",
+    "figure": null,
+    "difficulty": "easy",
+    "format": "choice",
+    "expectedSeconds": 60,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "source-author-v2-source-01",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "Which survey finding shows that the planning office’s outreach reached some of the people at the hearing?",
+    "choices": [
+      "Eight attendees first learned of the hearing from the local paper.",
+      "Five attendees first learned of the hearing from notices in shops.",
+      "Nine attendees first learned of the hearing from the library newsletter.",
+      "Six attendees first learned of the hearing on the radio."
+    ],
+    "solution": {
+      "answer": "Six attendees first learned of the hearing on the radio.",
+      "explanation": "The planning office arranged the radio announcement, and six attendees said that was how they first heard about the hearing. To choose evidence about a group’s work, find what the source says the group did and match it to the result."
+    }
+  }
+]

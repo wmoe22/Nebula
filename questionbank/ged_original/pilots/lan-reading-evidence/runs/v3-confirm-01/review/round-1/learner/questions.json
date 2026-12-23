@@ -1,0 +1,50 @@
+[
+  {
+    "label": "Q001",
+    "prompt": "Which quotation best supports the inference that Mara tested her own explanation for why visitors lifted the labels?",
+    "format": "choice",
+    "passage": "At a seed swap, Mara noticed that visitors lifted the sample labels to read them. She thought the labels lay too flat. Her coworker Ben blamed the small print and made a larger copy of one label. Ben watched a few visitors look for the seeds on the same swap cards they had used earlier. “I tried it with the ones we used earlier.” During the first rush, Mara had replaced a smudged label with a clean copy. When Ben asked how that went, Mara said, “I used a fresh one and watched what people did.”\n\nWhen Ben put the original label back, Mara slipped a folded scrap of paper under its back edge. She left the label on the same jar and waited for the next few visitors. They read it without lifting it. Mara told the market manager, “I did that and watched what the next group did.” The manager had cleared some empty boxes off another table to see if people would stop there. “I tried that and watched for a little while.” Mara asked if they could prop up the rest of the labels.",
+    "choices": [
+      "“I used a fresh one and watched what people did.”",
+      "“I did that and watched what the next group did.”",
+      "“I tried it with the ones we used earlier.”",
+      "“I tried that and watched for a little while.”"
+    ]
+  },
+  {
+    "label": "Q002",
+    "prompt": "Which quotation best supports the inference that Dani arranged for the cashiers and the wrapping volunteers to coordinate in her absence?",
+    "format": "choice",
+    "passage": "At the library book sale, Dani usually told the volunteers at the wrapping table when an order had been paid for. She would miss the last hour of the sale. During a lull, she found a roll of tape for the wrapping volunteers and checked that they had everything else. She told Len, “I gave it to them and waited until they were ready.” A little later, Len lent the cashiers a receipt pad while Dani fetched another one from the office. Len told Dani, “I handed it over and let them use it for a while.”\n\nBefore leaving, Dani put an empty tray at the end of the checkout counter. She showed the cashiers where to leave a paid receipt and asked the wrapping volunteers to collect the receipts as they appeared. Then Dani watched one order go through from the far end of the room. She told Len, “I put it where they could reach it and let them start.” She also gave the closing crew the key to the money box so they could lock it up at the end of the sale. On her way out she told Len, “I left it with them so they could finish up later.”",
+    "choices": [
+      "“I left it with them so they could finish up later.”",
+      "“I gave it to them and waited until they were ready.”",
+      "“I handed it over and let them use it for a while.”",
+      "“I put it where they could reach it and let them start.”"
+    ]
+  },
+  {
+    "label": "Q003",
+    "prompt": "What do Eddie's edits in the two scenes suggest about how he gives directions?",
+    "format": "choice",
+    "passage": "During his first week at a neighborhood radio station, Eddie read the temporary bus stops on air. The notes he inherited named each stop by the store it stood beside. After one bulletin a caller asked which street to look for. The name of the bakery meant nothing to her. For the next bulletin Eddie read out the street names in place of the store names. He tucked the old notes behind the new sheet. The caller phoned again to say she had found her stop.\n\nMonths later, Eddie wrote a directions sheet for Sal, a volunteer covering a broadcast at the school. Sal tried out the route with Eddie. He found Birch Street, but with two doors on the same side of the school, he walked straight past the one they needed. Eddie added “beside the basketball hoops” after the street name. When Sal tried again, he stopped at the right door. Eddie copied both details onto the sheet for the broadcast.",
+    "choices": [
+      "He favors details people can check on a street map.",
+      "He looks for a nearby landmark that can distinguish one location from another.",
+      "He chooses details that address a specific difficulty someone has finding a place.",
+      "He gives people two ways to recognize a location so they can confirm where they are."
+    ]
+  },
+  {
+    "label": "Q004",
+    "prompt": "What principle best explains the different roles Mina takes in the two repairs?",
+    "format": "choice",
+    "passage": "At the repair café, Mina watched a visitor fit each piece of a desk fan correctly, then wait for Cal to tell him which piece came next. When Cal went to answer the door, the visitor stopped. He told Mina he had taken the fan apart the night before and had mixed up the pieces on the way over. Mina set the pieces in a row in the order they would go back in. She moved down the bench to sort spare parts. The visitor finished the row and called Mina back to look at a cord that had slipped out of its groove.\n\nThe next Saturday a neighbor brought in a clock. Mina pulled its parts tray toward her, but the neighbor spread out a sketch he had made of where the parts sat inside the case. Mina slid the tray back to him and put both hands on the case to steady it. The neighbor chose which piece to put in first. When he stopped with two pieces left, Mina kept holding the case while he checked his sketch and picked one.",
+    "choices": [
+      "A helper can give people enough support to make their next move on their own.",
+      "A helper can prevent mistakes by setting out the order of the steps in advance.",
+      "A helper can rely on the person who took an object apart to decide how to reassemble it.",
+      "A helper can give people a chance to try a repair alone before joining in."
+    ]
+  }
+]

@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Voice explanation · Nebula GED Prep</title>
+<link rel="stylesheet" href="../../web/app/brand.css">
+<link rel="stylesheet" href="../../web/app/typography.css">
+<style>
+@font-face{font-family:InstrumentSans;src:url(../../web/app/fonts/InstrumentSans-Variable.woff2)}
+@font-face{font-family:InstrumentSerif;src:url(../../web/app/fonts/InstrumentSerif-Regular.woff2)}
+:root{--font-instrument-sans:InstrumentSans;--font-instrument-serif:InstrumentSerif;--font-myanmar:system-ui;--font-japanese:system-ui}
+*{box-sizing:border-box}
+body{background:var(--brand-page);color:var(--brand-ink);margin:0;height:100dvh;display:flex;flex-direction:column}
+main{overflow:auto;flex:1}
+article,section{max-width:690px;margin:auto;padding:20px}
+header,.controls,button{display:flex;align-items:center;gap:10px}
+header{font-weight:650}
+small,header span{color:var(--brand-muted);font-size:15px}
+header span{margin-left:auto}
+h1{font-size:clamp(32px,5vw,44px);line-height:1.12}
+h2{font-size:18px}
+p{font-size:19px;line-height:1.65}
+button{cursor:pointer;min-height:44px;padding:10px 14px;font-size:16px;font-weight:600;color:inherit;background:var(--brand-surface);border:1px solid var(--brand-control-line);border-radius:var(--brand-radius-md)}
+button:hover,button[aria-pressed=true]{background:var(--brand-selected)}
+button:disabled{opacity:.45;cursor:default}
+:focus-visible{outline:3px solid var(--brand-focus);outline-offset:3px}
+#choices{display:grid;gap:10px;margin-bottom:28px}
+#choices button{text-align:left;font-size:18px;font-weight:500;padding:16px}
+b{min-width:26px;text-align:center}
+.active,#choices .active{background:var(--brand-selected);box-shadow:0 3px var(--brand-success);border-radius:4px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+footer{background:var(--brand-surface);border-top:1px solid var(--brand-line)}
+section{padding-block:14px max(14px,env(safe-area-inset-bottom))}
+#caption .spoken{background:var(--brand-selected);text-decoration:underline 2px var(--brand-success);text-underline-offset:3px}
+#caption{line-height:1.4;margin:6px 0;max-height:22dvh;overflow:auto}
+#play{background:var(--brand-action);color:var(--brand-on-action);border:none;justify-content:center;flex:1}
+.controls{gap:8px}
+input{width:100%;accent-color:var(--brand-action);margin:4px 0 10px}
+@media(max-width:380px){section{padding-inline:10px}button{padding:9px}}
+</style>
+<main>
+<article>
+<header><picture><source media="(prefers-color-scheme:dark)" srcset="../../web/public/nebula-black.svg"><img src="../../web/public/nebula-white.svg" width="36" height="36" alt=""></picture>Nebula<span>Language Arts · 01</span></header>
+<h1>The <span id="purpose">purpose</span> of this article is to…</h1>
+<h2>Excerpted from “Sizing Up the Interviewer”</h2>
+<p>1. It is intrinsic to human nature to take the measure of the people we meet. We do it all the time, automatically. We develop an instinctive way of reading others that is sometimes the saving of us and at other times can prove to be our undoing. It is this instinct that makes us form instant, lifelong relationships with some people or causes us to give a wide berth to others because we get a “funny” feeling about them. With some careful consideration and planning, though, these “feelings” can be honed into a useful tool for gauging the personality and character of interviewers and, by extension, their expectations of potential employees. Let’s examine some clues.</p>
+<p>2. Their e-mail. You can tell a lot about your interviewer by his or her e-mail messages. <span id="warm">Some interviewers are very warm</span>, writing in a conversational style, addressing you by your first name. Others are witty, mixing little jokes and humorous remarks in with job-related questions. <span id="business">Still others get right down to business—no chit-chat or informality.</span> Before you ever meet the interviewer, you begin to form certain “pictures” of the person, based on his or her approach and style. But it still remains for you to check him or her out face-to-face.</p>
+<p>3. Their office. Let’s begin with the physical setting of interviewers’ offices. Some put a desk the size of a 747 between themselves and you. This is a clear message to you to keep your distance. A straightbacked, rigid chair for the applicant says, “O.K. Let’s get down to business, and then you leave so I can get back to mine.” Here, you would be advised to <span id="brief">adopt a crisp, businesslike style, with brief, professional answers.</span> And, for heaven’s sake, don’t touch that desk!</p>
+<p>4. Then, there is the homey, comfortable environment—kids’ pictures on the desk, executive “toys” around, soft chairs, and a sofa. There may not even be a desk between the applicant and the interviewer, but rather two chairs grouped around a coffee table. This environment invites more intimacy. It says, “Be yourself. Tell me about who you are so I can get to know you.” Here, <span id="open">your manner, though still professional, should be relaxed and open, more personable.</span> It would be a mistake with this employer to sit ramrod straight and give cool, truncated responses to the questions.</p>
+<small>by Fred Jandt and Mary Nemnich, Indianapolis: JIST Works.</small>
+<h2>The purpose of this article is to…</h2>
+<div id="choices">
+<button id="A" aria-pressed="false"><b>A</b>raise awareness about incompetent interviewers</button>
+<button id="B" aria-pressed="false"><b>B</b>describe types of interviewers and how to approach them</button>
+<button id="C" aria-pressed="false"><b>C</b>guarantee a perfect interview with an employer</button>
+<button id="D" aria-pressed="false"><b>D</b>explain how to email an interviewer</button>
+</div>
+</article>
+</main>
+<footer>
+<section aria-label="Voice explanation">
+<strong id="label">Voice explanation · 56 sec</strong>
+<div id="caption" aria-live="polite">Follow the highlighted clues as you listen.</div>
+<audio src="voice.mp3?elevenlabs" preload="auto"></audio>
+<input type="range" aria-label="Playback position in seconds" min="0" max="56" value="0" step=".1">
+<div class="controls">
+<button id="prev" aria-label="Previous step" disabled>‹</button>
+<button id="play">▶ Explain this</button>
+<button id="next" aria-label="Next step">›</button>
+<button id="speed" aria-label="Playback speed">1×</button>
+</div>
+</section>
+</footer>
+<script>
+const cues =
+[
+  [0, "purpose", "Start with the question", "What does purpose mean here? Imagine a friend asks you, why did they write this article? Your answer needs to fit the whole piece.", [0.0, 0.244, 0.464, 0.871, 1.08, 1.904, 2.392, 2.461, 2.752, 3.111, 3.599, 3.843, 3.982, 4.11, 4.342, 4.528, 5.538, 5.747, 6.118, 6.385, 6.536, 6.78, 6.92, 7.187]],
+  [8.255, "warm", "Find a contrast", "Look at paragraph two. Some interviewers are very warm. They even use your first name.", [8.255, 8.475, 8.58, 9.091, 9.845, 10.124, 10.693, 10.844, 11.122, 12.074, 12.307, 12.562, 12.736, 12.91, 13.247]],
+  [14.211, "business", "Find a contrast", "Others get right down to business. So the writers are showing us different kinds of interviewers.", [14.211, 14.675, 14.872, 15.104, 15.325, 15.441, 16.579, 16.753, 16.857, 17.24, 17.368, 17.682, 17.867, 18.193, 18.529, 18.657]],
+  [19.946, "brief", "Look for advice", "Now look at the advice in paragraph three. In a formal office, give brief, professional answers.", [19.946, 20.143, 20.329, 20.41, 20.526, 20.944, 21.083, 21.606, 22.732, 22.929, 23.022, 23.44, 24.172, 24.439, 24.88, 25.484]],
+  [26.645, "open", "Compare the advice", "What changes in a more comfortable office? Stay professional, but be relaxed and open. The writers are teaching you how to adjust your approach.", [26.645, 26.888, 27.318, 27.434, 27.504, 27.713, 28.2, 29.431, 29.709, 30.417, 30.615, 30.766, 31.3, 31.439, 32.333, 32.496, 32.867, 33.018, 33.378, 33.529, 33.68, 33.784, 34.144, 34.295]],
+  [35.398, "D", "Check the tempting choice", "Choice D mentions email. That sounds familiar, but could it explain both office examples? And did we learn how to write an email?", [35.398, 35.758, 36.071, 36.501, 37.558, 37.79, 38.08, 38.835, 39.009, 39.195, 39.299, 39.787, 40.065, 40.379, 41.493, 41.667, 41.807, 41.946, 42.225, 42.376, 42.457, 42.678, 42.794]],
+  [43.862, "B", "Put it together", "B covers both things we found. Different types of interviewers, and how to approach them. When you see a purpose question, try that same test. Does the answer fit the whole passage?", [43.862, 44.21, 44.593, 44.86, 45.139, 45.29, 46.23, 46.579, 46.915, 47.043, 47.949, 48.146, 48.32, 48.448, 48.831, 49.748, 49.957, 50.085, 50.294, 50.375, 50.723, 51.35, 51.664, 51.873, 52.175, 53.347, 53.58, 53.719, 54.09, 54.299, 54.415, 54.659]]
+]
+const byId = id => document.getElementById(id)
+const audio = document.querySelector('audio')
+const seek = document.querySelector('input')
+const play = byId('play')
+let current = -1
+let spoken
+let frame
+
+function trackWord() {
+  const word = cues[current][4].findLastIndex(time => time <= audio.currentTime)
+  const next = byId('caption').children[word]
+  if (spoken === next) return
+  spoken?.classList.remove('spoken')
+  spoken = next
+  spoken?.classList.add('spoken')
+  spoken?.scrollIntoView({block: 'nearest'})
+}
+
+function tick() {
+  follow()
+  if (!audio.paused) frame = requestAnimationFrame(tick)
+}
+
+function follow() {
+  seek.value = audio.currentTime
+  const index = cues.findLastIndex(([start]) => start <= audio.currentTime)
+  if (index === current) return trackWord()
+  current = index
+  const [, id, label, caption] = cues[index]
+  document.querySelector('.active')?.classList.remove('active')
+  const target = byId(id)
+  target.classList.add('active')
+  target.scrollIntoView({
+    block: 'center',
+    behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth'
+  })
+  byId('label').textContent = (index + 1) + ' / ' + cues.length + ' · ' + label
+  byId('caption').replaceChildren(...caption.split(' ').flatMap(word => {
+    const span = document.createElement('span')
+    span.textContent = word
+    return [span, ' ']
+  }))
+  byId('caption').scrollTop = 0
+  trackWord()
+  byId('prev').disabled = index === 0
+  byId('next').disabled = index === cues.length - 1
+}
+
+function start() {
+  audio.play().catch(error => {
+    if (error.name !== 'AbortError') byId('caption').textContent = 'Audio unavailable. Use the arrows to follow the explanation.'
+  })
+}
+audio.onloadedmetadata = () => seek.max = audio.duration
+audio.ontimeupdate = () => {
+  if (current >= 0 || !audio.paused) follow()
+}
+audio.onplay = () => {
+  play.textContent = 'Ⅱ Pause'
+  cancelAnimationFrame(frame)
+  tick()
+}
+audio.onpause = () => play.textContent = audio.ended ? '↻ Replay' : '▶ Resume'
+play.onclick = () => audio.paused ? start() : audio.pause()
+function jump(seconds) {
+  audio.currentTime = seconds
+  follow()
+  if (audio.paused) play.textContent = '▶ Resume'
+}
+seek.oninput = () => jump(Number(seek.value))
+byId('prev').onclick = () => jump(cues[current - 1][0])
+byId('next').onclick = () => jump(cues[current + 1][0])
+byId('speed').onclick = () => {
+  audio.playbackRate = audio.playbackRate === 1.25 ? .75 : audio.playbackRate + .25
+  byId('speed').textContent = audio.playbackRate + '×'
+}
+const choices = document.querySelectorAll('#choices button')
+for (const choice of choices) {
+  choice.onclick = () => {
+    for (const item of choices) item.setAttribute('aria-pressed', item === choice)
+  }
+}
+</script>
+</html>

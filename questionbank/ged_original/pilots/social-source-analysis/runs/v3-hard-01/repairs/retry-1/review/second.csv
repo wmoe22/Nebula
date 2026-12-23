@@ -1,0 +1,3 @@
+label,answer,confidence,reason
+Q1,C,guess,"Record 2 uses booked departure times, ruling out A and D. Record 1 was dated October 8, immediately after the target week, which weakly favors C. B remains possible because the date does not establish the week the log covers or the counts it gives."
+Q2,B,guess,"Record 2 covers every household and gives the total and the count who stayed home all three nights, ruling out C and D. B assumes the municipal summary has repeat household counts. A remains possible if the summary counts distinct households across the flood nights."

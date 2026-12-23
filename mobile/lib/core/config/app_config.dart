@@ -3,6 +3,8 @@ import 'package:flutter/foundation.dart';
 class AppConfig {
   const AppConfig._();
 
+  static const gedAppName = 'Nebula GED Prep';
+
   static const String supabaseUrl = String.fromEnvironment('SUPABASE_URL');
   static const String supabaseProxyUrl = String.fromEnvironment(
     'SUPABASE_PROXY_URL',
@@ -14,6 +16,32 @@ class AppConfig {
   static const String supabasePublishableKey = String.fromEnvironment(
     'SUPABASE_PUBLISHABLE_KEY',
   );
+  static final supportUrl = _settingsLink(
+    const String.fromEnvironment('SUPPORT_URL'),
+    '/support',
+  );
+  static final privacyPolicyUrl = _settingsLink(
+    const String.fromEnvironment('PRIVACY_POLICY_URL'),
+    '/privacy',
+  );
+  static final termsOfServiceUrl = _settingsLink(
+    const String.fromEnvironment('TERMS_OF_SERVICE_URL'),
+    '/terms',
+  );
+
+  static Uri? _settingsLink(String value, String path) {
+    if (value.trim().isEmpty) return Uri.https('nebula-ged-prep.vercel.app', path);
+    final uri = Uri.tryParse(value.trim());
+    if (uri == null ||
+        uri.scheme != 'https' ||
+        !uri.hasAuthority ||
+        uri.host.isEmpty ||
+        uri.userInfo.isNotEmpty) {
+      return null;
+    }
+    return uri;
+  }
+
   static const String _apiBaseUrl = String.fromEnvironment(
     'API_BASE_URL',
     defaultValue: kDebugMode
@@ -28,6 +56,8 @@ class AppConfig {
     }
     return url;
   }
+
+  static bool get hasAccountApi => _validBaseUrl(_apiBaseUrl).isNotEmpty;
 
   static String get effectiveSupabaseUrl => resolveSupabaseUrl(
     proxyUrl: supabaseProxyUrl,

@@ -15,6 +15,17 @@ TEST_SECRET = "test-jwt-secret-with-sufficient-length-32b"
 class FakeSyncSupabase:
     def __init__(self) -> None:
         self.batches: list[dict[str, Any]] = []
+        self.restored_user_ids: list[UUID] = []
+
+    async def restore_progress(self, user_id: UUID) -> dict[str, Any]:
+        self.restored_user_ids.append(user_id)
+        return {
+            "exam_date": "2027-07-04",
+            "daily_goal": 15,
+            "lesson_results": [],
+            "question_attempts": [],
+            "daily_activity": [{"activity_date": "2026-11-26", "xp": 60, "minutes": 5}],
+        }
 
     async def sync_progress(self, user_id: UUID, payload: dict[str, Any]) -> dict[str, int]:
         self.batches.append(payload)
@@ -45,6 +56,36 @@ def test_progress_sync_requires_auth() -> None:
     client = TestClient(app)
     res = client.post("/progress/sync", json={})
     assert res.status_code == 401
+
+
+def test_progress_restore_reads_the_authenticated_account() -> None:
+    app = create_app()
+    fake_db = FakeSyncSupabase()
+    app.dependency_overrides[get_settings] = lambda: Settings(
+        supabase_url="https://example.supabase.co",
+        supabase_jwt_secret=TEST_SECRET,
+    )
+    app.dependency_overrides[get_supabase_client] = lambda: fake_db
+    client = TestClient(app)
+    user_id = uuid4()
+
+    assert client.get("/progress/restore").status_code == 401
+    response = client.get(
+        "/progress/restore",
+        headers={"Authorization": f"Bearer {_token(str(user_id))}"},
+        params={"user_id": str(uuid4())},
+    )
+
+    assert response.status_code == 200
+    assert response.headers["cache-control"] == "private, no-store"
+    assert response.json() == {
+        "exam_date": "2027-07-04",
+        "daily_goal": 15,
+        "lesson_results": [],
+        "question_attempts": [],
+        "daily_activity": [{"activity_date": "2026-11-26", "xp": 60, "minutes": 5}],
+    }
+    assert fake_db.restored_user_ids == [user_id]
 
 
 def test_progress_sync_persists_counts_and_preferences() -> None:

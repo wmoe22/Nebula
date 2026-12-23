@@ -1,0 +1,98 @@
+[
+  {
+    "slot": "ER1",
+    "format": "choice",
+    "passage": "At the present time, we currently accept used winter coats on weekday mornings.",
+    "prompt": "Which revision removes the repetition and keeps all the information in the drop-off notice?",
+    "choices": [
+      "We accept winter coats every morning.",
+      "We currently accept used winter coats on weekday mornings.",
+      "We will begin accepting used winter coats on weekday mornings.",
+      "On weekday mornings we currently accept used winter coats at this time."
+    ],
+    "tools": {
+      "calculator": false,
+      "formulaSheet": false
+    }
+  },
+  {
+    "slot": "ER2",
+    "format": "dropdown",
+    "passage": null,
+    "prompt": "Choose the transition that best connects the sentences in this visitor notice.\n\nThe garden crew will close the east gate while unloading equipment Thursday morning. [blank], please enter by the west gate that morning.",
+    "choices": [
+      "For example",
+      "Similarly",
+      "In contrast",
+      "As a result"
+    ],
+    "tools": {
+      "calculator": false,
+      "formulaSheet": false
+    }
+  },
+  {
+    "slot": "ER3",
+    "format": "choice",
+    "passage": "Layla checks the room numbers against the building directory. When she finds a change, Iris updates the plan and sends it back for a final check. Today Iris sent Layla the revised plan after she updated the room numbers.",
+    "prompt": "Which revision of the final sentence makes clear who updated the numbers while keeping the order of events?",
+    "choices": [
+      "After Iris updated the room numbers, she sent the revised plan to Layla.",
+      "After Layla updated the room numbers, Iris sent her the revised plan.",
+      "Before Iris updated the room numbers, she sent the revised plan to Layla.",
+      "After Iris updated the room numbers, Layla sent her the revised plan."
+    ],
+    "tools": {
+      "calculator": false,
+      "formulaSheet": false
+    }
+  },
+  {
+    "slot": "ER4",
+    "format": "choice",
+    "passage": "(1) The arts center handles two types of event requests. (2) Routine requests go through an online form. (3) Requests to hang work on the walls require a walk-through with a coordinator. (4) The coordinator uses these photographs to choose a space that can support the work. (5) Once a space is chosen, the coordinator sends the schedule to the applicant.",
+    "prompt": "Where should the writer insert this sentence so its reference is clear and the steps are in order?\n\nDuring that visit, the coordinator photographs each proposed display area.",
+    "choices": [
+      "After sentence 1",
+      "After sentence 2",
+      "After sentence 3",
+      "After sentence 4"
+    ],
+    "tools": {
+      "calculator": false,
+      "formulaSheet": false
+    }
+  },
+  {
+    "slot": "ER5",
+    "format": "choice",
+    "passage": "Orientation draft for new pantry volunteers: Check the seal and the date on every donated meal tray. Trays that pass both checks go into cold storage. The sorting station has a blue bin marked “Hold” and a clipboard for recording why a tray was set aside.",
+    "prompt": "The supervisor wants the guide to tell new volunteers what to do when a tray’s seal is torn, even if the date is still good. Which sentence should the writer add for that purpose?",
+    "choices": [
+      "If the seal is torn, put the tray in the hold bin and record the torn seal on the clipboard.",
+      "If the seal is torn but the date is still good, record the tear and move the tray to cold storage.",
+      "If the seal is torn, put the tray in the hold bin and record the use-by date on the clipboard.",
+      "If the seal is torn, ask the supervisor at the end of the shift whether to set the tray aside."
+    ],
+    "tools": {
+      "calculator": false,
+      "formulaSheet": false
+    }
+  },
+  {
+    "slot": "ER6",
+    "format": "choice",
+    "passage": "Original note: Counter customers should bring a pickup code. For curbside pickup, send your plate number when you arrive. All orders must be claimed by 6 p.m. Friday.\n\nRevision A: Claim your order by 6 p.m. Friday. If you plan to use the counter, bring your pickup code. For curbside pickup, send your plate number before you leave home.\n\nRevision B: Claim your order by 6 p.m. Friday. At the counter, show your pickup code. For curbside pickup, send your plate number when you arrive.",
+    "prompt": "The notice should lead with the deadline everyone shares. It must also keep what each group needs to provide and when. Which choice best evaluates the revisions against both goals?",
+    "choices": [
+      "Revision A. It leads with the deadline and makes the curbside step more useful by asking for the plate number earlier.",
+      "Revision A. It leads with the deadline and keeps the two instructions distinct, so their timing matches the original.",
+      "Revision B. It repeats the original order of the instructions, which keeps customers from confusing the two pickup methods.",
+      "Revision B. It leads with the deadline, keeps the code with counter pickup, and keeps the plate message tied to arrival."
+    ],
+    "tools": {
+      "calculator": false,
+      "formulaSheet": false
+    }
+  }
+]

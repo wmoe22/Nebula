@@ -20,12 +20,15 @@ class StudyHubScreen extends ConsumerStatefulWidget {
 }
 
 class _StudyHubScreenState extends ConsumerState<StudyHubScreen> {
+  bool _showVocab = false;
   String _vocabQuery = '';
+  final _search = TextEditingController();
   Timer? _searchDebounce;
 
   @override
   void dispose() {
     _searchDebounce?.cancel();
+    _search.dispose();
     super.dispose();
   }
 
@@ -42,8 +45,12 @@ class _StudyHubScreenState extends ConsumerState<StudyHubScreen> {
   Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context);
     final colors = AppColors.of(context);
-    final guidesAsync = ref.watch(studyGuidesProvider);
-    final vocabAsync = ref.watch(vocabSearchProvider(_vocabQuery));
+    final splitTabs = !l10n.isBurmese;
+    final showGuides = splitTabs ? !_showVocab : _vocabQuery.isEmpty;
+    final guidesAsync = showGuides ? ref.watch(studyGuidesProvider) : null;
+    final vocabAsync = (!splitTabs || _showVocab)
+        ? ref.watch(vocabSearchProvider(_vocabQuery))
+        : null;
 
     return Scaffold(
       body: SafeArea(
@@ -51,16 +58,59 @@ class _StudyHubScreenState extends ConsumerState<StudyHubScreen> {
         child: Column(
           children: [
             IosHeader(title: l10n.tabStudyHub, largeTitle: true),
+            if (splitTabs)
+              Padding(
+                padding: const EdgeInsets.fromLTRB(20, 0, 20, 8),
+                child: SizedBox(
+                  width: double.infinity,
+                  child: CupertinoSlidingSegmentedControl<bool>(
+                    groupValue: _showVocab,
+                    backgroundColor: colors.surfaceHigh,
+                    thumbColor: colors.surfaceLow,
+                    children: {
+                      for (final (vocab, label) in [
+                        (false, l10n.strategyGuidesTitle),
+                        (true, l10n.vocabBankTitle),
+                      ])
+                        vocab: Padding(
+                          padding: const EdgeInsets.symmetric(vertical: 12),
+                          child: Text(label),
+                        ),
+                    },
+                    onValueChanged: (vocab) {
+                      if (vocab == null || vocab == _showVocab) return;
+                      FocusScope.of(context).unfocus();
+                      setState(() => _showVocab = vocab);
+                    },
+                  ),
+                ),
+              ),
+            if (splitTabs && _showVocab)
+              Padding(
+                padding: const EdgeInsets.fromLTRB(20, 6, 20, 8),
+                child: CupertinoSearchTextField(
+                  controller: _search,
+                  placeholder: l10n.vocabSearchPlaceholder,
+                  onChanged: _updateQuery,
+                ),
+              ),
             Expanded(
               child: CustomScrollView(
+                key: ValueKey(splitTabs && _showVocab),
+                keyboardDismissBehavior:
+                    ScrollViewKeyboardDismissBehavior.onDrag,
                 physics: const BouncingScrollPhysics(
                   parent: AlwaysScrollableScrollPhysics(),
                 ),
                 slivers: [
                   CupertinoSliverRefreshControl(
                     onRefresh: () async {
-                      ref.invalidate(studyGuidesProvider);
-                      ref.invalidate(vocabSearchProvider(_vocabQuery));
+                      if (guidesAsync != null) {
+                        ref.invalidate(studyGuidesProvider);
+                      }
+                      if (vocabAsync != null) {
+                        ref.invalidate(vocabSearchProvider(_vocabQuery));
+                      }
                     },
                   ),
                   SliverPadding(
@@ -72,14 +122,15 @@ class _StudyHubScreenState extends ConsumerState<StudyHubScreen> {
                     ),
                     sliver: SliverList.list(
                       children: [
-                        CupertinoSearchTextField(
-                          placeholder: l10n.vocabSearchPlaceholder,
-                          onChanged: _updateQuery,
-                        ),
-                        const SizedBox(height: AppSpacing.sectionGap),
-                        if (_vocabQuery.isNotEmpty)
-                          const SizedBox.shrink()
-                        else
+                        if (!splitTabs) ...[
+                          CupertinoSearchTextField(
+                            controller: _search,
+                            placeholder: l10n.vocabSearchPlaceholder,
+                            onChanged: _updateQuery,
+                          ),
+                          const SizedBox(height: AppSpacing.sectionGap),
+                        ],
+                        if (guidesAsync != null)
                           guidesAsync.when(
                             loading: () => const IosStateView.loading(),
                             error: (_, _) => IosStateView.error(
@@ -97,7 +148,9 @@ class _StudyHubScreenState extends ConsumerState<StudyHubScreen> {
                                   bottom: AppSpacing.sectionGap,
                                 ),
                                 child: IosGroupedSection(
-                                  header: l10n.strategyGuidesTitle,
+                                  header: splitTabs
+                                      ? null
+                                      : l10n.strategyGuidesTitle,
                                   children: [
                                     for (final guide in guides)
                                       IosGroupedRow(
@@ -120,102 +173,106 @@ class _StudyHubScreenState extends ConsumerState<StudyHubScreen> {
                               );
                             },
                           ),
-                        vocabAsync.when(
-                          loading: () => const IosStateView.loading(),
-                          error: (_, _) => IosStateView.error(
-                            title: l10n.vocabBankTitle,
-                            message: l10n.loadFailedLabel,
-                            onRetry: () => ref.invalidate(
-                              vocabSearchProvider(_vocabQuery),
+                        if (vocabAsync != null)
+                          vocabAsync.when(
+                            loading: () => const IosStateView.loading(),
+                            error: (_, _) => IosStateView.error(
+                              title: l10n.vocabBankTitle,
+                              message: l10n.loadFailedLabel,
+                              onRetry: () => ref.invalidate(
+                                vocabSearchProvider(_vocabQuery),
+                              ),
                             ),
-                          ),
-                          data: (entries) {
-                            if (entries.isEmpty) {
-                              return Padding(
-                                padding: const EdgeInsets.symmetric(
-                                  vertical: 12,
-                                ),
-                                child: Text(
-                                  l10n.noVocabMatches,
-                                  style: TextStyle(
-                                    fontSize: 13,
-                                    color: colors.textMuted,
+                            data: (entries) {
+                              if (entries.isEmpty) {
+                                return Padding(
+                                  padding: const EdgeInsets.symmetric(
+                                    vertical: 12,
                                   ),
-                                ),
-                              );
-                            }
-                            return IosGroupedSection(
-                              header: l10n.vocabBankTitle,
-                              children: [
-                                for (final v in entries)
-                                  Padding(
-                                    padding: const EdgeInsets.symmetric(
-                                      horizontal: 16,
-                                      vertical: 12,
+                                  child: Text(
+                                    l10n.noVocabMatches,
+                                    style: AppTypeScale.footnote(
+                                      context,
+                                      color: colors.textMuted,
                                     ),
-                                    child: Column(
-                                      crossAxisAlignment:
-                                          CrossAxisAlignment.start,
-                                      children: [
-                                        Row(
-                                          children: [
-                                            Flexible(
-                                              child: Text(
-                                                v.surfaceJa,
-                                                style: const TextStyle(
-                                                  fontSize: 16,
-                                                  fontWeight: FontWeight.w600,
+                                  ),
+                                );
+                              }
+                              return IosGroupedSection(
+                                header: splitTabs ? null : l10n.vocabBankTitle,
+                                children: [
+                                  for (final v in entries)
+                                    Padding(
+                                      padding: const EdgeInsets.symmetric(
+                                        horizontal: 16,
+                                        vertical: 12,
+                                      ),
+                                      child: Column(
+                                        crossAxisAlignment:
+                                            CrossAxisAlignment.start,
+                                        children: [
+                                          Row(
+                                            children: [
+                                              Flexible(
+                                                child: Text(
+                                                  v.surfaceJa,
+                                                  style: AppTypeScale.callout(
+                                                    context,
+                                                    fontWeight: FontWeight.w600,
+                                                  ),
                                                 ),
                                               ),
-                                            ),
-                                            const SizedBox(width: 8),
-                                            Flexible(
-                                              child: Text(
-                                                v.readingHiragana,
-                                                style: TextStyle(
-                                                  fontSize: 13,
-                                                  color: colors.textSecondary,
+                                              const SizedBox(width: 8),
+                                              Flexible(
+                                                child: Text(
+                                                  v.readingHiragana,
+                                                  style: AppTypeScale.footnote(
+                                                    context,
+                                                    color: colors.textSecondary,
+                                                  ),
                                                 ),
                                               ),
-                                            ),
-                                            const Spacer(),
-                                            if (v.pos.isNotEmpty)
-                                              Text(
-                                                v.pos,
-                                                style: TextStyle(
-                                                  fontSize: 12,
-                                                  color: colors.textMuted,
+                                              const Spacer(),
+                                              if (v.pos.isNotEmpty)
+                                                Text(
+                                                  v.pos,
+                                                  style: AppTypeScale.caption1(
+                                                    context,
+                                                    color: colors.textMuted,
+                                                  ),
                                                 ),
-                                              ),
-                                          ],
-                                        ),
-                                        const SizedBox(height: 3),
-                                        Text(
-                                          l10n.isBurmese && v.glossMy.isNotEmpty
-                                              ? '${v.glossMy} · ${v.glossEn}'
-                                              : v.glossEn,
-                                          style: TextStyle(
-                                            fontSize: 13,
-                                            color: colors.textSecondary,
+                                            ],
                                           ),
-                                        ),
-                                        if (v.confusableNoteEn.isNotEmpty) ...[
                                           const SizedBox(height: 3),
                                           Text(
-                                            '${l10n.trapNoteLabel}: ${l10n.isBurmese && v.confusableNoteMy.isNotEmpty ? v.confusableNoteMy : v.confusableNoteEn}',
-                                            style: TextStyle(
-                                              fontSize: 12,
-                                              color: colors.textMuted,
+                                            l10n.isBurmese &&
+                                                    v.glossMy.isNotEmpty
+                                                ? '${v.glossMy} · ${v.glossEn}'
+                                                : v.glossEn,
+                                            style: AppTypeScale.footnote(
+                                              context,
+                                              color: colors.textSecondary,
                                             ),
                                           ),
+                                          if (v
+                                              .confusableNoteEn
+                                              .isNotEmpty) ...[
+                                            const SizedBox(height: 3),
+                                            Text(
+                                              '${l10n.trapNoteLabel}: ${l10n.isBurmese && v.confusableNoteMy.isNotEmpty ? v.confusableNoteMy : v.confusableNoteEn}',
+                                              style: AppTypeScale.caption1(
+                                                context,
+                                                color: colors.textMuted,
+                                              ),
+                                            ),
+                                          ],
                                         ],
-                                      ],
+                                      ),
                                     ),
-                                  ),
-                              ],
-                            );
-                          },
-                        ),
+                                ],
+                              );
+                            },
+                          ),
                       ],
                     ),
                   ),
@@ -249,8 +306,8 @@ class _StudyHubScreenState extends ConsumerState<StudyHubScreen> {
           children: [
             Text(
               categoryLabel,
-              style: TextStyle(
-                fontSize: 12,
+              style: AppTypeScale.caption1(
+                context,
                 fontWeight: FontWeight.w600,
                 color: colors.textMuted,
               ),
@@ -265,7 +322,7 @@ class _StudyHubScreenState extends ConsumerState<StudyHubScreen> {
             const SizedBox(height: 12),
             Text(
               guide.bodyFor(isBurmese: l10n.isBurmese),
-              style: const TextStyle(fontSize: 15, height: 1.55),
+              style: AppTypeScale.subheadline(context),
             ),
           ],
         ),

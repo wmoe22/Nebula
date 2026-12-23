@@ -1,0 +1,25 @@
+00:00 +0: loading /tmp/ged-percent-flutter.Dsv1tX/test/ged_pilot_phone_test.dart
+00:00 +0: ID1 at 320 logical pixels
+ID1 scoring "360" → correct
+ID1 scoring "360.0" → correct
+ID1 scoring "361" → incorrect
+ID1 full passage bounds Size(247.0, 182.0)
+ID1 production practice path passed (short)
+00:01 +1: ID2 at 320 logical pixels
+ID2 production practice path passed (choice)
+00:02 +2: ID3 at 320 logical pixels
+ID3 full passage bounds Size(247.0, 234.0)
+ID3 production practice path passed (choice)
+00:03 +3: ID4 at 320 logical pixels
+ID4 scoring "3.7" → correct
+ID4 scoring "3.70" → correct
+ID4 scoring "4.7" → incorrect
+ID4 full passage bounds Size(247.0, 182.0)
+ID4 production practice path passed (short)
+00:03 +4: ID5 at 320 logical pixels
+ID5 full passage bounds Size(247.0, 338.0)
+ID5 production practice path passed (choice)
+00:03 +5: ID6 at 320 logical pixels
+ID6 full passage bounds Size(247.0, 260.0)
+ID6 production practice path passed (choice)
+00:04 +6: All tests passed!

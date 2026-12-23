@@ -1,0 +1,121 @@
+00:00 +0: loading targeted_test.dart
+00:00 +0: original-stamp-pads at 320 logical pixels
+original-stamp-pads passage bounds Size(247.0, 130.0)
+00:01 +1: repaired-stamp-pads at 320 logical pixels
+repaired-stamp-pads passage bounds Size(247.0, 104.0)
+00:02 +2: original-tank-pressure at 320 logical pixels
+original-tank-pressure passage bounds Size(247.0, 156.0)
+00:02 +3: repaired-tank-pressure at 320 logical pixels
+repaired-tank-pressure score canonical: correct
+repaired-tank-pressure score equivalent: correct
+repaired-tank-pressure score wrong signed response: incorrect
+repaired-tank-pressure passage bounds Size(194.9, 104.0)
+00:02 +4: C1 at 320 logical pixels
+00:03 +5: C2 at 320 logical pixels
+C2 score canonical: correct
+C2 score equivalent decimal: correct
+C2 score wrong-zone quotient: incorrect
+C2 passage bounds Size(247.0, 156.0)
+00:03 +6: P1 at 320 logical pixels
+00:03 +7: P2 at 320 logical pixels
+00:04 +8: I1 at 320 logical pixels
+I1 score canonical: correct
+I1 score equivalent decimal: correct
+I1 score wrong sign for magnitude: incorrect
+I1 passage bounds Size(247.0, 156.0)
+00:04 +9: I2 at 320 logical pixels
+I2 graph bounds Size(239.0, 215.1)
+══╡ EXCEPTION CAUGHT BY FLUTTER FRAMEWORK ╞═════════════════════════════════════════════════════════
+The following assertion was thrown:
+ListTile background color or ink splashes may be invisible.
+The ListTile is wrapped in a DecoratedBox that has a background color. Because ListTile paints its
+background and ink splashes on the nearest Material ancestor, this DecoratedBox will hide those
+effects.
+To fix this, wrap the ListTile in its own Material widget, or remove the background color from the
+intermediate DecoratedBox.
+
+ListTile: ListTile(onTap: Closure: () => void from Function 'expand':., enableFeedback: true)
+DecoratedBox:
+  DecoratedBox(bg: BoxDecoration(color: Color(alpha: 1.0000, red: 1.0000, green: 1.0000, blue: 1.0000, colorSpace: ColorSpace.sRGB), border: Border.all(BorderSide(color: Color(alpha: 1.0000, red: 0.8471, green: 0.8510, blue: 0.8353, colorSpace: ColorSpace.sRGB), width: 0.5)), borderRadius: BorderRadius.circular(14.0)))
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY FLUTTER FRAMEWORK ╞═════════════════════════════════════════════════════════
+The following assertion was thrown:
+ListTile background color or ink splashes may be invisible.
+The ListTile is wrapped in a DecoratedBox that has a background color. Because ListTile paints its
+background and ink splashes on the nearest Material ancestor, this DecoratedBox will hide those
+effects.
+To fix this, wrap the ListTile in its own Material widget, or remove the background color from the
+intermediate DecoratedBox.
+
+ListTile: ListTile(onTap: Closure: () => void from Function 'collapse':., enableFeedback: true)
+DecoratedBox:
+  DecoratedBox(bg: BoxDecoration(color: Color(alpha: 1.0000, red: 1.0000, green: 1.0000, blue: 1.0000, colorSpace: ColorSpace.sRGB), border: Border.all(BorderSide(color: Color(alpha: 1.0000, red: 0.8471, green: 0.8510, blue: 0.8353, colorSpace: ColorSpace.sRGB), width: 0.5)), borderRadius: BorderRadius.circular(14.0)))
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY FLUTTER FRAMEWORK ╞═════════════════════════════════════════════════════════
+The following assertion was thrown:
+ListTile background color or ink splashes may be invisible.
+The ListTile is wrapped in a DecoratedBox that has a background color. Because ListTile paints its
+background and ink splashes on the nearest Material ancestor, this DecoratedBox will hide those
+effects.
+To fix this, wrap the ListTile in its own Material widget, or remove the background color from the
+intermediate DecoratedBox.
+
+ListTile: ListTile(onTap: Closure: () => void from Function 'collapse':., enableFeedback: true)
+DecoratedBox:
+  DecoratedBox(bg: BoxDecoration(color: Color(alpha: 1.0000, red: 1.0000, green: 1.0000, blue: 1.0000, colorSpace: ColorSpace.sRGB), border: Border.all(BorderSide(color: Color(alpha: 1.0000, red: 0.8471, green: 0.8510, blue: 0.8353, colorSpace: ColorSpace.sRGB), width: 0.5)), borderRadius: BorderRadius.circular(14.0)))
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY FLUTTER FRAMEWORK ╞═════════════════════════════════════════════════════════
+The following assertion was thrown:
+ListTile background color or ink splashes may be invisible.
+The ListTile is wrapped in a DecoratedBox that has a background color. Because ListTile paints its
+background and ink splashes on the nearest Material ancestor, this DecoratedBox will hide those
+effects.
+To fix this, wrap the ListTile in its own Material widget, or remove the background color from the
+intermediate DecoratedBox.
+
+ListTile: ListTile(onTap: Closure: () => void from Function 'collapse':., enableFeedback: true)
+DecoratedBox:
+  DecoratedBox(bg: BoxDecoration(color: Color(alpha: 1.0000, red: 1.0000, green: 1.0000, blue: 1.0000, colorSpace: ColorSpace.sRGB), border: Border.all(BorderSide(color: Color(alpha: 1.0000, red: 0.8471, green: 0.8510, blue: 0.8353, colorSpace: ColorSpace.sRGB), width: 0.5)), borderRadius: BorderRadius.circular(14.0)))
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY FLUTTER FRAMEWORK ╞═════════════════════════════════════════════════════════
+The following assertion was thrown:
+ListTile background color or ink splashes may be invisible.
+The ListTile is wrapped in a DecoratedBox that has a background color. Because ListTile paints its
+background and ink splashes on the nearest Material ancestor, this DecoratedBox will hide those
+effects.
+To fix this, wrap the ListTile in its own Material widget, or remove the background color from the
+intermediate DecoratedBox.
+
+ListTile: ListTile(onTap: Closure: () => void from Function 'collapse':., enableFeedback: true)
+DecoratedBox:
+  DecoratedBox(bg: BoxDecoration(color: Color(alpha: 1.0000, red: 1.0000, green: 1.0000, blue: 1.0000, colorSpace: ColorSpace.sRGB), border: Border.all(BorderSide(color: Color(alpha: 1.0000, red: 0.8471, green: 0.8510, blue: 0.8353, colorSpace: ColorSpace.sRGB), width: 0.5)), borderRadius: BorderRadius.circular(14.0)))
+════════════════════════════════════════════════════════════════════════════════════════════════════
+══╡ EXCEPTION CAUGHT BY FLUTTER TEST FRAMEWORK ╞════════════════════════════════════════════════════
+The following TestFailure was thrown running a test:
+Expected: null
+  Actual: 'Multiple exceptions (5) were detected during the running of the current test, and at
+least one was unexpected.'
+
+When the exception was thrown, this was the stack:
+#4      main.<anonymous closure> (file:///tmp/ged-v04-flutter-4ia8ergi/mobile/test/targeted_test.dart:115:7)
+<asynchronous suspension>
+#5      testWidgets.<anonymous closure>.<anonymous closure> (package:flutter_test/src/widget_tester.dart:192:15)
+<asynchronous suspension>
+#6      TestWidgetsFlutterBinding._runTestBody (package:flutter_test/src/binding.dart:1952:5)
+<asynchronous suspension>
+<asynchronous suspension>
+(elided one frame from package:stack_trace)
+
+This was caught by the test expectation on the following line:
+  file:///tmp/ged-v04-flutter-4ia8ergi/mobile/test/targeted_test.dart line 115
+The test description was:
+  I2 at 320 logical pixels
+════════════════════════════════════════════════════════════════════════════════════════════════════
+00:04 +9 -1: I2 at 320 logical pixels [E]
+  Test failed. See exception logs above.
+  The test description was: I2 at 320 logical pixels
+  
+00:05 +9 -1: Some tests failed.
+
+Failing tests:
+  /tmp/ged-v04-flutter-4ia8ergi/mobile/test/targeted_test.dart: I2 at 320 logical pixels

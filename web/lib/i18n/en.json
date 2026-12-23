@@ -23,7 +23,7 @@
     "showPassword": "Show",
     "hidePassword": "Hide",
     "loginTitle": "Admin Sign In",
-    "loginSubtitle": "Sign in with an admin account to manage JLPT N5 content.",
+    "loginSubtitle": "Sign in with an admin account to manage GED Prep content.",
     "email": "Email",
     "password": "Password",
     "signIn": "Sign In",
@@ -35,6 +35,14 @@
   "admin": {
     "workspace": "Admin workspace",
     "overview": "Overview",
+    "listeningPilot": {
+      "title": "Listening pilot",
+      "item": "JLPT N5 · Set 46 · Question 68",
+      "audio": "Play listening question 68",
+      "illustration": "Four answer illustrations in reading order, listed below.",
+      "review": "Transcript and answer",
+      "answer": "Correct answer"
+    },
     "curriculum": "Curriculum",
     "reports": "Reports",
     "studyGuides": "Study guides",

@@ -1,0 +1,49 @@
+{
+  "reviewer": "Pilot B independent reviewer",
+  "model": "GPT-6.2 Sol",
+  "settings": {
+    "reasoningEffort": "medium",
+    "context": "Learner packet and its two linked figures only. A basic calculator was allowed and unused.",
+    "cost": null
+  },
+  "started_at": "2026-12-11T08:44:44Z",
+  "completed_at": "2026-12-11T08:45:05Z",
+  "solves": [
+    {
+      "slot": "GM1",
+      "response": "The floor area in square feet",
+      "difficulty": "easy",
+      "reasoning": "The mat covers a flat surface. Area measures how much surface must be covered."
+    },
+    {
+      "slot": "GM2",
+      "response": "30",
+      "difficulty": "easy",
+      "reasoning": "Four equal edges of 7.5 feet give 4 × 7.5 = 30 feet."
+    },
+    {
+      "slot": "GM3",
+      "response": "(15 × 8) ÷ 2",
+      "difficulty": "medium",
+      "reasoning": "The figure’s right angle shows that 8 feet is perpendicular to the 15-foot base. Using these dimensions in the stated area rule gives (15 × 8) ÷ 2 = 60 square feet."
+    },
+    {
+      "slot": "GM4",
+      "response": "0.12",
+      "difficulty": "medium",
+      "reasoning": "Convert 30 centimeters to 0.30 meter. Then 0.8 × 0.30 × 0.5 = 0.12 cubic meters."
+    },
+    {
+      "slot": "GM5",
+      "response": "11 meters",
+      "difficulty": "medium",
+      "reasoning": "One length and one width total 54 ÷ 2 = 27 meters. Subtract the extra 5 meters of length to leave 22 meters for two widths. Each width is 11 meters."
+    },
+    {
+      "slot": "GM6",
+      "response": "17 cartons",
+      "difficulty": "hard",
+      "reasoning": "The shaded floor is 13 × 9 − 5 × 4 = 99 square feet. Sixteen cartons cover 96 and seventeen cartons cover 102, so 17 is the smallest whole number that will cover 99 square feet."
+    }
+  ]
+}

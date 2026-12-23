@@ -1,0 +1,393 @@
+{
+  "index": [
+    {
+      "slot": "DP1",
+      "pdf": "GED Math.pdf",
+      "pages": [
+        236
+      ],
+      "number": "1",
+      "keyPages": [
+        116
+      ],
+      "fit": "Easy choice bar lookup, reverse lookup from a target vs reporting a category value.",
+      "draft": "ged.math.dp-v2-data-01-seed-packet-count",
+      "target": "easy"
+    },
+    {
+      "slot": "DP2",
+      "pdf": "GED Math.pdf",
+      "pages": [
+        244
+      ],
+      "number": "24",
+      "keyPages": [
+        118
+      ],
+      "fit": "Five observations, short summary, median rather than range.",
+      "draft": "ged.math.dp-v2-data-01-return-desk-range",
+      "target": "easy"
+    },
+    {
+      "slot": "DP3",
+      "pdf": "GED Math.pdf",
+      "pages": [
+        183
+      ],
+      "number": "10",
+      "keyPages": [
+        106
+      ],
+      "fit": "Grouped bar chart, two series. Compare totals instead of changes.",
+      "draft": "ged.math.dp-v2-data-01-seed-packet-change",
+      "target": "medium"
+    },
+    {
+      "slot": "DP4",
+      "pdf": "GED Math.pdf",
+      "pages": [
+        242,
+        243
+      ],
+      "number": "19",
+      "keyPages": [
+        118
+      ],
+      "fit": "Diagnostic only. Listed observations and choice vs frequency and short response.",
+      "draft": "ged.math.dp-v2-data-01-repair-cafe-median",
+      "target": "medium"
+    },
+    {
+      "slot": "DP5",
+      "pdf": "GED Math.pdf",
+      "pages": [
+        239
+      ],
+      "number": "10",
+      "keyPages": [
+        117
+      ],
+      "fit": "Union of two events, disjoint rather than overlapping.",
+      "draft": "ged.math.dp-v2-data-01-market-token-draw",
+      "target": "medium"
+    },
+    {
+      "slot": "DP6",
+      "pdf": "GED Math.pdf",
+      "pages": [
+        219
+      ],
+      "number": "10",
+      "keyPages": [
+        113
+      ],
+      "fit": "Diagnostic only. One changed denominator vs updating both groups and comparing.",
+      "draft": "ged.math.dp-v2-data-01-striped-tile-comparison",
+      "target": "hard"
+    },
+    {
+      "slot": "SE1",
+      "pdf": "GED Science.pdf",
+      "pages": [
+        116,
+        117
+      ],
+      "number": "4",
+      "keyPages": [
+        250
+      ],
+      "fit": "Easy direct match. The learner selects the observation that supports one part of the stated atomic model. The other reported observation supports a different part of the model.",
+      "draft": "ged.science.v2-evidence-01.se1",
+      "target": "easy"
+    },
+    {
+      "slot": "SE2",
+      "pdf": "GED pretest.pdf",
+      "pages": [
+        76,
+        77
+      ],
+      "number": "4",
+      "keyPages": [
+        21
+      ],
+      "fit": "Easy match. The learner combines the higher measured radioactivity of the ore with the result of isolating and measuring its constituent elements. The passage is longer than the brief calls for, and two distractors can be dismissed quickly.",
+      "draft": "ged.science.v2-evidence-01.se2",
+      "target": "easy"
+    },
+    {
+      "slot": "SE3",
+      "pdf": "GED Science.pdf",
+      "pages": [
+        23
+      ],
+      "number": "2",
+      "keyPages": [
+        228
+      ],
+      "fit": "Medium match for evaluating the relative relevance and direction of evidence. The key supplies an indirect mechanism, while a genuinely relevant distractor supplies a direct mechanism with the reverse prediction. The choices supply hypothetical evidence for one stated claim, so the learner does not weigh two supplied observations against an explicitly stated competing claim.",
+      "draft": "ged.science.v2-evidence-01.se3",
+      "target": "medium"
+    },
+    {
+      "slot": "SE4",
+      "pdf": "GED Science.pdf",
+      "pages": [
+        24
+      ],
+      "number": "3",
+      "keyPages": [
+        228,
+        229
+      ],
+      "fit": "The key applies a supplied relationship to a conditional prediction and retains the original uncertainty. The relationship has one principal comparison and no separately stated restriction on flow to the ocean, so it offers limited coverage of the medium slot’s model restrictions.",
+      "draft": "ged.science.v2-evidence-01.se4",
+      "target": "medium"
+    },
+    {
+      "slot": "SE5",
+      "pdf": "GED Science.pdf",
+      "pages": [
+        77
+      ],
+      "number": "2",
+      "keyPages": [
+        240
+      ],
+      "fit": "Direct match for a specific uncontrolled mechanism that could produce the measured net change. Easier than the target medium slot because only one option gives a competing mechanism that can itself lower the water level.",
+      "draft": "ged.science.v2-evidence-01.se5",
+      "target": "medium"
+    },
+    {
+      "slot": "SE6",
+      "pdf": "GED Science.pdf",
+      "pages": [
+        80
+      ],
+      "number": "8",
+      "keyPages": [
+        242
+      ],
+      "fit": "Partial comparator. An expected pattern conflicts with the observed fossil record, and the key recognizes that gaps in sampling limit the inference about how quickly species changed. The item asks for an alternative hypothesis, uses no controlled design or independent series of measurements, and has one salient limitation among mostly unrelated distractors. It undershoots the hard slot’s requirement to weigh conflicting observations and select a qualified conclusion.",
+      "draft": "ged.science.v2-evidence-01.se6",
+      "target": "hard"
+    },
+    {
+      "slot": "RE1",
+      "pdf": "GED Language.pdf",
+      "pages": [
+        84,
+        85
+      ],
+      "number": "5",
+      "keyPages": [
+        38
+      ],
+      "fit": "A short informational passage asks for its overall main point. The first and last sentences state the key almost verbatim, so the item is an easy match and can be solved without reading every comparison.",
+      "draft": "ged.languagearts.v2-reading-01-market-crates",
+      "target": "easy"
+    },
+    {
+      "slot": "RE2",
+      "pdf": "GED Language.pdf",
+      "pages": [
+        65,
+        66
+      ],
+      "number": "3",
+      "keyPages": [
+        35
+      ],
+      "fit": "The learner identifies a fact that directly supports an explicit recommendation. The recommendation is stated in the passage, and the stem refers to it generically. The keyed choice is also the only credible historical fact present, so the task places little demand on ranking competing evidence.",
+      "draft": "ged.languagearts.v2-reading-01-dark-path-log",
+      "target": "easy"
+    },
+    {
+      "slot": "RE3",
+      "pdf": "GED pretest.pdf",
+      "pages": [
+        3,
+        4,
+        5
+      ],
+      "number": "1",
+      "keyPages": [
+        1
+      ],
+      "fit": "The six-paragraph passage asks the learner to choose the overall idea over two true but narrower details and a plausible inference about teamwork. The first paragraph already anticipates the key, but the later paragraphs distinguish its scope from the last two paragraphs’ emphasis on collaboration.",
+      "draft": "ged.languagearts.v2-reading-01-pool-class-schedule",
+      "target": "medium"
+    },
+    {
+      "slot": "RE4",
+      "pdf": "GED Language.pdf",
+      "pages": [
+        104,
+        105,
+        106
+      ],
+      "number": "3",
+      "keyPages": [
+        41
+      ],
+      "fit": "The fiction item asks for a character motive that must be inferred from what he sees, what his father says, and what he later discovers. The enjoyment-of-magic distractor is supported by the mood, while the option about proving his father wrong has little direct support.",
+      "draft": "ged.languagearts.v2-reading-01-station-bench",
+      "target": "medium"
+    },
+    {
+      "slot": "RE5",
+      "pdf": "GED Language.pdf",
+      "pages": [
+        97,
+        98
+      ],
+      "number": "2",
+      "keyPages": [
+        40
+      ],
+      "fit": "The learner selects the detail that best supports an inference about a character’s imagined future. All four choices refer to details in the passage, although “she’d weep again” is a paraphrase. “In welcome” is a strong cue, and the stem leaves Louise’s view implicit, so the item is weaker as a medium-strength benchmark.",
+      "draft": "ged.languagearts.v2-reading-01-tool-library-first-visit",
+      "target": "medium"
+    },
+    {
+      "slot": "RE6",
+      "pdf": "GED Language.pdf",
+      "pages": [
+        108,
+        109,
+        110
+      ],
+      "number": "4",
+      "keyPages": [
+        42
+      ],
+      "fit": "Two scenes support an inference about Coach’s attitude. The second is supplied inside the prompt. The key is more qualified than its rivals, and cracking the spoon in the first scene hints at discomfort, so the reference may be easier than a strict hard slot.",
+      "draft": "ged.languagearts.v2-reading-01-print-room-proofs",
+      "target": "hard"
+    },
+    {
+      "slot": "SA1",
+      "pdf": "GED pretest.pdf",
+      "pages": [
+        51,
+        52
+      ],
+      "number": "3",
+      "keyPages": [
+        16
+      ],
+      "fit": "Directly asks for the stated stance of a single short passage. The publication gives no separate author attribution, date, or audience.",
+      "draft": "ged.socialstudies.v2-source-01.sa1",
+      "target": "easy"
+    },
+    {
+      "slot": "SA2",
+      "pdf": "GED Social.pdf",
+      "pages": [
+        10,
+        11
+      ],
+      "number": "2",
+      "keyPages": [
+        189
+      ],
+      "fit": "Selects a supporting detail from one short passage. The target is an unstated central idea, the characteristics of Greek tragedy, rather than a separate inference supplied in the stem. ‘Greek drama’ in the keyed choice is broader than the passage’s focus on tragedy.",
+      "draft": "ged.socialstudies.v2-source-01.sa2",
+      "target": "easy"
+    },
+    {
+      "slot": "SA3",
+      "pdf": "GED Social.pdf",
+      "pages": [
+        68
+      ],
+      "number": "3",
+      "keyPages": [
+        201
+      ],
+      "fit": "Infers a principle from an attributed letter’s language. The explicit rejection of inferiority and the distractors make this easier than a medium stance inference. Attribution and period are transcribed from the publisher.",
+      "draft": "ged.socialstudies.v2-source-01.sa3",
+      "target": "medium"
+    },
+    {
+      "slot": "SA4",
+      "pdf": "GED Social.pdf",
+      "pages": [
+        24
+      ],
+      "number": "3",
+      "keyPages": [
+        192
+      ],
+      "fit": "Selects supporting evidence from several facts stated in a short source. The strongly cued target civilization and explicit opinion simplify the task compared with identifying the relevant group and inferring the claim from a record.",
+      "draft": "ged.socialstudies.v2-source-01.sa4",
+      "target": "medium"
+    },
+    {
+      "slot": "SA5",
+      "pdf": "GED Social.pdf",
+      "pages": [
+        69,
+        70
+      ],
+      "number": "6",
+      "keyPages": [
+        201
+      ],
+      "fit": "Uses a dated presidential order and its wartime scope to infer one purpose. The enlistment clause and conspicuously reversed Confederate-army distractor also make the key accessible with little use of the date. The task infers purpose instead of directly asking about the limits of the record.",
+      "draft": "ged.socialstudies.v2-source-01.sa5",
+      "target": "medium"
+    },
+    {
+      "slot": "SA6",
+      "pdf": "GED Social.pdf",
+      "pages": [
+        125,
+        126
+      ],
+      "number": "11",
+      "keyPages": [
+        214,
+        215
+      ],
+      "fit": "Compares the coverage of document types for reconstructing a defined period. The target is hypothetical household finance, and the choices describe record sets rather than presenting two historical records. Only one choice clearly covers both requested measures, so the item is easier than the hard target and can be solved from the question and choices. The plotted figure is represented in text.",
+      "draft": "ged.socialstudies.v2-source-01.sa6",
+      "target": "hard"
+    }
+  ],
+  "files": {
+    "improve/question-generation/reference/v1/PROTOCOL.md": "c4d199ec7cc1bd0aa713887399e555aa345b48f6b99b9e274584651161a805b3",
+    "improve/question-generation/reference/v1/private/DP.json": "295c5ca947a4b518dd25e10749dd934eb8306566652e4d5e05413ad41369ed6f",
+    "improve/question-generation/reference/v1/private/RE.json": "2e515681c973b93893b9f744ad4a1b2c683c1cc88e4b3f45e044d2f063b0abdb",
+    "improve/question-generation/reference/v1/private/SA.json": "cd2f9d14f9ed240c12df557da194a971d2592c5997b4d5fdc451f7b251b05eab",
+    "improve/question-generation/reference/v1/private/SE.json": "a9b6904b5ba041571c40a897f6df115c03035d8453b510e3c40960f865fd03c8",
+    "improve/question-generation/reference/v1/private/air.png": "8369c0b2d7f39489b2b9ca204de2ac3a4f8b83bde0a5701083179b8aff23176e",
+    "improve/question-generation/reference/v1/private/camp.png": "6ff7e5a002330516f02660da4aa3a741bf5ca9e57800e819b81d8ac922ad1261",
+    "improve/question-generation/reference/v1/private/packets/M.json": "4d5b39e668429cc8fd2ce0666fb4208f4db0dd5f78437d19d16b1d8058073e55",
+    "improve/question-generation/reference/v1/private/packets/N.json": "de081d54b4f9a2ef515c9d3443debe8f24ec9691c3a5be301a36ea0bc5dd44cc",
+    "improve/question-generation/reference/v1/private/packets/X-keys.json": "cdddc42f80b8df7b7880c33ca002cf43110ec08a73bb5f5eaec3a025a117ed1f",
+    "improve/question-generation/reference/v1/private/packets/X-pairs.json": "689143f8d7f942121f3d49eff33bd6c5eedf502fa68b891eb11f4d7f38ee7616",
+    "improve/question-generation/reference/v1/private/packets/X.json": "611b0a19272b8e5bc8d5cb8433956f734b20853d97ebe09c9e4e9220b29b00fa",
+    "improve/question-generation/reference/v1/private/packets/X01.png": "3f34f00908be4d0bcd5b7e96be6ea5f6253a86fabb1e6578e080ce1d4ef4c759",
+    "improve/question-generation/reference/v1/private/packets/X04.png": "8369c0b2d7f39489b2b9ca204de2ac3a4f8b83bde0a5701083179b8aff23176e",
+    "improve/question-generation/reference/v1/private/packets/X07.png": "a2574fab981f5900010224b720eaac3ea4a34a36b635254d01b8654090ea0367",
+    "improve/question-generation/reference/v1/private/packets/X10.png": "3f34f00908be4d0bcd5b7e96be6ea5f6253a86fabb1e6578e080ce1d4ef4c759",
+    "improve/question-generation/reference/v1/private/packets/X13.png": "6ff7e5a002330516f02660da4aa3a741bf5ca9e57800e819b81d8ac922ad1261",
+    "improve/question-generation/reference/v1/private/packets/Y-keys.json": "feecb2e0fbc12af95f38cca64cbc9d8a4e46cac550bc3bbde000e4ee372adfcd",
+    "improve/question-generation/reference/v1/private/packets/Y-pairs.json": "2412498d80f7c74be62fef3ab45f26cc20afca0e9c4dde9ecd9718c48149db5f",
+    "improve/question-generation/reference/v1/private/packets/Y.json": "e7247be164cbf63006fbdc5261e5014a7582f63fcfebcd8f5788c7c616504ff4",
+    "improve/question-generation/reference/v1/private/packets/mapping.json": "0e78b422dc57dd1eebe423f33d0463b9a8b6e13c4e43da06e38ef1e1746c592a",
+    "questionbank/ged_original/pilots/lan-reading-evidence/runs/v2-reading-01/review/first-snapshot.json": "f96fd53b6a899a137fd2513e30f49b0ec121c1d64297bb0da2f7ca9ad4be3e44",
+    "questionbank/ged_original/pilots/math-data-and-probability/runs/v2-data-01/bank/batches/submission.json": "a12169536f4ef256cc42a7c3b87fb6b902c2c0b5b1e19452cfd008e9371453cd",
+    "questionbank/ged_original/pilots/math-data-and-probability/runs/v2-data-01/bank/media/dp-v2-data-01-repair-cafe.png": "a2574fab981f5900010224b720eaac3ea4a34a36b635254d01b8654090ea0367",
+    "questionbank/ged_original/pilots/math-data-and-probability/runs/v2-data-01/bank/media/dp-v2-data-01-seed-exchange.png": "3f34f00908be4d0bcd5b7e96be6ea5f6253a86fabb1e6578e080ce1d4ef4c759",
+    "questionbank/ged_original/pilots/sci-scientific-evidence/runs/v2-evidence-01/bank/batches/submission.json": "9fd8a8210187f18854352b22bd64bcadebe0444ee98c1c3badd9004120da1aea",
+    "questionbank/ged_original/pilots/social-source-analysis/runs/v2-source-01/bank/batches/submission.json": "7b8cc7be5667c9537ef30db7fe6eee6a68260aa24e71e6f92df11b34feb701f6",
+    "saved/GED Answer Explanations.pdf": "85d80554f939de19dcab3d0d3701a4dac323116062e4b564d1e58a7b254fd553",
+    "saved/GED Language.pdf": "35f331f2663e88e95062c1a0a4233ff406a7ce2cc944889263d756cbcc787e28",
+    "saved/GED Math.pdf": "e9b63d9e5a8dd1f2b7c7ae7ab923c38b06291fe25a5d1a74d6a42845fd51973a",
+    "saved/GED Science.pdf": "be63587d6969bcb9c036be0f79e5c535188f1bc2fcc5094f7da63cd176804eac",
+    "saved/GED Social.pdf": "85741358de510438b19a75a4418e3f74b23f89901388eb7531573669af8884ed",
+    "saved/GED pretest.pdf": "2823a0fe4072cfb009f22fe1ab7636aedc080e91f06f738ae6160bf1fa63376c"
+  }
+}

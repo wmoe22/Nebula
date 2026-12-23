@@ -1,0 +1,32 @@
+[
+  {
+    "id": "ged.math.dp-v2-data-01-repair-cafe-median",
+    "subject": "math",
+    "skill": "data-and-probability",
+    "variantGroup": "dp-v2-data-01-repair-cafe-median",
+    "passageGroup": "dp-v2-data-01-repair-cafe",
+    "passage": null,
+    "figure": {
+      "file": "dp-v2-data-01-repair-cafe.png",
+      "description": "Table with columns Items brought and Number of visitors. One visitor brought 1 item, 3 visitors brought 2 items, 2 visitors brought 3 items, 5 visitors brought 4 items, and 7 visitors brought 5 items."
+    },
+    "difficulty": "medium",
+    "format": "short",
+    "expectedSeconds": 90,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "Codex",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "The table shows how many items each visitor brought to a repair café. What is the median number of items brought per visitor? Enter a number.",
+    "choices": [],
+    "solution": {
+      "answer": "4",
+      "accepted": [
+        "4"
+      ],
+      "explanation": "The frequencies add up to 18 visitors, so use the 9th and 10th values in order. Six visitors brought 3 items or fewer, and the next five brought 4 items each. The 9th and 10th values are both 4, so the median is 4."
+    }
+  }
+]

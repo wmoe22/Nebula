@@ -1,0 +1,74 @@
+{
+  "notes": {
+    "C1": {
+      "fails": [
+        "answerDesign"
+      ],
+      "causes": [
+        "diagnostic-options"
+      ],
+      "finding": "Two arithmetic alternatives follow given inputs. The 25 choice assumes six hypothetical clock readings that do not appear in the prompt or a stimulus. The option does not diagnose a mistake in interpreting this specific item."
+    },
+    "C2": {
+      "finding": "One division of a money total by bottle count. The cents direction and accepted decimal strings agree."
+    },
+    "C3": {
+      "finding": "Moss row yields $1.25. Reciprocal, wrong-row and mixed-row distractors are reproducible. Compact passage keeps the quantities together."
+    },
+    "C4": {
+      "finding": "Repaired rather than received bikes supply the numerator. Both time and output yield an exact whole answer."
+    },
+    "P1": {
+      "finding": "Both rates must be normalized to distinguish output from speed. The team packing the larger batch is slower. Options represent choosing the lower rate, reporting a cross-product as the unit rate, or using the larger total as the rate."
+    },
+    "P2": {
+      "finding": "The hour conversion is necessary. The wrong options reflect raw totals, decimal-minute conversion and using the other station’s time."
+    },
+    "P3": {
+      "finding": "The dozen-to-single conversion and both divisions are necessary. A dozen is a familiar bundle count, so this is toward the easy end of the conversion slot."
+    },
+    "P4": {
+      "finding": "Nominal hourly pricing reverses after accounting for unused hours. Both coolers require two blocks and have equal actual use, so the two total charges can be subtracted before normalizing."
+    },
+    "I1": {
+      "fails": [
+        "answerDesign"
+      ],
+      "causes": [
+        "diagnostic-options"
+      ],
+      "finding": "Elapsed editing time versus video duration is a genuine interpretation distinction. The leftover and deleted-video alternatives have no supporting cue in the situation, making two wrong options easy to eliminate by the verb alone."
+    },
+    "I2": {
+      "finding": "The visible non-unit scales and two marked non-origin points yield 2.5 square feet per hour. Text equivalent conveys coordinates and labels. Wrong options trace reciprocal, unscaled ticks and numerator only."
+    },
+    "I3": {
+      "finding": "Fractional times and percentage-point decreases give a well-defined exact result. Short-answer probes passed."
+    },
+    "I4": {
+      "finding": "Uneven observations and hidden intercept test a genuine change. The shortest pair is a single grid interval on each axis, allowing a quick 10 ÷ 2 calculation."
+    }
+  },
+  "pairs": {
+    "C1": [
+      "CCWC",
+      "Same direct division and clear units. The 25 distractor requires inventing six clock readings; the anchor’s three alternatives arise directly from operations on the two given quantities."
+    ],
+    "C2": [
+      "CCSC",
+      "Both are single direct prose divisions. The draft specifies monetary precision and supports equivalent normalized response strings. The decimal arithmetic does not change the one-step evidence."
+    ],
+    "C3": [
+      "SCSC",
+      "Both require table extraction and division. The draft provides no operation hint, uses both quantities from the target row, and ties all wrong choices to a reciprocal or a specific misread of the table."
+    ],
+    "I2": [
+      "CSCS",
+      "Two non-origin points and a noninteger result produce comparable scale and rate work. The graph’s scale and text equivalent are explicit. The explanation connects both changes to square feet per hour rather than only presenting a quotient."
+    ],
+    "I4": [
+      "WCCS",
+      "The intercept is off the plotted data and observations have unequal spacing, but the closest two marks differ by exactly one tick on each axis. The correct rate follows from a single 10 ÷ 2 step. The anchor’s uneven intervals and fractional time readings require more discriminating denominator handling. The draft shows the full signed change calculation."
+    ]
+  }
+}

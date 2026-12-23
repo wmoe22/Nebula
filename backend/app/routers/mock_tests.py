@@ -75,12 +75,14 @@ async def generate_mock_test(
             detail="Free diagnostic already completed. Upgrade to Pro for repeat diagnostics.",
         )
 
+    # Older clients request a standard mock for their first free exam.
+    mode = "diagnostic" if not is_pro and body.mode == "standard" else body.mode
     diag_exam = (
         await db.get_free_diagnostic_exam_set()
-        if body.mode == "diagnostic"
+        if mode == "diagnostic"
         else None
     )
-    if body.mode == "diagnostic" and diag_exam is None:
+    if mode == "diagnostic" and diag_exam is None:
         raise HTTPException(
             status_code=status.HTTP_404_NOT_FOUND,
             detail="No free diagnostic exam is available",
@@ -90,7 +92,7 @@ async def generate_mock_test(
     )
     weak_concepts: set[str] | None = None
     weak_skills: set[str] | None = None
-    if body.mode == "adaptive":
+    if mode == "adaptive":
         recent = await db.list_recent_user_attempts_detailed(user.id, limit=200)
         missed_qids = [str(r["question_id"]) for r in recent if not r.get("correct")]
         if missed_qids:
@@ -101,9 +103,11 @@ async def generate_mock_test(
             skill_misses = Counter(str(q.get("skill") or "") for q in missed_qs)
             weak_skills = {s for s, _ in skill_misses.most_common(2) if s}
 
+    question_count = min(body.question_count, 20) if mode == "diagnostic" else body.question_count
+    duration_seconds = min(body.duration_seconds, 900) if mode == "diagnostic" else body.duration_seconds
     sampled = sample_mock_questions(
         all_questions,
-        limit=body.question_count,
+        limit=question_count,
         weak_concept_ids=weak_concepts,
         weak_skills=weak_skills,
     )
@@ -121,17 +125,17 @@ async def generate_mock_test(
     question_ids = [str(q["id"]) for q in sampled]
     created = await db.create_mock_test(
         user_id=user.id,
-        title=title_map[body.mode],
-        duration_seconds=body.duration_seconds,
+        title=title_map[mode],
+        duration_seconds=duration_seconds,
         question_ids=question_ids,
-        mode=body.mode,
+        mode=mode,
     )
 
     return MockTestGenerateResponse(
         id=created["id"],
         title=created["title"],
         duration_seconds=created["duration_seconds"],
-        mode=body.mode,
+        mode=mode,
         questions=[_normalize_mock_question(q, db) for q in sampled],
     )
 

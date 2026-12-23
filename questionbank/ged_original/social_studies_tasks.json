@@ -1,0 +1,18 @@
+{
+  "version":1, "subject":"socialStudies", "status":"draft", "placement":"practice",
+  "domainPercent":{"civics":50,"us-history":20,"economics":15,"geography":15},
+  "sharedItemPercent":50,
+  "scenarioSizes":[2,3],
+  "practiceDepths":{
+    "1.a":[2,3],"1.b":[1,2,3],"2.a":[1,2,3],"2.b":[2,3],
+    "3.a":[1,2],"3.b":[2,3],"3.c":[2,3],"3.d":[2,3],"4.a":[1,2,3],
+    "5.a":[2],"5.b":[2,3],"5.c":[2,3],"5.d":[2,3],
+    "6.a":[2,3],"6.b":[2,3],"6.c":[1,2,3],"7.a":[2,3],"7.b":[2,3],
+    "8.a":[2,3],"10.a":[2,3],"10.b":[2,3],"10.c":[1,2,3],"11.a":[1]
+  },
+  "taskRouting":{"source-analysis":[51,52,53],"historical-arguments":[54,55,56],"civic-evidence":[57,58,59],"interpret-data":[60,61,62]},
+  "comparisonForm":{"items":34,"minutes":70,"calculator":"allowed","groups":{"1":16,"2":6,"3":2},"responses":{"choice":26,"entry":2,"order":1,"sort":3,"mark":2}},
+  "suggestedWords":{"source":[60,150],"extendedArgument":[170,230]},
+  "controls":{"choice":"choice","entry":"short","order":"drag-drop","sort":null,"mark":"select-area","inline":"dropdown"},
+  "visualRoles":["none","essential","optional","feedback"]
+}

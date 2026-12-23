@@ -1,0 +1,31 @@
+{
+  "math": {
+    "unit-rates": "Rates and percentages",
+    "percent-change": "Rates and percentages",
+    "number-operations": "Number operations",
+    "algebraic-expressions": "Algebra",
+    "linear-equations": "Algebra",
+    "graphs-and-functions": "Graphs and functions",
+    "geometry-measurement": "Geometry",
+    "data-and-probability": "Statistics and probability"
+  },
+  "languageArts": {
+    "reading-evidence": "Reading comprehension",
+    "compare-arguments": "Arguments and evidence",
+    "grammar-and-usage": "Grammar and usage",
+    "editing-and-revision": "Editing and revision",
+    "extended-response": "Extended response"
+  },
+  "science": {
+    "experimental-design": "Experiments and data",
+    "interpret-data": "Experiments and data",
+    "scientific-evidence": "Reading scientific evidence",
+    "quantitative-reasoning": "Quantitative reasoning"
+  },
+  "socialStudies": {
+    "source-analysis": "Historical sources",
+    "historical-arguments": "Events and arguments",
+    "civic-evidence": "Civics and government",
+    "interpret-data": "Numbers and graphs"
+  }
+}

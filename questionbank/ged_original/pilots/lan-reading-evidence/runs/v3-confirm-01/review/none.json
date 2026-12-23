@@ -1,0 +1,46 @@
+[
+  {
+    "label": "Q001",
+    "prompt": "Which quotation best supports the inference that Mara tested her own explanation for why visitors lifted the labels?",
+    "format": "choice",
+    "choices": [
+      "“I tried that and watched for a little while.”",
+      "“I used a fresh one and watched what people did.”",
+      "“I tried it with the ones we used earlier.”",
+      "“I did that and watched what the next group did.”"
+    ]
+  },
+  {
+    "label": "Q003",
+    "prompt": "What do Eddie's edits in the two scenes suggest about how he gives directions?",
+    "format": "choice",
+    "choices": [
+      "He chooses details that address a specific difficulty someone has finding a place.",
+      "He gives people two ways to recognize a location so they can confirm where they are.",
+      "He looks for a nearby landmark that can distinguish one location from another.",
+      "He favors details people can check on a street map."
+    ]
+  },
+  {
+    "label": "Q004",
+    "prompt": "What principle best explains the different roles Mina takes in the two repairs?",
+    "format": "choice",
+    "choices": [
+      "A helper can give people a chance to try a repair alone before joining in.",
+      "A helper can rely on the person who took an object apart to decide how to reassemble it.",
+      "A helper can prevent mistakes by setting out the order of the steps in advance.",
+      "A helper can give people enough support to make their next move on their own."
+    ]
+  },
+  {
+    "label": "Q002",
+    "prompt": "Which quotation best supports the inference that Dani arranged for the cashiers and the wrapping volunteers to coordinate in her absence?",
+    "format": "choice",
+    "choices": [
+      "“I gave it to them and waited until they were ready.”",
+      "“I left it with them so they could finish up later.”",
+      "“I handed it over and let them use it for a while.”",
+      "“I put it where they could reach it and let them start.”"
+    ]
+  }
+]

@@ -13,26 +13,30 @@ import '../../core/widgets/ios_feedback.dart';
 import '../content/content_models.dart';
 import '../entitlements/entitlement_repository.dart';
 import '../entitlements/paywall_sheet.dart';
+import '../lesson/concept_coaching.dart';
 import '../lesson/lesson_screen.dart';
 import '../lesson/question_report_service.dart';
 import '../lesson/widgets/exercise_widgets.dart';
+import '../lesson/widgets/reading_text_size.dart';
 import '../mistakes/mistake_bank_repository.dart';
 import '../progress/readiness_repository.dart';
 import '../study_guides/study_hub_repository.dart';
 import 'mock_test_service.dart';
 
-enum _MockLoadFailure { unavailable, upgradeRequired }
+enum _MockLoadFailure { unavailable, noQuestions, upgradeRequired }
 
 class MockTestScreen extends ConsumerStatefulWidget {
   const MockTestScreen({
     super.key,
     this.initialSession,
+    this.diagnostic = false,
     this.onActiveChanged,
     this.onOpenPractice,
     this.onOpenReview,
   });
 
   final MockTestSessionData? initialSession;
+  final bool diagnostic;
   final ValueChanged<bool>? onActiveChanged;
   final VoidCallback? onOpenPractice;
   final VoidCallback? onOpenReview;
@@ -60,6 +64,7 @@ class _MockTestScreenState extends ConsumerState<MockTestScreen> {
   final Map<String, int> _questionSeconds = {};
   DateTime? _questionEnteredAt;
   final Set<String> _flaggedIds = {};
+  final Set<String> _conceptRetryIds = {};
   Timer? _timer;
   DateTime? _deadline;
 
@@ -91,6 +96,7 @@ class _MockTestScreenState extends ConsumerState<MockTestScreen> {
           .generate(
             questionCount: _fullExamMode ? 91 : 20,
             durationSeconds: _fullExamMode ? 5400 : 900,
+            mode: widget.diagnostic ? 'diagnostic' : 'standard',
           );
       if (!mounted) return;
       setState(() {
@@ -101,15 +107,18 @@ class _MockTestScreenState extends ConsumerState<MockTestScreen> {
     } catch (error, stackTrace) {
       if (error is! MockTestUpgradeRequired) {
         debugPrint(
-          'Could not load mock test: ${error.runtimeType}\n$stackTrace',
+          'Could not load mock test: ${error is MockTestRequestFailed ? error : error.runtimeType}\n$stackTrace',
         );
       }
       if (!mounted) return;
       setState(() {
         _session = null;
-        _loadFailure = error is MockTestUpgradeRequired
-            ? _MockLoadFailure.upgradeRequired
-            : _MockLoadFailure.unavailable;
+        _loadFailure = switch (error) {
+          MockTestUpgradeRequired() => _MockLoadFailure.upgradeRequired,
+          MockTestRequestFailed(statusCode: 404) =>
+            _MockLoadFailure.noQuestions,
+          _ => _MockLoadFailure.unavailable,
+        };
         _loading = false;
       });
     }
@@ -401,8 +410,8 @@ class _MockTestScreenState extends ConsumerState<MockTestScreen> {
                           if (grouped[section]!.isNotEmpty) ...[
                             Text(
                               _sectionLabel(section, l10n),
-                              style: TextStyle(
-                                fontSize: 13,
+                              style: AppTypeScale.footnote(
+                                context,
                                 fontWeight: FontWeight.w700,
                                 color: colors.textSecondary,
                               ),
@@ -444,7 +453,9 @@ class _MockTestScreenState extends ConsumerState<MockTestScreen> {
                                       }
 
                                       return InkWell(
-                                        borderRadius: BorderRadius.circular(10),
+                                        borderRadius: BorderRadius.circular(
+                                          AppRadius.sm,
+                                        ),
                                         onTap: () {
                                           IosHaptics.selection();
                                           _goToIndex(idx);
@@ -457,7 +468,7 @@ class _MockTestScreenState extends ConsumerState<MockTestScreen> {
                                           decoration: BoxDecoration(
                                             color: bg,
                                             borderRadius: BorderRadius.circular(
-                                              10,
+                                              AppRadius.sm,
                                             ),
                                             border: isFlagged && !isCurrent
                                                 ? Border.all(
@@ -468,9 +479,20 @@ class _MockTestScreenState extends ConsumerState<MockTestScreen> {
                                           ),
                                           child: Text(
                                             '${idx + 1}',
-                                            style: TextStyle(
-                                              fontSize: 13,
-                                              fontWeight: FontWeight.w800,
+                                            semanticsLabel: [
+                                              l10n.questionPosition(
+                                                idx + 1,
+                                                session.questions.length,
+                                              ),
+                                              if (isCurrent) l10n.currentLabel,
+                                              if (isFlagged) l10n.flaggedLabel,
+                                              isAnswered
+                                                  ? l10n.answeredLabel
+                                                  : l10n.unansweredLabel,
+                                            ].join(', '),
+                                            style: AppTypeScale.footnote(
+                                              context,
+                                              fontWeight: FontWeight.w700,
                                               color: fg,
                                             ),
                                           ),
@@ -524,14 +546,14 @@ class _MockTestScreenState extends ConsumerState<MockTestScreen> {
             padding: const EdgeInsets.symmetric(vertical: 8),
             child: Text(
               l10n.quickMockLabel,
-              style: const TextStyle(fontSize: 13),
+              style: AppTypeScale.footnote(context),
             ),
           ),
           true: Padding(
             padding: const EdgeInsets.symmetric(vertical: 8),
             child: Text(
               l10n.fullMockLabel,
-              style: const TextStyle(fontSize: 13),
+              style: AppTypeScale.footnote(context),
             ),
           ),
         },
@@ -584,7 +606,7 @@ class _MockTestScreenState extends ConsumerState<MockTestScreen> {
               title: l10n.mockTestTitle,
               showBack: Navigator.of(context).canPop(),
             ),
-            if (widget.initialSession == null)
+            if (widget.initialSession == null && !widget.diagnostic)
               Padding(
                 padding: const EdgeInsets.symmetric(
                   horizontal: AppSpacing.screenHorizontal,
@@ -612,7 +634,7 @@ class _MockTestScreenState extends ConsumerState<MockTestScreen> {
                   retryLabel: l10n.retryAction,
                   onRetry: _retryLoad,
                 ),
-                null => IosStateView.empty(
+                _MockLoadFailure.noQuestions || null => IosStateView.empty(
                   title: l10n.noCachedQuestionsForMock,
                   actionLabel: l10n.retryAction,
                   onAction: widget.initialSession == null ? _retryLoad : null,
@@ -626,6 +648,7 @@ class _MockTestScreenState extends ConsumerState<MockTestScreen> {
 
     if (_result != null) {
       final result = _result!;
+      final englishDiagnostic = !l10n.isBurmese && session.mode == 'diagnostic';
       final metPracticeTarget = result.percent >= kN5PassingThresholdPercent;
       final missedReviews = result.missedReviews;
 
@@ -650,26 +673,32 @@ class _MockTestScreenState extends ConsumerState<MockTestScreen> {
                     child: Column(
                       children: [
                         Text(
-                          '${((result.percent / 100.0) * 180).round()} / 180',
-                          style: TextStyle(
-                            fontSize: 40,
+                          englishDiagnostic
+                              ? '${result.percent}%'
+                              : '${((result.percent / 100.0) * 180).round()} / 180',
+                          style: AppTypeScale.largeTitle(
+                            context,
                             fontWeight: FontWeight.w700,
                             color: colors.textPrimary,
                           ),
                         ),
                         const SizedBox(height: 6),
                         Text(
-                          '${result.score} / ${result.total} · ${metPracticeTarget ? l10n.mockPracticeTargetMet : l10n.mockBelowPracticeTarget}',
+                          englishDiagnostic
+                              ? '${result.score} / ${result.total} correct'
+                              : '${result.score} / ${result.total} · ${metPracticeTarget ? l10n.mockPracticeTargetMet : l10n.mockBelowPracticeTarget}',
                           textAlign: TextAlign.center,
-                          style: TextStyle(
-                            fontSize: 14,
+                          style: AppTypeScale.subheadline(
+                            context,
                             fontWeight: FontWeight.w500,
                             color: colors.textSecondary,
                           ),
                         ),
                         const SizedBox(height: AppSpacing.xs),
                         Text(
-                          l10n.mockEstimateNote,
+                          englishDiagnostic
+                              ? 'Use the skill breakdown to see what to practice next.'
+                              : l10n.mockEstimateNote,
                           textAlign: TextAlign.center,
                           style: AppTypeScale.footnote(
                             context,
@@ -688,9 +717,9 @@ class _MockTestScreenState extends ConsumerState<MockTestScreen> {
                         children: [
                           Text(
                             l10n.weakConceptsGuidesTitle,
-                            style: TextStyle(
-                              fontSize: 14,
-                              fontWeight: FontWeight.w800,
+                            style: AppTypeScale.headline(
+                              context,
+                              fontWeight: FontWeight.w700,
                               color: colors.textPrimary,
                             ),
                           ),
@@ -703,7 +732,7 @@ class _MockTestScreenState extends ConsumerState<MockTestScreen> {
                                 ActionChip(
                                   label: Text(
                                     '${l10n.isBurmese && wc.titleMy.isNotEmpty ? wc.titleMy : wc.titleEn} · ${wc.missedCount}',
-                                    style: const TextStyle(fontSize: 12),
+                                    style: AppTypeScale.caption1(context),
                                   ),
                                   onPressed: () => showMiniLessonSheet(
                                     context,
@@ -730,21 +759,35 @@ class _MockTestScreenState extends ConsumerState<MockTestScreen> {
                         children: [
                           Text(
                             l10n.diagnosticCompleteTitle,
-                            style: TextStyle(
-                              fontSize: 14,
-                              fontWeight: FontWeight.w800,
+                            style: AppTypeScale.headline(
+                              context,
+                              fontWeight: FontWeight.w700,
                               color: colors.textPrimary,
                             ),
                           ),
                           const SizedBox(height: 10),
-                          ElevatedButton(
-                            onPressed: () => showPaywallSheet(
-                              context,
-                              ref,
-                              headline: l10n.paywallHeadlineUnlockMocks,
+                          if (englishDiagnostic) ...[
+                            ElevatedButton(
+                              onPressed: _openPractice,
+                              child: const Text('Open today’s plan'),
                             ),
-                            child: Text(l10n.upgradeToPro),
-                          ),
+                            TextButton(
+                              onPressed: () => showPaywallSheet(
+                                context,
+                                ref,
+                                headline: l10n.paywallHeadlineUnlockMocks,
+                              ),
+                              child: Text(l10n.upgradeToPro),
+                            ),
+                          ] else
+                            ElevatedButton(
+                              onPressed: () => showPaywallSheet(
+                                context,
+                                ref,
+                                headline: l10n.paywallHeadlineUnlockMocks,
+                              ),
+                              child: Text(l10n.upgradeToPro),
+                            ),
                         ],
                       ),
                     ),
@@ -789,9 +832,9 @@ class _MockTestScreenState extends ConsumerState<MockTestScreen> {
                                         ),
                                         Text(
                                           '$correct / $total',
-                                          style: TextStyle(
-                                            fontWeight: FontWeight.w800,
-                                            fontSize: 16,
+                                          style: AppTypeScale.callout(
+                                            context,
+                                            fontWeight: FontWeight.w700,
                                             color: scoreColor,
                                           ),
                                         ),
@@ -871,9 +914,9 @@ class _MockTestScreenState extends ConsumerState<MockTestScreen> {
                     const SizedBox(height: 12),
                     Text(
                       l10n.missedQuestionsTitle,
-                      style: TextStyle(
-                        fontSize: 15,
-                        fontWeight: FontWeight.w800,
+                      style: AppTypeScale.headline(
+                        context,
+                        fontWeight: FontWeight.w700,
                         color: colors.textPrimary,
                       ),
                     ),
@@ -898,9 +941,9 @@ class _MockTestScreenState extends ConsumerState<MockTestScreen> {
                                       Expanded(
                                         child: Text(
                                           review.question.promptJa,
-                                          style: TextStyle(
-                                            fontSize: 16,
-                                            fontWeight: FontWeight.w800,
+                                          style: AppTypeScale.callout(
+                                            context,
+                                            fontWeight: FontWeight.w700,
                                             color: colors.textPrimary,
                                           ),
                                         ),
@@ -919,13 +962,13 @@ class _MockTestScreenState extends ConsumerState<MockTestScreen> {
                                                         : colors.textMuted)
                                                     .withValues(alpha: 0.14),
                                             borderRadius: BorderRadius.circular(
-                                              8,
+                                              AppRadius.sm,
                                             ),
                                           ),
                                           child: Text(
                                             '${elapsed}s',
-                                            style: TextStyle(
-                                              fontSize: 11,
+                                            style: AppTypeScale.caption1(
+                                              context,
                                               fontWeight: FontWeight.w700,
                                               color: isSlow
                                                   ? colors.streakOrange
@@ -940,8 +983,8 @@ class _MockTestScreenState extends ConsumerState<MockTestScreen> {
                                     const SizedBox(height: 4),
                                     Text(
                                       review.question.promptMy,
-                                      style: TextStyle(
-                                        fontSize: 13,
+                                      style: AppTypeScale.footnote(
+                                        context,
                                         color: colors.textMuted,
                                       ),
                                     ),
@@ -949,8 +992,8 @@ class _MockTestScreenState extends ConsumerState<MockTestScreen> {
                                   const SizedBox(height: 8),
                                   Text(
                                     '${l10n.yourAnswerLabel}: ${review.userAnswer.isEmpty ? '-' : review.userAnswer}',
-                                    style: TextStyle(
-                                      fontSize: 13,
+                                    style: AppTypeScale.footnote(
+                                      context,
                                       fontWeight: FontWeight.w600,
                                       color: colors.error,
                                     ),
@@ -958,8 +1001,8 @@ class _MockTestScreenState extends ConsumerState<MockTestScreen> {
                                   const SizedBox(height: 2),
                                   Text(
                                     '${l10n.correctAnswerLabel}: ${review.correctAnswer}',
-                                    style: TextStyle(
-                                      fontSize: 13,
+                                    style: AppTypeScale.footnote(
+                                      context,
                                       fontWeight: FontWeight.w700,
                                       color: colors.success,
                                     ),
@@ -968,8 +1011,8 @@ class _MockTestScreenState extends ConsumerState<MockTestScreen> {
                                     const SizedBox(height: 6),
                                     Text(
                                       '${l10n.whyExplanationLabel}: ${review.explanationMy}',
-                                      style: TextStyle(
-                                        fontSize: 13,
+                                      style: AppTypeScale.footnote(
+                                        context,
                                         color: colors.textSecondary,
                                       ),
                                     ),
@@ -981,20 +1024,35 @@ class _MockTestScreenState extends ConsumerState<MockTestScreen> {
                                     const SizedBox(height: 6),
                                     Text(
                                       '${review.choiceRationales[review.userAnswer]}',
-                                      style: TextStyle(
-                                        fontSize: 12,
+                                      style: AppTypeScale.caption1(
+                                        context,
                                         fontWeight: FontWeight.w600,
                                         color: colors.streakOrange,
                                       ),
                                     ),
                                   ],
-                                  if (review.conceptId != null &&
+                                  if (!l10n.isBurmese)
+                                    ConceptCoachingButton(
+                                      question: review.question,
+                                      conceptId: review.conceptId,
+                                      sessionQuestionIds: {
+                                        ...session.questions.map((q) => q.id),
+                                        ..._conceptRetryIds,
+                                      },
+                                      onPractice: (retry) {
+                                        setState(
+                                          () => _conceptRetryIds.add(retry.id),
+                                        );
+                                        openConceptPractice(context, retry);
+                                      },
+                                    )
+                                  else if (review.conceptId != null &&
                                       review.conceptId!.isNotEmpty) ...[
                                     const SizedBox(height: 8),
                                     ActionChip(
                                       label: Text(
                                         l10n.studyConceptLabel,
-                                        style: const TextStyle(fontSize: 11),
+                                        style: AppTypeScale.caption1(context),
                                       ),
                                       onPressed: () => showMiniLessonSheet(
                                         context,
@@ -1064,6 +1122,7 @@ class _MockTestScreenState extends ConsumerState<MockTestScreen> {
     if (!_started) {
       final entitlement = ref.watch(entitlementProvider);
       final history = ref.watch(mockTestHistoryProvider);
+      final isDiagnostic = session.mode == 'diagnostic';
       final sectionCounts = <N5Section, int>{
         for (final s in N5Section.values) s: 0,
       };
@@ -1076,7 +1135,9 @@ class _MockTestScreenState extends ConsumerState<MockTestScreen> {
         body: Column(
           children: [
             IosHeader(
-              title: l10n.mockTestTitle,
+              title: isDiagnostic && !l10n.isBurmese
+                  ? 'Baseline diagnostic'
+                  : l10n.mockTestTitle,
               largeTitle: true,
               showBack: Navigator.of(context).canPop(),
             ),
@@ -1104,17 +1165,19 @@ class _MockTestScreenState extends ConsumerState<MockTestScreen> {
                           session.isRemote) ...[
                         const SizedBox(height: 10),
                         Text(
-                          l10n.firstMockFreeBadge,
+                          isDiagnostic && !l10n.isBurmese
+                              ? 'Your free baseline test shows where to focus first.'
+                              : l10n.firstMockFreeBadge,
                           textAlign: TextAlign.center,
-                          style: TextStyle(
-                            fontSize: 13,
+                          style: AppTypeScale.footnote(
+                            context,
                             fontWeight: FontWeight.w500,
                             color: colors.textSecondary,
                           ),
                         ),
                       ],
                       const SizedBox(height: 16),
-                      if (widget.initialSession == null) ...[
+                      if (widget.initialSession == null && !isDiagnostic) ...[
                         _buildModeControl(l10n),
                         const SizedBox(height: 12),
                       ],
@@ -1132,8 +1195,8 @@ class _MockTestScreenState extends ConsumerState<MockTestScreen> {
                                     Expanded(
                                       child: Text(
                                         _sectionLabel(section, l10n),
-                                        style: TextStyle(
-                                          fontSize: 13,
+                                        style: AppTypeScale.footnote(
+                                          context,
                                           fontWeight: FontWeight.w600,
                                           color: colors.textPrimary,
                                         ),
@@ -1142,9 +1205,9 @@ class _MockTestScreenState extends ConsumerState<MockTestScreen> {
                                     const SizedBox(width: 8),
                                     Text(
                                       '${sectionCounts[section] ?? 0}Q',
-                                      style: TextStyle(
-                                        fontSize: 13,
-                                        fontWeight: FontWeight.w800,
+                                      style: AppTypeScale.footnote(
+                                        context,
+                                        fontWeight: FontWeight.w700,
                                         color: colors.primary,
                                       ),
                                     ),
@@ -1157,16 +1220,16 @@ class _MockTestScreenState extends ConsumerState<MockTestScreen> {
                               children: [
                                 Text(
                                   '${session.questions.length} ${l10n.questionsLabel}',
-                                  style: const TextStyle(
-                                    fontWeight: FontWeight.w800,
-                                    fontSize: 16,
+                                  style: AppTypeScale.callout(
+                                    context,
+                                    fontWeight: FontWeight.w700,
                                   ),
                                 ),
                                 Text(
                                   _formatClock(session.durationSeconds),
-                                  style: TextStyle(
-                                    fontWeight: FontWeight.w800,
-                                    fontSize: 16,
+                                  style: AppTypeScale.callout(
+                                    context,
+                                    fontWeight: FontWeight.w700,
                                     color: colors.streakOrange,
                                   ),
                                 ),
@@ -1184,15 +1247,15 @@ class _MockTestScreenState extends ConsumerState<MockTestScreen> {
                               IosGroupedRow(
                                 title: Text(
                                   '${entry.predictedN5Score} / 180',
-                                  style: const TextStyle(
-                                    fontSize: 14,
+                                  style: AppTypeScale.subheadline(
+                                    context,
                                     fontWeight: FontWeight.w600,
                                   ),
                                 ),
                                 trailing: Text(
                                   '${entry.percent}%',
-                                  style: TextStyle(
-                                    fontSize: 14,
+                                  style: AppTypeScale.subheadline(
+                                    context,
                                     color: colors.textSecondary,
                                   ),
                                 ),
@@ -1203,7 +1266,11 @@ class _MockTestScreenState extends ConsumerState<MockTestScreen> {
                       const SizedBox(height: 20),
                       ElevatedButton(
                         onPressed: _startExam,
-                        child: Text(l10n.startMockTest),
+                        child: Text(
+                          isDiagnostic && !l10n.isBurmese
+                              ? 'Start diagnostic'
+                              : l10n.startMockTest,
+                        ),
                       ),
                     ],
                   ),
@@ -1216,6 +1283,10 @@ class _MockTestScreenState extends ConsumerState<MockTestScreen> {
     }
 
     final question = session.questions[_currentIndex];
+    final isReading = question.skill == SkillType.reading;
+    final textSizeFactor = isReading
+        ? ref.watch(readingTextSizeProvider).factor
+        : 1.0;
     final currentSection = N5Section.fromSkill(question.skill);
     final selectedIndexes = _wordSelections[question.id] ?? const [];
     final isFlagged = _flaggedIds.contains(question.id);
@@ -1282,12 +1353,13 @@ class _MockTestScreenState extends ConsumerState<MockTestScreen> {
                   ),
                   decoration: BoxDecoration(
                     color: colors.streakOrange.withValues(alpha: 0.14),
-                    borderRadius: BorderRadius.circular(10),
+                    borderRadius: BorderRadius.circular(AppRadius.pill),
                   ),
                   child: Text(
                     _formatClock(_remainingSeconds),
-                    style: TextStyle(
-                      fontWeight: FontWeight.w800,
+                    style: AppTypeScale.footnote(
+                      context,
+                      fontWeight: FontWeight.w700,
                       color: colors.streakOrange,
                     ),
                   ),
@@ -1300,6 +1372,7 @@ class _MockTestScreenState extends ConsumerState<MockTestScreen> {
               top: false,
               child: Column(
                 children: [
+                  if (isReading) const ReadingTextSizeControl(),
                   Expanded(
                     child: ExcludeFocus(
                       excluding: _submissionFrozen,
@@ -1312,30 +1385,30 @@ class _MockTestScreenState extends ConsumerState<MockTestScreen> {
                             children: [
                               Text(
                                 _sectionLabel(currentSection, l10n),
-                                style: TextStyle(
-                                  fontSize: 12,
+                                style: AppTypeScale.caption1(
+                                  context,
                                   fontWeight: FontWeight.w500,
                                   color: colors.textMuted,
                                 ),
                               ),
                               const SizedBox(height: 10),
                               SurfaceCard(
-                                padding: const EdgeInsets.all(18),
                                 child: Column(
                                   crossAxisAlignment: CrossAxisAlignment.start,
                                   children: [
                                     Text(
                                       question.promptJa,
-                                      style: const TextStyle(
-                                        fontSize: 20,
-                                        fontWeight: FontWeight.w800,
+                                      style: AppTypeScale.title2(
+                                        context,
+                                        scale: textSizeFactor,
                                       ),
                                     ),
-                                    const SizedBox(height: 6),
+                                    const SizedBox(height: AppSpacing.sm),
                                     Text(
                                       question.promptMy,
-                                      style: TextStyle(
-                                        fontSize: 15,
+                                      style: AppTypeScale.subheadline(
+                                        context,
+                                        scale: textSizeFactor,
                                         color: colors.textMuted,
                                       ),
                                     ),
@@ -1385,6 +1458,7 @@ class _MockTestScreenState extends ConsumerState<MockTestScreen> {
                               else
                                 OptionCardList(
                                   options: question.options,
+                                  textSizeFactor: textSizeFactor,
                                   selectedOption: _answers[question.id] ?? '',
                                   correctAnswer: '',
                                   hasChecked: false,
@@ -1510,8 +1584,8 @@ class _LegendDot extends StatelessWidget {
         const SizedBox(width: 4),
         Text(
           label,
-          style: TextStyle(
-            fontSize: 11,
+          style: AppTypeScale.caption1(
+            context,
             color: AppColors.of(context).textMuted,
           ),
         ),

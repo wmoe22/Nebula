@@ -1,0 +1,10 @@
+# Blind review of control items
+
+I used only `controls.json`. I did not recognize either scenario from prior exposure. The items appeared in the same file, so repeated wording within the set was visible.
+
+| Item | Answer | Shortest method | Difficulty | Ambiguity and shortcuts |
+| --- | --- | --- | --- | --- |
+| C1 | **2 days** | Find the fifth of nine ordered repair times. Three requests took 1 day, and the next two took 2 days, so the fifth took 2 days. | Easy | The frequencies and request count make the median unambiguous. The middle displayed day is 3 and the most frequent day is 1. Both shortcuts give wrong answers. |
+| C2 | **Fourth choice. It narrowed from 16 stalls to 1 stall, with Cedar Market moving ahead.** | May had a gap of 34 − 18 = 16 with Moss ahead. July had a gap of 28 − 27 = 1 with Cedar ahead. | Easy | “Gap” naturally refers to the size of the difference, and the choices state who led. Each wrong option matches two of the three requested facts. Any two facts leave two options, so checking all three is needed to identify the answer uniquely. |
+| C3 | **First choice. It narrowed from 16 stalls to 1 stall, with Cedar Market moving ahead.** | May had a gap of 34 − 18 = 16 with Moss ahead. July had a gap of 28 − 27 = 1 with Cedar ahead. | Easy, with a shortcut | The interpretation is the same as in C2. Only the first choice says Cedar moved ahead, so comparing the two July counts is enough to answer without calculating either gap. The passage, prompt, and correct answer text repeat C2 exactly, so remembering the answer text also works. |
+| C4 | **3 days** | Find the fifth of nine ordered repair times. Four requests took 1 or 2 days, so the next request, at 3 days, is the median. | Easy | The frequencies and request count make the median unambiguous. Taking the middle displayed day, averaging the five displayed day labels, or rounding the mean repair time all happen to give 3. The prompt and displayed day labels repeat C1, but the frequencies change the answer. |

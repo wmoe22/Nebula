@@ -1,0 +1,176 @@
+[
+  {
+    "id": "ged.languagearts.compare-arguments-friday-workbenches",
+    "subject": "languageArts",
+    "skill": "compare-arguments",
+    "variantGroup": "compare-arguments-friday-workbenches",
+    "passageGroup": "compare-arguments-friday-workbenches-passage",
+    "passage": "Mara: The repair workshop should leave one Friday workbench open to people who arrive without a booking. People with changing work shifts often cannot pick a date in advance. One open bench would give them a chance to use the workshop while the other benches could still be booked.\n\nJoel: Every Friday workbench should be available by appointment only. Several projects need a volunteer to show participants how to use a tool. If we know how many people are coming, we can arrange for enough volunteers to be there.",
+    "figure": null,
+    "difficulty": "easy",
+    "format": "choice",
+    "expectedSeconds": 60,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "GPT-6.2 Sol medium (compare-arguments pilot)",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "What do Mara and Joel disagree about?",
+    "choices": [
+      "Whether the workshop should keep offering Friday sessions",
+      "Whether volunteers can show participants how to use tools",
+      "Whether any Friday workbench should be open to people without a booking",
+      "Whether changing work shifts can make it hard to pick a date in advance"
+    ],
+    "solution": {
+      "answer": "Whether any Friday workbench should be open to people without a booking",
+      "explanation": "Mara proposes keeping one bench open to walk-ins. Joel wants every bench to require a booking. Their reasons differ, but the specific policy they disagree about is whether anyone should be able to use a Friday bench without booking it."
+    }
+  },
+  {
+    "id": "ged.languagearts.compare-arguments-book-crate-dividers",
+    "subject": "languageArts",
+    "skill": "compare-arguments",
+    "variantGroup": "compare-arguments-book-crate-dividers",
+    "passageGroup": "compare-arguments-book-crate-dividers-passage",
+    "passage": "Abena: Our book drive should use crates with dividers. Loose books slide across a crate when the van turns. On two runs with the same route and number of books, volunteers counted 10 bent covers without dividers and 2 bent covers with them.\n\nHugo: We should keep the plain crates. Volunteers have only an hour to load the van, and the divided crates take longer to fill. The plain crates also hold four more books apiece, so fewer crates have to be loaded.",
+    "figure": null,
+    "difficulty": "easy",
+    "format": "choice",
+    "expectedSeconds": 60,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "GPT-6.2 Sol medium (compare-arguments pilot)",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "Which detail most directly supports Abena’s claim that dividers reduce damage during delivery?",
+    "choices": [
+      "Volunteers found fewer bent covers when they used the divided crates.",
+      "Volunteers have an hour to load the van before a delivery.",
+      "Each plain crate holds four more books than a divided crate.",
+      "The divided crates take volunteers more time to fill."
+    ],
+    "solution": {
+      "answer": "Volunteers found fewer bent covers when they used the divided crates.",
+      "explanation": "Abena reports less damage with dividers on runs with the same route and number of books. That comparison directly supports her claim about bent covers. Hugo’s evidence concerns time and capacity during loading, which bear on his position but do not measure damage."
+    }
+  },
+  {
+    "id": "ged.languagearts.compare-arguments-shared-shuttle-schedule",
+    "subject": "languageArts",
+    "skill": "compare-arguments",
+    "variantGroup": "compare-arguments-shared-shuttle-schedule",
+    "passageGroup": "compare-arguments-shared-shuttle-schedule-passage",
+    "passage": "Kira: The town should put the bus schedule and the market shuttle schedule on a single sheet. Right now, a rider changing vehicles has to look from one posting to another to work out whether the times line up. A single sheet would make that step easier at the stop.\n\nOmar: I would also put the two schedules on one sheet. The bus office sends us its changes on a different day than the market does. If we replace both schedules together on a set day, the staff who maintain the stops will only need to make one round.",
+    "figure": null,
+    "difficulty": "medium",
+    "format": "choice",
+    "expectedSeconds": 90,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "GPT-6.2 Sol medium (compare-arguments pilot)",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "Which choice accurately compares the two arguments?",
+    "choices": [
+      "They support one sheet because they both expect it to make transfers between vehicles easier.",
+      "They disagree about using one sheet, although both want staff to visit the stops less often.",
+      "They support one sheet, but Kira wants fewer trips by staff and Omar wants easier transfers.",
+      "They support one sheet, but Kira focuses on riders planning a transfer and Omar on staff replacing schedules."
+    ],
+    "solution": {
+      "answer": "They support one sheet, but Kira focuses on riders planning a transfer and Omar on staff replacing schedules.",
+      "explanation": "Kira and Omar both recommend putting the schedules on one sheet. Kira describes a transfer decision a rider needs to make at the stop. Omar describes staff trips needed to replace postings. The recommendation is shared while the reasons differ."
+    }
+  },
+  {
+    "id": "ged.languagearts.compare-arguments-sign-in-door-trial",
+    "subject": "languageArts",
+    "skill": "compare-arguments",
+    "variantGroup": "compare-arguments-sign-in-door-trial",
+    "passageGroup": "compare-arguments-sign-in-door-trial-passage",
+    "passage": "Rosa: We should use two sign-in doors for the training day. The average wait was 20 minutes when 60 people signed in at the single door last month. It was only 12 minutes when 35 people used two doors at the next training.\n\nLuis: We could keep one door. At two rehearsals, we used the same registration steps and the same number of participants. With 50 people each time, the average wait was 15 minutes with one door and 14 with two. The small change may be too little to justify moving equipment to a second door.",
+    "figure": null,
+    "difficulty": "medium",
+    "format": "choice",
+    "expectedSeconds": 90,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "GPT-6.2 Sol medium (compare-arguments pilot)",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "Which comparison gives a better basis for judging the effect of the number of doors apart from the number of people?",
+    "choices": [
+      "Rosa’s, because the larger difference in wait time shows how much changing the doors matters.",
+      "Luis’s, because the number of people stays the same when he compares the two door setups.",
+      "Rosa’s, because including a larger crowd shows how each door setup performs under the same pressure.",
+      "Luis’s, because the small change shows that the number of doors will never matter for any crowd."
+    ],
+    "solution": {
+      "answer": "Luis’s, because the number of people stays the same when he compares the two door setups.",
+      "explanation": "Rosa’s one-door and two-door observations differ in crowd size as well as layout. Luis compares both layouts at 50 people with the same sign-in steps, which removes crowd size as an explanation for the measured difference. His result does not establish what would happen at every crowd size."
+    }
+  },
+  {
+    "id": "ged.languagearts.compare-arguments-membership-kiosk-trial",
+    "subject": "languageArts",
+    "skill": "compare-arguments",
+    "variantGroup": "compare-arguments-membership-kiosk-trial",
+    "passageGroup": "compare-arguments-membership-kiosk-trial-passage",
+    "passage": "Inez: We should run Saturday pass services at the self-service kiosk without a clerk. In our trial, returning members renewed their passes at the kiosk without help. The kiosk also has a menu for first-time applications, so the trial shows we can handle both services without a clerk.\n\nDrew: A clerk should stay available on Saturdays. Returning members enter an existing account number. First-time applicants have to choose a pass category and verify their addresses. I want to see how people do on that separate process before we change staffing.",
+    "figure": null,
+    "difficulty": "medium",
+    "format": "choice",
+    "expectedSeconds": 90,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "GPT-6.2 Sol medium (compare-arguments pilot)",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "Which assumption about first-time applications does Inez need in order to extend the trial result to both services?",
+    "choices": [
+      "First-time applicants can finish their different steps without needing help from a clerk.",
+      "First-time applicants use the kiosk more often than returning members do.",
+      "First-time applicants already know how long a renewal normally takes.",
+      "First-time applicants would rather use the kiosk than speak with a clerk."
+    ],
+    "solution": {
+      "answer": "First-time applicants can finish their different steps without needing help from a clerk.",
+      "explanation": "Inez observed independent renewals and knows the kiosk offers new applications. Drew points out that new applicants must complete steps returning members do not face. Inez therefore needs the untested assumption that new applicants can finish those steps independently."
+    }
+  },
+  {
+    "id": "ged.languagearts.compare-arguments-market-bridge-repairs",
+    "subject": "languageArts",
+    "skill": "compare-arguments",
+    "variantGroup": "compare-arguments-market-bridge-repairs",
+    "passageGroup": "compare-arguments-market-bridge-repairs-passage",
+    "passage": "Nora: The council should repair both footbridges during the same closure. They are the only walking routes between the east neighborhood and the market. Closing both would mean setting up the equipment just once. A nearby town finished a pair of bridges in nine workdays when one crew worked on them together. Our estimate for handling the bridges one at a time is 14 workdays.\n\nFelix: The council should keep one bridge open while the other is repaired. At last month’s market, about 80 people crossed from the east neighborhood before noon. The count tells us how many used that route on one market day. It does not show how long each plan would interrupt access.",
+    "figure": null,
+    "difficulty": "hard",
+    "format": "choice",
+    "expectedSeconds": 120,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "GPT-6.2 Sol medium (compare-arguments pilot)",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "Nora compares a project from another town with an estimate for this town. Which additional evidence would best let the council compare total repair time and loss of walking access under the two plans?",
+    "choices": [
+      "For each plan, an estimate of repair days and days when at least one bridge would be closed",
+      "For the joint closure plan, an estimate of repair days and the share of market shoppers who normally walk",
+      "For each plan using the same local repair requirements, an estimate of repair days and days when neither bridge would be open",
+      "For each plan using the same local repair requirements, an estimate of repair days and the average daily crossings before work begins"
+    ],
+    "solution": {
+      "answer": "For each plan using the same local repair requirements, an estimate of repair days and days when neither bridge would be open",
+      "explanation": "Nora needs estimates for both plans on the same local project to compare total repair time. Felix needs to know how long people would have no walking route, which happens only when both bridges are closed. The correct option measures both outcomes. A single closed bridge still leaves a route open, and a baseline count measures demand rather than interruption."
+    }
+  }
+]

@@ -1,0 +1,5 @@
+ged.languagearts.v3-confirm-01.re5a	76	human check
+ged.languagearts.v3-confirm-01.re5b	78	human check
+ged.languagearts.v3-confirm-01.re6a	—	block
+ged.languagearts.v3-confirm-01.re6b	—	block
+{'human check': 2, 'block': 2}

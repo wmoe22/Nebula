@@ -1,6 +1,7 @@
 import 'dart:convert';
 import 'dart:math';
 
+import 'package:drift/drift.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:http/http.dart' as http;
 import 'package:shared_preferences/shared_preferences.dart';
@@ -25,7 +26,7 @@ class SyncService {
     this.enabledOverride,
     this.accountId,
   }) : _http = httpClient ?? http.Client(),
-       _tokenProvider = tokenProvider ?? _defaultAccessToken;
+       _tokenProvider = tokenProvider ?? (() => _accessTokenFor(accountId));
 
   final AppDatabase db;
   final http.Client _http;
@@ -36,8 +37,81 @@ class SyncService {
   final bool? enabledOverride;
   final String? accountId;
 
-  static Future<String?> _defaultAccessToken() async {
-    return Supabase.instance.client.auth.currentSession?.accessToken;
+  static Future<String?> _accessTokenFor(String? accountId) async {
+    final session = Supabase.instance.client.auth.currentSession;
+    return session?.user.id == accountId ? session?.accessToken : null;
+  }
+
+  Future<({String? examDate, int? dailyGoal})?> restoreIfAuthenticated() async {
+    if (!(enabledOverride ?? AppConfig.hasSupabase) || accountId == null) {
+      return null;
+    }
+
+    try {
+      final token = await _tokenProvider();
+      if (token == null) return null;
+      final response = await _http
+          .get(
+            Uri.parse('${AppConfig.apiBaseUrl}/progress/restore'),
+            headers: {'Authorization': 'Bearer $token'},
+          )
+          .timeout(const Duration(seconds: 6));
+      if (response.statusCode != 200) return null;
+
+      final data = jsonDecode(response.body) as Map<String, dynamic>;
+      final examDate = data['exam_date'] as String?;
+      final dailyGoal = data['daily_goal'] as int?;
+      final lessons = (data['lesson_results'] as List)
+          .map(
+            (row) => LocalLessonResultsCompanion.insert(
+              id: row['id'] as String,
+              lessonId: row['lesson_id'] as String,
+              xp: row['xp'] as int,
+              accuracy: (row['accuracy'] as num).toDouble(),
+              completedAt: DateTime.parse(
+                row['completed_at'] as String,
+              ).toUtc(),
+            ),
+          )
+          .toList();
+      final attempts = (data['question_attempts'] as List)
+          .map(
+            (row) => LocalQuestionAttemptsCompanion.insert(
+              id: row['id'] as String,
+              questionId: row['question_id'] as String,
+              skill: row['skill'] as String,
+              correct: row['correct'] as bool,
+              attemptedAt: DateTime.parse(
+                row['attempted_at'] as String,
+              ).toUtc(),
+              nextReviewAt: Value(
+                row['next_review_at'] == null
+                    ? null
+                    : DateTime.parse(row['next_review_at'] as String).toUtc(),
+              ),
+              reviewStage: Value(row['review_stage'] as int),
+              synced: const Value(true),
+            ),
+          )
+          .toList();
+      final days = (data['daily_activity'] as List)
+          .map(
+            (row) => LocalDailyActivityData(
+              activityDate: row['activity_date'] as String,
+              xp: row['xp'] as int,
+              minutes: row['minutes'] as int,
+            ),
+          )
+          .toList();
+      await db.mergeRestoredProgress(
+        lessons: lessons,
+        attempts: attempts,
+        days: days,
+      );
+      return (examDate: examDate, dailyGoal: dailyGoal);
+    } catch (_) {
+      return null;
+    }
   }
 
   Future<bool> syncIfAuthenticated() {
@@ -60,7 +134,11 @@ class SyncService {
       );
 
       final lessons = (await db.getAllLessonResults())
-          .where((lesson) => _uuid.hasMatch(lesson.lessonId))
+          .where(
+            (lesson) =>
+                !lesson.id.startsWith('server:') &&
+                _uuid.hasMatch(lesson.lessonId),
+          )
           .toList();
       final attempts = await db.getUnsyncedQuestionAttempts();
       final days = await db.getAllDailyActivity();

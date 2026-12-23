@@ -1,0 +1,9 @@
+---
+description: Apply the Nebula brand guidelines to mobile and web UI changes
+globs: "mobile/lib/**/*.dart,web/app/**/*,web/components/**/*"
+alwaysApply: false
+---
+
+# Nebula brand
+
+Follow [the repository brand guidelines](../../docs/BRAND_GUIDELINES.md). Use `AppColors.of(context)` and `AppTypeScale` in Flutter. Use the shared `--brand-*` and font variables on the web. Run `python3 scripts/check_brand.py` from the repository root.

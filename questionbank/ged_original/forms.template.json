@@ -1,0 +1,8 @@
+{
+  "forms": [
+    {"id": "math-a", "subject": "math", "sections": [[], []]},
+    {"id": "rla-a", "subject": "languageArts", "sections": [[], [], []]},
+    {"id": "social-a", "subject": "socialStudies", "sections": [[]]},
+    {"id": "science-a", "subject": "science", "sections": [[]]}
+  ]
+}

@@ -1,0 +1,3 @@
+label,answer,confidence,reason
+Q1,B,lean,"Record 1 combines wards, so it cannot give the North Ward share. If Record 2 samples North Ward households for the flood nights, B matches the place, dates, and outcome. A remains possible if the circular asks about later nights. D's April 16 status addresses a different outcome, and Record 1 directly rules out C."
+Q2,C,guess,"The ferry office report plausibly covers both terminals, and C would match the requested coverage and actual departures. A remains equally viable if the report counts requested times. B depends on an unshown change date and counts bookings. D adds daily detail that the overall weekly share does not require."

@@ -1,0 +1,18 @@
+[
+  {
+    "slot": "GF5",
+    "format": "choice",
+    "passage": null,
+    "prompt": "At the instant timing begins, two carts start rolling toward the same beacon. Their distances from the beacon, in meters, are A = 18 − 1.5t and B = 15 − 1.2t, where t is seconds since the carts started. Which statement correctly compares the carts’ starting distances and rates of approach?",
+    "choices": [
+      "Cart A started 3 meters farther away and approaches 0.3 meter per second faster.",
+      "Cart A started 3 meters farther away and approaches 0.3 meter per second slower.",
+      "Cart A started 3 meters closer and approaches 0.3 meter per second faster.",
+      "Cart A started 0.3 meter farther away and approaches 3 meters per second faster."
+    ],
+    "tools": {
+      "calculator": "basic",
+      "formulaSheet": false
+    }
+  }
+]

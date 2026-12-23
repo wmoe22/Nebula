@@ -1,0 +1,3 @@
+label,answer,confidence,reason
+Q1,D,lean,"Record 2 measures requested times, so it cannot establish the share of actual departures. D fits if Record 1 logs departures under the new timetable, which its heading leaves unverified. B remains plausible if Record 1 covers the old timetable, though the bookings still cannot answer the question directly. C's daily breakdown would matter only if it included actual departure counts."
+Q2,A,lean,"Record 2's random North Ward sample and complete response directly support an estimate for households away at least one flood night. A's claim that Record 1 combines wards is unverified. C remains plausible if Record 1 gives North Ward totals for distinct households away at least one night and a household denominator."

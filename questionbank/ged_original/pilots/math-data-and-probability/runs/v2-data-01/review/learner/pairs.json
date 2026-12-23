@@ -1,0 +1,116 @@
+{
+  "1A": {
+    "prompt": "The chart shows book donations by drop-off location during one morning. How many books were donated at the East location?",
+    "format": "choice",
+    "choices": [
+      "15 books",
+      "20 books",
+      "25 books",
+      "30 books"
+    ],
+    "figure": {
+      "file": "1A.png",
+      "description": "The horizontal groups are North, East, and West. The vertical axis counts books donated from 0 to 30 in steps of 5. North has 15 books, East has 25 books, and West has 20 books."
+    }
+  },
+  "1B": {
+    "prompt": "How many seed packets did the Birch station collect on Saturday?",
+    "format": "choice",
+    "choices": [
+      "8 seed packets",
+      "16 seed packets",
+      "28 seed packets",
+      "32 seed packets"
+    ],
+    "figure": {
+      "file": "1B.png",
+      "description": "Bar chart titled Garden seed exchange. The horizontal scale is seed packets collected, from 0 to 32 in steps of 4. Each station has a Saturday and a Sunday bar. Saturday and Sunday counts, respectively: Alder 28 and 16, Birch 8 and 32, Cedar 24 and 28, Maple 20 and 28."
+    }
+  },
+  "2A": {
+    "prompt": "The table shows how many items each visitor brought to a repair café. What is the median number of items brought per visitor? Enter a number.",
+    "format": "short",
+    "figure": {
+      "file": "2A.png",
+      "description": "Table with columns Items brought and Number of visitors. One visitor brought 1 item, 2 visitors brought 2 items, 4 visitors brought 3 items, 5 visitors brought 4 items, and 6 visitors brought 5 items."
+    }
+  },
+  "2B": {
+    "prompt": "The table shows repair times for nine maintenance requests. What is the median repair time? Enter the exact number of days.",
+    "passage": "1 day: 2 requests\n2 days: 2 requests\n3 days: 1 request\n4 days: 3 requests\n5 days: 1 request",
+    "format": "short"
+  },
+  "3A": {
+    "prompt": "A makerspace runs wood and metal workshops. Use both workshops to compare the combined number of sign-ups in April and May. How did the total change from April to May?",
+    "passage": "April wood: 13 sign-ups\nApril metal: 18 sign-ups\nMay wood: 17 sign-ups\nMay metal: 15 sign-ups",
+    "format": "choice",
+    "choices": [
+      "It increased by 4 sign-ups.",
+      "It decreased by 1 sign-up.",
+      "It increased by 7 sign-ups.",
+      "It increased by 1 sign-up."
+    ]
+  },
+  "3B": {
+    "prompt": "Which statement correctly compares the seed-packet counts from Saturday to Sunday?",
+    "format": "choice",
+    "choices": [
+      "Alder collected 12 more packets on Sunday than on Saturday.",
+      "Birch collected 32 more packets on Sunday than on Saturday.",
+      "Cedar and Maple increased their counts by the same amount.",
+      "Maple's count increased by 4 more packets than Cedar's count did."
+    ],
+    "figure": {
+      "file": "3B.png",
+      "description": "Bar chart titled Garden seed exchange. The horizontal scale is seed packets collected, from 0 to 32 in steps of 4. Each station has a Saturday and a Sunday bar. Saturday and Sunday counts, respectively: Alder 28 and 16, Birch 8 and 32, Cedar 24 and 28, Maple 20 and 28."
+    }
+  },
+  "4A": {
+    "prompt": "Box A holds 18 tiles, including 8 striped tiles. Box B holds 27 tiles, including 11 striped tiles. All other tiles are plain. A worker removes 2 striped tiles and 1 plain tile from Box A, and 3 striped tiles and 4 plain tiles from Box B. Then one tile is drawn from each box. Each remaining tile in its box is equally likely to be drawn. Which statement compares the probabilities of drawing a striped tile?",
+    "format": "choice",
+    "choices": [
+      "Drawing a striped tile is more likely from Box A.",
+      "Drawing a striped tile is more likely from Box B.",
+      "The probability of drawing a striped tile is 60% for each box.",
+      "The probability of drawing a striped tile is 40% for each box."
+    ]
+  },
+  "4B": {
+    "prompt": "At a fair, a player chooses one jar and draws one ticket at random. Jar A holds 9 winning tickets among 24 tickets. Jar B holds 14 winning tickets among 40 tickets. The player wants the higher chance of a win. Which jar should the player choose, and by how many percentage points is its winning chance higher?",
+    "format": "choice",
+    "choices": [
+      "Jar B by 5.0 percentage points",
+      "Jar A by 2.5 percentage points",
+      "Jar B by 2.5 percentage points",
+      "Jar A by 5.0 percentage points"
+    ]
+  },
+  "5A": {
+    "prompt": "Over five shifts at a library return desk, a volunteer counts 26, 18, 31, 24, and 28 returned books. What is the range of the five counts, in books? Enter a number.",
+    "format": "short"
+  },
+  "5B": {
+    "prompt": "Four envelopes weigh 16, 12, 19, and 14 grams. What is the range of the four weights? Enter the number of grams.",
+    "format": "short"
+  },
+  "6A": {
+    "prompt": "A bag holds 5 white tokens, 4 orange tokens, and 3 purple tokens. One token is drawn at random, and each token is equally likely to be drawn. What is the probability that it is orange or purple?",
+    "format": "choice",
+    "choices": [
+      "7/12",
+      "5/12",
+      "1/3",
+      "2/3"
+    ]
+  },
+  "6B": {
+    "prompt": "A craft market puts 12 tokens numbered 1 through 12 in a bag, with one token per number. One token is drawn at random, and every token is equally likely to be drawn. What is the probability that its number is a multiple of 3 or a multiple of 4?",
+    "format": "choice",
+    "choices": [
+      "1/12",
+      "4/12",
+      "6/12",
+      "7/12"
+    ]
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "Item 1": {
+    "prompt": "What is the price per ink stamp pad in the School pack before the delivery fee? Give the price to the nearest cent.",
+    "passage": "| Pack | Pads | Price before delivery | Delivery fee |\n| --- | ---: | ---: | ---: |\n| School | 6 | $18.00 | $6.00 |\n| Office | 8 | $20.00 | $4.00 |",
+    "choices": [
+      "$4.00 per pad",
+      "$1.00 per pad",
+      "$2.50 per pad",
+      "$3.00 per pad"
+    ],
+    "format": "choice"
+  },
+  "Item 2": {
+    "prompt": "A trail crew records the distance it resurfaced and the time it worked on each section.\n\nSection | Meters | Hours\nCreek | 120 | 8\nRidge | 108 | 6\nGrove | 99 | 9\n\nOn the Ridge section, how many meters did the crew resurface per hour?",
+    "passage": null,
+    "choices": [
+      "13.5 meters per hour",
+      "15.0 meters per hour",
+      "14.2 meters per hour",
+      "18.0 meters per hour"
+    ],
+    "format": "choice"
+  },
+  "Item 3": {
+    "prompt": "The graph shows the total charge for storing freight in a locker. The charge changes at a constant rate. Use two marked observations to determine how the total charge changes with each additional day of storage.",
+    "passage": null,
+    "choices": [
+      "The total charge increases by $6 each day.",
+      "The total charge decreases by $5 each day.",
+      "The total charge increases by $4 each day.",
+      "The total charge increases by $5 each day."
+    ],
+    "format": "choice",
+    "figure": "item-3.png",
+    "description": "Line graph titled Freight Locker Charges. Storage time in days is labeled from 0 to 12 in steps of 2. Total charge in dollars is labeled from 0 to 70 in steps of 10. The plotted segment connects observations at 2 days and $20, 4 days and $30, and 10 days and $60."
+  },
+  "Item 4": {
+    "prompt": "Plotter A uses 4 milliliters of ink for every 5 copies of a map. Plotter B uses 0.95 milliliters for one copy of the same map. Which plotter uses less ink per copy, and what is its rate in milliliters per copy? Round to the nearest hundredth if needed.",
+    "passage": null,
+    "choices": [
+      "Plotter B, 0.95 milliliters per copy",
+      "Plotter A, 0.15 milliliters per copy",
+      "Plotter A, 0.80 milliliters per copy",
+      "Plotter B, 1.05 milliliters per copy"
+    ],
+    "format": "choice"
+  },
+  "Item 5": {
+    "prompt": "A warehouse hoist lifts identical crates together on a platform. The cargo margin is how many more kilograms the hoist can carry before reaching its load limit. The graph shows the margin for three loads. How does the cargo margin change for each additional crate?",
+    "passage": null,
+    "choices": [
+      "It decreases by 1.5 kilograms per crate.",
+      "It decreases by 1.0 kilogram per crate.",
+      "It increases by 1.5 kilograms per crate.",
+      "It decreases by 12.0 kilograms per crate."
+    ],
+    "format": "choice",
+    "figure": "item-5.png",
+    "description": "The horizontal axis is Number of crates, labeled 0, 4, 8, 12, 16, 20, and 24. The vertical axis is Cargo margin (kilograms), labeled from 0 to 60 by sixes. The three marked points show these observations: 4 crates and 54 kilograms, 12 crates and 42 kilograms, and 24 crates and 24 kilograms."
+  },
+  "Item 6": {
+    "prompt": "A candle maker pours 150 grams of wax in 5 minutes. On average, how many grams of wax does the candle maker pour per minute?",
+    "passage": null,
+    "choices": [
+      "30 grams per minute",
+      "25 grams per minute",
+      "145 grams per minute",
+      "750 grams per minute"
+    ],
+    "format": "choice"
+  }
+}

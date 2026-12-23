@@ -1,0 +1,7 @@
+# Follow-up checks
+
+The original matched subset had six draft-right pairs with stronger verdicts and two draft-left pairs with weaker verdicts. All six stronger verdicts had drafts on the right. Both weaker drafts on the left had at least one dimension in their favor as well. A weaker draft under this rule does not imply that its counterpart dominates on every dimension. The original randomization balanced all slots before exclusions. This pattern could reflect chance, presentation order or reviewer preference. Keep that primary record intact.
+
+A second reviewer already solving the full packets independently will rate the same 24 pairs presented in reversed order after locking the solutions. Hide the first judgments, previous mapping and reason for reversing. Require independent matching before revealing neutral keys. Report the original result and the intersection of independently matched pairs separately. A directional conclusion is stable here only when both reviewers agree on it. Reversal changes both reviewer and order so it cannot isolate a position effect.
+
+For a separate coverage check, use four new drafts commissioned from an [abstract brief](../../../../questionbank/ged_original/pilots/verification/reference-calibration-01/brief.md) aligned to DP4, DP6, SA1 and SA4 references. These are new tasks calibrated to available references. They do not replace the original drafts, verify the hard V2 targets or constitute a second formal round. Keep all four and apply the same match and four-dimension rules.

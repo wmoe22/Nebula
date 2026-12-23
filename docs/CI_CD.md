@@ -64,7 +64,7 @@ Secrets: `SUPABASE_ACCESS_TOKEN` (supabase.com/dashboard/account/tokens),
 `SUPABASE_DB_PASSWORD`, `SUPABASE_PROJECT_REF` (project ref from URL).
 
 > Migration `0010` (entitlement hardening) must be applied before any
-> client connects to a DB that has `0008` — see `CODE_REVIEW.md` S-H2.
+> client connects to a DB that has `0008` — see the [archived code review](../archive/jlpt/CODE_REVIEW.md) S-H2.
 > `supabase db push` applies pending migrations in order.
 
 ### Mobile releases (`mobile-release`, `ios-build` jobs — tags only)

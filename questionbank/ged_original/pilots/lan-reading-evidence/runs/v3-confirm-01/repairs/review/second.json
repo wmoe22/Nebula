@@ -1,0 +1,26 @@
+[
+  {
+    "label": "Q002",
+    "prompt": "What approach to revising directions do Eddie’s edits in both scenes suggest?",
+    "format": "choice",
+    "passage": "Months later, Eddie checked the directions for volunteers covering a broadcast at the school. The district map sent them left at a fork in the path. The station’s old directions sent them right. Sal, a volunteer, walked both branches with Eddie and found the right branch led to a locked gate. The left branch led to the door with the brass school plaque. Sal suggested naming the plaque. Eddie pointed out that from the fork they could already see the basketball hoops up the left path. He wrote the hoops into the directions and crossed out the line about the plaque.",
+    "choices": [
+      "He uses walk-throughs to find trouble spots and adds cues that help people confirm they have arrived.",
+      "He compares written directions to find trouble spots and adds cues that help people confirm they have arrived.",
+      "He uses walk-throughs to find trouble spots and adds cues that help people catch a wrong turn early.",
+      "He compares written directions to find trouble spots and adds cues that help people catch a wrong turn early."
+    ]
+  },
+  {
+    "label": "Q001",
+    "prompt": "What do the two scenes suggest about how Mina guides people at the repair café?",
+    "format": "choice",
+    "passage": "The next Saturday a neighbor showed Mina a clock. He said the hands got caught around twelve, then turned the knob slowly until Mina saw them catch. He reached for a screwdriver. Mina held a dark card behind the brass hands so he could see the gap between them. Standing the clock up, he turned the knob and saw the hands touch. With the clock lying flat, he watched them clear each other. He reached for the screwdriver again. Mina asked what the change in position had shown him about why the hands caught.",
+    "choices": [
+      "She starts with the fault she notices and helps the owner practice fixing it.",
+      "She starts with the fault the owner reports and helps the owner work out its cause.",
+      "She starts with the fault the owner reports and helps the owner practice fixing it.",
+      "She starts with the fault she notices and helps the owner work out its cause."
+    ]
+  }
+]

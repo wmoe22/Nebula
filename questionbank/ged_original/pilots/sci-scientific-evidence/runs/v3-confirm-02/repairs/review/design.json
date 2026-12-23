@@ -1,0 +1,24 @@
+[
+  {
+    "label": "Q002",
+    "prompt": "[Study description withheld]\n\nSet 1 · First pair\nPainted room: 29°C before, 25°C after.\nReference room: 29°C before, 22°C after.\n\nSet 2 · Second pair\nPainted room: 29°C before, 26°C after.\nReference room: 33°C before, 32°C after.\n\nGive the two pairs equal weight. How did the rooms compare in average cooling, and what other change could account for some of the gap?",
+    "format": "choice",
+    "choices": [
+      "The painted rooms cooled 0.5°C less. A change in class schedules could explain some of the gap.",
+      "The painted rooms cooled 1°C less. A change in shade settings could explain some of the gap.",
+      "The painted rooms cooled 0.5°C less. A change in shade settings could explain some of the gap.",
+      "The painted rooms cooled 1°C less. A change in class schedules could explain some of the gap."
+    ]
+  },
+  {
+    "label": "Q001",
+    "prompt": "[Study description withheld]\n\nSet 1 · Daily watering\nNew setup: 18 of 20 trays met the goal.\nUsual setup: 7 of 10 trays met the goal.\n\nSet 2 · Watering every other day\nNew setup: 3 of 10 trays met the goal.\nUsual setup: 8 of 20 trays met the goal.\n\nGive the two watering schedules equal weight. How do the success rates compare, and what besides the seed mix could account for some of the difference?",
+    "format": "choice",
+    "choices": [
+      "The new setup led by 2.5 percentage points. A difference in growing surface could explain some of the gap.",
+      "The new setup led by 5 percentage points. A difference in growing surface could explain some of the gap.",
+      "The new setup led by 2.5 percentage points. A difference in fertilizer could explain some of the gap.",
+      "The new setup led by 5 percentage points. A difference in fertilizer could explain some of the gap."
+    ]
+  }
+]

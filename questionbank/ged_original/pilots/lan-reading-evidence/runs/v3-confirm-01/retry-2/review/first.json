@@ -1,0 +1,14 @@
+[
+  {
+    "label": "Q001",
+    "prompt": "What do the two scenes suggest about how Mina guides people at the repair café?",
+    "format": "choice",
+    "passage": "At the repair café a visitor brought Mina a desk fan. He said the speed dial would stick halfway around. While he was talking, Mina set the fan on the bench. It rocked when she pressed on the base. She left the dial alone, put a strip of tape beside the foot that lifted, and set out a flashlight and a screwdriver. Someone called her to the next bench. She told the visitor to begin with the spot she had marked when he had room to work.",
+    "choices": [
+      "She starts with the fault the owner reports and helps the owner work out its cause.",
+      "She starts with the fault she notices and helps the owner practice fixing it.",
+      "She starts with the fault the owner reports and helps the owner practice fixing it.",
+      "She starts with the fault she notices and helps the owner work out its cause."
+    ]
+  }
+]

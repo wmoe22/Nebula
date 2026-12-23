@@ -1,0 +1,31 @@
+[
+  {
+    "id": "ged.science.v3-confirm-01.se5b",
+    "subject": "science",
+    "skill": "scientific-evidence",
+    "variantGroup": "conveyor-guide-arrivals",
+    "passageGroup": null,
+    "passage": null,
+    "figure": null,
+    "difficulty": "medium",
+    "format": "choice",
+    "expectedSeconds": 90,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "Codex",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "Fictional study: In two timed conveyor runs, the crew fed 40 boxes onto the belt at the same rate. Only a side guide was added for the second run. The end counter recorded 28 hits without the guide and 35 with it. A worker claimed that fewer boxes fell off before reaching the counter, raising the count. Another worker suggested that the guide made some boxes trigger the counter twice.\n\nVideo showed that every box that reached the counter was counted exactly once in both runs. Falls before the counter dropped from 8 to 3. Some boxes were still on the belt when time ran out.\n\nWhich statement correctly compares the changes in the hit, arrival, and fall totals between the two runs?",
+    "choices": [
+      "Hits and arrivals rose by the same amount. Falls dropped by less than arrivals rose.",
+      "Hits and arrivals rose by the same amount. Falls dropped by as much as arrivals rose.",
+      "Hits rose by more than arrivals because of repeat counts. Falls dropped by as much as arrivals rose.",
+      "Hits rose by more than arrivals because of repeat counts. Falls dropped by less than arrivals rose."
+    ],
+    "solution": {
+      "answer": "Hits and arrivals rose by the same amount. Falls dropped by less than arrivals rose.",
+      "explanation": "The video shows one hit per arrival in both runs, so hits and arrivals each rose by seven (35 − 28). The fall total dropped by five (8 − 3). It is tempting to credit the entire increase to fewer falls once repeat counts are ruled out, but five is less than seven. Of the 40 boxes fed in each run, four were still on the belt at the end of the first run (40 − 28 − 8) and two at the end of the second (40 − 35 − 3). The five fewer falls and the two fewer boxes still on the belt balance the seven extra arrivals in the run totals. Check what the counter measures, then compare the sizes of the changes."
+    }
+  }
+]

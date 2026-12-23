@@ -1,0 +1,13 @@
+{
+  "reviewer": "Root Codex coordinator, separate from the author",
+  "scope": "Revised learner packet only.",
+  "locked_at_utc": "2026-12-11T08:58:59+00:00",
+  "solves": [
+    {
+      "slot": "CE4",
+      "response": "The city parks department, because the repair plan puts the public entrance in an active work zone.",
+      "difficulty": "medium",
+      "calculation": "The active entrance work zone satisfies the city trigger. A field test and an ongoing laboratory investigation make the county role relevant, but neither satisfies the county rule of confirmed contamination. Site staff implement the closure, and only the city authority currently has its trigger met."
+    }
+  ]
+}

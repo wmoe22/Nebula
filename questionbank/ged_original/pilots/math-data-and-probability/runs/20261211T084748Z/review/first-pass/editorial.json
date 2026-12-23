@@ -1,0 +1,45 @@
+{
+  "reviewer": "Pilot B independent reviewer",
+  "model": "GPT-6.2 Sol medium",
+  "started_at": "2026-12-11T08:50:45Z",
+  "completed_at": "2026-12-11T08:51:41Z",
+  "reviewed_at": "2026-12-11T08:51:41Z",
+  "verdicts": [
+    {
+      "slot": "DP1",
+      "verdict": "pass",
+      "critical": false,
+      "reason": "Chart scale, value, unit, categories and text alternative agree."
+    },
+    {
+      "slot": "DP2",
+      "verdict": "pass",
+      "critical": false,
+      "reason": "Exact range is 7 grams and runtime equivalents and wrong input behave correctly."
+    },
+    {
+      "slot": "DP3",
+      "verdict": "pass",
+      "critical": false,
+      "reason": "Both workshops are necessary whether comparing combined totals or net workshop changes."
+    },
+    {
+      "slot": "DP4",
+      "verdict": "repair",
+      "critical": false,
+      "reason": "Ignoring all frequencies gives the same median as the correct method, so the current response fails to distinguish the intended reasoning."
+    },
+    {
+      "slot": "DP5",
+      "verdict": "pass",
+      "critical": false,
+      "reason": "Uniform sample space, disjoint outcomes and several specific wrong event selections make a unique probability choice."
+    },
+    {
+      "slot": "DP6",
+      "verdict": "repair",
+      "critical": false,
+      "reason": "The denominators are supplied directly, yielding a medium calculation. The 5-point margin in the same-direction distractor lacks a strong rationale."
+    }
+  ]
+}

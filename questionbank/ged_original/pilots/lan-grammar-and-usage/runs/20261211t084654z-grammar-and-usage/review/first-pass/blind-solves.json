@@ -1,0 +1,56 @@
+{
+  "reviewer": "Codex GPT-6.2 Sol independent reviewer (grammar-and-usage)",
+  "model": "GPT-6.2 Sol",
+  "settings": {
+    "modelSelection": "explicit dispatch override",
+    "reasoningEffort": "medium",
+    "reviewInputs": "Learner packet only"
+  },
+  "startedUtc": "2026-12-11T08:50:49Z",
+  "endedUtc": "2026-12-11T08:51:07Z",
+  "cost": null,
+  "solves": [
+    {
+      "slot": "GU1",
+      "response": "check",
+      "choice": "C",
+      "difficulty": "easy",
+      "calculation": "The subject technicians is plural. The simple-present finite form is check."
+    },
+    {
+      "slot": "GU2",
+      "response": "?",
+      "choice": "A",
+      "difficulty": "easy",
+      "calculation": "The word order Can we introduces a direct question, which ends with a question mark."
+    },
+    {
+      "slot": "GU3",
+      "response": "would send",
+      "choice": "D",
+      "difficulty": "medium",
+      "calculation": "The supervisor’s promised action was still in the future at the time he made the promise. In a report using the past reporting verb said, would send expresses that future-in-the-past relationship."
+    },
+    {
+      "slot": "GU4",
+      "response": "respectively",
+      "choice": "B",
+      "difficulty": "medium",
+      "calculation": "Respectively pairs two ordered lists. Radio is first and goes with AA, while wall clock is second and goes with AAA. The other choices express timing, substitution, or interchangeability."
+    },
+    {
+      "slot": "GU5",
+      "response": "The supply truck was delayed. The crew sorted the tools already on site.",
+      "choice": "C",
+      "difficulty": "medium",
+      "calculation": "The two clauses are independent. A period gives each a complete sentence and preserves the two events. Because introduces an unsupported cause, removing punctuation leaves a fused sentence, and although leaves the result dependent."
+    },
+    {
+      "slot": "GU6",
+      "response": "After the driver unloaded the crates, Faisal counted them. Lea checked his total against the delivery log before she asked the driver to sign.",
+      "choice": "B",
+      "difficulty": "hard",
+      "calculation": "The time clause assigns unloading to the driver and places it before Faisal’s count. Lea’s check then precedes her request for a signature. The other versions either have Faisal unload, make counting simultaneous, or reverse the final two actions."
+    }
+  ]
+}

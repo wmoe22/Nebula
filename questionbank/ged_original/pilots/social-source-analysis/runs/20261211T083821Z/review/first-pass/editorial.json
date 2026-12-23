@@ -1,0 +1,45 @@
+{
+  "reviewer": "Pilot B independent reviewer",
+  "model": "GPT-6.2 Sol medium",
+  "started_at": "2026-12-11T08:43:53Z",
+  "completed_at": "2026-12-11T08:44:37Z",
+  "reviewed_at": "2026-12-11T08:44:37Z",
+  "verdicts": [
+    {
+      "slot": "SA1",
+      "verdict": "pass",
+      "critical": false,
+      "reason": "The temporary boarding instruction directly establishes the purpose, with distinct source-grounded distractors."
+    },
+    {
+      "slot": "SA2",
+      "verdict": "pass",
+      "critical": false,
+      "reason": "The ledger comparison uniquely connects delivered weight to billed amounts."
+    },
+    {
+      "slot": "SA3",
+      "verdict": "pass",
+      "critical": false,
+      "reason": "The opening benefit and closing road-access analogy support toll-free crossings for pedestrians generally."
+    },
+    {
+      "slot": "SA4",
+      "verdict": "repair",
+      "critical": false,
+      "reason": "Reviewed easy. Only one alternative identifies who used the room, allowing a direct match without weighing plausible competing evidence."
+    },
+    {
+      "slot": "SA5",
+      "verdict": "pass",
+      "critical": false,
+      "reason": "Role, date and prediction establish a unique claim about the manager’s pre-opening expectations."
+    },
+    {
+      "slot": "SA6",
+      "verdict": "repair",
+      "critical": false,
+      "reason": "Reviewed medium. Only one source covers both departments during the target week and its key echoes the question, limiting evidence comparison."
+    }
+  ]
+}

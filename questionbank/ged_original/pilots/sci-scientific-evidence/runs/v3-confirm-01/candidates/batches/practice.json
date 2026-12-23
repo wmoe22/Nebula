@@ -1,0 +1,147 @@
+[
+  {
+    "id": "ged.science.v3-confirm-01.se4a",
+    "subject": "science",
+    "skill": "scientific-evidence",
+    "variantGroup": "cart-delivery-forecast",
+    "passageGroup": null,
+    "passage": null,
+    "figure": null,
+    "difficulty": "easy",
+    "format": "choice",
+    "expectedSeconds": 90,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "Codex",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "Fictional model: A sample cart starts at minute 0 with 18 units of charge. It spends 2 units per minute of driving and none while waiting at a gate. Driving and waiting are the only activities before arrival. The model predicts a successful delivery if the cart arrives by minute 8 and has at least 6 units of charge left.\n\nWhich trip does the model predict will succeed?",
+    "choices": [
+      "Drive for 7 minutes and wait for 1 minute.",
+      "Drive for 6 minutes and wait for 2 minutes.",
+      "Drive for 5 minutes and wait for 4 minutes.",
+      "Drive for 8 minutes and wait for 1 minute."
+    ],
+    "solution": {
+      "answer": "Drive for 6 minutes and wait for 2 minutes.",
+      "explanation": "Driving for 6 minutes uses 12 units, leaving 6. Adding the 2-minute wait puts arrival at minute 8. Both limits include equality, so this trip succeeds. The 7-minute drive with a 1-minute wait arrives on time but leaves only 4 units. The 5-minute drive with a 4-minute wait leaves 8 units but arrives at minute 9. The 8-minute drive with a 1-minute wait misses both limits. When a model requires two conditions, calculate and check each one separately."
+    }
+  },
+  {
+    "id": "ged.science.v3-confirm-01.se4b",
+    "subject": "science",
+    "skill": "scientific-evidence",
+    "variantGroup": "two-tank-water-forecast",
+    "passageGroup": null,
+    "passage": null,
+    "figure": null,
+    "difficulty": "easy",
+    "format": "choice",
+    "expectedSeconds": 90,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "Codex",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "Fictional model: A machine starts with the amounts of water shown below. In one cycle it drains exactly 3 L out of the machine, then moves water between the tanks. No water enters the machine. At the end, the west tank must hold at least twice as much water as the east tank.\n\nStarting water (L)\nWest | East\n6 | 9\n\nWhich final reading could the model produce?",
+    "choices": [
+      "West 7 L, East 5 L",
+      "West 10 L, East 5 L",
+      "West 8 L, East 4 L",
+      "West 7 L, East 4 L"
+    ],
+    "solution": {
+      "answer": "West 8 L, East 4 L",
+      "explanation": "The tanks start with 15 L combined. After the drain, exactly 12 L remains, and transferring water between tanks cannot change that total. West 8 L and East 4 L add to 12 L, and 8 L is exactly twice 4 L. The 7 L and 5 L reading has the right total but falls short of the ratio. The 10 L and 5 L reading has the right ratio but ignores the 3 L drain. The 7 L and 4 L reading fails both checks. Predictions about how a quantity is shared must fit both the available total and the rule for dividing it."
+    }
+  },
+  {
+    "id": "ged.science.v3-confirm-01.se5a",
+    "subject": "science",
+    "skill": "scientific-evidence",
+    "variantGroup": "tile-drying-mechanism",
+    "passageGroup": null,
+    "passage": null,
+    "figure": null,
+    "difficulty": "easy",
+    "format": "choice",
+    "expectedSeconds": 90,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "Codex",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "Fictional study: A hood moved air faster over a wet tile and also warmed the air around it. Over 20 minutes the tile lost 10 g of water with the hood and 6 g without it. A student claimed that the hood increased water loss by making the wet tile itself warmer.\n\nResearchers checked surface temperature records from the two original runs. The tiles stayed at the same temperature as each other throughout. In a separate test without the hood, they varied only air speed over tiles held at that same temperature. Faster air again increased water loss from 6 g to 10 g in 20 minutes.\n\nHow should the student revise the explanation?",
+    "choices": [
+      "Warmer air supports the warmer-tile explanation, and the air-speed test shows that air speed could also increase water loss.",
+      "Equal tile temperatures rule out the warmer-tile explanation, but the hood still has to be present for faster air to raise water loss.",
+      "Equal tile temperatures rule out the warmer-tile explanation, but the simultaneous changes in the original runs leave the increase without a tested explanation.",
+      "Equal tile temperatures rule out the warmer-tile explanation, and the air-speed test shows that faster air can account for the increased water loss."
+    ],
+    "solution": {
+      "answer": "Equal tile temperatures rule out the warmer-tile explanation, and the air-speed test shows that faster air can account for the increased water loss.",
+      "explanation": "The claim required the wet tile to get warmer. Warmer air made that plausible at first, but the matched tile temperatures rule it out for the original runs. Faster air was the other explanation, and changing only air speed at the same tile temperature reproduced the 4 g increase. This links the remaining explanation to the measured water loss. When two changes occur together, check whether the proposed mechanism actually occurred and whether changing the remaining factor can reproduce the outcome."
+    }
+  },
+  {
+    "id": "ged.science.v3-confirm-01.se6a",
+    "subject": "science",
+    "skill": "scientific-evidence",
+    "variantGroup": "stream-screen-flow-mix",
+    "passageGroup": null,
+    "passage": null,
+    "figure": null,
+    "difficulty": "medium",
+    "format": "choice",
+    "expectedSeconds": 120,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "Codex",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "Fictional study: Researchers compared the sediment in outlet samples on days with and without an intake screen. An operator chose when to use the screen. They recorded stream flow as fast or slow.\n\nSet 1. All days together\nScreen | Fast-flow days | Mean sediment (g)\nUsed | 8 of 10 | 11\nAbsent | 2 of 10 | 7.6\n\nSet 2. Mean sediment by flow (g)\nScreen | Fast flow | Slow flow\nUsed | 13 | 3\nAbsent | 14 | 6\n\nHow does comparing days at the same flow affect the result, and what can the study conclude about the screen?",
+    "choices": [
+      "The overall and same-flow comparisons point in opposite directions. The same-flow means establish the direction of the screen’s effect, though other conditions could change its size.",
+      "The overall and same-flow comparisons point in opposite directions. Other conditions could account for the differences even within a flow group.",
+      "The overall and same-flow comparisons point in the same direction. Other conditions could account for the differences even within a flow group.",
+      "The overall and same-flow comparisons point in the same direction. The same-flow means establish the direction of the screen’s effect, though other conditions could change its size."
+    ],
+    "solution": {
+      "answer": "The overall and same-flow comparisons point in opposite directions. Other conditions could account for the differences even within a flow group.",
+      "explanation": "Overall, the mean was higher with the screen (11 g vs. 7.6 g). The screen mean was lower on fast days (13 g vs. 14 g) and on slow days (3 g vs. 6 g). Fast days had higher sediment means either way and made up more of the screen days (8 of 10 vs. 2 of 10). This mix of fast and slow days explains why the pooled means point in the opposite direction. Comparing days at the same flow accounts for flow, but the operator might still choose screen days based on other conditions that affect sediment. The lower means at each flow therefore show an association. When pooled and grouped comparisons differ, check how the groups were combined and what other conditions might still affect the result."
+    }
+  },
+  {
+    "id": "ged.science.v3-confirm-01.se6b",
+    "subject": "science",
+    "skill": "scientific-evidence",
+    "variantGroup": "roof-coating-sensor-offset",
+    "passageGroup": null,
+    "passage": null,
+    "figure": null,
+    "difficulty": "medium",
+    "format": "choice",
+    "expectedSeconds": 120,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "Codex",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "Fictional study: Two sheds had different amounts of insulation. One roof had a new coating and the other was uncoated. Researchers took simultaneous indoor readings, then placed both sensors next to a reference thermometer. An offset is how far a sensor reads above or below the reference. For this study assume each sensor’s offset stayed the same throughout.\n\nSet 1. Indoor readings (°C)\nCoated shed’s sensor | Uncoated shed’s sensor\n30 | 27\n\nSet 2. Sensor readings (°C) at a 25°C reference\nCoated shed’s sensor | Uncoated shed’s sensor\n30 | 25\n\nHow does correcting for the offsets change the size of the temperature gap, and what can the study conclude about the coating?",
+    "choices": [
+      "The gap gets larger after correction. The corrected readings establish whether the coating warms or cools a shed, though insulation could change the size of that effect.",
+      "The gap gets smaller after correction. The corrected readings establish whether the coating warms or cools a shed, though insulation could change the size of that effect.",
+      "The gap gets larger after correction. The corrected readings compare the sheds, and the insulation difference could explain the gap.",
+      "The gap gets smaller after correction. The corrected readings compare the sheds, and the insulation difference could explain the gap."
+    ],
+    "solution": {
+      "answer": "The gap gets smaller after correction. The corrected readings compare the sheds, and the insulation difference could explain the gap.",
+      "explanation": "The indoor readings initially put the coated shed 3°C warmer (30 − 27). At a common temperature of 25°C, the coated shed’s sensor read 5°C high and the other sensor read correctly. Subtracting the offset gives 25°C for the coated shed and 27°C for the uncoated shed. The coated shed was actually 2°C cooler. The offset reverses which shed was warmer, but the gap shrinks from 3°C to 2°C. Different insulation could explain the corrected gap, so the cooler shed alone gives no direction for the coating’s effect. Use a reference to correct measurement errors and check the study design for other causes of the observed difference."
+    }
+  }
+]

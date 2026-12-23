@@ -1,0 +1,282 @@
+[
+  {
+    "slot": "C1",
+    "itemId": "ged.math.ur02.wax-pouring",
+    "variantGroup": "ged.math.ur02.wax-pouring.scenario",
+    "blindSolve": [
+      "30 grams per minute",
+      "150 grams ÷ 5 minutes."
+    ],
+    "timedSolve": "pending",
+    "rules": {
+      "skill": "pass",
+      "correctness": "pass",
+      "answerDesign": "fail",
+      "stimulusFormat": "pass",
+      "explanation": "pass",
+      "originality": "pass"
+    },
+    "validated": true,
+    "accepted": false,
+    "critical": false,
+    "finding": "Two arithmetic alternatives follow given inputs. The 25 choice assumes six hypothetical clock readings that do not appear in the prompt or a stimulus. The option does not diagnose a mistake in interpreting this specific item.",
+    "causes": [
+      "diagnostic-options"
+    ]
+  },
+  {
+    "slot": "C2",
+    "itemId": "ged.math.ur02.bottle-deposit",
+    "variantGroup": "ged.math.ur02.bottle-deposit.scenario",
+    "blindSolve": [
+      "0.35",
+      "6.30 dollars ÷ 18 bottles."
+    ],
+    "timedSolve": "pending",
+    "rules": {
+      "skill": "pass",
+      "correctness": "pass",
+      "answerDesign": "pass",
+      "stimulusFormat": "pass",
+      "explanation": "pass",
+      "originality": "pass"
+    },
+    "validated": true,
+    "accepted": true,
+    "critical": false,
+    "finding": "One division of a money total by bottle count. The cents direction and accepted decimal strings agree.",
+    "causes": []
+  },
+  {
+    "slot": "C3",
+    "itemId": "ged.math.ur02.mural-tiles",
+    "variantGroup": "ged.math.ur02.mural-tiles.scenario",
+    "blindSolve": [
+      "$1.25 per tile",
+      "Moss row gives $30 for 24 tiles; 30 ÷ 24."
+    ],
+    "timedSolve": "pending",
+    "rules": {
+      "skill": "pass",
+      "correctness": "pass",
+      "answerDesign": "pass",
+      "stimulusFormat": "pass",
+      "explanation": "pass",
+      "originality": "pass"
+    },
+    "validated": true,
+    "accepted": true,
+    "critical": false,
+    "finding": "Moss row yields $1.25. Reciprocal, wrong-row and mixed-row distractors are reproducible. Compact passage keeps the quantities together.",
+    "causes": []
+  },
+  {
+    "slot": "C4",
+    "itemId": "ged.math.ur02.bike-workshop",
+    "variantGroup": "ged.math.ur02.bike-workshop.scenario",
+    "blindSolve": [
+      "6",
+      "The repair count is 27 and the time is 4.5 hours. 27 ÷ 4.5."
+    ],
+    "timedSolve": "pending",
+    "rules": {
+      "skill": "pass",
+      "correctness": "pass",
+      "answerDesign": "pass",
+      "stimulusFormat": "pass",
+      "explanation": "pass",
+      "originality": "pass"
+    },
+    "validated": true,
+    "accepted": true,
+    "critical": false,
+    "finding": "Repaired rather than received bikes supply the numerator. Both time and output yield an exact whole answer.",
+    "causes": []
+  },
+  {
+    "slot": "P1",
+    "itemId": "ged.math.ur02.vegetable-boxes",
+    "variantGroup": "ged.math.ur02.vegetable-boxes.scenario",
+    "blindSolve": [
+      "Team A at 6 boxes per minute",
+      "A 18 ÷ 3 = 6, B 24 ÷ 6 = 4."
+    ],
+    "timedSolve": "pending",
+    "rules": {
+      "skill": "pass",
+      "correctness": "pass",
+      "answerDesign": "pass",
+      "stimulusFormat": "pass",
+      "explanation": "pass",
+      "originality": "pass"
+    },
+    "validated": true,
+    "accepted": true,
+    "critical": false,
+    "finding": "Both rates must be normalized to distinguish output from speed. The team packing the larger batch is slower. Options represent choosing the lower rate, reporting a cross-product as the unit rate, or using the larger total as the rate.",
+    "causes": []
+  },
+  {
+    "slot": "P2",
+    "itemId": "ged.math.ur02.ev-charging",
+    "variantGroup": "ged.math.ur02.ev-charging.scenario",
+    "blindSolve": [
+      "Station A at 96 miles of range per hour",
+      "30 minutes is 0.5 h, A 48 ÷ 0.5 = 96, B 84 ÷ 1 = 84."
+    ],
+    "timedSolve": "pending",
+    "rules": {
+      "skill": "pass",
+      "correctness": "pass",
+      "answerDesign": "pass",
+      "stimulusFormat": "pass",
+      "explanation": "pass",
+      "originality": "pass"
+    },
+    "validated": true,
+    "accepted": true,
+    "critical": false,
+    "finding": "The hour conversion is necessary. The wrong options reflect raw totals, decimal-minute conversion and using the other station’s time.",
+    "causes": []
+  },
+  {
+    "slot": "P3",
+    "itemId": "ged.math.ur02.catalog-photos",
+    "variantGroup": "ged.math.ur02.catalog-photos.scenario",
+    "blindSolve": [
+      "Studio West at $3.00 per photo",
+      "A dozen is 12. 36 ÷ 12 = 3, lower than 24 ÷ 6 = 4."
+    ],
+    "timedSolve": "pending",
+    "rules": {
+      "skill": "pass",
+      "correctness": "pass",
+      "answerDesign": "pass",
+      "stimulusFormat": "pass",
+      "explanation": "pass",
+      "originality": "pass"
+    },
+    "validated": true,
+    "accepted": true,
+    "critical": false,
+    "finding": "The dozen-to-single conversion and both divisions are necessary. A dozen is a familiar bundle count, so this is toward the easy end of the conversion slot.",
+    "causes": []
+  },
+  {
+    "slot": "P4",
+    "itemId": "ged.math.ur02.refrigerated-storage",
+    "variantGroup": "ged.math.ur02.refrigerated-storage.scenario",
+    "blindSolve": [
+      "2.50",
+      "A needs two blocks, cost 84 covering 12 h. B needs two blocks, cost 64 covering 8 h. Difference 20 divided by 8 actual hours is $2.50/h."
+    ],
+    "timedSolve": "pending",
+    "rules": {
+      "skill": "pass",
+      "correctness": "pass",
+      "answerDesign": "pass",
+      "stimulusFormat": "pass",
+      "explanation": "pass",
+      "originality": "pass"
+    },
+    "validated": true,
+    "accepted": true,
+    "critical": false,
+    "finding": "Nominal hourly pricing reverses after accounting for unused hours. Both coolers require two blocks and have equal actual use, so the two total charges can be subtracted before normalizing.",
+    "causes": []
+  },
+  {
+    "slot": "I1",
+    "itemId": "ged.math.ur02.sign-language-captioning",
+    "variantGroup": "ged.math.ur02.sign-language-captioning.scenario",
+    "blindSolve": [
+      "In one hour of editing, the team captions 4 minutes of video.",
+      "One unit of editing input yields four minutes of completed video."
+    ],
+    "timedSolve": "pending",
+    "rules": {
+      "skill": "pass",
+      "correctness": "pass",
+      "answerDesign": "fail",
+      "stimulusFormat": "pass",
+      "explanation": "pass",
+      "originality": "pass"
+    },
+    "validated": true,
+    "accepted": false,
+    "critical": false,
+    "finding": "Elapsed editing time versus video duration is a genuine interpretation distinction. The leftover and deleted-video alternatives have no supporting cue in the situation, making two wrong options easy to eliminate by the verb alone.",
+    "causes": [
+      "diagnostic-options"
+    ]
+  },
+  {
+    "slot": "I2",
+    "itemId": "ged.math.ur02.reclaimed-timber",
+    "variantGroup": "ged.math.ur02.reclaimed-timber.scenario",
+    "blindSolve": [
+      "2.5 square feet each hour",
+      "Read (2,5) and (6,15); 10 sq ft change ÷ 4 hours."
+    ],
+    "timedSolve": "pending",
+    "rules": {
+      "skill": "pass",
+      "correctness": "pass",
+      "answerDesign": "pass",
+      "stimulusFormat": "pass",
+      "explanation": "pass",
+      "originality": "pass"
+    },
+    "validated": true,
+    "accepted": true,
+    "critical": false,
+    "finding": "The visible non-unit scales and two marked non-origin points yield 2.5 square feet per hour. Text equivalent conveys coordinates and labels. Wrong options trace reciprocal, unscaled ticks and numerator only.",
+    "causes": []
+  },
+  {
+    "slot": "I3",
+    "itemId": "ged.math.ur02.seed-bank-humidity",
+    "variantGroup": "ged.math.ur02.seed-bank-humidity.scenario",
+    "blindSolve": [
+      "2",
+      "Drops 3 percentage points in 1.5 h, so 2 percentage points/hour."
+    ],
+    "timedSolve": "pending",
+    "rules": {
+      "skill": "pass",
+      "correctness": "pass",
+      "answerDesign": "pass",
+      "stimulusFormat": "pass",
+      "explanation": "pass",
+      "originality": "pass"
+    },
+    "validated": true,
+    "accepted": true,
+    "critical": false,
+    "finding": "Fractional times and percentage-point decreases give a well-defined exact result. Short-answer probes passed.",
+    "causes": []
+  },
+  {
+    "slot": "I4",
+    "itemId": "ged.math.ur02.freight-locker",
+    "variantGroup": "ged.math.ur02.freight-locker.scenario",
+    "blindSolve": [
+      "The total charge increases by $5 each day.",
+      "(60−20) dollars ÷ (10−2) days."
+    ],
+    "timedSolve": "pending",
+    "rules": {
+      "skill": "pass",
+      "correctness": "pass",
+      "answerDesign": "pass",
+      "stimulusFormat": "pass",
+      "explanation": "pass",
+      "originality": "pass"
+    },
+    "validated": true,
+    "accepted": true,
+    "critical": false,
+    "finding": "Uneven observations and hidden intercept test a genuine change. The shortest pair is a single grid interval on each axis, allowing a quick 10 ÷ 2 calculation.",
+    "causes": []
+  }
+]

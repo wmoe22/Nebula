@@ -1,0 +1,26 @@
+[
+  {
+    "label": "Q004",
+    "prompt": "What principle best explains the different roles Mina takes in the two repairs?",
+    "format": "choice",
+    "passage": "The next Saturday a neighbor brought in a clock. Mina pulled its parts tray toward her, but the neighbor spread out a sketch he had made of where the parts sat inside the case. Mina slid the tray back to him and put both hands on the case to steady it. The neighbor chose which piece to put in first. When he stopped with two pieces left, Mina kept holding the case while he checked his sketch and picked one.",
+    "choices": [
+      "A helper can rely on the person who took an object apart to decide how to reassemble it.",
+      "A helper can give people enough support to make their next move on their own.",
+      "A helper can give people a chance to try a repair alone before joining in.",
+      "A helper can prevent mistakes by setting out the order of the steps in advance."
+    ]
+  },
+  {
+    "label": "Q003",
+    "prompt": "What do Eddie's edits in the two scenes suggest about how he gives directions?",
+    "format": "choice",
+    "passage": "Months later, Eddie wrote a directions sheet for Sal, a volunteer covering a broadcast at the school. Sal tried out the route with Eddie. He found Birch Street, but with two doors on the same side of the school, he walked straight past the one they needed. Eddie added “beside the basketball hoops” after the street name. When Sal tried again, he stopped at the right door. Eddie copied both details onto the sheet for the broadcast.",
+    "choices": [
+      "He favors details people can check on a street map.",
+      "He gives people two ways to recognize a location so they can confirm where they are.",
+      "He chooses details that address a specific difficulty someone has finding a place.",
+      "He looks for a nearby landmark that can distinguish one location from another."
+    ]
+  }
+]

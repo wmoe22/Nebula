@@ -947,6 +947,17 @@ class $CachedQuestionsTable extends CachedQuestions
     type: DriftSqlType.string,
     requiredDuringInsert: true,
   );
+  static const VerificationMeta _conceptIdMeta = const VerificationMeta(
+    'conceptId',
+  );
+  @override
+  late final GeneratedColumn<String> conceptId = GeneratedColumn<String>(
+    'concept_id',
+    aliasedName,
+    true,
+    type: DriftSqlType.string,
+    requiredDuringInsert: false,
+  );
   static const VerificationMeta _promptJaMeta = const VerificationMeta(
     'promptJa',
   );
@@ -1002,6 +1013,17 @@ class $CachedQuestionsTable extends CachedQuestions
     type: DriftSqlType.string,
     requiredDuringInsert: true,
   );
+  static const VerificationMeta _explanationEnMeta = const VerificationMeta(
+    'explanationEn',
+  );
+  @override
+  late final GeneratedColumn<String> explanationEn = GeneratedColumn<String>(
+    'explanation_en',
+    aliasedName,
+    true,
+    type: DriftSqlType.string,
+    requiredDuringInsert: false,
+  );
   static const VerificationMeta _audioUrlMeta = const VerificationMeta(
     'audioUrl',
   );
@@ -1032,11 +1054,13 @@ class $CachedQuestionsTable extends CachedQuestions
     type,
     skill,
     grammarTag,
+    conceptId,
     promptJa,
     promptMy,
     optionsJson,
     correctAnswer,
     explanationMy,
+    explanationEn,
     audioUrl,
     localAudioPath,
   ];
@@ -1097,6 +1121,12 @@ class $CachedQuestionsTable extends CachedQuestions
     } else if (isInserting) {
       context.missing(_grammarTagMeta);
     }
+    if (data.containsKey('concept_id')) {
+      context.handle(
+        _conceptIdMeta,
+        conceptId.isAcceptableOrUnknown(data['concept_id']!, _conceptIdMeta),
+      );
+    }
     if (data.containsKey('prompt_ja')) {
       context.handle(
         _promptJaMeta,
@@ -1146,6 +1176,15 @@ class $CachedQuestionsTable extends CachedQuestions
     } else if (isInserting) {
       context.missing(_explanationMyMeta);
     }
+    if (data.containsKey('explanation_en')) {
+      context.handle(
+        _explanationEnMeta,
+        explanationEn.isAcceptableOrUnknown(
+          data['explanation_en']!,
+          _explanationEnMeta,
+        ),
+      );
+    }
     if (data.containsKey('audio_url')) {
       context.handle(
         _audioUrlMeta,
@@ -1194,6 +1233,10 @@ class $CachedQuestionsTable extends CachedQuestions
         DriftSqlType.string,
         data['${effectivePrefix}grammar_tag'],
       )!,
+      conceptId: attachedDatabase.typeMapping.read(
+        DriftSqlType.string,
+        data['${effectivePrefix}concept_id'],
+      ),
       promptJa: attachedDatabase.typeMapping.read(
         DriftSqlType.string,
         data['${effectivePrefix}prompt_ja'],
@@ -1214,6 +1257,10 @@ class $CachedQuestionsTable extends CachedQuestions
         DriftSqlType.string,
         data['${effectivePrefix}explanation_my'],
       )!,
+      explanationEn: attachedDatabase.typeMapping.read(
+        DriftSqlType.string,
+        data['${effectivePrefix}explanation_en'],
+      ),
       audioUrl: attachedDatabase.typeMapping.read(
         DriftSqlType.string,
         data['${effectivePrefix}audio_url'],
@@ -1238,11 +1285,13 @@ class CachedQuestion extends DataClass implements Insertable<CachedQuestion> {
   final String type;
   final String skill;
   final String grammarTag;
+  final String? conceptId;
   final String promptJa;
   final String promptMy;
   final String optionsJson;
   final String correctAnswer;
   final String explanationMy;
+  final String? explanationEn;
   final String? audioUrl;
   final String? localAudioPath;
   const CachedQuestion({
@@ -1252,11 +1301,13 @@ class CachedQuestion extends DataClass implements Insertable<CachedQuestion> {
     required this.type,
     required this.skill,
     required this.grammarTag,
+    this.conceptId,
     required this.promptJa,
     required this.promptMy,
     required this.optionsJson,
     required this.correctAnswer,
     required this.explanationMy,
+    this.explanationEn,
     this.audioUrl,
     this.localAudioPath,
   });
@@ -1269,11 +1320,17 @@ class CachedQuestion extends DataClass implements Insertable<CachedQuestion> {
     map['type'] = Variable<String>(type);
     map['skill'] = Variable<String>(skill);
     map['grammar_tag'] = Variable<String>(grammarTag);
+    if (!nullToAbsent || conceptId != null) {
+      map['concept_id'] = Variable<String>(conceptId);
+    }
     map['prompt_ja'] = Variable<String>(promptJa);
     map['prompt_my'] = Variable<String>(promptMy);
     map['options_json'] = Variable<String>(optionsJson);
     map['correct_answer'] = Variable<String>(correctAnswer);
     map['explanation_my'] = Variable<String>(explanationMy);
+    if (!nullToAbsent || explanationEn != null) {
+      map['explanation_en'] = Variable<String>(explanationEn);
+    }
     if (!nullToAbsent || audioUrl != null) {
       map['audio_url'] = Variable<String>(audioUrl);
     }
@@ -1291,11 +1348,17 @@ class CachedQuestion extends DataClass implements Insertable<CachedQuestion> {
       type: Value(type),
       skill: Value(skill),
       grammarTag: Value(grammarTag),
+      conceptId: conceptId == null && nullToAbsent
+          ? const Value.absent()
+          : Value(conceptId),
       promptJa: Value(promptJa),
       promptMy: Value(promptMy),
       optionsJson: Value(optionsJson),
       correctAnswer: Value(correctAnswer),
       explanationMy: Value(explanationMy),
+      explanationEn: explanationEn == null && nullToAbsent
+          ? const Value.absent()
+          : Value(explanationEn),
       audioUrl: audioUrl == null && nullToAbsent
           ? const Value.absent()
           : Value(audioUrl),
@@ -1317,11 +1380,13 @@ class CachedQuestion extends DataClass implements Insertable<CachedQuestion> {
       type: serializer.fromJson<String>(json['type']),
       skill: serializer.fromJson<String>(json['skill']),
       grammarTag: serializer.fromJson<String>(json['grammarTag']),
+      conceptId: serializer.fromJson<String?>(json['conceptId']),
       promptJa: serializer.fromJson<String>(json['promptJa']),
       promptMy: serializer.fromJson<String>(json['promptMy']),
       optionsJson: serializer.fromJson<String>(json['optionsJson']),
       correctAnswer: serializer.fromJson<String>(json['correctAnswer']),
       explanationMy: serializer.fromJson<String>(json['explanationMy']),
+      explanationEn: serializer.fromJson<String?>(json['explanationEn']),
       audioUrl: serializer.fromJson<String?>(json['audioUrl']),
       localAudioPath: serializer.fromJson<String?>(json['localAudioPath']),
     );
@@ -1336,11 +1401,13 @@ class CachedQuestion extends DataClass implements Insertable<CachedQuestion> {
       'type': serializer.toJson<String>(type),
       'skill': serializer.toJson<String>(skill),
       'grammarTag': serializer.toJson<String>(grammarTag),
+      'conceptId': serializer.toJson<String?>(conceptId),
       'promptJa': serializer.toJson<String>(promptJa),
       'promptMy': serializer.toJson<String>(promptMy),
       'optionsJson': serializer.toJson<String>(optionsJson),
       'correctAnswer': serializer.toJson<String>(correctAnswer),
       'explanationMy': serializer.toJson<String>(explanationMy),
+      'explanationEn': serializer.toJson<String?>(explanationEn),
       'audioUrl': serializer.toJson<String?>(audioUrl),
       'localAudioPath': serializer.toJson<String?>(localAudioPath),
     };
@@ -1353,11 +1420,13 @@ class CachedQuestion extends DataClass implements Insertable<CachedQuestion> {
     String? type,
     String? skill,
     String? grammarTag,
+    Value<String?> conceptId = const Value.absent(),
     String? promptJa,
     String? promptMy,
     String? optionsJson,
     String? correctAnswer,
     String? explanationMy,
+    Value<String?> explanationEn = const Value.absent(),
     Value<String?> audioUrl = const Value.absent(),
     Value<String?> localAudioPath = const Value.absent(),
   }) => CachedQuestion(
@@ -1367,11 +1436,15 @@ class CachedQuestion extends DataClass implements Insertable<CachedQuestion> {
     type: type ?? this.type,
     skill: skill ?? this.skill,
     grammarTag: grammarTag ?? this.grammarTag,
+    conceptId: conceptId.present ? conceptId.value : this.conceptId,
     promptJa: promptJa ?? this.promptJa,
     promptMy: promptMy ?? this.promptMy,
     optionsJson: optionsJson ?? this.optionsJson,
     correctAnswer: correctAnswer ?? this.correctAnswer,
     explanationMy: explanationMy ?? this.explanationMy,
+    explanationEn: explanationEn.present
+        ? explanationEn.value
+        : this.explanationEn,
     audioUrl: audioUrl.present ? audioUrl.value : this.audioUrl,
     localAudioPath: localAudioPath.present
         ? localAudioPath.value
@@ -1387,6 +1460,7 @@ class CachedQuestion extends DataClass implements Insertable<CachedQuestion> {
       grammarTag: data.grammarTag.present
           ? data.grammarTag.value
           : this.grammarTag,
+      conceptId: data.conceptId.present ? data.conceptId.value : this.conceptId,
       promptJa: data.promptJa.present ? data.promptJa.value : this.promptJa,
       promptMy: data.promptMy.present ? data.promptMy.value : this.promptMy,
       optionsJson: data.optionsJson.present
@@ -1398,6 +1472,9 @@ class CachedQuestion extends DataClass implements Insertable<CachedQuestion> {
       explanationMy: data.explanationMy.present
           ? data.explanationMy.value
           : this.explanationMy,
+      explanationEn: data.explanationEn.present
+          ? data.explanationEn.value
+          : this.explanationEn,
       audioUrl: data.audioUrl.present ? data.audioUrl.value : this.audioUrl,
       localAudioPath: data.localAudioPath.present
           ? data.localAudioPath.value
@@ -1414,11 +1491,13 @@ class CachedQuestion extends DataClass implements Insertable<CachedQuestion> {
           ..write('type: $type, ')
           ..write('skill: $skill, ')
           ..write('grammarTag: $grammarTag, ')
+          ..write('conceptId: $conceptId, ')
           ..write('promptJa: $promptJa, ')
           ..write('promptMy: $promptMy, ')
           ..write('optionsJson: $optionsJson, ')
           ..write('correctAnswer: $correctAnswer, ')
           ..write('explanationMy: $explanationMy, ')
+          ..write('explanationEn: $explanationEn, ')
           ..write('audioUrl: $audioUrl, ')
           ..write('localAudioPath: $localAudioPath')
           ..write(')'))
@@ -1433,11 +1512,13 @@ class CachedQuestion extends DataClass implements Insertable<CachedQuestion> {
     type,
     skill,
     grammarTag,
+    conceptId,
     promptJa,
     promptMy,
     optionsJson,
     correctAnswer,
     explanationMy,
+    explanationEn,
     audioUrl,
     localAudioPath,
   );
@@ -1451,11 +1532,13 @@ class CachedQuestion extends DataClass implements Insertable<CachedQuestion> {
           other.type == this.type &&
           other.skill == this.skill &&
           other.grammarTag == this.grammarTag &&
+          other.conceptId == this.conceptId &&
           other.promptJa == this.promptJa &&
           other.promptMy == this.promptMy &&
           other.optionsJson == this.optionsJson &&
           other.correctAnswer == this.correctAnswer &&
           other.explanationMy == this.explanationMy &&
+          other.explanationEn == this.explanationEn &&
           other.audioUrl == this.audioUrl &&
           other.localAudioPath == this.localAudioPath);
 }
@@ -1467,11 +1550,13 @@ class CachedQuestionsCompanion extends UpdateCompanion<CachedQuestion> {
   final Value<String> type;
   final Value<String> skill;
   final Value<String> grammarTag;
+  final Value<String?> conceptId;
   final Value<String> promptJa;
   final Value<String> promptMy;
   final Value<String> optionsJson;
   final Value<String> correctAnswer;
   final Value<String> explanationMy;
+  final Value<String?> explanationEn;
   final Value<String?> audioUrl;
   final Value<String?> localAudioPath;
   final Value<int> rowid;
@@ -1482,11 +1567,13 @@ class CachedQuestionsCompanion extends UpdateCompanion<CachedQuestion> {
     this.type = const Value.absent(),
     this.skill = const Value.absent(),
     this.grammarTag = const Value.absent(),
+    this.conceptId = const Value.absent(),
     this.promptJa = const Value.absent(),
     this.promptMy = const Value.absent(),
     this.optionsJson = const Value.absent(),
     this.correctAnswer = const Value.absent(),
     this.explanationMy = const Value.absent(),
+    this.explanationEn = const Value.absent(),
     this.audioUrl = const Value.absent(),
     this.localAudioPath = const Value.absent(),
     this.rowid = const Value.absent(),
@@ -1498,11 +1585,13 @@ class CachedQuestionsCompanion extends UpdateCompanion<CachedQuestion> {
     required String type,
     required String skill,
     required String grammarTag,
+    this.conceptId = const Value.absent(),
     required String promptJa,
     required String promptMy,
     required String optionsJson,
     required String correctAnswer,
     required String explanationMy,
+    this.explanationEn = const Value.absent(),
     this.audioUrl = const Value.absent(),
     this.localAudioPath = const Value.absent(),
     this.rowid = const Value.absent(),
@@ -1524,11 +1613,13 @@ class CachedQuestionsCompanion extends UpdateCompanion<CachedQuestion> {
     Expression<String>? type,
     Expression<String>? skill,
     Expression<String>? grammarTag,
+    Expression<String>? conceptId,
     Expression<String>? promptJa,
     Expression<String>? promptMy,
     Expression<String>? optionsJson,
     Expression<String>? correctAnswer,
     Expression<String>? explanationMy,
+    Expression<String>? explanationEn,
     Expression<String>? audioUrl,
     Expression<String>? localAudioPath,
     Expression<int>? rowid,
@@ -1540,11 +1631,13 @@ class CachedQuestionsCompanion extends UpdateCompanion<CachedQuestion> {
       if (type != null) 'type': type,
       if (skill != null) 'skill': skill,
       if (grammarTag != null) 'grammar_tag': grammarTag,
+      if (conceptId != null) 'concept_id': conceptId,
       if (promptJa != null) 'prompt_ja': promptJa,
       if (promptMy != null) 'prompt_my': promptMy,
       if (optionsJson != null) 'options_json': optionsJson,
       if (correctAnswer != null) 'correct_answer': correctAnswer,
       if (explanationMy != null) 'explanation_my': explanationMy,
+      if (explanationEn != null) 'explanation_en': explanationEn,
       if (audioUrl != null) 'audio_url': audioUrl,
       if (localAudioPath != null) 'local_audio_path': localAudioPath,
       if (rowid != null) 'rowid': rowid,
@@ -1558,11 +1651,13 @@ class CachedQuestionsCompanion extends UpdateCompanion<CachedQuestion> {
     Value<String>? type,
     Value<String>? skill,
     Value<String>? grammarTag,
+    Value<String?>? conceptId,
     Value<String>? promptJa,
     Value<String>? promptMy,
     Value<String>? optionsJson,
     Value<String>? correctAnswer,
     Value<String>? explanationMy,
+    Value<String?>? explanationEn,
     Value<String?>? audioUrl,
     Value<String?>? localAudioPath,
     Value<int>? rowid,
@@ -1574,11 +1669,13 @@ class CachedQuestionsCompanion extends UpdateCompanion<CachedQuestion> {
       type: type ?? this.type,
       skill: skill ?? this.skill,
       grammarTag: grammarTag ?? this.grammarTag,
+      conceptId: conceptId ?? this.conceptId,
       promptJa: promptJa ?? this.promptJa,
       promptMy: promptMy ?? this.promptMy,
       optionsJson: optionsJson ?? this.optionsJson,
       correctAnswer: correctAnswer ?? this.correctAnswer,
       explanationMy: explanationMy ?? this.explanationMy,
+      explanationEn: explanationEn ?? this.explanationEn,
       audioUrl: audioUrl ?? this.audioUrl,
       localAudioPath: localAudioPath ?? this.localAudioPath,
       rowid: rowid ?? this.rowid,
@@ -1606,6 +1703,9 @@ class CachedQuestionsCompanion extends UpdateCompanion<CachedQuestion> {
     if (grammarTag.present) {
       map['grammar_tag'] = Variable<String>(grammarTag.value);
     }
+    if (conceptId.present) {
+      map['concept_id'] = Variable<String>(conceptId.value);
+    }
     if (promptJa.present) {
       map['prompt_ja'] = Variable<String>(promptJa.value);
     }
@@ -1620,6 +1720,9 @@ class CachedQuestionsCompanion extends UpdateCompanion<CachedQuestion> {
     }
     if (explanationMy.present) {
       map['explanation_my'] = Variable<String>(explanationMy.value);
+    }
+    if (explanationEn.present) {
+      map['explanation_en'] = Variable<String>(explanationEn.value);
     }
     if (audioUrl.present) {
       map['audio_url'] = Variable<String>(audioUrl.value);
@@ -1642,11 +1745,13 @@ class CachedQuestionsCompanion extends UpdateCompanion<CachedQuestion> {
           ..write('type: $type, ')
           ..write('skill: $skill, ')
           ..write('grammarTag: $grammarTag, ')
+          ..write('conceptId: $conceptId, ')
           ..write('promptJa: $promptJa, ')
           ..write('promptMy: $promptMy, ')
           ..write('optionsJson: $optionsJson, ')
           ..write('correctAnswer: $correctAnswer, ')
           ..write('explanationMy: $explanationMy, ')
+          ..write('explanationEn: $explanationEn, ')
           ..write('audioUrl: $audioUrl, ')
           ..write('localAudioPath: $localAudioPath, ')
           ..write('rowid: $rowid')
@@ -3330,11 +3435,13 @@ typedef $$CachedQuestionsTableCreateCompanionBuilder =
       required String type,
       required String skill,
       required String grammarTag,
+      Value<String?> conceptId,
       required String promptJa,
       required String promptMy,
       required String optionsJson,
       required String correctAnswer,
       required String explanationMy,
+      Value<String?> explanationEn,
       Value<String?> audioUrl,
       Value<String?> localAudioPath,
       Value<int> rowid,
@@ -3347,11 +3454,13 @@ typedef $$CachedQuestionsTableUpdateCompanionBuilder =
       Value<String> type,
       Value<String> skill,
       Value<String> grammarTag,
+      Value<String?> conceptId,
       Value<String> promptJa,
       Value<String> promptMy,
       Value<String> optionsJson,
       Value<String> correctAnswer,
       Value<String> explanationMy,
+      Value<String?> explanationEn,
       Value<String?> audioUrl,
       Value<String?> localAudioPath,
       Value<int> rowid,
@@ -3396,6 +3505,11 @@ class $$CachedQuestionsTableFilterComposer
     builder: (column) => ColumnFilters(column),
   );
 
+  ColumnFilters<String> get conceptId => $composableBuilder(
+    column: $table.conceptId,
+    builder: (column) => ColumnFilters(column),
+  );
+
   ColumnFilters<String> get promptJa => $composableBuilder(
     column: $table.promptJa,
     builder: (column) => ColumnFilters(column),
@@ -3418,6 +3532,11 @@ class $$CachedQuestionsTableFilterComposer
 
   ColumnFilters<String> get explanationMy => $composableBuilder(
     column: $table.explanationMy,
+    builder: (column) => ColumnFilters(column),
+  );
+
+  ColumnFilters<String> get explanationEn => $composableBuilder(
+    column: $table.explanationEn,
     builder: (column) => ColumnFilters(column),
   );
 
@@ -3471,6 +3590,11 @@ class $$CachedQuestionsTableOrderingComposer
     builder: (column) => ColumnOrderings(column),
   );
 
+  ColumnOrderings<String> get conceptId => $composableBuilder(
+    column: $table.conceptId,
+    builder: (column) => ColumnOrderings(column),
+  );
+
   ColumnOrderings<String> get promptJa => $composableBuilder(
     column: $table.promptJa,
     builder: (column) => ColumnOrderings(column),
@@ -3493,6 +3617,11 @@ class $$CachedQuestionsTableOrderingComposer
 
   ColumnOrderings<String> get explanationMy => $composableBuilder(
     column: $table.explanationMy,
+    builder: (column) => ColumnOrderings(column),
+  );
+
+  ColumnOrderings<String> get explanationEn => $composableBuilder(
+    column: $table.explanationEn,
     builder: (column) => ColumnOrderings(column),
   );
 
@@ -3536,6 +3665,9 @@ class $$CachedQuestionsTableAnnotationComposer
     builder: (column) => column,
   );
 
+  GeneratedColumn<String> get conceptId =>
+      $composableBuilder(column: $table.conceptId, builder: (column) => column);
+
   GeneratedColumn<String> get promptJa =>
       $composableBuilder(column: $table.promptJa, builder: (column) => column);
 
@@ -3554,6 +3686,11 @@ class $$CachedQuestionsTableAnnotationComposer
 
   GeneratedColumn<String> get explanationMy => $composableBuilder(
     column: $table.explanationMy,
+    builder: (column) => column,
+  );
+
+  GeneratedColumn<String> get explanationEn => $composableBuilder(
+    column: $table.explanationEn,
     builder: (column) => column,
   );
 
@@ -3609,11 +3746,13 @@ class $$CachedQuestionsTableTableManager
                 Value<String> type = const Value.absent(),
                 Value<String> skill = const Value.absent(),
                 Value<String> grammarTag = const Value.absent(),
+                Value<String?> conceptId = const Value.absent(),
                 Value<String> promptJa = const Value.absent(),
                 Value<String> promptMy = const Value.absent(),
                 Value<String> optionsJson = const Value.absent(),
                 Value<String> correctAnswer = const Value.absent(),
                 Value<String> explanationMy = const Value.absent(),
+                Value<String?> explanationEn = const Value.absent(),
                 Value<String?> audioUrl = const Value.absent(),
                 Value<String?> localAudioPath = const Value.absent(),
                 Value<int> rowid = const Value.absent(),
@@ -3624,11 +3763,13 @@ class $$CachedQuestionsTableTableManager
                 type: type,
                 skill: skill,
                 grammarTag: grammarTag,
+                conceptId: conceptId,
                 promptJa: promptJa,
                 promptMy: promptMy,
                 optionsJson: optionsJson,
                 correctAnswer: correctAnswer,
                 explanationMy: explanationMy,
+                explanationEn: explanationEn,
                 audioUrl: audioUrl,
                 localAudioPath: localAudioPath,
                 rowid: rowid,
@@ -3641,11 +3782,13 @@ class $$CachedQuestionsTableTableManager
                 required String type,
                 required String skill,
                 required String grammarTag,
+                Value<String?> conceptId = const Value.absent(),
                 required String promptJa,
                 required String promptMy,
                 required String optionsJson,
                 required String correctAnswer,
                 required String explanationMy,
+                Value<String?> explanationEn = const Value.absent(),
                 Value<String?> audioUrl = const Value.absent(),
                 Value<String?> localAudioPath = const Value.absent(),
                 Value<int> rowid = const Value.absent(),
@@ -3656,11 +3799,13 @@ class $$CachedQuestionsTableTableManager
                 type: type,
                 skill: skill,
                 grammarTag: grammarTag,
+                conceptId: conceptId,
                 promptJa: promptJa,
                 promptMy: promptMy,
                 optionsJson: optionsJson,
                 correctAnswer: correctAnswer,
                 explanationMy: explanationMy,
+                explanationEn: explanationEn,
                 audioUrl: audioUrl,
                 localAudioPath: localAudioPath,
                 rowid: rowid,

@@ -21,7 +21,8 @@ class AppLogo extends StatelessWidget {
         assetPath,
         width: size,
         height: size,
-        fit: BoxFit.cover,
+        fit: BoxFit.contain,
+        semanticsLabel: 'Nebula',
       ),
     );
   }

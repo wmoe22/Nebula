@@ -1,0 +1,49 @@
+{
+  "reviewer": "Pilot B independent reviewer",
+  "model": "GPT-6.2 Sol",
+  "settings": {
+    "reasoningEffort": "medium",
+    "context": "Learner packet and linked original bar chart only. Basic calculator allowed and unused.",
+    "cost": null
+  },
+  "started_at": "2026-12-11T08:59:27Z",
+  "completed_at": "2026-12-11T08:59:48Z",
+  "solves": [
+    {
+      "slot": "ID1",
+      "response": "24 trees",
+      "difficulty": "easy",
+      "reasoning": "Read the South ward bar at the horizontal grid line labeled 24 on the trees-planted axis."
+    },
+    {
+      "slot": "ID2",
+      "response": "48",
+      "difficulty": "easy",
+      "reasoning": "The register row for 1913 lists 48 newly connected homes."
+    },
+    {
+      "slot": "ID3",
+      "response": "It narrowed from 16 stalls to 1 stall, with Cedar Market moving ahead.",
+      "difficulty": "medium",
+      "reasoning": "In May Moss led 34 − 18 = 16. In July Cedar led 28 − 27 = 1. That reduces the absolute gap and reverses which market leads."
+    },
+    {
+      "slot": "ID4",
+      "response": "5",
+      "difficulty": "medium",
+      "reasoning": "Spring is 80/400 = 20%. Autumn is 105/420 = 25%. The difference is 5 percentage points."
+    },
+    {
+      "slot": "ID5",
+      "response": "Willow was the only town where the share living within 1 kilometer of a crossing increased.",
+      "difficulty": "medium",
+      "reasoning": "Willow rises from 50% to 60%, Reed falls from 50% to 45%, and Alder stays at 40%. Shares do not establish household counts or future changes."
+    },
+    {
+      "slot": "ID6",
+      "response": "Only the first part is correct. Alder had the most enrollments, while Bridge had the highest enrollment rate at 75%.",
+      "difficulty": "hard",
+      "reasoning": "Alder has the highest enrollment count, 360. The rates are Alder 360/600 = 60%, Creek 260/500 = 52%, and Bridge 180/240 = 75%. Thus Bridge leads by rate. Alder’s share of all 800 enrollments is a different denominator."
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "tool": "Basic calculator allowed",
+  "slots": {
+    "C1": {
+      "Item 1": {
+        "prompt": "A truck travels 275 miles in 5 hours. What is its average speed in miles per hour? Choices: 1375, 280, 270, 55.",
+        "response": "choice"
+      },
+      "Item 2": {
+        "prompt": "A pharmacy printer prints 45 prescription labels in 18 seconds. At what rate does it print, in labels per second?",
+        "passage": null,
+        "choices": [
+          "0.4 labels per second",
+          "2.5 labels per second",
+          "5.0 labels per second",
+          "27.0 labels per second"
+        ],
+        "response": "choice"
+      }
+    },
+    "C2": {
+      "Item 1": {
+        "prompt": "A rowing machine shows a distance of 1,260 meters after a 9-minute workout. What was the average distance per minute? Enter a whole number in meters per minute.",
+        "passage": null,
+        "choices": [],
+        "response": "short"
+      },
+      "Item 2": {
+        "prompt": "A driver goes 248 miles in 4 hours. Give the average speed in miles per hour as a written response.",
+        "response": "short"
+      }
+    },
+    "C3": {
+      "Item 1": {
+        "prompt": "Cereal | Net weight (oz) | Servings per box\nToasted Oats | 22.8 | 19\nCrisp Rice | 16.9 | 13\nHoney Mix | 12.5 | 10\nToasted Oats costs $4.94 a box. What is the cost per serving? Hint: divide price by servings. Choices: $0.49, $0.29, $0.26, $0.22.",
+        "response": "choice"
+      },
+      "Item 2": {
+        "prompt": "What is the price per ink stamp pad in the School pack before the delivery fee? Give the price to the nearest cent.",
+        "passage": "| Pack | Pads | Price before delivery | Delivery fee |\n| --- | ---: | ---: | ---: |\n| School | 6 | $18.00 | $6.00 |\n| Office | 8 | $20.00 | $4.00 |",
+        "choices": [
+          "$4.00 per pad",
+          "$1.00 per pad",
+          "$2.50 per pad",
+          "$3.00 per pad"
+        ],
+        "response": "choice"
+      }
+    },
+    "C4": {
+      "Item 1": {
+        "prompt": "A community theater volunteer had 28 costumes to alter. Between 1 p.m. and 5 p.m., the volunteer finished 21 costumes and took a 30-minute break. What was the average number of costumes finished per hour of work? Enter a whole number in costumes per hour.",
+        "passage": null,
+        "choices": [],
+        "response": "short"
+      }
+    },
+    "P1": {
+      "Item 1": {
+        "prompt": "Drive A backed up 30 gigabytes in 5 minutes. Drive B backed up 35 gigabytes in 7 minutes. Which drive backed up more gigabytes per minute, and at what rate?",
+        "passage": null,
+        "choices": [
+          "Drive B at 5 gigabytes per minute",
+          "Drive B at 7 gigabytes per minute",
+          "Drive A at 6 gigabytes per minute",
+          "Drive B at 28 gigabytes per minute"
+        ],
+        "response": "choice"
+      }
+    },
+    "P2": {
+      "Item 1": {
+        "prompt": "A portable filter moves 28 cubic meters of air in 40 seconds. A wall-mounted filter moves 40 cubic meters in 1 minute. Which filter moves more air per minute, and at what rate?",
+        "passage": null,
+        "choices": [
+          "Portable filter at 42 cubic meters per minute",
+          "Portable filter at 48 cubic meters per minute",
+          "Portable filter at 60 cubic meters per minute",
+          "Wall-mounted filter at 40 cubic meters per minute"
+        ],
+        "response": "choice"
+      }
+    },
+    "P3": {
+      "Item 1": {
+        "prompt": "Harbor Linen washed 60 tablecloths in 2 hours. Grove Linen washed 45 tablecloths in 75 minutes. Which service washed more tablecloths per hour, and at what rate?",
+        "passage": null,
+        "choices": [
+          "Harbor Linen at 30 tablecloths per hour",
+          "Grove Linen at 36 tablecloths per hour",
+          "Grove Linen at 60 tablecloths per hour",
+          "Harbor Linen at 48 tablecloths per hour"
+        ],
+        "response": "choice"
+      }
+    },
+    "P4": {
+      "Item 1": {
+        "prompt": "A mobile pet groomer has six appointments and will hire help using one plan. Plan A charges $96 per block and covers up to 5 appointments per block. Plan B charges $54 per block and covers up to 2 appointments per block. The groomer must buy whole blocks under a single plan and book enough blocks to cover all six appointments. How many dollars less per completed appointment does the cheaper plan cost? Divide each plan’s total cost by the six completed appointments, even if some spaces are unused. Give the difference to the nearest cent.",
+        "passage": null,
+        "choices": [],
+        "response": "short"
+      }
+    },
+    "I1": {
+      "Item 1": {
+        "prompt": "Six orchard pickers collected pears during a three-hour shift. The crew averaged 4 crates per picker for the shift. What does this rate mean?",
+        "passage": null,
+        "choices": [
+          "The crew collected an average of 4 crates for each picker over the whole shift.",
+          "The crew collected an average of 4 crates for each hour of the shift.",
+          "The crew collected a total of 4 crates over the whole shift.",
+          "The crew averaged 4 pickers for each crate collected over the whole shift."
+        ],
+        "response": "choice"
+      }
+    },
+    "I2": {
+      "Item 1": {
+        "prompt": "The graph shows how much yarn a spinner makes at a steady pace. Which statement gives the spinner’s rate?",
+        "passage": null,
+        "choices": [
+          "The spinner makes 150.0 meters of yarn per hour.",
+          "The spinner makes 75.0 meters of yarn per hour.",
+          "The spinner makes 37.5 meters of yarn per hour.",
+          "The spinner makes 112.5 meters of yarn per hour."
+        ],
+        "response": "choice",
+        "figure": "I2-1.png",
+        "description": "A straight line on axes for spinning time in hours and yarn made in meters. The time scale runs from 0 to 8 by 2, and the yarn scale runs from 0 to 300 by 50. The plotted points at 0, 4, and 8 hours show 0, 150, and 300 meters of yarn, respectively."
+      },
+      "Item 2": {
+        "prompt": "Find calls made per hour of work from the graph. Horizontal axis: hours. Vertical axis: calls. Plotted points: (0, 0), (4, 73). Choices in calls per hour: 0.055, 17.25, 18.25, 69.",
+        "response": "choice",
+        "figure": "I2-2.png"
+      }
+    },
+    "I3": {
+      "Item 1": {
+        "prompt": "The table records a diving tank’s pressure during a test. The pressure fell at a constant rate. By how many pounds per square inch (psi) did it decrease per minute? Enter a whole number in psi per minute.",
+        "passage": "| Elapsed time (minutes) | Tank pressure (psi) |\n| ---: | ---: |\n| 6 | 2,700 |\n| 12 | 2,460 |\n| 21 | 2,100 |",
+        "choices": [],
+        "response": "short"
+      }
+    },
+    "I4": {
+      "Item 1": {
+        "prompt": "A food truck uses propane at a steady rate. The graph shows the amount remaining in the tank at three times after the truck opened. What does the graph show about how the amount remaining changes?",
+        "passage": null,
+        "choices": [
+          "The amount remaining decreases by 0.75 pounds per hour.",
+          "The amount remaining increases by 1.50 pounds per hour.",
+          "The amount remaining decreases by 3.00 pounds per hour.",
+          "The amount remaining decreases by 1.50 pounds per hour."
+        ],
+        "response": "choice",
+        "figure": "I4-1.png",
+        "description": "A graph with time since opening in hours on the horizontal axis and propane remaining in pounds on the vertical axis. The horizontal scale runs from 0 to 16 by 2, and the vertical scale runs from 0 to 33 by 3. Three observations are plotted: 30 pounds at hour 4, 24 pounds at hour 8, and 12 pounds at hour 16."
+      },
+      "Item 2": {
+        "prompt": "A carpet installer takes 1 hour to gather tools and travel to each job. Use the graph to find her installation time per unit area. Horizontal axis: square yards installed. Vertical axis: total hours. Points: (40, 1.5), (100, 2.25), (300, 4.75). Choices in hours per square yard: 0.0125, 0.01625, 0.0375, 80.",
+        "response": "choice",
+        "figure": "I4-2.png"
+      }
+    }
+  }
+}

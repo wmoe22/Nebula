@@ -1,0 +1,8 @@
+00:00 +0: loading /home/wmoe/Programming/Work/testtake/mobile/test/ged_science_pilot_test.dart
+00:00 +0: ged.languagearts.reading-evidence-art-room-supplies at 320 logical pixels
+00:01 +1: ged.languagearts.reading-evidence-short-trail-route at 320 logical pixels
+00:02 +2: ged.languagearts.reading-evidence-theater-scene-changes at 320 logical pixels
+00:02 +3: ged.languagearts.reading-evidence-folding-chair-count at 320 logical pixels
+00:03 +4: ged.languagearts.reading-evidence-photograph-intake at 320 logical pixels
+00:03 +5: ged.languagearts.reading-evidence-cal-photo-display at 320 logical pixels
+00:04 +6: All tests passed!

@@ -1,0 +1,118 @@
+[
+  {
+    "id": "ged.socialstudies.v3-confirm-01.sa4a",
+    "subject": "socialStudies",
+    "skill": "source-analysis",
+    "variantGroup": "mill-early-shift-shuttle",
+    "passageGroup": "mill-early-shift-shuttle-records",
+    "passage": "Fictional record | 3 October 1978 | Orven Mill transit office | Dispatcher Lena Vale’s memo to shift supervisors\nAll four routes carry early-shift workers. On September 1, Route 3 moved its trip home to just after the shift. Route 4 moved its trip to the mill to arrive before the shift bell. Routes 2 and 5 kept their timetables. Timekeepers tracked the same riders on each route in July, August and September. The share arriving before the bell rose from July to August by 4 percentage points on Route 2, 12 on Route 3, 4 on Route 4 and 2 on Route 5. From August to September, the share rose 4 points on Route 2, 12 on Route 3, 12 on Route 4 and 4 on Route 5.",
+    "figure": null,
+    "difficulty": "medium",
+    "format": "choice",
+    "expectedSeconds": 90,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "Codex",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "Which comparison best supports the inference that moving a trip to the mill helped early-shift riders arrive before the bell?",
+    "choices": [
+      "From August to September, the on-time arrival rate rose 12 percentage points on Route 3 and 4 on Route 2.",
+      "From August to September, the on-time arrival rate rose 12 percentage points on Route 4 and 4 on Route 5.",
+      "From August to September, the on-time arrival rate rose 12 percentage points on Route 4 and 4 on Route 2.",
+      "From August to September, the on-time arrival rate rose 12 percentage points on Route 3 and 4 on Route 5."
+    ],
+    "solution": {
+      "answer": "From August to September, the on-time arrival rate rose 12 percentage points on Route 4 and 4 on Route 2.",
+      "explanation": "Routes 4 and 2 both gained 4 points before the change. After Route 4 moved its trip to the mill, it gained 12 points while Route 2 again gained 4. Route 5 had a different earlier trend, and Route 3 was already gaining 12 points before its trip home moved. Compare the earlier trends before using a route with an unchanged timetable to judge whether a schedule change may have helped."
+    }
+  },
+  {
+    "id": "ged.socialstudies.v3-confirm-01.sa4b",
+    "subject": "socialStudies",
+    "skill": "source-analysis",
+    "variantGroup": "courtyard-evening-water-pickup",
+    "passageGroup": "courtyard-evening-water-pickup-records",
+    "passage": "Fictional record | 4 October 1993 | Denset relief office | Coordinator Ruth Soma’s report to the town council\nAfter the flood, households could collect bottled water in the morning at the school courtyard, library or town hall. The council approved evening pickup at the school on September 8, and it began September 20 after repairs to the courtyard lights. The other two sites kept their morning hours. Below are the weekly counts of different households served at each site, in order for September 6–12, 13–19 and 20–26.\nSchool courtyard: 100, 122, 144\nLibrary: 98, 120, 130\nTown hall: 98, 108, 118",
+    "figure": null,
+    "difficulty": "medium",
+    "format": "choice",
+    "expectedSeconds": 90,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "Codex",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "Which comparison best supports the inference that evening pickup helped the school site serve more households in its first week of evening service?",
+    "choices": [
+      "Between the weeks of September 6–12 and 13–19, the school gained 22 households and town hall gained 10.",
+      "Between the weeks of September 13–19 and 20–26, the school gained 22 households and town hall gained 10.",
+      "Between the weeks of September 6–12 and 13–19, the school gained 22 households and the library gained 22.",
+      "Between the weeks of September 13–19 and 20–26, the school gained 22 households and the library gained 10."
+    ],
+    "solution": {
+      "answer": "Between the weeks of September 13–19 and 20–26, the school gained 22 households and the library gained 10.",
+      "explanation": "The school and library each gained 22 households in the preceding comparison, when both offered morning pickup only. In the first week of evening service, the school gained 22 again while the library gained 10. Town hall already trailed the school’s gains before the trial, so their later difference gives weaker evidence. Check when a change began and how a site with similar earlier growth fared over the same period."
+    }
+  },
+  {
+    "id": "ged.socialstudies.v3-confirm-01.sa6a",
+    "subject": "socialStudies",
+    "skill": "source-analysis",
+    "variantGroup": "footbridge-crossings-detour-petitions",
+    "passageGroup": "footbridge-crossings-detour-petitions-records",
+    "passage": "Fictional record A | 20 June 1912 | Marlet Ward works office | Bridge attendant Ira Penn’s tally instructions and extract for the works committee\nThe attendant headed each sheet with the time the watch ended. At the west-bank footbridge, the attendant made a stroke each time a member of the public finished crossing to the east bank. Employees on duty were excluded. The sheet headed Noon, June 12 began at dawn and shows 31 strokes.\n\nFictional record B | 19 June 1912 | Marlet Ward clerk’s office | Clerk Estelle Kern’s petition summary for the works committee\nBetween June 13 and 18, the clerk collected detour petitions. Each signer was asked whether they had crossed the west-bank footbridge to reach the east bank between dawn and noon on June 12. The clerk put one tick beside every yes and totaled the ticks for the committee.",
+    "figure": null,
+    "difficulty": "hard",
+    "format": "choice",
+    "expectedSeconds": 120,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "Codex",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "A historian wants to know how many trips the public made across the west-bank footbridge to the east bank on the morning of June 12. Which assessment best explains which record is more useful?",
+    "choices": [
+      "Record A is more useful. It counts completed morning trips, while B counts petition signers who reported making at least one.",
+      "Record A is more useful. It counts completed morning trips, while B counts the morning trips reported by petition signers.",
+      "Record B is more useful. It counts petition signers who reported making at least one morning trip, while A counts evening trips.",
+      "Record B is more useful. It counts the morning trips reported by petition signers, while A counts evening trips."
+    ],
+    "solution": {
+      "answer": "Record A is more useful. It counts completed morning trips, while B counts petition signers who reported making at least one.",
+      "explanation": "The noon heading marks the end of the watch. A’s 31 strokes record completed public trips from dawn to noon on June 12. B asks about that same morning, but its total gives each signer one tick even if the signer crossed more than once. Distinguish when the event happened from when testimony was gathered, and check whether each entry represents a trip or a person."
+    }
+  },
+  {
+    "id": "ged.socialstudies.v3-confirm-01.sa6b",
+    "subject": "socialStudies",
+    "skill": "source-analysis",
+    "variantGroup": "market-cart-register-unloading-rate",
+    "passageGroup": "market-cart-register-unloading-rate-records",
+    "passage": "Fictional record A | 4 September 1936 | Levett market office | Clerk Nora Buck’s bulletin worksheet for the market board\nThe bulletin’s “South Gate delivery carts” column shows 24 for July and 42 for August. Its July total comes from the new registration column. August had 24 new registrations and 18 renewals. The clerk added both columns for the August bulletin. Cart owners filed at the office. The papers came in whether or not the owner had made a delivery.\n\nFictional record B | 5 September 1936 | Levett market inspection office | Inspector Amos Ellis’s monthly summary for the market board\nThe inspection map calls the weighhouse gate South Gate. On each watch there, the inspector counted a visit when a cart unloaded goods. In July, there were 20 unloading visits over four opening-to-noon watches and 24 over four afternoon watches. In August, there were 40 unloading visits over eight opening-to-noon watches.",
+    "figure": null,
+    "difficulty": "hard",
+    "format": "choice",
+    "expectedSeconds": 120,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "Codex",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "A historian wants to know whether carts unloaded more often per morning at South Gate in August than in July. Which assessment best explains which record is more useful?",
+    "choices": [
+      "Record A is more useful. The bulletin counts both new registrations and renewals in August, while B compares watches at a different gate.",
+      "Record B is more useful. The watches show the same morning average in both months, while A adds renewals to August’s new registrations.",
+      "Record B is more useful. The watches show the same morning average in both months, while A counts only new registrations in both months.",
+      "Record A is more useful. The bulletin counts only new registrations in both months, while B compares watches at a different gate."
+    ],
+    "solution": {
+      "answer": "Record B is more useful. The watches show the same morning average in both months, while A adds renewals to August’s new registrations.",
+      "explanation": "The weighhouse gate is South Gate. B’s opening-to-noon counts give five unloading visits per morning in both months (20 ÷ 4 and 40 ÷ 8). The July afternoon watches cover different hours. A’s higher August total comes from adding renewals to the count of new registrations, and neither kind of filing records an unloading. Match the location and hours, then compare rates when the number of observation days differs."
+    }
+  }
+]

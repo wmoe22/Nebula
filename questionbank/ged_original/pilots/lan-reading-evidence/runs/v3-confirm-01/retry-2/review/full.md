@@ -1,0 +1,5 @@
+# Locked independent review
+
+| Label | Letter | Shortest route | Ambiguity | Difficulty | Prior exposure | Confidence | Shortcut |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Q001 | D | The fan rocks and Mina marks the lifting foot while leaving the reported dial alone. With the clock, she asks what a change of position reveals about the jam before either person attempts a fix. | Low. Both people see the clock hands catch, so “she notices” does not imply that she is the only one to see it. Marking the fan foot does not explicitly ask the visitor to diagnose it, but the clock scene distinctly establishes her diagnostic guidance. | Medium. The reader combines one clear clue from each scene and distinguishes diagnosis from practicing a repair. | None. | High. | No reliable passage-free cue. The options cross the same two distinctions with matching wording. The clock alone makes D plausible because no complaint is reported there, though the fan gives the direct contrast between a reported and an observed fault. |

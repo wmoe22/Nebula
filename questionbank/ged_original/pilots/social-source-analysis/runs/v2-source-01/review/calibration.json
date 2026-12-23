@@ -1,0 +1,32 @@
+[
+  {
+    "passage": "Stalls occupied on the first Saturday of each month, 2025 (fictional instructional data)\n\nMay \u2014 Cedar Market: 18 stalls; Moss Market: 34 stalls\nJune \u2014 Cedar Market: 23 stalls; Moss Market: 30 stalls\nJuly \u2014 Cedar Market: 28 stalls; Moss Market: 27 stalls",
+    "prompt": "How did the gap in occupied stalls between the markets change from May to July?",
+    "choices": [
+      "It narrowed from 16 stalls to 10 stalls, with Cedar Market moving ahead.",
+      "It narrowed from 7 stalls to 1 stall, with Cedar Market moving ahead.",
+      "It narrowed from 16 stalls to 1 stall, with Moss Market still ahead.",
+      "It narrowed from 16 stalls to 1 stall, with Cedar Market moving ahead."
+    ]
+  },
+  {
+    "passage": "1 day: 3 requests\n2 days: 2 requests\n3 days: 1 request\n4 days: 2 requests\n5 days: 1 request",
+    "prompt": "The table shows repair times for nine maintenance requests. What is the median repair time? Enter the exact number of days.",
+    "choices": []
+  },
+  {
+    "passage": "Stalls occupied on the first Saturday of each month, 2025 (fictional instructional data)\n\nMay \u2014 Cedar Market: 18 stalls; Moss Market: 34 stalls\nJune \u2014 Cedar Market: 23 stalls; Moss Market: 30 stalls\nJuly \u2014 Cedar Market: 28 stalls; Moss Market: 27 stalls",
+    "prompt": "How did the gap in occupied stalls between the markets change from May to July?",
+    "choices": [
+      "It narrowed from 16 stalls to 7 stalls, with Moss Market still ahead.",
+      "It widened from 7 stalls to 16 stalls, with Moss Market still ahead.",
+      "It narrowed from 16 stalls to 1 stall, with Moss Market still ahead.",
+      "It narrowed from 16 stalls to 1 stall, with Cedar Market moving ahead."
+    ]
+  },
+  {
+    "passage": "1 day: 2 requests\n2 days: 2 requests\n3 days: 1 request\n4 days: 3 requests\n5 days: 1 request",
+    "prompt": "The table shows repair times for nine maintenance requests. What is the median repair time? Enter the exact number of days.",
+    "choices": []
+  }
+]

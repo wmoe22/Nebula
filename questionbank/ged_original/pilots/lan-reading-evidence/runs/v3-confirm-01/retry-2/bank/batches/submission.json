@@ -1,0 +1,31 @@
+[
+  {
+    "id": "ged.languagearts.v3-confirm-01.re6a",
+    "subject": "languageArts",
+    "skill": "reading-evidence",
+    "variantGroup": "repair-cafe-choosing-what-to-check",
+    "passageGroup": "repair-cafe-fan-foot-and-clock-hands",
+    "passage": "At the repair café a visitor brought Mina a desk fan. He said the speed dial would stick halfway around. While he was talking, Mina set the fan on the bench. It rocked when she pressed on the base. She left the dial alone, put a strip of tape beside the foot that lifted, and set out a flashlight and a screwdriver. Someone called her to the next bench. She told the visitor to begin with the spot she had marked when he had room to work.\n\nThe next Saturday a neighbor brought in a clock. Mina steadied it while he turned the knob to set the time. They were both watching when the minute hand caught against the hour hand. The neighbor reached for a screwdriver. Mina held a dark card behind the brass hands so he could see the gap between them. With the clock upright, he turned the knob again and saw the hands touch. With the clock lying flat, he watched them clear each other. He reached for the screwdriver again. Mina asked what the difference between the two positions told him about the jam.",
+    "figure": null,
+    "difficulty": "hard",
+    "format": "choice",
+    "expectedSeconds": 120,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "Codex",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "What do the two scenes suggest about how Mina guides people at the repair café?",
+    "choices": [
+      "She starts with the fault she notices and helps the owner practice fixing it.",
+      "She starts with the fault the owner reports and helps the owner work out its cause.",
+      "She starts with the fault she notices and helps the owner work out its cause.",
+      "She starts with the fault the owner reports and helps the owner practice fixing it."
+    ],
+    "solution": {
+      "answer": "She starts with the fault she notices and helps the owner work out its cause.",
+      "explanation": "The visitor reports a sticking dial, but Mina directs him to the fan foot she sees lift. The tools could be for examining the foot or fixing it. Mina and the neighbor see the clock hands catch together. She helps him see what changes when the clock lies flat and asks what that difference tells him. The screwdriver might make it seem like a lesson in fixing the clock, but Mina is helping him work out why it jams. To infer how someone guides others, look at what they choose to focus on and what they help the other person learn."
+    }
+  }
+]

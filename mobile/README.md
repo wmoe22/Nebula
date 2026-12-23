@@ -1,17 +1,15 @@
-# jlpt_n5_mobile
+# Nebula mobile
 
-A new Flutter project.
+## Learner password recovery
 
-## Getting Started
+The phone app requests an email code from **Forgot password?** on the sign-in screen. The learner enters the code, chooses a new password, and returns to sign-in. The recovery session stays separate from the learner session.
 
-This project is a starting point for a Flutter application.
+The local Supabase configuration loads [the bilingual recovery email](../supabase/templates/recovery.html). Before releasing the app, install that template in the hosted Supabase **Reset password** email settings and confirm that SMTP delivers it. Use a test learner to verify delivery, wrong and expired codes, resending, completing the reset, and signing in with the new password on Android and iOS. [Supabase recovery email templates](https://supabase.com/docs/guides/auth/auth-email-templates)
 
-A few resources to get you started if this is your first Flutter project:
+## Flutter setup
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+Settings uses the /support, /privacy and /terms pages on https://testtake.vercel.app when build values are blank. Override them with `--dart-define=SUPPORT_URL=…`, `--dart-define=PRIVACY_POLICY_URL=…`, and `--dart-define=TERMS_OF_SERVICE_URL=…`. Android release CI reads the matching repository variables. Settings marks an invalid or non-HTTPS override as unavailable.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Deploy the account API and migration `0017` before verifying **Delete account** with a disposable account. Check that it signs out, removes the account’s study progress and submitted reports, and leaves a second account intact. Verify subscription management separately in each store.
+
+See [local setup](../docs/development/SETUP.md) and the [GED feature map](../docs/architecture/OVERVIEW.md). From the project root, run `./run mobile -d DEVICE_ID`. Run `flutter test` inside `mobile/`.

@@ -1,0 +1,9 @@
+assignment,id,panel,context,passed,flags,weak,split,reader_a,reader_b,marks_a,marks_b
+mU002,J003,0,sm2,0,,True,False,0,0,4 4 4 2 4 4 4 4 4,4 4 4 3 4 4 4 4 4
+mU008,J001,1,sm1,1,,False,False,1,1,5 5 4 4 4 5 4 5 5,4 4 4 4 4 4 4 4 4
+mU016,J005,0,sm0,1,,False,False,1,1,4 4 4 4 4 4 3 4 4,4 4 4 4 4 4 3 4 4
+mU029,J004,0,sm2,1,,False,False,1,1,4 4 4 4 4 4 3 4 4,4 4 4 4 4 4 3 4 4
+mU038,J007,1,sm0,1,,False,False,1,1,5 5 4 4 5 4 4 5 5,4 4 4 4 4 4 4 4 4
+mU066,J002,0,sm2,0,bypass,False,True,1,0,4 4 4 4 4 4 4 4 4,4 4 2 3 4 4 4 4 4
+xU005,J008,1,sx0,1,,False,False,1,1,5 4 4 4 5 5 4 4 5,4 4 4 4 4 4 4 4 4
+xU089,J006,1,sx2,1,,False,False,1,1,5 4 4 4 5 5 4 4 5,4 4 4 4 4 4 4 4 4

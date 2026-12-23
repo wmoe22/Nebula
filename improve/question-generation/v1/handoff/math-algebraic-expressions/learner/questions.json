@@ -1,0 +1,58 @@
+[
+  {
+    "label": "Q001",
+    "prompt": "What is the value of 3a − b^2 when a = −2 and b = −4? The notation b^2 means b squared. Enter a number.",
+    "format": "short",
+    "choices": []
+  },
+  {
+    "label": "Q002",
+    "prompt": "Which expression is equivalent to 3(2y − 5) − 2(4y − 3) + y?",
+    "format": "choice",
+    "choices": [
+      "−y − 21",
+      "−y − 9",
+      "3y − 9",
+      "−2y − 8"
+    ]
+  },
+  {
+    "label": "Q003",
+    "prompt": "What is the value of 4m + 3 when m = 6? Enter a number.",
+    "format": "short",
+    "choices": []
+  },
+  {
+    "label": "Q004",
+    "prompt": "Which expression is equivalent to 4(2x − 3) + 3x?",
+    "format": "choice",
+    "choices": [
+      "11x − 3",
+      "5x − 12",
+      "11x + 12",
+      "11x − 12"
+    ]
+  },
+  {
+    "label": "Q005",
+    "prompt": "A stage crew uses 9 feet of cable to connect the control board and 6 more feet of cable for each microphone. Let m be the number of microphones. Which expression gives the total length of cable the crew uses, in feet?",
+    "format": "choice",
+    "choices": [
+      "9 + 6m",
+      "6 + 9m",
+      "15m",
+      "6(m + 9)"
+    ]
+  },
+  {
+    "label": "Q006",
+    "prompt": "A volunteer divides p seed packets equally among 6 tables. Which expression gives the number of packets each table receives?",
+    "format": "choice",
+    "choices": [
+      "6p",
+      "p − 6",
+      "p ÷ 6",
+      "6 ÷ p"
+    ]
+  }
+]

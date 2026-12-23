@@ -1,0 +1,17 @@
+[
+  {
+    "label": "Q001",
+    "prompt": "How many seed packets did the Alder station collect on Sunday?",
+    "format": "choice",
+    "choices": [
+      "28 seed packets",
+      "8 seed packets",
+      "16 seed packets",
+      "12 seed packets"
+    ],
+    "figure": {
+      "file": "Q001.png",
+      "description": "Bar chart titled Garden seed exchange. The horizontal scale is seed packets collected, from 0 to 32 in steps of 4. Each station has a Saturday and a Sunday bar. Saturday and Sunday counts, respectively: Alder 28 and 16, Birch 8 and 32, Cedar 24 and 28, Maple 20 and 28."
+    }
+  }
+]

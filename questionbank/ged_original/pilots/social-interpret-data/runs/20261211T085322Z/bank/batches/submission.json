@@ -1,0 +1,175 @@
+[
+  {
+    "id": "ged.socialstudies.city-street-tree-counts",
+    "subject": "socialStudies",
+    "skill": "interpret-data",
+    "variantGroup": "interpret-data.city-street-tree-counts",
+    "passageGroup": "interpret-data.city-street-tree-counts",
+    "passage": "Bramblewick street-tree register, 2024 (fictional instructional data). The chart counts new street trees planted by the city in each ward.",
+    "figure": {
+      "file": "street-trees-2024.png",
+      "description": "Bar chart titled Street trees planted, 2024. The horizontal axis lists four city wards. The vertical axis is the number of trees planted, from 0 to 36 in steps of 6 trees. North has 18 trees, East has 30, South has 24, and West has 12."
+    },
+    "difficulty": "easy",
+    "format": "choice",
+    "expectedSeconds": 60,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "OpenAI Codex (GPT-6.2 Sol, medium)",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "How many street trees did the city plant in the South ward in 2024?",
+    "choices": [
+      "12 trees",
+      "24 trees",
+      "18 trees",
+      "30 trees"
+    ],
+    "solution": {
+      "answer": "24 trees",
+      "explanation": "Locate South on the horizontal axis. The top of the South bar aligns with 24 on the vertical axis, which gives the number of new street trees planted there."
+    }
+  },
+  {
+    "id": "ged.socialstudies.historical-water-connections-table",
+    "subject": "socialStudies",
+    "skill": "interpret-data",
+    "variantGroup": "interpret-data.historical-water-connections-table",
+    "passageGroup": "interpret-data.historical-water-connections-table",
+    "passage": "Rook’s End waterworks register (fictional instructional data)\nNewly connected homes by year\n\n1911: 31 homes\n1912: 39 homes\n1913: 48 homes\n1914: 43 homes",
+    "figure": null,
+    "difficulty": "easy",
+    "format": "short",
+    "expectedSeconds": 60,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "OpenAI Codex (GPT-6.2 Sol, medium)",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "How many homes did the town connect to its water system in 1913? Enter the number only.",
+    "choices": [],
+    "solution": {
+      "answer": "48",
+      "explanation": "Read the row labeled 1913. It lists 48 homes newly connected that year.",
+      "accepted": [
+        "48"
+      ]
+    }
+  },
+  {
+    "id": "ged.socialstudies.seasonal-market-stall-gap",
+    "subject": "socialStudies",
+    "skill": "interpret-data",
+    "variantGroup": "interpret-data.seasonal-market-stall-gap",
+    "passageGroup": "interpret-data.seasonal-market-stall-gap",
+    "passage": "Stalls occupied on the first Saturday of each month, 2025 (fictional instructional data)\n\nMay — Cedar Market: 18 stalls; Moss Market: 34 stalls\nJune — Cedar Market: 23 stalls; Moss Market: 30 stalls\nJuly — Cedar Market: 28 stalls; Moss Market: 27 stalls",
+    "figure": null,
+    "difficulty": "medium",
+    "format": "choice",
+    "expectedSeconds": 90,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "OpenAI Codex (GPT-6.2 Sol, medium)",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "How did the gap in occupied stalls between the markets change from May to July?",
+    "choices": [
+      "It narrowed from 16 stalls to 7 stalls, with Moss Market still ahead.",
+      "It widened from 7 stalls to 16 stalls, with Moss Market still ahead.",
+      "It narrowed from 16 stalls to 1 stall, with Moss Market still ahead.",
+      "It narrowed from 16 stalls to 1 stall, with Cedar Market moving ahead."
+    ],
+    "solution": {
+      "answer": "It narrowed from 16 stalls to 1 stall, with Cedar Market moving ahead.",
+      "explanation": "In May, Moss led by 34 − 18 = 16 stalls. In July, Cedar had 28 stalls and Moss had 27, so Cedar led by 1 stall. The gap narrowed and the market in front changed."
+    }
+  },
+  {
+    "id": "ged.socialstudies.walking-commute-share-change",
+    "subject": "socialStudies",
+    "skill": "interpret-data",
+    "variantGroup": "interpret-data.walking-commute-share-change",
+    "passageGroup": "interpret-data.walking-commute-share-change",
+    "passage": "Shore Ward commute surveys, 2025 (fictional instructional data)\nCounts of surveyed employed adults and those who walked to work\n\nSpring: 400 surveyed; 80 walked\nAutumn: 420 surveyed; 105 walked",
+    "figure": null,
+    "difficulty": "medium",
+    "format": "short",
+    "expectedSeconds": 90,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "OpenAI Codex (GPT-6.2 Sol, medium)",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "By how many percentage points did the share who walked to work increase from spring to autumn? Enter the number only.",
+    "choices": [],
+    "solution": {
+      "answer": "5",
+      "explanation": "For each survey, divide the number who walked by the number surveyed in that season. Spring was 80/400 = 20%; autumn was 105/420 = 25%. The difference is 5 percentage points.",
+      "accepted": [
+        "5"
+      ]
+    }
+  },
+  {
+    "id": "ged.socialstudies.canal-crossing-access-survey",
+    "subject": "socialStudies",
+    "skill": "interpret-data",
+    "variantGroup": "interpret-data.canal-crossing-access-survey",
+    "passageGroup": "interpret-data.canal-crossing-access-survey",
+    "passage": "Canal district access counts, 2023 and 2024 (fictional instructional data)\nPercentage of households in each town within 1 kilometer of a public canal crossing\n\nWillow: 50% in 2023; 60% in 2024\nReed: 50% in 2023; 45% in 2024\nAlder: 40% in 2023; 40% in 2024",
+    "figure": null,
+    "difficulty": "medium",
+    "format": "choice",
+    "expectedSeconds": 90,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "OpenAI Codex (GPT-6.2 Sol, medium)",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "Which statement is supported for the towns and years shown?",
+    "choices": [
+      "Willow was the only town where the share living within 1 kilometer of a crossing increased.",
+      "Willow had a higher share living within 1 kilometer of a crossing than either other town in both years.",
+      "Reed had the fewest households within 1 kilometer of a crossing in 2024.",
+      "Willow will have a larger share living within 1 kilometer of a crossing in 2025 than it did in 2024."
+    ],
+    "solution": {
+      "answer": "Willow was the only town where the share living within 1 kilometer of a crossing increased.",
+      "explanation": "Willow’s share rose from 50% to 60%, Reed’s fell from 50% to 45%, and Alder’s stayed at 40%. Willow tied with Reed in 2023. The displayed shares apply to the listed period, and the number of households in each town would be needed to compare counts."
+    }
+  },
+  {
+    "id": "ged.socialstudies.alert-enrollment-count-versus-rate",
+    "subject": "socialStudies",
+    "skill": "interpret-data",
+    "variantGroup": "interpret-data.alert-enrollment-count-versus-rate",
+    "passageGroup": "interpret-data.alert-enrollment-count-versus-rate",
+    "passage": "Rindle City emergency-alert enrollment at the end of 2025 (fictional instructional data)\n\nAlder Ward: 360 households enrolled out of 600 eligible\nCreek Ward: 260 households enrolled out of 500 eligible\nBridge Ward: 180 households enrolled out of 240 eligible\n\nA city newsletter claims that Alder had both the most households enrolled and the highest share of eligible households enrolled.",
+    "figure": null,
+    "difficulty": "hard",
+    "format": "choice",
+    "expectedSeconds": 120,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "OpenAI Codex (GPT-6.2 Sol, medium)",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "Which conclusion best evaluates the newsletter’s claim using the data?",
+    "choices": [
+      "Both parts are correct because Alder recorded the most enrollments and had the largest number of eligible households.",
+      "Only the first part is correct. Alder had the most enrollments, while Bridge had the highest enrollment rate at 75%.",
+      "Both parts are wrong because Bridge had the highest enrollment rate, so it must also have had the most households enrolled.",
+      "Only the first part is correct. Alder accounted for 45% of all enrollments across the three wards, which is its enrollment rate."
+    ],
+    "solution": {
+      "answer": "Only the first part is correct. Alder had the most enrollments, while Bridge had the highest enrollment rate at 75%.",
+      "explanation": "Alder’s 360 enrollments are the largest count. The rates divide each ward’s enrollments by that ward’s eligible households: Alder 360/600 = 60%, Creek 260/500 = 52%, and Bridge 180/240 = 75%. Bridge leads on rate, so only the count portion of the claim is correct."
+    }
+  }
+]

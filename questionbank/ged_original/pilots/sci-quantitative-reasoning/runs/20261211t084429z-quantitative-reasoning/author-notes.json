@@ -1,0 +1,52 @@
+{
+  "author": "Codex GPT-6.2 Sol author (quantitative-reasoning pilot)",
+  "model": "GPT-6.2 Sol",
+  "settings": {
+    "modelSelection": "explicit dispatch override",
+    "reasoningEffort": "medium",
+    "temperature": null,
+    "seed": null
+  },
+  "startedUtc": "2026-12-11T08:44:29Z",
+  "briefFrozenUtc": "2026-12-11T08:44:29Z",
+  "originalSubmissionUtc": "2026-12-11T08:46:12Z",
+  "retriesBeforeSubmission": 0,
+  "cost": null,
+  "provenance": {
+    "authoringInputs": [
+      "agent_prompts/sci/quantitative-reasoning.md",
+      "agent_prompts/README.md",
+      "questionbank/ged_original/BLUEPRINT.md",
+      "questionbank/ged_original/GENERATION_PILOT.md",
+      "questionbank/ged_original/README.md",
+      "questionbank/ged_original/item_template.json"
+    ],
+    "textAndData": "All settings, measurements, prompts, choices, and explanations are independently authored. The numerical values and test observations are invented for instruction. Unit relationships and the pressure formula are standard and supplied where needed.",
+    "privateCalibrationMaterialsConsulted": false,
+    "media": []
+  },
+  "reasoningAndChecks": {
+    "QR1": "Divide meters by seconds. Use 3 and 3.0 as valid entries and reject 108, which multiplies distance and time.",
+    "QR2": [
+      "A treats density as mass of the entire sample.",
+      "B treats density as volume of the entire sample.",
+      "C reads the ratio in reverse."
+    ],
+    "QR3": "Select both Tray B values, subtract their liter readings, and convert L to mL. Use 230 and 230.0 as valid entries and reject 0.23, which has the correct numeric value in liters.",
+    "QR4": [
+      "A multiplies force by base area.",
+      "C reports a force unit for the pressure calculation.",
+      "D divides force by base length, omitting the other base dimension."
+    ],
+    "QR5": [
+      "B compares raw counts with different sample sizes.",
+      "C substitutes the passed share for the caught share.",
+      "D equates two proportions because both exceed one half."
+    ],
+    "QR6": [
+      "A compares the 170 mL difference between bypass volumes and treats that saving as the delivery difference.",
+      "B compares 1,050 mL versus 900 mL before bypass losses.",
+      "D deducts the bypass for A but compares its 720 mL channel volume against B’s 1,050 mL gross volume."
+    ]
+  }
+}

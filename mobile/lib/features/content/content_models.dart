@@ -232,6 +232,8 @@ class QuestionItem {
     required this.options,
     required this.correctAnswer,
     required this.explanationMy,
+    this.explanationEn,
+    this.conceptId,
     this.difficulty = QuestionDifficulty.medium,
     this.audioUrl,
     this.localAudioPath,
@@ -251,6 +253,8 @@ class QuestionItem {
       options: rawOptions.map((o) => o.toString()).toList(),
       correctAnswer: json['correct_answer'] as String,
       explanationMy: json['explanation_my'] as String,
+      explanationEn: json['explanation_en'] as String?,
+      conceptId: json['concept_id'] as String?,
       difficulty: QuestionDifficulty.fromWire(json['difficulty']?.toString()),
       audioUrl: json['audio_url'] as String?,
     );
@@ -267,11 +271,17 @@ class QuestionItem {
   final List<String> options;
   final String correctAnswer;
   final String explanationMy;
+  final String? explanationEn;
+  final String? conceptId;
   final QuestionDifficulty difficulty;
   final String? audioUrl;
   final String? localAudioPath;
 
-  QuestionItem withAnswer(String answer, String explanation) => QuestionItem(
+  QuestionItem withAnswer(
+    String answer,
+    String explanation, {
+    String? englishExplanation,
+  }) => QuestionItem(
     id: id,
     lessonId: lessonId,
     sortOrder: sortOrder,
@@ -283,6 +293,8 @@ class QuestionItem {
     options: options,
     correctAnswer: answer,
     explanationMy: explanation,
+    explanationEn: englishExplanation ?? explanationEn,
+    conceptId: conceptId,
     difficulty: difficulty,
     audioUrl: audioUrl,
     localAudioPath: localAudioPath,

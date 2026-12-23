@@ -1,0 +1,222 @@
+[
+  {
+    "slot": "CE4",
+    "catalog": [
+      {
+        "subject": "math",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.math.fixture-diagnostic",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "math-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Rates and percentages",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.math.fixture-practice",
+            "skill": "unit-rates",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "math-fixture-practice",
+            "difficulty": "medium",
+            "topic": "Rates and percentages",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "languageArts",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.languagearts.fixture-diagnostic",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "languagearts-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Reading comprehension",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.languagearts.fixture-practice",
+            "skill": "reading-evidence",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "languagearts-fixture-practice",
+            "difficulty": "medium",
+            "topic": "Reading comprehension",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "science",
+        "stimuli": {},
+        "questions": [
+          {
+            "id": "ged.science.fixture-diagnostic",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "science-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Experiments and data",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 1,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          },
+          {
+            "id": "ged.science.fixture-practice",
+            "skill": "experimental-design",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "science-fixture-practice",
+            "difficulty": "medium",
+            "topic": "Experiments and data",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "socialStudies",
+        "stimuli": {
+          "civic-evidence.county-city-swimming-closure-authority": "Stonehaven City and Briar County · Swimming area agreement (fictional)\n\nThe city parks department may order a closure at a city-run swimming area if a repair plan puts the public entrance inside an active work zone. The county health office can order a water-safety closure when the county laboratory confirms contamination. Site staff put closure orders into effect by posting signs.\n\nAt a city-run swimming area, parks crews begin replacing boards along the only entrance, which the repair plan shows inside the active work zone. A county health inspector takes a water sample after a field test suggests contamination. The sample has been sent to the county laboratory and the result is pending."
+        },
+        "questions": [
+          {
+            "id": "ged.socialstudies.county-city-swimming-closure-authority",
+            "skill": "civic-evidence",
+            "format": "choice",
+            "prompt": "Who has authority under the agreement to order a temporary closure at this point?",
+            "expectedSeconds": 90,
+            "variantGroup": "civic-evidence.county-city-swimming-closure-authority",
+            "difficulty": "medium",
+            "topic": "Civics and government",
+            "diagnostic": false,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "The city parks department, because the repair plan puts the public entrance in an active work zone.",
+              "explanation": "The city’s repair trigger is met because the entrance is inside the active work zone. The county investigation is underway, and the county laboratory has yet to confirm contamination. Under the agreement, site staff carry out an order after the authorized office issues it."
+            },
+            "number": 1,
+            "choices": [
+              "The county health office, because its inspector took a sample after the field test.",
+              "The city parks department, because the repair plan puts the public entrance in an active work zone.",
+              "Both offices, because the city has begun repairs and the county is investigating the water.",
+              "Site staff, because they are responsible for posting closure signs."
+            ],
+            "passageGroup": "socialStudies.civic-evidence.county-city-swimming-closure-authority",
+            "stimulus": "civic-evidence.county-city-swimming-closure-authority"
+          },
+          {
+            "id": "ged.socialstudies.fixture-diagnostic",
+            "skill": "source-analysis",
+            "format": "choice",
+            "prompt": "Fixture for catalog prerequisites",
+            "expectedSeconds": 90,
+            "variantGroup": "socialstudies-fixture-diagnostic",
+            "difficulty": "medium",
+            "topic": "Historical sources",
+            "diagnostic": true,
+            "reserveForTest": false,
+            "solution": {
+              "answer": "One",
+              "explanation": "Fixture only"
+            },
+            "number": 2,
+            "choices": [
+              "One",
+              "Two"
+            ]
+          }
+        ]
+      }
+    ],
+    "id": "ged.socialstudies.county-city-swimming-closure-authority",
+    "subject": "socialStudies",
+    "format": "choice",
+    "prompt": "Who has authority under the agreement to order a temporary closure at this point?",
+    "passage": "Stonehaven City and Briar County · Swimming area agreement (fictional)\n\nThe city parks department may order a closure at a city-run swimming area if a repair plan puts the public entrance inside an active work zone. The county health office can order a water-safety closure when the county laboratory confirms contamination. Site staff put closure orders into effect by posting signs.\n\nAt a city-run swimming area, parks crews begin replacing boards along the only entrance, which the repair plan shows inside the active work zone. A county health inspector takes a water sample after a field test suggests contamination. The sample has been sent to the county laboratory and the result is pending.",
+    "choices": [
+      "The county health office, because its inspector took a sample after the field test.",
+      "The city parks department, because the repair plan puts the public entrance in an active work zone.",
+      "Both offices, because the city has begun repairs and the county is investigating the water.",
+      "Site staff, because they are responsible for posting closure signs."
+    ],
+    "entry": "The city parks department, because the repair plan puts the public entrance in an active work zone.",
+    "asset": null,
+    "figurePath": null,
+    "description": null,
+    "explanation": "The city’s repair trigger is met because the entrance is inside the active work zone. The county investigation is underway, and the county laboratory has yet to confirm contamination. Under the agreement, site staff carry out an order after the authorized office issues it.",
+    "probes": {}
+  }
+]

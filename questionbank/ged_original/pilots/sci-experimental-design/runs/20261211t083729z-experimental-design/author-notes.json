@@ -1,0 +1,66 @@
+{
+  "author": "Codex GPT-6.2 Sol author (experimental-design pilot)",
+  "model": "GPT-6.2 Sol",
+  "settings": {
+    "modelSelection": "explicit dispatch override",
+    "reasoningEffort": "medium",
+    "temperature": null,
+    "seed": null
+  },
+  "startedUtc": "2026-12-11T08:37:29Z",
+  "briefFrozenUtc": "2026-12-11T08:37:29Z",
+  "originalSubmissionUtc": "2026-12-11T08:39:29Z",
+  "retriesBeforeSubmission": 0,
+  "cost": null,
+  "provenance": {
+    "authoringInputs": [
+      "agent_prompts/sci/experimental-design.md",
+      "agent_prompts/README.md",
+      "questionbank/ged_original/BLUEPRINT.md",
+      "questionbank/ged_original/GENERATION_PILOT.md",
+      "questionbank/ged_original/README.md",
+      "questionbank/ged_original/item_template.json"
+    ],
+    "textAndData": "The scenarios, proposed methods, prompts, options, and explanations were independently written in-house. Given dimensions, masses described as equal, and stated times are fictional design conditions for instructional use. No actual observations or experimental results are presented.",
+    "privateCalibrationMaterialsConsulted": false,
+    "media": []
+  },
+  "designEvidence": {
+    "ED1": {
+      "manipulated": "Strip length",
+      "measured": "Downward deflection of the free end",
+      "controlled": "Material, width, length under clamp, and hanging weight",
+      "distractors": ["A selects a control.", "C selects a control that applies the load.", "D selects the measured outcome."]
+    },
+    "ED2": {
+      "manipulated": "Sleeve type",
+      "measured": "Decrease in water temperature across 10 minutes",
+      "controlled": "Cups, starting water amount and temperature, room, and elapsed time",
+      "distractors": ["A selects the common starting baseline.", "B selects ambient temperature.", "C selects the final difference from ambient rather than the change over time."]
+    },
+    "ED3": {
+      "manipulated": "Wheel material",
+      "measured": "Distance after leaving the ramp",
+      "controlled": "Wheel diameter, start mark, car body, ramp, release method, and floor",
+      "distractors": ["B also changes wheel diameter.", "C changes both wheel diameter and start mark.", "D also changes start mark."]
+    },
+    "ED4": {
+      "manipulated": "Paper towel brand",
+      "measured": "Water mass retained after dripping, obtained by subtracting dry mass from wet mass",
+      "controlled": "Sheet size, soak time, drip time, and scale",
+      "distractors": ["A alleges a size variation despite equal-size sheets.", "B treats the water already lost as part of the wet weighing.", "D alleges a timing variation despite common soak time."]
+    },
+    "ED5": {
+      "manipulated": "Felt pad presence",
+      "measured": "Chair sliding sound level",
+      "controlled": "Chair, path, meter position, and pace under the proposed improvement",
+      "distractors": ["B changes meter sensitivity to the sound source without addressing pace.", "C confounds pad condition with volunteer and pace.", "D replaces the intended outcome with duration."]
+    },
+    "ED6": {
+      "manipulated": "Cardboard under the tray",
+      "measured": "Mass of liquid water collected after 12 minutes",
+      "controlled": "Tray type, starting ice mass, and elapsed time. Paired daily trials and alternate positions reduce sunlight differences in the comparison.",
+      "distractors": ["A assumes the same site has the same sunlight on different days.", "C treats equal ice masses as controlling the sunlight variation.", "D confuses balanced assignment to spots with equal sunlight at the spots."]
+    }
+  }
+}

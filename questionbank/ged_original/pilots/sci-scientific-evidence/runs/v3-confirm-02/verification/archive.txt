@@ -1,0 +1,59 @@
+questionbank/ged_original/pilots/sci-scientific-evidence/runs/v3-confirm-02/brief.md: OK
+questionbank/ged_original/pilots/sci-scientific-evidence/runs/v3-confirm-02/review/calibration-editor.md: OK
+questionbank/ged_original/pilots/sci-scientific-evidence/runs/v3-confirm-02/review/calibration-reader.md: OK
+questionbank/ged_original/pilots/sci-scientific-evidence/runs/v3-confirm-02/review/calibration-recheck.md: OK
+questionbank/ged_original/pilots/sci-scientific-evidence/runs/v3-confirm-01/review/controls.json: OK
+questionbank/ged_original/pilots/sci-scientific-evidence/runs/v3-confirm-02/bank/batches/submission.json: OK
+questionbank/ged_original/pilots/sci-scientific-evidence/runs/v3-confirm-02/author-notes.md: OK
+questionbank/ged_original/pilots/sci-scientific-evidence/runs/v3-confirm-02/review/round-1/editor.json: OK
+questionbank/ged_original/pilots/sci-scientific-evidence/runs/v3-confirm-02/review/round-1/private-map.json: OK
+questionbank/ged_original/pilots/sci-scientific-evidence/runs/v3-confirm-02/review/round-1/reader.json: OK
+questionbank/ged_original/pilots/sci-scientific-evidence/runs/v3-confirm-02/review/round-1/learner/questions.json: OK
+questionbank/ged_original/pilots/sci-scientific-evidence/runs/v3-confirm-02/review/design.json: OK
+questionbank/ged_original/pilots/sci-scientific-evidence/runs/v3-confirm-02/review/first.json: OK
+questionbank/ged_original/pilots/sci-scientific-evidence/runs/v3-confirm-02/review/neither.json: OK
+questionbank/ged_original/pilots/sci-scientific-evidence/runs/v3-confirm-02/review/second.json: OK
+questionbank/ged_original/pilots/sci-scientific-evidence/runs/v3-confirm-02/review/blind-editor.md: OK
+questionbank/ged_original/pilots/sci-scientific-evidence/runs/v3-confirm-02/review/blind-reader.md: OK
+questionbank/ged_original/pilots/sci-scientific-evidence/runs/v3-confirm-02/review/first.md: OK
+questionbank/ged_original/pilots/sci-scientific-evidence/runs/v3-confirm-02/review/second.md: OK
+questionbank/ged_original/pilots/sci-scientific-evidence/runs/v3-confirm-02/review/neither.md: OK
+questionbank/ged_original/pilots/sci-scientific-evidence/runs/v3-confirm-02/review/design.md: OK
+questionbank/ged_original/pilots/sci-scientific-evidence/runs/v3-confirm-02/repairs/brief.md: OK
+questionbank/ged_original/pilots/sci-scientific-evidence/runs/v3-confirm-02/review/editorial.md: OK
+questionbank/ged_original/pilots/sci-scientific-evidence/runs/v3-confirm-02/review/ratings.csv: OK
+questionbank/ged_original/pilots/sci-scientific-evidence/runs/v3-confirm-02/review/responses.json: OK
+questionbank/ged_original/pilots/sci-scientific-evidence/runs/v3-confirm-02/review/calibration-check.md: OK
+questionbank/ged_original/pilots/sci-scientific-evidence/runs/v3-confirm-02/repairs/bank/batches/submission.json: OK
+questionbank/ged_original/pilots/sci-scientific-evidence/runs/v3-confirm-02/repairs/author-notes.md: OK
+questionbank/ged_original/pilots/sci-scientific-evidence/runs/v3-confirm-02/repairs/review/round-1/editor.json: OK
+questionbank/ged_original/pilots/sci-scientific-evidence/runs/v3-confirm-02/repairs/review/round-1/private-map.json: OK
+questionbank/ged_original/pilots/sci-scientific-evidence/runs/v3-confirm-02/repairs/review/round-1/reader.json: OK
+questionbank/ged_original/pilots/sci-scientific-evidence/runs/v3-confirm-02/repairs/review/round-1/learner/questions.json: OK
+questionbank/ged_original/pilots/sci-scientific-evidence/runs/v3-confirm-02/repairs/review/design.json: OK
+questionbank/ged_original/pilots/sci-scientific-evidence/runs/v3-confirm-02/repairs/review/first.json: OK
+questionbank/ged_original/pilots/sci-scientific-evidence/runs/v3-confirm-02/repairs/review/neither.json: OK
+questionbank/ged_original/pilots/sci-scientific-evidence/runs/v3-confirm-02/repairs/review/second.json: OK
+questionbank/ged_original/pilots/sci-scientific-evidence/runs/v3-confirm-02/repairs/review/first.md: OK
+questionbank/ged_original/pilots/sci-scientific-evidence/runs/v3-confirm-02/repairs/review/second.md: OK
+questionbank/ged_original/pilots/sci-scientific-evidence/runs/v3-confirm-02/repairs/review/blind-editor.md: OK
+questionbank/ged_original/pilots/sci-scientific-evidence/runs/v3-confirm-02/repairs/review/design.md: OK
+questionbank/ged_original/pilots/sci-scientific-evidence/runs/v3-confirm-02/repairs/review/neither.md: OK
+questionbank/ged_original/pilots/sci-scientific-evidence/runs/v3-confirm-02/repairs/review/responses.json: OK
+questionbank/ged_original/pilots/sci-scientific-evidence/runs/v3-confirm-02/repairs/review/editorial.md: OK
+questionbank/ged_original/pilots/sci-scientific-evidence/runs/v3-confirm-02/repairs/review/ratings.csv: OK
+questionbank/ged_original/pilots/sci-scientific-evidence/runs/v3-confirm-02/candidates/batches/practice.json: OK
+v3-confirm-02 2 items matched to full packets and ratings
+editor matched ['Q001', 'Q002']
+reader matched ['Q001', 'Q002']
+first matched ['Q001', 'Q002']
+second matched []
+neither matched ['Q002']
+design matched ['Q001', 'Q002']
+repairs 2 items matched to full packets and ratings
+editor matched ['Q001', 'Q002']
+first matched ['Q002']
+second matched ['Q002']
+neither matched ['Q002']
+design matched []
+Two isolated candidates match the reviewed revisions except for difficulty.

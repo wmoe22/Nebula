@@ -1,0 +1,118 @@
+[
+  {
+    "id": "ged.socialstudies.v3-confirm-01.sa4a",
+    "subject": "socialStudies",
+    "skill": "source-analysis",
+    "variantGroup": "mill-early-shift-shuttle",
+    "passageGroup": "mill-early-shift-shuttle-records",
+    "passage": "Fictional record | 3 October 1978 | Orven Mill transit office | Dispatcher Lena Vale’s memo to shift supervisors\nThe September timetable changed both Routes 3 and 4, which carry workers on the mill’s early shift. Route 3 moved its trip home to just after the shift ended. Route 4 moved its trip to the mill so that it arrived before the shift began. Route 2 carries afternoon-shift workers, and Route 5 carries the noon maintenance crew. Timekeepers compared August and September, counting riders who reached the mill before the bell for their own shift. The number rose by 14 on each of the four routes.",
+    "figure": null,
+    "difficulty": "medium",
+    "format": "choice",
+    "expectedSeconds": 90,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "Codex",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "Which finding best supports the inference that the September timetable change for travel to the early shift helped more workers arrive before their shift began?",
+    "choices": [
+      "On Route 2, 14 more riders reached the mill before their shift bell in September than in August.",
+      "On Route 3, 14 more riders reached the mill before their shift bell in September than in August.",
+      "On Route 4, 14 more riders reached the mill before their shift bell in September than in August.",
+      "On Route 5, 14 more riders reached the mill before their shift bell in September than in August."
+    ],
+    "solution": {
+      "answer": "On Route 4, 14 more riders reached the mill before their shift bell in September than in August.",
+      "explanation": "The timetable moved Route 4’s trip to the mill ahead of the early-shift bell, and the count shows more of its riders arrived before that bell. Route 3 also serves the early shift and gained 14 on-time riders, but its schedule change was for the trip home. When several findings use the same measure, identify which one covers the people and the part of the policy named in the inference."
+    }
+  },
+  {
+    "id": "ged.socialstudies.v3-confirm-01.sa4b",
+    "subject": "socialStudies",
+    "skill": "source-analysis",
+    "variantGroup": "courtyard-evening-water-pickup",
+    "passageGroup": "courtyard-evening-water-pickup-records",
+    "passage": "Fictional record | 4 October 1993 | Denset relief office | Coordinator Ruth Soma’s report to the town council\nAfter the flood, households could collect bottled water in the school courtyard each morning. At its September 8 meeting, the council approved a trial of evening pickup at the same site. A notice went up the next week, but crews needed time to repair the courtyard lights. The trial opened on September 20 and ran through October 3. The table shows how many more households collected water each week than the week before: September 6–12, 24; September 13–19, 31; September 20–26, 19; September 27–October 3, 19.",
+    "figure": null,
+    "difficulty": "medium",
+    "format": "choice",
+    "expectedSeconds": 90,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "Codex",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "Which finding best supports the inference that the trial of evening pickup helped more households collect water as soon as evening service began?",
+    "choices": [
+      "Nineteen more households collected water during September 20–26 than during the previous week.",
+      "Nineteen more households collected water during September 27–October 3 than during the previous week.",
+      "Twenty-four more households collected water during September 6–12 than during the previous week.",
+      "Thirty-one more households collected water during September 13–19 than during the previous week."
+    ],
+    "solution": {
+      "answer": "Nineteen more households collected water during September 20–26 than during the previous week.",
+      "explanation": "September 20–26 was the first week with evening pickup, and 19 more households collected water than in the preceding week of morning-only service. The second week had the same gain, but by then evening service was already in place. For a claim about what happened when a policy began, use its actual start date to choose the comparison. The counts support the inference without isolating the effect of the new hours."
+    }
+  },
+  {
+    "id": "ged.socialstudies.v3-confirm-01.sa6a",
+    "subject": "socialStudies",
+    "skill": "source-analysis",
+    "variantGroup": "footbridge-crossings-detour-petitions",
+    "passageGroup": "footbridge-crossings-detour-petitions-records",
+    "passage": "Fictional record A | 20 June 1912 | Marlet Ward works office | Bridge attendant Ira Penn’s tally instructions and extract for the works committee\nAt the start of each day, the attendant turned to a clean page. For the west-bank footbridge, the attendant entered one stroke whenever someone from the public reached the far bank. Staff and contractors were left out. The page headed June 12 shows 31 strokes in the west-bank column.\n\nFictional record B | 19 June 1912 | Marlet Ward clerk’s office | Clerk Estelle Kern’s packet summary for the works committee\nThe cover date is the day the clerk bundled the forms. The office took petitions for a detour in two periods: June 5–11 and June 13–18. The first period’s forms were filed under K, the second period’s under M. The total on this cover is 46. All the forms in the packet are filed under K.",
+    "figure": null,
+    "difficulty": "hard",
+    "format": "choice",
+    "expectedSeconds": 120,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "Codex",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "Which reading of the two sources correctly addresses whether the public crossed the west-bank footbridge on June 12 and whether the petition count reflects detour requests gathered after June 12?",
+    "choices": [
+      "A verifies public crossings on June 12. B counts requests gathered after June 12.",
+      "A shows only permission to cross on June 12. B counts requests gathered after June 12.",
+      "A shows only permission to cross on June 12. B counts requests gathered before June 12.",
+      "A verifies public crossings on June 12. B counts requests gathered before June 12."
+    ],
+    "solution": {
+      "answer": "A verifies public crossings on June 12. B counts requests gathered before June 12.",
+      "explanation": "A’s June 12 tally marks record completed public crossings. B’s June 19 cover shows when the clerk assembled the packet. The K filing code dates the requests it counts to June 5–11, so the count does not establish whether residents kept requesting a detour after June 12. Check what each entry counts and date the activity itself before using a record to place an event in time."
+    }
+  },
+  {
+    "id": "ged.socialstudies.v3-confirm-01.sa6b",
+    "subject": "socialStudies",
+    "skill": "source-analysis",
+    "variantGroup": "market-cart-register-unloading-rate",
+    "passageGroup": "market-cart-register-unloading-rate-records",
+    "passage": "Fictional record A | 4 September 1936 | Levett market office | Clerk Nora Buck’s bulletin worksheet for the market board\nThe bulletin labels its July and August totals “Delivery carts.” The worksheet records 24 new cart registrations in each month. The July bulletin total came from that column alone. For August the clerk also added the 18 renewals from the separate renewal column. The office entered registrations and renewals when the papers were filed, whether the cart came to the market or not.\n\nFictional record B | 5 September 1936 | Levett market South Gate | Inspector Amos Ellis’s monthly summary for the market board\nThe inspector watched from opening until noon on each observation day. A cart visit counted only when goods came off the cart at the gate. The inspector logged 20 unloadings over four July observation mornings and 40 over eight August observation mornings.",
+    "figure": null,
+    "difficulty": "hard",
+    "format": "choice",
+    "expectedSeconds": 120,
+    "placement": "practice",
+    "origin": "in-house",
+    "author": "Codex",
+    "status": "draft",
+    "reviewer": null,
+    "independentAnswer": null,
+    "prompt": "Which conclusion correctly explains the higher August bulletin total and compares the observed number of unloadings per morning at South Gate?",
+    "choices": [
+      "The bulletin counted only new registrations in August. Unloadings per observation morning rose.",
+      "The bulletin added renewals in August. Unloadings per observation morning stayed the same.",
+      "The bulletin counted only new registrations in August. Unloadings per observation morning stayed the same.",
+      "The bulletin added renewals in August. Unloadings per observation morning rose."
+    ],
+    "solution": {
+      "answer": "The bulletin added renewals in August. Unloadings per observation morning stayed the same.",
+      "explanation": "New registrations held at 24. Adding 18 renewals raised the bulletin total to 42 without establishing any change in actual deliveries. At the gate, 20 unloadings over four mornings and 40 over eight mornings both average five per morning. The higher gate total can mislead if you overlook the extra observation days. Check which activity a tally represents and compare observations on the same basis. The equal averages apply to the mornings observed at South Gate."
+    }
+  }
+]

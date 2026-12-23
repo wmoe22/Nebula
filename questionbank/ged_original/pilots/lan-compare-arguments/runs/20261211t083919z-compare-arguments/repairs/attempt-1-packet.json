@@ -1,0 +1,18 @@
+[
+  {
+    "slot": "CA4",
+    "format": "choice",
+    "passage": "Rosa: We should use two sign-in doors for the training day. Last month, 60 people entered through one door and waited an average of 20 minutes. At the next training, 35 people used two doors and waited an average of 12 minutes.\n\nLuis: I would keep one door unless it makes the wait much longer. At our first rehearsal, 50 people entered through one door and waited an average of 15 minutes. At the next rehearsal, 50 people used two doors and waited an average of 14 minutes. We used the usual registration steps at both rehearsals.",
+    "prompt": "Which statement best evaluates the evidence that adding a second door reduced the wait?",
+    "choices": [
+      "Rosa’s comparison is stronger because observing real training sessions makes the change in wait time easier to attribute to the doors.",
+      "Luis’s comparison is stronger because he tests each door setup with an equally large group.",
+      "Rosa’s comparison is stronger because she finds a larger drop in wait time, even though fewer people attend the second session.",
+      "Luis’s comparison is stronger because a small drop in wait time tells us the second door only helps at some crowd sizes."
+    ],
+    "tools": {
+      "calculator": false,
+      "formulaSheet": false
+    }
+  }
+]
