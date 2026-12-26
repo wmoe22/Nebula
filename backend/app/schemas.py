@@ -167,6 +167,7 @@ class MockTestSubmitResponse(BaseModel):
 
 
 class EntitlementResponse(BaseModel):
+    exam: Literal["ged", "sat"] = "ged"
     user_id: UUID
     plan_tier: Literal["free", "pro"] = "free"
     diagnostic_completed: bool = False
@@ -179,7 +180,7 @@ class VerifyPurchaseRequest(BaseModel):
     provider: Literal["apple", "google", "revenuecat"] = "revenuecat"
     product_id: str = Field(..., min_length=1, max_length=128)
     transaction_id: str | None = Field(default=None, max_length=256)
-    receipt_data: str | None = Field(default=None, max_length=16384)
+    receipt_data: str | None = Field(default=None, max_length=262144)
 
 
 class StudyGuideItem(BaseModel):

@@ -237,7 +237,7 @@ class _WebhookFake(FakeMockTestSupabase):
 
 def test_webhook_malformed_json_is_400_not_500() -> None:
     fake = _WebhookFake()
-    client = _client(fake, billing_webhook_secret="whsec_test")
+    client = _client(fake, billing_webhook_secret="whsec_test", revenuecat_product_id="monthly")
     res = client.post(
         "/study-hub/entitlement/webhook",
         content="{not json",
@@ -248,14 +248,14 @@ def test_webhook_malformed_json_is_400_not_500() -> None:
 
 def test_webhook_grant_without_expiry_rejected() -> None:
     fake = _WebhookFake()
-    client = _client(fake, billing_webhook_secret="whsec_test")
+    client = _client(fake, billing_webhook_secret="whsec_test", revenuecat_product_id="monthly")
     res = client.post(
         "/study-hub/entitlement/webhook",
         json={
             "event": {
                 "type": "INITIAL_PURCHASE",
                 "app_user_id": str(uuid4()),
-                "product_id": "jlpt_n5_pro_monthly",
+                "product_id": "monthly",
                 "event_timestamp_ms": int(datetime.now(timezone.utc).timestamp() * 1000),
                 # no expiration_at_ms
             }
@@ -268,7 +268,7 @@ def test_webhook_grant_without_expiry_rejected() -> None:
 
 def test_webhook_grant_with_expiry_accepted() -> None:
     fake = _WebhookFake()
-    client = _client(fake, billing_webhook_secret="whsec_test")
+    client = _client(fake, billing_webhook_secret="whsec_test", revenuecat_product_id="monthly")
     exp_ms = int((datetime.now(timezone.utc) + timedelta(days=30)).timestamp() * 1000)
     res = client.post(
         "/study-hub/entitlement/webhook",
@@ -276,7 +276,7 @@ def test_webhook_grant_with_expiry_accepted() -> None:
             "event": {
                 "type": "INITIAL_PURCHASE",
                 "app_user_id": str(uuid4()),
-                "product_id": "jlpt_n5_pro_monthly",
+                "product_id": "monthly",
                 "event_timestamp_ms": int(datetime.now(timezone.utc).timestamp() * 1000),
                 "expiration_at_ms": exp_ms,
             }
@@ -291,7 +291,7 @@ def test_webhook_grant_with_expiry_accepted() -> None:
 
 def test_webhook_does_not_update_entitlement_for_other_products() -> None:
     fake = _WebhookFake()
-    client = _client(fake, billing_webhook_secret="whsec_test")
+    client = _client(fake, billing_webhook_secret="whsec_test", revenuecat_product_id="monthly")
     response = client.post(
         "/study-hub/entitlement/webhook",
         json={

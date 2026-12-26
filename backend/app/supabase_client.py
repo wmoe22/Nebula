@@ -2,6 +2,7 @@ from typing import Any
 from uuid import UUID
 
 import httpx
+from fastapi import Depends, Request
 
 from app.config import Settings, get_settings
 
@@ -14,7 +15,8 @@ def _quoted_filter_value(value: str) -> str:
 class SupabaseRestClient:
     """Thin async client for Supabase PostgREST and public Storage URLs."""
 
-    def __init__(self, settings: Settings) -> None:
+    def __init__(self, settings: Settings, client: httpx.AsyncClient) -> None:
+        self._client = client
         self._base_url = settings.supabase_url.rstrip("/")
         api_key = settings.supabase_service_role_key
         self._headers = {
@@ -47,10 +49,9 @@ class SupabaseRestClient:
         headers = self._public_headers if public else self._headers
         if schema:
             headers = {**headers, "Accept-Profile": schema}
-        async with httpx.AsyncClient(timeout=15.0) as client:
-            response = await client.get(url, headers=headers, params=params)
-            response.raise_for_status()
-            return response.json()
+        response = await self._client.get(url, headers=headers, params=params)
+        response.raise_for_status()
+        return response.json()
 
     async def list_published_units(self) -> list[dict[str, Any]]:
         return await self._get(
@@ -121,17 +122,15 @@ class SupabaseRestClient:
         )
         headers = {**self._headers, "Prefer": prefer}
         params = {"on_conflict": on_conflict} if on_conflict else None
-        async with httpx.AsyncClient(timeout=15.0) as client:
-            response = await client.post(url, headers=headers, params=params, json=payload)
-            response.raise_for_status()
-            return response.json()
+        response = await self._client.post(url, headers=headers, params=params, json=payload)
+        response.raise_for_status()
+        return response.json()
 
     async def _rpc(self, name: str, payload: dict[str, Any]) -> dict[str, Any]:
         url = f"{self._base_url}/rest/v1/rpc/{name}"
-        async with httpx.AsyncClient(timeout=15.0) as client:
-            response = await client.post(url, headers=self._headers, json=payload)
-            response.raise_for_status()
-            return response.json()
+        response = await self._client.post(url, headers=self._headers, json=payload)
+        response.raise_for_status()
+        return response.json()
 
     async def list_published_questionbank_questions(
         self,
@@ -204,7 +203,12 @@ class SupabaseRestClient:
                 return None
             raise
 
-    async def get_user_entitlement(self, user_id: UUID) -> dict[str, Any]:
+    async def get_user_entitlement(self, user_id: UUID, exam: str = "ged") -> dict[str, Any]:
+        if exam != "ged":
+            rows = await self._get("exam_entitlements", {
+                "user_id": f"eq.{user_id}", "exam": f"eq.{exam}", "limit": "1",
+            })
+            return rows[0] if rows else {"plan_tier": "free"}
         rows = await self._get(
             "user_entitlements",
             {
@@ -226,13 +230,22 @@ class SupabaseRestClient:
         self,
         user_id: UUID,
         *,
+        exam: str = "ged",
         plan_tier: str,
         last_verified_at: str,
         expires_at: str | None = None,
         billing_provider: str | None = None,
         product_id: str | None = None,
         external_customer_id: str | None = None,
+        store_transaction: str | None = None,
     ) -> dict[str, Any]:
+        if exam != "ged":
+            return await self._rpc("apply_verified_sat_entitlement", {
+                "p_store_transaction": store_transaction,
+                "p_user_id": str(user_id), "p_exam": exam, "p_plan_tier": plan_tier,
+                "p_expires_at": expires_at, "p_product_id": product_id,
+                "p_verified_at": last_verified_at,
+            })
         return await self._rpc(
             "apply_billing_entitlement",
             {
@@ -440,11 +453,32 @@ class SupabaseRestClient:
                 normalized.append({"skill": skill, "correct": bool(row.get("correct"))})
         return normalized
 
+    async def delete_auth_user(self, user_id: UUID) -> None:
+        response = await self._client.request(
+            "DELETE",
+            f"{self._base_url}/auth/v1/admin/users/{user_id}",
+            headers=self._headers,
+            json={"should_soft_delete": False},
+        )
+        if response.status_code == 404:
+            try:
+                error = response.json()
+            except ValueError:
+                error = None
+            if isinstance(error, dict) and (
+                error.get("error_code") == "user_not_found"
+                or error.get("code") == "user_not_found"
+            ):
+                return
+        response.raise_for_status()
+
     async def sync_progress(self, user_id: UUID, payload: dict[str, Any]) -> dict[str, Any]:
         return await self._rpc(
             "sync_progress", {"p_user_id": str(user_id), "p_payload": payload}
         )
 
 
-def get_supabase_client() -> SupabaseRestClient:
-    return SupabaseRestClient(get_settings())
+def get_supabase_client(
+    request: Request, settings: Settings = Depends(get_settings)
+) -> SupabaseRestClient:
+    return SupabaseRestClient(settings, request.app.state.http)

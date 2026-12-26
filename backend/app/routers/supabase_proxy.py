@@ -1,3 +1,4 @@
+from ipaddress import ip_address
 from urllib.parse import quote
 
 from fastapi import APIRouter, Depends, HTTPException, Request, Response, status
@@ -21,6 +22,8 @@ _HOP_BY_HOP_REQUEST_HEADERS = frozenset(
         "upgrade",
         "cookie",
         "x-forwarded-for",
+        "sb-forwarded-for",
+        "x-real-ip",
         "x-forwarded-host",
         "x-forwarded-proto",
         "forwarded",
@@ -63,7 +66,7 @@ _AUTH_READ_ENDPOINTS = {
     "user": {"GET", "PUT"},
 }
 _READABLE_RESOURCES = {
-    "public": {"user_entitlements", "study_guides", "mini_lessons", "vocab_bank"},
+    "public": {"user_entitlements", "exam_entitlements", "study_guides", "mini_lessons", "vocab_bank"},
     "questionbank": {"questions"},
 }
 
@@ -82,7 +85,12 @@ def _is_path_allowed(path: str, method: str, schema: str) -> bool:
             return method in _AUTH_READ_ENDPOINTS.get(endpoint, ())
         case ["rest", "v1", "ged_exposure"]:
             return schema == "public" and method in ("GET", "HEAD", "POST")
-        case ["rest", "v1", "rpc", "ged_practice_sets" | "ged_practice_available"]:
+        case [
+            "rest",
+            "v1",
+            "rpc",
+            "ged_practice_sets" | "ged_practice_available" | "sat_practice_items" | "sat_practice_refresh",
+        ]:
             return schema == "public" and method == "POST"
         case ["storage", "v1", "object", "ged-admin-figures", name]:
             return method == "GET" and name.endswith(".png")
@@ -131,8 +139,23 @@ async def proxy_supabase(
         for key, value in request.headers.items()
         if key.lower() not in _HOP_BY_HOP_REQUEST_HEADERS
     }
-    if path.startswith("storage/"):
-        forward_headers["accept-encoding"] = "identity"
+    if (
+        settings.supabase_auth_forward_ip
+        and request.method == "POST"
+        and path.startswith("auth/v1/")
+        and path != "auth/v1/logout"
+    ):
+        if not settings.supabase_anon_key or request.headers.get("apikey") != settings.supabase_anon_key:
+            raise HTTPException(401, "Invalid project key")
+        key = settings.supabase_service_role_key
+        if not key.startswith("sb_secret_") or request.client is None:
+            raise HTTPException(503, "Auth IP forwarding is not configured")
+        # Only the peer resolved by the ASGI server's trusted proxies is valid.
+        forward_headers["sb-forwarded-for"] = str(ip_address(request.client.host))
+        forward_headers["apikey"] = key
+    # HTTPX decodes the response before we strip Content-Encoding. Browsers
+    # may advertise codecs (Brotli, Zstandard) absent from the API runtime.
+    forward_headers["accept-encoding"] = "identity" if path.startswith("storage/") else "gzip"
     body = bytearray()
     async for chunk in request.stream():
         if len(body) + len(chunk) > _MAX_BODY_BYTES:
@@ -143,17 +166,18 @@ async def proxy_supabase(
         body.extend(chunk)
 
     try:
-        async with httpx.AsyncClient(timeout=30.0, follow_redirects=False) as client:
-            upstream = await client.request(
-                method=request.method,
-                url=target_url,
-                headers=forward_headers,
-                content=bytes(body) if body else None,
-            )
+        upstream = await request.app.state.http.request(
+            method=request.method,
+            url=target_url,
+            headers=forward_headers,
+            content=bytes(body) if body else None,
+            timeout=30.0,
+        )
     except httpx.HTTPError as exc:
         raise HTTPException(
             status_code=status.HTTP_502_BAD_GATEWAY,
             detail="Upstream Supabase request failed.",
+            headers={"Cache-Control": "private, no-store"},
         ) from exc
 
     response_headers = {
@@ -161,7 +185,7 @@ async def proxy_supabase(
         for key, value in upstream.headers.items()
         if key.lower() not in _STRIPPED_RESPONSE_HEADERS
     }
-    if path.startswith(("rest/v1/rpc/ged_practice_", "storage/v1/object/ged-admin-figures/")):
+    if path.startswith(("auth/v1/", "rest/v1/rpc/sat_practice_", "rest/v1/exam_entitlements", "rest/v1/rpc/ged_practice_", "storage/v1/object/ged-admin-figures/")):
         response_headers["cache-control"] = "private, no-store"
     if request.method == "HEAD" and "content-encoding" not in upstream.headers:
         content_length = upstream.headers.get("content-length")

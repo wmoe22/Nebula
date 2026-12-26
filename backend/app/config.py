@@ -31,8 +31,49 @@ class Settings(BaseSettings):
     backend_cors_origins: str = "http://localhost:3000"
     revenuecat_secret_key: str = ""
     revenuecat_entitlement_id: str = "pro"
-    revenuecat_product_id: str = "jlpt_n5_pro_monthly"
+    revenuecat_product_id: str = ""
+    revenuecat_sat_android_key: str = ""
+    sat_billing_webhook_secret: str = ""
+    revenuecat_sat_product_id: str = ""
+    revenuecat_sat_android_base_plan: str = ""
+    revenuecat_sat_entitlement_id: str = "sat_pro"
+    revenuecat_ios_key: str = ""
+    revenuecat_android_key: str = ""
+    supabase_auth_forward_ip: bool = False
     billing_webhook_secret: str = ""
+
+    @property
+    def pro_products(self) -> set[str]:
+        return {p.strip() for p in self.revenuecat_product_id.split(",") if p.strip()}
+
+    @property
+    def sat_products(self) -> set[str]:
+        product = self.revenuecat_sat_product_id.strip()
+        plan = self.revenuecat_sat_android_base_plan.strip()
+        if not product:
+            return set()
+        return {product, f"{product}:{plan}"} if plan else {product}
+
+    @property
+    def billing_environment(self) -> str:
+        return "PRODUCTION" if self.app_env == "production" else "SANDBOX"
+
+    def subscriber_key(self, exam: str) -> str:
+        # The Android app key supports the v1 subscriber read and receipt POST.
+        # Never enable legacy restores by setting a shared credential for SAT.
+        if exam == "sat" and self.app_env == "production":
+            return self.revenuecat_sat_android_key.strip() if self.sat_android_production_ready() else ""
+        return self.revenuecat_secret_key.strip()
+
+    def products_for(self, exam: str) -> set[str]:
+        sat = self.sat_products
+        if exam == "ged":
+            return self.pro_products - sat
+        if (exam == "sat" and sat and sat.isdisjoint(self.pro_products)
+                and self.revenuecat_sat_entitlement_id.strip()
+                and self.revenuecat_sat_entitlement_id != self.revenuecat_entitlement_id):
+            return sat
+        return set()
 
     @property
     def cors_origins_list(self) -> list[str]:
@@ -53,6 +94,24 @@ class Settings(BaseSettings):
         if "*" in self.cors_origins_list:
             errors.append("BACKEND_CORS_ORIGINS must list explicit origins")
         return errors
+
+    def sat_android_production_ready(self) -> bool:
+        """Keep invalid SAT credentials out of billing and independent of GED startup."""
+        key = self.revenuecat_sat_android_key.strip()
+        hook = self.sat_billing_webhook_secret.strip()
+        return (
+            self.app_env == "production"
+            and not self.production_configuration_errors()
+            and self.products_for("sat") == {"nebula_sat_pro", "nebula_sat_pro:monthly"}
+            and self.revenuecat_sat_entitlement_id == "sat_pro"
+            and key.startswith("goog_") and len(key) > 5
+            and key.isascii() and not any(c.isspace() for c in key)
+            and bool(hook) and hook.isascii() and not any(c.isspace() for c in hook)
+            and hook not in {
+                key, self.billing_webhook_secret.strip(), self.revenuecat_secret_key.strip(),
+                self.revenuecat_android_key.strip(), self.revenuecat_ios_key.strip(),
+            }
+        )
 
     @property
     def jwks_url(self) -> str:
